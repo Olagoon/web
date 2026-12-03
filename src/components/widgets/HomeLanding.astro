@@ -112,7 +112,7 @@ const ctaBgImage = '/images/olagoon/products/family-oasis.webp';
   </div>
   <div class="relative z-10 max-w-7xl mx-auto px-6 w-full py-24">
     <div class="max-w-4xl">
-      <div class="reveal">
+      <div>
         <span class="inline-flex items-center gap-2 text-xs font-medium tracking-[0.25em] uppercase text-white/50 mb-6">
           <span class="w-8 h-px bg-primary"></span>
           {page.hero?.tagline || 'Drop-Stitch Inflatable Pools'}
@@ -440,10 +440,10 @@ const ctaBgImage = '/images/olagoon/products/family-oasis.webp';
             {(page.cta?.actions || []).map((act: any) =>
               act.variant === 'primary' ? (
                 <a
-                  href={lh(act.href || '/products/')}
+                  href={lh(act.href || '/oem-odm-manufacturer/')}
                   class="inline-flex items-center gap-2 px-8 py-4 bg-primary hover:bg-[#006a78] text-white font-semibold rounded-full shadow-lg hover:shadow-xl transition-all hover:-translate-y-0.5"
                 >
-                  {act.text || 'Shop the Pools'}
+                  {act.text || 'Become a Dealer'}
                 </a>
               ) : (
                 <a
