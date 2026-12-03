@@ -66,9 +66,6 @@ const catProducts = categories.map((cat) => ({
                     <th class="px-4 py-3 font-semibold whitespace-nowrap">{t('techspecs.paramWeight')}</th>
                     <th class="px-4 py-3 font-semibold whitespace-nowrap">{t('techspecs.paramMaxLoad')}</th>
                     <th class="px-4 py-3 font-semibold whitespace-nowrap">{t('techspecs.paramCapacity')}</th>
-                    {cat.key !== 'POOL' && (
-                      <th class="px-4 py-3 font-semibold whitespace-nowrap">{t('techspecs.paramMaxEngine')}</th>
-                    )}
                     <th class="px-4 py-3 font-semibold whitespace-nowrap">{t('techspecs.paramMaterial')}</th>
                     <th class="px-4 py-3 font-semibold whitespace-nowrap">{t('techspecs.paramWarranty')}</th>
                   </tr>
@@ -85,12 +82,7 @@ const catProducts = categories.map((cat) => ({
                       <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.weight || '—'}</td>
                       <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.max_load || '—'}</td>
                       <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.capacity || '—'}</td>
-                      {cat.key !== 'POOL' && (
-                        <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.max_engine || '—'}</td>
-                      )}
-                      <td class="px-4 py-3 text-gray-500 dark:text-slate-400">
-                        {p.ai_specs.hull || p.ai_specs.tubes || p.ai_specs.material || '—'}
-                      </td>
+                      <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.material || '—'}</td>
                       <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.warranty || '—'}</td>
                     </tr>
                   ))}
@@ -113,8 +105,7 @@ const catProducts = categories.map((cat) => ({
               icon: '\u{1F6E1}\u{FE0F}',
               specs: '12-15 PSI, 10 cm core, 500+ denier, 1500 N',
             },
-            { key: 'materialAluminum', icon: '\u{1F3CA}', specs: '5083 alloy, 3 mm plate, welded, anodized' },
-            { key: 'materialFiberglass', icon: '\u{1F680}', specs: 'Hand-laid fiberglass, gelcoat, deep-V, foam' },
+            { key: 'materialSeam', icon: '\u{1F525}', specs: '18 PSI, HF welded, triple-layer fusion' },
           ].map((mat) => (
             <div class="p-5 rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800">
               <div class="text-2xl mb-2">{mat.icon}</div>

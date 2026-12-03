@@ -94,6 +94,7 @@ export const VALID_ICON_NAMES = new Set([
   "tabler:pencil",
   "tabler:phone",
   "tabler:photo",
+  "tabler:pool",
   "tabler:presentation",
   "tabler:quote",
   "tabler:ripple",

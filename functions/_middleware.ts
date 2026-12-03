@@ -199,6 +199,22 @@ const LEGACY_REDIRECTS: Record<string, string> = {
   // root + 32 locale pages + llms data route all 301 to the pool guides hub.
   '/marine-industry': '/guides/',
   '/llms/marine-industry/inflatable-boat-guide': '/guides/',
+  // Retired SUP-era guide slugs (search index + old backlinks): 301 to the
+  // closest live pool guide so old links keep resolving.
+  '/guides/beginner-guide': '/guides/pool-setup-guide/',
+  '/guides/choosing-paddle': '/guides/',
+  '/guides/how-to-choose-your-sup': '/guides/choosing-a-drop-stitch-pool/',
+  '/guides/inflatable-vs-hard': '/guides/inflatable-pool-vs-rigid-pool/',
+  '/guides/sup-techniques': '/guides/',
+  '/guides/multi-day-trip': '/guides/',
+  '/guides/paddling-techniques': '/guides/',
+  '/guides/sup-fishing': '/guides/',
+  '/guides/sup-fitness': '/guides/',
+  '/guides/sup-maintenance': '/guides/pool-winter-storage/',
+  '/guides/sup-with-kids': '/guides/pool-safety-essentials/',
+  '/guides/sup-yoga': '/guides/',
+  '/guides/understanding-specs': '/guides/choosing-a-drop-stitch-pool/',
+  '/guides/weather-conditions': '/guides/pool-safety-essentials/',
 };
 
 function getLegacyRedirectTarget(pathname: string): string | null {

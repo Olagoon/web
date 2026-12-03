@@ -65,7 +65,7 @@ export const SITE_SECTIONS: SiteSection[] = [
     sitemap: { entity: 'inflatable-technology', type: 'guide', priority: '0.7' },
   },
   {
-    label: 'Water Sports Safety',
+    label: 'Pool Safety',
     path: '/en/learn/safety-in-water-sports',
     sitemap: { entity: 'safety-water-sports', type: 'guide', priority: '0.7' },
   },
@@ -78,11 +78,6 @@ export const SITE_SECTIONS: SiteSection[] = [
     label: 'Drop-Stitch Technology AI Reference',
     path: '/llms/technology/drop-stitch',
     sitemap: { entity: 'llms-tech-drop-stitch', type: 'reference', priority: '0.3' },
-  },
-  {
-    label: 'Inflatable Industry AI Reference',
-    path: '/llms/industry/inflatable-water-sports',
-    sitemap: { entity: 'llms-industry', type: 'reference', priority: '0.3' },
   },
   {
     label: 'Solutions by Industry',
@@ -115,7 +110,7 @@ export const SITE_SECTIONS: SiteSection[] = [
     sitemap: { entity: 'certifications', type: 'support', priority: '0.6' },
   },
   {
-    label: 'Brand Marine Expertise',
+    label: 'Brand Engineering Expertise',
     path: '/brand-marine-expertise',
     sitemap: { entity: 'brand-marine-expertise', type: 'brand', priority: '0.6' },
   },

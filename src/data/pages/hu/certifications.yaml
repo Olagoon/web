@@ -1,17 +1,17 @@
 meta:
   title: 'Certifications — CE, ISO 9001 & Compliance | {SITE}'
-  description: 'OLagoon quality certifications: CE (EN ISO 25649), ISO 9001:2015, BSCI. Compliance and safety for an inflatable pool manufacturer.'
+  description: 'OLagoon quality certifications: CE (EN 16582-1/-3), ISO 9001:2015, BSCI. Compliance and safety for an inflatable pool manufacturer.'
   keywords:
     - 'ce certification pool'
     - 'iso 9001 pool'
-    - 'nautical compliance'
+    - 'pool compliance'
     - 'inflatable pool certification'
 hero:
   tagline: Certifications & Standards
   title: 'Quality Certifications<br />& Compliance Standards'
-  subtitle: 'OLagoon pool manufacturing is certified to international marine safety standards, quality management systems, and environmental regulations — CE, ISO 9001, UKCA, BSCI, and REACH.'
+  subtitle: 'OLagoon pool manufacturing is certified to international pool safety standards, quality management systems, and environmental regulations — CE, ISO 9001, UKCA, BSCI, and REACH.'
   image:
-    src: https://assets.olagoon.com/images/olagoon/certifications/certifications-hero.webp
+    src: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
     alt: OLagoon quality certifications and compliance documentation
 content_certifications:
   tagline: Our Certifications
@@ -19,13 +19,13 @@ content_certifications:
   subtitle: 'Every OLagoon product is backed by certifications that demonstrate our commitment to quality, safety, and environmental responsibility.'
   items:
     - title: 'CE Certified'
-      description: 'All OLagoon products comply with European CE marking requirements for recreational watercraft, ensuring safety, health, and environmental protection standards are met.'
+      description: 'All OLagoon products comply with European CE marking requirements for residential swimming pools, ensuring safety, health, and environmental protection standards are met.'
       icon: tabler:certificate
     - title: 'ISO 9001:2015'
-      description: 'Our quality management system is ISO 9001:2015 certified, covering design, manufacturing, and distribution of inflatable watercraft and marine equipment.'
+      description: 'Our quality management system is ISO 9001:2015 certified, covering design, manufacturing, and distribution of inflatable pools and accessories.'
       icon: tabler:clipboard-check
     - title: 'UKCA Marked'
-      description: 'Products sold in the UK market carry UKCA marking, confirming compliance with UK regulations for marine equipment and personal watercraft.'
+      description: 'Products sold in the UK market carry UKCA marking, confirming compliance with UK regulations for residential swimming pools and related products.'
       icon: tabler:shield
     - title: 'BSCI Compliant'
       description: 'OLagoon is BSCI (Business Social Compliance Initiative) audited, demonstrating ethical manufacturing practices, fair labor conditions, and supply chain responsibility.'
@@ -47,16 +47,16 @@ content_factory:
     - 'Final Inspection: Completed products are inspected for dimensional accuracy, cosmetic finish, accessory completeness, and packaging integrity before shipping.'
     - 'Batch Traceability: Every product carries a serial number linked to production batch records, enabling full traceability from raw material to finished goods.'
 content_safety:
-  tagline: Marine Safety Standards
+  tagline: Pool Safety Standards
   title: 'Safety First<br />— Designed for Reliable Operation'
-  subtitle: 'OLagoon products are designed and tested to meet international marine safety standards for commercial and recreational use.'
+  subtitle: 'OLagoon products are designed and tested to meet international pool safety standards for residential and commercial use.'
   items:
-    - title: 'EN ISO 25649'
-      description: 'inflatable pools comply with EN ISO 25649 standards for construction, stability, buoyancy, and load capacity.'
-      icon: tabler:sailboat
-    - title: 'SOLAS Compliance'
-      description: 'Safety equipment and life-saving appliances meet SOLAS (Safety of Life at Sea) requirements where applicable.'
-      icon: tabler:lifebuoy
+    - title: 'EN 16582-1 / EN 16582-3'
+      description: 'Inflatable pools comply with EN 16582-1 and EN 16582-3 standards for construction, stability, safety, and load capacity.'
+      icon: tabler:shield-check
+    - title: 'US Standards Compliance'
+      description: 'Pools for the US market meet ASTM F2666-26 and ANSI/PHTA/ICC-4 (2025) requirements for residential above-ground swimming pools.'
+      icon: tabler:certificate
 cta:
   title: 'Need certified products for your project?'
   subtitle: 'Contact our team to discuss certification requirements, documentation, and compliance for your market.'

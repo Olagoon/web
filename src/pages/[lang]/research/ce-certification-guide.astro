@@ -23,7 +23,7 @@ const page = getPageContent(lang, 'research-ce-certification');
 const metadata = {
   title:
     (page.meta?.title || '').replace('{SITE}', SITE.name) ||
-    `How CE Certification Works for Inflatable Watercraft | ${SITE.name}`,
+    `How CE Certification Works for Inflatable Pools | ${SITE.name}`,
   description: (page.meta?.description || '').replace('{SITE}', SITE.name) || '',
   ignoreTitleTemplate: true,
 };
@@ -31,8 +31,7 @@ const metadata = {
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline:
-    (page.meta?.title || '').replace('{SITE}', SITE.name) || 'How CE Certification Works for Inflatable Watercraft',
+  headline: (page.meta?.title || '').replace('{SITE}', SITE.name) || 'How CE Certification Works for Inflatable Pools',
   description: metadata.description,
   author: { '@type': 'Organization', name: SITE.name },
   datePublished: '2024-03-05',

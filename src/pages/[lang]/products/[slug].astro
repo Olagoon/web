@@ -137,14 +137,7 @@ const specRows = product.specs ?? [];
       brandName: SITE.name,
       manufacturerName: SITE.name,
       countryOfOrigin: 'China',
-      material:
-        rec?.ai_specs?.material ||
-        rec?.ai_specs?.hull ||
-        rec?.ai_specs?.tubes ||
-        product.ai_specs?.material ||
-        product.ai_specs?.hull ||
-        product.ai_specs?.tubes ||
-        undefined,
+      material: rec?.ai_specs?.material || product.ai_specs?.material || undefined,
       ...(rec?.ai_specs?.weight || product.ai_specs?.weight
         ? { weight: rec?.ai_specs?.weight || product.ai_specs?.weight }
         : {}),

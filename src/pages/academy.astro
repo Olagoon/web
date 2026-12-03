@@ -12,18 +12,18 @@ const categories = page.categories || [];
 const cta = page.cta || {};
 const knowledgeSections = page.knowledge_sections || [];
 const kcTagline = page.knowledge_center_tagline || 'Knowledge Center';
-const kcTitle = page.knowledge_center_title || 'Marine Equipment & Industry Guides';
+const kcTitle = page.knowledge_center_title || 'Pool Ownership & Industry Guides';
 const kcSubtitle =
   page.knowledge_center_subtitle ||
-  'Expert knowledge and buying guides for marine professionals, fleet operators, and water sports enthusiasts.';
+  'Expert knowledge and buying guides for pool owners, facilities operators, and retail partners.';
 
 const metadata = {
-  title: 'OLagoon Marine Academy — Professional Knowledge Platform',
+  title: 'OLagoon Academy — Pool Care Guides & Learning Center',
   description:
-    'Professional knowledge platform for inflatable SUP boards, paddles, accessories, safety equipment, and water sports solutions. Industry guides and buying advice from marine engineering experts.',
+    'OLagoon Academy: drop-stitch pool guides, setup tutorials, water care, safety essentials, and materials knowledge for pool owners and professionals.',
 };
 
-const crumbs = [{ name: 'Home', href: '/' }, { name: 'Marine Academy' }];
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Academy' }];
 ---
 
 <Layout metadata={metadata} breadcrumbs={crumbs}>
@@ -76,7 +76,7 @@ const crumbs = [{ name: 'Home', href: '/' }, { name: 'Marine Academy' }];
       <span class="text-xs font-semibold text-sky-600 uppercase tracking-wider">Skill Paths</span>
       <h2 class="mt-1 text-3xl font-bold text-gray-900">Learning Center</h2>
       <p class="mt-2 text-gray-500">
-        Step-by-step guides and tutorials organized by skill level — from SUP basics to advanced rescue techniques.
+        Step-by-step guides and tutorials organized by skill level — from first pool setup to advanced water care.
       </p>
     </div>
   </section>
@@ -135,7 +135,7 @@ const crumbs = [{ name: 'Home', href: '/' }, { name: 'Marine Academy' }];
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
       name: 'OLagoon Academy — Learning Center',
-      description: 'Guides and tutorials for every skill level from SUP basics to advanced rescue techniques.',
+      description: 'Guides and tutorials for every skill level from first pool setup to advanced water care.',
       url: 'https://olagoon.com/academy',
       mainEntity: {
         '@type': 'ItemList',

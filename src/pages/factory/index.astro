@@ -41,14 +41,14 @@ const flowStages = [
     stage: '03',
     title: 'Welding & Drop-Stitch Bonding',
     description:
-      'Drop-stitch cores are bonded to outer PVC laminates using heat lamination. Tube chambers are RF-welded or hot-air welded. Wall bands are triple-layer fusion bonded.',
+      'Drop-stitch cores are bonded to outer PVC laminates using heat lamination. Wall chambers are RF-welded or hot-air welded. Seam bands are triple-layer fusion bonded.',
     qc_check:
       'Peel test every 50 units (ASTM D751), weld width measurement, hot-air temperature log review, visual seam inspection under backlight',
     qc_threshold: 'Peel strength min 8 N/cm. Weld width tolerance ±1 mm. Any visible channeling = reject',
   },
   {
     stage: '04',
-    title: 'Assembly & Rigging',
+    title: 'Final Assembly',
     description:
       'Pools move to final assembly where all components are mated: walls + bands, valves installed, handles, drain fittings, and carry bag fitting. Each unit follows a 100-point assembly checklist.',
     qc_check:
@@ -83,7 +83,7 @@ const departments = [
   { name: 'Cutting & Prep', count: '15', role: 'CNC cutting, panel preparation, material handling' },
   { name: 'Welding & Lamination', count: '40', role: 'RF welding, hot-air welding, drop-stitch bonding' },
   { name: 'Wall Core Bonding', count: '30', role: 'Drop-stitch lamination, heat bonding, wall band fusion' },
-  { name: 'Assembly & Rigging', count: '35', role: 'Final assembly, hardware installation, systems check' },
+  { name: 'Final Assembly', count: '35', role: 'Final assembly, hardware installation, systems check' },
   { name: 'Quality Control', count: '12', role: 'Incoming QC, in-process QC, final inspection, lab testing' },
   { name: 'Logistics & Packing', count: '20', role: 'Packaging, container loading, export documentation' },
   { name: 'Management & Admin', count: '15', role: 'Sales, procurement, HR, finance, compliance' },
@@ -97,15 +97,15 @@ const workshops = [
     image: 'https://assets.olagoon.com/images/olagoon/hero/production-dept.webp',
   },
   {
-    title: 'Tube Welding & Heat Sealing',
+    title: 'Chamber Welding & Heat Sealing',
     description:
-      'Dedicated welding workshop with heat sealing machines and RF dielectric presses. Hot-air heat sealers bond and fuse PVC tube chambers, while RF welds produce high-strength airtight seams that exceed EN ISO 25649 requirements.',
+      'Dedicated welding workshop with heat sealing machines and RF dielectric presses. Hot-air heat sealers bond and fuse PVC wall chambers, while RF welds produce high-strength airtight seams that exceed EN 16582-1 requirements.',
     image: 'https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp',
   },
   {
-    title: 'FRP Moulds & Composite Fabrication',
+    title: 'Drop-Stitch Lamination Tooling',
     description:
-      'Custom FRP moulds for pool components, produced using hand-lay-up fiberglass moulding with polyester and vinylester resin systems. Each layer is hand-rolled and vacuum-bagged for consistent quality. Gelcoat spray booth provides a high-gloss, UV-resistant finish.',
+      'Precision lamination tooling for drop-stitch pool panels, produced with heated flatbed laminating presses and calibrated roller systems. Each core batch is temperature-profiled for consistent bonding. Surface finishing lines apply UV-resistant protective layers for long outdoor service life.',
     image: 'https://assets.olagoon.com/images/olagoon/factory/olagoon-warehouse-storage.webp',
   },
   {
@@ -115,7 +115,7 @@ const workshops = [
     image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp',
   },
   {
-    title: 'Final Assembly & Rigging',
+    title: 'Final Assembly',
     description:
       'Assembly line where wall pads, valves, handles, and drain fittings are fitted to finished pool blanks. Each pool follows a 100-point assembly checklist signed off by the team lead.',
     image: 'https://assets.olagoon.com/images/olagoon/hero/factory-gate.webp',
@@ -130,9 +130,9 @@ const workshops = [
 
 const equipment = [
   { name: 'Automatic PVC Cutting Machine', spec: 'CNC-controlled, 0.1 mm accuracy' },
-  { name: 'Heat Sealing Machine', spec: 'Hot-air, 200–300 °C, for tube bonding' },
+  { name: 'Heat Sealing Machine', spec: 'Hot-air, 200–300 °C, for chamber bonding' },
   { name: 'RF Dielectric Welding Press', spec: '15 kW, airtight seam welding' },
-  { name: 'Fiberglass Hand-Lay-Up Moulds', spec: 'Pool moulds up to 6 m' },
+  { name: 'Drop-Stitch Lamination Presses', spec: 'Panel lamination up to 6 m' },
   { name: 'Digital Printer', spec: 'Full-colour pool wall graphics' },
   { name: 'Screen Printing Machine', spec: 'Multi-colour logo printing' },
 ];
@@ -183,7 +183,7 @@ const equipment = [
   />
   <AiQuickAnswer
     entityType="Manufacturing"
-    quickAnswer="OLagoon's Qingdao Operation Team operates a 12,000 m² ISO 9001 & BSCI-certified manufacturing facility in Qingdao, China. The factory houses 200+ skilled workers producing 15,000+ inflatable pools annually across dedicated workshops for PVC cutting, tube heat sealing, fiberglass moulds, pool digital printing, final assembly, and quality testing. All pools undergo 24–48-hour air retention testing, seam peel verification, and load/balance testing before shipping."
+    quickAnswer="OLagoon's Qingdao Operation Team operates a 12,000 m² ISO 9001 & BSCI-certified manufacturing facility in Qingdao, China. The factory houses 200+ skilled workers producing 15,000+ inflatable pools annually across dedicated workshops for PVC cutting, chamber heat sealing, drop-stitch lamination, pool digital printing, final assembly, and quality testing. All pools undergo 24–48-hour air retention testing, seam peel verification, and load/balance testing before shipping."
     facts={[
       { label: 'Facility Size', value: '12,000 m²' },
       { label: 'Workforce', value: '200+' },
@@ -200,10 +200,10 @@ const equipment = [
   <section class="px-6 sm:px-6 pb-16 mx-auto max-w-4xl">
     <p class="text-muted leading-relaxed">
       As the production arm of <strong>Olagoon LLC</strong>, {SITE.name}'s Qingdao Operation Team controls every stage
-      of production — from the arrival of raw PVC and fiberglass materials to the final pre-delivery inspection of the
-      finished pool. Our manufacturing facility in the Qingdao Economic Development Zone spans 12,000 square metres and
-      houses dedicated workshops for PVC cutting, tube heat sealing, FRP mould fabrication, pool digital printing, final
-      assembly, and quality testing.
+      of production — from the arrival of raw PVC and drop-stitch fabric materials to the final pre-delivery inspection
+      of the finished pool. Our manufacturing facility in the Qingdao Economic Development Zone spans 12,000 square
+      metres and houses dedicated workshops for PVC cutting, chamber heat sealing, drop-stitch lamination, pool digital
+      printing, final assembly, and quality testing.
     </p>
     <p class="text-muted leading-relaxed mt-6">
       By integrating design, engineering, prototyping, manufacturing, and testing under one roof, we eliminate the
@@ -527,7 +527,7 @@ const equipment = [
           <div class="text-xs text-muted">ISO 9001, REACH, RoHS</div>
         </div>
         <div class="p-4 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
-          <div class="font-semibold text-sm">EVA Deck Foam</div>
+          <div class="font-semibold text-sm">EVA Foam Padding</div>
           <div class="text-xs text-muted mt-1">Chinese supplier</div>
           <div class="text-xs text-muted">ISO 9001, REACH</div>
         </div>
@@ -575,7 +575,7 @@ const equipment = [
         </div>
         <h3 class="text-lg font-bold">48-Hour Air Retention Test</h3>
         <p class="mt-2 text-sm text-muted leading-relaxed">
-          Every tube chamber is inflated to 125% of rated pressure and held for 48 hours. Pressure drop below 5%
+          Every wall chamber is inflated to 125% of rated pressure and held for 48 hours. Pressure drop below 5%
           triggers automatic rejection and seam re-inspection.
         </p>
       </div>
@@ -792,10 +792,10 @@ const equipment = [
   <section class="sr-only" data-ai-block="definition" aria-hidden="true">
     <p>
       OLagoon inflatable pool factory and OEM manufacturing facility. 12,000 m² ISO 9001 and BSCI certified plant in
-      Qingdao, China. Workshops: PVC cutting with CNC machines, tube welding with RF dielectric presses and hot-air
-      sealers, fiberglass mould fabrication, pool printing with digital and screen printing, final assembly and rigging,
-      and quality testing. Key equipment: automatic PVC cutting machine (0.1mm accuracy), heat sealing machine (200–300
-      °C), RF dielectric welding press (15 kW), fiberglass moulds, digital printer, screen printer. Quality process: raw
+      Qingdao, China. Workshops: PVC cutting with CNC machines, chamber welding with RF dielectric presses and hot-air
+      sealers, drop-stitch lamination, pool printing with digital and screen printing, final assembly, and quality
+      testing. Key equipment: automatic PVC cutting machine (0.1mm accuracy), heat sealing machine (200–300 °C), RF
+      dielectric welding press (15 kW), lamination tooling, digital printer, screen printer. Quality process: raw
       material tensile testing per ASTM D751, 24–48-hour air retention test at 125% rated pressure, load and balance
       testing.
     </p>

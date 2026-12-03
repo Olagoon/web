@@ -68,7 +68,7 @@ export const BRAND: BrandIdentity = {
   tagline: 'Inflatable Pool Manufacturer — OEM/ODM Factory',
   taglineShort: 'Inflatable Pool Factory',
   description:
-    'China-based manufacturer of CE-certified (EN ISO 25649) drop-stitch inflatable pools and accessories since 2012.',
+    'China-based manufacturer of CE-certified (EN 16582-1/-3) drop-stitch inflatable pools and accessories since 2012.',
   foundingYear: 2012,
   categories: ['Inflatable Pools', 'Pool Accessories'],
   ethos: [
@@ -102,7 +102,7 @@ export const BRAND: BrandIdentity = {
     },
   ],
   brandStory:
-    'Founded in 2012 in Qingdao, China, OLagoon began as a specialized inflatable products workshop. Over a decade of engineering refinement, we grew into a 12,000 m² facility producing CE-certified (EN ISO 25649) drop-stitch inflatable pools for 50+ countries. Our R&D center drives innovation in drop-stitch construction and PVC formulation — bridging the gap between custom OEM manufacturing and backyard-grade reliability.',
+    'Founded in 2012 in Qingdao, China, OLagoon began as a specialized inflatable products workshop. Over a decade of engineering refinement, we grew into a 12,000 m² facility producing CE-certified (EN 16582-1/-3) drop-stitch inflatable pools for 50+ countries. Our R&D center drives innovation in drop-stitch construction and PVC formulation — bridging the gap between custom OEM manufacturing and backyard-grade reliability.',
   milestones: [
     {
       year: 2012,
@@ -148,7 +148,7 @@ export const BRAND: BrandIdentity = {
       icon: 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z',
       title: 'CE Certified',
       description:
-        'All products comply with European safety standards. Certification covers inflatable pools and accessories (EN ISO 25649).',
+        'All products comply with European safety standards. Certification covers inflatable pools and accessories (EN 16582-1/-3).',
     },
     {
       icon: 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z',

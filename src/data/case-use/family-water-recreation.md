@@ -1,22 +1,21 @@
 ---
 publishDate: 2025-01-01
 title: Family Water Recreation
-summary: Stable, spacious inflatables for family outings on lakes and sheltered coastal waters.
-description: Family water recreation requires stable, roomy inflatables that are easy to transport and store. The AirDeck 360 is designed for family use.
+summary: Spacious, stable inflatable pools for safe backyard family fun.
+description: Family water recreation requires a stable, roomy inflatable pool that is quick to set up and easy to maintain. The Family Oasis is designed for family use.
 category: recreation
-environment: lake
+environment: backyard
 skill: beginner
 products:
-  - airdeck-360
-  - life-vest-classic
+  - family-oasis
 tags:
   - family
   - recreation
   - kids
-  - lakes
+  - backyard
 entityType: case-use
 ---
 
-Family water recreation is a core use case for OLagoon's larger inflatables. The AirDeck 360 carries up to five people, making it ideal for family outings.
+Family water recreation is a core use case for OLagoon's larger inflatable pools. The Family Oasis seats four to six swimmers, making it ideal for family afternoons in the backyard.
 
-All family recreation requires proper safety equipment including CE-certified life vests for all occupants, especially children.
+All family pool use requires active adult supervision of children, a level ground mat, and respect for the maximum bather load.

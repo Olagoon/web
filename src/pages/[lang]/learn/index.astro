@@ -28,11 +28,11 @@ const categories = page.categories ?? {};
 const cta = page.cta ?? {};
 
 const metadata = {
-  title: (page.meta?.title || `Learn — ${SITE.name} Water Sports Guides & Knowledge`).replace('{SITE}', SITE.name),
+  title: (page.meta?.title || `Learn — ${SITE.name} Pool Guides & Knowledge`).replace('{SITE}', SITE.name),
   description:
     page.meta?.description ||
     t('learn.metaDesc') ||
-    'Guides, tutorials, and deep dives on SUP, water sports, and safety. Learn how to choose, use, and maintain your inflatable water adventure equipment.',
+    'Guides, tutorials, and deep dives on pools, water care, and safety. Learn how to choose, set up, and maintain your inflatable pool.',
 };
 const crumbs = [{ name: t('breadcrumb.home') || 'Home', href: `/${lang}/` }, { name: hero.title || 'Learn' }];
 ---

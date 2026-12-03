@@ -5,7 +5,7 @@ import JsonLd from '~/components/common/JsonLd.astro';
 
 const metadata = {
   title: `Lifestyle — ${SITE.name}`,
-  description: `The ${SITE.name} lifestyle — built for those who live on the water. Explore our ethos, community stories, and what drives every design decision.`,
+  description: `The ${SITE.name} lifestyle — built for backyards, families, and long summers. Explore our ethos, community stories, and what drives every design decision.`,
 };
 
 const crumbs = [{ name: 'Home', href: '/' }, { name: 'Lifestyle' }];
@@ -14,22 +14,22 @@ const values = [
   {
     icon: '🌊',
     title: 'Born on the Water',
-    desc: 'Every design starts with understanding how water behaves. We engineer from the edge of conditions inward — because the ocean is our teacher, not our workplace.',
+    desc: 'Every design starts with understanding how water behaves. A full pool is a pressure vessel — and your family swims in it. We engineer for that reality, not for a showroom.',
   },
   {
     icon: '🛠️',
     title: 'Built to Last',
-    desc: 'The most sustainable product is the one that does not need replacing. Marine-grade materials, drop-stitch cores rated to 15 PSI, and seams that outlast the season.',
+    desc: 'The most sustainable product is the one that does not need replacing. Marine-grade materials, drop-stitch cores rated to 18 PSI, and welded seams that outlast the season.',
   },
   {
     icon: '🎯',
     title: 'Accessible by Design',
-    desc: 'Water sports should not be a luxury. Professional-grade performance at a price that makes sense for families, guides, and small operators — not just commercial fleets.',
+    desc: 'A real pool should not be a luxury. Professional-grade drop-stitch construction at a price that makes sense for families — not just country clubs.',
   },
   {
     icon: '🌍',
     title: 'Global Community',
-    desc: 'From the coast of Qingdao to lakes in Europe, rivers in Southeast Asia, and bays in the Americas — our customers share one thing: a love for being on the water.',
+    desc: 'From backyards in Europe to patios in the Americas and gardens in Southeast Asia — our customers share one thing: a love of summer at home.',
   },
   {
     icon: '♻️',
@@ -39,7 +39,7 @@ const values = [
   {
     icon: '🛟',
     title: 'Support That Lasts',
-    desc: 'Twenty-year-old hulls still call us for spare parts. Our warranty response averages 24 hours. We do not disappear after the sale — we are here for the life of the product.',
+    desc: 'Pools we built a decade ago still get spare parts from us. Our warranty response averages 24 hours. We do not disappear after the sale — we are here for the life of the product.',
   },
 ];
 ---
@@ -62,7 +62,7 @@ const values = [
         name: 'What is the OLagoon lifestyle about?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'The OLagoon lifestyle is built for those who live on the water. We believe paddle boarding is more than a sport — it is a way to connect with nature, find peace, and challenge yourself on lakes, rivers, and oceans worldwide.',
+          text: 'The OLagoon lifestyle is built for backyards and long summers. We believe a great pool is more than a product — it is where families gather, kids learn to swim, and weekdays end with a soak.',
         },
       },
       {
@@ -70,15 +70,15 @@ const values = [
         name: 'Who is the OLagoon brand for?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'OLagoon serves a global community of paddlers from beginners taking their first stroke to experienced adventurers exploring remote waterways. Our products are designed for everyone who values time on the water.',
+          text: 'OLagoon serves a global community of pool owners — from first-time buyers setting up a Compact Plunge to resorts running Grand Lagoon swim programs. Our pools are designed for everyone who values quality time in the water.',
         },
       },
       {
         '@type': 'Question',
-        name: 'What makes OLagoon different from other SUP brands?',
+        name: 'What makes OLagoon different from other pool brands?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'OLagoon combines German engineering heritage with Chinese manufacturing expertise. Our factory-direct model delivers premium CE-certified inflatable SUPs at competitive prices without compromising quality or design.',
+          text: 'OLagoon combines marine-grade drop-stitch engineering with efficient manufacturing. Our factory-direct model delivers premium CE-certified inflatable pools at competitive prices without compromising quality or design.',
         },
       },
       {
@@ -86,7 +86,7 @@ const values = [
         name: 'Do you have an ambassador program?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'OLagoon partners with paddle clubs, instructors, and water sports enthusiasts worldwide. Contact us about partnership opportunities, sponsored boards, or collaboration ideas.',
+          text: 'OLagoon partners with swim schools, pool clubs, and backyard-living creators worldwide. Contact us about partnership opportunities, sponsored pools, or collaboration ideas.',
         },
       },
       {
@@ -94,7 +94,7 @@ const values = [
         name: 'Where can I find OLagoon community events?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Follow OLagoon on social media and check our News section for upcoming events, trade shows, and community paddle meetups. We regularly participate in water sports expos and organize group paddling events.',
+          text: 'Follow OLagoon on social media and check our News section for upcoming events, trade shows, and community meetups. We share customer pool setups and seasonal tips from the community.',
         },
       },
     ],
@@ -108,8 +108,7 @@ const values = [
       <p class="text-sm font-semibold uppercase tracking-wider text-sky-400">{SITE.name}</p>
       <h1 class="mt-4 text-5xl md:text-7xl font-bold tracking-tight leading-[1.1]">The OLagoon<br />Lifestyle</h1>
       <p class="mt-6 text-lg text-white/70 max-w-2xl mx-auto">
-        Built for those who live on the water — from weekend explorers to commercial operators who depend on their gear
-        every day.
+        Built for backyards and long summers — from first-time pool owners to resorts that run swim programs every day.
       </p>
     </div>
   </section>
@@ -140,13 +139,13 @@ const values = [
       <span class="text-sm font-medium text-sky-600 tracking-wide uppercase">Community</span>
       <h2 class="mt-4 text-3xl font-semibold text-gray-900">Join the OLagoon Community</h2>
       <p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">
-        Follow our journey and share your own adventures on the water.
+        Follow our journey and share your own backyard summers.
       </p>
       <div class="mt-10 flex justify-center gap-4 flex-wrap">
         <a
-          href="https://www.instagram.com/olagoon"
+          href="https://www.facebook.com/TheOlagoon"
           class="px-8 py-4 bg-gray-900 text-white rounded-full font-semibold hover:bg-gray-800 transition"
-          >Follow on Instagram</a
+          >Join on Facebook</a
         >
         <a
           href="https://www.youtube.com/@TheOlagoon"
@@ -154,9 +153,9 @@ const values = [
           >Subscribe on YouTube</a
         >
         <a
-          href="https://x.com/olagoon"
+          href="https://www.linkedin.com/company/olagoon"
           class="px-8 py-4 border-2 border-gray-200 text-gray-700 rounded-full font-semibold hover:border-gray-400 transition"
-          >Follow on X</a
+          >Follow on LinkedIn</a
         >
       </div>
     </div>
@@ -165,7 +164,7 @@ const values = [
   <section class="max-w-6xl mx-auto py-24 px-6 text-center">
     <h2 class="text-3xl font-semibold text-gray-900">Start your journey</h2>
     <p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">
-      Every product CE certified. Backed by warranty. Designed for real life on the water.
+      Every pool CE certified. Backed by a 2-year warranty. Designed for real family life.
     </p>
     <div class="mt-10 flex justify-center gap-4">
       <a
@@ -192,37 +191,37 @@ const values = [
         <div class="bg-white border border-gray-200 rounded-2xl p-6">
           <h3 class="text-lg font-semibold text-secondary">What is the OLagoon lifestyle about?</h3>
           <p class="mt-2 text-sm text-gray-500 leading-relaxed">
-            The OLagoon lifestyle is built for those who live on the water. We believe paddle boarding is more than a
-            sport — it is a way to connect with nature, find peace, and challenge yourself on lakes, rivers, and oceans
-            worldwide.
+            The OLagoon lifestyle is built for backyards and long summers. We believe a great pool is more than a
+            product — it is where families gather, kids learn to swim, and weekdays end with a soak.
           </p>
         </div>
         <div class="bg-white border border-gray-200 rounded-2xl p-6">
           <h3 class="text-lg font-semibold text-secondary">Who is the OLagoon brand for?</h3>
           <p class="mt-2 text-sm text-gray-500 leading-relaxed">
-            OLagoon serves a global community of paddlers from beginners taking their first stroke to experienced
-            adventurers exploring remote waterways. Our products are designed for everyone who values time on the water.
+            OLagoon serves a global community of pool owners — from first-time buyers setting up a Compact Plunge to
+            resorts running Grand Lagoon swim programs. Our pools are designed for everyone who values quality time in
+            the water.
           </p>
         </div>
         <div class="bg-white border border-gray-200 rounded-2xl p-6">
-          <h3 class="text-lg font-semibold text-secondary">What makes OLagoon different from other SUP brands?</h3>
+          <h3 class="text-lg font-semibold text-secondary">What makes OLagoon different from other pool brands?</h3>
           <p class="mt-2 text-sm text-gray-500 leading-relaxed">
-            OLagoon combines German engineering heritage with Chinese manufacturing expertise. Our factory-direct model
-            delivers premium CE-certified inflatable SUPs at competitive prices without compromising quality or design.
+            OLagoon combines marine-grade drop-stitch engineering with efficient manufacturing. Our factory-direct model
+            delivers premium CE-certified inflatable pools at competitive prices without compromising quality or design.
           </p>
         </div>
         <div class="bg-white border border-gray-200 rounded-2xl p-6">
           <h3 class="text-lg font-semibold text-secondary">Do you have an ambassador program?</h3>
           <p class="mt-2 text-sm text-gray-500 leading-relaxed">
-            OLagoon partners with paddle clubs, instructors, and water sports enthusiasts worldwide. Contact us about
-            partnership opportunities, sponsored boards, or collaboration ideas.
+            OLagoon partners with swim schools, pool clubs, and backyard-living creators worldwide. Contact us about
+            partnership opportunities, sponsored pools, or collaboration ideas.
           </p>
         </div>
         <div class="bg-white border border-gray-200 rounded-2xl p-6">
           <h3 class="text-lg font-semibold text-secondary">Where can I find OLagoon community events?</h3>
           <p class="mt-2 text-sm text-gray-500 leading-relaxed">
             Follow OLagoon on social media and check our News section for upcoming events, trade shows, and community
-            paddle meetups. We regularly participate in water sports expos and organize group paddling events.
+            meetups. We share customer pool setups and seasonal tips from the community.
           </p>
         </div>
       </div>

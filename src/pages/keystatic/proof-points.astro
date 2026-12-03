@@ -28,7 +28,7 @@ const defaultPoints: PointEntry[] = [
     id: 'products',
     metric: '12',
     label: 'products across 6 categories',
-    detail: 'SUP, Safety, Accessory',
+    detail: 'Pools, Hot Tubs, Accessories',
   },
   {
     id: 'countries',
@@ -36,7 +36,7 @@ const defaultPoints: PointEntry[] = [
     label: 'countries served',
     detail: 'Global distribution network across EU, US, ASIA',
   },
-  { id: 'founded', metric: '2012', label: 'founded', detail: 'Over a decade of water sports manufacturing' },
+  { id: 'founded', metric: '2012', label: 'founded', detail: 'Over a decade of inflatable pool manufacturing' },
   {
     id: 'certified',
     metric: 'ISO',
@@ -161,7 +161,7 @@ if (token) {
                 type="text"
                 name={'p' + i + '.detail'}
                 value={p.detail}
-                placeholder="SUP, Safety, Accessory"
+                placeholder="Pools, Hot Tubs, Accessories"
                 class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md bg-white dark:bg-gray-900 text-sm"
               />
             </div>

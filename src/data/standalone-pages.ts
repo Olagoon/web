@@ -56,7 +56,7 @@ export const standalonePages: StandalonePage[] = [
       },
       {
         heading: 'Material Selection & Sample Production',
-        body: 'Choose from military-grade laminated PVC (0.9mm\u20131.2mm) with double-layer drop-stitch cores. Pre-production samples with your brand colours, logo, and packaging.',
+        body: 'Choose from marine-grade laminated PVC (0.9mm\u20131.2mm) with double-layer drop-stitch cores. Pre-production samples with your brand colours, logo, and packaging.',
       },
       {
         heading: 'CE Compliance',

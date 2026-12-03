@@ -223,7 +223,7 @@ const solutions: BizSolution[] = [
             {
               title: 'Step 1 - Brand Identity and Supplier Sourcing',
               detail:
-                "James spent January–March 2023 reviewing 5 factories alongside OLagoon's sourcing team, visiting the 12,000 m² Qingdao facility in person. Together, they negotiated a minimum order quantity reduction from 1,000 units to 500 units by accepting a 6-month exclusivity clause. OLagoon's quality control team conducted 3 rounds of sample testing, rejecting the first two batches for inconsistent rail seam welding before approving the third.",
+                "James spent January–March 2023 reviewing 5 factories alongside OLagoon's sourcing team, visiting the 12,000 m² Qingdao facility in person. Together, they negotiated a minimum order quantity reduction from 1,000 units to 500 units by accepting a 6-month exclusivity clause. OLagoon's quality control team conducted 3 rounds of sample testing, rejecting the first two batches for inconsistent seam-band welding before approving the third.",
             },
             {
               title: 'Step 2 - Crowdfunding Campaign Infrastructure and Fulfillment Planning',

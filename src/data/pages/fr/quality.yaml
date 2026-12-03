@@ -18,7 +18,7 @@ stats:
     label: Testing protocols
   - value: ISO 9001
     label: Quality certified
-  - value: 3-Year
+  - value: 2-Year
     label: Limited warranty
 
 tests:
@@ -29,7 +29,7 @@ tests:
     description: Products are subjected to controlled impacts from various weights and angles. This assesses the material's resistance to punctures, tears, and damage from collisions with obstacles in the water, demonstrating durability and longevity.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
   - title: UV Resistance Testing
-    description: Material samples undergo accelerated UV exposure simulating years of harsh sunlight, then are re-tested for tensile strength retention and colorfastness. This verifies the PVC compounds resist fading, chalking, and cracking, ensuring long-term durability in sunny marine environments.
+    description: Material samples undergo accelerated UV exposure simulating years of harsh sunlight, then are re-tested for tensile strength retention and colorfastness. This verifies the PVC compounds resist fading, chalking, and cracking, ensuring long-term durability in sunny outdoor environments.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
   - title: Abrasion Resistance Testing
     description: Material samples are rubbed against abrasive surfaces for a specified number of cycles under controlled pressure. This measures the material's ability to withstand wear and tear from repeated use, contact with sand, rocks, or other surfaces, ensuring long-term durability.
@@ -37,11 +37,11 @@ tests:
   - title: Low-Temperature Performance Testing
     description: Products are tested in cold environments to assess functionality and durability in various temperature conditions, preventing stiffness or cracking in colder waters. Essential for pools destined for winter storage or high-latitude use.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-  - title: Buoyancy & Load Capacity Testing
-    description: Products are tested with various weights to determine their maximum load-bearing capacity and ensure they safely support users and gear. Every model's rated capacity is verified before release.
+  - title: Load Capacity Testing
+    description: Products are tested with various weights to determine their maximum load-bearing capacity and ensure they safely support the intended bather load. Every model's rated capacity is verified before release.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-stock-boat-inventory.webp
-  - title: Maneuverability Testing
-    description: Products are tested for their responsiveness to swimming or motor inputs, evaluating turning radius and ease of handling. On-water trials validate that real-world handling matches design specifications.
+  - title: Stability & Rigidity Testing
+    description: Pool walls and floor are tested for rigidity and shape retention at rated pressure and full water load, verifying that the pool holds its form and stays stable through real-world use. Every model's structural performance is validated before release.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
   - title: Watertightness Testing
     description: Fully assembled products are submerged or subjected to water spray to check for any leaks through seams, valves, or materials. Every pool passes a mandatory watertightness check before shipping.

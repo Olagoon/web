@@ -41,15 +41,15 @@ test_procedures:
       - Internal 100-point checklist
       - ISO 2859 sampling
   - title: 24–48 Hour Air Retention Test
-    description: Every tube chamber is inflated to 125% of rated pressure and held for 24–48 hours. Pressure sensors log continuously with temperature compensation. Any chamber exceeding 5% pressure drop triggers automatic batch re-inspection.
+    description: Every wall chamber is inflated to 125% of rated pressure and held for 24–48 hours. Pressure sensors log continuously with temperature compensation. Any chamber exceeding 5% pressure drop triggers automatic batch re-inspection.
     standards:
-      - EN ISO 25649
-      - CE 2013/53/EU
+      - EN 16582-1
+      - EN 16582-3
   - title: Load & Balance Testing
     description: Completed pools are tested at maximum rated capacity for stability and rigidity. Each pool undergoes water testing before final inspection approval.
     standards:
-      - ISO 12217
-      - CE 2013/53/EU
+      - EN 16582-3
+      - ASTM F2666-26
 
 equipment:
   - name: Universal Testing Machine (tensile)

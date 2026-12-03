@@ -21,7 +21,7 @@ steps_section:
   steps:
     - num: '01'
       title: Choose Your Pool
-      desc: Select from our core pool models — all-around, touring, yoga, sport, or kids. Pick size, material, and colour.
+      desc: Select from our core pool models — family, plunge, lounge, or kids. Pick size, material, and colour.
     - num: '02'
       title: Upload Your Design
       desc: Send us your logo, artwork, or brand guidelines. Our design team prepares a digital proof.
@@ -47,7 +47,7 @@ services_section:
       desc: Your brand on our products — logo, packaging, hang tags, manuals. Retail-ready out of the box.
       icon: '🎨'
     - title: Custom Branding
-      desc: Deck pad printing, hull graphics, tube decals, and custom labels — full brand integration.
+      desc: Liner printing, wall graphics, seam-band colours, and custom labels — full brand integration.
       icon: ⚙️
 
 capabilities_section:

@@ -12,7 +12,7 @@ hero:
   subtitle: 'From European resort operators to Australian outdoor retailers to Middle East hospitality groups — OLagoon pools are in backyards worldwide.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global marine manufacturing and distribution
+    alt: OLagoon global pool manufacturing and distribution
 stats:
   title: Global Reach
   stats:
@@ -35,29 +35,29 @@ features3_markets:
       description: 'CE-certified products. Strong demand for pools across EU markets. UK distributors appreciate our quick turnaround.'
       icon: tabler:map-pin
     - title: North America
-      description: 'US Coast Guard approved manufacturing. US warehouse in Montclair, CA for fast West Coast delivery. Growing demand for fishing, rescue, and recreational pools.'
+      description: 'ASTM F2666 compliant manufacturing. US warehouse in Montclair, CA for fast West Coast delivery. Growing demand for family, resort, and recreational pools.'
       icon: tabler:map-pin
     - title: Australia & Oceania
-      description: 'Strong market for pools and water sports accessories. Australian distributors value our UV-resistant PVC construction in harsh sun conditions. Quick shipping from our Asia facility.'
+      description: 'Strong market for pools and pool accessories. Australian distributors value our UV-resistant PVC construction in harsh sun conditions. Quick shipping from our Asia facility.'
       icon: tabler:map-pin
     - title: Middle East
-      description: 'Growing demand for water adventure equipment. Our commercial-grade pools and safety gear are popular with tour operators and rental centers. Custom configurations for high-temperature environments.'
+      description: 'Growing demand for premium backyard pools. Our commercial-grade pools are popular with resorts, schools, and rental centers. Custom configurations for high-temperature environments.'
       icon: tabler:map-pin
 features3_distribution:
   tagline: Distribution Network
   title: 'Partnering with Distributors<br />Worldwide'
-  subtitle: 'We work with established marine equipment distributors, water sports brands, and government procurement agencies.'
+  subtitle: 'We work with established pool equipment distributors, leisure brands, and institutional procurement agencies.'
   isBeforeContent: false
   columns: 3
   items:
     - title: Co-Brand Programs
-      description: 'Private label manufacturing for global water sports brands. We handle everything from design to production to drop-shipping.'
+      description: 'Private label manufacturing for global leisure brands. We handle everything from design to production to drop-shipping.'
       icon: tabler:building
     - title: Distributor Network
       description: 'Authorized distributors in 20+ countries carry stock and provide local support. New distributor inquiries welcome.'
       icon: tabler:users
     - title: Government & Institutional
-      description: 'Direct supply to coast guards, search and rescue organizations, and military procurement programs. Compliance with institutional procurement requirements.'
+      description: 'Direct supply to resorts, training academies, and institutional procurement programs. Compliance with institutional procurement requirements.'
       icon: tabler:building-community
 steps2_logistics:
   title: 'Global Logistics & Support'

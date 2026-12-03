@@ -2,7 +2,7 @@
   "ce_certification": {
     "scope": "Full product line",
     "authority": "European Union",
-    "standards": ["EN ISO 25649", "EN 13138"],
+    "standards": ["EN 16582-1", "EN 16582-3", "EN 13138"],
     "validity": "Current"
   },
   "iso_quality_system": {
@@ -21,8 +21,8 @@
     "validity": "Current"
   },
   "uscg_approval": {
-    "scope": "US Coast Guard approved manufacturing",
-    "authority": "United States Coast Guard",
+    "scope": "ASTM F2666 compliant manufacturing",
+    "authority": "ASTM International",
     "validity": "Current"
   },
   "product_testing": [

@@ -18,9 +18,9 @@ export async function gscFetch(env: Env): Promise<Response> {
   const mockData = {
     date: today,
     queries: [
-      { query: 'inflatable boat', clicks: 120, impressions: 3500, ctr: 3.43, position: 4.2 },
-      { query: 'sup board', clicks: 85, impressions: 2800, ctr: 3.04, position: 5.1 },
-      { query: 'rib boat', clicks: 65, impressions: 1900, ctr: 3.42, position: 3.8 },
+      { query: 'inflatable pool', clicks: 120, impressions: 3500, ctr: 3.43, position: 4.2 },
+      { query: 'above ground pool', clicks: 85, impressions: 2800, ctr: 3.04, position: 5.1 },
+      { query: 'plunge pool', clicks: 65, impressions: 1900, ctr: 3.42, position: 3.8 },
     ],
     totalClicks: 270,
     totalImpressions: 8200,

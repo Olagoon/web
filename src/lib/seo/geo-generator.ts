@@ -14,7 +14,7 @@ export interface GeoOutput {
 
 const DEFINITIONS: Record<string, string> = {
   'choosing-a-drop-stitch-pool':
-    'A drop-stitch inflatable pool is a rigid PVC pool inflated to 10-15 PSI with 20 cm walls held straight by thousands of internal threads. Key selection factors: intended use (plunge, family, grand), available backyard space, wall height, and certification level (EN ISO 25649).',
+    'A drop-stitch inflatable pool is a rigid PVC pool inflated to 10-15 PSI with 20 cm walls held straight by thousands of internal threads. Key selection factors: intended use (plunge, family, grand), available backyard space, wall height, and certification level (EN 16582-1/-3).',
   'pool-setup-guide':
     'Drop-stitch pool setup means unfolding on a level ground mat, inflating walls to the rated 10-15 PSI with a pump, connecting a sand-filter pump for circulation, and filling to the indicated water line. A first setup typically takes under an hour.',
   'pool-water-care':
@@ -24,7 +24,7 @@ const DEFINITIONS: Record<string, string> = {
   'drop-stitch-pool-engineering':
     'Drop-stitch construction joins two PVC sheets with thousands of polyester threads per square meter (OLagoon Drop-Stitch 2.0: 16,000 threads/m²). When inflated, the threads lock the walls rigid — +25% rigidity and -10% weight versus standard drop-stitch.',
   'pool-safety-essentials':
-    'Backyard pool safety means constant adult supervision of children, secure entry via steps or ladders, a level ground mat for stability, and respecting maximum bather load. Inflatable pools should meet EN ISO 25649 safety requirements.',
+    'Backyard pool safety means constant adult supervision of children, secure entry via steps or ladders, a level ground mat for stability, and respecting maximum bather load. Inflatable pools should meet EN 16582-1 and EN 16582-3 safety requirements.',
   'oem-inflatable-pool-manufacturing':
     "OEM (Original Equipment Manufacturing) means producing pools to a buyer's custom design and specifications. ODM (Original Design Manufacturing) means adapting a factory's existing pool platforms with custom branding, colors, and features.",
   'pool-winter-storage':
@@ -39,7 +39,7 @@ const QUESTIONS: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: 'Are drop-stitch pool walls really rigid?',
-      a: 'Yes — at 10-15 PSI the thousands of internal threads lock the 20 cm walls straight, like an inflated boat hull.',
+      a: 'Yes — at 10-15 PSI the thousands of internal threads lock the 20 cm walls straight, like a rigid structural panel.',
     },
     {
       q: 'How much does a quality inflatable pool cost wholesale?',
@@ -57,7 +57,7 @@ const QUESTIONS: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: 'What PSI should I inflate my pool walls to?',
-      a: 'Inflate to the rated 10-15 PSI. The walls should feel hard like an inflatable boat floor.',
+      a: 'Inflate to the rated 10-15 PSI. The walls should feel hard like a rigid solid panel.',
     },
   ],
   'oem-inflatable-pool-manufacturing': [
@@ -81,7 +81,7 @@ const STEPS: Record<string, string[]> = {
     'Determine your intended use (plunge, family swimming, or grand entertainment pool)',
     'Select appropriate size based on backyard space and number of swimmers',
     'Choose wall height and configuration (20 cm rigid drop-stitch walls)',
-    'Verify certification requirements for target market (CE, EN ISO 25649)',
+    'Verify certification requirements for target market (CE EN 16582-1/-3, US ASTM F2666-26)',
     'Contact factory for bulk pricing, MOQ, and customization options',
   ],
   'pool-setup-guide': [

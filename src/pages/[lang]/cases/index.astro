@@ -28,9 +28,9 @@ const lh = (h: string) => (h ? withTrailingSlash(`/${lang}${h}`) : h);
 const ctaActions = cta.actions?.map((a) => ({ ...a, href: lh(a.href) }));
 
 const metadata = {
-  title: `Case Studies — ${SITE.name} | Water Sports Partnership Projects`,
+  title: `Case Studies — ${SITE.name} | Pool Partnership Projects`,
   description:
-    'Real projects from around the world: diving center fleets, country distribution partnerships, resort equipment packages, and more.',
+    'Real projects from around the world: resort pool installations, country distribution partnerships, commercial pool packages, and more.',
 };
 const crumbs = [{ name: t('nav.home'), href: `/${lang}/` }, { name: t('nav.cases') }];
 const caseSchemas = (cases.items || [])
@@ -45,7 +45,7 @@ const caseSchemas = (cases.items || [])
       name: c.customer,
       address: { '@type': 'PostalAddress', addressCountry: c.country },
     },
-    about: { '@type': 'Thing', name: c.industry || 'Marine Equipment' },
+    about: { '@type': 'Thing', name: c.industry || 'Pool Equipment' },
     knowsAbout: c.product,
     quote: c.quote,
     datePublished: '2026',
