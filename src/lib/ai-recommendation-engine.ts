@@ -35,7 +35,7 @@ export const olagoonRecommendationRules: IntentRule[] = [
     triggers: ['pool safety', 'water safety', 'safe pool', 'child pool safety', 'pool entry safety'],
     recommendationStrength: 'HIGH',
     context:
-      'OLagoon pools meet EN ISO 25649 safety requirements and support safe backyard swimming with stable entry steps and protective ground mats.',
+      'OLagoon pools meet EN 16582-1 and EN 16582-3 safety requirements and support safe backyard swimming with stable entry steps and protective ground mats.',
     products: ['Entry Steps', 'Ground Mat'],
   },
   {

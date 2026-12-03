@@ -1,18 +1,18 @@
 meta:
-  title: 'About OLagoon — inflatable pools & Water Sports Brand | {SITE}'
-  description: 'OLagoon is a global inflatable pools and water sports brand, operated by Olagoon LLC and built by our Qingdao Operation Team. Discover our story, engineering, certified quality, and country partner programs.'
+  title: 'About OLagoon — Inflatable Pool Brand & Manufacturer | {SITE}'
+  description: 'OLagoon is a global inflatable pool brand, operated by Olagoon LLC and built by our Qingdao Operation Team. Discover our story, engineering, certified quality, and country partner programs.'
   keywords:
     - 'inflatable pools brand'
-    - 'water sports brand'
+    - 'inflatable pool brand'
     - 'country pool distributor'
     - 'co-branded pool collections'
 hero:
   tagline: About us
   image:
-    src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon factory and workshop
+    src: https://assets.olagoon.com/images/olagoon/factory/round-drop-stitch-wall-rings.webp
+    alt: OLagoon round drop-stitch pool wall rings
   title: |
-    Marine engineering, <br />
+    Pool engineering, <br />
     built the <span class="text-accent dark:text-white">OLagoon</span> way
   subtitle: 'We started in a Qingdao workshop with one pool and a stubborn belief: backyard products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every pool still passes through the same hands that started the company.'
 
@@ -20,7 +20,7 @@ stats:
   title: By the numbers
   columns: 4
   stats:
-    - title: Hulls delivered
+    - title: Pools delivered
       amount: '2,400+'
     - title: Countries shipped
       amount: '40'
@@ -35,14 +35,14 @@ features3_what_we_build:
   columns: 3
   isBeforeContent: true
   items:
-    - title: pools
-      description: inflatable pools from 9 ft to 12 ft. Designed for touring, yoga, fishing and family use.
-      icon: tabler:ship
-    - title: inflatable pools
-      description: PVC inflatable pools from 9 ft to 12 ft. Light, tough and easy to stow.
-      icon: tabler:rowing
-    - title: Premium pool packages
-      description: Compact, high-spec pools custom-built to match your brand or fleet requirements.
+    - title: Inflatable Pools
+      description: Family inflatable pools from 9 ft to 12 ft with rigid drop-stitch walls for full-size backyard swimming.
+      icon: tabler:pool
+    - title: Portable Hot Tubs
+      description: Portable hot tubs that heat, filter, and inflate in minutes — spa comfort without plumbing or wiring.
+      icon: tabler:ripple
+    - title: Premium Pool Packages
+      description: Complete pool packages with covers, filtration, and entry steps — everything a backyard needs, in one delivery.
       icon: tabler:crown
 
 features3_more:
@@ -56,7 +56,7 @@ features3_more:
       description: In-house pool repair, liner replacement and accessory upgrades.
       icon: tabler:tool
     - title: Custom builds
-      description: Project-by-project design for commercial, scientific and military customers.
+      description: Project-by-project design for commercial, resort, and institutional customers.
       icon: tabler:hammer
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
@@ -67,13 +67,13 @@ steps2_values:
   subtitle: Three principles that have shaped every product since day one.
   items:
     - title: Build like it carries your family
-      description: Every hull, weld and fastener is treated as if our own families will use it.
+      description: Every pool, weld and fastener is treated as if our own families will use it.
       icon: tabler:heart
     - title: Engineer before we sell
-      description: inflatable pools from 9 ft to 12 ft. Designed for touring, yoga, fishing and family use.
+      description: Every design is prototyped, pressure-tested, and certified before a single unit goes on sale.
       icon: tabler:settings
     - title: Support that outlasts the warranty
-      description: Twenty-year-old hulls still call us for spare parts, and we still pick up.
+      description: Twenty-year-old pools still call us for spare parts, and we still pick up.
       icon: tabler:headset
 
 steps2_milestones:
@@ -84,7 +84,7 @@ steps2_milestones:
     - title: Founded in a coastal workshop
       description: Started by two marine engineers with a CNC mill and a stubborn idea.
       icon: tabler:building-factory
-    - title: First 1,000 hulls delivered
+    - title: First 1,000 pools delivered
       description: Reached in our seventh year, mostly through word of mouth and repeat customers.
       icon: tabler:circle-check
     - title: International export programme
@@ -97,9 +97,9 @@ features2_locations:
   columns: 3
   items:
     - title: Headquarters & workshop
-      description: inflatable pools from 9 ft to 12 ft. Designed for touring, yoga, fishing and family use.
+      description: Qingdao, China — our design studio, factory, and main workshop under one roof.
     - title: EU service centre
-      description: inflatable pools from 9 ft to 12 ft. Designed for touring, yoga, fishing and family use.
+      description: European warehouse and service centre handling spares, warranty claims, and fast local delivery.
     - title: APAC partner network
       description: Authorised service partners in Australia, Japan, Singapore and Hong Kong.
 
@@ -108,8 +108,8 @@ brand_hub_title: Explore Our Brand
 brand_hub_subtitle: Dive deeper into our pool engineering expertise, global presence, and the principles that drive us.
 
 brand_hub_cards:
-  - title: Marine Expertise
-    desc: Decades of material science, precision manufacturing, and real-world testing — from PVC fabrication to deep-V hull design and drop-stitch technology.
+  - title: Engineering Expertise
+    desc: Decades of material science, precision manufacturing, and real-world testing — from PVC fabrication to drop-stitch technology.
     link: /brand-marine-expertise/
     link_label: 'Learn more →'
   - title: Global Presence
@@ -117,6 +117,6 @@ brand_hub_cards:
     link: /brand-global-presence/
     link_label: 'Learn more →'
   - title: Why OLagoon
-    desc: A brand built on verified quality — dual certification (ISO 9001 + BSCI), CE compliance, and exclusive country partnerships with limited co-branded collections for water-sports businesses.
+    desc: A brand built on verified quality — dual certification (ISO 9001 + BSCI), CE compliance, and exclusive country partnerships with limited co-branded collections for pool and leisure businesses.
     link: /brand-why-olagoon/
     link_label: 'Learn more →'

@@ -3,6 +3,7 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import yaml from 'js-yaml';
 import { SITE as SITE_CFG } from 'astrowind:config';
+import { guides as poolGuides } from '~/data/guides';
 
 export const prerender = true;
 
@@ -40,15 +41,15 @@ const staticPages: { url: string; title: string; excerpt: string; tags: string[]
     url: '/technology/',
     title: 'Technology',
     excerpt:
-      'OLagoon technology: drop-stitch core construction, military-grade PVC, fusion-laminated seams, and air deck floor systems.',
+      'OLagoon technology: drop-stitch core construction, marine-grade PVC lamination, fusion welding, and rigid 20 cm wall systems for inflatable pools.',
     tags: ['technology', 'drop-stitch', 'PVC', 'materials'],
   },
   {
     url: '/safety/',
     title: 'Safety',
     excerpt:
-      'OLagoon safety standards: CE certification, SOLAS compliance, pressure and buoyancy testing, and product safety guidelines.',
-    tags: ['safety', 'certification', 'CE', 'SOLAS'],
+      'OLagoon safety standards: CE certification to EN 16582-1/-3, pressure and load testing, and pool safety guidelines.',
+    tags: ['safety', 'certification', 'CE', 'EN 16582'],
   },
   {
     url: '/ai-context/',
@@ -60,7 +61,7 @@ const staticPages: { url: string; title: string; excerpt: string; tags: string[]
   {
     url: '/distributors/',
     title: 'Become a OLagoon Partner',
-    excerpt: 'Global distributor and partnership opportunities with OLagoon water sports equipment.',
+    excerpt: 'Global distributor and partnership opportunities with OLagoon inflatable pools.',
     tags: ['distributor', 'partner', 'wholesale'],
   },
   {
@@ -74,7 +75,7 @@ const staticPages: { url: string; title: string; excerpt: string; tags: string[]
     url: '/products/bundles/',
     title: 'Bundle Deals',
     excerpt:
-      'Save on OLagoon product bundles and package deals. Starter packs, touring kits, family packages, and more.',
+      'Save on OLagoon product bundles and package deals. Starter packs, accessory kits, family packages, and more.',
     tags: ['bundles', 'deals', 'packages', 'save'],
   },
   {
@@ -126,118 +127,32 @@ const staticPages: { url: string; title: string; excerpt: string; tags: string[]
   },
 ];
 
-const guides: { slug: string; title: string; excerpt: string; tags: string[] }[] = [
-  {
-    slug: 'beginner-guide',
-    title: "Beginner's Guide to SUP Paddling",
-    excerpt:
-      'Step-by-step guide for first-time SUP paddlers. Learn stance, stroke technique, turning, safety checks, and how to launch.',
-    tags: ['beginner', 'SUP', 'paddling'],
-  },
-  {
-    slug: 'choosing-paddle',
-    title: 'Choosing the Right Paddle',
-    excerpt:
-      'Guide to selecting the right SUP paddle: materials (aluminum, fiberglass, carbon), blade shapes, shaft types, and sizing for your height.',
-    tags: ['paddle', 'choosing', 'materials', 'sizing'],
-  },
-  {
-    slug: 'how-to-choose-your-sup',
-    title: 'How to Choose Your SUP',
-    excerpt:
-      'Learn how to choose the right inflatable SUP board based on length, width, volume, skill level, and water environment.',
-    tags: ['choosing', 'SUP', 'buying-guide'],
-  },
+// Dedicated guide pages that are hand-written .astro routes (not in ~/data/guides).
+const dedicatedGuides: { slug: string; title: string; excerpt: string; tags: string[] }[] = [
   {
     slug: 'inflatable-repair',
-    title: 'Inflatable SUP Care & Repair',
+    title: 'Inflatable Pool Care & Repair',
     excerpt:
-      'Complete guide to repairing inflatable SUPs. Puncture repair, valve replacement, seam repair, and preventive maintenance.',
+      'Complete guide to repairing drop-stitch inflatable pools. Puncture repair, valve replacement, seam repair, and preventive maintenance.',
     tags: ['repair', 'maintenance', 'puncture', 'care'],
   },
   {
-    slug: 'inflatable-vs-hard',
-    title: 'Inflatable vs Hard SUP Board',
-    excerpt:
-      'Compare inflatable drop-stitch SUP boards vs rigid epoxy/fiberglass boards. Portability, durability, performance, storage, and cost differences explained.',
-    tags: ['inflatable', 'hard', 'comparison', 'vs'],
-  },
-  {
-    slug: 'sup-techniques',
-    title: 'SUP Paddling Techniques',
-    excerpt: 'Learn proper SUP paddling technique: forward stroke, sweep stroke, draw stroke, and bracing.',
-    tags: ['SUP', 'techniques', 'paddling', 'stroke'],
-  },
-  {
-    slug: 'multi-day-trip',
-    title: 'Multi-Day Paddling Trip Planning',
-    excerpt:
-      'Plan and pack for multi-day SUP expeditions. Gear checklist, camping considerations, navigation, food, and safety for extended trips.',
-    tags: ['multi-day', 'trip', 'planning', 'expedition'],
-  },
-  {
-    slug: 'paddling-techniques',
-    title: 'SUP Paddling Techniques',
-    excerpt:
-      'Master forward stroke, sweep turn, reverse stroke, cross-bow turn, and bracing techniques for efficient and confident SUP paddling.',
-    tags: ['SUP', 'paddling', 'techniques', 'stroke'],
-  },
-  {
     slug: 'safety-tips',
-    title: 'Water Safety Tips',
+    title: 'Pool Safety Tips',
     excerpt:
-      'Essential safety practices for SUP paddling: weather checks, PFD selection, leash use, cold water awareness, and navigation rules.',
-    tags: ['safety', 'tips', 'PFD', 'weather'],
+      'Essential safety practices for backyard pool use: active supervision, barrier placement, drain and pump safety, electrical safety, and emergency readiness.',
+    tags: ['safety', 'tips', 'supervision', 'backyard'],
   },
-  {
-    slug: 'sup-fishing',
-    title: 'SUP Fishing Guide',
-    excerpt:
-      'Learn how to fish from an inflatable SUP. Board selection, gear setup, casting techniques, and safety tips for stand-up paddleboard fishing.',
-    tags: ['fishing', 'SUP', 'angling', 'gear'],
-  },
-  {
-    slug: 'sup-fitness',
-    title: 'SUP for Fitness & Cross-Training',
-    excerpt:
-      'Use stand-up paddleboarding as a full-body workout. Learn SUP fitness routines, calorie burn, muscle groups engaged, and training plans.',
-    tags: ['fitness', 'workout', 'cross-training', 'exercise'],
-  },
-  {
-    slug: 'sup-maintenance',
-    title: 'SUP Maintenance & Storage Guide',
-    excerpt:
-      'Complete guide to cleaning, storing, and maintaining your inflatable SUP board. UV protection, valve care, pressure management, and winter storage.',
-    tags: ['maintenance', 'storage', 'cleaning', 'care'],
-  },
-  {
-    slug: 'sup-with-kids',
-    title: 'SUP with Kids',
-    excerpt:
-      'Family paddling guide: age recommendations, safety gear for children, kid-friendly boards, tips for keeping young paddlers engaged.',
-    tags: ['kids', 'family', 'children', 'safety'],
-  },
-  {
-    slug: 'sup-yoga',
-    title: 'SUP Yoga Guide',
-    excerpt:
-      'Practice yoga on an inflatable SUP. Board selection, poses for beginners and advanced, anchoring tips, and the benefits of paddling plus yoga.',
-    tags: ['yoga', 'SUP', 'fitness', 'flexibility'],
-  },
-  {
-    slug: 'understanding-specs',
-    title: 'Understanding SUP Board Specs',
-    excerpt:
-      'Decode SUP board specifications: volume, length, width, thickness, weight capacity, hull shape, and how each spec affects paddling performance.',
-    tags: ['specs', 'specifications', 'understanding', 'dimensions'],
-  },
-  {
-    slug: 'weather-conditions',
-    title: 'Reading Weather & Water Conditions',
-    excerpt:
-      'Learn to read weather forecasts, wind patterns, tides, and currents for safe SUP paddling. Know when to go and when to stay ashore.',
-    tags: ['weather', 'conditions', 'safety', 'forecast'],
-  },
+];
+
+const guides: { slug: string; title: string; excerpt: string; tags: string[] }[] = [
+  ...poolGuides.map((guide) => ({
+    slug: guide.slug,
+    title: guide.title,
+    excerpt: guide.description,
+    tags: [guide.category, guide.difficulty, ...guide.waterType],
+  })),
+  ...dedicatedGuides,
 ];
 
 export const GET: APIRoute = async () => {

@@ -39,20 +39,19 @@ content_form:
     - name: Product Category
       type: select
       options:
-        - pools
-        - inflatable pools
-        - inflatable pools
+        - Inflatable Pools
+        - Portable Hot Tubs
         - Thermal Cover
-        - Marine Accessory
+        - Pool Accessory
         - Custom OEM/ODM
     - name: Application
       type: select
       options:
-        - Diving Center
-        - Fishing
-        - Marine Tourism / Resort
-        - Search & Rescue
-        - Government / Military
+        - Backyard / Family
+        - Resort & Hospitality
+        - Therapy & Rehabilitation
+        - Fire & Rescue Training
+        - Municipal / Institutional
         - OEM / Private Label
         - Personal / Recreational
         - Other
@@ -70,9 +69,9 @@ content_form:
       options:
         - No Preference
         - Marine-Grade PVC (1100 dtex)
-        - Fiberglass Hull
-        - Aluminum Hull
-    - name: Engine Requirement
+        - Drop-Stitch Core
+        - EVA Foam Padding
+    - name: Filtration & Pump Requirement
       type: text
       placeholder: e.g. standard filtration package, electric pump, custom colors
     - name: Customization Required

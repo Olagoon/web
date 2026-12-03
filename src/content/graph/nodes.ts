@@ -36,14 +36,14 @@ export const nodes: GraphNode[] = [
       da: 'Oppustelig Pool',
     },
     description: {
-      en: 'Portable drop-stitch pool that inflates into a rigid, self-supported swim zone — engineered like a yacht deck with 20 cm walls and yacht-grade seams.',
+      en: 'Portable drop-stitch pool that inflates into a rigid, self-supported swim zone — engineered to yacht-grade standards with 20 cm walls and reinforced seams.',
     },
     features: {
       en: [
         'Drop-Stitch 2.0 core with 16,000 threads per square meter',
         'Rigid 20 cm sit-on walls at 10-15 PSI operating pressure',
         'Double-needle RF-welded seams rated to 18 PSI',
-        'UV-stabilized military-grade PVC walls and floor',
+        'UV-stabilized marine-grade PVC walls and floor',
         'Packs away flat for off-season storage',
       ],
     },
@@ -277,11 +277,11 @@ export const nodes: GraphNode[] = [
       nl: 'Entertainment & Gastvrijheid',
     },
     description: {
-      en: 'A statement lagoon for gatherings — a showpiece 5m x 2.5m swim zone engineered like a yacht deck, with reliable water care and zero fuss for the host.',
+      en: 'A statement lagoon for gatherings — a showpiece 5m x 2.5m swim zone engineered to yacht-grade standards, with reliable water care and zero fuss for the host.',
     },
     features: {
       en: [
-        '5m x 2.5m swim zone engineered like a yacht deck',
+        '5m x 2.5m swim zone engineered to yacht-grade standards',
         'Sand Filter Pump and Thermal Cover keep water party-ready',
         'Entry Steps complete the resort feel for guests',
         'Drains and packs flat after the season',
@@ -319,7 +319,7 @@ export const nodes: GraphNode[] = [
       nl: 'Drop-Stitch 2.0 Kern',
     },
     description: {
-      en: 'Two PVC layers joined by 16,000 polyester threads per square meter — inflating to a flat, rigid panel that gives pool walls yacht-deck stiffness at a fraction of the weight.',
+      en: 'Two PVC layers joined by 16,000 polyester threads per square meter — inflating to a flat, rigid panel that gives pool walls yacht-grade stiffness at a fraction of the weight.',
     },
     features: {
       en: [
@@ -395,7 +395,7 @@ export const nodes: GraphNode[] = [
       nl: 'PVC van Militaire Kwaliteit',
     },
     description: {
-      en: 'UV-stabilized, puncture-resistant PVC membrane with multiple reinforcement layers — the same fabric family used in military inflatable boats, applied to pool walls and floors.',
+      en: 'UV-stabilized, puncture-resistant PVC membrane with multiple reinforcement layers — the same fabric family used in marine inflatables, applied to pool walls and floors.',
     },
     features: {
       en: [

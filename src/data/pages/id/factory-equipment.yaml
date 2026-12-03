@@ -23,14 +23,14 @@ categories:
         spec: 3 m max width, tension-controlled feed
         desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
 
-  - title: Tube Welding & Bonding
+  - title: Chamber Welding & Bonding
     items:
       - name: Heat Sealing Machine
         spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and rail seams. Used for tacking, sealing, and fusing tube chambers and float joints.
+        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
       - name: Dielectric RF Press
         spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, rail bands, and large-chamber fabrication.
+        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
       - name: CNC-Controlled RF Welder
         spec: 8 kW, XY table 2500 × 1200 mm
         desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
@@ -44,26 +44,26 @@ categories:
         spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
         desc: Machining of valve ports, handle cutouts, and custom pool components.
 
-  - title: pool Printing & Decoration
+  - title: Pool Printing & Decoration
     items:
       - name: Digital Printer
         spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool deck graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
+        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
       - name: Screen Printing Machine
         spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pools logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
 
-  - title: Assembly & Rigging
+  - title: Assembly & Fitting
     items:
       - name: Pool Assembly Station
         spec: Modular adjustable, multi-station layout
-        desc: Assembly of fin boxes, handles, D-rings, valves, and deck pads onto pools.
+        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
       - name: Valve Installation Press
         spec: Pneumatic, adjustable pressure
         desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Deck Pad Laminator
+      - name: Accessory Bonding Press
         spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat lamination of EVA foam deck pads to pools tops with consistent bond strength.
+        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
 
   - title: Testing & Quality Control
     items:
@@ -72,10 +72,10 @@ categories:
         desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
       - name: Air Retention Test Rig
         spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every tube chamber before assembly.
+        desc: Automated pressure-hold test for every wall chamber before assembly.
       - name: Seam Peel Tester
         spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per EN ISO 25649.
+        desc: Weld and glued-seam peel strength testing per ASTM D751.
       - name: Xenon-Arc Weathering Chamber
         spec: 2000 h exposure
         desc: UV resistance testing for colour change and strength retention.

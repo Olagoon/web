@@ -122,7 +122,7 @@
     - { key: cta, type: cta, label: 'Bottom CTA' }
 
 - slug: brand-marine-expertise
-  label: Brand Marine Expertise
+  label: Brand Engineering Expertise
   path: /brand-marine-expertise
   permalink: /brand-marine-expertise/
   file: src/data/pages/brand-marine-expertise.yaml

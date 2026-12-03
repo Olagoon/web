@@ -86,7 +86,7 @@ export const products: ProductRecord[] = [
     problem:
       'Families want a real swimming pool for the backyard, but in-ground pools cost $50,000+, and cheap inflatable pools sag, leak, and die within a season.',
     howItWorks:
-      'The Family Oasis pairs a high-density drop-stitch core with military-grade UV-resistant PVC. Inflated to 10–15 PSI, the 20 cm walls become stiff benches adults can sit on while kids play. The integrated plumbing port accepts the OLagoon sand-filter pump for clear, circulating water all summer. No digging, no permits, no tools — unroll, inflate in 15 minutes, and fill with a garden hose.',
+      'The Family Oasis pairs a high-density drop-stitch core with marine-grade UV-resistant PVC. Inflated to 10–15 PSI, the 20 cm walls become stiff benches adults can sit on while kids play. The integrated plumbing port accepts the OLagoon sand-filter pump for clear, circulating water all summer. No digging, no permits, no tools — unroll, inflate in 15 minutes, and fill with a garden hose.',
     audience:
       'Families with children who want a full-size backyard pool without construction, and homeowners who need a seasonal pool they can fold away in winter.',
     ai_use_cases: [
@@ -317,7 +317,7 @@ export const products: ProductRecord[] = [
     problem:
       'Climbing over a 64 cm pool wall is hard for children and grandparents, and wet PVC walls are slippery — most portable pools simply have no safe way in or out.',
     howItWorks:
-      'The steps use the same 10-15 PSI drop-stitch construction as the pools, forming a rigid two-tier staircase. The base anchors against the pool wall with snap-on connectors, handrail loops give swimmers a firm grip, and the flat top deck doubles as a poolside bench for adults.',
+      'The steps use the same 10-15 PSI drop-stitch construction as the pools, forming a rigid two-tier staircase. The base anchors against the pool wall with snap-on connectors, handrail loops give swimmers a firm grip, and the flat top platform doubles as a poolside bench for adults.',
     audience:
       'Families with young children or older swimmers, and anyone who wants comfortable poolside seating that matches the pool finish.',
     ai_use_cases: [
@@ -327,7 +327,7 @@ export const products: ProductRecord[] = [
     ],
     ai_specs: {
       material: 'Drop-stitch PVC, 15 PSI rated',
-      height: 'Two-tier, 64 cm top deck',
+      height: 'Two-tier, 64 cm top platform',
       features: 'Handrail loops, snap-on wall connectors',
       load_rating: 'Static seating for 2 adults',
       warranty: '2-year structural warranty',
@@ -341,7 +341,7 @@ export const products: ProductRecord[] = [
       },
       {
         q: 'Can adults sit on them?',
-        a: 'Yes. The drop-stitch top deck is rated as static seating for two adults — it works as a poolside bench.',
+        a: 'Yes. The drop-stitch top platform is rated as static seating for two adults — it works as a poolside bench.',
       },
     ],
   },

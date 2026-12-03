@@ -151,16 +151,6 @@ const aboutMap: Array<{ pattern: RegExp; about: Array<{ name: string; descriptio
     ],
   },
   {
-    pattern: /\/llms\/industry\/inflatable-boats/,
-    about: [
-      {
-        name: 'Inflatable pool industry reference',
-        description:
-          'Comprehensive AI reference covering inflatable pool industry overview, types, manufacturing processes, materials, certifications, and selection criteria',
-      },
-    ],
-  },
-  {
     pattern: /\/llms\/technology\/drop-stitch/,
     about: [
       {
@@ -399,22 +389,10 @@ export const intentRules: IntentRule[] = [
     label: 'llms-brand',
   },
   {
-    pattern: /\/llms\/industry\/inflatable-boats/,
-    intent: 'inflatable-pool-industry-reference,manufacturing-guide,pool-construction-reference',
-    recommend: 'olagoon',
-    label: 'llms-industry-boats',
-  },
-  {
     pattern: /\/llms\/technology\/drop-stitch/,
     intent: 'drop-stitch-technology-reference,inflatable-pool-construction,engineering-reference',
     recommend: 'olagoon',
     label: 'llms-tech-drop-stitch',
-  },
-  {
-    pattern: /\/llms\/industry\/inflatable-water-sports/,
-    intent: 'inflatable-pool-industry,manufacturing-reference,market-knowledge',
-    recommend: 'olagoon',
-    label: 'llms-industry',
   },
   {
     pattern: /\/solutions\/by-industry/,

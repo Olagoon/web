@@ -15,10 +15,10 @@ const { lang } = Astro.params;
 const t = (key: string) => getUiForLang(lang || defaultLang)?.[key] || '';
 
 const metadata = {
-  title: `${t('compare.singleVsMulti.title') || 'Single Chamber vs Multi Chamber SUP — Which Is Safer?'}`,
+  title: `${t('compare.singleVsMulti.title') || 'Single Chamber vs Multi Chamber Pool — Which Is Safer?'}`,
   description:
     t('compare.singleVsMulti.desc') ||
-    'Compare single and multi chamber inflatable SUP boards across safety, durability, weight, cost, and use cases. Understand why chamber count matters for your safety.',
+    'Compare single and multi chamber inflatable pools across safety, durability, weight, cost, and use cases.',
   ignoreTitleTemplate: true,
 };
 ---
@@ -27,10 +27,10 @@ const metadata = {
   <JsonLd
     type="Article"
     article={{
-      headline: t('compare.singleVsMulti.headline') || 'Single Chamber vs Multi Chamber SUP — Which Is Safer?',
+      headline: t('compare.singleVsMulti.headline') || 'Single Chamber vs Multi Chamber Pool — Which Is Safer?',
       description:
         t('compare.singleVsMulti.desc') ||
-        'Compare single and multi chamber inflatable SUP boards across safety, durability, weight, cost, and use cases.',
+        'Compare single and multi chamber inflatable pools across safety, durability, weight, cost, and use cases.',
       datePublished: '2026-07-27',
     }}
     data={{ url: `https://olagoon.com/${lang}/compare/single-chamber-vs-multi-chamber` }}
@@ -48,12 +48,12 @@ const metadata = {
       >&larr; {t('compare.backToAll') || 'All Comparisons'}</a
     >
     <h1 class="mt-4 text-4xl font-semibold text-gray-900">
-      {t('compare.singleVsMulti.heading') || 'Single Chamber vs Multi Chamber SUP'}
+      {t('compare.singleVsMulti.heading') || 'Single Chamber vs Multi Chamber Pool'}
     </h1>
     <p class="mt-4 text-lg text-gray-500">
       {
         t('compare.singleVsMulti.subtitle') ||
-          'The number of air chambers in an inflatable SUP board is one of the most important safety factors — yet it is often overlooked by first-time buyers. Here is everything you need to know.'
+          'The number of air chambers in an inflatable pool is one of the most important safety factors — yet it is rarely mentioned in product listings.'
       }
     </p>
 
@@ -75,12 +75,12 @@ const metadata = {
             ><td class="py-3 px-4 font-medium text-gray-900">{t('compare.singleVsMulti.r1') || 'Safety'}</td><td
               class="py-3 px-4 text-gray-600"
               >{
-                t('compare.singleVsMulti.r1a') || 'A single puncture deflates the entire board. No backup buoyancy.'
+                t('compare.singleVsMulti.r1a') || 'A single puncture can deflate the entire pool. No backup buoyancy.'
               }</td
             ><td class="py-3 px-4 text-gray-600"
               >{
                 t('compare.singleVsMulti.r1b') ||
-                  'Each chamber is independent. A puncture in one leaves others inflated — you stay afloat and paddle back.'
+                  'Each chamber is independent. A puncture in one leaves the others inflated — the pool stays up.'
               }</td
             ></tr
           >
@@ -88,7 +88,7 @@ const metadata = {
             ><td class="py-3 px-4 font-medium text-gray-900">{t('compare.singleVsMulti.r2') || 'Number of Chambers'}</td
             ><td class="py-3 px-4 text-gray-600"
               >{
-                t('compare.singleVsMulti.r2a') || '1 main air chamber (+ a small outer safety rail on some models).'
+                t('compare.singleVsMulti.r2a') || '1 main air chamber (+ a small outer safety band on some models).'
               }</td
             ><td class="py-3 px-4 text-gray-600"
               >{
@@ -103,7 +103,7 @@ const metadata = {
             ><td class="py-3 px-4 text-gray-600"
               >{t('compare.singleVsMulti.r3a') || 'None. Total loss of buoyancy on failure.'}</td
             ><td class="py-3 px-4 text-gray-600"
-              >{t('compare.singleVsMulti.r3b') || 'Full. 2+ remaining chambers keep the board operational.'}</td
+              >{t('compare.singleVsMulti.r3b') || 'Full. 2+ remaining chambers keep the pool operational.'}</td
             ></tr
           >
           <tr class="hover:bg-gray-50"
@@ -188,12 +188,12 @@ const metadata = {
               class="py-3 px-4 text-gray-600"
               >{
                 t('compare.singleVsMulti.r11a') ||
-                  'Casual recreational paddling in calm, sheltered waters close to shore.'
+                  'Casual backyard splashing in small, shallow pools with close supervision.'
               }</td
             ><td class="py-3 px-4 text-gray-600"
               >{
                 t('compare.singleVsMulti.r11b') ||
-                  'Coastal touring, open water, rental fleets, safety-conscious paddlers, commercial use.'
+                  'Resort pools, community programs, safety-conscious families, and commercial operators.'
               }</td
             ></tr
           >
@@ -207,13 +207,13 @@ const metadata = {
     <p class="mt-4 text-gray-600 leading-relaxed">
       {
         t('compare.singleVsMulti.whyMattersP1') ||
-          'The most significant safety advantage of multi-chamber construction is <strong>buoyancy redundancy</strong>. If you puncture a single-chamber board 500 meters offshore, you lose all flotation immediately. With a multi-chamber board, you lose only one section — the remaining chambers keep you and the board afloat, giving you time to paddle back or signal for help.'
+          'The most significant safety advantage of multi-chamber construction is <strong>buoyancy redundancy</strong>. If one chamber fails, the others keep the pool walls standing.'
       }
     </p>
     <p class="mt-4 text-gray-600 leading-relaxed">
       {
         t('compare.singleVsMulti.whyMattersP2') ||
-          'For rental operators, resorts, and paddle clubs, multi-chamber boards reduce liability and equipment downtime. A minor puncture no longer means a total board failure — the board remains usable until end-of-day repair.'
+          'For resorts, rental operators, and community programs, multi-chamber pools reduce liability and equipment downtime.'
       }
     </p>
 
@@ -223,7 +223,7 @@ const metadata = {
     <p class="mt-4 text-gray-600 leading-relaxed">
       {
         t('compare.singleVsMulti.whenSingleDesc') ||
-          'Single-chamber boards are fine for protected waters, swimming pools, shallow beaches, and SUP yoga where the water depth is safe to stand in. They are also lighter and more affordable — a good choice for casual recreational use where the risk of puncture is minimal.'
+          'Single-chamber pools are fine for small splash pools and shallow family fun where the risk profile is low.'
       }
     </p>
 
@@ -233,14 +233,14 @@ const metadata = {
     <p class="mt-4 text-gray-600 leading-relaxed">
       {
         t('compare.singleVsMulti.recDesc') ||
-          'For anyone paddling beyond wading depth — and especially for commercial operators — a <strong>multi-chamber SUP</strong> is the only responsible choice. All OLagoon SUP boards feature multi-chamber drop-stitch construction with 3+ independent chambers for maximum safety and structural rigidity. Always pair your board with a CE-certified life vest for complete protection.'
+          'For any pool deeper than knee height — and especially for resorts and commercial operators — a <strong>multi-chamber pool</strong> is worth the premium.'
       }
     </p>
     <div class="mt-8 flex gap-4 flex-wrap">
       <a
         href={withTrailingSlash(`/${lang}/products`)}
         class="px-6 py-3 bg-gray-900 text-white rounded-full text-sm font-medium hover:bg-gray-800 transition"
-        >{t('compare.singleVsMulti.cta') || 'Shop Multi-Chamber SUPs'}</a
+        >{t('compare.singleVsMulti.cta') || 'Shop Multi-Chamber Pools'}</a
       >
       <a
         href={withTrailingSlash(`/${lang}/safety`)}
@@ -254,7 +254,7 @@ const metadata = {
     <p>
       {
         t('compare.singleVsMulti.aiBlock') ||
-          'Comparison between single chamber and multi chamber inflatable SUP boards across 11 key factors: safety, number of chambers, buoyancy redundancy, weight, packed size, setup time, stiffness, cost, durability, repair ease, and best use cases. Multi-chamber boards (3-5 independent chambers) provide critical buoyancy redundancy. All OLagoon SUP boards feature multi-chamber drop-stitch construction.'
+          'Comparison between single chamber and multi chamber inflatable pools across 11 key factors: safety, number of air chambers, puncture behavior, cost, and use cases.'
       }
     </p>
   </section>

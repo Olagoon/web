@@ -48,7 +48,7 @@ export function generateTitleRewrite(entry: ContentV2Record): string | null {
   if (entry.category === 'guide' || entry.type === 'buying-guide') return `${clean} (What Actually Works)`;
   if (entry.slug.includes('etiquette')) return `${clean} (How to Not Be the Person Everyone Avoids)`;
   if (entry.slug.includes('brand') || entry.slug.includes('exists'))
-    return `${clean} (The Problem With Most Water Sports Brands)`;
+    return `${clean} (The Problem With Most Pool Brands)`;
   return `${clean} (Avoid These Mistakes)`;
 }
 

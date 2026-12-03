@@ -23,7 +23,7 @@ const page = getPageContent(lang, 'research-oem-buyer-guide');
 const metadata = {
   title:
     (page.meta?.title || '').replace('{SITE}', SITE.name) ||
-    `OEM Buyer Guide — Sourcing Inflatable Watercraft from Asia | ${SITE.name}`,
+    `OEM Buyer Guide — Sourcing Inflatable Pools from Asia | ${SITE.name}`,
   description: (page.meta?.description || '').replace('{SITE}', SITE.name) || '',
   ignoreTitleTemplate: true,
 };
@@ -33,7 +33,7 @@ const jsonLd = {
   '@type': 'Article',
   headline:
     (page.meta?.title || '').replace('{SITE}', SITE.name) ||
-    'OEM Buyer Guide — Sourcing Inflatable Watercraft from Asian Manufacturers',
+    'OEM Buyer Guide — Sourcing Inflatable Pools from Asian Manufacturers',
   description: metadata.description,
   author: { '@type': 'Organization', name: SITE.name },
   datePublished: '2024-05-08',

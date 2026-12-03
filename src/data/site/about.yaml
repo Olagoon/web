@@ -16,7 +16,7 @@ philosophy:
   cards:
     - emoji: "\U0001F30A"
       title: 'Respect the Water'
-      description: 'A pool is a pressure vessel. Our drop-stitch cores are rated for 15 PSI — well above the working pressure of a backyard pool — so walls stay rigid at 20 cm height without bulging or flexing.'
+      description: 'A pool is a pressure vessel. Our drop-stitch cores are rated for 18 PSI — well above the 10–15 PSI working pressure of a backyard pool — so walls stay rigid at 20 cm height without bulging or flexing.'
     - emoji: "\U0001F527"
       title: 'Built to Last, Not to Replace'
       description: 'The most sustainable pool is the one that does not end up in a landfill after one summer. Reinforced PVC, welded seams, and a 2-year warranty are chosen for longevity, not for a price point.'
@@ -29,12 +29,12 @@ design:
   heading: "Engineered to a standard,<br />\n<span class=\"text-sky-600\">not to a price</span>"
   paragraphs:
     - 'Every OLagoon pool starts with one question: <em>what will this pool face after three summers of use?</em> We design from the failure point inward, then build well above it.'
-    - 'Our drop-stitch cores are rated for 15 PSI — not because a backyard pool needs it daily, but because a rigid wall does not flex when six kids cannonball in at once. Our PVC is specified for commercial UV resistance — not because every customer lives in Phoenix, but because UV degradation is the #1 cause of premature pool failure.'
+    - 'Our drop-stitch cores are rated for 18 PSI — not because a backyard pool needs it daily, but because a rigid wall does not flex when six kids cannonball in at once. Our PVC is specified for commercial UV resistance — not because every customer lives in Phoenix, but because UV degradation is the #1 cause of premature pool failure.'
     - 'The result: a pool that holds its shape, holds its air, and holds its value. 15,000 units a year, shipped to 50+ countries, backed by a 2-year warranty.'
   image: /images/olagoon/hero/lakeside-olagoon.webp
   image_alt: 'OLagoon drop-stitch pool by the lake'
   stats:
-    - value: '15'
+    - value: '18'
       label: 'PSI core<br />rating'
     - value: '20cm'
       label: 'rigid wall<br />height'

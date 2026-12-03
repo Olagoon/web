@@ -25,14 +25,14 @@ const contentV2 = getContentV2ForLang(lang);
 const metadata = {
   title: `FAQ — ${SITE.name}`,
   description:
-    t('faq.metaDesc') || 'Frequently asked questions about inflatable SUP boards, safety equipment, and water sports.',
+    t('faq.metaDesc') || 'Frequently asked questions about inflatable pools, hot tubs, accessories, and water care.',
 };
 
 const categories = [...new Set(faqs.map((f) => f.category))];
 ---
 
 <Layout metadata={metadata}>
-  <meta name="ai-intent" content="faq,water-sports-questions,sup-buying-faq" />
+  <meta name="ai-intent" content="faq,pool-questions,inflatable-pool-faq" />
 
   <section class="max-w-3xl mx-auto py-24 px-6" data-ai-block="faq">
     <span class="text-sm font-medium text-sky-600 tracking-wide uppercase">{t('faq.pageLabel')}</span>

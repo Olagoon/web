@@ -26,8 +26,8 @@ const t = (s: string) => (typeof s === 'string' ? s.replace(/\{SITE\}/g, SITE.na
 const tnav = (k: string) => getUiForLang(lang)?.[k] || getUiForLang('en')?.[k] || '';
 
 const metadata = {
-  title: `SUP Quality Control & Testing — SUP Factory Inspection Program | ${SITE.name}`,
-  description: `${SITE.name}'s SUP factory quality control program covers pressure, impact, UV, abrasion, low-temperature, buoyancy, maneuverability, and watertightness testing. Every inflatable SUP board is certified before shipping to OEM and wholesale buyers.`,
+  title: `Pool Quality Control & Testing — Pool Factory Inspection Program | ${SITE.name}`,
+  description: `${SITE.name}'s pool factory quality control program covers pressure, load, UV, abrasion, low-temperature, stability, and watertightness testing. Every inflatable pool is certified before shipping to OEM and wholesale buyers.`,
 };
 
 const crumbs = [{ name: tnav('nav.home'), href: `/${lang}/` }, { name: hero.tagline }];

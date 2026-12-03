@@ -11,7 +11,7 @@ hero:
   title: 'Become an OLagoon Partner<br />— Global Distribution Network'
   subtitle: "Join OLagoon's global partner network. We work with pool and outdoor distributors, specialty retailers, equipment dealers, and brand partners in 50+ countries."
   image:
-    src: https://assets.olagoon.com/images/olagoon/partners/partners-hero.webp
+    src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
     alt: OLagoon global partner and distributor network
 content_programs:
   tagline: Partner Programs
@@ -29,13 +29,13 @@ content_programs:
       description: 'Full-service OEM and ODM manufacturing with custom branding, packaging, and product specifications. From concept to container.'
       icon: tabler:certificate
     - title: 'Brand Partnership'
-      description: 'Co-branding, private label, and exclusive model programs for established brands in the marine and outdoor recreation space.'
+      description: 'Co-branding, private label, and exclusive model programs for established brands in the pool and outdoor recreation space.'
       icon: tabler:stars
     - title: 'Government & Institutional'
-      description: 'Preferred supplier programs for government agencies, coast guards, military, and humanitarian organizations. Tender-ready documentation.'
+      description: 'Preferred supplier programs for government agencies, municipalities, and humanitarian organizations. Tender-ready documentation.'
       icon: tabler:building-community
     - title: 'Resort & Rental Partner'
-      description: 'Fleet pricing, consistent quality, and custom branding for resorts, diving centers, and rental operations worldwide.'
+      description: 'Fleet pricing, consistent quality, and custom branding for resorts, hotels, and rental operations worldwide.'
       icon: tabler:sun
 content_benefits:
   tagline: Why Partner With Us

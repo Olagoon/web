@@ -2,7 +2,6 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
 import Layout from '~/layouts/PageLayout.astro';
-import { products } from '../data/products';
 import { getPageContent, setPageContentData } from '~/i18n/page-content';
 import __pageData from '~/i18n/generated/pages/safety.ts';
 import JsonLd from '~/components/common/JsonLd.astro';
@@ -18,27 +17,25 @@ const related = page.related || {};
 const metadata = {
   title: `Safety –{SITE.name}`,
   description:
-    'OLagoon safety standards: CE certification, SOLAS compliance, pressure and buoyancy testing, and product safety guidelines.',
+    'OLagoon safety standards: CE certification to EN 16582-1/-3, pressure and load testing, and pool safety guidelines.',
 };
-
-const safetyProducts = products.filter((p) => p.id === 'life-vest-classic' || p.id === 'life-vest-pro');
 
 const safetyStandards = [
   {
-    title: 'CE Certification',
-    body: 'All OLagoon safety equipment complies with CE marking requirements under the European Personal Protective Equipment Regulation (EU) 2016/425. Every product is independently tested by notified bodies.',
+    title: 'CE Certification (EN 16582-1/-3)',
+    body: 'All OLagoon pools are certified to EN 16582-1 (general safety requirements and test methods) and EN 16582-3 (additional specific requirements for domestic above-ground pools). Every product is tested by accredited laboratories.',
   },
   {
-    title: '',
-    body: 'Life vests meet  flotation standards. The Life Vest Classic provides 50N+ buoyancy for sheltered waters; the Life Vest Pro meets SOLAS requirements with automatic inflation for offshore use.',
+    title: 'US Standards Compliance',
+    body: 'Pools for the US market meet ASTM F2666-26 (aboveground portable pools for residential use) and ANSI/PHTA/ICC-4 (2025) (residential above-ground/onground swimming pools).',
   },
   {
-    title: 'SOLAS Compliance',
-    body: 'The Life Vest Pro complies with SOLAS (Safety of Life at Sea) regulations for offshore and commercial marine operations. Tested for 24-hour buoyancy retention and automatic activation.',
+    title: 'Quality Management',
+    body: 'Our factory operates under an ISO 9001:2015 certified quality management system and is BSCI audited for social compliance. Every production batch is sampled and verified against specifications.',
   },
   {
-    title: '',
-    body: 'All inflatable SUP boards are designed and tested to EN ISO 25649 standards for inflatable paddle boards, covering buoyancy, stability, and load capacity in controlled and coastal waters.',
+    title: 'Pressure & Load Testing',
+    body: 'Every chamber is pressure-tested at 125% of rated pressure for 24–48 hours with less than 5% pressure drop, and completed pools are load-tested at maximum rated capacity before shipping.',
   },
 ];
 ---
@@ -58,26 +55,18 @@ const safetyStandards = [
     mainEntity: [
       {
         '@type': 'Question',
-        name: 'What safety certifications does OLagoon hold?',
+        name: 'What safety certifications do OLagoon pools hold?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'OLagoon products are CE certified under EU 2016/425 for PPE, with ISO 9001 quality management and BSCI social compliance. Life vests meet ISO 12402 flotation standards and SOLAS requirements for offshore use.',
+          text: 'OLagoon pools are CE certified to EN 16582-1 and EN 16582-3 in the EU, and meet ASTM F2666-26 and ANSI/PHTA/ICC-4 (2025) for the US market. Our factory is ISO 9001:2015 certified and BSCI audited.',
         },
       },
       {
         '@type': 'Question',
-        name: 'Are OLagoon life vests suitable for offshore use?',
+        name: 'How does OLagoon test pool safety?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'The Life Vest Pro is SOLAS-compliant with automatic inflation for offshore and commercial marine operations. The Life Vest Classic provides 50N+ buoyancy for sheltered waters and recreational use.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'How does OLagoon test inflatable SUP safety?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Every board undergoes 1.5x working pressure inflation tests and 24-hour buoyancy retention tests for life vests, with seam peel strength verified by batch sampling every 50 units (ASTM D751). AQL 2.5 inspection standard applies to all outgoing products.',
+          text: 'Every chamber is inflated to 1.25x rated pressure and held for 24–48 hours to verify air retention, with seam peel strength verified by batch sampling every 50 units (ASTM D751). Completed pools are load-tested at maximum rated capacity. AQL 2.5 inspection standard applies to all outgoing products.',
         },
       },
       {
@@ -85,15 +74,23 @@ const safetyStandards = [
         name: 'What safety guidelines should I follow?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Always wear a properly fitted life vest, check inflation pressure before use, avoid over-inflation, inspect for damage before each trip, and follow local paddling regulations for your waterway classification.',
+          text: 'Always supervise children actively when the pool is in use, place the pool on level ground with a ground mat, do not exceed the maximum bather load, check inflation pressure before use, and inspect the pool for damage before each season.',
         },
       },
       {
         '@type': 'Question',
-        name: 'Do OLagoon products meet international marine standards?',
+        name: 'Do OLagoon pools meet US standards?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. Inflatable SUP boards are designed to EN ISO 25649 standards for inflatable paddle boards covering buoyancy, stability, and load capacity. Life vests comply with ISO 12402 and SOLAS regulations.',
+          text: 'Yes. Pools for the US market are tested to ASTM F2666-26, the standard specification for aboveground portable pools for residential use, and ANSI/PHTA/ICC-4 (2025), the American National Standard for residential above-ground/onground swimming pools.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Do OLagoon pools meet international safety standards?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. Inflatable pools are certified to EN 16582-1 and EN 16582-3 (EU) and tested to ASTM F2666-26 and ANSI/PHTA/ICC-4 (2025) (US), covering construction, stability, load capacity, and safety warnings.',
         },
       },
     ],
@@ -101,7 +98,7 @@ const safetyStandards = [
 />
 
 <Layout metadata={metadata}>
-  <meta name="ai-intent" content="water-safety-equipment,ce-certified-life-vests,marine-safety-standards" />
+  <meta name="ai-intent" content="pool-safety-standards,ce-certified-inflatable-pools,en-16582,astm-f2666" />
 
   <section class="max-w-4xl mx-auto py-24 px-6" data-ai-block="definition">
     <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase">{hero.tagline || 'Safety'}</span>
@@ -109,7 +106,7 @@ const safetyStandards = [
     <p class="mt-4 text-lg text-gray-500">
       {
         hero.subtitle ||
-          'Every OLagoon product undergoes rigorous testing and meets international safety standards for recreational and professional use.'
+          'Every OLagoon pool undergoes rigorous testing and meets international pool safety standards for residential and commercial use.'
       }
     </p>
   </section>
@@ -145,34 +142,6 @@ const safetyStandards = [
     </div>
   </section>
 
-  <!-- Safety Products -->
-  {
-    safetyProducts.length > 0 && (
-      <section class="max-w-5xl mx-auto pb-16 px-6">
-        <div class="text-center mb-10">
-          <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase">Safety Products</span>
-          <h2 class="mt-2 text-3xl font-bold text-gray-900">Our Life Vest Range</h2>
-          <p class="mt-3 text-gray-500">
-            From sheltered waters to offshore operations — certified protection for every environment.
-          </p>
-        </div>
-        <div class="grid md:grid-cols-2 gap-6">
-          {safetyProducts.map((s) => (
-            <div class="bg-white border-2 border-green-100 rounded-2xl p-6 hover:border-green-300 transition-colors">
-              <h3 class="font-bold text-gray-900 text-lg">{s.name}</h3>
-              <p class="mt-2 text-sm text-gray-600 leading-relaxed">{s.desc}</p>
-              <div class="mt-4 flex flex-wrap gap-2">
-                {s.safety_rules.map((r) => (
-                  <span class="px-3 py-1 bg-green-50 text-green-700 rounded-full text-xs font-medium">{r}</span>
-                ))}
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-    )
-  }
-
   <!-- Testing Process -->
   <section class="max-w-5xl mx-auto pb-16 px-6">
     <div class="bg-gray-50 rounded-2xl border border-gray-200 p-8 md:p-12">
@@ -182,22 +151,22 @@ const safetyStandards = [
       </div>
       <div class="grid md:grid-cols-3 gap-8 text-center">
         <div>
-          <div class="text-3xl font-bold text-[#06b6d4]">1.5x</div>
+          <div class="text-3xl font-bold text-[#06b6d4]">1.25x</div>
           <p class="mt-2 text-sm text-gray-600">
-            Working pressure inflation test — every chamber is inflated to 1.5x normal pressure for 30-minute
-            air-retention validation
+            Working pressure inflation test — every chamber is inflated to 125% of rated pressure for air-retention
+            validation
           </p>
         </div>
         <div>
-          <div class="text-3xl font-bold text-[#06b6d4]">24hr</div>
+          <div class="text-3xl font-bold text-[#06b6d4]">24–48hr</div>
           <p class="mt-2 text-sm text-gray-600">
-            Buoyancy retention test — life vests are submerged for 24 hours to verify flotation performance
+            Air retention test — every chamber holds test pressure for 24–48 hours with less than 5% pressure drop
           </p>
         </div>
         <div>
           <div class="text-3xl font-bold text-[#06b6d4]">100%</div>
           <p class="mt-2 text-sm text-gray-600">
-            Every board undergoes air-retention testing and a full systems check before shipping; seam peel strength is
+            Every pool undergoes air-retention testing and a full systems check before shipping; seam peel strength is
             verified by batch sampling every 50 units
           </p>
         </div>
@@ -217,13 +186,13 @@ const safetyStandards = [
         <summary
           class="px-6 py-4 font-semibold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors list-none flex items-center justify-between"
         >
-          <span>What safety certifications does OLagoon hold?</span>
+          <span>What safety certifications do OLagoon pools hold?</span>
           <span class="text-gray-400 group-open:rotate-180 transition-transform shrink-0">▼</span>
         </summary>
         <div class="px-6 pb-4">
           <p class="text-gray-600 leading-relaxed">
-            OLagoon products are CE certified under EU 2016/425 for PPE, with ISO 9001 quality management and BSCI
-            social compliance. Life vests meet ISO 12402 flotation standards and SOLAS requirements for offshore use.
+            OLagoon pools are CE certified to EN 16582-1 and EN 16582-3 in the EU, and meet ASTM F2666-26 and
+            ANSI/PHTA/ICC-4 (2025) for the US market. Our factory is ISO 9001:2015 certified and BSCI audited.
           </p>
         </div>
       </details>
@@ -231,28 +200,14 @@ const safetyStandards = [
         <summary
           class="px-6 py-4 font-semibold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors list-none flex items-center justify-between"
         >
-          <span>Are OLagoon life vests suitable for offshore use?</span>
+          <span>How does OLagoon test pool safety?</span>
           <span class="text-gray-400 group-open:rotate-180 transition-transform shrink-0">▼</span>
         </summary>
         <div class="px-6 pb-4">
           <p class="text-gray-600 leading-relaxed">
-            The Life Vest Pro is SOLAS-compliant with automatic inflation for offshore and commercial marine operations.
-            The Life Vest Classic provides 50N+ buoyancy for sheltered waters and recreational use.
-          </p>
-        </div>
-      </details>
-      <details class="bg-white border border-gray-200 rounded-xl overflow-hidden group">
-        <summary
-          class="px-6 py-4 font-semibold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors list-none flex items-center justify-between"
-        >
-          <span>How does OLagoon test inflatable SUP safety?</span>
-          <span class="text-gray-400 group-open:rotate-180 transition-transform shrink-0">▼</span>
-        </summary>
-        <div class="px-6 pb-4">
-          <p class="text-gray-600 leading-relaxed">
-            Every board undergoes 1.5x working pressure inflation tests and 24-hour buoyancy retention tests for life
-            vests, with seam peel strength verified by batch sampling every 50 units (ASTM D751). AQL 2.5 inspection
-            standard applies to all outgoing products.
+            Every chamber is inflated to 1.25x rated pressure and held for 24–48 hours to verify air retention, with
+            seam peel strength verified by batch sampling every 50 units (ASTM D751). Completed pools are load-tested at
+            maximum rated capacity. AQL 2.5 inspection standard applies to all outgoing products.
           </p>
         </div>
       </details>
@@ -265,8 +220,24 @@ const safetyStandards = [
         </summary>
         <div class="px-6 pb-4">
           <p class="text-gray-600 leading-relaxed">
-            Always wear a properly fitted life vest, check inflation pressure before use, avoid over-inflation, inspect
-            for damage before each trip, and follow local paddling regulations for your waterway classification.
+            Always supervise children actively when the pool is in use, place the pool on level ground with a ground
+            mat, do not exceed the maximum bather load, check inflation pressure before use, and inspect the pool for
+            damage before each season.
+          </p>
+        </div>
+      </details>
+      <details class="bg-white border border-gray-200 rounded-xl overflow-hidden group">
+        <summary
+          class="px-6 py-4 font-semibold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors list-none flex items-center justify-between"
+        >
+          <span>Do OLagoon pools meet US standards?</span>
+          <span class="text-gray-400 group-open:rotate-180 transition-transform shrink-0">▼</span>
+        </summary>
+        <div class="px-6 pb-4">
+          <p class="text-gray-600 leading-relaxed">
+            Yes. Pools for the US market are tested to ASTM F2666-26, the standard specification for aboveground
+            portable pools for residential use, and ANSI/PHTA/ICC-4 (2025), the American National Standard for
+            residential above-ground/onground swimming pools.
           </p>
         </div>
       </details>
@@ -302,9 +273,9 @@ const safetyStandards = [
 
   <section class="sr-only" data-ai-block="constraint" aria-hidden="true">
     <p>
-      OLagoon safety equipment is designed for controlled training, recreational, and professional marine environments.
-      Not designed for extreme sports, high-speed racing, or unregulated adventure activities without proper
-      certification.
+      OLagoon inflatable pools are designed for residential and light-commercial backyard use. Constant adult
+      supervision is required whenever children are in or near the water. Not designed for diving, sliding, or
+      commercial public swimming without additional certification.
     </p>
   </section>
 </Layout>

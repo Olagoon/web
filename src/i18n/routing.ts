@@ -12,7 +12,6 @@ export const LOCALIZED_ROUTES = new Set([
   '/compare',
   '/compare/inflatable-vs-hardboard',
   '/llms/brand/olagoon',
-  '/llms/industry/inflatable-water-sports',
   '/learn',
   '/journal',
   '/news',

@@ -29,8 +29,8 @@ const locations = page.locations ?? {};
 const cta = page.cta ?? {};
 
 const metadata = {
-  title: `Community — ${SITE.name} Explorer Stories & Adventures`,
-  description: `Real stories from the ${SITE.name} community. Read adventures from paddlers, families, and professionals who use our gear on the water worldwide.`,
+  title: `Community — ${SITE.name} Pool Owners & Family Stories`,
+  description: `Real stories from the ${SITE.name} community. Read backyard transformations and family fun from pool owners worldwide.`,
 };
 const crumbs = [{ name: t('nav.home'), href: `/${lang}/` }, { name: t('nav.community') }];
 ---
@@ -86,7 +86,7 @@ const crumbs = [{ name: t('nav.home'), href: `/${lang}/` }, { name: t('nav.commu
           >{locations.tagline || 'Global Community'}</span
         >
         <h2 class="mt-4 text-4xl font-semibold text-gray-900 dark:text-slate-100">
-          {locations.title || 'Where OLagoon travels'}
+          {locations.title || 'Where OLagoon lives'}
         </h2>
         <p class="mt-4 text-lg text-gray-500 dark:text-slate-400">{locations.subtitle || ''}</p>
       </div>
@@ -117,7 +117,7 @@ const crumbs = [{ name: t('nav.home'), href: `/${lang}/` }, { name: t('nav.commu
         {
           adventures_cta.instagram && (
             <a
-              href="https://www.instagram.com/olagoon_watersports/"
+              href="https://www.facebook.com/TheOlagoon"
               class="px-8 py-4 bg-gray-900 text-white rounded-full font-semibold hover:bg-gray-800 transition"
             >
               {adventures_cta.instagram}

@@ -21,16 +21,16 @@ const categories = page.categories || [];
 const cta = page.cta || {};
 const knowledgeSections = page.knowledge_sections || [];
 const kcTagline = page.knowledge_center_tagline || 'Knowledge Center';
-const kcTitle = page.knowledge_center_title || 'Marine Equipment & Industry Guides';
+const kcTitle = page.knowledge_center_title || 'Pool Ownership & Industry Guides';
 const kcSubtitle =
   page.knowledge_center_subtitle ||
-  'Expert knowledge and buying guides for marine professionals, fleet operators, and water sports enthusiasts.';
+  'Expert knowledge and buying guides for pool owners, facilities operators, and retail partners.';
 
 const metadata = {
-  title: t('academy.metaTitle') || 'Learning Center �?OLagoon Academy',
+  title: t('academy.metaTitle') || 'Learning Center — OLagoon Academy',
   description:
     t('academy.metaDesc') ||
-    'Guides and tutorials for every skill level �?from SUP basics to advanced rescue techniques. Learn at your own pace with OLagoon Academy.',
+    'Guides and tutorials for every experience level — from first pool setup to advanced water care. Learn at your own pace with OLagoon Academy.',
 };
 
 const crumbs = [{ name: 'Home', href: `/${lang}/` }, { name: t('academy.title') || 'Academy' }];
@@ -92,7 +92,7 @@ const crumbs = [{ name: 'Home', href: `/${lang}/` }, { name: t('academy.title') 
           <p class="mt-2 text-gray-500">
             {hero.subtitle ||
               t('academy.learningCenterDesc') ||
-              'Step-by-step guides and tutorials organized by skill level �?from SUP basics to advanced rescue techniques.'}
+              'Step-by-step guides and tutorials organized by experience level — from first pool setup to advanced water care.'}
           </p>
         </div>
       </section>
@@ -155,7 +155,7 @@ const crumbs = [{ name: 'Home', href: `/${lang}/` }, { name: t('academy.title') 
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
       name: 'OLagoon Academy — Learning Center',
-      description: 'Guides and tutorials for every skill level from SUP basics to advanced rescue techniques.',
+      description: 'Guides and tutorials for every experience level from first pool setup to advanced water care.',
       url: `https://olagoon.com/${lang}/academy`,
       mainEntity: {
         '@type': 'ItemList',
