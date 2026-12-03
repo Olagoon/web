@@ -90,6 +90,11 @@ const mobileT = (key: string, fallback: string): string => mobileUi?.[key] || fa
 <!doctype html>
 <html lang={language} dir={textDirection} class="2xl:text-[20px]">
   <head>
+    <script is:inline>
+      // Mark JS as active before anything renders so CSS can gate
+      // JS-dependent states (e.g. .reveal hidden state) safely.
+      document.documentElement.classList.add('js');
+    </script>
     <CommonMeta />
     <Favicons />
     <CustomStyles />
@@ -246,11 +251,16 @@ const mobileT = (key: string, fallback: string): string => mobileUi?.[key] || fa
         });
       })();
     </script>
-    <script>
+    <script is:inline data-astro-rerun>
       (function () {
-        if (!window.IntersectionObserver) return;
-        const e = document.querySelectorAll('.reveal');
-        if (!e.length) return;
+        const els = document.querySelectorAll('.reveal');
+        if (!els.length) return;
+        if (!('IntersectionObserver' in window)) {
+          els.forEach(function (el) {
+            el.classList.add('visible');
+          });
+          return;
+        }
         const o = new IntersectionObserver(
           function (n) {
             n.forEach(function (n) {
@@ -262,8 +272,8 @@ const mobileT = (key: string, fallback: string): string => mobileUi?.[key] || fa
           },
           { threshold: 0.15 }
         );
-        e.forEach(function (e) {
-          o.observe(e);
+        els.forEach(function (el) {
+          o.observe(el);
         });
       })();
     </script>

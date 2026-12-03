@@ -9,7 +9,7 @@ const PUBLIC_DIR = path.join(ROOT, process.env.R2_ASSET_DIR || 'public');
 const BUCKET = 'olagoon-assets';
 const API_TOKEN = process.env.CLOUDFLARE_API_TOKEN;
 const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || '2ac0f11c5362bbba3a7b34693dd56ba4';
-const ASSET_BASE = process.env.ASSETS_BASE_URL || 'https://assets.olagoon.com';
+const ASSETS_BASE = process.env.ASSETS_BASE_URL || 'https://assets.olagoon.com';
 // Required only for the post-deploy edge-cache purge of data/*. If unset, the
 // purge step is skipped (deploy still succeeds, but stale data may be cached).
 const ZONE_ID = process.env.CLOUDFLARE_ZONE_ID;
@@ -53,6 +53,17 @@ async function uploadFile(filePath, r2Key, contentType) {
   if (!data.success) throw new Error(JSON.stringify(data.errors));
 }
 
+async function deleteObject(r2Key) {
+  const url = `https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}/r2/buckets/${BUCKET}/objects/${encodeURIComponent(r2Key)}`;
+  const res = await fetch(url, {
+    method: 'DELETE',
+    headers: { Authorization: `Bearer ${API_TOKEN}` },
+  });
+  if (!res.ok && res.status !== 404) {
+    throw new Error(`delete ${r2Key}: HTTP ${res.status}`);
+  }
+}
+
 // Returns a Map<key, size> of objects already in the bucket. The List API is a
 // B-class operation (cheap, generous free quota).
 async function listExisting() {
@@ -79,7 +90,7 @@ async function listExisting() {
 // serving stale content after a deploy. Skipped if CLOUDFLARE_ZONE_ID unset.
 async function purgeCache(urls) {
   if (!ZONE_ID) {
-    console.log('[purge] CLOUDFLARE_ZONE_ID not set –skipping edge cache purge for data/*');
+    console.log('[purge] CLOUDFLARE_ZONE_ID not set – skipping edge cache purge');
     return;
   }
   const res = await fetch(`https://api.cloudflare.com/client/v4/zones/${ZONE_ID}/purge_cache`, {
@@ -89,7 +100,7 @@ async function purgeCache(urls) {
   });
   const data = await res.json();
   if (!data.success) throw new Error(JSON.stringify(data.errors));
-  console.log(`[purge] Purged ${urls.length} data/* URLs from edge cache`);
+  console.log(`[purge] Purged ${urls.length} URL(s) from edge cache`);
 }
 
 async function main() {
@@ -128,12 +139,30 @@ async function main() {
 
   console.log(`Uploaded ${uploaded} assets, ${skipped} already existed (skipped)`);
 
-  // data/* was force-reuploaded above; purge its edge cache so the 30-day
-  // hard cache doesn't keep serving stale content after this deploy.
-  const dataFiles = globSync(path.join(PUBLIC_DIR, 'data', '**', '*'), { nodir: true });
-  if (dataFiles.length) {
-    const urls = dataFiles.map((f) => ASSET_BASE + '/' + path.relative(PUBLIC_DIR, f).replace(/\\/g, '/'));
-    await purgeCache(urls);
+  // 1. Delete orphaned R2 objects (managed prefixes only) so removed assets
+  //    disappear from the bucket/CDN instead of lingering forever.
+  const MANAGED_PREFIXES = ['images/', 'files/', 'data/'];
+  const allFiles = globSync(`${PUBLIC_DIR}/**/*`, { nodir: true });
+  const localKeys = new Set(
+    allFiles.map((f) => path.relative(PUBLIC_DIR, f).replace(/\\/g, '/')).filter((k) => k !== 'responsive-images.json')
+  );
+  const orphans = [...existing.keys()].filter(
+    (k) => MANAGED_PREFIXES.some((p) => k.startsWith(p)) && !localKeys.has(k)
+  );
+  for (const key of orphans) {
+    process.stdout.write(`  delete ${key}\n`);
+    await deleteObject(key);
+  }
+  if (orphans.length) console.log(`Deleted ${orphans.length} orphaned objects`);
+
+  // 2. Purge every bucket-served asset (current + just-deleted orphans) from
+  //    the edge cache so stale copies don't keep serving for the remainder of
+  //    the cache TTL. Uploads may be skipped when a file is unchanged (or was
+  //    uploaded by a previous run while the edge kept an older copy), so the
+  //    purge covers ALL files, not just uploads.
+  const purgeUrls = [...localKeys.map((k) => `${ASSETS_BASE}/${k}`), ...orphans.map((k) => `${ASSETS_BASE}/${k}`)];
+  for (let i = 0; i < purgeUrls.length; i += 30) {
+    await purgeCache(purgeUrls.slice(i, i + 30));
   }
 }
 
