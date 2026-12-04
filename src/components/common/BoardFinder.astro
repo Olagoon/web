@@ -160,49 +160,104 @@ const specLabelsJson = JSON.stringify({
     color: rgba(255, 255, 255, 0.75);
   }
 </style>
-<script is:inline data-astro-rerun define:vars={{ finderProductsJson, finderStringsJson, specLabelsJson }}>
-  (function () {
+<script is:inline type="application/json" id="finder-products-data" set:html={finderProductsJson} />
+<script is:inline type="application/json" id="finder-strings-data" set:html={finderStringsJson} />
+<script is:inline type="application/json" id="finder-spec-labels-data" set:html={specLabelsJson} />
+
+<script>
+  interface FinderProduct {
+    slug: string;
+    title: string;
+    url: string;
+    image: string;
+    series: string;
+    seriesLabel: string;
+    length: string;
+    width: string;
+    maxLoad: string;
+    maxLoadLbs: number | null;
+    price: string | null;
+  }
+
+  interface FinderStrings {
+    badge_best: string;
+    view_details: string;
+  }
+
+  interface FinderSpecLabels {
+    length: string;
+    width: string;
+    max_load: string;
+  }
+
+  interface ScoredEntry {
+    p: FinderProduct;
+    s: number;
+  }
+
+  const USE_SERIES: Record<string, string[]> = {
+    allaround: ['plunge'],
+    touring: ['family'],
+    yoga: ['plunge', 'family'],
+    fishing: ['grand', 'family'],
+    performance: ['grand'],
+    family: ['family', 'grand'],
+    kids: ['family', 'plunge'],
+  };
+  const SPACE_RANK: Record<string, number> = { lt140: 0, '140_180': 1, '180_230': 2, gt230: 3 };
+  const SERIES_RANK: Record<string, number> = { plunge: 0, family: 1, grand: 2 };
+  const ADULTS_OK: string[] = ['plunge'];
+  const CROWDS: string[] = ['grand'];
+
+  function readJsonData<T>(id: string, fallback: T): T {
+    const el = document.getElementById(id);
+    if (!el || !el.textContent) return fallback;
+    return JSON.parse(el.textContent) as T;
+  }
+
+  function initBoardFinder(): void {
     const root = document.getElementById('pool-finder');
     if (!root) return;
-    const P = JSON.parse(finderProductsJson);
-    const S = JSON.parse(finderStringsJson);
-    const L = JSON.parse(specLabelsJson);
-    const state = { experience: null, use: null, weight: null };
-    const USE_SERIES = {
-      allaround: ['plunge'],
-      touring: ['family'],
-      yoga: ['plunge', 'family'],
-      fishing: ['grand', 'family'],
-      performance: ['grand'],
-      family: ['family', 'grand'],
-      kids: ['family', 'plunge'],
-    };
-    const SPACE_RANK = { lt140: 0, '140_180': 1, '180_230': 2, gt230: 3 };
-    const SERIES_RANK = { plunge: 0, family: 1, grand: 2 };
-    const ADULTS_OK = ['plunge'];
-    const CROWDS = ['grand'];
+    const resultsEl = root.querySelector('#finder-results') as HTMLElement;
+    const hintEl = root.querySelector('#finder-hint') as HTMLElement;
+    const resetBtn = root.querySelector('#finder-reset') as HTMLElement;
+    if (!resultsEl || !hintEl || !resetBtn) return;
 
-    function scoreOf(p, strict) {
-      const series = USE_SERIES[state.use] || [];
+    const P = readJsonData<FinderProduct[]>('finder-products-data', []);
+    const S = readJsonData<FinderStrings>('finder-strings-data', {
+      badge_best: 'Best Match',
+      view_details: 'View details',
+    });
+    const L = readJsonData<FinderSpecLabels>('finder-spec-labels-data', {
+      length: 'Length',
+      width: 'Width',
+      max_load: 'Max Load',
+    });
+    const state: Record<string, string | null> = { experience: null, use: null, weight: null };
+
+    function scoreOf(p: FinderProduct, strict: boolean): number | null {
+      const use = state['use'];
+      const series = (use && USE_SERIES[use]) || [];
       let s = 0;
       if (series.indexOf(p.series) === 0) s += 4;
       else if (series.indexOf(p.series) > -1) s += 2;
-      if (state.experience === 'beginner') {
+      if (state['experience'] === 'beginner') {
         if (ADULTS_OK.indexOf(p.series) > -1) s += 2;
         if (CROWDS.indexOf(p.series) > -1) s -= 4;
-      } else if (state.experience === 'advanced' && CROWDS.indexOf(p.series) > -1) {
+      } else if (state['experience'] === 'advanced' && CROWDS.indexOf(p.series) > -1) {
         s += 2;
       }
       const rank = SERIES_RANK[p.series];
       if (rank !== undefined) {
-        const space = SPACE_RANK[state.weight];
+        const weight = state['weight'];
+        const space = weight !== null ? SPACE_RANK[weight] : undefined;
         if (rank === space) s += 2;
-        else if (strict && rank > space + 1) return null;
+        else if (strict && space !== undefined && rank > space + 1) return null;
       }
       return s;
     }
 
-    function esc(v) {
+    function esc(v: string | number | null | undefined): string {
       return String(v == null ? '' : v)
         .replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
@@ -210,7 +265,7 @@ const specLabelsJson = JSON.stringify({
         .replace(/"/g, '&quot;');
     }
 
-    function card(p, i) {
+    function card(p: FinderProduct, i: number): string {
       const badge =
         i === 0
           ? '<span class="finder-badge absolute top-3 left-3 z-10 px-2.5 py-1 bg-sky-500 text-white text-xs font-semibold rounded-full">' +
@@ -261,21 +316,21 @@ const specLabelsJson = JSON.stringify({
       );
     }
 
-    const resultsEl = root.querySelector('#finder-results');
-    const hintEl = root.querySelector('#finder-hint');
-
-    function render() {
-      if (!state.experience || !state.use || !state.weight) return;
-      const strict = P.map(function (p) {
-        return { p: p, s: scoreOf(p, true) };
-      }).filter(function (x) {
+    function render(): void {
+      if (!state['experience'] || !state['use'] || !state['weight']) return;
+      const scored: Array<{ p: FinderProduct; s: number | null }> = P.map(function (p) {
+        return { p, s: scoreOf(p, true) };
+      });
+      const strictList = scored.filter(function (x): x is ScoredEntry {
         return x.s !== null;
       });
-      let list = strict;
-      if (list.length === 0) {
-        list = P.map(function (p) {
-          return { p: p, s: scoreOf(p, false) };
+      let list: ScoredEntry[];
+      if (strictList.length === 0) {
+        list = P.map(function (p): ScoredEntry {
+          return { p, s: scoreOf(p, false) ?? 0 };
         });
+      } else {
+        list = strictList;
       }
       list.sort(function (a, b) {
         return b.s - a.s;
@@ -292,6 +347,7 @@ const specLabelsJson = JSON.stringify({
     root.querySelectorAll('[data-value]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         const group = btn.getAttribute('data-group');
+        if (!group) return;
         state[group] = btn.getAttribute('data-value');
         root.querySelectorAll('[data-value][data-group="' + group + '"]').forEach(function (b) {
           b.removeAttribute('data-selected');
@@ -301,15 +357,18 @@ const specLabelsJson = JSON.stringify({
       });
     });
 
-    root.querySelector('#finder-reset').addEventListener('click', function () {
-      state.experience = null;
-      state.use = null;
-      state.weight = null;
+    resetBtn.addEventListener('click', function () {
+      state['experience'] = null;
+      state['use'] = null;
+      state['weight'] = null;
       root.querySelectorAll('[data-value]').forEach(function (b) {
         b.removeAttribute('data-selected');
       });
       resultsEl.innerHTML = '';
       hintEl.style.display = '';
     });
-  })();
+  }
+
+  initBoardFinder();
+  document.addEventListener('astro:after-swap', initBoardFinder);
 </script>

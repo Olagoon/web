@@ -482,87 +482,112 @@ const rows = Object.keys(grouped)
   </div>
 </WidgetWrapper>
 
-<script is:inline data-astro-rerun>
-  (function () {
-    const FORMS_KEY = 'olagoon_partial_form';
+<script>
+  // Contact form: multi-step navigation, abandonment recovery (localStorage
+  // partials + beforeunload warning), consent validation, and JSON submit with
+  // a stable idempotency key. Bundled module — data-bound guards keep init
+  // idempotent; astro:after-swap rebinds onto the swapped DOM.
 
-    // Abandonment recovery: save partial input to localStorage
-    function savePartialData(formEl) {
-      const fd = new FormData(formEl);
-      const data = {};
-      for (const [k, v] of fd.entries()) {
-        if (typeof v === 'string' && v.trim()) data[k] = v.trim();
-      }
-      if (Object.keys(data).length > 0) {
-        try {
-          localStorage.setItem(FORMS_KEY, JSON.stringify(data));
-        } catch {
-          /* ignore */
-        }
-      }
+  type ExtendedWindow = Window & {
+    turnstile?: { reset: () => void };
+    __contactBeforeUnload?: ((e: BeforeUnloadEvent) => void) | null;
+  };
+
+  interface ContactResult {
+    success?: boolean;
+    error?: string;
+    id?: string;
+  }
+
+  const FORMS_KEY = 'olagoon_partial_form';
+  const w = window as ExtendedWindow;
+
+  // Abandonment recovery: save partial input to localStorage
+  function savePartialData(formEl: HTMLFormElement): void {
+    const fd = new FormData(formEl);
+    const data: Record<string, string> = {};
+    for (const [k, v] of fd.entries()) {
+      if (typeof v === 'string' && v.trim()) data[k] = v.trim();
     }
-
-    // Restore partial data on load
-    function restorePartialData(formEl) {
+    if (Object.keys(data).length > 0) {
       try {
-        const raw = localStorage.getItem(FORMS_KEY);
-        if (!raw) return;
-        const data = JSON.parse(raw);
-        for (const [name, value] of Object.entries(data)) {
-          if (typeof value !== 'string') continue;
-          const el = formEl.querySelector(`[name="${name}"]`);
-          if (
-            el &&
-            (el instanceof HTMLInputElement || el instanceof HTMLTextAreaElement || el instanceof HTMLSelectElement)
-          ) {
-            el.value = value;
-          }
-        }
+        localStorage.setItem(FORMS_KEY, JSON.stringify(data));
       } catch {
         /* ignore */
       }
     }
+  }
 
-    // Clear saved data after successful submit
-    function clearPartialData() {
-      try {
-        localStorage.removeItem(FORMS_KEY);
-      } catch {
-        /* ignore */
+  // Restore partial data on load
+  function restorePartialData(formEl: HTMLFormElement): void {
+    try {
+      const raw = localStorage.getItem(FORMS_KEY);
+      if (!raw) return;
+      const data = JSON.parse(raw) as Record<string, string>;
+      for (const [name, value] of Object.entries(data)) {
+        const el = formEl.querySelector(`[name="${name}"]`);
+        if (el instanceof HTMLInputElement || el instanceof HTMLTextAreaElement || el instanceof HTMLSelectElement) {
+          el.value = value;
+        }
       }
+    } catch {
+      /* ignore */
     }
+  }
 
-    // Warn before leaving with unsaved data
-    function hasUnsavedData(formEl) {
-      const fd = new FormData(formEl);
-      for (const [, v] of fd.entries()) {
-        if (typeof v === 'string' && v.trim()) return true;
-      }
-      return false;
+  // Clear saved data after successful submit
+  function clearPartialData(): void {
+    try {
+      localStorage.removeItem(FORMS_KEY);
+    } catch {
+      /* ignore */
     }
+  }
 
-    const forms = document.querySelectorAll('form[data-contact-form]');
-    forms.forEach((formEl) => {
+  // Warn before leaving with unsaved data
+  function hasUnsavedData(formEl: HTMLFormElement): boolean {
+    const fd = new FormData(formEl);
+    for (const [, v] of fd.entries()) {
+      if (typeof v === 'string' && v.trim()) return true;
+    }
+    return false;
+  }
+
+  function showContactStatus(el: HTMLElement | null, msg: string, kind: 'success' | 'error'): void {
+    if (!el) return;
+    el.classList.remove('hidden', 'text-green-600', 'text-red-600', 'dark:text-green-400', 'dark:text-red-400');
+    if (kind === 'success') {
+      el.classList.add('text-green-600', 'dark:text-green-400');
+    } else {
+      el.classList.add('text-red-600', 'dark:text-red-400');
+    }
+    el.textContent = msg;
+  }
+
+  function initContactForms(): void {
+    document.querySelectorAll('form[data-contact-form]').forEach((formEl) => {
       if (!(formEl instanceof HTMLFormElement)) return;
+      if (formEl.dataset.contactBound === '1') return;
+      formEl.dataset.contactBound = '1';
       const isMultiStep = formEl.dataset.multistep === 'true';
-      const statusEl = formEl.querySelector('[data-form-status]');
+      const statusEl = formEl.querySelector('[data-form-status]') as HTMLElement;
       const successMsg = formEl.dataset.successMessage || 'Thanks!';
       const errorMsg = formEl.dataset.errorMessage || 'Something went wrong.';
       const consentEl = formEl.querySelector('[data-consent]');
-      const consentErrorEl = formEl.querySelector('[data-consent-error]');
+      const consentErrorEl = formEl.querySelector('[data-consent-error]') as HTMLElement;
 
       // Multi-step navigation
       if (isMultiStep) {
         let currentStep = 1;
-        const steps = formEl.querySelectorAll('[data-step]');
+        const steps = formEl.querySelectorAll<HTMLElement>('[data-step]');
         const dots = formEl.querySelectorAll('[data-step-dot]');
-        const nav = formEl.querySelector('[data-step-nav]');
-        const backBtn = formEl.querySelector('[data-step-back]');
-        const submitBtn = formEl.querySelector('[data-submit-button]');
+        const nav = formEl.querySelector('[data-step-nav]') as HTMLElement;
+        const backBtn = formEl.querySelector('[data-step-back]') as HTMLElement;
+        const submitBtn = formEl.querySelector('[data-submit-button]') as HTMLElement;
         const nextBtns = formEl.querySelectorAll('[data-step-next]');
         const totalSteps = steps.length;
 
-        function showStep(step) {
+        function showStep(step: number): void {
           steps.forEach((s, i) => {
             s.style.display = i + 1 === step ? 'block' : 'none';
           });
@@ -595,22 +620,24 @@ const rows = Object.keys(grouped)
 
       // Abandonment recovery: restore & track
       restorePartialData(formEl);
-      formEl.addEventListener('input', function () {
-        savePartialData(formEl);
+      formEl.addEventListener('input', () => {
+        if (formEl instanceof HTMLFormElement) savePartialData(formEl);
       });
 
       // Warn before leaving
       let formSubmitted = false;
-      formEl.addEventListener('submit', function () {
+      formEl.addEventListener('submit', () => {
         formSubmitted = true;
       });
-      if (window.__contactBeforeUnload) window.removeEventListener('beforeunload', window.__contactBeforeUnload);
-      window.__contactBeforeUnload = function (e) {
-        if (!formSubmitted && hasUnsavedData(formEl)) {
+      const prevHandler = w.__contactBeforeUnload;
+      if (prevHandler) window.removeEventListener('beforeunload', prevHandler);
+      const beforeUnloadHandler = (e: BeforeUnloadEvent): void => {
+        if (formEl instanceof HTMLFormElement && !formSubmitted && hasUnsavedData(formEl)) {
           e.preventDefault();
         }
       };
-      window.addEventListener('beforeunload', window.__contactBeforeUnload);
+      w.__contactBeforeUnload = beforeUnloadHandler;
+      window.addEventListener('beforeunload', beforeUnloadHandler);
 
       formEl.addEventListener('submit', async (e) => {
         e.preventDefault();
@@ -644,20 +671,22 @@ const rows = Object.keys(grouped)
         if (honeypotEl instanceof HTMLInputElement) honeypotEl.value = '';
 
         const fd = new FormData(formEl);
-        const data = {};
+        const data: Record<string, string> = {};
         for (const [k, v] of fd.entries()) {
-          if (typeof v === 'string') data[k] = v.trim();
+          if (typeof v !== 'string') continue;
+          if (k === 'tel_countryCode') continue;
+          data[k] = v.trim();
         }
-        const cc = data.tel_countryCode || '';
+        const ccRaw = fd.get('tel_countryCode');
+        const cc = typeof ccRaw === 'string' ? ccRaw.trim() : '';
         if (data.tel) data.tel = `${cc} ${data.tel}`.trim();
-        delete data.tel_countryCode;
         if (consentEl instanceof HTMLInputElement) data.consent = consentEl.checked ? 'true' : 'false';
 
         // Attribution + idempotency payload (see /thank-you/ conversion flow).
         const urlParams = new URLSearchParams(window.location.search);
-        let storedUtm = {};
+        let storedUtm: Record<string, string> = {};
         try {
-          storedUtm = JSON.parse(sessionStorage.getItem('olagoon_utm') || '{}');
+          storedUtm = JSON.parse(sessionStorage.getItem('olagoon_utm') || '{}') as Record<string, string>;
         } catch {
           /* keep default */
         }
@@ -687,14 +716,14 @@ const rows = Object.keys(grouped)
             signal: controller.signal,
           });
           clearTimeout(timeoutId);
-          const result = await res.json().catch(() => ({}));
+          const result = (await res.json().catch(() => ({}))) as ContactResult;
           if (!res.ok || !result.success) {
             console.error('Contact form API error:', res.status, result.error || result);
-            if (window.turnstile) window.turnstile.reset();
-            showStatus(statusEl, result.error || errorMsg, 'error');
+            if (w.turnstile) w.turnstile.reset();
+            showContactStatus(statusEl, result.error || errorMsg, 'error');
             return;
           }
-          showStatus(statusEl, successMsg, 'success');
+          showContactStatus(statusEl, successMsg, 'success');
           console.log('Contact form success:', result);
           try {
             sessionStorage.setItem(
@@ -711,8 +740,8 @@ const rows = Object.keys(grouped)
           window.location.href = '/thank-you/';
         } catch (fetchErr) {
           console.error('Contact form fetch error:', fetchErr);
-          if (window.turnstile) window.turnstile.reset();
-          showStatus(statusEl, 'Network error — please check your connection and try again.', 'error');
+          if (w.turnstile) w.turnstile.reset();
+          showContactStatus(statusEl, 'Network error — please check your connection and try again.', 'error');
         } finally {
           if (submitBtn instanceof HTMLButtonElement) {
             submitBtn.disabled = false;
@@ -721,16 +750,8 @@ const rows = Object.keys(grouped)
         }
       });
     });
+  }
 
-    function showStatus(el, msg, kind) {
-      if (!el) return;
-      el.classList.remove('hidden', 'text-green-600', 'text-red-600', 'dark:text-green-400', 'dark:text-red-400');
-      if (kind === 'success') {
-        el.classList.add('text-green-600', 'dark:text-green-400');
-      } else {
-        el.classList.add('text-red-600', 'dark:text-red-400');
-      }
-      el.textContent = msg;
-    }
-  })();
+  initContactForms();
+  document.addEventListener('astro:after-swap', initContactForms);
 </script>

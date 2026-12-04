@@ -237,45 +237,50 @@ const mobileT = (key: string, fallback: string): string => mobileUi?.[key] || fa
         >{mobileT('cta.quote', 'Get a Quote')}</a
       >
     </div>
-    <script is:inline>
-      (function () {
-        const cta = document.getElementById('mobile-cta');
-        if (!cta) return;
-        let shown = false;
-        window.addEventListener('scroll', function () {
-          if (shown) return;
+    <script>
+      // Mobile CTA reveal: one passive scroll listener bound at module
+      // execution; the flag resets on ClientRouter navigations so the
+      // swapped-in CTA element also reveals.
+      let ctaShown = false;
+      window.addEventListener(
+        'scroll',
+        () => {
+          if (ctaShown) return;
+          const cta = document.getElementById('mobile-cta');
+          if (!cta) return;
           if (window.scrollY > 400) {
-            shown = true;
+            ctaShown = true;
             cta.classList.remove('translate-y-full');
           }
-        });
-      })();
+        },
+        { passive: true }
+      );
+      document.addEventListener('astro:after-swap', () => {
+        ctaShown = false;
+      });
     </script>
-    <script is:inline data-astro-rerun>
-      (function () {
-        const els = document.querySelectorAll('.reveal');
-        if (!els.length) return;
-        if (!('IntersectionObserver' in window)) {
-          els.forEach(function (el) {
-            el.classList.add('visible');
-          });
-          return;
-        }
-        const o = new IntersectionObserver(
-          function (n) {
-            n.forEach(function (n) {
-              if (n.isIntersecting) {
-                n.target.classList.add('visible');
-                o.unobserve(n.target);
-              }
-            });
-          },
-          { threshold: 0.15 }
-        );
-        els.forEach(function (el) {
-          o.observe(el);
-        });
-      })();
+    <script>
+      // Reveal-on-scroll: a single observer bound at module execution;
+      // astro:after-swap re-observes the swapped DOM (observe() on an
+      // already-observed element is a no-op, so re-running is safe).
+      const revealObserver: IntersectionObserver = new IntersectionObserver(
+        (entries, observer) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          }
+        },
+        { threshold: 0.15 }
+      );
+
+      function initReveal(): void {
+        document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+      }
+
+      initReveal();
+      document.addEventListener('astro:after-swap', initReveal);
     </script>
   </body>
 </html>

@@ -240,113 +240,166 @@ const _ = (k: string) => getUiForLang(_l)?.[k] || getUiForLang('en')?.[k] || '';
   </section>
 </div>
 
-<script is:inline data-astro-rerun>
-  (function () {
-    const form = document.getElementById('ac-form');
-    const input = document.getElementById('ac-input');
-    const submitBtn = document.getElementById('ac-submit');
-    const answerSection = document.getElementById('ac-answer-section');
-    const answerContent = document.getElementById('ac-answer-content');
-    const answerQuestion = document.getElementById('ac-answer-question');
-    const answerLoading = document.getElementById('ac-answer-loading');
-    const sourcesSection = document.getElementById('ac-answer-sources');
-    const sourcesList = document.getElementById('ac-sources-list');
-    const answerActions = document.getElementById('ac-answer-actions');
-    const askAnother = document.getElementById('ac-ask-another');
-    const categories = document.getElementById('ac-categories');
+<script>
+  interface AcSource {
+    url?: string;
+    title?: string;
+  }
 
-    function addAnswer(text) {
-      const existing = document.querySelector('.ac-answer-text');
-      if (existing) existing.remove();
-      const div = document.createElement('div');
-      div.className = 'ac-answer-text';
-      div.textContent = text;
-      answerContent.appendChild(div);
-    }
+  interface AskResponse {
+    answer?: string;
+    error?: string;
+    sources?: Array<AcSource | string>;
+  }
 
-    function showError(msg) {
-      const existing = document.querySelector('.ac-answer-text');
-      if (existing) existing.remove();
-      const div = document.createElement('div');
-      div.className = 'ac-answer-text ac-error';
-      div.textContent = msg || 'Sorry, I could not process that request. Please try again.'; // i18n: ai.errorRequest
-      answerContent.appendChild(div);
-    }
+  let form: HTMLFormElement | null = null;
+  let input: HTMLInputElement | null = null;
+  let submitBtn: HTMLButtonElement | null = null;
+  let answerSection: HTMLElement | null = null;
+  let answerContent: HTMLElement | null = null;
+  let answerQuestion: HTMLElement | null = null;
+  let answerLoading: HTMLElement | null = null;
+  let sourcesSection: HTMLElement | null = null;
+  let sourcesList: HTMLElement | null = null;
+  let answerActions: HTMLElement | null = null;
+  let categories: HTMLElement | null = null;
 
-    function ask(question) {
-      if (!question || !question.trim()) return;
-      input.value = question;
-      answerLoading.classList.remove('hidden');
-      answerSection.classList.remove('hidden');
-      categories.classList.add('hidden');
-      answerQuestion.textContent = question;
-      sourcesSection.classList.add('hidden');
-      sourcesList.innerHTML = '';
-      answerActions.classList.add('hidden');
-      submitBtn.disabled = true;
+  function addAnswer(text: string): void {
+    if (!answerContent) return;
+    const existing = document.querySelector('.ac-answer-text');
+    if (existing) existing.remove();
+    const div = document.createElement('div');
+    div.className = 'ac-answer-text';
+    div.textContent = text;
+    answerContent.appendChild(div);
+  }
 
-      fetch('/api/ask', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ question: question }),
+  function showError(msg?: string): void {
+    if (!answerContent) return;
+    const existing = document.querySelector('.ac-answer-text');
+    if (existing) existing.remove();
+    const div = document.createElement('div');
+    div.className = 'ac-answer-text ac-error';
+    div.textContent = msg || 'Sorry, I could not process that request. Please try again.'; // i18n: ai.errorRequest
+    answerContent.appendChild(div);
+  }
+
+  function ask(question: string): void {
+    if (
+      !question.trim() ||
+      !form ||
+      !input ||
+      !submitBtn ||
+      !answerSection ||
+      !answerQuestion ||
+      !answerLoading ||
+      !sourcesSection ||
+      !sourcesList ||
+      !answerActions ||
+      !categories
+    )
+      return;
+    const loadingEl = answerLoading;
+    const sectionEl = answerSection;
+    const srcSectionEl = sourcesSection;
+    const srcListEl = sourcesList;
+    const actionsEl = answerActions;
+    const submitEl = submitBtn;
+    input.value = question;
+    loadingEl.classList.remove('hidden');
+    sectionEl.classList.remove('hidden');
+    categories.classList.add('hidden');
+    answerQuestion.textContent = question;
+    srcSectionEl.classList.add('hidden');
+    srcListEl.innerHTML = '';
+    actionsEl.classList.add('hidden');
+    submitEl.disabled = true;
+
+    fetch('/api/ask', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ question }),
+    })
+      .then(function (r) {
+        return r.json();
       })
-        .then(function (r) {
-          return r.json();
-        })
-        .then(function (data) {
-          answerLoading.classList.add('hidden');
-          if (data.answer) {
-            addAnswer(data.answer);
-            if (data.sources && data.sources.length > 0) {
-              sourcesSection.classList.remove('hidden');
-              data.sources.forEach(function (s) {
-                const li = document.createElement('li');
-                if (s.url) {
-                  const a = document.createElement('a');
-                  a.href = s.url;
-                  a.textContent = s.title || s.url;
-                  a.target = '_blank';
-                  a.rel = 'noopener';
-                  li.appendChild(a);
-                } else {
-                  li.textContent = s.title || s;
-                }
-                sourcesList.appendChild(li);
-              });
-            }
-          } else {
-            showError(data.error || 'No response received.');
+      .then(function (data: AskResponse) {
+        loadingEl.classList.add('hidden');
+        if (data.answer) {
+          addAnswer(data.answer);
+          if (data.sources && data.sources.length > 0) {
+            srcSectionEl.classList.remove('hidden');
+            data.sources.forEach(function (s) {
+              const li = document.createElement('li');
+              if (typeof s === 'object' && s.url) {
+                const a = document.createElement('a');
+                a.href = s.url;
+                a.textContent = s.title || s.url;
+                a.target = '_blank';
+                a.rel = 'noopener';
+                li.appendChild(a);
+              } else {
+                li.textContent = typeof s === 'string' ? s : s.title || '';
+              }
+              srcListEl.appendChild(li);
+            });
           }
-        })
-        .catch(function () {
-          answerLoading.classList.add('hidden');
-          showError('Network error. Please check your connection and try again.');
-        })
-        .finally(function () {
-          submitBtn.disabled = false;
-          answerActions.classList.remove('hidden');
-          answerSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        });
+        } else {
+          showError(data.error || 'No response received.');
+        }
+      })
+      .catch(function () {
+        loadingEl.classList.add('hidden');
+        showError('Network error. Please check your connection and try again.');
+      })
+      .finally(function () {
+        submitEl.disabled = false;
+        actionsEl.classList.remove('hidden');
+        sectionEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+  }
+
+  document.addEventListener('click', function (e) {
+    const btn = e.target instanceof Element ? e.target.closest('.ac-question-btn') : null;
+    if (btn) {
+      const q = btn.getAttribute('data-question');
+      if (q) ask(q);
     }
+  });
+
+  function initAnswerCenter(): void {
+    const formEl = document.getElementById('ac-form');
+    const inputEl = document.getElementById('ac-input');
+    const submitEl = document.getElementById('ac-submit');
+    if (
+      !(formEl instanceof HTMLFormElement) ||
+      !(inputEl instanceof HTMLInputElement) ||
+      !(submitEl instanceof HTMLButtonElement)
+    )
+      return;
+    form = formEl;
+    input = inputEl;
+    submitBtn = submitEl;
+    answerSection = document.getElementById('ac-answer-section');
+    answerContent = document.getElementById('ac-answer-content');
+    answerQuestion = document.getElementById('ac-answer-question');
+    answerLoading = document.getElementById('ac-answer-loading');
+    sourcesSection = document.getElementById('ac-answer-sources');
+    sourcesList = document.getElementById('ac-sources-list');
+    answerActions = document.getElementById('ac-answer-actions');
+    categories = document.getElementById('ac-categories');
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      if (!input) return;
       const q = input.value.trim();
       if (q) ask(q);
     });
 
-    if (window.__acDocClick) document.removeEventListener('click', window.__acDocClick);
-    window.__acDocClick = function (e) {
-      const btn = e.target.closest('.ac-question-btn');
-      if (btn) {
-        const q = btn.getAttribute('data-question');
-        if (q) ask(q);
-      }
-    };
-    document.addEventListener('click', window.__acDocClick);
-
+    const askAnother = document.getElementById('ac-ask-another');
     if (askAnother) {
       askAnother.addEventListener('click', function () {
+        if (!answerSection || !categories || !input || !answerContent) return;
         answerSection.classList.add('hidden');
         categories.classList.remove('hidden');
         input.value = '';
@@ -356,15 +409,16 @@ const _ = (k: string) => getUiForLang(_l)?.[k] || getUiForLang('en')?.[k] || '';
       });
     }
 
-    if (input) {
-      input.addEventListener('keydown', function (e) {
-        if (e.key === 'Enter' && !e.shiftKey) {
-          e.preventDefault();
-          form.dispatchEvent(new Event('submit'));
-        }
-      });
-    }
-  })();
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        form?.dispatchEvent(new Event('submit'));
+      }
+    });
+  }
+
+  initAnswerCenter();
+  document.addEventListener('astro:after-swap', initAnswerCenter);
 </script>
 
 <style is:global>
