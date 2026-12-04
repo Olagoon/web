@@ -435,273 +435,304 @@ const currentLocale = getLangFromUrl(Astro.url);
 </div>
 
 <meta name="x-locale" content={currentLocale} />
-<script is:inline data-astro-rerun>
-  (function () {
-    const dialog = document.getElementById('lang-dialog');
-    const triggers = document.querySelectorAll('[data-lang-trigger]');
-    const closeBtn = dialog ? dialog.querySelector('[data-lang-close]') : null;
+<script>
+  // Header interactions: language dialog, auto-hide-on-scroll, search dialog.
+  // Bundled module — executes once per session. Window/document-level
+  // listeners are registered exactly once; initHeader() refreshes element
+  // references and rebinds per-element handlers onto the swapped DOM after
+  // every ClientRouter navigation, so handlers never accumulate.
 
-    function openDialog() {
-      if (!dialog) return;
-      dialog.classList.remove('hidden');
-      dialog.setAttribute('aria-hidden', 'false');
+  interface SearchIndexEntry {
+    title?: string;
+    excerpt?: string;
+    tags?: string[];
+    type?: string;
+    url?: string;
+    image?: string;
+  }
+
+  const THRESHOLD = 8;
+  const BADGE_COLORS: Record<string, string> = {
+    product: 'bg-blue-100 text-blue-700 dark:bg-blue-900/50 dark:text-blue-300',
+    article: 'bg-green-100 text-green-700 dark:bg-green-900/50 dark:text-green-300',
+    guide: 'bg-purple-100 text-purple-700 dark:bg-purple-900/50 dark:text-purple-300',
+    page: 'bg-gray-100 text-gray-600 dark:bg-gray-800 dark:text-gray-400',
+  };
+  const ESCAPES: Record<string, string> = {
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;',
+  };
+
+  let langDialog: HTMLElement | null = null;
+  let autoHideHeader: HTMLElement | null = null;
+  let searchDialog: HTMLElement | null = null;
+  let searchInput: HTMLInputElement | null = null;
+  let searchEmpty: HTMLElement | null = null;
+  let searchList: HTMLElement | null = null;
+  let searchIndex: SearchIndexEntry[] | null = null;
+  let indexLoading: Promise<SearchIndexEntry[]> | null = null;
+  let lastY = window.scrollY;
+  let ticking = false;
+
+  function currentLocale(): string {
+    return document.querySelector('meta[name="x-locale"]')?.getAttribute('content') || 'en';
+  }
+
+  function escapeHtml(s?: string): string {
+    return String(s ?? '').replace(/[&<>"']/g, (c) => ESCAPES[c] ?? c);
+  }
+
+  function openLangDialog(): void {
+    if (!langDialog) return;
+    langDialog.classList.remove('hidden');
+    langDialog.setAttribute('aria-hidden', 'false');
+  }
+
+  function closeLangDialog(): void {
+    if (!langDialog) return;
+    langDialog.classList.add('hidden');
+    langDialog.setAttribute('aria-hidden', 'true');
+  }
+
+  function selectLocale(t: Element): void {
+    const locale = t.getAttribute('data-locale') || 'en';
+    const path = window.location.pathname;
+    const host = window.location.hostname;
+
+    try {
+      localStorage.setItem('locale', locale);
+    } catch {
+      // noop
     }
+    document.cookie = 'x-user-locale=' + locale + '; path=/; max-age=31536000; SameSite=Lax';
 
-    function closeDialog() {
-      if (!dialog) return;
-      dialog.classList.add('hidden');
-      dialog.setAttribute('aria-hidden', 'true');
-    }
+    // Path-based routing for all environments (no subdomain dependency)
+    const langMatch = path.match(/^\/[a-z]{2}(\/|$)/);
+    const newPath = langMatch
+      ? path.replace(/^\/[a-z]{2}(\/|$)/, '/' + locale + '$1')
+      : '/' + locale + (path === '/' ? '' : path);
+    window.location.href = window.location.protocol + '//' + host + newPath;
+  }
 
-    if (triggers.length) {
-      triggers.forEach(function (t) {
-        t.addEventListener('click', function (e) {
-          e.stopPropagation();
-          openDialog();
-        });
+  function loadIndex(): Promise<SearchIndexEntry[]> {
+    if (searchIndex) return Promise.resolve(searchIndex);
+    if (indexLoading) return indexLoading;
+    indexLoading = fetch('/search-index.json')
+      .then((r): Promise<SearchIndexEntry[]> => (r.ok ? r.json() : Promise.resolve([])))
+      .then((data: SearchIndexEntry[]) => {
+        searchIndex = data || [];
+        return searchIndex;
+      })
+      .catch((): SearchIndexEntry[] => {
+        searchIndex = [];
+        return searchIndex;
+      })
+      .finally(() => {
+        indexLoading = null;
       });
+    return indexLoading;
+  }
+
+  function openSearch(): void {
+    if (!searchDialog || !searchInput) return;
+    searchDialog.classList.remove('hidden');
+    searchDialog.setAttribute('aria-hidden', 'false');
+    const input = searchInput;
+    setTimeout(() => {
+      input.focus();
+      input.select();
+    }, 30);
+    loadIndex();
+  }
+
+  function closeSearch(): void {
+    if (!searchDialog || !searchInput) return;
+    searchDialog.classList.add('hidden');
+    searchDialog.setAttribute('aria-hidden', 'true');
+    searchInput.value = '';
+    render('');
+  }
+
+  function typeBadge(type?: string): string {
+    const c = BADGE_COLORS[type ?? ''] || BADGE_COLORS.page;
+    return (
+      '<span class="text-[9px] font-medium uppercase tracking-wider px-1.5 py-0.5 rounded-full ' +
+      c +
+      '">' +
+      escapeHtml(type) +
+      '</span>'
+    );
+  }
+
+  function render(q: string): void {
+    if (!searchList) return;
+    const query = (q || '').trim().toLowerCase();
+    if (!query) {
+      searchList.classList.add('hidden');
+      if (searchEmpty) {
+        searchEmpty.textContent = 'Type a keyword to start searching';
+        searchEmpty.classList.remove('hidden');
+      }
+      return;
     }
-
-    if (closeBtn) {
-      closeBtn.addEventListener('click', function () {
-        closeDialog();
-      });
+    const data = searchIndex || [];
+    const matches = data
+      .filter(
+        (it) =>
+          (it.title || '').toLowerCase().includes(query) ||
+          (it.excerpt || '').toLowerCase().includes(query) ||
+          (it.tags || []).some((tg) => String(tg).toLowerCase().includes(query))
+      )
+      .slice(0, 20);
+    if (matches.length === 0) {
+      searchList.classList.add('hidden');
+      if (searchEmpty) {
+        searchEmpty.textContent = 'No matches found';
+        searchEmpty.classList.remove('hidden');
+      }
+      return;
     }
+    if (searchEmpty) searchEmpty.classList.add('hidden');
+    searchList.classList.remove('hidden');
+    searchList.innerHTML = matches
+      .map((m) => {
+        const img = m.image
+          ? '<div class="shrink-0 w-8 h-8 rounded overflow-hidden bg-gray-100 dark:bg-gray-700"><img src="' +
+            escapeHtml(m.image) +
+            '" alt="" class="w-full h-full object-cover" loading="lazy" onerror="this.style.display=\'none\'"></div>'
+          : '';
+        return (
+          '<li><a href="' +
+          escapeHtml('/' + currentLocale() + (m.url ?? '')) +
+          '" class="flex items-center gap-2 px-3 py-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-800">' +
+          img +
+          '<div class="flex items-center gap-1.5 min-w-0 flex-1">' +
+          typeBadge(m.type) +
+          '<span class="text-sm font-medium text-gray-900 dark:text-gray-100 truncate">' +
+          escapeHtml(m.title) +
+          '</span></div>' +
+          '</a></li>'
+        );
+      })
+      .join('');
+  }
 
-    if (dialog) {
-      dialog.addEventListener('click', function (e) {
-        if (e.target === dialog) closeDialog();
+  function onHeaderScrollFrame(): void {
+    const header = autoHideHeader;
+    if (!header) {
+      ticking = false;
+      return;
+    }
+    const y = window.scrollY;
+    if (y < 80) {
+      header.classList.remove('header-hidden');
+    } else if (y > lastY + THRESHOLD) {
+      header.classList.add('header-hidden');
+    } else if (y < lastY - THRESHOLD) {
+      header.classList.remove('header-hidden');
+    }
+    lastY = y;
+    ticking = false;
+  }
+
+  function initHeader(): void {
+    langDialog = document.getElementById('lang-dialog');
+    autoHideHeader = document.querySelector('[data-auto-hide="true"]') as HTMLElement | null;
+    searchDialog = document.getElementById('search-dialog');
+    searchInput = searchDialog ? (searchDialog.querySelector('[data-search-input]') as HTMLInputElement | null) : null;
+    searchEmpty = searchDialog ? (searchDialog.querySelector('[data-search-empty]') as HTMLElement | null) : null;
+    searchList = searchDialog ? (searchDialog.querySelector('[data-search-list]') as HTMLElement | null) : null;
+    lastY = window.scrollY;
+
+    document.querySelectorAll('[data-lang-trigger]').forEach((trigger) => {
+      trigger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        openLangDialog();
       });
+    });
 
-      dialog.addEventListener('click', function (e) {
+    const closeBtn = langDialog ? langDialog.querySelector('[data-lang-close]') : null;
+    if (closeBtn) closeBtn.addEventListener('click', closeLangDialog);
+
+    if (langDialog) {
+      langDialog.addEventListener('click', (e) => {
+        if (e.target === langDialog) closeLangDialog();
+      });
+      langDialog.addEventListener('click', (e) => {
         const t = e.target instanceof Element ? e.target.closest('[data-locale]') : null;
         if (!t) return;
         e.preventDefault();
-        const locale = t.getAttribute('data-locale') || 'en';
-        const path = window.location.pathname;
-        const host = window.location.hostname;
-
-        try {
-          localStorage.setItem('locale', locale);
-        } catch {
-          // noop
-        }
-        document.cookie = 'x-user-locale=' + locale + '; path=/; max-age=31536000; SameSite=Lax';
-
-        // Path-based routing for all environments (no subdomain dependency)
-        const langMatch = path.match(/^\/[a-z]{2}(\/|$)/);
-        const newPath = langMatch
-          ? path.replace(/^\/[a-z]{2}(\/|$)/, '/' + locale + '$1')
-          : '/' + locale + (path === '/' ? '' : path);
-        window.location.href = window.location.protocol + '//' + host + newPath;
+        selectLocale(t);
       });
     }
 
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && dialog && !dialog.classList.contains('hidden')) {
-        closeDialog();
-      }
+    document.querySelectorAll('[data-search-trigger]').forEach((trigger) => {
+      trigger.addEventListener('click', openSearch);
     });
-  })();
 
-  (function () {
-    const header = document.querySelector('[data-auto-hide="true"]');
-    if (!header) return;
-    let lastY = window.scrollY;
-    let ticking = false;
-    const THRESHOLD = 8;
-    function update() {
-      const y = window.scrollY;
-      if (y < 80) {
-        header.classList.remove('header-hidden');
-      } else if (y > lastY + THRESHOLD) {
-        header.classList.add('header-hidden');
-      } else if (y < lastY - THRESHOLD) {
-        header.classList.remove('header-hidden');
-      }
-      lastY = y;
-      ticking = false;
-    }
-    function onScroll() {
-      if (!ticking) {
-        requestAnimationFrame(update);
-        ticking = true;
-      }
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    document.addEventListener('mousemove', function (e) {
-      if (e.clientY < 80) header.classList.remove('header-hidden');
-    });
-  })();
-
-  (function () {
-    const triggers = document.querySelectorAll('[data-search-trigger]');
-    const dialog = document.getElementById('search-dialog');
-    const input = dialog ? dialog.querySelector('[data-search-input]') : null;
-    const empty = dialog ? dialog.querySelector('[data-search-empty]') : null;
-    const list = dialog ? dialog.querySelector('[data-search-list]') : null;
-    if (triggers.length === 0 || !dialog || !input || !list) return;
-
-    let index = null;
-    let indexLoading = null;
-
-    async function loadIndex() {
-      if (index) return index;
-      if (indexLoading) return indexLoading;
-      indexLoading = fetch('/search-index.json')
-        .then(function (r) {
-          return r.ok ? r.json() : [];
-        })
-        .then(function (data) {
-          index = data || [];
-          return index;
-        })
-        .catch(function () {
-          index = [];
-          return index;
-        })
-        .finally(function () {
-          indexLoading = null;
-        });
-      return indexLoading;
-    }
-
-    function open() {
-      dialog.classList.remove('hidden');
-      dialog.setAttribute('aria-hidden', 'false');
-      setTimeout(function () {
-        input.focus();
-        input.select();
-      }, 30);
-      loadIndex();
-    }
-    function close() {
-      dialog.classList.add('hidden');
-      dialog.setAttribute('aria-hidden', 'true');
-      input.value = '';
-      render('');
-    }
-    function typeBadge(type) {
-      const colors = {
-        product: 'bg-blue-100 text-blue-700 dark:bg-blue-900/50 dark:text-blue-300',
-        article: 'bg-green-100 text-green-700 dark:bg-green-900/50 dark:text-green-300',
-        guide: 'bg-purple-100 text-purple-700 dark:bg-purple-900/50 dark:text-purple-300',
-        page: 'bg-gray-100 text-gray-600 dark:bg-gray-800 dark:text-gray-400',
-      };
-      const c = colors[type] || colors.page;
-      return (
-        '<span class="text-[9px] font-medium uppercase tracking-wider px-1.5 py-0.5 rounded-full ' +
-        c +
-        '">' +
-        escapeHtml(type) +
-        '</span>'
-      );
-    }
-
-    function render(q) {
-      q = (q || '').trim().toLowerCase();
-      if (!q) {
-        list.classList.add('hidden');
-        if (empty) {
-          empty.textContent = 'Type a keyword to start searching';
-          empty.classList.remove('hidden');
-        }
-        return;
-      }
-      const data = index || [];
-      const matches = data
-        .filter(function (it) {
-          return (
-            (it.title || '').toLowerCase().includes(q) ||
-            (it.excerpt || '').toLowerCase().includes(q) ||
-            (it.tags || []).some(function (t) {
-              return String(t).toLowerCase().includes(q);
-            })
-          );
-        })
-        .slice(0, 20);
-      if (matches.length === 0) {
-        list.classList.add('hidden');
-        if (empty) {
-          empty.textContent = 'No matches found';
-          empty.classList.remove('hidden');
-        }
-        return;
-      }
-      if (empty) empty.classList.add('hidden');
-      list.classList.remove('hidden');
-      list.innerHTML = matches
-        .map(function (m) {
-          const img = m.image
-            ? '<div class="shrink-0 w-8 h-8 rounded overflow-hidden bg-gray-100 dark:bg-gray-700"><img src="' +
-              escapeAttr(m.image) +
-              '" alt="" class="w-full h-full object-cover" loading="lazy" onerror="this.style.display=\'none\'"></div>'
-            : '';
-          return (
-            '<li><a href="' +
-            escapeAttr(
-              '/' + (document.querySelector('meta[name="x-locale"]')?.getAttribute('content') || 'en') + m.url
-            ) +
-            '" class="flex items-center gap-2 px-3 py-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-800">' +
-            img +
-            '<div class="flex items-center gap-1.5 min-w-0 flex-1">' +
-            typeBadge(m.type) +
-            '<span class="text-sm font-medium text-gray-900 dark:text-gray-100 truncate">' +
-            escapeHtml(m.title) +
-            '</span></div>' +
-            '</a></li>'
-          );
-        })
-        .join('');
-    }
-    function escapeHtml(s) {
-      return String(s).replace(/[&<>"']/g, function (c) {
-        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    if (searchDialog && searchInput && searchList) {
+      searchDialog.addEventListener('click', (e) => {
+        if (e.target === searchDialog) closeSearch();
       });
-    }
-    function escapeAttr(s) {
-      return escapeHtml(s);
-    }
-
-    triggers.forEach(function (trigger) {
-      trigger.addEventListener('click', open);
-    });
-    document.addEventListener('keydown', function (e) {
-      if (
-        e.key === '/' &&
-        document.activeElement &&
-        document.activeElement.tagName !== 'INPUT' &&
-        document.activeElement.tagName !== 'TEXTAREA'
-      ) {
-        e.preventDefault();
-        open();
-      }
-      if (e.key === 'Escape' && !dialog.classList.contains('hidden')) close();
-    });
-    dialog.addEventListener('click', function (e) {
-      if (e.target === dialog) close();
-    });
-    input.addEventListener('input', function () {
-      render(input.value);
-    });
-    input.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter') {
+      searchInput.addEventListener('input', () => {
+        const input = searchInput;
+        if (input) render(input.value);
+      });
+      searchInput.addEventListener('keydown', (e) => {
+        if (e.key !== 'Enter') return;
+        const input = searchInput;
+        if (!input) return;
         e.preventDefault();
         const q = input.value.trim();
-        if (q) {
-          close();
-          const loc = document.querySelector('meta[name="x-locale"]')?.getAttribute('content') || 'en';
-          window.location.href = '/' + loc + '/search/?q=' + encodeURIComponent(q);
-        }
+        if (!q) return;
+        closeSearch();
+        window.location.href = '/' + currentLocale() + '/search/?q=' + encodeURIComponent(q);
+      });
+      searchList.addEventListener('click', (e) => {
+        if (e.target instanceof Element && e.target.closest('a')) closeSearch();
+      });
+    }
+  }
+
+  // One-time window/document listeners (module execution)
+  window.addEventListener(
+    'scroll',
+    () => {
+      if (!ticking) {
+        requestAnimationFrame(onHeaderScrollFrame);
+        ticking = true;
       }
-    });
-    list.addEventListener('click', function (e) {
-      const a = e.target instanceof Element ? e.target.closest('a') : null;
-      if (a) {
-        close();
-      }
-    });
-  })();
+    },
+    { passive: true }
+  );
+
+  document.addEventListener('mousemove', (e) => {
+    if (e.clientY < 80 && autoHideHeader) autoHideHeader.classList.remove('header-hidden');
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (langDialog && !langDialog.classList.contains('hidden')) closeLangDialog();
+      if (searchDialog && searchInput && !searchDialog.classList.contains('hidden')) closeSearch();
+      return;
+    }
+    if (
+      e.key === '/' &&
+      document.activeElement &&
+      document.activeElement.tagName !== 'INPUT' &&
+      document.activeElement.tagName !== 'TEXTAREA'
+    ) {
+      if (!searchDialog || !searchInput) return;
+      e.preventDefault();
+      openSearch();
+    }
+  });
+
+  initHeader();
+  document.addEventListener('astro:after-swap', initHeader);
 </script>
 
 <style is:global>

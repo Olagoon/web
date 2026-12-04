@@ -252,12 +252,41 @@ const hasFileFields = fields.some((f) => (f.type ?? '').toLowerCase() === 'file'
   </div>
 </WidgetWrapper>
 
-<script is:inline data-astro-rerun>
-  (function () {
-    const forms = document.querySelectorAll('form[data-quotation-form]');
-    forms.forEach((formEl) => {
+<script>
+  // Quotation form: submit handler with stable idempotency key (written back
+  // to the hidden input so retries reuse it and the worker never double-emails)
+  // and a 15s abort timeout. Bundled module — data-bound guards keep init
+  // idempotent; astro:after-swap rebinds onto the swapped DOM.
+
+  type ExtendedWindow = Window & {
+    turnstile?: { reset: () => void };
+  };
+
+  interface QuotationResult {
+    success?: boolean;
+    error?: string;
+    id?: string;
+  }
+
+  const w = window as ExtendedWindow;
+
+  function showQuotationStatus(el: HTMLElement | null, msg: string, kind: 'success' | 'error'): void {
+    if (!el) return;
+    el.classList.remove('hidden', 'text-green-600', 'text-red-600');
+    if (kind === 'success') {
+      el.classList.add('text-green-600');
+    } else {
+      el.classList.add('text-red-600');
+    }
+    el.textContent = msg;
+  }
+
+  function initQuotationForms(): void {
+    document.querySelectorAll('form[data-quotation-form]').forEach((formEl) => {
       if (!(formEl instanceof HTMLFormElement)) return;
-      const statusEl = formEl.querySelector('[data-form-status]');
+      if (formEl.dataset.quotationBound === '1') return;
+      formEl.dataset.quotationBound = '1';
+      const statusEl = formEl.querySelector('[data-form-status]') as HTMLElement;
       const submitBtn = formEl.querySelector('[data-submit-button]');
       const successMsg = formEl.dataset.successMessage || 'Thanks!';
       const errorMsg = formEl.dataset.errorMessage || 'Something went wrong.';
@@ -283,12 +312,12 @@ const hasFileFields = fields.some((f) => (f.type ?? '').toLowerCase() === 'file'
         if (honeypotEl instanceof HTMLInputElement) honeypotEl.value = '';
 
         const fd = new FormData(formEl);
-        const data = {};
+        const data: Record<string, string> = {};
         for (const [k, v] of fd.entries()) {
           if (typeof v === 'string') data[k] = v.trim();
         }
 
-        const lines = [];
+        const lines: string[] = [];
         for (const [k, v] of Object.entries(data)) {
           if (['firstName', 'lastName', 'companyName', 'email', 'subject', 'email_confirm'].includes(k)) continue;
           if (!v) continue;
@@ -298,9 +327,9 @@ const hasFileFields = fields.some((f) => (f.type ?? '').toLowerCase() === 'file'
 
         // Attribution + idempotency payload (see /thank-you/ conversion flow).
         const urlParams = new URLSearchParams(window.location.search);
-        let storedUtm = {};
+        let storedUtm: Record<string, string> = {};
         try {
-          storedUtm = JSON.parse(sessionStorage.getItem('olagoon_utm') || '{}');
+          storedUtm = JSON.parse(sessionStorage.getItem('olagoon_utm') || '{}') as Record<string, string>;
         } catch {
           /* keep default */
         }
@@ -330,14 +359,14 @@ const hasFileFields = fields.some((f) => (f.type ?? '').toLowerCase() === 'file'
             signal: controller.signal,
           });
           clearTimeout(timeoutId);
-          const result = await res.json().catch(() => ({}));
+          const result = (await res.json().catch(() => ({}))) as QuotationResult;
           if (!res.ok || !result.success) {
             console.error('Quotation form API error:', res.status, result.error || result);
-            if (window.turnstile) window.turnstile.reset();
-            showStatus(statusEl, result.error || errorMsg, 'error');
+            if (w.turnstile) w.turnstile.reset();
+            showQuotationStatus(statusEl, result.error || errorMsg, 'error');
             return;
           }
-          showStatus(statusEl, successMsg, 'success');
+          showQuotationStatus(statusEl, successMsg, 'success');
           console.log('Quotation form success:', result);
           try {
             sessionStorage.setItem(
@@ -353,8 +382,8 @@ const hasFileFields = fields.some((f) => (f.type ?? '').toLowerCase() === 'file'
           window.location.href = '/thank-you/';
         } catch (fetchErr) {
           console.error('Quotation form fetch error:', fetchErr);
-          if (window.turnstile) window.turnstile.reset();
-          showStatus(statusEl, errorMsg, 'error');
+          if (w.turnstile) w.turnstile.reset();
+          showQuotationStatus(statusEl, errorMsg, 'error');
         } finally {
           if (submitBtn instanceof HTMLButtonElement) {
             submitBtn.disabled = false;
@@ -363,16 +392,8 @@ const hasFileFields = fields.some((f) => (f.type ?? '').toLowerCase() === 'file'
         }
       });
     });
+  }
 
-    function showStatus(el, msg, kind) {
-      if (!el) return;
-      el.classList.remove('hidden', 'text-green-600', 'text-red-600');
-      if (kind === 'success') {
-        el.classList.add('text-green-600');
-      } else {
-        el.classList.add('text-red-600');
-      }
-      el.textContent = msg;
-    }
-  })();
+  initQuotationForms();
+  document.addEventListener('astro:after-swap', initQuotationForms);
 </script>

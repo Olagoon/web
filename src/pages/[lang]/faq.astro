@@ -130,13 +130,13 @@ const categories = [...new Set(faqs.map((f) => f.category))];
   }
 
   <JsonLd type="FAQPage" faqs={faqs.map((f) => ({ q: f.question, a: f.answer }))} />
-  <script is:inline data-astro-rerun>
-    (function () {
+  <script>
+    function initFaqSearch(): void {
       const input = document.querySelector('[data-faq-search]');
-      if (!input) return;
+      if (!(input instanceof HTMLInputElement)) return;
       input.addEventListener('input', function () {
-        const q = this.value.toLowerCase().trim();
-        document.querySelectorAll('[data-faq-item]').forEach(function (item) {
+        const q = input.value.toLowerCase().trim();
+        document.querySelectorAll<HTMLElement>('[data-faq-item]').forEach(function (item) {
           const question = item.getAttribute('data-faq-question') || '';
           const answer = item.getAttribute('data-faq-answer') || '';
           const match = !q || question.includes(q) || answer.includes(q);
@@ -145,13 +145,16 @@ const categories = [...new Set(faqs.map((f) => f.category))];
         document.querySelectorAll('[data-faq-category]').forEach(function (h2) {
           const section = h2.closest('section');
           const visible = section
-            ? Array.from(section.querySelectorAll('[data-faq-item]')).some(function (el) {
+            ? Array.from(section.querySelectorAll<HTMLElement>('[data-faq-item]')).some(function (el) {
                 return el.style.display !== 'none';
               })
             : true;
           if (section) section.style.display = visible ? '' : 'none';
         });
       });
-    })();
+    }
+
+    initFaqSearch();
+    document.addEventListener('astro:after-swap', initFaqSearch);
   </script>
 </Layout>

@@ -272,6 +272,7 @@ const specRows = product.specs ?? [];
                   <button
                     data-gallery-thumb={typeof g.raw === 'string' ? g.raw : String(g.raw?.src || '')}
                     data-gallery-alt={g.alt || `Image ${i + 1}`}
+                    data-gallery-active-class="border-sky-500"
                     class={`flex-shrink-0 w-20 h-20 rounded-xl overflow-hidden border-2 transition-colors bg-gray-100 dark:bg-slate-800 ${i === 0 ? 'border-sky-500' : 'border-transparent hover:border-sky-400'}`}
                     aria-label={`View ${g.alt || `image ${i + 1}`}`}
                   >
@@ -744,30 +745,31 @@ const specRows = product.specs ?? [];
     </div>
   </section>
 
-  {
-    /* Image Gallery Script: data-astro-rerun re-executes after ClientRouter view-transition
-      navigations (product -> product links). Without it the identical inline module script
-      is deduplicated by the router and thumbnails 2+ get no click listeners. */
-  }
-  <script data-astro-rerun>
-    const thumbnails = document.querySelectorAll('[data-gallery-thumb]');
-    if (thumbnails.length > 1) {
-      const mainImage = document.getElementById('gallery-main');
-      if (thumbnails && mainImage) {
-        thumbnails.forEach((thumb) => {
-          thumb.addEventListener('click', () => {
-            const url = thumb.dataset.galleryThumb;
-            const alt = thumb.dataset.galleryAlt || '';
-            if (url) {
-              mainImage.setAttribute('src', url);
-              mainImage.setAttribute('alt', alt);
-              thumbnails.forEach((t) => t.classList.remove('border-sky-500'));
-              thumb.classList.add('border-sky-500');
-            }
+  <script>
+    function initProductGallery(): void {
+      const thumbnails = document.querySelectorAll<HTMLElement>('[data-gallery-thumb]');
+      if (thumbnails.length > 1) {
+        const mainImage = document.getElementById('gallery-main');
+        if (mainImage) {
+          const activeClass = thumbnails[0].dataset.galleryActiveClass || 'border-sky-500';
+          thumbnails.forEach((thumb) => {
+            thumb.addEventListener('click', () => {
+              const url = thumb.dataset.galleryThumb;
+              const alt = thumb.dataset.galleryAlt || '';
+              if (url) {
+                mainImage.setAttribute('src', url);
+                mainImage.setAttribute('alt', alt);
+                thumbnails.forEach((t) => t.classList.remove(activeClass));
+                thumb.classList.add(activeClass);
+              }
+            });
           });
-        });
+        }
       }
     }
+
+    initProductGallery();
+    document.addEventListener('astro:after-swap', initProductGallery);
   </script>
 
   {/* Hidden AI data blocks (machine-readable) */}

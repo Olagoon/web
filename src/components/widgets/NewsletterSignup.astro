@@ -52,16 +52,32 @@ const {
   </div>
 </section>
 
-<script is:inline data-astro-rerun>
-  (function () {
-    const forms = document.querySelectorAll('form[data-newsletter-form]');
-    forms.forEach(function (form) {
-      // Stable idempotency key per form: reused across retries so the worker
-      // dedups (no duplicate row/email), reset only after a confirmed success.
+<script>
+  // Newsletter form: submit handler with a stable idempotency key (reused
+  // across retries so the worker dedups, reset only after confirmed success).
+  // Bundled module — the data-bound guard keeps init idempotent;
+  // astro:after-swap rebinds handlers onto the swapped DOM.
+
+  type ExtendedWindow = Window & {
+    dataLayer?: Array<Record<string, string>>;
+    turnstile?: { reset: () => void };
+  };
+
+  interface NewsletterResult {
+    error?: string;
+  }
+
+  const w = window as ExtendedWindow;
+
+  function initNewsletterForms(): void {
+    document.querySelectorAll('form[data-newsletter-form]').forEach((form) => {
+      if (!(form instanceof HTMLFormElement)) return;
+      if (form.dataset.newsletterBound === '1') return;
+      form.dataset.newsletterBound = '1';
       let submissionKey = '';
-      form.addEventListener('submit', async function (e) {
+      form.addEventListener('submit', async (e) => {
         e.preventDefault();
-        const status = form.querySelector('[data-newsletter-status]');
+        const status = form.querySelector('[data-newsletter-status]') as HTMLElement | null;
         if (!status) return;
         status.classList.add('hidden');
         // Browser autofill mirrors the user's email into the hidden honeypot field
@@ -69,14 +85,14 @@ const {
         // filter and silently drops real submissions. Clear it before collecting
         // the form data; Turnstile remains the actual gate against bots.
         const honeypotEl = form.querySelector('input[name="email_confirm"]');
-        if (honeypotEl) honeypotEl.value = '';
+        if (honeypotEl instanceof HTMLInputElement) honeypotEl.value = '';
 
         const fd = new FormData(form);
         // Attribution + idempotency payload (conversion event stays inline, no thank-you page).
         const urlParams = new URLSearchParams(window.location.search);
-        let storedUtm = {};
+        let storedUtm: Record<string, string> = {};
         try {
-          storedUtm = JSON.parse(sessionStorage.getItem('olagoon_utm') || '{}');
+          storedUtm = JSON.parse(sessionStorage.getItem('olagoon_utm') || '{}') as Record<string, string>;
         } catch {
           /* keep default */
         }
@@ -93,26 +109,30 @@ const {
         fd.append('submissionKey', submissionKey);
         try {
           const res = await fetch('/api/contact', { method: 'POST', body: fd });
-          const data = await res.json();
+          const data = (await res.json()) as NewsletterResult;
           if (res.ok) {
             status.textContent = 'Thanks for subscribing! Check your inbox for confirmation.';
             status.className = 'mt-3 text-sm text-green-600 dark:text-green-400';
-            window.dataLayer = window.dataLayer || [];
-            window.dataLayer.push({ event: 'generate_lead', form_type: 'newsletter' });
+            const dataLayer = w.dataLayer ?? [];
+            dataLayer.push({ event: 'generate_lead', form_type: 'newsletter' });
+            w.dataLayer = dataLayer;
             form.reset();
             submissionKey = '';
           } else {
-            if (window.turnstile) window.turnstile.reset();
-            status.textContent = data?.error || 'Something went wrong. Please try again.';
+            if (w.turnstile) w.turnstile.reset();
+            status.textContent = data.error || 'Something went wrong. Please try again.';
             status.className = 'mt-3 text-sm text-red-600 dark:text-red-400';
           }
         } catch {
-          if (window.turnstile) window.turnstile.reset();
+          if (w.turnstile) w.turnstile.reset();
           status.textContent = 'Network error. Please try again.';
           status.className = 'mt-3 text-sm text-red-600 dark:text-red-400';
         }
         status.classList.remove('hidden');
       });
     });
-  })();
+  }
+
+  initNewsletterForms();
+  document.addEventListener('astro:after-swap', initNewsletterForms);
 </script>
