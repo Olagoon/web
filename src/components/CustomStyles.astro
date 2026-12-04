@@ -1,6 +1,12 @@
 ---
 import '@fontsource-variable/inter';
+// Same hashed URL the fontsource CSS references (Vite dedupes by file path):
+// preloading it lets the primary UI font arrive with the first render instead
+// of waiting for CSSOM construction to discover the @font-face src.
+import interLatinWoff2 from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 ---
+
+<link rel="preload" href={interLatinWoff2} as="font" type="font/woff2" crossorigin />
 
 <style is:inline>
   :root {
