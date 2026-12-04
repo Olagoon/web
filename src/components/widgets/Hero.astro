@@ -1,6 +1,7 @@
 ---
 import Image from '~/components/common/Image.astro';
 import Button from '~/components/ui/Button.astro';
+import { responsiveImageSize } from '~/lib/responsive-assets';
 
 import type { Hero as Props } from '~/types';
 
@@ -78,12 +79,26 @@ const {
           image && (
             <div class="relative m-auto max-w-5xl">
               {typeof image === 'string' ? (
-                <Fragment set:html={image} />
+                image.trim().startsWith('<') ? (
+                  <Fragment set:html={image} />
+                ) : (
+                  <Image
+                    class="mx-auto rounded-md w-full"
+                    src={image.trim()}
+                    alt=""
+                    widths={[480, 768, 1200, 1920]}
+                    sizes="(max-width: 767px) 100vw, (max-width: 1023px) 768px, 1024px"
+                    loading="eager"
+                    fetchpriority="high"
+                    format="webp"
+                    {...responsiveImageSize(image.trim())}
+                  />
+                )
               ) : (
                 <Image
                   class="mx-auto rounded-md w-full"
-                  widths={[400, 768, 1024, 2040]}
-                  sizes="(max-width: 767px) 400px, (max-width: 1023px) 768px, (max-width: 2039px) 1024px, 2040px"
+                  widths={[480, 768, 1200, 1920]}
+                  sizes="(max-width: 767px) 100vw, (max-width: 1023px) 768px, 1024px"
                   loading="eager"
                   fetchpriority="high"
                   width={1024}
