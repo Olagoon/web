@@ -10,6 +10,8 @@ import { getPageContent, setPageContentData } from '~/i18n/page-content';
 import __pageData from '~/i18n/generated/pages/olagoon-story.ts';
 import { landingI18n as __landing } from '~/i18n/generated/landing/olagoon-story';
 import { withTrailingSlash } from '~/i18n/routing';
+import { assetUrl } from '~/lib/assets';
+import { responsiveImageSrcset } from '~/lib/responsive-assets';
 
 export async function getStaticPaths() {
   return Object.keys(languages).map((lang) => ({ params: { lang } }));
@@ -41,6 +43,8 @@ const metadata = {
 };
 const lh = (h: string) => (h ? withTrailingSlash(`/${lang}${h}`) : h);
 const ctaActions = cta.actions?.map((a: any) => ({ ...a, href: lh(a.href) }));
+const ctaBgImage = assetUrl('/images/olagoon/factory/olagoon-pool-design-meeting.webp');
+const ctaBgSrcset = responsiveImageSrcset(ctaBgImage);
 const crumbs = [{ name: t('nav.home'), href: `/${lang}/` }, { name: t('nav.olagoonStory') }];
 const statsData = stats.stats || [];
 const tSignals = trustSignals || {};
@@ -345,8 +349,20 @@ const growthParagraphs = contentGrowth.paragraphs || [];
 
   {
     cta.title && (
-      <section class="py-24 px-6 bg-gradient-to-br from-[#001830] to-[#003355] text-white text-center">
-        <div class="max-w-3xl mx-auto">
+      <section class="relative py-24 px-6 text-white text-center overflow-hidden">
+        <div class="absolute inset-0">
+          <img
+            src={ctaBgImage}
+            srcset={ctaBgSrcset}
+            sizes="100vw"
+            alt=""
+            class="w-full h-full object-cover"
+            loading="lazy"
+            aria-hidden="true"
+          />
+          <div class="absolute inset-0 bg-[#001830]/80" />
+        </div>
+        <div class="max-w-3xl mx-auto relative z-10">
           <h2 class="text-3xl md:text-4xl font-bold leading-tight" set:html={cta.title} />
           <p class="mt-4 text-lg text-white/70">{cta.subtitle}</p>
           {ctaActions?.length > 0 && (
