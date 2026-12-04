@@ -126,6 +126,13 @@ const matchesPath = (route: string, prefix: string): boolean => route === prefix
 export default defineConfig({
   output: 'static',
 
+  // ClientRouter is loaded site-wide; prefetch all links on hover/focus so
+  // navigation feels instant instead of paying a full document RTT per click.
+  prefetch: {
+    prefetchAll: true,
+    defaultStrategy: 'hover',
+  },
+
   integrations: [
     sitemap({
       filter: (page) => {
