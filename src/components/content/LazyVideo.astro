@@ -1,0 +1,63 @@
+---
+/**
+ * Lazy autoplaying muted loop video. Renders a poster image immediately and
+ * only attaches the video source once the element approaches the viewport
+ * (IntersectionObserver), so off-screen videos cost nothing on page load.
+ */
+import { assetUrl } from '~/lib/assets';
+
+interface Props {
+  src: string;
+  poster?: string;
+  class?: string;
+  label?: string;
+  ariaHidden?: boolean;
+}
+
+const { src, poster, class: className = '', label = '', ariaHidden = false } = Astro.props;
+---
+
+<video
+  class:list={className}
+  data-lazy-video
+  data-video-src={assetUrl(src)}
+  poster={poster ? assetUrl(poster) : undefined}
+  muted
+  loop
+  playsinline
+  preload="none"
+  aria-label={label || undefined}
+  aria-hidden={ariaHidden ? 'true' : undefined}></video>
+
+<script>
+  const videoObserver = new IntersectionObserver(
+    (entries) => {
+      for (const entry of entries) {
+        const video = entry.target as HTMLVideoElement;
+        if (entry.isIntersecting) {
+          const src = video.dataset.videoSrc;
+          if (src && !video.getAttribute('src')) {
+            video.src = src;
+            video.load();
+          }
+          video.play().catch(() => {});
+        } else {
+          video.pause();
+        }
+      }
+    },
+    { rootMargin: '200px' }
+  );
+
+  const bindLazyVideos = () => {
+    document.querySelectorAll('video[data-lazy-video]').forEach((el) => {
+      const video = el as HTMLVideoElement;
+      if (video.dataset.bound === '1') return;
+      video.dataset.bound = '1';
+      videoObserver.observe(video);
+    });
+  };
+
+  bindLazyVideos();
+  document.addEventListener('astro:after-swap', bindLazyVideos);
+</script>

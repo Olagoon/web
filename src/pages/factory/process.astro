@@ -1,6 +1,31 @@
 ---
 import Layout from '~/layouts/PageLayout.astro';
+import LazyVideo from '~/components/content/LazyVideo.astro';
 import { SITE } from 'astrowind:config';
+
+interface StepVideo {
+  src: string;
+  poster: string;
+  label: string;
+}
+
+const stepVideos: Record<string, StepVideo> = {
+  '01': {
+    src: '/images/olagoon/factory/videos/material-drop-stitch-inspection.mp4',
+    poster: '/images/olagoon/factory/videos/material-drop-stitch-inspection-poster.webp',
+    label: 'Raw drop-stitch fabric inspection',
+  },
+  '02': {
+    src: '/images/olagoon/factory/videos/cnc-oscillating-knife-pvc-cutting.mp4',
+    poster: '/images/olagoon/factory/videos/cnc-oscillating-knife-pvc-cutting-poster.webp',
+    label: 'CNC oscillating knife cutting PVC tarpaulin',
+  },
+  '04': {
+    src: '/images/olagoon/factory/videos/uv-flatbed-digital-printing.mp4',
+    poster: '/images/olagoon/factory/videos/uv-flatbed-digital-printing-poster.webp',
+    label: 'UV flatbed digital printing',
+  },
+};
 
 const crumbs = [{ name: 'Home', href: '/' }, { name: 'Factory', href: '/factory' }, { name: 'Production Process' }];
 
@@ -92,6 +117,16 @@ const steps = [
                 <span class="text-xs text-muted whitespace-nowrap shrink-0 mt-1">{s.duration}</span>
               </div>
               <p class="mt-2 text-muted leading-relaxed">{s.description}</p>
+              {stepVideos[s.step] && (
+                <div class="mt-5 max-w-[280px] rounded-xl overflow-hidden border border-gray-200 dark:border-gray-700">
+                  <LazyVideo
+                    src={stepVideos[s.step].src}
+                    poster={stepVideos[s.step].poster}
+                    label={stepVideos[s.step].label}
+                    class="block w-full h-auto"
+                  />
+                </div>
+              )}
             </div>
           </div>
         ))
