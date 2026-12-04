@@ -3,6 +3,7 @@
 export const prerender = true;
 
 import Layout from '~/layouts/PageLayout.astro';
+import LazyVideo from '~/components/content/LazyVideo.astro';
 import { BRAND } from '~/lib/seo/brand-os';
 import { languages } from '~/i18n/config';
 import { getUiForLang } from '~/i18n/generated/ui-all';
@@ -89,6 +90,13 @@ const growthParagraphs = contentGrowth.paragraphs || [];
   <section
     class="relative min-h-[75vh] flex items-center justify-center text-center text-white overflow-hidden bg-gradient-to-br from-[#001830] via-[#002d4a] to-[#003355]"
   >
+    <LazyVideo
+      src="/images/olagoon/story/pool-jump.mp4"
+      poster="/images/olagoon/story/pool-jump-poster.webp"
+      ariaHidden={true}
+      class="absolute inset-0 w-full h-full object-cover"
+    />
+    <div class="absolute inset-0 bg-gradient-to-b from-[#001830]/70 via-[#001830]/50 to-[#001830]/80"></div>
     <div class="relative z-10 max-w-5xl mx-auto px-6 py-24">
       <p class="text-sm font-medium tracking-[0.2em] uppercase text-white/60">{hero.tagline}</p>
       <h1 class="mt-6 text-4xl md:text-6xl font-bold tracking-tight leading-[1.1]">{hero.title}</h1>
