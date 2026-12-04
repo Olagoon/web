@@ -1,4 +1,6 @@
 ---
+import { responsiveImageSrcset } from '~/lib/responsive-assets';
+
 interface Slide {
   image: { src: string; alt?: string };
   tagline?: string;
@@ -39,6 +41,8 @@ const { id = 'hero-carousel', slides = [], autoplayInterval = 5000, isDark = fal
             {s.image?.src ? (
               <img
                 src={s.image.src}
+                srcset={responsiveImageSrcset(s.image.src)}
+                sizes="100vw"
                 alt={s.image.alt || s.title || ''}
                 class="absolute inset-0 w-full h-full object-cover"
                 loading={i === 0 ? 'eager' : 'lazy'}

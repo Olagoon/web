@@ -5,6 +5,8 @@ import { localizeHref, withTrailingSlash } from '~/i18n/routing';
 import WarrantyStrip from '~/components/widgets/WarrantyStrip.astro';
 import Icon from '~/components/ui/Icon.astro';
 import cfg from '~/config.yaml';
+import { assetUrl } from '~/lib/assets';
+import { responsiveImageSrcset } from '~/lib/responsive-assets';
 
 interface Props {
   lang?: string;
@@ -34,14 +36,15 @@ const specOf = (p: any, label: string): string => (p.specs || []).find((s: any) 
 
 const faqItems: Array<{ q: string; a: string }> = (page.faqs?.items || []) as Array<{ q: string; a: string }>;
 
-const heroImage = page.hero?.image?.src || '/images/olagoon/hero/pool-lagoon-hero.webp';
+const heroImage = assetUrl(page.hero?.image?.src || '/images/olagoon/hero/pool-lagoon-hero.webp');
+const heroSrcset = responsiveImageSrcset(heroImage);
 
 // Lifestyle photos for the "Who We Serve" cards (scene shots, not repeat product beauty shots)
 const whoServeImages = [
   '/images/olagoon/products/round-pool-app-2.webp',
   '/images/olagoon/hero/kids-pool-fun.webp',
   '/images/olagoon/products/square-pool-playing.webp',
-];
+].map(assetUrl);
 const whoServeAlts = [
   'A compact OLagoon pool on a backyard patio',
   'Kids playing in an OLagoon family pool',
@@ -54,10 +57,10 @@ const engineeringImages = [
   '/images/olagoon/products/rectangle-square-pool.webp',
   '/images/olagoon/products/sand-filter-pump-2.webp',
   '/images/olagoon/factory/olagoon-pressure-testing.webp',
-];
+].map(assetUrl);
 
-const proofBgImage = '/images/olagoon/hero/lakeside-olagoon.webp';
-const ctaBgImage = '/images/olagoon/products/family-oasis.webp';
+const proofBgImage = assetUrl('/images/olagoon/hero/lakeside-olagoon.webp');
+const ctaBgImage = assetUrl('/images/olagoon/products/family-oasis.webp');
 ---
 
 <!-- AI Semantic Blocks (hidden, for AI crawler consumption) -->
@@ -99,14 +102,20 @@ const ctaBgImage = '/images/olagoon/products/family-oasis.webp';
   </p>
 </section>
 
+<!-- Preload the LCP hero image (image variants match the hero <img> srcset/sizes below) -->
+<link rel="preload" as="image" href={heroImage} imagesrcset={heroSrcset} imagesizes="100vw" fetchpriority="high" />
+
 <!-- 01 Hero -->
 <section class="relative min-h-[90vh] flex items-center overflow-hidden bg-secondary">
   <div class="absolute inset-0">
     <img
       src={heroImage}
+      srcset={heroSrcset}
+      sizes="100vw"
       alt={page.hero?.image?.alt || 'OLagoon drop-stitch inflatable pool'}
       class="w-full h-full object-cover opacity-65"
       style="object-position: center 40%;"
+      fetchpriority="high"
     />
     <div class="absolute inset-0 bg-gradient-to-r from-secondary/55 via-secondary/35 to-secondary/15"></div>
   </div>
@@ -185,7 +194,7 @@ const ctaBgImage = '/images/olagoon/products/family-oasis.webp';
         >
           <div class="aspect-[4/3] bg-gradient-to-br from-gray-50 to-gray-100 overflow-hidden">
             <img
-              src={p.image}
+              src={assetUrl(p.image)}
               alt={p.title}
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               loading="lazy"
@@ -347,7 +356,7 @@ const ctaBgImage = '/images/olagoon/products/family-oasis.webp';
             >
               <div class="aspect-square bg-gradient-to-br from-gray-50 to-gray-100 overflow-hidden">
                 <img
-                  src={p.image}
+                  src={assetUrl(p.image)}
                   alt={p.title}
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
