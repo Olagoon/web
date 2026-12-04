@@ -56,7 +56,7 @@ async function processImage(source) {
     if (!isFreshVariant(destination, sourceMtime)) {
       await sharp(source)
         .resize({ width, fit: 'inside', withoutEnlargement: true })
-        .webp({ quality: 82, effort: 5 })
+        .webp({ quality: 75, effort: 5 })
         .toFile(destination);
     }
     entry.variants.push({ width, path: sitePath(destination) });
