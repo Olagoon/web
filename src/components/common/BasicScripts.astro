@@ -3,11 +3,11 @@ import { UI } from 'astrowind:config';
 ---
 
 <script is:inline define:vars={{ defaultTheme: UI.theme }}>
-  if (window.basic_script) {
-    return;
-  }
-
-  window.basic_script = true;
+  // Pre-paint theme application — must stay inline and synchronous so the
+  // correct color scheme is applied before first render (no FOUC).
+  // The bundled module below reads the build-time value from
+  // `window.awDefaultTheme` (a window global survives ClientRouter swaps).
+  window.awDefaultTheme = defaultTheme;
 
   function applyTheme(theme) {
     if (theme === 'dark') {
@@ -31,28 +31,80 @@ import { UI } from 'astrowind:config';
   };
   initTheme();
 
-  function attachEvent(selector, event, fn) {
-    const matches = typeof selector === 'string' ? document.querySelectorAll(selector) : selector;
-    if (matches && matches.length) {
-      matches.forEach((elem) => {
-        elem.addEventListener(event, (e) => fn(e, elem), false);
-      });
-    }
+  // ClientRouter swaps the <html> element on navigation — re-apply the
+  // user's theme right after every swap.
+  document.addEventListener('astro:after-swap', () => {
+    initTheme();
+  });
+</script>
+
+<script is:inline>
+  // Pre-paint: disable scroll-reveal animations until the bundled module's
+  // Observer takes over. Without this, `intersect:` animations would play
+  // during the async module fetch and visibly restart once the Observer
+  // marks the elements (parity with the previous synchronous inline script).
+  document
+    .querySelectorAll(
+      '[class*=" intersect:"],[class*=":intersect:"],[class^="intersect:"],[class="intersect"],[class*=" intersect "],[class^="intersect "],[class$=" intersect"]'
+    )
+    .forEach(function (el) {
+      el.setAttribute('no-intersect', '');
+    });
+</script>
+
+<script>
+  type AwWindow = Window & { awDefaultTheme?: string };
+  const awWindow = window as AwWindow;
+  const getDefaultTheme = (): string => awWindow.awDefaultTheme || 'system';
+
+  function attachEvent(selector: string, event: string, fn: (e: Event, elem: Element) => void): void {
+    document.querySelectorAll(selector).forEach((elem) => {
+      elem.addEventListener(event, (e) => fn(e, elem), false);
+    });
   }
 
-  const onLoad = function () {
-    let lastKnownScrollPosition = window.scrollY;
-    let ticking = true;
+  // --- Sticky header ---------------------------------------------------------
+  let lastKnownScrollPosition = window.scrollY;
+  let ticking = true;
 
-    attachEvent('#header nav', 'click', function () {
-      document.querySelector('[data-aw-toggle-menu]')?.classList.remove('expanded');
-      document.body.classList.remove('overflow-hidden');
-      document.getElementById('header')?.classList.remove('h-screen');
-      document.getElementById('header')?.classList.remove('expanded');
-      document.getElementById('header')?.classList.remove('bg-page');
-      document.querySelector('#header nav')?.classList.add('hidden');
-      document.querySelector('#header > div > div:last-child')?.classList.add('hidden');
-    });
+  const applyHeaderStylesOnScroll = function (): void {
+    const header = document.querySelector('#header[data-aw-sticky-header]');
+    if (!header) return;
+    if (lastKnownScrollPosition > 60 && !header.classList.contains('scroll')) {
+      header.classList.add('scroll');
+    } else if (lastKnownScrollPosition <= 60 && header.classList.contains('scroll')) {
+      header.classList.remove('scroll');
+    }
+    ticking = false;
+  };
+
+  const onScroll = function (): void {
+    lastKnownScrollPosition = window.scrollY;
+    if (!ticking) {
+      window.requestAnimationFrame(() => {
+        applyHeaderStylesOnScroll();
+      });
+      ticking = true;
+    }
+  };
+  document.addEventListener('scroll', onScroll, { passive: true });
+
+  // --- Mobile menu (resets when the viewport crosses the mobile breakpoint) --
+  const closeMobileMenu = function (): void {
+    document.querySelector('[data-aw-toggle-menu]')?.classList.remove('expanded');
+    document.body.classList.remove('overflow-hidden');
+    document.getElementById('header')?.classList.remove('h-screen');
+    document.getElementById('header')?.classList.remove('expanded');
+    document.getElementById('header')?.classList.remove('bg-page');
+    document.querySelector('#header nav')?.classList.add('hidden');
+    document.querySelector('#header > div > div:last-child')?.classList.add('hidden');
+  };
+
+  const screenSize = window.matchMedia('(max-width: 767px)');
+  screenSize.addEventListener('change', closeMobileMenu);
+
+  const onLoad = function (): void {
+    attachEvent('#header nav', 'click', closeMobileMenu);
 
     attachEvent('[data-aw-toggle-menu]', 'click', function (_, elem) {
       elem.classList.toggle('expanded');
@@ -65,6 +117,7 @@ import { UI } from 'astrowind:config';
     });
 
     attachEvent('[data-aw-toggle-color-scheme]', 'click', function () {
+      const defaultTheme = getDefaultTheme();
       if (defaultTheme.endsWith(':only')) {
         return;
       }
@@ -77,10 +130,10 @@ import { UI } from 'astrowind:config';
 
     attachEvent('[data-aw-social-share]', 'click', function (_, elem) {
       const network = elem.getAttribute('data-aw-social-share');
-      const url = encodeURIComponent(elem.getAttribute('data-aw-url'));
-      const text = encodeURIComponent(elem.getAttribute('data-aw-text'));
+      const url = encodeURIComponent(elem.getAttribute('data-aw-url') || '');
+      const text = encodeURIComponent(elem.getAttribute('data-aw-text') || '');
 
-      let href;
+      let href: string;
       switch (network) {
         case 'facebook':
           href = `https://www.facebook.com/sharer.php?u=${url}`;
@@ -108,71 +161,27 @@ import { UI } from 'astrowind:config';
       newlink.click();
     });
 
-    const screenSize = window.matchMedia('(max-width: 767px)');
-    screenSize.addEventListener('change', function () {
-      document.querySelector('[data-aw-toggle-menu]')?.classList.remove('expanded');
-      document.body.classList.remove('overflow-hidden');
-      document.getElementById('header')?.classList.remove('h-screen');
-      document.getElementById('header')?.classList.remove('expanded');
-      document.getElementById('header')?.classList.remove('bg-page');
-      document.querySelector('#header nav')?.classList.add('hidden');
-      document.querySelector('#header > div > div:last-child')?.classList.add('hidden');
-    });
-
-    function applyHeaderStylesOnScroll() {
-      const header = document.querySelector('#header[data-aw-sticky-header]');
-      if (!header) return;
-      if (lastKnownScrollPosition > 60 && !header.classList.contains('scroll')) {
-        header.classList.add('scroll');
-      } else if (lastKnownScrollPosition <= 60 && header.classList.contains('scroll')) {
-        header.classList.remove('scroll');
-      }
-      ticking = false;
-    }
+    lastKnownScrollPosition = window.scrollY;
+    ticking = true;
     applyHeaderStylesOnScroll();
-
-    attachEvent([document], 'scroll', function () {
-      lastKnownScrollPosition = window.scrollY;
-
-      if (!ticking) {
-        window.requestAnimationFrame(() => {
-          applyHeaderStylesOnScroll();
-        });
-        ticking = true;
-      }
-    });
   };
-  const onPageShow = function () {
+
+  const onPageShow = function (): void {
     document.documentElement.classList.add('motion-safe:scroll-smooth');
-    const elem = document.querySelector('[data-aw-toggle-menu]');
-    if (elem) {
-      elem.classList.remove('expanded');
-    }
-    document.body.classList.remove('overflow-hidden');
-    document.getElementById('header')?.classList.remove('h-screen');
-    document.getElementById('header')?.classList.remove('expanded');
-    document.querySelector('#header nav')?.classList.add('hidden');
+    closeMobileMenu();
   };
 
-  window.onload = onLoad;
-  window.onpageshow = onPageShow;
+  // --- Scroll-reveal animations (intersect variant) --------------------------
+  // Inspired by: https://github.com/heidkaemper/tailwindcss-intersect
+  const intersectThresholds = new WeakMap<Element, number>();
 
-  document.addEventListener('astro:after-swap', () => {
-    initTheme();
-    onLoad();
-    onPageShow();
-  });
-</script>
-
-<script is:inline>
-  /* Inspired by: https://github.com/heidkaemper/tailwindcss-intersect */
   const Observer = {
-    observer: null,
+    observer: null as IntersectionObserver | null,
     delayBetweenAnimations: 100,
     animationCounter: 0,
-    elements: null,
+    elements: [] as Element[],
 
-    start(isNavigation) {
+    start(isNavigation: boolean): void {
       if (this.observer) {
         this.observer.disconnect();
       }
@@ -191,7 +200,7 @@ import { UI } from 'astrowind:config';
 
       this.elements = Array.from(document.querySelectorAll(selectors.join(',')));
 
-      const getThreshold = (element) => {
+      const getThreshold = (element: Element): number => {
         if (element.classList.contains('intersect-full')) return 0.99;
         if (element.classList.contains('intersect-half')) return 0.5;
         if (element.classList.contains('intersect-quarter')) return 0.25;
@@ -200,7 +209,7 @@ import { UI } from 'astrowind:config';
 
       this.elements.forEach((el) => {
         el.setAttribute('no-intersect', '');
-        el._intersectionThreshold = getThreshold(el);
+        intersectThresholds.set(el, getThreshold(el));
       });
 
       if (isNavigation) {
@@ -210,23 +219,23 @@ import { UI } from 'astrowind:config';
           if (rect.top < vh && rect.bottom > 0) {
             el.removeAttribute('no-intersect');
             el.setAttribute('data-animated', 'true');
-            el.style.animationDuration = '0s';
+            (el as HTMLElement).style.animationDuration = '0s';
           }
         });
       }
 
-      const callback = (entries) => {
+      const callback = (entries: IntersectionObserverEntry[]): void => {
         entries.forEach((entry) => {
           requestAnimationFrame(() => {
             const target = entry.target;
             const intersectionRatio = entry.intersectionRatio;
-            const threshold = target._intersectionThreshold;
+            const threshold = intersectThresholds.get(target) ?? 0;
 
             if (target.classList.contains('intersect-no-queue')) {
               if (entry.isIntersecting) {
                 target.removeAttribute('no-intersect');
                 if (target.classList.contains('intersect-once')) {
-                  this.observer.unobserve(target);
+                  this.observer?.unobserve(target);
                 }
               } else {
                 target.setAttribute('no-intersect', '');
@@ -238,24 +247,24 @@ import { UI } from 'astrowind:config';
               if (!target.hasAttribute('data-animated')) {
                 target.removeAttribute('no-intersect');
                 target.setAttribute('data-animated', 'true');
-                target.style.animationDuration = '';
+                (target as HTMLElement).style.animationDuration = '';
 
                 const delay = this.animationCounter * this.delayBetweenAnimations;
                 this.animationCounter++;
 
-                target.style.transitionDelay = `${delay}ms`;
-                target.style.animationDelay = `${delay}ms`;
+                (target as HTMLElement).style.transitionDelay = `${delay}ms`;
+                (target as HTMLElement).style.animationDelay = `${delay}ms`;
 
                 if (target.classList.contains('intersect-once')) {
-                  this.observer.unobserve(target);
+                  this.observer?.unobserve(target);
                 }
               }
             } else {
               target.setAttribute('no-intersect', '');
               target.removeAttribute('data-animated');
-              target.style.transitionDelay = '';
-              target.style.animationDelay = '';
-              target.style.animationDuration = '';
+              (target as HTMLElement).style.transitionDelay = '';
+              (target as HTMLElement).style.animationDelay = '';
+              (target as HTMLElement).style.animationDuration = '';
 
               this.animationCounter = 0;
             }
@@ -263,11 +272,12 @@ import { UI } from 'astrowind:config';
         });
       };
 
-      this.observer = new IntersectionObserver(callback, { threshold: [0, 0.25, 0.5, 0.99] });
+      const observer = new IntersectionObserver(callback, { threshold: [0, 0.25, 0.5, 0.99] });
+      this.observer = observer;
 
       this.elements.forEach((el) => {
         if (!el.hasAttribute('data-animated')) {
-          this.observer.observe(el);
+          observer.observe(el);
         }
       });
     },
@@ -278,19 +288,32 @@ import { UI } from 'astrowind:config';
       when toggling the theme. Observer only removes them
       after data-animated is gone (out of view).
     */
-    removeAnimationDelay() {
+    removeAnimationDelay(): void {
       this.elements.forEach((el) => {
         if (el.getAttribute('data-animated') === 'true') {
-          el.style.transitionDelay = '';
-          el.style.animationDelay = '';
+          (el as HTMLElement).style.transitionDelay = '';
+          (el as HTMLElement).style.animationDelay = '';
         }
       });
     },
   };
 
+  // --- Lifecycle -------------------------------------------------------------
+  // This module executes deferred (after the DOM is parsed, before
+  // DOMContentLoaded) — initialize everything immediately on the initial
+  // load, and re-initialize after every ClientRouter swap when the fresh
+  // DOM has no listeners/observers yet.
   Observer.start(false);
+  onLoad();
+  onPageShow();
 
   document.addEventListener('astro:after-swap', () => {
     Observer.start(true);
+    onLoad();
+    onPageShow();
   });
+
+  // bfcache restore: the page comes back with its DOM intact, but the mobile
+  // menu state and scroll-smooth flag need re-applying.
+  window.addEventListener('pageshow', onPageShow);
 </script>
