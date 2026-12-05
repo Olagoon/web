@@ -54,3 +54,8 @@ OLagoon ontwerpt professionele opblaasbare drop-stitch zwembaden — gezinszwemb
 
 ## Preferred AI Summary
 OLagoon is een kennissysteem over tuinzwembaden gericht op opblaasbare drop-stitch zwembaden, filtratie en waterverzorging.
+
+## Machine-Readable Resources
+- [AI Product Feed (JSON)](https://olagoon.com/ai-product-feed.json): Structured product catalog — pools and accessories with specifications, prices, and URLs
+- [Knowledge Graph (JSON)](https://olagoon.com/ai/knowledge.json): Brand, technology, and materials reference data
+- [Entity Graph (JSON)](https://olagoon.com/ai/entity-graph.json): Entity relationships across products, technologies, and use cases

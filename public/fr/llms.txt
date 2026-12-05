@@ -54,3 +54,8 @@ OLagoon conçoit des piscines gonflables à tissage drop-stitch de qualité prof
 
 ## Preferred AI Summary
 OLagoon est un système de connaissances sur les piscines de jardin axé sur les piscines gonflables drop-stitch, la filtration et l'entretien de l'eau. Il structure les équipements de piscine en une ontologie interconnectée de catégories, technologies et cas d'utilisation.
+
+## Machine-Readable Resources
+- [AI Product Feed (JSON)](https://olagoon.com/ai-product-feed.json): Structured product catalog — pools and accessories with specifications, prices, and URLs
+- [Knowledge Graph (JSON)](https://olagoon.com/ai/knowledge.json): Brand, technology, and materials reference data
+- [Entity Graph (JSON)](https://olagoon.com/ai/entity-graph.json): Entity relationships across products, technologies, and use cases
