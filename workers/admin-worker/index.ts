@@ -12,6 +12,8 @@ interface Env {
 }
 
 const SESSION_DURATION = 24 * 60 * 60 * 1000;
+const JWT_ISSUER = 'olagoon-admin';
+const JWT_AUDIENCE = 'olagoon-admin';
 
 const CORS = {
   'Access-Control-Allow-Origin': 'https://olagoon.com',
@@ -19,16 +21,137 @@ const CORS = {
   'Access-Control-Allow-Headers': 'Content-Type, Authorization',
 };
 
+// --- Content-safety configuration -------------------------------------------------
+// The CMS may only touch known content locations. Anything outside these prefixes
+// (workflows, workers, functions, package.json, app code, ...) is rejected before
+// a GitHub API call is ever made.
+const ALLOWED_PATH_PREFIXES = [
+  'src/config.yaml', // site/branding config edited by /keystatic/branding
+  'src/content/news/',
+  'src/content/products/',
+  'src/data/case-use/',
+  'src/data/contact/',
+  'src/data/pages/',
+  'src/data/post/',
+  'src/data/product/',
+  'src/data/product-texts/',
+  'src/data/site/',
+  'src/data/technology/',
+];
+
+const ALLOWED_EXTENSIONS = new Set(['yaml', 'yml', 'md', 'mdx', 'json']);
+const ALLOWED_BRANCHES = new Set(['main', 'master', 'draft']);
+const MAX_CONTENT_CHARS = 1_000_000; // ~1 MB of text before base64 expansion
+
+// --- Login rate limiting (best-effort, per isolate) --------------------------------
+const LOGIN_WINDOW_MS = 15 * 60 * 1000;
+const LOGIN_MAX_FAILURES = 5;
+const loginFailures = new Map<string, number[]>();
+
+export function isLoginRateLimited(ip: string, now = Date.now()): boolean {
+  if (!ip) return false;
+  const hits = (loginFailures.get(ip) || []).filter((t) => now - t < LOGIN_WINDOW_MS);
+  loginFailures.set(ip, hits);
+  return hits.length >= LOGIN_MAX_FAILURES;
+}
+
+export function recordLoginFailure(ip: string, now = Date.now()): void {
+  if (!ip) return;
+  const hits = (loginFailures.get(ip) || []).filter((t) => now - t < LOGIN_WINDOW_MS);
+  hits.push(now);
+  loginFailures.set(ip, hits);
+}
+
+// --- Path / branch validation -------------------------------------------------------
+export function normalizeRepoPath(raw: unknown): string | null {
+  if (typeof raw !== 'string') return null;
+  const p = raw.trim().replace(/\\/g, '/').replace(/^\.\//, '').replace(/^\/+/, '');
+  if (!p || p.includes('\0')) return null;
+  const segments = p.split('/');
+  if (segments.some((s) => s === '' || s === '.' || s === '..')) return null;
+  return p;
+}
+
+export function isAllowedPath(path: string): boolean {
+  const prefixed = ALLOWED_PATH_PREFIXES.some((prefix) =>
+    prefix.endsWith('/') ? path.startsWith(prefix) : path === prefix
+  );
+  if (!prefixed) return false;
+  const dot = path.lastIndexOf('.');
+  if (dot <= path.lastIndexOf('/')) return false; // no extension
+  return ALLOWED_EXTENSIONS.has(path.slice(dot + 1).toLowerCase());
+}
+
+export function isAllowedBranch(branch: unknown): boolean {
+  return typeof branch === 'string' && ALLOWED_BRANCHES.has(branch);
+}
+
+export function allowedBranchOr(branch: unknown, fallback: string): string | null {
+  if (branch === undefined || branch === null || branch === '') return fallback;
+  if (typeof branch === 'string' && isAllowedBranch(branch)) return branch;
+  return null;
+}
+
+// --- Password verification ----------------------------------------------------------
+// Supports two stored formats for ADMIN_PASSWORD_HASH:
+//   1. pbkdf2$<iterations>$<saltHex>$<hashHex>  — recommended (generate with
+//      `node scripts/hash-admin-password.mjs <password>`)
+//   2. legacy plaintext — kept so already-configured secrets keep working; rotate
+//      to format 1 at the next convenient maintenance window.
+export async function verifyAdminPassword(submitted: string, stored: string): Promise<boolean> {
+  if (typeof submitted !== 'string' || typeof stored !== 'string' || !stored) return false;
+  if (stored.startsWith('pbkdf2$')) {
+    const parts = stored.split('$');
+    if (parts.length !== 4) return false;
+    const iterations = Number(parts[1]);
+    if (!Number.isInteger(iterations) || iterations < 10_000 || iterations > 1_000_000) return false;
+    try {
+      const salt = hexToBytes(parts[2]);
+      const expected = hexToBytes(parts[3]);
+      const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(submitted), 'PBKDF2', false, [
+        'deriveBits',
+      ]);
+      const derived = new Uint8Array(
+        await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations }, key, expected.length * 8)
+      );
+      return timingSafeEqual(derived, expected);
+    } catch {
+      return false;
+    }
+  }
+  return submitted === stored;
+}
+
+function hexToBytes(hex: string): Uint8Array<ArrayBuffer> {
+  const clean = hex.trim();
+  if (clean.length === 0 || clean.length % 2 !== 0 || /[^0-9a-fA-F]/.test(clean)) {
+    throw new Error('invalid hex');
+  }
+  const bytes = new Uint8Array(clean.length / 2);
+  for (let i = 0; i < bytes.length; i++) {
+    bytes[i] = parseInt(clean.slice(i * 2, i * 2 + 2), 16);
+  }
+  return bytes;
+}
+
+function timingSafeEqual(a: Uint8Array, b: Uint8Array): boolean {
+  if (a.length !== b.length) return false;
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) diff |= a[i] ^ b[i];
+  return diff === 0;
+}
+
+// --- Helpers -----------------------------------------------------------------------
 function json(body: unknown, status = 200): Response {
   return new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', ...CORS } });
 }
 
 function getSecret(env: Env): Uint8Array {
-  return new TextEncoder().encode(env.SESSION_SECRET || 'fallback-secret-change-me');
+  return new TextEncoder().encode(env.SESSION_SECRET || '');
 }
 
 function getSecretStr(env: Env): string {
-  return env.SESSION_SECRET || 'fallback-secret-change-me';
+  return env.SESSION_SECRET || '';
 }
 
 // Legacy HMAC token format used by Astro SSR pages (src/lib/auth.ts)
@@ -39,7 +162,6 @@ async function createSessionToken(username: string, env: Env): Promise<string> {
   const encoder = new TextEncoder();
   const hmacKey = encoder.encode(key);
   const msg = encoder.encode(payload);
-  // Simple HMAC-SHA256 using Web Crypto API
   return crypto.subtle
     .importKey('raw', hmacKey, { name: 'HMAC', hash: 'SHA-256' }, false, ['sign'])
     .then((importedKey) => crypto.subtle.sign('HMAC', importedKey, msg))
@@ -77,6 +199,7 @@ export default {
         );
       }
       if (path.startsWith('/api/admin/')) {
+        if (!env.SESSION_SECRET) return json({ error: 'Admin auth not configured' }, 503);
         const session = await authenticate(request, env);
         if (!session) return json({ error: 'Unauthorized' }, 401);
         return await handleAdmin(request, env, path);
@@ -89,26 +212,48 @@ export default {
 };
 
 async function handleLogin(request: Request, env: Env): Promise<Response> {
-  const { username, password } = (await request.json()) as any;
-  if (username !== (env.ADMIN_USERNAME || 'admin') || password !== (env.ADMIN_PASSWORD_HASH || 'admin')) {
+  const ip = request.headers.get('cf-connecting-ip') || '';
+  if (isLoginRateLimited(ip)) {
+    return json({ error: 'Too many failed attempts — try again later.' }, 429);
+  }
+
+  if (!env.SESSION_SECRET || !env.ADMIN_USERNAME || !env.ADMIN_PASSWORD_HASH) {
+    console.error('Admin login refused: SESSION_SECRET / ADMIN_USERNAME / ADMIN_PASSWORD_HASH must all be configured');
+    return json({ error: 'Admin auth not configured' }, 503);
+  }
+
+  let body: any;
+  try {
+    body = await request.json();
+  } catch {
+    return json({ error: 'Invalid JSON body' }, 400);
+  }
+  const username = typeof body?.username === 'string' ? body.username : '';
+  const password = typeof body?.password === 'string' ? body.password : '';
+
+  const valid = username === env.ADMIN_USERNAME && (await verifyAdminPassword(password, env.ADMIN_PASSWORD_HASH));
+  if (!valid) {
+    recordLoginFailure(ip);
     return json({ error: 'Invalid credentials' }, 401);
   }
 
   const jwtToken = await new SignJWT({ role: 'admin', sub: username })
     .setProtectedHeader({ alg: 'HS256' })
     .setIssuedAt()
+    .setIssuer(JWT_ISSUER)
+    .setAudience(JWT_AUDIENCE)
     .setExpirationTime('24h')
     .sign(getSecret(env));
 
   const sessionToken = await createSessionToken(username, env);
-  const body = JSON.stringify({ token: jwtToken, user: { username, role: 'admin' }, success: true });
+  const resBody = JSON.stringify({ token: jwtToken, user: { username, role: 'admin' }, success: true });
   const headers = new Headers({ 'Content-Type': 'application/json', ...CORS });
   headers.append(
     'Set-Cookie',
     `ks-admin-session=${sessionToken}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=86400`
   );
   headers.append('Set-Cookie', `ks-auth=1; Path=/; Secure; SameSite=Lax; Max-Age=86400`);
-  return new Response(body, { status: 200, headers });
+  return new Response(resBody, { status: 200, headers });
 }
 
 function handleLogout(): Response {
@@ -145,8 +290,12 @@ async function authenticate(request: Request, env: Env): Promise<{ sub: string; 
   const auth = request.headers.get('Authorization');
   if (auth?.startsWith('Bearer ')) {
     try {
-      const { payload } = await jwtVerify(auth.slice(7), getSecret(env));
-      return payload as any;
+      const { payload } = await jwtVerify(auth.slice(7), getSecret(env), {
+        issuer: JWT_ISSUER,
+        audience: JWT_AUDIENCE,
+      });
+      if (payload.role !== 'admin' || typeof payload.sub !== 'string') return null;
+      return { sub: payload.sub, role: 'admin' };
     } catch {
       return null;
     }
@@ -160,16 +309,25 @@ async function authenticate(request: Request, env: Env): Promise<{ sub: string; 
   return null;
 }
 
+function repoPathError(): Response {
+  return json({ error: 'Path is not allowed' }, 403);
+}
+
+function branchError(): Response {
+  return json({ error: 'Branch is not allowed' }, 403);
+}
+
 async function handleAdmin(request: Request, env: Env, path: string): Promise<Response> {
   const token = env.GITHUB_TOKEN;
   if (!token) return json({ error: 'GitHub token not configured' }, 500);
 
-  const owner = env.GITHUB_OWNER || 'OLagoon';
+  const owner = env.GITHUB_OWNER || 'olagoon';
   const repo = env.GITHUB_REPO || 'official';
   const api = `https://api.github.com/repos/${owner}/${repo}`;
 
   if (path === '/api/admin/list' && request.method === 'GET') {
-    const dir = urlParam(request, 'dir') || 'src/content/news';
+    const dir = normalizeRepoPath(urlParam(request, 'dir') || 'src/content/news');
+    if (!dir || !isAllowedPath(dir)) return repoPathError();
     const res = await fetch(`${api}/contents/${dir}`, {
       headers: { Authorization: `Bearer ${token}`, 'User-Agent': 'olagoon-admin' },
     });
@@ -178,8 +336,10 @@ async function handleAdmin(request: Request, env: Env, path: string): Promise<Re
   }
 
   if (path === '/api/admin/read' && request.method === 'GET') {
-    const filePath = urlParam(request, 'path') || '';
-    const branch = urlParam(request, 'branch') || 'main';
+    const filePath = normalizeRepoPath(urlParam(request, 'path'));
+    if (!filePath || !isAllowedPath(filePath)) return repoPathError();
+    const branch = allowedBranchOr(urlParam(request, 'branch'), 'main');
+    if (!branch) return branchError();
     const format = urlParam(request, 'format');
     const readUrl = `${api}/contents/${filePath}${branch !== 'main' ? `?ref=${branch}` : ''}`;
     const res = await fetch(readUrl, { headers: { Authorization: `Bearer ${token}`, 'User-Agent': 'olagoon-admin' } });
@@ -219,14 +379,21 @@ async function handleAdmin(request: Request, env: Env, path: string): Promise<Re
   }
 
   if (path === '/api/admin/create' && request.method === 'POST') {
-    const { path: filePath, content, message, branch } = (await request.json()) as any;
+    const body = (await request.json()) as any;
+    const filePath = normalizeRepoPath(body?.path);
+    if (!filePath || !isAllowedPath(filePath)) return repoPathError();
+    const branch = allowedBranchOr(body?.branch, 'main');
+    if (!branch) return branchError();
+    if (typeof body?.content !== 'string' || body.content.length > MAX_CONTENT_CHARS) {
+      return json({ error: 'Invalid or oversized content' }, 400);
+    }
     const res = await fetch(`${api}/contents/${filePath}`, {
       method: 'PUT',
       headers: { Authorization: `Bearer ${token}`, 'User-Agent': 'olagoon-admin', 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        message: message || 'Create via admin',
-        content: b64encode(content || ''),
-        branch: branch || 'main',
+        message: body?.message || 'Create via admin',
+        content: b64encode(body.content),
+        branch,
       }),
     });
     const data = await res.json();
@@ -237,21 +404,29 @@ async function handleAdmin(request: Request, env: Env, path: string): Promise<Re
     const body = (await request.json()) as any;
 
     // Handle format: 'yaml' — serialize data object to YAML string
-    if (body.format === 'yaml' && body.data) {
+    if (body?.format === 'yaml' && body?.data) {
       body.content = yaml.dump(body.data, { lineWidth: -1, noRefs: true, sortKeys: false });
       body.message = body.commitMessage || body.message || 'Update via admin';
     }
 
-    const { path: filePath, content, sha, message, branch } = body;
-    const targetBranch = branch || 'main';
+    const filePath = normalizeRepoPath(body?.path);
+    if (!filePath || !isAllowedPath(filePath)) return repoPathError();
+    const branch = allowedBranchOr(body?.branch, 'main');
+    if (!branch) return branchError();
+    if (typeof body?.content !== 'string' || body.content.length > MAX_CONTENT_CHARS) {
+      return json({ error: 'Invalid or oversized content' }, 400);
+    }
+    if (typeof body?.sha !== 'string' || !body.sha) {
+      return json({ error: 'sha is required for updates' }, 400);
+    }
     const res = await fetch(`${api}/contents/${filePath}`, {
       method: 'PUT',
       headers: { Authorization: `Bearer ${token}`, 'User-Agent': 'olagoon-admin', 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        message: message || 'Update via admin',
-        content: b64encode(content || ''),
-        sha,
-        branch: targetBranch,
+        message: body?.message || 'Update via admin',
+        content: b64encode(body.content),
+        sha: body.sha,
+        branch,
       }),
     });
     const data = await res.json();
@@ -259,17 +434,25 @@ async function handleAdmin(request: Request, env: Env, path: string): Promise<Re
   }
 
   if (path === '/api/admin/delete' && request.method === 'POST') {
-    const { path: filePath, sha, message, branch } = (await request.json()) as any;
+    const body = (await request.json()) as any;
+    const filePath = normalizeRepoPath(body?.path);
+    if (!filePath || !isAllowedPath(filePath)) return repoPathError();
+    const branch = allowedBranchOr(body?.branch, 'main');
+    if (!branch) return branchError();
+    if (typeof body?.sha !== 'string' || !body.sha) {
+      return json({ error: 'sha is required for deletes' }, 400);
+    }
     const res = await fetch(`${api}/contents/${filePath}`, {
       method: 'DELETE',
       headers: { Authorization: `Bearer ${token}`, 'User-Agent': 'olagoon-admin', 'Content-Type': 'application/json' },
-      body: JSON.stringify({ message: message || 'Delete via admin', sha, branch: branch || 'main' }),
+      body: JSON.stringify({ message: body?.message || 'Delete via admin', sha: body.sha, branch }),
     });
     return json({ success: res.ok }, res.status);
   }
 
   if (path === '/api/admin/publish' && request.method === 'POST') {
-    // Merge draft branch into main, triggering Cloudflare Pages deployment
+    // Merge draft branch into main, triggering Cloudflare Pages deployment.
+    // base/head are fixed server-side; callers cannot redirect the merge.
     const res = await fetch(`${api}/merges`, {
       method: 'POST',
       headers: { Authorization: `Bearer ${token}`, 'User-Agent': 'olagoon-admin', 'Content-Type': 'application/json' },

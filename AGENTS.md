@@ -173,7 +173,41 @@ Do NOT create a new widget or copy the whole layout — `SeoLanding` is the sing
 
 ## Workers — 4, not 5
 
-Deployed Workers: **contact-worker, ai-worker, admin-worker, automation-worker** (`workers/*/`, each with its own `wrangler.toml`). The legacy `seo-worker` was removed from the repo; CI deletes its deployed instance (`olagoon-seo`) as a no-op safety step. `npm run deploy:workers` deploys exactly these 4.
+Deployed Workers: **contact-worker, ai-worker, admin-worker, automation-worker** (`workers/*/`, each with its own `wrangler.toml`). The legacy `seo-worker` was removed from the repo; CI deletes its deployed instance (`olagoon-seo`) as a no-op safety step. `npm run deploy:workers` deploys exactly these 4. The diagnostic workflows `actions.yaml` / `debug-contact.yml` / `diag-inquiry.yml` were deleted in the 2026-12 security audit — Deploy (`deploy.yml`) and CI (`ci.yml`) are the only workflows.
+
+## Security Model (2026-12 audit hardening)
+
+### admin-worker — auth & content safety
+
+- **Required secrets:** `SESSION_SECRET`, `ADMIN_USERNAME`, `ADMIN_PASSWORD_HASH`, `GITHUB_TOKEN` (+ `GITHUB_OWNER`/`GITHUB_REPO` are in `[vars]`). There are **no code fallbacks** anymore — a missing secret returns 503 instead of falling back to `'fallback-secret-change-me'` or hardcoded `admin/admin`.
+- **Password formats (dual-mode `verifyAdminPassword`):**
+  1. `pbkdf2$<iterations>$<saltHex>$<hashHex>` (recommended) — generate with `node scripts/hash-admin-password.mjs <password>`, then `npx wrangler secret put ADMIN_PASSWORD_HASH -c workers/admin-worker/wrangler.toml`. Iterations must be 10k–1M, SHA-256.
+  2. Legacy plaintext secret — still accepted so an already-configured secret keeps working; rotate to format 1 at the next maintenance window (one re-login is required after rotating, because new JWTs carry `iss`/`aud` = `olagoon-admin` that old tokens lack).
+- **Login rate limit:** 5 failures / 15 min / IP (in-memory per isolate, best-effort; pair with a Cloudflare Rate Limiting rule for durable enforcement).
+- **JWT:** HS256 via `jose`, `iss`/`aud` = `olagoon-admin`, `role: admin`, 24h expiry; also accepts the legacy HMAC `ks-admin-session` cookie.
+- **Repo write surface:** all `/api/admin/*` file operations enforce `normalizeRepoPath` (no `..`/null bytes/backslashes), an **11-prefix path whitelist** (`src/config.yaml`, `src/content/{news,products}/`, `src/data/{case-use,contact,pages,post,product,product-texts,site,technology}/`), extension whitelist `{yaml,yml,md,mdx,json}`, branch whitelist `{main,master,draft}`, and a 1M-char content cap. `/api/admin/publish` merges `draft`→`main` with server-fixed base/head. Tests: `tests/security-workers.test.ts`.
+- `GITHUB_OWNER`/`GITHUB_REPO` `[vars]` defaults are deliberately untouched (live CMS works); the CMS also uses the `ks-gh-token` PAT cookie for client-side GitHub calls — known residual risk, accepted.
+
+### ai-worker — grounded answers
+
+- `/api/chat`, `/api/ask`, `/api/search` reject questions > 2000 chars; chat history keeps only `user`/`assistant` roles (≤10 messages, ≤2000 chars each) — `system`/`tool` injection is dropped.
+- **Dual-mode prompt:** B2B intent regex (quote/OEM/wholesale/distributor/…) switches from the consumer product-advisor system prompt to the commercial/quote-qualification prompt; both modes forbid inventing specs/prices when context is missing.
+- **`/api/embed` is token-gated:** without `EMBED_TOKEN` secret it 404s; with the secret it requires `Authorization: Bearer <EMBED_TOKEN>`. Public widgets only call `/api/ask` (same-origin), so CORS is locked to `https://olagoon.com`.
+- Best-effort rate limit: 20 req/min/IP (per isolate); durable enforcement should be a Cloudflare Rate Limiting rule on `/api/chat*`, `/api/ask*`, `/api/search*`.
+
+### contact-worker
+
+- CORS locked to `https://olagoon.com`; `Origin` check rejects foreign origins with 403 (non-browser clients without `Origin` fall through to the rate limiter). Bodies over 100 KB (Content-Length) are rejected with 413. Existing defenses (honeypot, 8 req/h/IP, D1 idempotency, spam keywords) unchanged.
+
+### Edge middleware security headers
+
+`functions/_middleware.ts` adds `Strict-Transport-Security: max-age=31536000` and a **CSP in Report-Only mode** (`Content-Security-Policy-Report-Only`) covering GTM/GA, Cloudflare Turnstile, and the Google Maps iframe. After confirming zero console violation reports on real traffic, switch the header to enforcing `Content-Security-Policy`.
+
+### Recommended platform-side settings (not in code)
+
+- Cloudflare Rate Limiting rules on `/api/auth/login`, `/api/chat*`, `/api/ask*`, `/api/contact*` (worker in-memory limits are per-isolate only).
+- Set the Turnstile secret on contact-worker (`TURNSTILE_SECRET`) to make captcha mandatory instead of optional.
+- Workers AI usage alerts (the AI binding is usage-based).
 
 ## Important: Static Output + Edge Locale Middleware
 

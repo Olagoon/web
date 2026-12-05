@@ -55,11 +55,19 @@ const DISPOSABLE_DOMAINS = new Set([
   'linshiyouxiang.net',
 ]);
 
+// Only the production site origin may submit. (Non-browser clients typically
+// omit Origin entirely — they pass this check and hit the rate limiter below.)
+const ALLOWED_ORIGINS = new Set(['https://olagoon.com', 'https://www.olagoon.com']);
+
 const CORS_HEADERS = {
-  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Origin': 'https://olagoon.com',
   'Access-Control-Allow-Methods': 'POST, OPTIONS',
   'Access-Control-Allow-Headers': 'Content-Type',
 };
+
+// Hard cap on request body size — contact payloads are a few KB; anything larger
+// is abuse or a client bug.
+const MAX_BODY_BYTES = 100_000;
 
 // Best-effort in-memory rate limit (per isolate). Cuts burst spam even though
 // Cloudflare isolates may recycle; durable enforcement comes from Turnstile.
@@ -239,6 +247,16 @@ export default {
 
     if (request.method !== 'POST') {
       return json({ success: false, error: 'Method not allowed' }, 405);
+    }
+
+    const origin = request.headers.get('origin');
+    if (origin && !ALLOWED_ORIGINS.has(origin)) {
+      return json({ success: false, error: 'Origin not allowed' }, 403);
+    }
+
+    const contentLength = Number(request.headers.get('content-length') || '0');
+    if (contentLength > MAX_BODY_BYTES) {
+      return json({ success: false, error: 'Request body too large' }, 413);
     }
 
     const ip = request.headers.get('cf-connecting-ip') || '';
