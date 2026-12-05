@@ -38,7 +38,7 @@ TOOLS/
     └── landing-i18n/           # fr() 落地页 EN 键映射本地化（工作流工具）
         ├── _extract-landing.cjs       # 提取器：扫描页面 fr()/frArr() → _landing-manifest.json（templ 页接线后须重跑刷新）
         ├── _wire-landing-helpers.cjs  # 数据驱动接线器：src/data/landing-i18n/<key>.json 存在才补丁页面 helper（--dry/--patch，幂等）
-        ├── _check-landing.cjs         # 完整性校验：manifest vs 数据 json（19 locale × 全键覆盖，missing exit 1）
+        ├── _check-landing.cjs         # 完整性校验：manifest vs 数据 json（30 locale × 全键覆盖，missing exit 1）
         └── _landing-manifest.json     # 提取器输出（fr()/frArr() 调用清单 + 唯一 EN 键）
 ```
 
@@ -725,7 +725,7 @@ TOOLS/
     └── landing-i18n/           # fr() 落地页 EN 键映射本地化（工作流工具）
         ├── _extract-landing.cjs       # 提取器：扫描页面 fr()/frArr() → _landing-manifest.json（templ 页接线后须重跑刷新）
         ├── _wire-landing-helpers.cjs  # 数据驱动接线器：src/data/landing-i18n/<key>.json 存在才补丁页面 helper（--dry/--patch，幂等）
-        ├── _check-landing.cjs         # 完整性校验：manifest vs 数据 json（19 locale × 全键覆盖，missing exit 1）
+        ├── _check-landing.cjs         # 完整性校验：manifest vs 数据 json（30 locale × 全键覆盖，missing exit 1）
         └── _landing-manifest.json     # 提取器输出（fr()/frArr() 调用清单 + 唯一 EN 键）
 ```
 

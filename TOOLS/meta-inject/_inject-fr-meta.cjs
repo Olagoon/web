@@ -384,12 +384,6 @@ const PAGE_META = {
       "Guide complet pour l'approvisionnement en bateaux gonflables, SUPs et RIBs auprès des fabricants asiatiques : évaluation d'usine, QC, MOQ, délais et pièges.",
     keywords: ['guide acheteur OEM', 'approvisionnement bateaux gonflables', 'usine SUP Chine', 'fabricant SUP'],
   },
-  'research-pvc-vs-hypalon': {
-    title: 'PVC vs Hypalon — Comparaison Technique | {SITE}',
-    description:
-      "Comparaison directe du PVC et de l'Hypalon pour bateaux gonflables : durabilité, coût, poids et résistance UV. Le choix d'un fabricant professionnel.",
-    keywords: ['PVC vs Hypalon', 'matériau bateau gonflable', 'bateau PVC', 'bateau Hypalon'],
-  },
   'research-sup-thickness': {
     title: 'Épaisseur SUP — 4, 5 & 6 pouces | {SITE}',
     description:

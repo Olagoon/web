@@ -1,7 +1,7 @@
 // landing-i18n completeness checker — validates src/data/landing-i18n/*.json against
 // the source manifest (TOOLS/i18n-merge/landing-i18n/_landing-manifest.json, produced by
-// _extract-landing.cjs). For every page that HAS a data file, all 19 locales must cover
-// all EN keys extracted from the page source. Also reports stale keys (table entries whose
+// _extract-landing.cjs). For every page that HAS a data file, all 30 non-en/fr locales must
+// cover all EN keys extracted from the page source. Also reports stale keys (table entries whose
 // EN key no longer exists in source). Exit 1 on missing keys; stale keys are warnings only.
 // Run from repo root: node TOOLS/i18n-merge/landing-i18n/_check-landing.cjs
 const fs = require('fs');
@@ -11,13 +11,12 @@ const REPO = path.resolve(__dirname, '..', '..', '..');
 const MANIFEST = path.join(__dirname, '_landing-manifest.json');
 const DATA_DIR = path.join(REPO, 'src', 'data', 'landing-i18n');
 
+// Current non-en/fr site locales (keep in sync with src/data/site/i18n-config.json).
 const LOCALES = [
   'de',
   'pt',
   'es',
   'it',
-  'ja',
-  'ko',
   'ru',
   'pl',
   'ar',
@@ -31,6 +30,19 @@ const LOCALES = [
   'da',
   'ro',
   'th',
+  'hr',
+  'hu',
+  'sk',
+  'bg',
+  'sl',
+  'sr',
+  'id',
+  'he',
+  'ms',
+  'lt',
+  'lv',
+  'et',
+  'tl',
 ];
 
 function pageKey(p) {
