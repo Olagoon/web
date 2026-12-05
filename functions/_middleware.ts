@@ -260,13 +260,15 @@ function detectLocale(request: Request): string {
   return DEFAULT_LANG;
 }
 
-// Content-Security-Policy in Report-Only mode: violations are logged to the
-// browser console instead of blocking, so the policy can be tuned against real
-// traffic before switching to an enforcing CSP. Sources reflect what the site
-// actually loads: self + R2 assets, Unpic/pixabay remote images, Google Fonts
-// none (fonts are bundled), GTM/GA analytics, Cloudflare Turnstile on contact
-// forms, and the Google Maps iframe on pages that render the Map widget.
-const CSP_REPORT_ONLY = [
+// Content-Security-Policy (enforcing since 2026-12-05; previously shipped in
+// Report-Only mode while coverage was verified against real traffic — a dist
+// audit found every externally-loaded origin is allowlisted). Sources reflect
+// what the site actually loads: self + R2 assets, Unpic/pixabay remote images,
+// Google Fonts none (fonts are bundled), GTM/GA analytics, Cloudflare Turnstile
+// on contact forms, and the Google Maps iframe on pages that render the Map
+// widget. Cross-origin iframe internals are governed by the iframe's own policy,
+// so frame-src only needs the iframe origins themselves.
+const CSP_POLICY = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://challenges.cloudflare.com",
   "style-src 'self' 'unsafe-inline'",
@@ -288,7 +290,7 @@ function setSecurityHeaders(response: Response): Response {
   headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
   headers.set('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
   headers.set('Strict-Transport-Security', 'max-age=31536000');
-  headers.set('Content-Security-Policy-Report-Only', CSP_REPORT_ONLY);
+  headers.set('Content-Security-Policy', CSP_POLICY);
   return new Response(response.body, {
     status: response.status,
     statusText: response.statusText,
