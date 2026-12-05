@@ -260,12 +260,35 @@ function detectLocale(request: Request): string {
   return DEFAULT_LANG;
 }
 
+// Content-Security-Policy in Report-Only mode: violations are logged to the
+// browser console instead of blocking, so the policy can be tuned against real
+// traffic before switching to an enforcing CSP. Sources reflect what the site
+// actually loads: self + R2 assets, Unpic/pixabay remote images, Google Fonts
+// none (fonts are bundled), GTM/GA analytics, Cloudflare Turnstile on contact
+// forms, and the Google Maps iframe on pages that render the Map widget.
+const CSP_REPORT_ONLY = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://challenges.cloudflare.com",
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob: https://assets.olagoon.com https://cdn.pixabay.com https://www.google-analytics.com https://www.googletagmanager.com",
+  "font-src 'self' data:",
+  "connect-src 'self' https://assets.olagoon.com https://www.google-analytics.com https://www.googletagmanager.com https://challenges.cloudflare.com",
+  "frame-src 'self' https://challenges.cloudflare.com https://www.google.com",
+  "media-src 'self' https://assets.olagoon.com",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "frame-ancestors 'self'",
+].join('; ');
+
 function setSecurityHeaders(response: Response): Response {
   const headers = new Headers(response.headers);
   headers.set('X-Content-Type-Options', 'nosniff');
   headers.set('X-Frame-Options', 'SAMEORIGIN');
   headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
   headers.set('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
+  headers.set('Strict-Transport-Security', 'max-age=31536000');
+  headers.set('Content-Security-Policy-Report-Only', CSP_REPORT_ONLY);
   return new Response(response.body, {
     status: response.status,
     statusText: response.statusText,
