@@ -16,7 +16,7 @@ roi_section:
   metrics:
     - metric: '1 Day'
       label: Installation Time
-      detail: A complete pool zone set up in a day — no permits, no construction
+      detail: A complete pool zone set up in a day — no construction; permits vary by jurisdiction
     - metric: '90% Less'
       label: vs In-Ground Construction
       detail: Typical investment compared with a permanent pool build

@@ -40,7 +40,7 @@ export const products: ProductRecord[] = [
     howItWorks:
       'The Compact Plunge uses a high-density drop-stitch core inflated to 10–15 PSI, the same pressure class as yacht tenders. Thousands of polyester threads lock the top and bottom PVC layers together, so the 20 cm walls stay ruler-straight — rigid enough to sit on the edge with a drink. Setup is unroll, inflate with the electric pump (about 15 minutes), connect the sand-filter system, and fill.',
     audience:
-      'Athletes and wellness enthusiasts using cold-plunge therapy, couples who want a compact soaking pool, and renters or small-home owners with patios, balconies, or modest gardens.',
+      'Athletes and wellness enthusiasts using cold-plunge therapy, couples who want a compact soaking pool, and renters or small-home owners with patios or modest gardens.',
     ai_use_cases: [
       'Daily cold-plunge and ice-bath recovery',
       'Two-person hot-day soaking on small patios',
@@ -57,7 +57,7 @@ export const products: ProductRecord[] = [
       warranty: '2-year structural warranty',
     },
     ai_comparison:
-      'Compared to rigid plunge tubs, the Compact Plunge needs no plumbing, no crane, and no permits — and it folds into a storage bag for winter. Compared to cheap ring pools, its drop-stitch walls hold pressure all season without bulging or leaking.',
+      'Compared to rigid plunge tubs, the Compact Plunge needs no plumbing, no crane, and typically no permits (check local regulations) — and it folds into a storage bag for winter. Compared to cheap ring pools, its drop-stitch walls hold pressure all season without bulging or leaking.',
     ai_faq: [
       {
         q: 'Can I use it as a cold plunge?',
@@ -80,7 +80,7 @@ export const products: ProductRecord[] = [
     safety_level: 'medium',
     use_case: ['family swimming', 'kids play', 'recreation', 'lounging'],
     safety_rules: ['adult supervision required', 'secure level ground before setup', 'keep filtration running'],
-    desc: 'Best-selling 3 m × 2 m family drop-stitch pool with sit-on walls, sand-filter compatibility, and a 15-minute setup.',
+    desc: 'Best-selling 3 m × 2 m family drop-stitch pool with sit-on walls, sand-filter compatibility, and 15-minute inflation.',
     definition:
       'A 3 m × 2 m high-pressure drop-stitch inflatable family pool with 20 cm rigid sit-on walls, a sand-filter pump port, and full-season UV-resistant fabric.',
     problem:

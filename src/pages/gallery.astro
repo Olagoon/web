@@ -42,63 +42,62 @@ const albums = [
 ---
 
 <Layout metadata={metadata} breadcrumbs={crumbs}>
-
-<JsonLd
-  type="BreadcrumbList"
-  data={{
-    itemListElement: [
-      { position: 1, name: 'Home', item: 'https://olagoon.com/' },
-      { position: 2, name: 'Gallery', item: 'https://olagoon.com/gallery/' },
-    ],
-  }}
-/>
-<JsonLd
-  type="FAQPage"
-  data={{
-    mainEntity: [
-      {
-        '@type': 'Question',
-        name: 'What types of products are shown in the gallery?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Our gallery showcases OLagoon drop-stitch pools, sand-filter pumps, thermal covers, ground mats, entry steps, and accessories. Images include product shots, lifestyle photography, and factory production photos.',
+  <JsonLd
+    type="BreadcrumbList"
+    data={{
+      itemListElement: [
+        { position: 1, name: 'Home', item: 'https://olagoon.com/' },
+        { position: 2, name: 'Gallery', item: 'https://olagoon.com/gallery/' },
+      ],
+    }}
+  />
+  <JsonLd
+    type="FAQPage"
+    data={{
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What types of products are shown in the gallery?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Our gallery showcases OLagoon drop-stitch pools, sand-filter pumps, thermal covers, ground mats, entry steps, and accessories. Images include product shots, lifestyle photography, and factory production photos.',
+          },
         },
-      },
-      {
-        '@type': 'Question',
-        name: 'Can I use gallery images for my website?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Gallery images are the property of OLagoon. Partners and media may request usage rights through our media center. Contact us for authorized image licensing.',
+        {
+          '@type': 'Question',
+          name: 'Can I use gallery images for my website?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Gallery images are the property of OLagoon. Partners and media may request usage rights through our media center. Contact us for authorized image licensing.',
+          },
         },
-      },
-      {
-        '@type': 'Question',
-        name: 'Are the product photos accurate representations?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Yes. All product photos are of actual OLagoon production pools. Colors are calibrated to represent the final product accurately, though slight variations may occur between screens.',
+        {
+          '@type': 'Question',
+          name: 'Are the product photos accurate representations?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. All product photos are of actual OLagoon production pools. Colors are calibrated to represent the final product accurately, though slight variations may occur between screens.',
+          },
         },
-      },
-      {
-        '@type': 'Question',
-        name: 'Do you have photos of custom branded pools?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Yes. Contact our sales team for examples of custom OEM/ODM pools produced for partner brands. We can share case studies with custom graphics and private label designs.',
+        {
+          '@type': 'Question',
+          name: 'Do you have photos of custom branded pools?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. Contact our sales team for examples of custom OEM/ODM pools produced for partner brands. We can share case studies with custom graphics and private label designs.',
+          },
         },
-      },
-      {
-        '@type': 'Question',
-        name: 'How often is the gallery updated?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'We update our gallery regularly with new product launches, factory expansions, trade show appearances, and community events. Check back frequently for the latest visual content.',
+        {
+          '@type': 'Question',
+          name: 'How often is the gallery updated?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'We update our gallery regularly with new product launches, factory expansions, trade show appearances, and community events. Check back frequently for the latest visual content.',
+          },
         },
-      },
-    ],
-  }}
-/>
+      ],
+    }}
+  />
 
   <section class="px-6 sm:px-6 py-16 sm:py-20 lg:py-24 mx-auto max-w-5xl text-center">
     <p class="text-sm font-semibold text-primary uppercase tracking-wider">{SITE.name}</p>

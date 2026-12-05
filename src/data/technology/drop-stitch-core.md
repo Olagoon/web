@@ -1,7 +1,7 @@
 ---
 publishDate: 2025-01-01
 title: Drop-Stitch Core Construction
-summary: Thousands of internal polyester threads connect top and bottom layers, creating a rigid inflatable structure at 12-15 PSI.
+summary: Thousands of internal polyester threads connect top and bottom layers, creating a rigid inflatable structure at 10-15 PSI.
 description: Drop-stitch core is the foundational technology behind OLagoon inflatable pool walls. It provides rigid-body performance from an inflatable platform.
 category: materials
 tags:
