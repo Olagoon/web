@@ -12,7 +12,7 @@ export const faqs: FaqRecord[] = [
     id: 'setup-time',
     question: 'How long does it take to set up an OLagoon pool?',
     answer:
-      'Plan on 30-45 minutes to unroll and inflate the pool with the included pump, then 1-3 hours to fill it with a garden hose depending on your water pressure. No tools or professional installation are needed. When the season ends, the pool deflates, folds, and packs into its carry bag just as quickly.',
+      'Inflating takes about 15 minutes with the included pump. Plan on 30-45 minutes total to unroll and set up the pool, then 1-3 hours to fill it with a garden hose depending on your water pressure. No tools or professional installation are needed. When the season ends, the pool deflates, folds, and packs into its carry bag just as quickly.',
     category: 'product',
     relatedProducts: ['family-oasis'],
     relatedGuides: ['pool-setup-guide'],

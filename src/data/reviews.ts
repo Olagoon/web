@@ -1,14 +1,13 @@
-import { productReviewsPartA, type ProductReview } from './reviews-part1';
-import { productReviewsPartB } from './reviews-part2';
+import type { ProductReview } from './reviews-part1';
 
 export type { ProductReview };
 
-// Curated customer reviews per product id. Review texts stay in English across
-// all locales (user-generated content convention); UI labels are localized.
-const productReviews: Record<string, ProductReview[]> = {
-  ...productReviewsPartA,
-  ...productReviewsPartB,
-};
+// Curated review content is retired: the previous hardcoded entries carried
+// dates and "verified" flags that predate the site launch and cannot be
+// substantiated, so no reviews are published until real customer reviews are
+// collected through a verifiable channel. Part1/Part2 files are kept as
+// archives only.
+const productReviews: Record<string, ProductReview[]> = {};
 
 export function getReviews(productId: string): ProductReview[] {
   return productReviews[productId] ?? [];

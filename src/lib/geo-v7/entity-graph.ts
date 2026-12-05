@@ -80,7 +80,7 @@ export const entityGraph: EntityNode[] = [
   {
     id: 'pvc-fabric',
     type: 'technology',
-    name: 'Military-Grade PVC Fabric',
+    name: 'Laminated PVC Fabric',
     description: 'UV-stabilized, puncture-resistant PVC fabric with RF-welded seam construction.',
     relationships: [],
   },

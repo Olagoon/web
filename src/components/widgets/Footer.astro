@@ -30,8 +30,7 @@ const PLATFORM_ICONS: Record<string, string> = {
   github: 'tabler:brand-github',
 };
 
-const platformIcon = (platform?: string): string =>
-  PLATFORM_ICONS[(platform || '').toLowerCase()] || 'tabler:link';
+const platformIcon = (platform?: string): string => PLATFORM_ICONS[(platform || '').toLowerCase()] || 'tabler:link';
 
 interface Links {
   title?: string;

@@ -93,7 +93,7 @@ export const standalonePages: StandalonePage[] = [
       },
       {
         heading: 'Ergonomics & Advanced Material Integration',
-        body: 'Our design philosophy centers around the swimmer \u2014 from wall height and entry ergonomics to engineered drop-stitch chamber architecture. We continuously innovate with military-grade PVC, reinforced drop-stitch panels, and UV-resistant coatings.',
+        body: 'Our design philosophy centers around the swimmer \u2014 from wall height and entry ergonomics to engineered drop-stitch chamber architecture. We continuously innovate with marine-grade PVC, reinforced drop-stitch panels, and UV-resistant coatings.',
       },
       {
         heading: 'Turnkey ODM & White-Label Solutions',

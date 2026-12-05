@@ -44,10 +44,10 @@ export const relations: GraphRelation[] = [
   },
   {
     id: 'pvc-compatible-pool',
-    source: 'military-grade-pvc',
+    source: 'laminated-pvc-fabric',
     target: 'inflatable-pool',
     type: 'is-compatible-with',
-    label: { en: 'Military-grade PVC gives pool walls their puncture and UV resistance' },
+    label: { en: 'Laminated PVC gives pool walls their puncture and UV resistance' },
   },
   {
     id: 'high-pressure-requires-drop-stitch',
