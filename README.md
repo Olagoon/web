@@ -2,7 +2,7 @@
 
 Multilingual (32 languages) B2B drop-stitch inflatable pool manufacturer platform for **OLagoon** (Inflatable Pools, Hot Tubs & Accessories), built on [Astro v6](https://astro.build) with pure static generation (`output:'static'`), deployed to **Cloudflare Pages + 4 Workers**.
 
-**Scale:** 5,941 pages across 32 languages, 0 build errors
+**Scale:** 6,068 pages across 32 languages, 0 build errors
 **Domains:** `olagoon.com` (production), `assets.olagoon.com` (R2 asset storage)
 
 ---
@@ -19,7 +19,7 @@ yarn install
 npm run dev              # Start dev server at localhost:4321
 
 # Production build
-npm run build            # Full build → dist/ (8788 pages, ~1-2 min)
+npm run build            # Full build → dist/ (6,068 pages)
 
 # Deploy
 npm run deploy           # Build + Pages deploy
@@ -41,24 +41,24 @@ This section is the fastest path to a correct mental model of the whole site. Re
 | # | File | What you learn |
 |---|------|----------------|
 | 1 | `README.md` §1 | Request flow: CDN → Pages routes → 4 Workers → R2 |
-| 2 | `TECH.md` §2 | Build pipeline: how 8,788 pages are generated from YAML/TS sources |
+| 2 | `TECH.md` §2 | Build pipeline: how 6,068 pages are generated from YAML/TS sources |
 | 3 | `astro.config.ts` | `output: 'static'`, integrations, per-locale config loading (`src/config.{locale}.yaml`) |
-| 4 | `src/i18n/routing.ts` + `src/i18n/config.ts` | Locale/route model: 22 langs, `LOCALIZED_ROUTES`, `localizeHref()` |
+| 4 | `src/i18n/routing.ts` + `src/i18n/config.ts` | Locale/route model: 32 langs, `LOCALIZED_ROUTES`, `localizeHref()` |
 | 5 | `src/data/pages/*.yaml` | Where ALL page content lives (EN root + per-locale dirs) |
 | 6 | `src/content.config.ts` | Content Collections (CMS-editable: news, products, homepage, ...) |
 | 7 | `workers/*/index.ts` | The entire API surface (contact/chat/admin/automation) |
 | 8 | `functions/_middleware.ts` | Edge behavior: locale redirect, R2 asset redirect, security headers |
-| 9 | `.github/workflows/actions.yaml` | CI/CD: every generation step + deploy order |
+| 9 | `.github/workflows/ci.yml` + `deploy.yml` | CI/CD: CI on every push/PR; Deploy on push to `master` |
 
 ### 0.2 Architecture → File Map (every concern, every file)
 
 | Concern | Where it lives | Generated artifacts |
 |---------|----------------|---------------------|
 | Page routes | `src/pages/` (EN) + `src/pages/[lang]/` (localized) | static HTML in `dist/` |
-| Page content (per-locale) | `src/data/pages/*.yaml` (70 EN files) + `{lang}/` dirs (21 locales) | `src/i18n/generated/pages/*.ts` (115 modules, by `_gen-pages.cjs`) |
+| Page content (per-locale) | `src/data/pages/*.yaml` (60 EN files) + `{lang}/` dirs (31 locale dirs) | `src/i18n/generated/pages/*.ts` (358 modules, by `_gen-pages.cjs`) |
 | UI strings (header/footer/widgets) | `src/data/site/i18n-config.json` (git source of truth) | `public/data/i18n-config.json` + `src/i18n/generated/ui-all.ts` (by `_gen-uiall.cjs`) |
-| SEO meta (title/desc/keywords) | `src/data/pages/**/meta` (YAML) | `src/i18n/generated/seo-meta.ts` (572 entries / 78 routes, by `_gen-seo-meta.cjs`) → consumed by `src/components/common/Metadata.astro` |
-| Products | `src/data/products.ts` (52 SSOT) + `product-texts.ts` + `src/data/product-texts/{locale}/` + `src/content/products/*.mdx` | JSON-LD, `/llms/products/*` |
+| SEO meta (title/desc/keywords) | `src/data/pages/**/meta` (YAML) | `src/i18n/generated/seo-meta.ts` (1,894 entries / 62 routes, by `_gen-seo-meta.cjs`) → consumed by `src/components/common/Metadata.astro` |
+| Products | `src/data/products.ts` (19 SSOT) + `src/data/product-texts/{locale}/` (translations) + `src/content/products/*.mdx` | JSON-LD, `/llms/products/*` |
 | Blog / News | `src/content/news/*.md` (collection `post`) | `/news/*`, RSS |
 | Navigation | `src/data/site/navigation.yaml` + `navigation.{locale}.yaml` | Header/Footer menus |
 | Site config | `src/config.yaml` + `src/config.{locale}.yaml` (virtual module `astrowind:config`) | — |
@@ -72,7 +72,7 @@ This section is the fastest path to a correct mental model of the whole site. Re
 | Site search | `src/pages/search-index.json.ts` (static JSON) + `src/pages/search.astro` | `/search-index.json` |
 | Build scripts | `scripts/*` — chain defined in `package.json` `"build"` | see §6.2 |
 | Reusable editing/i18n tools | `TOOLS/` — verify / i18n-manage / meta-inject / i18n-merge + `tool_instrction.md` | intended for manual runs |
-| CI/CD | `.github/workflows/actions.yaml` | push to `main` |
+| CI/CD | `.github/workflows/ci.yml` + `deploy.yml` | push to `master` |
 | Docs | `README.md` (overview), `TECH.md` (deep internals), `AGENTS.md` (agent rules), `docs/b2b-strategy/` (information architecture) | — |
 | Agent skills | `.agents/skills/*.md` (add-page, add-component, add-blog-post, styling) | — |
 
@@ -138,7 +138,7 @@ All locale URLs use **path-based** format: `olagoon.com/fr/products`, `olagoon.c
 | Backend Workers | 4 Workers: contact, ai, admin, automation                |
 | Asset Storage   | Cloudflare R2 (assets + data buckets)                         |
 | CI/CD           | GitHub Actions                                                |
-| SEO/GEO         | llms.txt (22 langs), llms-full.txt, entity.json, JSON-LD, sitemap |
+| SEO/GEO         | llms.txt (32 langs), llms-full.txt, entity.json, JSON-LD, sitemap |
 | Compression     | Cloudflare edge (Brotli/gzip)                                 |
 | MDX             | @astrojs/mdx                                                  |
 
@@ -150,7 +150,7 @@ All locale URLs use **path-based** format: `olagoon.com/fr/products`, `olagoon.c
 /
 ├── src/
 │ ├── pages/
-│ │ ├── [lang]/                    # Localized pages (22 languages, path-based /{lang}/...)
+│ │ ├── [lang]/                    # Localized pages (32 languages, path-based /{lang}/...)
 │ │ │ ├── index.astro            # Homepage (SSG)
 │ │ │ ├── about/ brand/ cases/ compare/ custom/ evidence/ factory/
 │ │ │ ├── gallery/ guides/ journal/ learn/ lifestyle/ media/ news/ products/
@@ -210,11 +210,11 @@ All locale URLs use **path-based** format: `olagoon.com/fr/products`, `olagoon.c
 │ │ ├── routing.ts              # LOCALIZED_ROUTES + localizeHref() + entityForHref()
 │ │ └── config.ts / utils.ts / page-content.ts / data-registry.ts
 │ ├── data/
-│ │ ├── products.ts             # Product data SSOT (52 products)
-│ │ ├── product-texts.ts        # Translated product descriptions (22 langs)
+│ │ ├── products.ts             # Product data SSOT (19 products)
+│ │ ├── product-texts.ts        # Legacy compiled fallback (kept empty; translations live in product-texts/{locale}/)
 │ │ ├── product-texts/{locale}/ # Admin-editable product translation YAML
 │ │ ├── geo/                    # GEO source data (entity.json)
-│ │ ├── pages/                  # Page content YAML: 70 EN files + 21 locale dirs
+│ │ ├── pages/                  # Page content YAML: 60 EN files + 31 locale dirs
 │ │ ├── site/                   # navigation*.yaml, i18n-config.json (UI strings SSOT), ...
 │ │ └── seo/sample-data.ts      # Demo GSC/query data for internal dashboards
 │ ├── content/                  # Content Collections (CMS-editable)
@@ -244,7 +244,7 @@ All locale URLs use **path-based** format: `olagoon.com/fr/products`, `olagoon.c
 │ └── automation-worker/            # Cron + GEO content generation
 ├── scripts/                        # Build & utility scripts (50+; chain in package.json)
 ├── TOOLS/                          # Reusable editing/i18n tools + tool_instrction.md
-├── .github/workflows/actions.yaml  # CI/CD pipeline
+├── .github/workflows/ci.yml          # CI pipeline (deploy.yml handles deploys)
 ├── keystatic.config.ts             # Keystatic CMS config
 ├── wrangler.toml                   # Root Pages config (pages_build_output_dir = dist)
 └── astro.config.ts                 # Astro build config
@@ -262,9 +262,11 @@ See `TECH.md §3` for full Worker implementation details (wrangler config, 3 MB 
 - **Features:**
   - JSON body parsing (Contact widget) and FormData parsing (Newsletter widget) with validation (firstName, lastName, email, message, etc.)
   - Email validation + spam keyword filtering
-  - Resend API email sending
-  - CORS headers
-- **Secrets:** `CONTACT_RESEND_API_KEY`, `CONTACT_EMAIL_TO`, `CONTACT_FROM_EMAIL`, `CONTACT_FROM_NAME`
+  - CORS locked to `https://olagoon.com` (foreign `Origin` → 403)
+  - Honeypot (`email_confirm`) enforcement + 100 KB body cap (413) + 8 req/h/IP rate limit
+  - Optional Cloudflare Turnstile verification when `TURNSTILE_SECRET` is set
+  - D1 idempotency (`olagoon-inquiries`) + Resend API email sending
+- **Secrets:** `CONTACT_RESEND_API_KEY`, `CONTACT_EMAIL_TO`, `CONTACT_FROM_EMAIL`, `CONTACT_FROM_NAME`, `TURNSTILE_SECRET` (optional)
 
 ### 4.2 ai-worker (olagoon-ai)
 - **Routes:** `olagoon.com/api/chat*`, `/api/ask*`, `/api/search*`, `/api/embed*`, `/api/ai/*`
@@ -275,7 +277,7 @@ See `TECH.md §3` for full Worker implementation details (wrangler config, 3 MB 
   - `POST /api/search` —Vector similarity search (top 20 results)
   - `POST /api/embed` —Text embedding via bge-base-en-v1.5
   - `GET /api/quota` —Usage status
-  - `GET /api/sitemap` —AI sitemap (22 languages)
+  - `GET /api/sitemap` —AI sitemap (32 languages)
 
 ### 4.3 admin-worker (olagoon-admin)
 - **Routes:** `olagoon.com/api/admin/*`, `/api/auth/*`
@@ -289,7 +291,8 @@ See `TECH.md §3` for full Worker implementation details (wrangler config, 3 MB 
   - `POST /api/admin/update` —Update file on GitHub
   - `POST /api/admin/delete` —Delete file on GitHub
   - `POST /api/admin/save-token` —Verify GitHub token
-- **Secrets:** `SESSION_SECRET`, `GITHUB_TOKEN`, `ADMIN_PASSWORD_HASH`
+- **Secrets:** `SESSION_SECRET`, `ADMIN_PASSWORD_HASH` (PBKDF2 `pbkdf2$<iter>$<salt>$<hash>` or legacy plaintext), login rate limit 5 fails/15 min/IP
+- **Intentionally unset:** `GITHUB_TOKEN` — CMS content flow is client-side (browser PAT via `ks-gh-token` cookie); the worker's `/api/admin/*` GitHub endpoints are the login-gated surface and return 500 without a token
 - **Vars:** `ADMIN_USERNAME`, `GITHUB_OWNER`, `GITHUB_REPO`
 
 ### 4.4 automation-worker (olagoon-automation)
@@ -331,8 +334,10 @@ Two layers of locale detection:
 ### 5.2 R2 Asset Redirect
 `functions/_middleware.ts` redirects `/images/*` and `/files/*` to `https://assets.olagoon.com/{path}` (301)
 
-### 5.3 Supported Languages (22)
-`en`, `zh`, `fr`, `de`, `es`, `pt`, `ar` (RTL), `it`, `ja`, `ko`, `ru`, `pl`, `nl`, `sv`, `no`, `el`, `tr`, `fi`, `cs`, `da`, `ro`, `th`
+### 5.3 Supported Languages (32)
+`en`, `de`, `pt`, `fr`, `es`, `it`, `ru`, `pl`, `ar` (RTL), `nl`, `sv`, `no`, `el`, `tr`, `fi`, `cs`, `da`, `ro`, `th`, `hr`, `he` (RTL), `id`, `tl`, `ms`, `hu`, `sk`, `bg`, `sl`, `sr`, `lt`, `lv`, `et`
+
+(SSOT: `src/data/site/languages.yaml` — 32 enabled; `src/data/site/i18n-config.json` holds UI strings for the same 32 locales.)
 
 ---
 
@@ -357,7 +362,7 @@ See `TECH.md §2` for the full step-by-step pipeline. In brief:
 GEO build → Data JSON → GEO files → UI all → Pages → SEO meta → Icons → astro build → Clean → (R2 upload)
 ```
 
-All 7,564 pages are pre-rendered as static HTML to `dist/`.
+All 6,068 pages are pre-rendered as static HTML to `dist/`.
 
 ### 6.3 CI/CD (GitHub Actions)
 
@@ -380,9 +385,9 @@ Images, photos, PDFs, and other static files must be uploaded to R2, **not commi
 ### 7.1 GEO Files (AI-facing)
 | File | Path | Purpose | Generation |
 |------|------|---------|-----------|
-| `llms.txt` | `/llms.txt` | Knowledge graph for AI (ChatGPT Search, Perplexity, Gemini, Claude, Bing AI) | Auto-generated (22 langs) by `scripts/build-geo-v4.ts` |
-| Per-locale llms.txt | `/{lang}/llms.txt` | Per-language knowledge graph | Auto-generated (22 langs) by `scripts/build-geo-v4.ts` |
-| `llms-full.txt` | `/llms-full.txt` | Full AI knowledge base (brand, OEM, products, certifications, FAQ, buyer info + all site pages + 52 products × 22 langs) | Auto-generated (idempotent) by `scripts/generate-geo-files.ts` |
+| `llms.txt` | `/llms.txt` | Knowledge graph for AI (ChatGPT Search, Perplexity, Gemini, Claude, Bing AI) | Auto-generated (32 langs) by `scripts/build-geo-v4.ts` |
+| Per-locale llms.txt | `/{lang}/llms.txt` | Per-language knowledge graph | Auto-generated (32 langs) by `scripts/build-geo-v4.ts` |
+| `llms-full.txt` | `/llms-full.txt` | Full AI knowledge base (brand, OEM, products, certifications, FAQ, buyer info + all site pages + 19 products × 32 langs) | Auto-generated (idempotent) by `scripts/generate-geo-files.ts` |
 | `entity.json` | `/.well-known/entity.json` | Schema.org Organization entity | From `src/data/geo/entity.json` |
 
 ### 7.2 GEO Data Pipeline (R2)
@@ -429,7 +434,7 @@ Targeted B2B landing pages that rank for commercial keywords in a specific langu
 
 - **Template:** one `.astro` per page under `src/pages/[lang]/` (e.g. `oem-paddle.astro`), rendering the shared `SeoLanding.astro` widget (Hero → Stats → Features → FAQs → CTA + JSON-LD + breadcrumbs)
 - **Content:** per-locale YAML in `src/data/pages/*.yaml` (key = page name, e.g. `oem-paddle`) — `meta` (title/description/keywords), `hero`, `stats`, `features`, `faqs`, `cta`, `geo`
-- **SEO meta:** the `meta` block feeds `scripts/_gen-seo-meta.cjs` → `src/i18n/generated/seo-meta.ts` (572 entries / 78 routes) → `src/components/common/Metadata.astro` at build time
+- **SEO meta:** the `meta` block feeds `scripts/_gen-seo-meta.cjs` → `src/i18n/generated/seo-meta.ts` (1,894 entries / 62 routes) → `src/components/common/Metadata.astro` at build time
 - **To add a new one:** ① add page YAML ② add `.astro` route using `SeoLanding` (copy `oem-paddle.astro`) ③ run build (meta is generated automatically)
 
 ### 7.5 Site Search (static, no Worker)
@@ -446,7 +451,7 @@ Search is fully client-side: `src/pages/search-index.json.ts` prerenders `/searc
 All page content is stored as YAML files in `src/data/pages/`:
 - **Root level** (e.g., `home.yaml`) —English (default)
 - **Language subdirectories** (e.g., `fr/home.yaml`, `de/home.yaml`) —Per-locale translations
-- **22 languages** total, each with 70 page YAML files (including brand-team, certifications, partners, legal pages)
+- **32 languages** total, each locale dir holding ~60 page YAML files (including brand-team, certifications, partners, legal pages)
 
 ### 8.2 Data-Driven Page Templates
 Each page has a `.astro` template under `src/pages/[lang]/` that:
@@ -458,7 +463,7 @@ Each page has a `.astro` template under `src/pages/[lang]/` that:
 Page content → YAML data → Auto-generated `src/i18n/generated/pages/*.ts` → Widget-rendered static HTML.
 
 ### 8.3 UI Translation Pipeline
-1. **Source of truth (git):** `src/data/site/i18n-config.json` —All UI strings for all 22 languages
+1. **Source of truth (git):** `src/data/site/i18n-config.json` —All UI strings for all 32 languages
 2. **Generation:** `scripts/generate-data-json.mjs` copies it to `public/data/i18n-config.json` (gitignored build artifact); `scripts/_gen-uiall.cjs` reads that and generates per-locale TS files
 3. **Runtime:** `src/i18n/config.ts` imports generated translations via `getUiForLang(lang)`
 4. **Usage:** Components use `t('nav.products', currentLocale)` or `<span set:html={t(key, locale)}>`
@@ -496,11 +501,12 @@ Keystatic CMS provides a form-based navigation editor at `/keystatic/navigation`
 | Email | Resend API (to `info@olagoon.com`, from `web@mail.olagoon.com`) |
 | Fields | firstName, lastName, email, message, companyName, address, tel, subject, country, zip |
 | Validation | Required fields, email regex, spam keyword filter |
-| Captcha | Not implemented (no HMAC captcha cookie) |
+| Captcha | Optional Cloudflare Turnstile — enforced when `TURNSTILE_SECRET` is set on the worker |
 | Encryption | Not implemented (no AES-256-GCM payload encryption) |
-| Rate limit | Not implemented (`src/lib/rate-limit.ts` exists but is unused) |
-| Honeypot | Hidden `email_confirm` field exists in forms but is ignored by the Worker |
-| Submission storage | Not implemented (nothing appends to `submissions.enc.json`; `contact-crypto.ts` only used for legacy admin decrypt) |
+| Rate limit | 8 req/h/IP (in-worker, best-effort) |
+| Honeypot | Hidden `email_confirm` field enforced by the worker (bot submissions rejected) |
+| CORS / abuse | `Origin` locked to `https://olagoon.com` (403 otherwise); bodies > 100 KB → 413 |
+| Submission storage | D1 `olagoon-inquiries` (idempotency); `submissions.enc.json` no longer written (`contact-crypto.ts` only used for legacy admin decrypt) |
 
 ---
 
@@ -512,16 +518,16 @@ Keystatic CMS pages (`/keystatic/*`, `/login`) are static Astro pages that post 
 - Username + password via admin-worker (JWT + HMAC cookie)
 - GitHub PAT for file operations
 
-### Multi-Language Content Editing (22 Languages)
+### Multi-Language Content Editing (32 Languages)
 
-All admin content pages support per-locale editing for 22 languages. Site content pages use `?locale=` query parameter; product pages use an in-form language selector.
+All admin content pages support per-locale editing for 32 languages. Site content pages use `?locale=` query parameter; product pages use an in-form language selector.
 
 **Locale fallback chain** (admin read):
 1. `{file}` on draft branch → 2. `{file}` on main branch → 3. English `{basePath}`
 
 **Product translation fallback chain** (build time):
 1. Per-product YAML (`src/data/product-texts/{locale}/{id}.yaml`)
-2. TS module (`product-texts.ts`, 4096 lines)
+2. TS module (`product-texts.ts`, legacy — kept empty as a compiled fallback)
 3. English defaults from `products.ts`
 
 See `TECH.md §5` for the full admin translation pipeline details.
@@ -539,7 +545,7 @@ const aboutData = pageContentData[`${lang}/site-about`] || pageContentData['en/s
 
 ## 12. Data Flow
 
-Product data flows from `src/data/products.ts` (52 products SSOT) → page templates → JSON-LD → static HTML. Page content flows from `src/data/pages/*.yaml` (70 pages × 22 languages) → build-generated TS modules → widget-rendered HTML.
+Product data flows from `src/data/products.ts` (19 products SSOT) → page templates → JSON-LD → static HTML. Page content flows from `src/data/pages/*.yaml` (60 pages × 32 languages) → build-generated TS modules → widget-rendered HTML.
 
 AI-facing data (llms.txt, llms-full.txt, search index, GEO content) is auto-generated during build and uploaded to R2 for Worker runtime access.
 
@@ -555,7 +561,7 @@ Worker data is loaded at runtime from `DATA_BUCKET` —no JSON is bundled into W
 
 ## 13. Performance Notes
 
-- **Pure static deployment:** All 7,564 content pages are pre-rendered HTML, served directly from Cloudflare Pages edge cache
+- **Pure static deployment:** All 6,068 content pages are pre-rendered HTML, served directly from Cloudflare Pages edge cache
 - **Zero cold start for static routes:** No SSR Worker —every page is served as static HTML
 - **4 Workers with specific routes:** Only API requests trigger Worker execution
 - **R2 data offload:** SEO/GEO data loaded at runtime from R2 (no bundled JSON in Workers) —keeps Workers under 3 MB
@@ -584,11 +590,11 @@ Defined in `src/content.config.ts` using the **Astro v6 Content Layer API** (`gl
 | `technology` | `src/data/technology/*.md|mdx` | Technology articles |
 | `case-use` | `src/data/case-use/*.md|mdx` | Use-case articles |
 
-Per-locale schema helper `createLocaleSchema()` wraps every section in all 22 locales. JSON index files (homepage/about/contact/navigation/global) are **edited via the Keystatic admin** (`/keystatic/*`) and committed to GitHub through the admin-worker API. `entityType` + `entityRelations` on every record feed the knowledge-graph layer.
+Per-locale schema helper `createLocaleSchema()` wraps every section in all 32 locales. JSON index files (homepage/about/contact/navigation/global) are **edited via the Keystatic admin** (`/keystatic/*`) and committed to GitHub through the admin-worker API. `entityType` + `entityRelations` on every record feed the knowledge-graph layer.
 
 ## 部署配置清单（GitHub + Cloudflare）
 
-> 依据：`scripts/fast-upload-r2.mjs`、根目录及 `workers/*/wrangler.toml`、`.github/workflows/diag-inquiry.yml`。本节为部署参数的权威清单。
+> 依据：`scripts/fast-upload-r2.mjs`、根目录及 `workers/*/wrangler.toml`、`.github/workflows/deploy.yml`。本节为部署参数的权威清单。
 
 ### 1. GitHub 仓库设置（Olagoon/web）
 
@@ -596,10 +602,9 @@ Per-locale schema helper `createLocaleSchema()` wraps every section in all 22 lo
 | --- | --- | --- |
 | 默认分支 | Settings → General → Default branch | `master` |
 | 可见性 | Settings → General → Danger Zone | Private（推荐：仓库含部署配置与业务结构） |
-| Actions | Settings → Actions → General | Allow all actions（诊断 workflow 需要） |
+| Actions | Settings → Actions → General | Allow all actions（deploy workflow 需要） |
 
-已有 workflow：`.github/workflows/diag-inquiry.yml`（询价管线诊断，支持手动 `workflow_dispatch` 触发）。
-注意：其 `push` 触发分支为 `main`，而本仓库默认分支为 `master`，因此 push 不会自动触发，只能手动运行；如需自动触发，把 `branches: [main]` 改为 `[master]`。
+已有 workflow：`.github/workflows/ci.yml`（PR/push 校验）与 `.github/workflows/deploy.yml`（部署，`workflow_dispatch` 手动 + push 自动）。
 
 ### 2. GitHub Actions Secrets（Settings → Secrets and variables → Actions）
 
@@ -612,7 +617,7 @@ Per-locale schema helper `createLocaleSchema()` wraps every section in all 22 lo
 
 **自动部署 workflow：`.github/workflows/deploy.yml`**（push 到 master（非 `**.md` 变更）或手动 `workflow_dispatch` 触发），步骤顺序：
 
-1. Build（5,941 页）
+1. Build（6,068 页）+ 构建后测试门禁（`npm run test:build`：sitemap/SEO head/robots）
 2. 幂等资源开通（缺则建，全部走 Cloudflare API）：D1 `olagoon-inquiries`（id 自动注入 wrangler.toml）→ Vectorize `ai-index`（768 维 cosine）→ R2 `olagoon-assets`/`olagoon-data` → R2 自定义域名 `assets.olagoon.com`（挂到 `olagoon-assets`，站内 `/images|/files` 301 到此）→ workers.dev 子域名（cron 触发器前置要求，API 错误 10063）→ Pages 项目 `olagoon`（production branch `master`）→ Pages 自定义域名 `olagoon.com` + apex CNAME `→ olagoon.pages.dev`（DNS 记录，幂等）
 3. D1 schema 应用（`schema.sql`，幂等）
 4. R2 静态资源增量上传（`scripts/fast-upload-r2.mjs`）

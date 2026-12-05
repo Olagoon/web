@@ -1,9 +1,9 @@
 # olagoon — Technical Documentation
 
-> Last updated: 2026-09-23
+> Last updated: 2026-12-05
 > Project path: `E:\github\olagoon`
 > Production: https://olagoon.com (Cloudflare Pages)
-> Build: `npm run build` → `dist/` (13,858 pages, 34 languages)
+> Build: `npm run build` → `dist/` (6,068 pages, 32 languages)
 
 ---
 
@@ -11,9 +11,9 @@
 
 ### 1.1 Pure Static Generation (`output: 'static'`)
 
-All ~13,858 pages are pre-rendered at build time. No SSR adapter. API endpoints are handled by standalone Workers at the edge.
+All ~6,068 pages are pre-rendered at build time. No SSR adapter. API endpoints are handled by standalone Workers at the edge.
 
-**Why not `output: 'server'`:** The site is built and deployed as static Cloudflare Pages (`dist/` + `functions/_middleware.ts`). `scripts/patch-worker.mjs` only applies to a `output: 'server'` Cloudflare Workers+Assets build (`dist/server/wrangler.json`); it is **not** part of the current `npm run build` chain.
+**Why not `output: 'server'`:** The site is built and deployed as static Cloudflare Pages (`dist/` + `functions/_middleware.ts`). The legacy `scripts/patch-worker.mjs` (subdomain routing + KV injection for an old `output: 'server'` Workers+Assets build) was removed in the 2026-12 script cleanup; it was never part of the current static `npm run build` chain.
 
 ### 1.2 Locale Detection (Two Layers)
 
@@ -37,38 +37,43 @@ Priority for edge detection: Cookie (`x-user-locale`) → `cf-ipcountry` → `Ac
 ### 2.1 Step-by-Step
 
 ```
- 1. scripts/geo-build.mjs              → Build GEO content & llms.txt (22 langs)
+ 1. scripts/geo-build.mjs              → Build GEO content & llms.txt (32 langs)
  2. scripts/generate-data-json.mjs     → Generate data JSON + page content JSON
  3. scripts/generate-geo-files.ts (tsx) → Generate entity.json + llms-full.txt
-    (idempotent: 52 products × 22 languages + 1,034 pages)
- 4. scripts/_gen-uiall.cjs             → Generate ui-all.ts (merge 22 lang translations)
+    (idempotent: 19 products × 32 languages + all site pages)
+ 4. scripts/_gen-uiall.cjs             → Generate ui-all.ts (merge 32 lang translations)
  5. scripts/_gen-landing-i18n.cjs      → Generate landing/*.ts modules (EN-key → 19-locale maps for fr() pages, from src/data/landing-i18n/)
- 6. scripts/_gen-pages.cjs             → Generate pages/*.ts modules from JSON (109 pages)
- 7. scripts/_gen-seo-meta.cjs          → Generate seo-meta.ts (572 entries / 78 routes, from page YAML `meta` blocks; consumed by `src/components/common/Metadata.astro`)
+ 6. scripts/_gen-pages.cjs             → Generate pages/*.ts modules from JSON (358 modules)
+ 7. scripts/_gen-seo-meta.cjs          → Generate seo-meta.ts (1,894 entries / 62 routes, from page YAML `meta` blocks; consumed by `src/components/common/Metadata.astro`)
  8. scripts/gen-icon-svgs.cjs          → Generate icon SVGs
- 9. astro build                        → Static site to dist/ (13,858 pages)
- 10. scripts/clean-public-assets.mjs    → Clean temp assets
- 11. (optional) scripts/fast-upload-r2.mjs → Upload to R2 (assets + data)
+ 9. scripts/_gen-route-manifest.cjs    → Generate route manifest (hreflang/language-switcher source; two-pass — reads previous build's dist)
+ 10. scripts/gen-responsive-variants.mjs → Generate responsive image variants
+ 11. astro build                       → Static site to dist/ (6,068 pages)
+ 12. scripts/clean-public-assets.mjs    → Clean temp assets
+ 13. (optional) scripts/fast-upload-r2.mjs → Upload to R2 (assets + data)
 ```
 
 > ⚠ Steps 2–7 write gitignored artifacts into `src/i18n/generated/` and `public/data/`. Never edit them by hand; always regenerate via the build chain. CI runs the same steps.
 
 ### 2.2 CI/CD (GitHub Actions)
 
-Trigger: Push to `main`
+Two workflows in `.github/workflows/`, both triggered by push to `master`: `ci.yml` (every push + PR) and `deploy.yml` (push ignoring `**.md`, plus manual `workflow_dispatch`). The legacy `actions.yaml` and diagnostic workflows (`debug-contact.yml`, `diag-inquiry.yml`) were deleted in the 2026-12 security audit.
 
 ```
-checkout → npm install
- → geo-build → generate-data-json → generate-geo-files (tsx)
- → gen-uiall → gen-landing-i18n → gen-pages → gen-seo-meta → gen-icon-svgs
- → astro build
- → clean → R2 upload
- → Ensure Pages project → Pages deploy
- → Deploy 4 Workers: contact → ai → admin → automation
- → Purge CDN cache
+ci.yml:
+checkout → npm ci → generate → check (astro check + eslint + prettier + i18n)
+ → npm test (unit) → build → npm run test:build (post-build sitemap/SEO-head/robots tests)
+ → check:bundle
+
+deploy.yml:
+credential check → npm ci → build → test:build (deploy gate)
+ → ensure Cloudflare resources (D1, Vectorize, R2, workers.dev, Pages project, DNS)
+ → D1 schema → R2 upload
+ → deploy 4 Workers: contact → ai → admin → automation (+ automation cron)
+ → Turnstile secret sync (optional) → Pages deploy
 ```
 
-**Required Secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_ZONE_ID`
+**Required Secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_ZONE_ID` (optional)
 
 ### 2.3 Commands
 
@@ -127,15 +132,15 @@ See `workers/*/wrangler.toml` for per-worker config. Key bindings:
 - ~~`CONTACT_SUBMISSIONS_PAT`/`GITHUB_TOKEN`~~：Env 接口死字段已于 2026-10 清除（连同 `CONTACT_EMAIL_PROVIDER`），Env 仅保留代码实际使用的 4 个字段。
 - 4 个前端提交点共用此 worker：Contact 表单、NewsletterSignup、QuotationForm、whitepaper 表单（subject=`newsletter signup` 走 newsletter 分支自动补 firstName/lastName）。
 - 部署链：push → CI `deploy.yml` 末尾 `npm run deploy:workers`（`wrangler deploy -c workers/contact-worker/wrangler.toml`）；**本地 wrangler 无 CI 账号 token**（本机 config 属另一账号，查询报 code 10007），worker 改动一律走 CI 部署。
-- 查 worker 运行日志：用 `.github/workflows/debug-contact.yml`（workflow_dispatch，可经 GitHub API 触发）——`wrangler tail` 后台挂着 + curl 打一条真实 POST，采集 console.error 输出。2026-10-04 诊断结论：Resend API 返回 2xx（无 error 日志），邮件已被 Resend 接收，问题在投递侧（收件箱垃圾箱/退信），发信配置（DKIM `resend._domainkey.mail.olagoon.com` + SPF `send.mail.olagoon.com`→amazonses）DNS 记录齐全。
+- 查 worker 运行日志：诊断 workflow（`debug-contact.yml` 等）已于 2026-12 安全审计删除；现用 Cloudflare dashboard（Workers → Logs）或 `wrangler tail`（需本机凭据）。历史诊断结论（2026-10-04）：Resend API 返回 2xx（无 error 日志），邮件已被 Resend 接收，问题在投递侧（收件箱垃圾箱/退信），发信配置（DKIM `resend._domainkey.mail.olagoon.com` + SPF `send.mail.olagoon.com`→amazonses）DNS 记录齐全。
 
 ---
 
 ## 4. Internationalization (i18n)
 
-### 4.1 Supported Languages (34)
+### 4.1 Supported Languages (32)
 
-`en`, `fr`, `de`, `es`, `pt`, `ar` (RTL), `it`, `ja`, `ko`, `ru`, `pl`, `nl`, `sv`, `no`, `el`, `tr`, `fi`, `cs`, `da`, `ro`, `th`, `hr`, `hu`, `sk`, `bg`, `sl`, `sr`, `id`, `he` (RTL), `ms`, `lt`, `lv`, `et`, `tl`
+`en`, `de`, `pt`, `fr`, `es`, `it`, `ru`, `pl`, `ar` (RTL), `nl`, `sv`, `no`, `el`, `tr`, `fi`, `cs`, `da`, `ro`, `th`, `hr`, `he` (RTL), `id`, `tl`, `ms`, `hu`, `sk`, `bg`, `sl`, `sr`, `lt`, `lv`, `et`
 
 - `zh` was removed (2026-09); its re-appearance in `dist/` is a regression — checked by `TOOLS/verify/verify-langs.cjs`.
 - Language list SSOT: `src/data/site/languages.yaml` (`code`/`name`/`locale`/`textDirection`/`enabled`). Enabled languages drive `getStaticPaths` via `src/i18n/config.ts` and the header language switcher.
@@ -163,7 +168,7 @@ Header.astro / Footer.astro / pages
 
 ### 4.3 Concurrent Rendering Fix
 
-**Problem:** With `output: 'static'` and 7,564+ pages rendered in parallel, the shared mutable `_ui` object (`setLang()` in `config.ts`) caused data races — one page's `setLang()` would overwrite another's data.
+**Problem:** With `output: 'static'` and 6,068+ pages rendered in parallel, the shared mutable `_ui` object (`setLang()` in `config.ts`) caused data races — one page's `setLang()` would overwrite another's data.
 
 **Solution:** All components use `getUiForLang(locale)` directly instead of relying on `_ui`. The `setLang()` call in `Layout.astro` is preserved only for backward compatibility.
 
@@ -174,7 +179,7 @@ Navigation uses a `navTextMap` in Header.astro/Footer.astro to map English text 
 When adding a nav item, update all 4:
 1. `src/data/site/navigation.yaml` — nav structure (English text + href)
 2. `navTextMap` in Header.astro and Footer.astro — text → key mapping
-3. `src/data/site/i18n-config.json` — translation for all 22 languages
+3. `src/data/site/i18n-config.json` — translation for all 32 languages
 4. `src/i18n/routing.ts` `LOCALIZED_ROUTES` — if new page needs lang prefix
 
 ### 4.5 Page Content YAML
@@ -182,7 +187,7 @@ When adding a nav item, update all 4:
 Page content stored in `src/data/pages/` as YAML:
 - Root level: English (default)
 - Language subdirectories (e.g., `fr/home.yaml`): per-locale translations
-- 22 languages × 70 page YAML files each
+- 32 languages × 60 page YAML files each
 - Loaded at build time, compiled into TS modules by `_gen-pages.cjs`
 
 ---
@@ -193,8 +198,8 @@ Page content stored in `src/data/pages/` as YAML:
 
 | Layer | File | Format | Purpose |
 |-------|------|--------|---------|
-| A | `src/data/products.ts` | TS array (`ProductRecord[]`) | Structured data (52 products, English) |
-| B | `src/data/product-texts.ts` | TS dictionary | Bulk translations (21 langs × 52 products) |
+| A | `src/data/products.ts` | TS array (`ProductRecord[]`) | Structured data (19 products, English) |
+| B | `src/data/product-texts.ts` | TS dictionary | Legacy compiled fallback (kept empty; translations live in layer C) |
 | C | `src/data/product-texts/{locale}/{id}.yaml` | YAML per product per locale | Admin-editable translations |
 | D | `src/content/product/*.mdx` | MDX | Content collections (images, specs, gallery) |
 
@@ -206,7 +211,7 @@ Page content stored in `src/data/pages/` as YAML:
 
 ### 5.3 Admin Translation Editor
 
-`ProductForm.astro` provides a 22-language dropdown. When:
+`ProductForm.astro` provides a 32-language dropdown. When:
 - **English**: Edits MDX frontmatter → `collectFrontmatter()` → POST `/api/admin/update` with `format: frontmatter`
 - **Translation**: Edits YAML → `collectTranslatable()` (text fields only) → POST with `format: yaml` → Worker `yaml.dump()` → `b64encode()` → GitHub PUT
 
@@ -265,9 +270,10 @@ All mojibake resolved. 0 U+FFFD, 0 remaining CJK corruption characters in source
 | Validation | 10 fields sanitised (First/Last Name, Company, Address, Zip, Country, Email, TEL+country code, Subject, Message); required: first/last name, valid email, message ≥ 5 chars |
 | Spam block | Keyword filter: `viagra`, `cialis`, `crypto airdrop`, `investment opportunity`, `casino`, `betting` |
 | Email | Resend API with `Reply-To` set to submitter (`workers/contact-worker/index.ts`) |
-| Captcha | Not implemented (no HMAC captcha cookie; no `contact-captcha.ts`) |
-| Rate limit | Not implemented (`src/lib/rate-limit.ts` exists but unused) |
-| Honeypot | Hidden `email_confirm` field exists in forms but is ignored by the Worker |
+| Captcha | Optional Cloudflare Turnstile — enforced when `TURNSTILE_SECRET` is set on the worker |
+| Rate limit | 8 req/h/IP (in-worker, best-effort; pair with a Cloudflare Rate Limiting rule for durable enforcement) |
+| Honeypot | Hidden `email_confirm` field enforced by the worker (bot submissions rejected) |
+| Abuse guards | `Origin` allowlist (`https://olagoon.com`, 403 otherwise); bodies > 100 KB → 413; D1 `olagoon-inquiries` idempotency |
 | Encryption / storage | Not implemented (no writer for `submissions.enc.json`; `contact-crypto.ts` only used for legacy admin decrypt) |
 
 ### 7.2 Flow
@@ -279,13 +285,13 @@ All mojibake resolved. 0 U+FFFD, 0 remaining CJK corruption characters in source
 
 ### 7.3 Getting the Environment
 
-- `CONTACT_EMAIL_TO` — destination inbox (required, else 500)
+- `CONTACT_EMAIL_TO` — destination inbox (non-secret; `[vars]` in `workers/contact-worker/wrangler.toml` with code fallback `info@olagoon.com`)
 - `CONTACT_RESEND_API_KEY`, `CONTACT_FROM_EMAIL`, `CONTACT_FROM_NAME` — Resend sender config
-- `CONTACT_EMAIL_PROVIDER` / `CONTACT_SUBMISSIONS_PAT` — accepted in the env interface but unused in the current handler
+- `TURNSTILE_SECRET` — optional Cloudflare Turnstile verification
 
 ### 7.4 Security Notes
 
-- Rate limit is per-Worker-isolate (no KV/DO); the current worker performs no rate limiting at all
+- Rate limit (8 req/h/IP) and Origin check are in-worker defenses (no KV/DO, per-isolate); pair with Cloudflare Rate Limiting rules for durable enforcement
 - Worker reads secrets from Cloudflare runtime env, not repo files; `contact_submissions_pat` / `contact_resend_api_key` in `branding.yaml` are legacy and should be scoped/rotated if populated
 - Admin `/keystatic/contact-submissions` reads + decrypts `submissions.enc.json` via GitHub API (`GitHubClient`), but nothing appends to it today — legacy path
 
@@ -352,7 +358,7 @@ When renaming URLs/names across the site:
 
 #### L2. Git 远程名不是 origin
 
-本仓库远程名为 `theolagoon`（`https://github.com/theolagoon/olagoon.git`），`git push origin main` 会失败。推送用 `git push theolagoon main`。
+本仓库远程名为 `origin`（`https://github.com/Olagoon/web.git`，历史名 `theolagoon` 已改名），默认分支 `master`；`git push origin master` 推送。（历史教训：远程曾名为 `theolagoon`，旧文档要求 `git push theolagoon main`。）
 
 #### L3. Node 构建内存不足
 
@@ -368,7 +374,7 @@ When renaming URLs/names across the site:
 
 #### L6. 多语言模块增删必须走"脚本 + 全语言验证"流程
 
-一次改动产出 34 种语言页面，人工抽查必然漏。标准流程（详见 `TOOLS/tool_instrction.md` §5）：改代码 → `ui-keys.cjs` 清死键/加新键 → `npm run build` → `check-dist.cjs --absent/--present` 全语言断言 → `verify-langs.cjs` 整站六项。**先构建再验证，验证通过才算完成。**
+一次改动产出 32 种语言页面，人工抽查必然漏。标准流程（详见 `TOOLS/tool_instrction.md` §5）：改代码 → `ui-keys.cjs` 清死键/加新键 → `npm run build` → `check-dist.cjs --absent/--present` 全语言断言 → `verify-langs.cjs` 整站六项。**先构建再验证，验证通过才算完成。**
 
 #### L7. 生成物漂移属预期
 
@@ -1278,10 +1284,10 @@ fi/factory.yaml 的 card3 desc 修复值（`desc: Kattavat OEM/ODM-palvelut: rä
 ---
 116. **v2 正文翻译批次 5——es/it 覆盖层首批 16 条(冲浪入门主题,feat 56e8b22,2026-10-19)**:es/it 两语言启动 v2 覆盖层——EN 前 16 条(yaml 序,冲浪入门主题)双语全译,新建 `content-v2.{es,it}.yaml`(各 16 条)+ wrapper `content-v2.{es,it}.ts`(type 从 content-v2.ro 导入)+ `localized-data.ts` 增 es/it `mergeV2BySlug` 分支,es/it v2 首批 16 条不再回退 EN,余 59 条渐进替换、零 404。批次 1 主题与术语——surfboard 选择/入门/safety/etiquette/ocean 条件/装备对比(3mm vs 5mm、foam vs hard、longboard vs shortboard、品牌对比 olagoon vs Starboard vs Naish)。核心术语:es=tabla de surf/traje de neopreno/aleta/agua blanca/olas sin romper/corriente de retorno/chaleco salvavidas/pies;it=tavola da surf/muta/pinna/acqua bianca/onde non frante/corrente di ritorno/scarpette/giubbotto salvagente/piedi;leash/pop-up/rash guard/traction pad/GBS/drop-stitch 保留;品牌产品名与 `# olagoon — Technical Documentation
 
-> Last updated: 2026-09-23
+> Last updated: 2026-12-05
 > Project path: `E:\github\olagoon`
 > Production: https://olagoon.com (Cloudflare Pages)
-> Build: `npm run build` → `dist/` (13,858 pages, 34 languages)
+> Build: `npm run build` → `dist/` (6,068 pages, 32 languages)
 
 ---
 
@@ -1289,9 +1295,9 @@ fi/factory.yaml 的 card3 desc 修复值（`desc: Kattavat OEM/ODM-palvelut: rä
 
 ### 1.1 Pure Static Generation (`output: 'static'`)
 
-All ~13,858 pages are pre-rendered at build time. No SSR adapter. API endpoints are handled by standalone Workers at the edge.
+All ~6,068 pages are pre-rendered at build time. No SSR adapter. API endpoints are handled by standalone Workers at the edge.
 
-**Why not `output: 'server'`:** The site is built and deployed as static Cloudflare Pages (`dist/` + `functions/_middleware.ts`). `scripts/patch-worker.mjs` only applies to a `output: 'server'` Cloudflare Workers+Assets build (`dist/server/wrangler.json`); it is **not** part of the current `npm run build` chain.
+**Why not `output: 'server'`:** The site is built and deployed as static Cloudflare Pages (`dist/` + `functions/_middleware.ts`). The legacy `scripts/patch-worker.mjs` (subdomain routing + KV injection for an old `output: 'server'` Workers+Assets build) was removed in the 2026-12 script cleanup; it was never part of the current static `npm run build` chain.
 
 ### 1.2 Locale Detection (Two Layers)
 
@@ -1315,38 +1321,43 @@ Priority for edge detection: Cookie (`x-user-locale`) → `cf-ipcountry` → `Ac
 ### 2.1 Step-by-Step
 
 ```
- 1. scripts/geo-build.mjs              → Build GEO content & llms.txt (22 langs)
+ 1. scripts/geo-build.mjs              → Build GEO content & llms.txt (32 langs)
  2. scripts/generate-data-json.mjs     → Generate data JSON + page content JSON
  3. scripts/generate-geo-files.ts (tsx) → Generate entity.json + llms-full.txt
-    (idempotent: 52 products × 22 languages + 1,034 pages)
- 4. scripts/_gen-uiall.cjs             → Generate ui-all.ts (merge 22 lang translations)
+    (idempotent: 19 products × 32 languages + all site pages)
+ 4. scripts/_gen-uiall.cjs             → Generate ui-all.ts (merge 32 lang translations)
  5. scripts/_gen-landing-i18n.cjs      → Generate landing/*.ts modules (EN-key → 19-locale maps for fr() pages, from src/data/landing-i18n/)
- 6. scripts/_gen-pages.cjs             → Generate pages/*.ts modules from JSON (109 pages)
- 7. scripts/_gen-seo-meta.cjs          → Generate seo-meta.ts (572 entries / 78 routes, from page YAML `meta` blocks; consumed by `src/components/common/Metadata.astro`)
+ 6. scripts/_gen-pages.cjs             → Generate pages/*.ts modules from JSON (358 modules)
+ 7. scripts/_gen-seo-meta.cjs          → Generate seo-meta.ts (1,894 entries / 62 routes, from page YAML `meta` blocks; consumed by `src/components/common/Metadata.astro`)
  8. scripts/gen-icon-svgs.cjs          → Generate icon SVGs
- 9. astro build                        → Static site to dist/ (13,858 pages)
- 10. scripts/clean-public-assets.mjs    → Clean temp assets
- 11. (optional) scripts/fast-upload-r2.mjs → Upload to R2 (assets + data)
+ 9. scripts/_gen-route-manifest.cjs    → Generate route manifest (hreflang/language-switcher source; two-pass — reads previous build's dist)
+ 10. scripts/gen-responsive-variants.mjs → Generate responsive image variants
+ 11. astro build                       → Static site to dist/ (6,068 pages)
+ 12. scripts/clean-public-assets.mjs    → Clean temp assets
+ 13. (optional) scripts/fast-upload-r2.mjs → Upload to R2 (assets + data)
 ```
 
 > ⚠ Steps 2–7 write gitignored artifacts into `src/i18n/generated/` and `public/data/`. Never edit them by hand; always regenerate via the build chain. CI runs the same steps.
 
 ### 2.2 CI/CD (GitHub Actions)
 
-Trigger: Push to `main`
+Two workflows in `.github/workflows/`, both triggered by push to `master`: `ci.yml` (every push + PR) and `deploy.yml` (push ignoring `**.md`, plus manual `workflow_dispatch`). The legacy `actions.yaml` and diagnostic workflows (`debug-contact.yml`, `diag-inquiry.yml`) were deleted in the 2026-12 security audit.
 
 ```
-checkout → npm install
- → geo-build → generate-data-json → generate-geo-files (tsx)
- → gen-uiall → gen-landing-i18n → gen-pages → gen-seo-meta → gen-icon-svgs
- → astro build
- → clean → R2 upload
- → Ensure Pages project → Pages deploy
- → Deploy 4 Workers: contact → ai → admin → automation
- → Purge CDN cache
+ci.yml:
+checkout → npm ci → generate → check (astro check + eslint + prettier + i18n)
+ → npm test (unit) → build → npm run test:build (post-build sitemap/SEO-head/robots tests)
+ → check:bundle
+
+deploy.yml:
+credential check → npm ci → build → test:build (deploy gate)
+ → ensure Cloudflare resources (D1, Vectorize, R2, workers.dev, Pages project, DNS)
+ → D1 schema → R2 upload
+ → deploy 4 Workers: contact → ai → admin → automation (+ automation cron)
+ → Turnstile secret sync (optional) → Pages deploy
 ```
 
-**Required Secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_ZONE_ID`
+**Required Secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_ZONE_ID` (optional)
 
 ### 2.3 Commands
 
@@ -1405,15 +1416,15 @@ See `workers/*/wrangler.toml` for per-worker config. Key bindings:
 - ~~`CONTACT_SUBMISSIONS_PAT`/`GITHUB_TOKEN`~~：Env 接口死字段已于 2026-10 清除（连同 `CONTACT_EMAIL_PROVIDER`），Env 仅保留代码实际使用的 4 个字段。
 - 4 个前端提交点共用此 worker：Contact 表单、NewsletterSignup、QuotationForm、whitepaper 表单（subject=`newsletter signup` 走 newsletter 分支自动补 firstName/lastName）。
 - 部署链：push → CI `deploy.yml` 末尾 `npm run deploy:workers`（`wrangler deploy -c workers/contact-worker/wrangler.toml`）；**本地 wrangler 无 CI 账号 token**（本机 config 属另一账号，查询报 code 10007），worker 改动一律走 CI 部署。
-- 查 worker 运行日志：用 `.github/workflows/debug-contact.yml`（workflow_dispatch，可经 GitHub API 触发）——`wrangler tail` 后台挂着 + curl 打一条真实 POST，采集 console.error 输出。2026-10-04 诊断结论：Resend API 返回 2xx（无 error 日志），邮件已被 Resend 接收，问题在投递侧（收件箱垃圾箱/退信），发信配置（DKIM `resend._domainkey.mail.olagoon.com` + SPF `send.mail.olagoon.com`→amazonses）DNS 记录齐全。
+- 查 worker 运行日志：诊断 workflow（`debug-contact.yml` 等）已于 2026-12 安全审计删除；现用 Cloudflare dashboard（Workers → Logs）或 `wrangler tail`（需本机凭据）。历史诊断结论（2026-10-04）：Resend API 返回 2xx（无 error 日志），邮件已被 Resend 接收，问题在投递侧（收件箱垃圾箱/退信），发信配置（DKIM `resend._domainkey.mail.olagoon.com` + SPF `send.mail.olagoon.com`→amazonses）DNS 记录齐全。
 
 ---
 
 ## 4. Internationalization (i18n)
 
-### 4.1 Supported Languages (34)
+### 4.1 Supported Languages (32)
 
-`en`, `fr`, `de`, `es`, `pt`, `ar` (RTL), `it`, `ja`, `ko`, `ru`, `pl`, `nl`, `sv`, `no`, `el`, `tr`, `fi`, `cs`, `da`, `ro`, `th`, `hr`, `hu`, `sk`, `bg`, `sl`, `sr`, `id`, `he` (RTL), `ms`, `lt`, `lv`, `et`, `tl`
+`en`, `de`, `pt`, `fr`, `es`, `it`, `ru`, `pl`, `ar` (RTL), `nl`, `sv`, `no`, `el`, `tr`, `fi`, `cs`, `da`, `ro`, `th`, `hr`, `he` (RTL), `id`, `tl`, `ms`, `hu`, `sk`, `bg`, `sl`, `sr`, `lt`, `lv`, `et`
 
 - `zh` was removed (2026-09); its re-appearance in `dist/` is a regression — checked by `TOOLS/verify/verify-langs.cjs`.
 - Language list SSOT: `src/data/site/languages.yaml` (`code`/`name`/`locale`/`textDirection`/`enabled`). Enabled languages drive `getStaticPaths` via `src/i18n/config.ts` and the header language switcher.
@@ -1441,7 +1452,7 @@ Header.astro / Footer.astro / pages
 
 ### 4.3 Concurrent Rendering Fix
 
-**Problem:** With `output: 'static'` and 7,564+ pages rendered in parallel, the shared mutable `_ui` object (`setLang()` in `config.ts`) caused data races — one page's `setLang()` would overwrite another's data.
+**Problem:** With `output: 'static'` and 6,068+ pages rendered in parallel, the shared mutable `_ui` object (`setLang()` in `config.ts`) caused data races — one page's `setLang()` would overwrite another's data.
 
 **Solution:** All components use `getUiForLang(locale)` directly instead of relying on `_ui`. The `setLang()` call in `Layout.astro` is preserved only for backward compatibility.
 
@@ -1452,7 +1463,7 @@ Navigation uses a `navTextMap` in Header.astro/Footer.astro to map English text 
 When adding a nav item, update all 4:
 1. `src/data/site/navigation.yaml` — nav structure (English text + href)
 2. `navTextMap` in Header.astro and Footer.astro — text → key mapping
-3. `src/data/site/i18n-config.json` — translation for all 22 languages
+3. `src/data/site/i18n-config.json` — translation for all 32 languages
 4. `src/i18n/routing.ts` `LOCALIZED_ROUTES` — if new page needs lang prefix
 
 ### 4.5 Page Content YAML
@@ -1460,7 +1471,7 @@ When adding a nav item, update all 4:
 Page content stored in `src/data/pages/` as YAML:
 - Root level: English (default)
 - Language subdirectories (e.g., `fr/home.yaml`): per-locale translations
-- 22 languages × 70 page YAML files each
+- 32 languages × 60 page YAML files each
 - Loaded at build time, compiled into TS modules by `_gen-pages.cjs`
 
 ---
@@ -1471,8 +1482,8 @@ Page content stored in `src/data/pages/` as YAML:
 
 | Layer | File | Format | Purpose |
 |-------|------|--------|---------|
-| A | `src/data/products.ts` | TS array (`ProductRecord[]`) | Structured data (52 products, English) |
-| B | `src/data/product-texts.ts` | TS dictionary | Bulk translations (21 langs × 52 products) |
+| A | `src/data/products.ts` | TS array (`ProductRecord[]`) | Structured data (19 products, English) |
+| B | `src/data/product-texts.ts` | TS dictionary | Legacy compiled fallback (kept empty; translations live in layer C) |
 | C | `src/data/product-texts/{locale}/{id}.yaml` | YAML per product per locale | Admin-editable translations |
 | D | `src/content/product/*.mdx` | MDX | Content collections (images, specs, gallery) |
 
@@ -1484,7 +1495,7 @@ Page content stored in `src/data/pages/` as YAML:
 
 ### 5.3 Admin Translation Editor
 
-`ProductForm.astro` provides a 22-language dropdown. When:
+`ProductForm.astro` provides a 32-language dropdown. When:
 - **English**: Edits MDX frontmatter → `collectFrontmatter()` → POST `/api/admin/update` with `format: frontmatter`
 - **Translation**: Edits YAML → `collectTranslatable()` (text fields only) → POST with `format: yaml` → Worker `yaml.dump()` → `b64encode()` → GitHub PUT
 
@@ -1543,9 +1554,10 @@ All mojibake resolved. 0 U+FFFD, 0 remaining CJK corruption characters in source
 | Validation | 10 fields sanitised (First/Last Name, Company, Address, Zip, Country, Email, TEL+country code, Subject, Message); required: first/last name, valid email, message ≥ 5 chars |
 | Spam block | Keyword filter: `viagra`, `cialis`, `crypto airdrop`, `investment opportunity`, `casino`, `betting` |
 | Email | Resend API with `Reply-To` set to submitter (`workers/contact-worker/index.ts`) |
-| Captcha | Not implemented (no HMAC captcha cookie; no `contact-captcha.ts`) |
-| Rate limit | Not implemented (`src/lib/rate-limit.ts` exists but unused) |
-| Honeypot | Hidden `email_confirm` field exists in forms but is ignored by the Worker |
+| Captcha | Optional Cloudflare Turnstile — enforced when `TURNSTILE_SECRET` is set on the worker |
+| Rate limit | 8 req/h/IP (in-worker, best-effort; pair with a Cloudflare Rate Limiting rule for durable enforcement) |
+| Honeypot | Hidden `email_confirm` field enforced by the worker (bot submissions rejected) |
+| Abuse guards | `Origin` allowlist (`https://olagoon.com`, 403 otherwise); bodies > 100 KB → 413; D1 `olagoon-inquiries` idempotency |
 | Encryption / storage | Not implemented (no writer for `submissions.enc.json`; `contact-crypto.ts` only used for legacy admin decrypt) |
 
 ### 7.2 Flow
@@ -1557,13 +1569,13 @@ All mojibake resolved. 0 U+FFFD, 0 remaining CJK corruption characters in source
 
 ### 7.3 Getting the Environment
 
-- `CONTACT_EMAIL_TO` — destination inbox (required, else 500)
+- `CONTACT_EMAIL_TO` — destination inbox (non-secret; `[vars]` in `workers/contact-worker/wrangler.toml` with code fallback `info@olagoon.com`)
 - `CONTACT_RESEND_API_KEY`, `CONTACT_FROM_EMAIL`, `CONTACT_FROM_NAME` — Resend sender config
-- `CONTACT_EMAIL_PROVIDER` / `CONTACT_SUBMISSIONS_PAT` — accepted in the env interface but unused in the current handler
+- `TURNSTILE_SECRET` — optional Cloudflare Turnstile verification
 
 ### 7.4 Security Notes
 
-- Rate limit is per-Worker-isolate (no KV/DO); the current worker performs no rate limiting at all
+- Rate limit (8 req/h/IP) and Origin check are in-worker defenses (no KV/DO, per-isolate); pair with Cloudflare Rate Limiting rules for durable enforcement
 - Worker reads secrets from Cloudflare runtime env, not repo files; `contact_submissions_pat` / `contact_resend_api_key` in `branding.yaml` are legacy and should be scoped/rotated if populated
 - Admin `/keystatic/contact-submissions` reads + decrypts `submissions.enc.json` via GitHub API (`GitHubClient`), but nothing appends to it today — legacy path
 
@@ -1630,7 +1642,7 @@ When renaming URLs/names across the site:
 
 #### L2. Git 远程名不是 origin
 
-本仓库远程名为 `theolagoon`（`https://github.com/theolagoon/olagoon.git`），`git push origin main` 会失败。推送用 `git push theolagoon main`。
+本仓库远程名为 `origin`（`https://github.com/Olagoon/web.git`，历史名 `theolagoon` 已改名），默认分支 `master`；`git push origin master` 推送。（历史教训：远程曾名为 `theolagoon`，旧文档要求 `git push theolagoon main`。）
 
 #### L3. Node 构建内存不足
 
@@ -1646,7 +1658,7 @@ When renaming URLs/names across the site:
 
 #### L6. 多语言模块增删必须走"脚本 + 全语言验证"流程
 
-一次改动产出 34 种语言页面，人工抽查必然漏。标准流程（详见 `TOOLS/tool_instrction.md` §5）：改代码 → `ui-keys.cjs` 清死键/加新键 → `npm run build` → `check-dist.cjs --absent/--present` 全语言断言 → `verify-langs.cjs` 整站六项。**先构建再验证，验证通过才算完成。**
+一次改动产出 32 种语言页面，人工抽查必然漏。标准流程（详见 `TOOLS/tool_instrction.md` §5）：改代码 → `ui-keys.cjs` 清死键/加新键 → `npm run build` → `check-dist.cjs --absent/--present` 全语言断言 → `verify-langs.cjs` 整站六项。**先构建再验证，验证通过才算完成。**
 
 #### L7. 生成物漂移属预期
 
@@ -2681,10 +2693,10 @@ fi/factory.yaml 的 card3 desc 修复值（`desc: Kattavat OEM/ODM-palvelut: rä
 
 ### 9.1 SEO Meta Generation (seo-meta.ts)
 
-`scripts/_gen-seo-meta.cjs` scans `src/pages/[lang]/` routes, maps each route path to a page YAML key (via `getPageContent(lang, 'key')` + manual overrides in the script), then extracts `meta` blocks from `src/i18n/generated/page-content.json` for all 22 languages:
+`scripts/_gen-seo-meta.cjs` scans `src/pages/[lang]/` routes, maps each route path to a page YAML key (via `getPageContent(lang, 'key')` + manual overrides in the script), then extracts `meta` blocks from `src/i18n/generated/page-content.json` for all 32 languages:
 
 ```
-route .astro → page key → page-content.json meta → src/i18n/generated/seo-meta.ts (572 entries, 78 routes)
+route .astro → page key → page-content.json meta → src/i18n/generated/seo-meta.ts (1,894 entries, 62 routes)
 ```
 
 `src/components/common/Metadata.astro` consumes it at build time:
@@ -2698,7 +2710,7 @@ Per-locale B2B landing pages (`/oem-paddle`, `/bateau-gonflable-fabricant`, `/fa
 
 - Route: `src/pages/[lang]/oem-paddle.astro` (copy-paste template) — loads YAML via `getPageContent(lang, 'oem-paddle')`, renders `SeoLanding.astro`
 - Widget: `src/components/widgets/SeoLanding.astro` — Hero → Stats → Features → FAQs → CTA + breadcrumbs + JSON-LD; locale-prefixes all internal hrefs via `/${lang}`
-- Content: YAML keys `meta`, `hero`, `stats`, `features`, `faqs`, `cta`, `geo` per locale (21 subdirs + EN root)
+- Content: YAML keys `meta`, `hero`, `stats`, `features`, `faqs`, `cta`, `geo` per locale (31 locale dirs + EN root)
 - SEO meta comes automatically via §9.1
 
 ### 9.3 SEO Analysis Libraries (`src/lib/seo/*`)
@@ -2767,7 +2779,6 @@ Dashboards: `/internal/seo/{index,brand-os,brand,social,rules,tasks,queries,work
 | `TOOLS/i18n-merge/warning-cleanup/*` | check:i18n 150 条存量 warning 一次性清零批次（475 op ×18 分片 + 幂等补丁引擎，见 §8.8 L15-L17） |
 | `TOOLS/meta-inject/*` | SEO meta batch injection (`_inject-meta.cjs` + `_meta-{lang}.cjs` data), unused for builds |
 | `workers/contact-worker/index.ts` | Live `POST /api/contact` handler (validate + Resend email) |
-| `scripts/patch-worker.mjs` | `output: 'server'` only; subdomain routing + KV injection (not in current build) |
 | `scripts/fix-garbled.py` | Encoding/garble repair helpers (see §6; `find-garbled.py`, `check-encoding.py` too) |
 
 183. **全站 trailing-slash 规范化到 200 目录形态——内链/canonical/hreflang/sitemap 一致性修复(fix 3180f534,2026-11-13)**:线上目录形怏 200、无尾斜杠 308，但站点发出的所有内链/canonical/og/hreflang/sitemap URL 均为无尾斜杠形态——SEO 重定向损耗缺陷。修复为全量一致 200 目录形怏。**(a) 核心 6 处**:astro.config.ts trailingSlash 翻转(33 个 locale config yaml)、routing.ts 新增 withTrailingSlash(跳过非/、//、根 /、已斜杠、文件后缀；斜杠插在 ?/# 之前)+ localizeHref 包裹、Metadata.astro canonical、Layout.astro hreflangUrl、Header.astro langHref、sitemap serialize。**(b) 模板层**:fix_lang_templates.cjs 批量 87 文件 235 模板(lh/p/localizeHref 三 helper 变体识别)；手修 20+ 处(compare 发射器、search 客户端回退、SeoLanding lh+JsonLd url、Tags、AnswerCenter 4 三元表达式、trust ctaActions 映射、空字符拼接 lh 漏 5 文件、23 个 redirect 目标、RES lh 变体 9 文件、b2b-solutions-matrix 内联变体)。**(c) 数据层**:fix_data_pages_all + fix_all_data_links 全量 src/data href:/link:/permalink: 键加斜杠(1729 文件，yaml+json；query 链接斜杠置于 ? 前——/contact/?subject=x)；src/content/news 95 mdx(fix_content_links + fix_query_links 修正 38 条 query 链接)；sup-scenarios.ts 8 href；site/pages.yaml permalink 键。**(d) 根首页 + 404**:dist/index.html(根首页可达而其余 root 树页不可达——middleware 重写 /en+path)最后一批 26 条无斜杠来自 src/pages/index.astro 内联 href + scenario.href 原始渲染(区别于 [lang]/index.astro 的 lh() 包裹)；fix_root_pages + fix_sup_scenarios 修复。404.astro 8 条。**(e) 关键决策**:跳过 root 树静态页(middleware 重写不可达)；data 中 url: 键不动(渲染层 withTrailingSlash(`/${lang}${link.url}`) 已包裷)；navigation 数据加斜杠顺带修复 Header 激活态比较(href2 === cleanPath 永不匹配的旧 bug)；EN 特例(canonical/og 指站点根)保留。**(f) 验证工具链**:值级防错(scan_data_corruption2://中间斜杠、? 前无斜杠、# 前无斜杠全零)→ 全量 dist 扫描(scan_dist_full:12,403 可达页 155 万内链 0 无斜杠；采样型扫描曾漏掉根首页——必须全量扫)→ sitemap 10,027/10,027 → 四段 gates PASS(astro 0 errors/eslint/prettier/i18n 0:0)→ CI+BD 双绿→ 线上验证(/en/about 308→/en/about/、canonical https://olagoon.com/、hreflang 33 全斜杠、sitemap 10,027/10,027)。**(g) 陷阱**:检查正确形怏时勿把 /'?中的 /? 当错误(/contact/?subject=x 是正确形怏——斜杠在 query 前)；PowerShell 重定向 > 产物 UTF-16LE 必须 curl -o；彩色输出下 grep 工具对含 [] 路径多文件搜索无声失败——写 .cjs 扫全目录；归档 TOOLS/i18n-merge/trailing-slash-183/(46 脚本)。
@@ -2813,3 +2824,5 @@ Dashboards: `/internal/seo/{index,brand-os,brand,social,rules,tasks,queries,work
 212. **Contact 询盘管道蜜罐自动填充误杀修复——Chrome autofill 填充隐藏 email_confirm 导致真人提交被静默丢弃(fix 7f5af836,run 44732293328 绿,端到端 D1+Resend 验证,2026-11-20)**:用户真实提交后 Resend 后台无记录且 D1 inquiries 表零行,但页面照常跳 /thank-you/。(a) **诊断链(全自主,无需用户贴日志)**:新建 .github/workflows/diag-inquiry.yml 诊断工作流(check-runs/jobs/annotations API 匿名可读定位步骤级失败;logs 下载匿名 403),输出经 CF API PUT 发布到 R2 公开读通道 assets.olagoon.com/diag/inquiry-diagnostics.md(assets.olagoon.com 公开可读,GITHUB_TOKEN 推分支因 repo workflow 权限只读而失败);wrangler tail 60-1800s 实时抓取 worker 事件。(b) **根因**:tail 抓到用户请求(POST /api/contact,JSON 524 字节,response 200,零日志零异常,D1 无行)——worker 三条 200 路径中唯一符合的是蜜罐路径(index.ts L265 假 success):Chrome autofill 的 name 启发式把 off-screen 绝对定位的隐藏蜜罐字段 email_confirm(name/id 泄漏 email token)当邮箱字段连带填充,autocomplete=off 完全无效;用户控制台抽查在 autofill 发生前执行故误判为空。(c) **修复双层(fix 7f5af836,4 文件 +26/-1)**:worker 端 honeypot 值与 email 字段完全一致时视为 autofill 镜像放行(立即生效,保护 CDN 缓存旧 JS 的用户);前端 Contact/QuotationForm/NewsletterSignup 三表单提交处理函数在收集 FormData 前无条件清空蜜罐字段(Turnstile 是真正闸门,客户端清空不损反爬)。(d) **差分探针验证**:探针 A(蜜罐值≠email)→ 200 假 success 证明机器人照常被拦;探针 B(蜜罐值===email)→ 403 Turnstile 证明镜像场景通过蜜罐止步于人机验证。(e) **端到端闭环**:用户提交 D1 落行 e2f1cecc,email_status=sent,retry_count=1,last_error=null,Resend 邮件送达(13:30Z);过程中用户首提撞 Turnstile token 过期(填表超时)报 Verification failed,重试即过,属预期 UX 无需改码。(f) **PowerShell curl 数组陷阱**:curl.exe 输出赋给变量得到行数组,数组的 .Contains() 是精确元素匹配非子串匹配,曾据此误判"页面缺 Turnstile 挂件"(实际 data-sitekey 就在页面里);可靠做法 = curl -o 落盘 + Get-Content -Raw。(g) **footer 决策落账**:用户确认 "For Business Partners" B2B 链接保留不动(消费站 B2B 仅 footer 一处露出维持设计)。
 
 213. **移除 Cloudflare Email Address Obfuscation——[email protected] 假象修复(chore adbb285e,run 44848555045 绿,2026-11-21)**:用户在站内看到字面 [email protected](代码库零匹配)——根因是 CF Zone 级 Email Address Obfuscation(Scrape Shield)把首页/联系页/感谢页的 info@olagoon.com 重写成 data-cfemail 密文 + cdn-cgi/email-decode.min.js 前端解码,解码失败/无 JS 场景即渲染该占位串。(a) **关闭方式**:一次性工作流 .github/workflows/cf-disable-email-obfuscation.yml 用 CI 的 CLOUDFLARE_API_TOKEN 调 Zone Settings API——GET /zones?name=olagoon.com 解析 zone id 97105e5645e8769df99d155280f86bf8 → PATCH /zones/{id}/settings/email_obfuscation {"value":"off"}(01:10:39Z 生效)→ GET 复核;结果发布 R2 公开通道 assets.olagoon.com/diag/cf-email-obfuscation.md。(b) **token 权限自检技巧**:zones 查询响应内嵌 permissions 数组,直接暴露该 token 具备 zone_settings:edit/zone:read 等权限,先看再改免盲试。(c) **线上验证**:三页 data-cfemail 归零、email-decode 脚本消失、HTML 明文 info@olagoon.com(cache-buster 绕边缘缓存)。(d) **权衡落账**:邮箱从此可被爬虫抓取,可接受——info@ 本就是公开商务邮箱,且主要获客通道是带 Turnstile 的表单。(e) **一次性工作流用后即删**(与 docs 213/147 同提交),避免遗留会改 Zone 配置的可触发入口。
+
+214. **2026-12 外部安全审计全量修复——P0/P1 四 worker 硬化 + 线上 secret bootstrap + 校验层/测试套件 + P2 文档统一(fix 795ae83 + b66c3ef + 50a557d + docs df65fa7 + db9053c,CI+Deploy 双绿,2026-12-05)**:依据外部审计报告(Olagoon-cailiao/优化2.txt)完成 P0+P1 全项与 P2 文档项。(a) **P0 admin-worker 全量重写**:删除全部代码 fallback(缺 secret 一律 503,不再回退 `'fallback-secret-change-me'`/硬编码 admin/admin);`verifyAdminPassword` 双模式——`pbkdf2$<iter>$<saltHex>$<hashHex>`(100k 迭代,现线上格式,生成器 scripts/hash-admin-password.mjs)与 legacy 明文 timing-safe 比较;登录限流 5 次/15min/IP(isolate 内);JWT iss/aud=`olagoon-admin`+role/sub;`/api/admin/*` 文件操作强制 `normalizeRepoPath`(拒 `..`/null/反斜杠)+11 前缀路径白名单+扩展白名单 {yaml,yml,md,mdx,json}+分支白名单 {main,master,draft}+1M 字符上限;publish base/head 服务端固定。(b) **重大发现**:live admin worker **从未配置任何 secret**——线上一直运行 admin/admin 默认凭据+仓库公开 fallback secret(比审计 P0-1 更严重实锤);经一次性 Actions 工作流 bootstrap(SESSION_SECRET CI 内随机生成 stdin 注入、ADMIN_PASSWORD_HASH PBKDF2 内联,值不落日志),两工作流用完即删;新凭据本地文件交付,登录限流防爆破。(c) **ai-worker**:sanitizeQuestion/sanitizeHistory 防注入(仅 user/assistant ≤10 条 ≤2000 字符);isB2BIntent 双模式 prompt(B2B 意图切换商务资质模式,两模式均禁编造);/api/embed 无 EMBED_TOKEN→404 有则 Bearer 门禁;CORS 锁 https://olagoon.com;20 req/min 限流。(d) **contact-worker**:Origin 白名单(恶意源 403)、>100KB→413;既有防线(蜜罐+镜像放行、8 req/h/IP、D1 幂等、spam 词)保留。(e) **middleware**:HSTS max-age=31536000 + CSP **Report-Only**(覆盖 GTM/GA/Turnstile/Google Maps,观察期后转强制)。(f) **工作流清理**:3 个零运行诊断工作流(actions.yaml/debug-contact.yml/diag-inquiry.yml)删除——CI+Deploy 为仅存工作流。(g) **校验层+测试套件(非破坏性)**:workers 导出纯函数(contact-worker `validateInquiry`/`isHoneypotTripped`/`sanitize`;ai-worker `buildSystemPrompt` 等);测试 security-workers 21+contact-worker 11+ai-grounding 4+product-specs 6(冻结 56 个 ai_specs 键名目录+压力族冲突检测)=单测 52;新增构建后阶段 `npm run test:build`(vitest.build.config.ts:sitemap 8+seo-head 3),ci.yml build 后跑、deploy.yml 部署前作门禁。(h) **数据事实核实**:products.ts 实为 19 条(9 POOL+10 ACCESSORY,非审计所称 52);ai_specs 键名漂移属实(max_pressure×4 等);GITHUB_TOKEN 确认有意不设——CMS 真实内容流=浏览器端 PAT(ks-gh-token cookie)直连 GitHub,worker 职责仅登录门禁。(i) **P2 文档统一**:README/TECH/AGENTS 过时数字全量修正(6,068 页、32 语言、60 EN 文件+31 locale 目录、358 page modules、seo-meta 1,894 条/62 路由、19 产品 SSOT、product-texts.ts=空 legacy fallback);TECH.md 头部双份(历史误附加副本)同步修正;deploy.yml 步骤名页数更新;历史日志条目保持原样不改写。(j) **线上验证基线**:admin/list 无鉴权 401、错误凭据 401/正确凭据 200+JWT、/api/embed 404、ask OPTIONS 204+ACO 锁域、首页 HSTS+CSP-RO、contact 恶意 Origin 403。(k) **遗留**:products.ts 强类型迁移待 owner 核实真实参数;CSP 转 enforcing;Turnstile secret 已可经 deploy.yml 同步(可选);CF Rate Limiting 规则(平台侧,worker 内存限流仅 per-isolate)。
