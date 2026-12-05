@@ -42,7 +42,7 @@ jobs:
       - name: Install dependencies
         run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
 
-      - name: Build (5,941 pages)
+      - name: Build (6,068 pages)
         run: npm run build
 
       - name: Validate build output (sitemap, SEO head, robots)
