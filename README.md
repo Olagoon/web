@@ -71,7 +71,7 @@ This section is the fastest path to a correct mental model of the whole site. Re
 | Internal dashboards | `src/pages/internal/seo/*` (10 pages) | `/internal/seo/*` |
 | Site search | `src/pages/search-index.json.ts` (static JSON) + `src/pages/search.astro` | `/search-index.json` |
 | Build scripts | `scripts/*` — chain defined in `package.json` `"build"` | see §6.2 |
-| One-off editing/i18n tools | `TOOLS/` — meta-inject / i18n-merge / i18n-fix / one-off scripts + `tool_instrction.md` | intended for manual runs |
+| Reusable editing/i18n tools | `TOOLS/` — verify / i18n-manage / meta-inject / i18n-merge + `tool_instrction.md` | intended for manual runs |
 | CI/CD | `.github/workflows/actions.yaml` | push to `main` |
 | Docs | `README.md` (overview), `TECH.md` (deep internals), `AGENTS.md` (agent rules), `docs/b2b-strategy/` (information architecture) | — |
 | Agent skills | `.agents/skills/*.md` (add-page, add-component, add-blog-post, styling) | — |
@@ -243,7 +243,7 @@ All locale URLs use **path-based** format: `olagoon.com/fr/products`, `olagoon.c
 │ ├── admin-worker/                 # Admin auth + GitHub CRUD
 │ └── automation-worker/            # Cron + GEO content generation
 ├── scripts/                        # Build & utility scripts (50+; chain in package.json)
-├── TOOLS/                          # One-off editing/i18n scripts + tool_instrction.md
+├── TOOLS/                          # Reusable editing/i18n tools + tool_instrction.md
 ├── .github/workflows/actions.yaml  # CI/CD pipeline
 ├── keystatic.config.ts             # Keystatic CMS config
 ├── wrangler.toml                   # Root Pages config (pages_build_output_dir = dist)
