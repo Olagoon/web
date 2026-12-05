@@ -1240,7 +1240,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fusion Lamination vs Glue",
+    "home.research.fusionLamination.desc": "How RF-welded fusion seams differ from adhesive bonding — joint strength, durability, and how to tell them apart.",
+    "home.research.pvcSpecs": "PVC Material Specifications",
+    "home.research.pvcSpecs.desc": "Denier, coating weight, thickness, and tensile strength — the measurable specs that define pool fabric quality.",
+    "home.research.qualityTesting": "Pool Quality Testing Standards",
+    "home.research.qualityTesting.desc": "Pressure hold, seam peel, UV weathering, and temperature cycling — the test protocols behind every certified pool.",
+    "home.research.uvPrinting": "UV Printing vs EVA Block Piecing",
+    "home.research.uvPrinting.desc": "Two artwork technologies compared — color fastness, abrasion resistance, and where each method performs best.",
+    "home.research.manufacturing": "Manufacturing"
   },
   "de": {
     "v2.library": "Bibliothek",
@@ -2484,7 +2493,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fusionslaminierung vs. Klebung",
+    "home.research.fusionLamination.desc": "Wie sich HF-geschweißte Fusionsnähte von Klebeverbindungen unterscheiden — Nahtfestigkeit, Haltbarkeit und Erkennungsmerkmale.",
+    "home.research.pvcSpecs": "PVC-Materialspezifikationen",
+    "home.research.pvcSpecs.desc": "Denier, Beschichtungsgewicht, Dicke und Zugfestigkeit — die messbaren Spezifikationen, die Poolstoffqualität definieren.",
+    "home.research.qualityTesting": "Prüfstandards für Poolqualität",
+    "home.research.qualityTesting.desc": "Druckhaltetest, Schälwiderstand, UV-Bewitterung und Temperaturwechsel — die Testprotokolle hinter jedem zertifizierten Pool.",
+    "home.research.uvPrinting": "UV-Druck vs. EVA-Block-Arbeit",
+    "home.research.uvPrinting.desc": "Zwei Bemalungstechnologien im Vergleich — Farbechtheit, Abriebfestigkeit und die Stärken jeder Methode.",
+    "home.research.manufacturing": "Fertigung"
   },
   "pt": {
     "nav.products": "Produtos",
@@ -3728,7 +3746,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Laminação por fusão vs. cola",
+    "home.research.fusionLamination.desc": "Como as costuras de fusão soldadas por RF diferem da colagem adesiva — resistência da junta, durabilidade e como distingui-las.",
+    "home.research.pvcSpecs": "Especificações do material PVC",
+    "home.research.pvcSpecs.desc": "Denier, peso do revestimento, espessura e resistência à tração — as especificações mensuráveis que definem a qualidade do tecido.",
+    "home.research.qualityTesting": "Padrões de teste de qualidade",
+    "home.research.qualityTesting.desc": "Retenção de pressão, pelagem de costuras, intemperismo UV e ciclagem térmica — os protocolos por trás de cada piscina certificada.",
+    "home.research.uvPrinting": "Impressão UV vs. blocos EVA",
+    "home.research.uvPrinting.desc": "Duas tecnologias de arte comparadas — solidez da cor, resistência à abrasão e onde cada método se destaca.",
+    "home.research.manufacturing": "Fabricação"
   },
   "fr": {
     "v2.library": "Bibliothèque",
@@ -4974,7 +5001,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Lamination par fusion ou colle",
+    "home.research.fusionLamination.desc": "Comment les soudures par fusion HF diffèrent du collage adhésif — résistance du joint, durabilité et comment les distinguer.",
+    "home.research.pvcSpecs": "Spécifications des matériaux PVC",
+    "home.research.pvcSpecs.desc": "Denier, poids de revêtement, épaisseur et résistance à la traction — les spécifications mesurables qui définissent la qualité du tissu de piscine.",
+    "home.research.qualityTesting": "Normes de tests qualité des piscines",
+    "home.research.qualityTesting.desc": "Maintien de pression, pelage des coutures, vieillissement UV et cyclage thermique — les protocoles de test derrière chaque piscine certifiée.",
+    "home.research.uvPrinting": "Impression UV ou assemblage de blocs EVA",
+    "home.research.uvPrinting.desc": "Deux technologies de décoration comparées — solidité des couleurs, résistance à l'abrasion et domaines où chacune excelle.",
+    "home.research.manufacturing": "Fabrication"
   },
   "es": {
     "nav.products": "Productos",
@@ -6218,7 +6254,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Laminación por fusión vs. adhesivo",
+    "home.research.fusionLamination.desc": "Cómo difieren las costuras de fusión soldadas por RF de la unión adhesiva — resistencia, durabilidad y cómo distinguirlas.",
+    "home.research.pvcSpecs": "Especificaciones del material PVC",
+    "home.research.pvcSpecs.desc": "Denier, peso del recubrimiento, grosor y resistencia a la tracción — las especificaciones medibles que definen la calidad del tejido.",
+    "home.research.qualityTesting": "Estándares de pruebas de calidad",
+    "home.research.qualityTesting.desc": "Retención de presión, pelado de costuras, envejecimiento UV y ciclos térmicos — los protocolos detrás de cada piscina certificada.",
+    "home.research.uvPrinting": "Impresión UV vs. bloques EVA",
+    "home.research.uvPrinting.desc": "Dos tecnologías de estampado comparadas — solidez del color, resistencia a la abrasión y dónde destaca cada método.",
+    "home.research.manufacturing": "Fabricación"
   },
   "it": {
     "nav.products": "Prodotti",
@@ -7494,7 +7539,16 @@
     "engineeringPerfection.artDesc": "From CNC-precision fabric cutting and advanced thermal welding to controlled-environment adhesive bonding and exhaustive multi-stage testing, every OLagoon pool represents the pinnacle of drop-stitch manufacturing. Our production process is designed to prevent common defects — seam leaks, delamination, valve failures, dimensional inconsistencies — before they can occur.",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Laminazione a fusione vs. colla",
+    "home.research.fusionLamination.desc": "Come differiscono le giunzioni a fusione saldate a RF dall’incollaggio — resistenza, durabilità e come distinguerle.",
+    "home.research.pvcSpecs": "Specifiche del materiale PVC",
+    "home.research.pvcSpecs.desc": "Denier, peso del rivestimento, spessore e resistenza alla trazione — le specifiche misurabili che definiscono la qualità del tessuto.",
+    "home.research.qualityTesting": "Standard di collaudo qualità",
+    "home.research.qualityTesting.desc": "Tenuta della pressione, pelatura delle cuciture, invecchiamento UV e cicli termici — i protocolli di test dietro ogni piscina certificata.",
+    "home.research.uvPrinting": "Stampa UV vs. blocchi EVA",
+    "home.research.uvPrinting.desc": "Due tecnologie di grafica a confronto — solidità del colore, resistenza all’abrasione e dove ciascun metodo rende al meglio.",
+    "home.research.manufacturing": "Produzione"
   },
   "ru": {
     "nav.products": "Товары",
@@ -8748,7 +8802,16 @@
     "engineeringPerfection.artDesc": "From CNC-precision fabric cutting and advanced thermal welding to controlled-environment adhesive bonding and exhaustive multi-stage testing, every OLagoon pool represents the pinnacle of drop-stitch manufacturing. Our production process is designed to prevent common defects — seam leaks, delamination, valve failures, dimensional inconsistencies — before they can occur.",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Сплавная ламинация против клея",
+    "home.research.fusionLamination.desc": "Чем сварные ВЧ-швы сплавлением отличаются от клеевого соединения — прочность шва, долговечность и как их различить.",
+    "home.research.pvcSpecs": "Характеристики материала ПВХ",
+    "home.research.pvcSpecs.desc": "Денье, вес покрытия, толщина и прочность на разрыв — измеримые параметры, определяющие качество ткани бассейна.",
+    "home.research.qualityTesting": "Стандарты испытаний качества",
+    "home.research.qualityTesting.desc": "Удержание давления, отслаивание швов, УФ-старение и термоциклирование — протоколы испытаний за каждым сертифицированным бассейном.",
+    "home.research.uvPrinting": "УФ-печать против блоков EVA",
+    "home.research.uvPrinting.desc": "Сравнение двух технологий нанесения рисунка — светостойкость, стойкость к истиранию и сильные стороны каждого метода.",
+    "home.research.manufacturing": "Производство"
   },
   "pl": {
     "nav.products": "Produkty",
@@ -9994,7 +10057,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Laminacja topiona vs. klejenie",
+    "home.research.fusionLamination.desc": "Czym różnią się spawy zgrzewane RF od łączenia klejem — wytrzymałość szwu, trwałość i jak je rozróżnić.",
+    "home.research.pvcSpecs": "Specyfikacje materiału PVC",
+    "home.research.pvcSpecs.desc": "Denier, masa powłoki, grubość i wytrzymałość na rozciąganie — mierzalne parametry definiujące jakość tkaniny basenowej.",
+    "home.research.qualityTesting": "Standardy testów jakości",
+    "home.research.qualityTesting.desc": "Utrzymanie ciśnienia, odrywanie szwów, starzenie UV i cykle termiczne — protokoły testów stojące za każdym certyfikowanym basenem.",
+    "home.research.uvPrinting": "Druk UV vs. bloki EVA",
+    "home.research.uvPrinting.desc": "Porównanie dwóch technologii nadruku — odporność koloru na światło, odporność na ścieranie i mocne strony każdej metody.",
+    "home.research.manufacturing": "Produkcja"
   },
   "ar": {
     "nav.products": "المنتجات",
@@ -11240,7 +11312,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "التصفيح بالانصهار مقابل الغراء",
+    "home.research.fusionLamination.desc": "كيف تختلف لحامات الانصهار عالية التردد عن الترابط اللاصق — قوة الوصلة والمتانة وكيفية التمييز بينهما.",
+    "home.research.pvcSpecs": "مواصفات مواد PVC",
+    "home.research.pvcSpecs.desc": "الدنير ووزن الطلاء والسماكة ومقاومة الشد — المواصفات القابلة للقياس التي تحدد جودة قماش المسبح.",
+    "home.research.qualityTesting": "معايير اختبار جودة المسابح",
+    "home.research.qualityTesting.desc": "ثبات الضغط وقوة تقشير اللحامات والتعرض للأشعة فوق البنفسجية والتدوير الحراري — بروتوكولات الاختبار خلف كل مسبح معتمد.",
+    "home.research.uvPrinting": "الطباعة بالأشعة فوق البنفسجية مقابل قطع كتل EVA",
+    "home.research.uvPrinting.desc": "مقارنة بين تقنيتين للرسومات — ثبات اللون ومقاومة التآكل وأين يتفوق كل أسلوب.",
+    "home.research.manufacturing": "التصنيع"
   },
   "nl": {
     "nav.products": "Producten",
@@ -12523,7 +12604,16 @@
     "engineeringPerfection.artDesc": "From CNC-precision fabric cutting and advanced thermal welding to controlled-environment adhesive bonding and exhaustive multi-stage testing, every OLagoon pool represents the pinnacle of drop-stitch manufacturing. Our production process is designed to prevent common defects — seam leaks, delamination, valve failures, dimensional inconsistencies — before they can occur.",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fusielaminering vs. lijmen",
+    "home.research.fusionLamination.desc": "Hoe HF-gelaste fusienaden zich onderscheiden van lijmverbindingen — naadsterkte, duurzaamheid en hoe ze te herkennen.",
+    "home.research.pvcSpecs": "PVC-materiaalspecificaties",
+    "home.research.pvcSpecs.desc": "Denier, coatinggewicht, dikte en treksterkte — de meetbare specs die de kwaliteit van zwembadstof bepalen.",
+    "home.research.qualityTesting": "Kwaliteitstestnormen",
+    "home.research.qualityTesting.desc": "Drukvastheid, naadlosmaking, UV-veroudering en temperatuurcycli — de testprotocollen achter elk gecertificeerd zwembad.",
+    "home.research.uvPrinting": "UV-print vs. EVA-blokken",
+    "home.research.uvPrinting.desc": "Twee technologies voor zwembadgrafiek vergeleken — kleurechtheid, slijtvastheid en waar elke methode schittert.",
+    "home.research.manufacturing": "Productie"
   },
   "sv": {
     "nav.products": "Produkter",
@@ -13767,7 +13857,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fusionslaminering vs. limning",
+    "home.research.fusionLamination.desc": "Hur HF-svetsade fusionssömmar skiljer sig från limmade fogar — fogstyrka, hållbarhet och hur du skiljer dem åt.",
+    "home.research.pvcSpecs": "PVC-materialspecifikationer",
+    "home.research.pvcSpecs.desc": "Denier, beläggningsvikt, tjocklek och draghållfasthet — de mätbara specifikationer som definierar kvaliteten på pooltyg.",
+    "home.research.qualityTesting": "Standarder för kvalitetstestning",
+    "home.research.qualityTesting.desc": "Tryckhållfasthet, sömavdrivning, UV-åldring och temperaturcykler — testprotokollen bakom varje certifierad pool.",
+    "home.research.uvPrinting": "UV-print vs. EVA-block",
+    "home.research.uvPrinting.desc": "Två tekniker för poolgrafik jämförda — färgäkthet, nötningsbeständighet och var varje metod passar bäst.",
+    "home.research.manufacturing": "Tillverkning"
   },
   "no": {
     "nav.products": "Produkter",
@@ -15013,7 +15112,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fusjonslaminering vs. limming",
+    "home.research.fusionLamination.desc": "Hvordan HF-sveisede fusjonssømmer skiller seg fra limte fuger — fugestyrke, holdbarhet og hvordan du kjenner dem igjen.",
+    "home.research.pvcSpecs": "PVC-materialspesifikasjoner",
+    "home.research.pvcSpecs.desc": "Denier, beleggsvekt, tykkelse og strekkfasthet — de målbare spesifikasjonene som definerer kvaliteten på bassengstoff.",
+    "home.research.qualityTesting": "Standarder for kvalitetstesting",
+    "home.research.qualityTesting.desc": "Trykkhold, sømskalling, UV-aldring og temperatursykluser — testprotokollene bak hvert sertifiserte basseng.",
+    "home.research.uvPrinting": "UV-trykk vs. EVA-blokker",
+    "home.research.uvPrinting.desc": "To teknologier for bassenggrafikk sammenlignet — fargeekthet, slitasjemotstand og der hver metode passer best.",
+    "home.research.manufacturing": "Produksjon"
   },
   "el": {
     "nav.products": "Προϊόντα",
@@ -16260,7 +16368,16 @@
     "engineeringPerfection.artDesc": "From CNC-precision fabric cutting and advanced thermal welding to controlled-environment adhesive bonding and exhaustive multi-stage testing, every OLagoon pool represents the pinnacle of drop-stitch manufacturing. Our production process is designed to prevent common defects — seam leaks, delamination, valve failures, dimensional inconsistencies — before they can occur.",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Λαμίναση σύντηξης vs. κόλλα",
+    "home.research.fusionLamination.desc": "Πώς διαφέρουν οι ραφές σύντηξης RF από τη συγκόλληση με κόλλα — αντοχή ένωσης, ανθεκτικότητα και πώς να τις ξεχωρίσετε.",
+    "home.research.pvcSpecs": "Προδιαγραφές υλικού PVC",
+    "home.research.pvcSpecs.desc": "Denier, βάρος επικάλυψης, πάχος και αντοχή σε έλξη — οι μετρήσιμες προδιαγραφές που καθορίζουν την ποιότητα του υφάσματος πισίνας.",
+    "home.research.qualityTesting": "Πρότυπα δοκιμών ποιότητας",
+    "home.research.qualityTesting.desc": "Διατήρηση πίεσης, αποκόλληση ραφών, γήρανση UV και θερμικοί κύκλοι — τα πρωτόκολλα δοκιμών πίσω από κάθε πιστοποιημένη πισίνα.",
+    "home.research.uvPrinting": "Εκτύπωση UV vs. μπλοκ EVA",
+    "home.research.uvPrinting.desc": "Σύγκριση δύο τεχνολογιών γραφικών — ανθεκσία χρωμάτων, αντίσταση στην τριβή και πού αποδίδει καλύτερα κάθε μέθοδος.",
+    "home.research.manufacturing": "Κατασκευή"
   },
   "tr": {
     "nav.products": "Ürünler",
@@ -17510,7 +17627,16 @@
     "engineeringPerfection.artDesc": "From CNC-precision fabric cutting and advanced thermal welding to controlled-environment adhesive bonding and exhaustive multi-stage testing, every OLagoon pool represents the pinnacle of drop-stitch manufacturing. Our production process is designed to prevent common defects — seam leaks, delamination, valve failures, dimensional inconsistencies — before they can occur.",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Füzyon laminasyonu mu yapıştırma mı",
+    "home.research.fusionLamination.desc": "RF kaynaklı füzyon dikişleri yapıştırma bağlantılarından nasıl ayrılır — ek yeri dayanımı, dayanıklılık ve nasıl ayırt edilir.",
+    "home.research.pvcSpecs": "PVC Malzeme Spesifikasyonları",
+    "home.research.pvcSpecs.desc": "Denier, kaplama ağırlığı, kalınlık ve çekme dayanımı — havuz kumaşı kalitesini tanımlayan ölçülebilir özellikler.",
+    "home.research.qualityTesting": "Havuz Kalite Test Standartları",
+    "home.research.qualityTesting.desc": "Basınç tutma, dikiş soyulması, UV yaşlandırma ve sıcaklık döngüleri — sertifikalı her havuzun arkasındaki test protokolleri.",
+    "home.research.uvPrinting": "UV Baskı mı EVA Blok mu",
+    "home.research.uvPrinting.desc": "İki baskı teknolojisinin karşılaştırılması — renk haslığı, aşınma direnci ve her yöntemin en iyi olduğu alanlar.",
+    "home.research.manufacturing": "Üretim"
   },
   "fi": {
     "nav.products": "Tuotteet",
@@ -18754,7 +18880,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fuusiolaminointi vs. liimaus",
+    "home.research.fusionLamination.desc": "Miten RF-hitsatut fuusiosaumat eroavat liimatuista liitoksista — liitoslujuus, kestävyys ja niiden erottaminen.",
+    "home.research.pvcSpecs": "PVC-materiaalin tekniset tiedot",
+    "home.research.pvcSpecs.desc": "Denier, pinnoitepaino, paksuus ja vetolujuus — mitattavat ominaisuudet, jotka määrittävät allaskankaan laadun.",
+    "home.research.qualityTesting": "Allastestausstandardit",
+    "home.research.qualityTesting.desc": "Paineenpito, saumojen kuorinta, UV-säänkestävyys ja lämpösyklit — jokaisen sertifioidun altaan takana olevat testiprotokollat.",
+    "home.research.uvPrinting": "UV-tulostus vs. EVA-palat",
+    "home.research.uvPrinting.desc": "Kaksi kuviointiteknologiaa vertailtuna — värin kestävyys, kulutuksenkestävyys ja kummankin menetelmän vahvuudet.",
+    "home.research.manufacturing": "Valmistus"
   },
   "cs": {
     "nav.products": "Produkty",
@@ -20000,7 +20135,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fúzní laminace vs. lepení",
+    "home.research.fusionLamination.desc": "Čím se RF svařované fúzní švy liší od lepených spojů — pevnost švu, odolnost a jak je rozpoznat.",
+    "home.research.pvcSpecs": "Specifikace PVC materiálu",
+    "home.research.pvcSpecs.desc": "Denier, hmotnost povlaku, tloušťka a pevnost v tahu — měřitelné parametry definující kvalitu bazénové tkaniny.",
+    "home.research.qualityTesting": "Standardy testování kvality",
+    "home.research.qualityTesting.desc": "Držení tlaku, odlupování švů, UV stárnutí a teplotní cykly — testovací protokoly za každým certifikovaným bazénem.",
+    "home.research.uvPrinting": "UV tisk vs. EVA bloky",
+    "home.research.uvPrinting.desc": "Srovnání dvou technologií potisku — stálost barev, odolnost proti oděru a silné stránky každé metody.",
+    "home.research.manufacturing": "Výroba"
   },
   "da": {
     "nav.products": "Produkter",
@@ -21244,7 +21388,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fusionslaminering vs. limning",
+    "home.research.fusionLamination.desc": "Hvordan RF-svejsede fusionsøm adskiller sig fra limmede samlinger — samlingens styrke, holdbarhed og hvordan man kender forskel.",
+    "home.research.pvcSpecs": "PVC-materialspecifikationer",
+    "home.research.pvcSpecs.desc": "Denier, belægningsvægt, tykkelse og trækstyrke — de målbare specifikationer, der definerer kvaliteten af poolstof.",
+    "home.research.qualityTesting": "Standarder for kvalitetstest",
+    "home.research.qualityTesting.desc": "Trykhold, sømskalning, UV-ældning og temperatursvingninger — testprotokollerne bag hver certificeret pool.",
+    "home.research.uvPrinting": "UV-print vs. EVA-blokke",
+    "home.research.uvPrinting.desc": "To grafikteknologier sammenlignet — farveægthed, slidstyrke og hvor hver metode passer bedst.",
+    "home.research.manufacturing": "Produktion"
   },
   "ro": {
     "nav.products": "Produse",
@@ -22504,7 +22657,16 @@
     "engineeringPerfection.artDesc": "From CNC-precision fabric cutting and advanced thermal welding to controlled-environment adhesive bonding and exhaustive multi-stage testing, every OLagoon pool represents the pinnacle of drop-stitch manufacturing. Our production process is designed to prevent common defects — seam leaks, delamination, valve failures, dimensional inconsistencies — before they can occur.",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Laminare prin fuziune vs. lipire",
+    "home.research.fusionLamination.desc": "Cum diferă cusăturile fuzionate sudate RF de îmbinările lipite — rezistența îmbinării, durabilitatea și cum le deosebești.",
+    "home.research.pvcSpecs": "Specificații material PVC",
+    "home.research.pvcSpecs.desc": "Denier, greutatea acoperirii, grosimea și rezistența la tracțiune — specificațiile măsurabile care definesc calitatea țesăturii.",
+    "home.research.qualityTesting": "Standarde de testare a calității",
+    "home.research.qualityTesting.desc": "Menținerea presiunii, decozirea cusăturilor, îmbătrânirea UV și ciclurile termice — protocoalele de test din spatele fiecărei piscine certificate.",
+    "home.research.uvPrinting": "Imprimare UV vs. blocuri EVA",
+    "home.research.uvPrinting.desc": "Două tehnologii de grafică comparate — rezistența culorii, rezistența la abraziune și unde excelează fiecare metodă.",
+    "home.research.manufacturing": "Producție"
   },
   "th": {
     "nav.products": "สินค้า",
@@ -23795,7 +23957,16 @@
     "engineeringPerfection.s3": "Large-Capacity Pools",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "การลามิเนตแบบหลอมรวม vs. การติดกาว",
+    "home.research.fusionLamination.desc": "รอยต่อแบบหลอมรวมด้วยการเชื่อม RF ต่างจากการติดกาวอย่างไร — ความแข็งแรงของรอยต่อ ความทนทาน และวิธีสังเกตความแตกต่าง",
+    "home.research.pvcSpecs": "สเปกวัสดุ PVC",
+    "home.research.pvcSpecs.desc": "เดเนียร์ น้ำหนักเคลือบ ความหนา และความต้านแรงดึง — สเปกที่วัดได้ซึ่งกำหนดคุณภาพของผ้าบ่อ",
+    "home.research.qualityTesting": "มาตรฐานการทดสอบคุณภาพบ่อ",
+    "home.research.qualityTesting.desc": "การคงแรงดัน การทดสอบการลอกของตะเข็บ การเสื่อมสภาพจาก UV และการทดสอบวงจรอุณหภูมิ — โปรโตคอลทดสอบเบื้องหลังบ่อที่ผ่านการรับรองทุกใบ",
+    "home.research.uvPrinting": "การพิมพ์ UV vs. ชิ้นส่วน EVA",
+    "home.research.uvPrinting.desc": "เปรียบเทียบเทคโนโลยีลวดลายสองแบบ — ความคงทนของสี ความทนต่อการสึกหรอ และจุดเด่นของแต่ละวิธี",
+    "home.research.manufacturing": "การผลิต"
   },
   "hr": {
     "nav.products": "Proizvodi",
@@ -25079,7 +25250,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fuzijska laminacija vs. lijepljenje",
+    "home.research.fusionLamination.desc": "Kako se RF-zavareni fuzijski šavovi razlikuju od lijepljenih spojeva — čvrstoća spoja, trajnost i kako ih razlikovati.",
+    "home.research.pvcSpecs": "Specifikacije PVC materijala",
+    "home.research.pvcSpecs.desc": "Denier, težina prevlake, debljina i vlačna čvrstoća — mjerljive specifikacije koje određuju kvalitetu tkanine bazena.",
+    "home.research.qualityTesting": "Standardi ispitivanja kvalitete",
+    "home.research.qualityTesting.desc": "Zadržavanje tlaka, ljuštenje šavova, UV starenje i temperaturni ciklusi — protokoli ispitivanja iza svakog certificiranog bazena.",
+    "home.research.uvPrinting": "UV tisak vs. EVA blokovi",
+    "home.research.uvPrinting.desc": "Usporedba dviju tehnologija grafike — postojanost boje, otpornost na habanje i gdje svaka metoda najbolje funkcionira.",
+    "home.research.manufacturing": "Proizvodnja"
   },
   "he": {
     "nav.products": "מוצרים",
@@ -26324,7 +26504,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "למינציית היתוך מול הדבקה",
+    "home.research.fusionLamination.desc": "כיצד תפרים מותכים בריתוף RF שונים מחיבורי דבק — חוזק החיבור, עמידות וכיצד להבחין ביניהם.",
+    "home.research.pvcSpecs": "מפרט חומרי PVC",
+    "home.research.pvcSpecs.desc": "דנייר, משקל ציפוי, עובי וחוזק מתיחה — המפרטים המדידים המגדירים את איכות בד הבריכה.",
+    "home.research.qualityTesting": "תקני בדיקות איכות",
+    "home.research.qualityTesting.desc": "שמירת לחץ, קילוף תפרים, הזדקנות UV ומחזורי טמפרטורה — פרוטוקולי הבדיקה מאחורי כל בריכה מוסמכת.",
+    "home.research.uvPrinting": "הדפסת UV מול בלוקים מ-EVA",
+    "home.research.uvPrinting.desc": "השוואת שתי טכנולוגיות גרפיקה — עמידות צבע, עמידות בשחיקה והיכן כל שיטה מצטיינת.",
+    "home.research.manufacturing": "ייצור"
   },
   "id": {
     "nav.products": "Produk",
@@ -27568,7 +27757,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Laminasi Fusi vs. Lem",
+    "home.research.fusionLamination.desc": "Bagaimana sambungan fusi las RF berbeda dari sambungan lem — kekuatan sambungan, daya tahan, dan cara membedakannya.",
+    "home.research.pvcSpecs": "Spesifikasi Material PVC",
+    "home.research.pvcSpecs.desc": "Denier, berat lapisan, ketebalan, dan kekuatan tarik — spesifikasi terukur yang menentukan kualitas kain kolam.",
+    "home.research.qualityTesting": "Standar Uji Kualitas Kolam",
+    "home.research.qualityTesting.desc": "Penahanan tekanan, pengelupasan jahitan, penuaan UV, dan siklus suhu — protokol uji di balik setiap kolam bersertifikat.",
+    "home.research.uvPrinting": "Cetak UV vs. Blok EVA",
+    "home.research.uvPrinting.desc": "Perbandingan dua teknologi grafis — ketahanan warna, ketahanan aus, dan di mana tiap metode unggul.",
+    "home.research.manufacturing": "Manufaktur"
   },
   "tl": {
     "nav.products": "Mga Produkto",
@@ -28812,7 +29010,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fusion Lamination vs. Pandikit",
+    "home.research.fusionLamination.desc": "Paano nagkaiba ang RF-welded fusion seams sa mga pinagkitang pandikit — lakas ng kasukasuan, tibay at kung paano sila maipagkaiba.",
+    "home.research.pvcSpecs": "Especs ng PVC Material",
+    "home.research.pvcSpecs.desc": "Denier, bigat ng patong, kapal at tensile strength — ang nasusukat na specs na tumutukoy sa kalidad ng tela ng pool.",
+    "home.research.qualityTesting": "Standards ng Quality Testing ng Pool",
+    "home.research.qualityTesting.desc": "Pagpapanatili ng pressure, pagbabakbak ng tahi, UV aging at temperature cycles — ang mga test protocol sa likod ng bawat sertipikadong pool.",
+    "home.research.uvPrinting": "UV Printing vs. EVA Blocks",
+    "home.research.uvPrinting.desc": "Paghahambing ng dalawang teknolohiya ng artwork — color fastness, tibay sa pagkasira at kung saan pinakamahusay ang bawat metodo.",
+    "home.research.manufacturing": "Pagmamanupaktura"
   },
   "ms": {
     "nav.products": "Produk",
@@ -30056,7 +30263,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Laminasi Fusi vs. Gam",
+    "home.research.fusionLamination.desc": "Bagaimana jahitan fusi kimpalan RF berbeza daripada sambungan gam — kekuatan sambungan, ketahanan dan cara membezakannya.",
+    "home.research.pvcSpecs": "Spesifikasi Bahan PVC",
+    "home.research.pvcSpecs.desc": "Denier, berat salutan, ketebalan dan kekuatan tegangan — spesifikasi terukur yang menentukan kualiti kain kolam.",
+    "home.research.qualityTesting": "Standard Ujian Kualiti Kolam",
+    "home.research.qualityTesting.desc": "Penahanan tekanan, pengelupasan jahitan, penuaan UV dan kitaran suhu — protokol ujian di sebalik setiap kolam tersah.",
+    "home.research.uvPrinting": "Cetakan UV vs. Blok EVA",
+    "home.research.uvPrinting.desc": "Perbandingan dua teknologi grafik — ketahanan warna, rintangan haus dan di mana setiap kaedah terbaik.",
+    "home.research.manufacturing": "Pembuatan"
   },
   "hu": {
     "nav.products": "Termékek",
@@ -31301,7 +31517,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fúziós laminálás vs. ragasztás",
+    "home.research.fusionLamination.desc": "Hogyan különböznek az RF-hegesztett fúziós varratok a ragasztott illesztésektől — illesztésszilárdság, tartósság és felismerésük.",
+    "home.research.pvcSpecs": "PVC anyagspecifikációk",
+    "home.research.pvcSpecs.desc": "Denier, bevonat tömege, vastagság és húzószilárdság — a medence anyagminőségét meghatározó mérhető paraméterek.",
+    "home.research.qualityTesting": "Minőségtesztelési szabványok",
+    "home.research.qualityTesting.desc": "Nyomástartás, varratleválás, UV-öregedés és hőciklusok — a tesztprotokollok minden tanúsított medence mögött.",
+    "home.research.uvPrinting": "UV-nyomtatás vs. EVA blokkok",
+    "home.research.uvPrinting.desc": "Két grafikai technológia összehasonlítva — színtartósság, kopásállóság és ahol minden módszer a legjobban teljesít.",
+    "home.research.manufacturing": "Gyártás"
   },
   "sk": {
     "nav.products": "Produkty",
@@ -32546,7 +32771,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fúzna laminácia vs. lepenie",
+    "home.research.fusionLamination.desc": "Čím sa RF-zvárané fúzne švy líšia od lepených spojov — pevnosť švu, odolnosť a ako ich rozoznať.",
+    "home.research.pvcSpecs": "Špecifikácie PVC materiálu",
+    "home.research.pvcSpecs.desc": "Denier, hmotnosť náteru, hrúbka a pevnosť v ťahu — merateľné parametre definujúce kvalitu bazénovej tkaniny.",
+    "home.research.qualityTesting": "Štandardy testovania kvality",
+    "home.research.qualityTesting.desc": "Držanie tlaku, odlupovanie švov, UV starnutie a teplotné cykly — testovacie protokoly za každým certifikovaným bazénom.",
+    "home.research.uvPrinting": "UV tlač vs. EVA bloky",
+    "home.research.uvPrinting.desc": "Porovnanie dvoch technológií potlače — stálosť farieb, odolnosť proti odieraniu a silné stránky každej metódy.",
+    "home.research.manufacturing": "Výroba"
   },
   "bg": {
     "nav.products": "Продукти",
@@ -33791,7 +34025,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Фюжън ламинация срещу лепене",
+    "home.research.fusionLamination.desc": "Как RF-заварените фюжън шевове се различават от лепените съединения — якост на шева, издръжливост и как да ги различите.",
+    "home.research.pvcSpecs": "Спецификации на PVC материала",
+    "home.research.pvcSpecs.desc": "Дение, тегло на покритието, дебелина и якост на опън — измеримите спецификации, определящи качеството на тъканта за басейни.",
+    "home.research.qualityTesting": "Стандарти за изпитване на качеството",
+    "home.research.qualityTesting.desc": "Задържане на налягането, белене на шевовете, UV стареене и температурни цикли — протоколите за изпитване зад всеки сертифициран басейн.",
+    "home.research.uvPrinting": "UV печат срещу EVA блокове",
+    "home.research.uvPrinting.desc": "Сравнение на две технологии за графика — цветоустойчивост, износоустойчивост и къде всяка техника е най-добра.",
+    "home.research.manufacturing": "Производство"
   },
   "sl": {
     "nav.products": "Izdelki",
@@ -35034,7 +35277,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fuzijska laminacija vs. lepljenje",
+    "home.research.fusionLamination.desc": "Kako se RF-varjeni fuzijski šivi razlikujejo od lepljenih spojev — trdnost spoja, obstojnost in kako jih ločiti.",
+    "home.research.pvcSpecs": "Specifikacije materiala PVC",
+    "home.research.pvcSpecs.desc": "Denier, masa prevleke, debelina in natezna trdnost — merljive specifikacije, ki določajo kakovost blaga za bazene.",
+    "home.research.qualityTesting": "Standardi preizkusov kakovosti",
+    "home.research.qualityTesting.desc": "Zadrževanje tlaka, lupljenje šivov, UV staranje in temperaturni cikli — protokoli preizkusov za vsak certificiran bazen.",
+    "home.research.uvPrinting": "UV tisk vs. EVA bloki",
+    "home.research.uvPrinting.desc": "Primerjava dveh tehnologij grafike — obstojnost barv, odpornost proti obrabi in kje se vsaka metoda izkaže najbolje.",
+    "home.research.manufacturing": "Proizvodnja"
   },
   "sr": {
     "nav.products": "Производи",
@@ -36277,7 +36529,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Фузиона ламинација наспрам лепљења",
+    "home.research.fusionLamination.desc": "Како се РФ-варени фузиони шавови разликују од лепљених спојева — чврстоћа споја, трајност и како их разликовати.",
+    "home.research.pvcSpecs": "Спецификације ПВЦ материјала",
+    "home.research.pvcSpecs.desc": "Дениер, тежина превлаке, дебљина и затезна чврстоћа — мерљиве спецификације које дефинишу квалитет тканине за базене.",
+    "home.research.qualityTesting": "Стандарди испитивања квалитета",
+    "home.research.qualityTesting.desc": "Задржавање притиска, љуштење шавова, УВ старење и температурни циклуси — протоколи испитивања иза сваког сертификованог базена.",
+    "home.research.uvPrinting": "УВ штампа наспрам ЕВА блокова",
+    "home.research.uvPrinting.desc": "Поређење две технологије графика — постојаност боја, отпорност на хабање и где свака метода најбоље функционише.",
+    "home.research.manufacturing": "Производња"
   },
   "lt": {
     "nav.products": "Produktai",
@@ -37520,7 +37781,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fuzijos laminavimas vs. klijavimas",
+    "home.research.fusionLamination.desc": "Kaip RF suvirinti fuzijos siūlai skiriasi nuo klijuotų jungčių — jungties stipris, patvarumas ir kaip juos atskirti.",
+    "home.research.pvcSpecs": "PVC medžiagų specifikacijos",
+    "home.research.pvcSpecs.desc": "Denier, dangos svoris, storis ir tempiamasis stipris — matuojamos specifikacijos, apibrėžiančios baseino audinio kokybę.",
+    "home.research.qualityTesting": "Kokybės testavimo standartai",
+    "home.research.qualityTesting.desc": "Slėgio laikymas, siūlių lupimas, UV senėjimas ir temperatūros ciklai — kiekvieno sertifikuoto baseino testavimo protokolai.",
+    "home.research.uvPrinting": "UV spauda vs. EVA blokeliai",
+    "home.research.uvPrinting.desc": "Dviejų grafikos technologijų palyginimas — spalvų atsparumas, dilimo atsparumas ir kiekvieno metodo pranašumai.",
+    "home.research.manufacturing": "Gamyba"
   },
   "lv": {
     "nav.products": "Produkti",
@@ -38763,7 +39033,16 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fūzijas laminēšana vs. līmēšana",
+    "home.research.fusionLamination.desc": "Kā RF metināti fūzijas šuvi atšķiras no līmētiem savienojumiem — savienojuma stiprums, izturība un kā tos atšķirt.",
+    "home.research.pvcSpecs": "PVC materiālu specifikācijas",
+    "home.research.pvcSpecs.desc": "Denier, pārklājuma svars, biezums un stiepes izturība — izmērāmās specifikācijas, kas nosaka baseina auduma kvalitāti.",
+    "home.research.qualityTesting": "Kvalitātes testēšanas standarti",
+    "home.research.qualityTesting.desc": "Spiediena noturēšana, šuvju atdalīšana, UV novecošana un temperatūras cikli — testēšanas protokoli aiz katra sertificētā baseina.",
+    "home.research.uvPrinting": "UV druka vs. EVA bloki",
+    "home.research.uvPrinting.desc": "Divu grafikas tehnoloģiju salīdzinājums — krāsu noturība, nodilumizturība un katra metodes stiprās puses.",
+    "home.research.manufacturing": "Ražošana"
   },
   "et": {
     "nav.products": "Tooted",
@@ -40006,6 +40285,15 @@
     "engineeringTeam.title": "Engineering & R&D Team — Drop-Stitch Inflatable Pool Design & Manufacturing",
     "engineeringTeam.desc": "OLagoon's 25+ R&D engineers and production specialists. Expertise in drop-stitch core technology, PVC fabrication, pool wall engineering, and CE compliance engineering. Based in Qingdao, China.",
     "techspecs.materialSeam": "Welded Seams",
-    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding."
+    "techspecs.materialSeamDesc": "High-frequency welded seams with triple-layer fusion bonding.",
+    "home.research.fusionLamination": "Fusioonlamineerimine vs. liimimine",
+    "home.research.fusionLamination.desc": "Kuidas RF-keevitatud fusioonõmbed erinevad liimitud ühendustest — ühenduse tugevus, vastupidavus ja kuidas neid eristada.",
+    "home.research.pvcSpecs": "PVC materjali spetsifikatsioonid",
+    "home.research.pvcSpecs.desc": "Denier, katte kaal, paksus ja tõmbetugevus — mõõdetavad näitajad, mis määravad basseinikanga kvaliteedi.",
+    "home.research.qualityTesting": "Kvaliteedi testimise standardid",
+    "home.research.qualityTesting.desc": "Rõhu hoidmine, õmbluste koorumine, UV-vananemine ja temperatuuritsüklid — iga sertifitseeritud basseini taga olevad testiprotokollid.",
+    "home.research.uvPrinting": "UV-trükk vs. EVA-blokid",
+    "home.research.uvPrinting.desc": "Kahe graafikatehnoloogia võrdlus — värvi püsivus, kulumiskindlus ja kus iga meetod paremini sobib.",
+    "home.research.manufacturing": "Tootmine"
   }
 }
