@@ -39,6 +39,28 @@ const topicMeta: Record<string, { titleKey: string; descKey: string }> = {
   },
   'sup-thickness-guide': { titleKey: 'home.research.supThickness', descKey: 'home.research.supThickness.desc' },
   'oem-buyer-guide': { titleKey: 'home.research.oemBuyer', descKey: 'home.research.oemBuyer.desc' },
+  'fusion-lamination-vs-glue': {
+    titleKey: 'home.research.fusionLamination',
+    descKey: 'home.research.fusionLamination.desc',
+  },
+  'pvc-material-specs': { titleKey: 'home.research.pvcSpecs', descKey: 'home.research.pvcSpecs.desc' },
+  'quality-testing-standards': {
+    titleKey: 'home.research.qualityTesting',
+    descKey: 'home.research.qualityTesting.desc',
+  },
+  'uv-printing-vs-eva-block': {
+    titleKey: 'home.research.uvPrinting',
+    descKey: 'home.research.uvPrinting.desc',
+  },
+};
+
+const categoryKeys: Record<string, string> = {
+  Technology: 'home.research.tech',
+  Compliance: 'home.research.compliance',
+  Sourcing: 'home.research.sourcing',
+  Manufacturing: 'home.research.manufacturing',
+  Materials: 'home.research.materials',
+  Engineering: 'home.research.engineering',
 };
 ---
 
@@ -78,7 +100,7 @@ const topicMeta: Record<string, { titleKey: string; descKey: string }> = {
             >
               <div class="flex items-center justify-between mb-4">
                 <span class="text-xs font-semibold uppercase tracking-wider text-sky-600 bg-sky-50 px-3 py-1 rounded-full">
-                  {tpc.category}
+                  {t(categoryKeys[tpc.category] || '') || tpc.category}
                 </span>
                 <span class="text-xs text-gray-400">{tpc.readTime}</span>
               </div>
