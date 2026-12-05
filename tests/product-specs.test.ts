@@ -1,68 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { products } from '~/data/products';
+import { products, SPEC_KEY_CATALOG, validateProductRecords } from '~/data/products';
 
-// Frozen catalog of every ai_specs key in the 19 product records (baseline
-// 2026-12-05). A NEW key fails the test below on purpose: adding one means the
-// spec vocabulary is drifting again — add it here consciously (and ideally
-// consolidate it with an existing key instead, see SPEC_KEY_FAMILIES).
-const KNOWN_SPEC_KEYS = new Set([
-  'length',
-  'width',
-  'height',
-  'wall_thickness',
-  'max_pressure',
-  'weight',
-  'capacity',
-  'warranty',
-  'flow_rate',
-  'filter_media',
-  'valve',
-  'power',
-  'material',
-  'fit',
-  'uv_rating',
-  'features',
-  'puncture_rating',
-  'sizes',
-  'load_rating',
-  'shape',
-  'recommended_pressure',
-  'operating_water_temp',
-  'setup',
-  'walls',
-  'water_ports',
-  'use_modes',
-  'portability',
-  'floor',
-  'seats',
-  'design',
-  'circulation',
-  'inner_span',
-  'base_width',
-  'tubing',
-  'steps',
-  'feet',
-  'finish',
-  'packing',
-  'models',
-  'connectors',
-  'included',
-  'compatible_with',
-  'pressure_range',
-  'battery',
-  'power_source',
-  'model',
-  'voltage',
-  'function',
-  'product_size',
-  'certifications',
-  'cover',
-  'storage_bag',
-  'use',
-  'patches',
-  'adhesive',
-  'tools',
-]);
+// Single source of truth: the frozen key catalog now lives in
+// src/data/products.ts (SPEC_KEY_CATALOG) and ai_specs is typed as
+// Partial<Record<ProductSpecKey, string>> — a typo'd or new key fails at
+// compile time, and the runtime test below double-checks the data against the
+// same catalog. Extend the catalog consciously (ideally consolidate with an
+// existing key instead, see SPEC_KEY_FAMILIES).
+const KNOWN_SPEC_KEYS = new Set<string>(SPEC_KEY_CATALOG);
 
 // Keys that describe the SAME physical concept. A single product must not carry
 // two of them at once — the AI could quote contradictory pressures. When the
@@ -90,6 +35,10 @@ describe('product data: structure', () => {
         expect(Object.keys(p.ai_specs).length, `${p.id} has empty ai_specs`).toBeGreaterThan(0);
       }
     }
+  });
+
+  it('satisfies validateProductRecords (warranty, dimension coherence)', () => {
+    expect(validateProductRecords(products)).toEqual([]);
   });
 });
 

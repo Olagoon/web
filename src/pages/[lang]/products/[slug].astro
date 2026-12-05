@@ -147,9 +147,7 @@ const specRows = product.specs ?? [];
       ...(rec?.ai_specs?.width || product.ai_specs?.width
         ? { width: rec?.ai_specs?.width || product.ai_specs?.width }
         : {}),
-      ...(rec?.ai_specs?.thickness || product.ai_specs?.thickness
-        ? { height: rec?.ai_specs?.thickness || product.ai_specs?.thickness }
-        : {}),
+      ...(product.ai_specs?.thickness ? { height: product.ai_specs?.thickness } : {}),
       ...(product.price ? { inStock: product.inStock } : {}),
       ...(stats ? { aggregateRating: { ratingValue: stats.avg, reviewCount: stats.count } } : {}),
     }}
