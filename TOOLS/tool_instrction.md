@@ -1,8 +1,10 @@
 # TOOLS — olagoon 网站编辑脚本 / 工具说明
 
-本目录集中存放本项目（olagoon 多语言 B2B 官网）在内容编辑与国际化（i18n）批处理中使用过的脚本与工具。大部分脚本为**一次性编辑辅助工具**，不参与 `npm run build` 构建链（构建链脚本仍在 `scripts/`，由 `package.json` 调度）。复制或运行前请先阅读各脚本头部注释。
+本目录存放本项目（olagoon 多语言 B2B 官网）内容编辑与国际化（i18n）的**可复用工具**，不参与 `npm run build` 构建链（构建链脚本在 `scripts/`，由 `package.json` 调度）。复制或运行前请先阅读各脚本头部注释。
 
-> 注意：`scripts/_*.cjs` 中仅以下 9 个属于构建链、必须保留在 `scripts/`：`_gen-pages.cjs`、`_gen-seo-meta.cjs`、`_gen-uiall.cjs`、`_gen-landing-i18n.cjs`、`_check-yaml-images.cjs`、`_find-yaml-context.cjs`、`_fix-image-paths.cjs`、`_fix-import.cjs`、`_patch-pages.cjs`。
+> **2026-12 清理记录**：约 790 个已应用的一次性脚本/数据已删除——`one-off/`、`eslint/`、`i18n-fix/` 整目录，`i18n-merge/` 下 ~117 个已合并批次子目录、根级 `_lang-*.cjs ×20`/`_missing-en.json`/`_patch-exitintent.cjs` 已合并数据、`landing-i18n/` 的 `_merge-*.cjs` 逐页合并器与 `_fix-shard70-*.cjs`，以及 `meta-inject/_meta-{ja,ko,zh}.cjs` 已下线语言数据。工作流不受影响：`_dump-missing` 可随时重新生成 `_missing-en.json` 与 `_lang-*` 底稿。本文档下文的批次明细章节为**历史记录**，其中描述的已删除工具不再存在。
+
+> 注意：`scripts/` 中属于构建链的生成器为 `_gen-pages.cjs`、`_gen-seo-meta.cjs`、`_gen-uiall.cjs`、`_gen-landing-i18n.cjs`、`_gen-route-manifest.cjs`（由 `package.json`/CI 调度，勿删）。
 
 ---
 
@@ -28,55 +30,16 @@ TOOLS/
 │   ├── _inject-fr-meta.cjs     # 法语页 meta 注入/更新
 │   ├── _inject-home-meta.cjs   # 主页 meta 注入（多语言 hard-coded 数据）
 │   ├── _en-meta-source.json    # 英文 meta 源数据（供翻译参考）
-│   └── _meta-{lang}.cjs ×21    # 各语言 meta 数据（ar/cs/da/de/el/es/fi/fr/it/ja/ko/nl/no/pl/pt/ro/ru/sv/th/tr/zh）
-├── i18n-merge/             # i18n-config.json 的多语言 UI 字符串合并工具
-│   ├── _merge-langs.cjs        # 合并器：node _merge-langs.cjs de nl ...
-│   ├── _dump-missing.cjs       # 导出某语言缺失 UI 键及英文源文到 _missing-en.json
-│   ├── _verify-langs.cjs       # 合并前校验 _lang-{lang}.cjs（覆盖 dump 全部键/空值/markup/CJK）
-│   ├── _patch-exitintent.cjs   # exitIntent.* 8 键批次：--en 写入 EN 键 / --patch 追加译文到 _lang 文件
-│   ├── product-texts-patch/    # product-texts.ts 产品文案翻译批次（补缺失条目 + 修 EN 占位 name/desc）
-│   │   ├── _patch-product-texts.cjs  # 补丁器：--dry 报告 / --patch 应用（幂等；按 _pt-data-*.cjs 分片驱动）
-│   │   └── _pt-data-{lang|major}.cjs ×14  # 翻译表分片：{ lang: { productId: { name?, desc? } } }，lang 不跨分片
-│   ├── _missing-en.json        # 缺失键英文底稿（_dump-missing.cjs 输出，按批次重新生成）
-│   └── _lang-{lang}.cjs ×20    # 各语言 UI 字符串键值数据（累积式，随批次增长）
-├── i18n-merge/warning-cleanup/  # check:i18n 存量 warning 批量清零（150 → 0）
-│   ├── _patch-warnings.cjs     # 补丁器：--dry 试跑 / --patch 应用（幂等；rep 已存在即跳过，含 rep⊃find 的插入式 op）
-│   ├── _ops-data-01..55.cjs   # 2942 个修复 op 分片：EN 令牌删除恢复、fi/quality 等整文件乱码、icon_bg 误译、FAQ 复制粘贴答案、卡片旧文案/EN 泄漏、机械疤痕/令牌恢复/品牌拼写/列表分隔符等债务清理；24=about desc 六语言补译；25=أكوافارر 变体→أفارير；26–29=内容漂移批次（quality UV/safety/academy/stats/50+/区域名/el·ar·fr·ru prose）；30=ko 乱码专修 + rf-welding 令牌批次；31=rf-welding 文件族专修（fi/sv 全文乱码 + fr 对齐 EN 全量重译 + fi/factory 骑行修复）；32=sv 乱码清扫；33=遗留债务清算；34=数字位剥离恢复 + 品牌归一；35=统计值归一（拼写数字/15,000+ 丢 plus/ar 数字形态/trust ISO 9001 标题/m² 上标/序号徽章/SEP 变体，详见 TECH.md L25）；36=factory-capacity 全量修复（EN 根 boat 版 + 20 locale + 根硬编码孪生页，详见 TECH.md L26）；37=EN factory 族 boat 版恢复 + 5 个根孪生页手工对齐（详见 TECH.md L27）；38=locale dash 断裂修复（es 行尾 em dash + tr –C$ 杂散字符 ×2，详见 TECH.md L28）；39=L27 挂账② locale 漂移族清算（107 op，生成器 _gen-ops-39/39b/39c.cjs，详见 TECH.md L29）；40=home proof_points 20 语言整块重译（20 op，数据表 _b40-data.cjs + 生成器 _gen-ops-40.cjs，详见 TECH.md L30）；41=da/fi SEP 千分位归一 + UI 字典附带修复（59 op = da 36/fi 20 yaml 行 + da/fi oem SEP + fi mgmt 6 行锚重译；生成器 _gen-ops-41.cjs + 链条维护 _gen-ops-41-fix39.cjs 更新 39 #65 rep，详见 TECH.md L31）；42=da UI 捷克语污染专项（25 op，nafukovací→oppustelig 族三形态 + 2 键 cs 同值邻行锚，生成器 _gen-ops-42.cjs，详见 TECH.md L32）；43=fi UI 字典 EN 残留清理 + el mgmt 重译（8 op = fi 131 键区段单 op ×7 + el 单行；104 精确 + 26 陈旧 EN + 1 typo；数据表 _b43-data.cjs + 生成器 _gen-ops-43.cjs + 链条维护 _chain-43.cjs 更新 41 op#58 rep，详见 TECH.md L33）；44=el UI 字典 EN 残留清理（6 op = 130 键区段单 op：104 精确 el===en + 26 陈旧 EN，纯 ASCII 补充扫描捞回 12 键；r8a/r8b 价格循姊妹先例后置 `200-500 $`；数据表 _b44-data.cjs + 生成器 _gen-ops-44.cjs，详见 TECH.md L34）；45=es UI 字典 EN 残留清理（7 op = 38 键区段单 op：27 精确 es===en + 10 陈旧/嵌入 EN/挪威语污染 + 1 typo，拉丁 cognate 剔除 + token 级 EN 独占词过滤三层检测；数据表 _b45-data.cjs + 生成器 _gen-ops-45.cjs，详见 TECH.md L35）；46=da UI 字典 EN 残留清理（25 op = 22 主批 + 2 46b + 1 46c 补丁 = 31 键：Download→Hent 先例族 10 键（sv Ladda ner/no Last ned 佐证）+ 嵌入词 18 键 + home.catalog.sup.desc（dist walk 补获，de 化合物保留姊妹掩蔽 token 扫描）；日耳曼 cognate/loanword KEEP 判定 48 键；数据表 _b46-data.cjs + 生成器 _gen-ops-46/46b/46c.cjs + 链条维护 _gen-ops-46-fix42.cjs 更新 42 #2 rep，详见 TECH.md L36）；47=da 页面数据 yaml 层 EN 残留清理（58 op/29 文件：Download 动词→Hent 22 处、SUP'er ×2、AQL 2,5 ×5、PVC 军事/海洋级三形态、Lab→Laboratorium ×4、Kina/UAE/og/dage 等词形族；EN 根漂移家族 60 键挂账⑧（19/20 locale 同持旧 EN，≥15-locale 同值 + != 现 EN 根判据）；KEEP：SUP-boards/board/Guides/Performance/CE Certified yaml 层惯例；数据表 _b47-data.cjs + 生成器 _gen-ops-47.cjs（fragment 断言型）+ _gen-ops-47b.cjs（yaml 单引号标量内撇号须写 `''`）+ _gen-ops-47c.cjs（**prettier 会把含 `''` 的单引号标量重排为双引号——终态以 prettier 后磁盘为准，op #0 改整行历史→终态**）+ 链条维护 _gen-ops-47-fix14.cjs 更新 14 插入型 op，详见 TECH.md L37）；48=挂账⑧ 首项：request-quotation content_form 19 locale 旧 EN 结构整块重写 + fr 4 处 EN 残留（23 op；prettier 终态提取生成器范式，数据表 _b48-data.cjs + 生成器 _gen-ops-48.cjs，详见 TECH.md L38）；49=挂账⑧ 第二项：solutions-paddle-clubs 19 locale EN 漂移重译 + fr hero.subtitle（39 op = 19×2 双块 op + 1 fr 行 op；22 新串/locale + p2f0 7 locale、其余全复用磁盘译文；链条安全按 find 串双向判定（44 旧 op 已应用且不复活），数据表 _b49-data.cjs + 生成器 _gen-ops-49.cjs，详见 TECH.md L39）；50=挂账⑧ 第三项：solutions-resorts-hotels 19 locale EN 漂移重译 + de hero.tagline 'Resorts & Hotels'→'Resorts und Hotels'（57 op = 19×3 三块 op：hero/packages/cta 块，meta/roi_section/case_study/features 不动 + untouched 字节级断言；23 新串/locale + features 移位复用（pkg1 staff-training f6→f5）；fr 全部 v1 已译不在范围；链条安全按引擎三分类镜像判定（56 前序 op raw/pretty 双向 already，修正 49 的 find==0 口径——shard 39 前缀型 op rep⊃find 时 find 合法残留磁盘仍为 already），数据表 _b50-data.cjs + 生成器 _gen-ops-50.cjs，详见 TECH.md L40）；51=挂账⑧ 收尾四项（挂账⑧ 至此全部清偿）：retail-partners 5 键 ×19 + brand-marine-expertise（bme）19 + about brand_hub_subtitle（hub：13 locale fresh 全译 + de/es/it/nl/pl/pt 6 locale 仅 marine 术语→SUP 词组替换）+ paddle-clubs club fleet（L39⑦ 8 locale it/nl/da/fi/cs/el/ja/th 全译）+ fi 误译 seurakunnan ohje（=教会）→kerhon opas（142 op = 95+19+19+8+1；行级 op 范式：find=旧值完整行 + count==1 断言、rep=prettier 终态行；生成器内置 engineClass 链检，101 前序 op raw/pretty 双向 already；数据表 _b51-data.cjs + 生成器 _gen-ops-51.cjs，详见 TECH.md L41）；52=挂账⑨：contact 表单 20 locale 结构损坏整块重写（13 字段块被错骨架重组：optionsKey 'countries' 落 firstName、三组 options 错抹、机器 value 被翻译、fr 字段名/类型值被译 → FormData 键坏 + 19/20 locale 国别下拉空；45 op = 20 整块 + 13 fresh submit_button + 7 phone '+86' 恢复 + 3 fresh hero title + 2 ja 地址简体字修复，label/option 全复用磁盘 + 19 质量修复，块+行混合 op 范式，数据表 _b52-data.cjs + 生成器 _gen-ops-52.cjs，详见 TECH.md L42）；53=ja/ko 404 字典 EN 残留（各 7 键）+ en/ko 404.explore 损坏（en 块德语 "Produktkategorien erkunden:"/ko 乱码 "제품 칼테고리 사운탑바로운:"）+ it/fr bme 残留与误译（数据表 _b53-data.cjs + 生成器 _gen-ops-53.cjs，详见 TECH.md L43）；54=nav MID 13 行块 12 键 ×13 locale 全译 + 5 缺失键 21 locale 全修（brandWhyOLagoon/inflatableSup/b2bSolutionsMatrix/solutionsResortsHotels/solutionsOemBrands——navTextMap t() 无键回退原始 EN label）+ resourcesJournal 10 EN 持有者→各自 nav.journal 值 + 零星 16（47 op = 13 segment[MID 12 译+pvcVsHypalon KEEP+尾 append 5 新键] + 8 insertion[en..ko，find=brandTeam+buyerCenter 行对] + 10 RJ + 16 scattered；生成器顺序 sim 构建 + uniqueWindow 锚扩展 + 引擎回放字节级 === sim；休眠键定性：navTextMap 仅在 nav 结构持 EN label 时触发、nav 标签实来自已本地化 navigation yaml → 多数新键无渲染面，resourcesJournal 无代码消费点，验证面 = 字典层值匹配 + generated 语义等同 + header/footer 区域 EN 扫描 21×5×17=0；数据表 _b54-data.cjs + 生成器 _gen-ops-54.cjs，详见 TECH.md L44）；55=page 层接线批次字典侧（37 op = b2bSolutionsMatrix.coreNeed 新键 ×21 插入[锚 metaDesc 行，nav.b2bSolutionsMatrix 邻行落 54 rep 串内破坏幂等] + breadcrumb.home ×16 行替换[EN "Home"→各 locale nav.home 值；PageLayout.astro:25-26 把字面量 'Home' crumb 重映射到该键 → learn 集群/academy/未接线页 EN Home 残留单一根因；find 上下文=后随 language.choose 行 ×21 全异值，前锚 breadcrumb.label 在 ro/en/it/nl 同为 EN "Breadcrumb" 撞车；it/nl 同源词 KEEP、de/fr 已译]；数据表 _b55-data.cjs + 生成器 _gen-ops-55.cjs，详见 TECH.md L45）
-│   ├── _normalize-emdash.cjs   # em dash 全站规范化（--dry/--patch，幂等）：phase1 src/data/pages+site YAML（按 locale 规则），phase2 src+public 全域 TS/astro/mdx/json（CJK 守卫）；ja/ko 仅 " —L"→" — L"，闭合 L—L 保留；`—${}`/`—{}`/`\u2014` 三类盲区需定点手修（见 TECH.md L19）
-│   └── _fix-dash-breaks.cjs    # 分片 38 全站 dash 断裂修复器（--dry/--patch，幂等）：四 pattern + SPECIFIC 表（A ` –word`→` — word`、B `word—word`→spaced、C 令牌级损坏对齐 YAML SSOT、D ` –${...}` 插值族）；守卫排除占位符/ja-ko 闭合形/数字范围（详见 TECH.md L28）
-├── i18n-merge/crumb-wiring/   # page 层源码 t() 接线批量工具（面包屑/徽章/表头/tagline fallback）
-│   └── _wire-crumbs-55.cjs    # 分片 55 接线器（49 文件 57 edits + 45 helper 插入 + design-powerhouse _() fallback 复活，--dry/--patch，幂等；详见 TECH.md L45）
-├── i18n-merge/landing-i18n/   # fr() 落地页 EN 键映射本地化（分片 56 基建 + 逐页 shard，详见 §9）
-│   ├── _extract-landing.cjs       # 提取器：扫描 15 页 fr()/frArr() → _landing-manifest.json（841 唯一 EN 键；templ 页接线后须重跑刷新）
-│   ├── _wire-landing-helpers.cjs  # 数据驱动接线器：src/data/landing-i18n/<key>.json 存在才补丁页面 helper（--dry/--patch，幂等；详见 TECH.md L46）
-│   ├── _check-landing.cjs         # 完整性校验：manifest vs 数据 json（19 locale × 全键覆盖，missing exit 1）
-│   ├── _merge-marine-industry.cjs # 分片 57 合并器：19 个单 locale part 文件 → marine-industry.json（键集跨 locale 全等 + === manifest 校验；后续页 shard 可改造复用）
-│   ├── _merge-kids-sup.cjs        # 分片 58 合并器：kids-sup part → kids-sup.json（65 键；含边缘空格键专项断言）
-│   ├── _merge-yoga-sup.cjs        # 分片 58 合并器：yoga-sup part → yoga-sup.json（65 键；与 _merge-marine-industry.cjs 同构）
-│   ├── _merge-privacy.cjs         # 分片 59 合并器：privacy part → privacy.json（65 键含 1 templ；manifest templ 键确定性映射 `en.replace(/ \$\{SITE\.name\}$/, '')` 后校验）
-│   ├── _merge-all-around-sup.cjs  # 分片 60 合并器：all-around-sup part → all-around-sup.json（63 键 plain；与 _merge-kids-sup.cjs 同构）
-│   ├── _merge-fishing-sup.cjs     # 分片 61 合并器：fishing-sup part → fishing-sup.json（62 键 plain；与 _merge-all-around-sup.cjs 同构）
-│   ├── _merge-whitewater-sup.cjs  # 分片 62 合并器：whitewater-sup part → whitewater-sup.json（61 键 plain；与 _merge-fishing-sup.cjs 同构）
-│   ├── _merge-touring-sup.cjs     # 分片 63 合并器：touring-sup part → touring-sup.json（54 键 plain；与 _merge-whitewater-sup.cjs 同构）
-│   ├── _merge-terms.cjs           # 分片 64 合并器：terms part → terms.json（55 键含 1 templ；templ 映射版沿 _merge-privacy.cjs）
-│   ├── _merge-whitepaper.cjs      # 分片 65 合并器：whitepaper part → whitepaper-oem-sup-manufacturing-guide.json（52 键含 1 templ；文件名 = wire pageKey）
-│   ├── _merge-sup-accessories.cjs # 分片 66 合并器：sup-accessories part → sup-accessories.json（49 键 plain）
-│   ├── _merge-inflatable-sup.cjs  # 分片 67 合并器：inflatable-sup part → inflatable-sup.json（48 键 plain）
-│   ├── _merge-disclaimer.cjs      # 分片 68 合并器：disclaimer part → disclaimer.json（39 键含 1 templ；templ 映射版沿 shard 64/65）
-│   ├── _merge-olagoon-story.cjs    # 分片 69 合并器：olagoon-story part → olagoon-story.json（6 键 plain，无 shared；campaign 收官 15/15）
-│   ├── _fix-shard70-pl-da.cjs     # 分片 70 挂账修复：pl all-around/marine 21 处 inflatable 残留有序规则表替换 + da brædder→brætter（--dry；零残留断言）
-│   ├── _fix-shard70-resources-href.cjs # 分片 70 挂账修复：18 locale brand-why-olagoon.yaml 裸 /resources 404 href → /resources/download-catalog（--dry；期望 18 行断言）
-│   └── _landing-manifest.json     # 提取器输出（15 页 fr()/frArr() 调用清单 + 唯一 EN 键）
-├── eslint/                 # 代码规范批量清理工具
-│   └── strip-explicit-any.cjs  # 批量移除 .astro 回调参数冗余 `: any` 注解（支持 --dry 试跑）
-├── i18n-fix/               # i18n-config.json 修复工具
-│   ├── _fix-i18n.cjs          # 恢复损坏的 compare.olagoonVsTraditional.* 英文值
-│   └── _fix-i18n-ranges.cjs   # 修正常见 en 值范围/数字/符号格式
-└── one-off/                # 一次性定点修复工具
-    ├── add-home-distributor.cjs   # 首页 CTA 添加国家分销商入口（22 语言）
-    ├── fix-moq-quote.cjs          # 修复 distributor-program.yaml 中 '300–1,000' 无引号被流式解析为 flow 序列
-    ├── fix-anchor-hrefs-79.cjs    # 分片 79：死锚点 href 批量修复（home.yaml '#features' ×15、learn.yaml '#ai-guide' ×21）
-    └── set-logo.cjs               # 批量设置 src/config*.yaml 的 branding logo_image/logo_alt 与 organization.logo
+│   └── _meta-{lang}.cjs ×18    # 各语言 meta 数据（ar cs da de el es fi fr it nl no pl pt ro ru sv th tr）
+└── i18n-merge/             # i18n-config.json 的多语言 UI 字符串合并工具
+    ├── _merge-langs.cjs        # 合并器：node _merge-langs.cjs de nl ...
+    ├── _dump-missing.cjs       # 导出某语言缺失 UI 键及英文源文到 _missing-en.json
+    ├── _verify-langs.cjs       # 合并前校验 _lang-{lang}.cjs（覆盖 dump 全部键/空值/markup/CJK）
+    └── landing-i18n/           # fr() 落地页 EN 键映射本地化（工作流工具）
+        ├── _extract-landing.cjs       # 提取器：扫描页面 fr()/frArr() → _landing-manifest.json（templ 页接线后须重跑刷新）
+        ├── _wire-landing-helpers.cjs  # 数据驱动接线器：src/data/landing-i18n/<key>.json 存在才补丁页面 helper（--dry/--patch，幂等）
+        ├── _check-landing.cjs         # 完整性校验：manifest vs 数据 json（19 locale × 全键覆盖，missing exit 1）
+        └── _landing-manifest.json     # 提取器输出（fr()/frArr() 调用清单 + 唯一 EN 键）
 ```
 
 ---
@@ -724,9 +687,11 @@ UI 字符串 SSOT 为 `src/data/site/i18n-config.json`（扁平键，缺失键�
 
 **验证**：(A) ja/ko 移除：sweep 3667→25 hits（余全 Python mojibake 假阳）→ `npm run generate` 重生成（stale 独立产物手删）→ prettier 49 → check 四绿 → build 13,075 页（-784）→ **route-manifest build 后重跑**（双遍设计扫上次 dist；13,858→13,074）→ llms-full.txt/sitemap 零 ja/ko → feat `c0d76335` 首推 CI 双绿（CI 39102950642 / B&D 39102950584）→ 线上 /ja/ /ko/ 404、/en/ 308→/ 200。(B) 批次 120：FFD+ro 变音符扫描 CLEAN（comma-below ș/ț 正确、无 cedilla 旧形、无 U+FFFD）→ validate errors=10→修 8 处（ro 6×paddle→paddleboarding + th 5×displacement→ทรงแหลม（guides-th 先例）+ "การพายเรือยืน (stand-up paddleboarding)"→"การพายกระดานยืน"）+ PHRASE_ALLOW→0 → 结构扫描 ro 19 全 OK、th H/TBL/BUL/NUM/LNK 全匹配（WRD 泰文无空格假阳豁免）→ 英文夹杂三关（th token 频次表 179 项定性 + ro diacritic-aware stopword 扫描 9 hits 全合法 + 人工抽读）→ prettier 38 MDX 零改动 → 复跑 validator 0 → check 四绿 → build 13,075 页（计数不变）→ dist verify errors=0 → feat `dc028977`（MDX×38+TOOLS×2）首推 CI 双绿（CI 39105112009 / B&D 39105112011）→ 线上 ro/th 19 slug ×2 全 HTTP 200 + 列表页译题正确（/ro/news/ "Noutăți — producător SUP și actualizări nautice | OLagoon"、/th/news/ "ข่าวสาร — ผู้ผลิต SUP และอัปเดตทางทะเล | OLagoon"）。**注意**：(1) **ro token 扫描必须 diacritic-aware**——`[A-Za-z]` 不含 ă/â/î/ș/ț，罗语词拆碎片假阳 183 条，正则须加 `\u0102\u0103\u00C2\u00E2\u00CE\u00EE\u0218\u0219\u021A\u021B`；(2) **route-manifest 双遍**——删语言后 build→重跑 manifest→提交，否则引用已删语言；(3) **生成器不清理 stale 输出**——ja/ko 独立产物须手删；(4) **全仓 sweep 抓真漏网**——workers/ai-worker/index.ts sitemap 硬编码 /ja//ko/ 不在任何清单，机械扫描胜过人肉清单；(5) **PHRASE_ALLOW 优于改写专名**（119 "Park & Basin" 教训）；(6) **th 保留拉丁词查本语先例**——displacement/stand-up paddleboarding 均有 guides-th 既定译法，按先例归一。挂账：v2 / solutions 正文、[lang]/news/index.astro 硬编码 EN 分类标签与 "Read article" 字串。**20 locale posts 计划收官**（批次 10/10）。45. **UI 字串注入流程（news 页先例，feat f3f59b3a）**：站点 UI chrome 译文 SSOT 为 `src/data/site/i18n-config.json`（2 空格缩进、键序追加、无 BOM；prettier 直接过）。流程：node 脚本读入→逐语言赋新键→`JSON.stringify(j, null, 2)` 写回→`npx prettier --check`→`npm run generate`（重生成 `ui/*.ts` + `ui-all.ts`）→check→build。**术语对齐惯例**（沿既有键,勿自造）：guide→de Ratgeber/pl poradnik/fi opas/th คู่มือ/el οδηγός/ru руководство；nav.news→tr Haberler/ro Noutăți/de Neuigkeiten；tab "All" 沿 `category.all` 各语言现值；技术词 OEM/ODM/SUP/PSI 不译；ar 保留 `→` 箭头。**dist 验证必须容差**：tab 锚点渲染含换行空白（`>\n  All\n</a>`），撇号转义为 `&#39;`，匹配前先反转义再用 `>\s*label\s*<`。`public/data/i18n-config.json` 生成产物勿手动编辑。页面级文案翻译优先走 page YAML（`src/data/pages/<locale>/`），仅 UI chrome 走本流程。46. **v2 正文覆盖层翻译流程（content-v2 批次先例，feat 30db1279）**：content-v2 渐进翻译模式——locale yaml 仅放已译条目（slug+9 字段+faq），`mergeV2BySlug` 按 slug 浅合并、EN 兜底未译条目；wrapper `.ts` 定义 `ContentV2Override` 接口（slug 必填余可选）导出 overrides 数组；`getContentV2ForLang` 加分支。流程：temp 分段 yaml（每段 4 条，Write 工具 ~16KB 上限）→ 拼接校验脚本（js-yaml 解析 + slug∈EN 75 集合 + 字段非空 + faq 条数=EN + 无 CJK/全角/U+FFFD/BOM/tab）→ `npx prettier --write`（手写 yaml 会被重排，ro 版实测被改、th 版 unchanged）→ check → build → dist 验证（译页文本+EN 回退+index 75 条）→ livecheck（curl `-L` 跟 308 尾斜杠）。**注意**：(1) 值含 `: ` 必须引号（th title 两次踩雷 "bad indentation of a mapping entry"）；(2) EN 源 `src/data/site/content-v2.yaml` 75 条按 yaml 序，前 16 为 surf 主题；(3) fr/de 为整文件全量翻译先例（contentV2RecordsDe 直读），勿与新覆盖层模式混用——新语言一律走覆盖层；(4) 温度格式 `16 °C` 带空格（fr 先例）；(5) 校验脚本用 `createRequire(PROJ/package.json)` 引项目 js-yaml，脚本放 temp/TOOLS 均可解析。47. **v2 覆盖层批次追加流程（批次 2 先例，feat a267375b）**：在既有覆盖层上追加新批次——temp `_v2{lang}_p1..p4.yaml` 写新 16 条 → 合并脚本读现有 yaml（校验 = EN 前 16 序）+ 新 parts（校验 = EN 17-32 序、不得与现有 slug 重叠）→ 拼接写入（现有原文 + '\n' + 新文）→ `npx prettier --write` 归一 → check → build → dist 验证 → livecheck → 归档脚本至 `TOOLS/i18n-merge/content-v2-<batch>/`。**批次 2 语法策略（优于批次 1）**：(1) 正文值避免 `: `——用 — 破折号或改句式，规避 YAML 引号问题;(2) 仅 title 含 `: ` 时单引号包裹，值含英尺符号 ' 禁用单引号包裹;(3) 温度 `30 °C`、比值 "1:4" 改写为 "ส่วน 1 ต่อ 4" 类句式。**验证注意**：dist/livecheck 预期串必须从实际 yaml 译文取（猜测措辞误报）；EN 回退抽查选无覆盖层语言（es），fr/de 有全量先例会命中已译内容；fallback 页 title 断言用 EN 源 yaml 实际 title（record 33 为 "How Long Do Inflatable SUPs Last?"）。**slug 与正文错位**：#31/#32 slug 与正文主题不符（slug 旧名），翻译照正文、slug 勿动。48. **v2 覆盖层批次 3 追加(寿命/竞品/安全/天气,feat f011589e)**：流程同 §47(temp `_v2{lang}_p1..p4.yaml` → 合并脚本现有 32+新 16=EN 前 48 序校验拼接 → prettier → check → build → dist 验证 → livecheck → 归档 `TOOLS/i18n-merge/content-v2-123/`)。**新术语基线**：PFD 类型 ro=`Tip I-V`/th=`ประเภท I-V`;竞品名(Red Paddle Co/iROCKER/Bluefin)与 NOAA/Windy.com/Beaufort 数字原样;ro 潮汐 = `maree de sizigii/cvadratură`,th = `น้ำขึ้นน้ำลง` + 括注 spring/neap tide;ro 风速 = `noduri`,th = `น็อต`;ro 冷休克 = `șoc la rece`,th = `ภาวะช็อกจากน้ำเย็น`。**操作提醒**：(1) `_ci-wait.cjs` 参数用 `git rev-parse HEAD` 完整 SHA,勿手拼;(2) 覆盖 temp 旧批次模板文件用 `Copy-Item -Force`(Move-Item 遇同名抛异常);(3) 泰/罗连写字与中文残留写完即自检;(4) dist 验证脚本可扩抽查数(批次 3 为 21 断言),预期串全部取自实际 yaml。49. **v2 覆盖层批次 4 追加(产品 review + SUP 专题,feat e1dc0acd)**:流程同 §47-48,新增 `_v2check4.cjs` 预校验步骤——temp 8 个 part 文件先过 js-yaml+slug 序+10 字段+faq 校验,再跑合并脚本。**批次 4 术语基线**:ro=pagaie、placă SUP gonflabilă、troliu de ancoră、ancoră ciupercă/plicabilă、auto-salvare、pompă cu două camere、geantă etanșă;th=ไม้พาย、กระดาน SUP เป่าลม、เสื้อชูชีพแบบพอมลม、รางเลื่อนสมอ、ปั๊มมือสองช่อง。产品名与品牌(SUP Explorer 11/Wetsuit Pro/ZB-MT350 等)原样;`$` 数额/PSI/寸/oz/USCG/CO2 原样;温度 th 用 `°C`。**操作提醒**:(1) `_ci-wait.cjs` 参数必须 `git rev-parse HEAD` 完整 40 位 SHA 直接粘贴,两次手拼两次空转,勿再犯;(2) temp 可能残留上一批次同名 part 文件(_v2th_p4.yaml 等),覆盖前先核对内容/大小;(3) 源文 slug 与内容不符(#53/#54/#60/#71/#72)照译不纠正;(4) 归档 5 脚本至 `TOOLS/i18n-merge/content-v2-124/`;(5) docs/归档提交前须对新 TOOLS 脚本与 tool_instrction.md 跑 `npx prettier --check`——CI 的 `prettier --check .` 覆盖 TOOLS 下 .cjs 与 tool_instrction.md,批次 4 首推 docs 提交 `80d2c418` 因此 CI 变红,`npx prettier --write` 后 fix `85ba3330` 恢复双绿。50. **v2 es/it 覆盖层批次 1(16 条,feat 56e8b22)**:EN 前 16 条(冲浪入门)es/it 双语全译——新建 `content-v2.{es,it}.yaml`(各 16 条)+ wrapper `content-v2.{es,it}.ts`(type 从 content-v2.ro import)+ `localized-data.ts` es/it `mergeV2BySlug` 分支。术语:es=tabla de surf/traje de neopreno/aleta/agua blanca/corriente de retorno/chaleco salvavidas;it=tavola da surf/muta/pinna/acqua bianca/corrente di ritorno/giubbotto salvagente;leash/pop-up/GBS/drop-stitch 保留;品牌产品名与 `# TOOLS — olagoon 网站编辑脚本 / 工具说明
 
-本目录集中存放本项目（olagoon 多语言 B2B 官网）在内容编辑与国际化（i18n）批处理中使用过的脚本与工具。大部分脚本为**一次性编辑辅助工具**，不参与 `npm run build` 构建链（构建链脚本仍在 `scripts/`，由 `package.json` 调度）。复制或运行前请先阅读各脚本头部注释。
+本目录存放本项目（olagoon 多语言 B2B 官网）内容编辑与国际化（i18n）的**可复用工具**，不参与 `npm run build` 构建链（构建链脚本在 `scripts/`，由 `package.json` 调度）。复制或运行前请先阅读各脚本头部注释。
 
-> 注意：`scripts/_*.cjs` 中仅以下 9 个属于构建链、必须保留在 `scripts/`：`_gen-pages.cjs`、`_gen-seo-meta.cjs`、`_gen-uiall.cjs`、`_gen-landing-i18n.cjs`、`_check-yaml-images.cjs`、`_find-yaml-context.cjs`、`_fix-image-paths.cjs`、`_fix-import.cjs`、`_patch-pages.cjs`。
+> **2026-12 清理记录**：约 790 个已应用的一次性脚本/数据已删除——`one-off/`、`eslint/`、`i18n-fix/` 整目录，`i18n-merge/` 下 ~117 个已合并批次子目录、根级 `_lang-*.cjs ×20`/`_missing-en.json`/`_patch-exitintent.cjs` 已合并数据、`landing-i18n/` 的 `_merge-*.cjs` 逐页合并器与 `_fix-shard70-*.cjs`，以及 `meta-inject/_meta-{ja,ko,zh}.cjs` 已下线语言数据。工作流不受影响：`_dump-missing` 可随时重新生成 `_missing-en.json` 与 `_lang-*` 底稿。本文档下文的批次明细章节为**历史记录**，其中描述的已删除工具不再存在。
+
+> 注意：`scripts/` 中属于构建链的生成器为 `_gen-pages.cjs`、`_gen-seo-meta.cjs`、`_gen-uiall.cjs`、`_gen-landing-i18n.cjs`、`_gen-route-manifest.cjs`（由 `package.json`/CI 调度，勿删）。
 
 ---
 
@@ -752,55 +717,16 @@ TOOLS/
 │   ├── _inject-fr-meta.cjs     # 法语页 meta 注入/更新
 │   ├── _inject-home-meta.cjs   # 主页 meta 注入（多语言 hard-coded 数据）
 │   ├── _en-meta-source.json    # 英文 meta 源数据（供翻译参考）
-│   └── _meta-{lang}.cjs ×21    # 各语言 meta 数据（ar/cs/da/de/el/es/fi/fr/it/ja/ko/nl/no/pl/pt/ro/ru/sv/th/tr/zh）
-├── i18n-merge/             # i18n-config.json 的多语言 UI 字符串合并工具
-│   ├── _merge-langs.cjs        # 合并器：node _merge-langs.cjs de nl ...
-│   ├── _dump-missing.cjs       # 导出某语言缺失 UI 键及英文源文到 _missing-en.json
-│   ├── _verify-langs.cjs       # 合并前校验 _lang-{lang}.cjs（覆盖 dump 全部键/空值/markup/CJK）
-│   ├── _patch-exitintent.cjs   # exitIntent.* 8 键批次：--en 写入 EN 键 / --patch 追加译文到 _lang 文件
-│   ├── product-texts-patch/    # product-texts.ts 产品文案翻译批次（补缺失条目 + 修 EN 占位 name/desc）
-│   │   ├── _patch-product-texts.cjs  # 补丁器：--dry 报告 / --patch 应用（幂等；按 _pt-data-*.cjs 分片驱动）
-│   │   └── _pt-data-{lang|major}.cjs ×14  # 翻译表分片：{ lang: { productId: { name?, desc? } } }，lang 不跨分片
-│   ├── _missing-en.json        # 缺失键英文底稿（_dump-missing.cjs 输出，按批次重新生成）
-│   └── _lang-{lang}.cjs ×20    # 各语言 UI 字符串键值数据（累积式，随批次增长）
-├── i18n-merge/warning-cleanup/  # check:i18n 存量 warning 批量清零（150 → 0）
-│   ├── _patch-warnings.cjs     # 补丁器：--dry 试跑 / --patch 应用（幂等；rep 已存在即跳过，含 rep⊃find 的插入式 op）
-│   ├── _ops-data-01..55.cjs   # 2942 个修复 op 分片：EN 令牌删除恢复、fi/quality 等整文件乱码、icon_bg 误译、FAQ 复制粘贴答案、卡片旧文案/EN 泄漏、机械疤痕/令牌恢复/品牌拼写/列表分隔符等债务清理；24=about desc 六语言补译；25=أكوافارر 变体→أفارير；26–29=内容漂移批次（quality UV/safety/academy/stats/50+/区域名/el·ar·fr·ru prose）；30=ko 乱码专修 + rf-welding 令牌批次；31=rf-welding 文件族专修（fi/sv 全文乱码 + fr 对齐 EN 全量重译 + fi/factory 骑行修复）；32=sv 乱码清扫；33=遗留债务清算；34=数字位剥离恢复 + 品牌归一；35=统计值归一（拼写数字/15,000+ 丢 plus/ar 数字形态/trust ISO 9001 标题/m² 上标/序号徽章/SEP 变体，详见 TECH.md L25）；36=factory-capacity 全量修复（EN 根 boat 版 + 20 locale + 根硬编码孪生页，详见 TECH.md L26）；37=EN factory 族 boat 版恢复 + 5 个根孪生页手工对齐（详见 TECH.md L27）；38=locale dash 断裂修复（es 行尾 em dash + tr –C$ 杂散字符 ×2，详见 TECH.md L28）；39=L27 挂账② locale 漂移族清算（107 op，生成器 _gen-ops-39/39b/39c.cjs，详见 TECH.md L29）；40=home proof_points 20 语言整块重译（20 op，数据表 _b40-data.cjs + 生成器 _gen-ops-40.cjs，详见 TECH.md L30）；41=da/fi SEP 千分位归一 + UI 字典附带修复（59 op = da 36/fi 20 yaml 行 + da/fi oem SEP + fi mgmt 6 行锚重译；生成器 _gen-ops-41.cjs + 链条维护 _gen-ops-41-fix39.cjs 更新 39 #65 rep，详见 TECH.md L31）；42=da UI 捷克语污染专项（25 op，nafukovací→oppustelig 族三形态 + 2 键 cs 同值邻行锚，生成器 _gen-ops-42.cjs，详见 TECH.md L32）；43=fi UI 字典 EN 残留清理 + el mgmt 重译（8 op = fi 131 键区段单 op ×7 + el 单行；104 精确 + 26 陈旧 EN + 1 typo；数据表 _b43-data.cjs + 生成器 _gen-ops-43.cjs + 链条维护 _chain-43.cjs 更新 41 op#58 rep，详见 TECH.md L33）；44=el UI 字典 EN 残留清理（6 op = 130 键区段单 op：104 精确 el===en + 26 陈旧 EN，纯 ASCII 补充扫描捞回 12 键；r8a/r8b 价格循姊妹先例后置 `200-500 $`；数据表 _b44-data.cjs + 生成器 _gen-ops-44.cjs，详见 TECH.md L34）；45=es UI 字典 EN 残留清理（7 op = 38 键区段单 op：27 精确 es===en + 10 陈旧/嵌入 EN/挪威语污染 + 1 typo，拉丁 cognate 剔除 + token 级 EN 独占词过滤三层检测；数据表 _b45-data.cjs + 生成器 _gen-ops-45.cjs，详见 TECH.md L35）；46=da UI 字典 EN 残留清理（25 op = 22 主批 + 2 46b + 1 46c 补丁 = 31 键：Download→Hent 先例族 10 键（sv Ladda ner/no Last ned 佐证）+ 嵌入词 18 键 + home.catalog.sup.desc（dist walk 补获，de 化合物保留姊妹掩蔽 token 扫描）；日耳曼 cognate/loanword KEEP 判定 48 键；数据表 _b46-data.cjs + 生成器 _gen-ops-46/46b/46c.cjs + 链条维护 _gen-ops-46-fix42.cjs 更新 42 #2 rep，详见 TECH.md L36）；47=da 页面数据 yaml 层 EN 残留清理（58 op/29 文件：Download 动词→Hent 22 处、SUP'er ×2、AQL 2,5 ×5、PVC 军事/海洋级三形态、Lab→Laboratorium ×4、Kina/UAE/og/dage 等词形族；EN 根漂移家族 60 键挂账⑧（19/20 locale 同持旧 EN，≥15-locale 同值 + != 现 EN 根判据）；KEEP：SUP-boards/board/Guides/Performance/CE Certified yaml 层惯例；数据表 _b47-data.cjs + 生成器 _gen-ops-47.cjs（fragment 断言型）+ _gen-ops-47b.cjs（yaml 单引号标量内撇号须写 `''`）+ _gen-ops-47c.cjs（**prettier 会把含 `''` 的单引号标量重排为双引号——终态以 prettier 后磁盘为准，op #0 改整行历史→终态**）+ 链条维护 _gen-ops-47-fix14.cjs 更新 14 插入型 op，详见 TECH.md L37）；48=挂账⑧ 首项：request-quotation content_form 19 locale 旧 EN 结构整块重写 + fr 4 处 EN 残留（23 op；prettier 终态提取生成器范式，数据表 _b48-data.cjs + 生成器 _gen-ops-48.cjs，详见 TECH.md L38）；49=挂账⑧ 第二项：solutions-paddle-clubs 19 locale EN 漂移重译 + fr hero.subtitle（39 op = 19×2 双块 op + 1 fr 行 op；22 新串/locale + p2f0 7 locale、其余全复用磁盘译文；链条安全按 find 串双向判定（44 旧 op 已应用且不复活），数据表 _b49-data.cjs + 生成器 _gen-ops-49.cjs，详见 TECH.md L39）；50=挂账⑧ 第三项：solutions-resorts-hotels 19 locale EN 漂移重译 + de hero.tagline 'Resorts & Hotels'→'Resorts und Hotels'（57 op = 19×3 三块 op：hero/packages/cta 块，meta/roi_section/case_study/features 不动 + untouched 字节级断言；23 新串/locale + features 移位复用（pkg1 staff-training f6→f5）；fr 全部 v1 已译不在范围；链条安全按引擎三分类镜像判定（56 前序 op raw/pretty 双向 already，修正 49 的 find==0 口径——shard 39 前缀型 op rep⊃find 时 find 合法残留磁盘仍为 already），数据表 _b50-data.cjs + 生成器 _gen-ops-50.cjs，详见 TECH.md L40）；51=挂账⑧ 收尾四项（挂账⑧ 至此全部清偿）：retail-partners 5 键 ×19 + brand-marine-expertise（bme）19 + about brand_hub_subtitle（hub：13 locale fresh 全译 + de/es/it/nl/pl/pt 6 locale 仅 marine 术语→SUP 词组替换）+ paddle-clubs club fleet（L39⑦ 8 locale it/nl/da/fi/cs/el/ja/th 全译）+ fi 误译 seurakunnan ohje（=教会）→kerhon opas（142 op = 95+19+19+8+1；行级 op 范式：find=旧值完整行 + count==1 断言、rep=prettier 终态行；生成器内置 engineClass 链检，101 前序 op raw/pretty 双向 already；数据表 _b51-data.cjs + 生成器 _gen-ops-51.cjs，详见 TECH.md L41）；52=挂账⑨：contact 表单 20 locale 结构损坏整块重写（13 字段块被错骨架重组：optionsKey 'countries' 落 firstName、三组 options 错抹、机器 value 被翻译、fr 字段名/类型值被译 → FormData 键坏 + 19/20 locale 国别下拉空；45 op = 20 整块 + 13 fresh submit_button + 7 phone '+86' 恢复 + 3 fresh hero title + 2 ja 地址简体字修复，label/option 全复用磁盘 + 19 质量修复，块+行混合 op 范式，数据表 _b52-data.cjs + 生成器 _gen-ops-52.cjs，详见 TECH.md L42）；53=ja/ko 404 字典 EN 残留（各 7 键）+ en/ko 404.explore 损坏（en 块德语 "Produktkategorien erkunden:"/ko 乱码 "제품 칼테고리 사운탑바로운:"）+ it/fr bme 残留与误译（数据表 _b53-data.cjs + 生成器 _gen-ops-53.cjs，详见 TECH.md L43）；54=nav MID 13 行块 12 键 ×13 locale 全译 + 5 缺失键 21 locale 全修（brandWhyOLagoon/inflatableSup/b2bSolutionsMatrix/solutionsResortsHotels/solutionsOemBrands——navTextMap t() 无键回退原始 EN label）+ resourcesJournal 10 EN 持有者→各自 nav.journal 值 + 零星 16（47 op = 13 segment[MID 12 译+pvcVsHypalon KEEP+尾 append 5 新键] + 8 insertion[en..ko，find=brandTeam+buyerCenter 行对] + 10 RJ + 16 scattered；生成器顺序 sim 构建 + uniqueWindow 锚扩展 + 引擎回放字节级 === sim；休眠键定性：navTextMap 仅在 nav 结构持 EN label 时触发、nav 标签实来自已本地化 navigation yaml → 多数新键无渲染面，resourcesJournal 无代码消费点，验证面 = 字典层值匹配 + generated 语义等同 + header/footer 区域 EN 扫描 21×5×17=0；数据表 _b54-data.cjs + 生成器 _gen-ops-54.cjs，详见 TECH.md L44）；55=page 层接线批次字典侧（37 op = b2bSolutionsMatrix.coreNeed 新键 ×21 插入[锚 metaDesc 行，nav.b2bSolutionsMatrix 邻行落 54 rep 串内破坏幂等] + breadcrumb.home ×16 行替换[EN "Home"→各 locale nav.home 值；PageLayout.astro:25-26 把字面量 'Home' crumb 重映射到该键 → learn 集群/academy/未接线页 EN Home 残留单一根因；find 上下文=后随 language.choose 行 ×21 全异值，前锚 breadcrumb.label 在 ro/en/it/nl 同为 EN "Breadcrumb" 撞车；it/nl 同源词 KEEP、de/fr 已译]；数据表 _b55-data.cjs + 生成器 _gen-ops-55.cjs，详见 TECH.md L45）
-│   ├── _normalize-emdash.cjs   # em dash 全站规范化（--dry/--patch，幂等）：phase1 src/data/pages+site YAML（按 locale 规则），phase2 src+public 全域 TS/astro/mdx/json（CJK 守卫）；ja/ko 仅 " —L"→" — L"，闭合 L—L 保留；`—${}`/`—{}`/`\u2014` 三类盲区需定点手修（见 TECH.md L19）
-│   └── _fix-dash-breaks.cjs    # 分片 38 全站 dash 断裂修复器（--dry/--patch，幂等）：四 pattern + SPECIFIC 表（A ` –word`→` — word`、B `word—word`→spaced、C 令牌级损坏对齐 YAML SSOT、D ` –${...}` 插值族）；守卫排除占位符/ja-ko 闭合形/数字范围（详见 TECH.md L28）
-├── i18n-merge/crumb-wiring/   # page 层源码 t() 接线批量工具（面包屑/徽章/表头/tagline fallback）
-│   └── _wire-crumbs-55.cjs    # 分片 55 接线器（49 文件 57 edits + 45 helper 插入 + design-powerhouse _() fallback 复活，--dry/--patch，幂等；详见 TECH.md L45）
-├── i18n-merge/landing-i18n/   # fr() 落地页 EN 键映射本地化（分片 56 基建 + 逐页 shard，详见 §9）
-│   ├── _extract-landing.cjs       # 提取器：扫描 15 页 fr()/frArr() → _landing-manifest.json（841 唯一 EN 键；templ 页接线后须重跑刷新）
-│   ├── _wire-landing-helpers.cjs  # 数据驱动接线器：src/data/landing-i18n/<key>.json 存在才补丁页面 helper（--dry/--patch，幂等；详见 TECH.md L46）
-│   ├── _check-landing.cjs         # 完整性校验：manifest vs 数据 json（19 locale × 全键覆盖，missing exit 1）
-│   ├── _merge-marine-industry.cjs # 分片 57 合并器：19 个单 locale part 文件 → marine-industry.json（键集跨 locale 全等 + === manifest 校验；后续页 shard 可改造复用）
-│   ├── _merge-kids-sup.cjs        # 分片 58 合并器：kids-sup part → kids-sup.json（65 键；含边缘空格键专项断言）
-│   ├── _merge-yoga-sup.cjs        # 分片 58 合并器：yoga-sup part → yoga-sup.json（65 键；与 _merge-marine-industry.cjs 同构）
-│   ├── _merge-privacy.cjs         # 分片 59 合并器：privacy part → privacy.json（65 键含 1 templ；manifest templ 键确定性映射 `en.replace(/ \$\{SITE\.name\}$/, '')` 后校验）
-│   ├── _merge-all-around-sup.cjs  # 分片 60 合并器：all-around-sup part → all-around-sup.json（63 键 plain；与 _merge-kids-sup.cjs 同构）
-│   ├── _merge-fishing-sup.cjs     # 分片 61 合并器：fishing-sup part → fishing-sup.json（62 键 plain；与 _merge-all-around-sup.cjs 同构）
-│   ├── _merge-whitewater-sup.cjs  # 分片 62 合并器：whitewater-sup part → whitewater-sup.json（61 键 plain；与 _merge-fishing-sup.cjs 同构）
-│   ├── _merge-touring-sup.cjs     # 分片 63 合并器：touring-sup part → touring-sup.json（54 键 plain；与 _merge-whitewater-sup.cjs 同构）
-│   ├── _merge-terms.cjs           # 分片 64 合并器：terms part → terms.json（55 键含 1 templ；templ 映射版沿 _merge-privacy.cjs）
-│   ├── _merge-whitepaper.cjs      # 分片 65 合并器：whitepaper part → whitepaper-oem-sup-manufacturing-guide.json（52 键含 1 templ；文件名 = wire pageKey）
-│   ├── _merge-sup-accessories.cjs # 分片 66 合并器：sup-accessories part → sup-accessories.json（49 键 plain）
-│   ├── _merge-inflatable-sup.cjs  # 分片 67 合并器：inflatable-sup part → inflatable-sup.json（48 键 plain）
-│   ├── _merge-disclaimer.cjs      # 分片 68 合并器：disclaimer part → disclaimer.json（39 键含 1 templ；templ 映射版沿 shard 64/65）
-│   ├── _merge-olagoon-story.cjs    # 分片 69 合并器：olagoon-story part → olagoon-story.json（6 键 plain，无 shared；campaign 收官 15/15）
-│   ├── _fix-shard70-pl-da.cjs     # 分片 70 挂账修复：pl all-around/marine 21 处 inflatable 残留有序规则表替换 + da brædder→brætter（--dry；零残留断言）
-│   ├── _fix-shard70-resources-href.cjs # 分片 70 挂账修复：18 locale brand-why-olagoon.yaml 裸 /resources 404 href → /resources/download-catalog（--dry；期望 18 行断言）
-│   └── _landing-manifest.json     # 提取器输出（15 页 fr()/frArr() 调用清单 + 唯一 EN 键）
-├── eslint/                 # 代码规范批量清理工具
-│   └── strip-explicit-any.cjs  # 批量移除 .astro 回调参数冗余 `: any` 注解（支持 --dry 试跑）
-├── i18n-fix/               # i18n-config.json 修复工具
-│   ├── _fix-i18n.cjs          # 恢复损坏的 compare.olagoonVsTraditional.* 英文值
-│   └── _fix-i18n-ranges.cjs   # 修正常见 en 值范围/数字/符号格式
-└── one-off/                # 一次性定点修复工具
-    ├── add-home-distributor.cjs   # 首页 CTA 添加国家分销商入口（22 语言）
-    ├── fix-moq-quote.cjs          # 修复 distributor-program.yaml 中 '300–1,000' 无引号被流式解析为 flow 序列
-    ├── fix-anchor-hrefs-79.cjs    # 分片 79：死锚点 href 批量修复（home.yaml '#features' ×15、learn.yaml '#ai-guide' ×21）
-    └── set-logo.cjs               # 批量设置 src/config*.yaml 的 branding logo_image/logo_alt 与 organization.logo
+│   └── _meta-{lang}.cjs ×18    # 各语言 meta 数据（ar cs da de el es fi fr it nl no pl pt ro ru sv th tr）
+└── i18n-merge/             # i18n-config.json 的多语言 UI 字符串合并工具
+    ├── _merge-langs.cjs        # 合并器：node _merge-langs.cjs de nl ...
+    ├── _dump-missing.cjs       # 导出某语言缺失 UI 键及英文源文到 _missing-en.json
+    ├── _verify-langs.cjs       # 合并前校验 _lang-{lang}.cjs（覆盖 dump 全部键/空值/markup/CJK）
+    └── landing-i18n/           # fr() 落地页 EN 键映射本地化（工作流工具）
+        ├── _extract-landing.cjs       # 提取器：扫描页面 fr()/frArr() → _landing-manifest.json（templ 页接线后须重跑刷新）
+        ├── _wire-landing-helpers.cjs  # 数据驱动接线器：src/data/landing-i18n/<key>.json 存在才补丁页面 helper（--dry/--patch，幂等）
+        ├── _check-landing.cjs         # 完整性校验：manifest vs 数据 json（19 locale × 全键覆盖，missing exit 1）
+        └── _landing-manifest.json     # 提取器输出（fr()/frArr() 调用清单 + 唯一 EN 键）
 ```
 
 ---

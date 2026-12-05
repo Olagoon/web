@@ -54,7 +54,7 @@ src/
   types.d.ts           # TypeScript type definitions
 vendor/integration/    # Custom Astro integration for config loading
 scripts/               # Build chain (`_gen-pages.cjs`, `_gen-seo-meta.cjs`, ...) — see §Build
-TOOLS/                 # One-off edit/i18n tools (meta-inject / i18n-merge / i18n-fix / one-off) + tool_instrction.md
+TOOLS/                 # Reusable edit/i18n tools (verify / i18n-manage / meta-inject / i18n-merge) + tool_instrction.md
 ```
 
 ### Path Aliases
@@ -177,7 +177,7 @@ Deployed Workers: **contact-worker, ai-worker, admin-worker, automation-worker**
 
 ## Important: Static Output + Edge Locale Middleware
 
-The site is built with `output: 'static'` (`astro.config.ts`) and the edge middleware `functions/_middleware.ts` handles locale detection/redirect and R2 `/images|/files` → `assets.olagoon.com` (301). `scripts/patch-worker.mjs` (subdomain routing + `dist/server/wrangler.json` KV injection) targets the `output: 'server'` Cloudflare Workers+Assets build and is **not part of the current `npm run build` chain** — do not rely on it for the current static deployment.
+The site is built with `output: 'static'` (`astro.config.ts`) and the edge middleware `functions/_middleware.ts` handles locale detection/redirect and R2 `/images|/files` → `assets.olagoon.com` (301). The legacy `scripts/patch-worker.mjs` (subdomain routing + KV injection for the old `output: 'server'` Workers+Assets build) was removed in the 2026-12 script cleanup; it was never part of the current static `npm run build` chain.
 
 ## Iron Rule — Encoding / Garbled Text
 
