@@ -68,11 +68,9 @@ const catProducts = categories.map((cat) => ({
                       <td class="px-4 py-3 font-medium text-gray-900 dark:text-slate-100">
                         {p.ai_specs.length || '\u2014'}
                       </td>
-                      <td class="px-4 py-3 text-gray-500 dark:text-slate-400">
-                        {p.ai_specs.beam || p.ai_specs.width || '\u2014'}
-                      </td>
+                      <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.width || '\u2014'}</td>
                       <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.weight || '\u2014'}</td>
-                      <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.max_load || '\u2014'}</td>
+                      <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.load_rating || '\u2014'}</td>
                       <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.capacity || '\u2014'}</td>
                       <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.warranty || '\u2014'}</td>
                     </tr>

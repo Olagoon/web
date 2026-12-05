@@ -1,3 +1,71 @@
+// Frozen catalog of every ai_specs key used across the 19 product records
+// (baseline 2026-12-05). This is the single source of truth for the spec
+// vocabulary: ai_specs is typed as Partial<Record<ProductSpecKey, string>>, so
+// a typo or a brand-new key fails at compile time. Extend this tuple
+// consciously — and prefer consolidating with an existing key (see the
+// pressure-family notes in tests/product-specs.test.ts).
+export const SPEC_KEY_CATALOG = [
+  'length',
+  'width',
+  'height',
+  'wall_thickness',
+  'max_pressure',
+  'weight',
+  'capacity',
+  'warranty',
+  'flow_rate',
+  'filter_media',
+  'valve',
+  'power',
+  'material',
+  'fit',
+  'uv_rating',
+  'features',
+  'puncture_rating',
+  'sizes',
+  'load_rating',
+  'shape',
+  'recommended_pressure',
+  'operating_water_temp',
+  'setup',
+  'walls',
+  'water_ports',
+  'use_modes',
+  'portability',
+  'floor',
+  'seats',
+  'design',
+  'circulation',
+  'inner_span',
+  'base_width',
+  'tubing',
+  'steps',
+  'feet',
+  'finish',
+  'packing',
+  'models',
+  'connectors',
+  'included',
+  'compatible_with',
+  'pressure_range',
+  'battery',
+  'power_source',
+  'model',
+  'voltage',
+  'function',
+  'product_size',
+  'certifications',
+  'cover',
+  'storage_bag',
+  'use',
+  'patches',
+  'adhesive',
+  'tools',
+] as const;
+
+export type ProductSpecKey = (typeof SPEC_KEY_CATALOG)[number];
+export type ProductSpecs = Partial<Record<ProductSpecKey, string>>;
+
 export interface ProductRecord {
   id: string;
   name: string;
@@ -15,9 +83,28 @@ export interface ProductRecord {
   howItWorks: string;
   audience: string;
   ai_use_cases: string[];
-  ai_specs: Record<string, string>;
+  ai_specs: ProductSpecs;
   ai_comparison: string;
   ai_faq: { q: string; a: string }[];
+}
+
+// Structural invariants every product record must satisfy (all 19 current
+// records pass). Returns a list of violation messages — empty means valid.
+// Used by tests/product-specs.test.ts to freeze the data contract.
+export function validateProductRecords(records: ProductRecord[]): string[] {
+  const violations: string[] = [];
+  for (const p of records) {
+    if (Object.keys(p.ai_specs).length === 0) violations.push(`${p.id}: empty ai_specs`);
+    if (!p.ai_specs.warranty) violations.push(`${p.id}: missing required spec "warranty"`);
+    // Dimensional coherence: a product that claims a length must be fully
+    // dimensioned, otherwise the AI/pages can quote contradictory sizes.
+    if (p.ai_specs.length) {
+      for (const key of ['width', 'height', 'weight', 'capacity'] as const) {
+        if (!p.ai_specs[key]) violations.push(`${p.id}: has "length" but missing "${key}"`);
+      }
+    }
+  }
+  return violations;
 }
 
 export const products: ProductRecord[] = [
