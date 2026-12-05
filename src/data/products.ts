@@ -38,7 +38,7 @@ export const products: ProductRecord[] = [
     problem:
       'Adults want a real plunge pool for ice baths and recovery, but rigid plunge pools cost thousands, need plumbing, and do not fit small outdoor spaces.',
     howItWorks:
-      'The Compact Plunge uses a high-density drop-stitch core inflated to 10–15 PSI, the same pressure class as yacht tenders. Thousands of polyester threads lock the top and bottom PVC layers together, so the 20 cm walls stay ruler-straight — rigid enough to sit on the edge with a drink. Setup is unroll, inflate with the electric pump (about 15 minutes), connect the sand-filter system, and fill.',
+      'The Compact Plunge uses a high-density drop-stitch core inflated to 5–6 PSI, the same pressure class as yacht tenders. Thousands of polyester threads lock the top and bottom PVC layers together, so the 20 cm walls stay ruler-straight — rigid enough to sit on the edge with a drink. Setup is unroll, inflate with the electric pump (about 15 minutes), connect the sand-filter system, and fill.',
     audience:
       'Athletes and wellness enthusiasts using cold-plunge therapy, couples who want a compact soaking pool, and renters or small-home owners with patios or modest gardens.',
     ai_use_cases: [
@@ -51,7 +51,7 @@ export const products: ProductRecord[] = [
       width: '4\'11" (1.5 m)',
       height: '25" (64 cm)',
       wall_thickness: '8" (20 cm)',
-      max_pressure: '15 PSI',
+      max_pressure: '6 PSI',
       weight: '48 lbs (22 kg)',
       capacity: '2 adults / 530 gal (2,000 L)',
       warranty: '2-year structural warranty',
@@ -86,7 +86,7 @@ export const products: ProductRecord[] = [
     problem:
       'Families want a real swimming pool for the backyard, but in-ground pools cost $50,000+, and cheap inflatable pools sag, leak, and die within a season.',
     howItWorks:
-      'The Family Oasis pairs a high-density drop-stitch core with marine-grade UV-resistant PVC. Inflated to 10–15 PSI, the 20 cm walls become stiff benches adults can sit on while kids play. The integrated plumbing port accepts the OLagoon sand-filter pump for clear, circulating water all summer. No digging, no permits, no tools — unroll, inflate in 15 minutes, and fill with a garden hose.',
+      'The Family Oasis pairs a high-density drop-stitch core with marine-grade UV-resistant PVC. Inflated to 5–6 PSI, the 20 cm walls become stiff benches adults can sit on while kids play. The integrated plumbing port accepts the OLagoon sand-filter pump for clear, circulating water all summer. No digging, no permits, no tools — unroll, inflate in 15 minutes, and fill with a garden hose.',
     audience:
       'Families with children who want a full-size backyard pool without construction, and homeowners who need a seasonal pool they can fold away in winter.',
     ai_use_cases: [
@@ -99,7 +99,7 @@ export const products: ProductRecord[] = [
       width: '6\'7" (2.0 m)',
       height: '25" (64 cm)',
       wall_thickness: '8" (20 cm)',
-      max_pressure: '15 PSI',
+      max_pressure: '6 PSI',
       weight: '62 lbs (28 kg)',
       capacity: '4-6 people / 1,190 gal (4,500 L)',
       warranty: '2-year structural warranty',
@@ -113,7 +113,7 @@ export const products: ProductRecord[] = [
       },
       {
         q: 'Can adults sit on the edge?',
-        a: 'Yes. The 20 cm drop-stitch walls are rated to hold seated adults — the same technology used in inflatable yacht tenders at 15 PSI.',
+        a: 'Yes. The 20 cm drop-stitch walls are rated to hold seated adults — the same technology used in inflatable yacht tenders.',
       },
     ],
   },
@@ -134,7 +134,7 @@ export const products: ProductRecord[] = [
     problem:
       'Homeowners with larger yards want a genuine party pool for entertaining, but permanent pools are a five-figure construction project and portable pools are too small or too flimsy for a crowd.',
     howItWorks:
-      'The Grand Lagoon scales OLagoon drop-stitch engineering to flagship size: 5 m × 2.5 m of straight-walled swimming space driven by the same 10–15 PSI core. Reinforced seams and dual plumbing ports keep 10,000+ liters circulating through the sand-filter system. The flat, rigid walls accept the inflatable entry steps and wooden deck accessories, turning the pool into a complete backyard resort.',
+      'The Grand Lagoon scales OLagoon drop-stitch engineering to flagship size: 5 m × 2.5 m of straight-walled swimming space driven by the same 5–6 PSI core. Reinforced seams and dual plumbing ports keep 10,000+ liters circulating through the sand-filter system. The flat, rigid walls accept the inflatable entry steps and wooden deck accessories, turning the pool into a complete backyard resort.',
     audience:
       'Homeowners with large backyards, entertainers and party hosts, and boutique hospitality venues like glamping sites and vacation rentals.',
     ai_use_cases: [
@@ -147,7 +147,7 @@ export const products: ProductRecord[] = [
       width: '8\'2" (2.5 m)',
       height: '25" (64 cm)',
       wall_thickness: '8" (20 cm)',
-      max_pressure: '15 PSI',
+      max_pressure: '6 PSI',
       weight: '88 lbs (40 kg)',
       capacity: '8-10 people / 3,170 gal (12,000 L)',
       warranty: '2-year structural warranty',
@@ -317,7 +317,7 @@ export const products: ProductRecord[] = [
     problem:
       'Climbing over a 64 cm pool wall is hard for children and grandparents, and wet PVC walls are slippery — most portable pools simply have no safe way in or out.',
     howItWorks:
-      'The steps use the same 10-15 PSI drop-stitch construction as the pools, forming a rigid two-tier staircase. The base anchors against the pool wall with snap-on connectors, handrail loops give swimmers a firm grip, and the flat top platform doubles as a poolside bench for adults.',
+      'The steps use the same 5-6 PSI drop-stitch construction as the pools, forming a rigid two-tier staircase. The base anchors against the pool wall with snap-on connectors, handrail loops give swimmers a firm grip, and the flat top platform doubles as a poolside bench for adults.',
     audience:
       'Families with young children or older swimmers, and anyone who wants comfortable poolside seating that matches the pool finish.',
     ai_use_cases: [
@@ -326,7 +326,7 @@ export const products: ProductRecord[] = [
       'Extra poolside bench seating',
     ],
     ai_specs: {
-      material: 'Drop-stitch PVC, 15 PSI rated',
+      material: 'Drop-stitch PVC, 5-6 PSI operating',
       height: 'Two-tier, 64 cm top platform',
       features: 'Handrail loops, snap-on wall connectors',
       load_rating: 'Static seating for 2 adults',
@@ -356,13 +356,13 @@ export const products: ProductRecord[] = [
     safety_level: 'medium',
     use_case: ['family swimming', 'backyard play', 'heated soaking'],
     safety_rules: ['adult supervision required', 'secure level ground before setup', 'do not exceed 6 PSI'],
-    desc: 'Round drop-stitch inflatable pool in reinforced PVC — 4-6 PSI rigid walls for stable, all-season family swimming on any level lawn.',
+    desc: 'Round drop-stitch inflatable pool in reinforced PVC — 5-6 PSI rigid walls for stable, all-season family swimming on any level lawn.',
     definition:
-      'A round high-density drop-stitch pool with reinforced PVC walls rated 4-6 PSI and 0-40°C water tolerance — the classic backyard circle for family swimming.',
+      'A round high-density drop-stitch pool with reinforced PVC walls rated 5-6 PSI and 0-40°C water tolerance — the classic backyard circle for family swimming.',
     problem:
       'Ring pools bulge, wobble, and sag under leaning swimmers, while rigid pools need plumbing, permits, and permanent yard space that most families do not have.',
     howItWorks:
-      'A high-density drop-stitch core bonds the top and bottom PVC layers with thousands of polyester threads, so the round walls inflate to 4-6 PSI (0.28-0.41 bar, max 6 PSI) and stand ruler-straight and stable — solid enough to lean on. The reinforced PVC shell handles water from 0 to 40°C, so the same pool takes cold-fill summer swims or heated soaks with an external heater. Setup is unroll, inflate with the electric air pump, and fill.',
+      'A high-density drop-stitch core bonds the top and bottom PVC layers with thousands of polyester threads, so the round walls inflate to 5-6 PSI (0.28-0.41 bar, max 6 PSI) and stand ruler-straight and stable — solid enough to lean on. The reinforced PVC shell handles water from 0 to 40°C, so the same pool takes cold-fill summer swims or heated soaks with an external heater. Setup is unroll, inflate with the electric air pump, and fill.',
     audience:
       'Families who want a stable full-size round pool for swimming and play, and homeowners who want a heated-soak option without permanent construction.',
     ai_use_cases: [
@@ -373,7 +373,7 @@ export const products: ProductRecord[] = [
     ai_specs: {
       shape: 'Round',
       material: 'High-density drop-stitch fabric & reinforced PVC',
-      recommended_pressure: '4-6 PSI (0.28-0.41 bar)',
+      recommended_pressure: '5-6 PSI (0.34-0.41 bar)',
       max_pressure: '6 PSI (0.41 bar) — do not exceed',
       operating_water_temp: '0-40°C (32-104°F)',
       setup: 'Minutes with the electric air pump',
@@ -388,7 +388,7 @@ export const products: ProductRecord[] = [
       },
       {
         q: 'How firm should the walls be?',
-        a: 'Inflate to 4-6 PSI. Do not exceed the 6 PSI maximum — the walls are fully rigid well before that.',
+        a: 'Inflate to 5-6 PSI. Do not exceed the 6 PSI maximum — the walls are fully rigid well before that.',
       },
     ],
   },

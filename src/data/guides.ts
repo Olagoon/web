@@ -22,7 +22,7 @@ export const guides: GuideRecord[] = [
     title: 'How to Choose Your Drop-Stitch Pool',
     description:
       'How to pick between the Compact Plunge, Family Oasis, and Grand Lagoon by yard size, household size, and budget.',
-    tldr: 'The $999 Compact Plunge (2 m x 1.5 m) suits couples and small patios, the $1,299 Family Oasis (3 m x 2 m) fits families of four to six, and the $1,999 Grand Lagoon (5 m x 2.5 m) hosts parties of eight to ten. All three share the same rigid 20 cm drop-stitch walls, 10-15 PSI inflation, and 2-year structural warranty.',
+    tldr: 'The $999 Compact Plunge (2 m x 1.5 m) suits couples and small patios, the $1,299 Family Oasis (3 m x 2 m) fits families of four to six, and the $1,999 Grand Lagoon (5 m x 2.5 m) hosts parties of eight to ten. All three share the same rigid 20 cm drop-stitch walls, 5-6 PSI inflation, and 2-year structural warranty.',
     problem:
       'Shoppers see three OLagoon models with similar drop-stitch construction and the same 20 cm walls, so the differences that matter most, namely footprint, capacity, and price, get overlooked. A pool that is too large overwhelms a small yard and deck load limits, while one that is too small leaves a growing family cramped within a single summer.',
     solution:
@@ -47,7 +47,7 @@ export const guides: GuideRecord[] = [
       },
       {
         q: 'Are all three pools the same quality?',
-        a: 'Yes. All use the same 10-15 PSI drop-stitch core, 20 cm rigid walls, UV-resistant PVC, and 2-year structural warranty. The difference is size and capacity, not quality.',
+        a: 'Yes. All use the same 5-6 PSI drop-stitch core, 20 cm rigid walls, UV-resistant PVC, and 2-year structural warranty. The difference is size and capacity, not quality.',
       },
       {
         q: 'Who makes OLagoon pools?',
@@ -65,16 +65,16 @@ export const guides: GuideRecord[] = [
     title: 'Drop-Stitch Pool Setup: From Box to First Swim',
     description:
       'Unbox, position, inflate, fill, and treat your OLagoon pool in a single afternoon with this step-by-step setup guide.',
-    tldr: 'Unroll the pool on a level spot over the ground mat, inflate to 10-15 PSI with the electric pump in about 15 minutes, connect the sand filter pump, fill with a garden hose, and balance the water before the first swim.',
+    tldr: 'Unroll the pool on a level spot over the ground mat, inflate to 5-6 PSI with the electric pump in about 15 minutes, connect the sand filter pump, fill with a garden hose, and balance the water before the first swim.',
     problem:
       'New owners sometimes rush setup by unrolling on sloped or stony ground, underinflating the walls, or swimming before the water is treated. Each mistake shortens pool life or turns the first swim into a disappointment.',
     solution:
-      'Follow the full sequence: prepare the site, lay the ground mat, inflate to the rated 10-15 PSI, connect filtration, fill, then balance the water. Active work takes under an hour, and filling takes one to three hours depending on hose flow.',
+      'Follow the full sequence: prepare the site, lay the ground mat, inflate to the rated 5-6 PSI, connect filtration, fill, then balance the water. Active work takes under an hour, and filling takes one to three hours depending on hose flow.',
     audience: 'New OLagoon owners setting up a Compact Plunge, Family Oasis, or Grand Lagoon for the first time.',
     steps: [
       'Unbox and unroll the pool on flat, clean ground and let it warm in the sun for 15 minutes to relax the PVC',
       'Lay the protective ground mat, then center the pool with its valve facing the power outlet',
-      'Inflate with the electric pump to 10-15 PSI; the walls are ready when they no longer flex under hand pressure',
+      'Inflate with the electric pump to 5-6 PSI; the walls are ready when they no longer flex under hand pressure',
       'Check that the pool sits level before adding water, because a sloped fill strains one wall all season',
       'Connect the sand filter pump to the plumbing port and tighten both hose fittings',
       'Fill with a garden hose, which takes one to three hours depending on model and water pressure',
@@ -84,11 +84,11 @@ export const guides: GuideRecord[] = [
     faq: [
       {
         q: 'How long does setup take?',
-        a: 'About 15 minutes to inflate to 10-15 PSI, then one to three hours to fill depending on hose flow and pool size. No tools or professional installation are needed.',
+        a: 'About 15 minutes to inflate to 5-6 PSI, then one to three hours to fill depending on hose flow and pool size. No tools or professional installation are needed.',
       },
       {
         q: 'What PSI should I inflate to?',
-        a: '10-15 PSI. Below 10 PSI the walls flex and cannot be sat on; at 15 PSI the drop-stitch core is fully rigid. The gauge on the pump shows the reading.',
+        a: '5-6 PSI. Below that range the walls flex and cannot be sat on; at the rated pressure the drop-stitch core is fully rigid. The gauge on the pump shows the reading.',
       },
       {
         q: 'Do I need the ground mat?',
@@ -181,7 +181,7 @@ export const guides: GuideRecord[] = [
       },
       {
         q: 'Are the walls safe to sit on?',
-        a: 'Yes. Inflated to 10-15 PSI the drop-stitch walls are rated as seating for adults, but never run along the edge or use the wall as a jumping platform.',
+        a: 'Yes. Inflated to 5-6 PSI the drop-stitch walls are rated as seating for adults, but never run along the edge or use the wall as a jumping platform.',
       },
       {
         q: 'How do I make the pump electrically safe?',
@@ -289,7 +289,7 @@ export const guides: GuideRecord[] = [
     title: 'Inflatable vs Rigid Pools: Which Is Right for Your Backyard?',
     description:
       'An honest comparison of drop-stitch inflatable pools and rigid built-in pools across cost, installation, portability, durability, and comfort.',
-    tldr: 'A rigid in-ground pool costs $50,000 or more and is permanent, while an OLagoon drop-stitch pool costs $999 to $1,999, installs in an afternoon, and folds away for winter. Drop-stitch walls at 10-15 PSI close most of the comfort gap, so rigid wins only if you want year-round swimming.',
+    tldr: 'A rigid in-ground pool costs $50,000 or more and is permanent, while an OLagoon drop-stitch pool costs $999 to $1,999, installs in an afternoon, and folds away for winter. Drop-stitch walls at 5-6 PSI close most of the comfort gap, so rigid wins only if you want year-round swimming.',
     problem:
       'Buyers often assume every inflatable pool is a flimsy ring pool that sags and leaks within a season, and they dismiss the entire category. Meanwhile an in-ground pool locks homeowners into five-figure construction, permits, and permanent maintenance.',
     solution:
@@ -306,11 +306,11 @@ export const guides: GuideRecord[] = [
     faq: [
       {
         q: 'Are inflatable pools as durable as rigid pools?',
-        a: 'Not equal, but closer than most expect. OLagoon pools use the same drop-stitch construction as yacht tenders, inflated to 10-15 PSI, and carry a 2-year structural warranty. Rigid shells simply last decades.',
+        a: 'Not equal, but closer than most expect. OLagoon pools use the same drop-stitch construction as yacht tenders, inflated to 5-6 PSI, and carry a 2-year structural warranty. Rigid shells simply last decades.',
       },
       {
         q: 'Can adults actually sit on inflatable walls?',
-        a: 'Yes. The 20 cm drop-stitch walls are rigid at 10-15 PSI and rated for seated adults, so they feel like a firm bench rather than a bouncy air ring.',
+        a: 'Yes. The 20 cm drop-stitch walls are rigid at 5-6 PSI and rated for seated adults, so they feel like a firm bench rather than a bouncy air ring.',
       },
       {
         q: 'Which costs less over five years?',

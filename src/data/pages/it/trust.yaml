@@ -79,7 +79,7 @@ steps2_manufacturing:
       description: 'Weld seams, valve installations, and chamber bonds are inspected at each station during assembly.'
       icon: 'tabler:eye'
     - title: 'Pressure Testing'
-      description: 'Every inflatable product is inflated to 1.25x rated PSI and held for 24–48 hours to verify air retention and seam integrity.'
+      description: 'Every inflatable product is inflated to its full rated PSI and held for 24–48 hours to verify air retention and seam integrity.'
       icon: 'tabler:wind'
     - title: 'Final Inspection'
       description: 'Each unit is inspected for finish, hardware, and packaging before being approved for shipment. Batch samples go to our lab for destructive testing.'

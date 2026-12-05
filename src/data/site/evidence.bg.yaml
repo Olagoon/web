@@ -123,16 +123,16 @@ test_results:
     detail: Every pool, every chamber, every batch
   - metric: Max Pressure Drop
     value: '<5%'
-    detail: Over 24-48h pressure-hold at 1.25x rated PSI
+    detail: Over 24-48h pressure-hold at full rated PSI
   - metric: Major Defect Threshold
     value: AQL 2.5
     detail: Per ISO 2859 sampling standard
   - metric: UV Weathering
     value: 1000 hours
     detail: Xenon-arc UV exposure with no material degradation
-  - metric: Test Pressure Margin
-    value: 1.25x
-    detail: Safety margin on every drop-stitch chamber
+  - metric: Relief Valve Setting
+    value: 6-9 PSI
+    detail: Vents automatically above the operating range
   - metric: Safety Defect Tolerance
     value: 0%
     detail: Seams, valves, welds, structural integrity

@@ -80,7 +80,7 @@ const metadata = {
       description:
         'Quality control test results for inflatable pools including pressure testing, defect thresholds, and safety margins.',
       about: 'Pool Product Quality Testing',
-      measurementTechnique: 'ISO 2859 sampling, 24h pressure hold at 1.25x rated pressure',
+      measurementTechnique: 'ISO 2859 sampling, 24h pressure hold at full rated pressure',
       variableMeasured: testResults.map((t) => t.metric),
       author: { '@type': 'Organization', name: SITE.name },
     }}
@@ -102,7 +102,7 @@ const metadata = {
           name: 'How does OLagoon test product quality?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Every product undergoes 24-hour pressure retention testing at 1.25x rated pressure, seam peel verification, UV exposure testing, and AQL 2.5 final inspection per ISO 2859 sampling standards.',
+            text: 'Every product undergoes 24-hour pressure retention testing at full rated pressure, seam peel verification, UV exposure testing, and AQL 2.5 final inspection per ISO 2859 sampling standards.',
           },
         },
         {
@@ -304,8 +304,8 @@ const metadata = {
           </summary>
           <div class="px-6 pb-4">
             <p class="text-gray-600 leading-relaxed">
-              Every product undergoes 24-hour pressure retention testing at 1.25x rated pressure, seam peel
-              verification, UV exposure testing, and AQL 2.5 final inspection per ISO 2859 sampling standards.
+              Every product undergoes 24-hour pressure retention testing at full rated pressure, seam peel verification,
+              UV exposure testing, and AQL 2.5 final inspection per ISO 2859 sampling standards.
             </p>
           </div>
         </details>

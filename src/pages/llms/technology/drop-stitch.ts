@@ -16,7 +16,7 @@ Drop-stitch core (also called drop-stitch or drop stitch) is a construction tech
 1. **Thread Matrix:** Thousands of polyester yarns (threads) are woven between two fabric layers at a precise 90-degree angle
 2. **Inflation:** When air is pumped between the layers, the threads act as tension members — like suspension bridge cables
 3. **Rigidity:** The threads limit expansion to a fixed distance (the thread length), creating a rigid panel
-4. **Pressure:** Typical inflation pressures: 10-15 PSI (0.7-1.0 bar) for drop-stitch pool walls
+4. **Pressure:** Typical inflation pressures: 5-6 PSI (0.34-0.41 bar) for drop-stitch pool walls
 
 ## Key Quality Indicators
 
@@ -53,7 +53,7 @@ Drop-stitch walls provide the rigid structure that makes inflatable pools behave
 ## Performance Characteristics
 
 ### Stiffness
-Modern drop-stitch pool walls at 10-15 PSI achieve frame-free rigidity. Thread density and seam-band design are the primary stiffness determinants.
+Modern drop-stitch pool walls at 5-6 PSI achieve frame-free rigidity. Thread density and seam-band design are the primary stiffness determinants.
 
 ### Weight
 Drop-stitch panels keep pool weight manageable for shipping and seasonal storage. Higher thread density and more PVC layers increase weight.
@@ -72,22 +72,22 @@ Pool stability is determined by footprint and wall height rather than constructi
 4. **Seam-Band Attachment:** Woven seam band bonded to panel perimeter (premium models)
 5. **Valve Installation:** One-way inflation valves with pressure retention seals
 6. **Surface Finishing:** UV-resistant top coat and optional EVA padding bonded to surfaces
-7. **Quality Test:** 24–48 hour pressure hold test at 1.25x rated PSI
+7. **Quality Test:** 24–48 hour pressure hold test at full rated PSI
 8. **Accessory Fitting:** Filter ports, valve seats, and drain fittings installed
 
 ## Selection Guide
 
 ### Entry-level (1000D, single layer, low thread density)
 - Best for: Occasional seasonal use, budget buyers
-- Pressure: 10-12 PSI
+- Pressure: 5-6 PSI
 
 ### Mid-range (1100D, double layer, medium thread density)
 - Best for: Regular family use across multiple seasons
-- Pressure: 12-15 PSI
+- Pressure: 5-6 PSI
 
 ### Premium (1670D, triple layer/fusion, high thread density, woven seam band)
 - Best for: Frequent use, commercial settings, resorts, and rental fleets
-- Pressure: 15 PSI max
+- Pressure: 5-6 PSI
 
 ## Common Questions
 
@@ -98,7 +98,7 @@ With proper care and pressure maintenance, drop-stitch walls maintain rigidity f
 Yes. Punctures in drop-stitch walls can be repaired with PVC patch kits. If threads are cut, the repair is cosmetic only — the structural integrity of adjacent threads remains.
 
 ### What pressure should I use?
-Always follow manufacturer recommendations. General guidelines: 10-12 PSI entry level, 12-15 PSI mid-range, 15 PSI premium. Higher pressure = stiffer but more stress on seams.
+Always follow manufacturer recommendations. OLagoon pools operate at 5-6 PSI, and the pressure relief valve vents automatically above that range. More pressure is not better: correct pressure gives maximum stiffness with minimum seam stress.
 
 ## Related Resources
 

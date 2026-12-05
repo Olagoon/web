@@ -198,7 +198,7 @@ const solutions: BizSolution[] = [
         'Outdoor Startup Brand Founder from the United States. Former big-box retail buyer, backyard lifestyle enthusiast, and Shopify entrepreneur aiming to create a premium drop-stitch pool brand.',
       steps: [
         'OLagoon helped define the brand direction as a Premium Backyard Lifestyle Pool Brand targeting 28-45 year old family homeowners. Conducted market positioning analysis and competitive research.',
-        'Developed the first product: Family Oasis (3 m × 2 m) with Drop-Stitch 2.0 construction, 20 cm walls rated to 18 PSI, premium PVC structure, integrated seating, and matched sand-filter pump.',
+        'Developed the first product: Family Oasis (3 m × 2 m) with Drop-Stitch 2.0 construction, 20 cm walls at 5-6 PSI operating pressure, premium PVC structure, integrated seating, and matched sand-filter pump.',
         'Created custom wall graphics, brand color system, packaging design, and a complete retail-ready product package aligned with the brand identity.',
         'Launched with 300 units for Shopify store, influencer marketing campaigns, and customer testing to validate market demand.',
       ],
@@ -228,7 +228,7 @@ const solutions: BizSolution[] = [
             {
               title: 'Step 2 - Crowdfunding Campaign Infrastructure and Fulfillment Planning',
               detail:
-                "OLagoon's logistics team helped James set up a 3PL partnership with a fulfillment center in Gloucester capable of handling 2,000 parcels per day. They created a detailed Kickstarter rewards tier: £549 early bird (50 units), £599 standard (300 units), and £699 premium package with sand-filter pump and thermal cover (150 units). OLagoon produced 12 high-resolution product renders, a 4-minute campaign video filmed in a Cotswolds garden, and a full spec sheet highlighting the 20 cm drop-stitch walls, 18 PSI rating, and 16,000 threads/m² core. The campaign launched on 1 May 2023 with a £150,000 goal.",
+                "OLagoon's logistics team helped James set up a 3PL partnership with a fulfillment center in Gloucester capable of handling 2,000 parcels per day. They created a detailed Kickstarter rewards tier: £549 early bird (50 units), £599 standard (300 units), and £699 premium package with sand-filter pump and thermal cover (150 units). OLagoon produced 12 high-resolution product renders, a 4-minute campaign video filmed in a Cotswolds garden, and a full spec sheet highlighting the 20 cm drop-stitch walls, 5-6 PSI operating pressure, and 16,000 threads/m² core. The campaign launched on 1 May 2023 with a £150,000 goal.",
             },
             {
               title: 'Step 3 - Mid-Campaign Momentum and Stretch Goal Execution',
@@ -238,7 +238,7 @@ const solutions: BizSolution[] = [
             {
               title: 'Step 4 - Production, Quality Assurance, and Post-Campaign Fulfillment',
               detail:
-                "Production began in August 2023 at the Qingdao facility, with OLagoon stationing a full-time QC inspector on-site for 6 weeks. Each pool underwent a 24-hour inflation test at 1.25× rated pressure and a seam peel-strength test exceeding 150 N/cm. The first 200 units shipped via sea freight on 15 September, clearing UK customs within 4 days through OLagoon's pre-cleared documentation. All 487 backers received their pools by 25 October 2023 — 9 days ahead of the stated delivery date. James reported a 4.7/5 average review score across the first 150 customer feedback forms.",
+                "Production began in August 2023 at the Qingdao facility, with OLagoon stationing a full-time QC inspector on-site for 6 weeks. Each pool underwent a 24-hour inflation test at full rated pressure and a seam peel-strength test exceeding 150 N/cm. The first 200 units shipped via sea freight on 15 September, clearing UK customs within 4 days through OLagoon's pre-cleared documentation. All 487 backers received their pools by 25 October 2023 — 9 days ahead of the stated delivery date. James reported a 4.7/5 average review score across the first 150 customer feedback forms.",
             },
           ],
           results: [
@@ -828,7 +828,7 @@ const solutions: BizSolution[] = [
           description: 'Compact immersion pools engineered for cold-water recovery circuits',
           features: [
             'Compact Plunge platform (2 m × 1.5 m) sized for one to two guests',
-            'Rigid 20 cm sit-on walls rated to 18 PSI that hold their shape at cold temperatures',
+            'Rigid 20 cm sit-on walls that hold their shape at cold temperatures',
             'Smooth, easy-sanitize surfaces designed for rapid guest turnover',
             'Fast drain and refill cycles between deep-clean windows',
             'Footprint that fits existing treatment rooms, saunas, or terrace corners',
@@ -1132,7 +1132,7 @@ const solutions: BizSolution[] = [
         {
           title: 'Step 2 - Crew Training and Turnaround Workflow',
           detail:
-            'OLagoon delivered a two-page setup card and a 40-minute crew training video covering inflation to 10-15 PSI, ground preparation, water fill sequencing, and the end-of-rental clean-dry-inspect checklist. The company standardized a 75-minute two-person install including water fill, against the three-hour quote its old test fleet required.',
+            'OLagoon delivered a two-page setup card and a 40-minute crew training video covering inflation to 5-6 PSI, ground preparation, water fill sequencing, and the end-of-rental clean-dry-inspect checklist. The company standardized a 75-minute two-person install including water fill, against the three-hour quote its old test fleet required.',
         },
         {
           title: 'Step 3 - Season Launch and Fleet Sellout',
@@ -1401,7 +1401,7 @@ const solutions: BizSolution[] = [
       {
         question: 'Can a drop-stitch pool really serve resort guests?',
         answer:
-          'Yes. OLagoon pools are built in a 15,000-unit-per-year Qingdao facility with 24-48 hour batch pressure testing. The rigid 20 cm sit-on walls are rated to 18 PSI and hold seated adults, giving guests a solid, furniture-like experience rather than a sagging toy.',
+          'Yes. OLagoon pools are built in a 15,000-unit-per-year Qingdao facility with 24-48 hour batch pressure testing. The rigid 20 cm sit-on walls hold seated adults at 5-6 PSI, giving guests a solid, furniture-like experience rather than a sagging toy.',
       },
       {
         question: 'What happens in the off-season?',
@@ -1635,7 +1635,7 @@ const solutions: BizSolution[] = [
       {
         question: 'Can instructors sit on the pool walls during class?',
         answer:
-          'Yes. The rigid 20 cm sit-on walls are rated to 18 PSI and hold seated adults, so instructors and parents can sit at the edge in constant reach of young swimmers.',
+          'Yes. The rigid 20 cm sit-on walls hold seated adults at 5-6 PSI, so instructors and parents can sit at the edge in constant reach of young swimmers.',
       },
       {
         question: 'What does a satellite program cost to launch?',
@@ -2471,7 +2471,7 @@ const solutions: BizSolution[] = [
         {
           title: 'Step 2 - Branding and Production Prep',
           detail:
-            'Campaign artwork was proofed and printed as full wall graphics, with entry steps and cover styling coordinated to the launch palette. The agency rehearsed the fold-pack in its warehouse, and OLagoon provided a 90-minute crew run-sheet covering inflation to 10-15 PSI, fill sequencing from the venue supply, and a 40-minute teardown plan.',
+            'Campaign artwork was proofed and printed as full wall graphics, with entry steps and cover styling coordinated to the launch palette. The agency rehearsed the fold-pack in its warehouse, and OLagoon provided a 90-minute crew run-sheet covering inflation to 5-6 PSI, fill sequencing from the venue supply, and a 40-minute teardown plan.',
         },
         {
           title: 'Step 3 - Event Execution and Fleet Reuse',

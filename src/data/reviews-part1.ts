@@ -26,7 +26,7 @@ const productReviewsPartA: Record<string, ProductReview[]> = {
       rating: 5,
       date: '2025-07-14',
       title: 'Surprisingly solid plunge pool',
-      text: 'I was skeptical about an inflatable plunge pool but the drop-stitch walls feel like a hard-sided pool once inflated to 12 PSI. Filled it with cool water and it has become my daily post-run ritual.',
+      text: 'I was skeptical about an inflatable plunge pool but the drop-stitch walls feel like a hard-sided pool once inflated to 6 PSI. Filled it with cool water and it has become my daily post-run ritual.',
       verified: true,
     },
     {

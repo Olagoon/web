@@ -19,7 +19,7 @@ highlights:
     detail: Every chamber, every pool
   - value: 24–48 h
     label: Air retention test duration
-    detail: At 1.25× rated pressure
+    detail: At full rated pressure
   - value: '&lt;5%'
     label: Max allowed pressure drop
     detail: Over the 24–48 hour hold period
@@ -41,7 +41,7 @@ test_procedures:
       - Internal 100-point checklist
       - ISO 2859 sampling
   - title: 24–48 Hour Air Retention Test
-    description: Every wall chamber is inflated to 125% of rated pressure and held for 24–48 hours. Pressure sensors log continuously with temperature compensation. Any chamber exceeding 5% pressure drop triggers automatic batch re-inspection.
+    description: Every wall chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure sensors log continuously with temperature compensation. Any chamber exceeding 5% pressure drop triggers automatic batch re-inspection.
     standards:
       - EN 16582-1
       - EN 16582-3
