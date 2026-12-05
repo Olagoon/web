@@ -6,28 +6,14 @@
 const fs = require('fs');
 const path = require('path');
 
-const REPO = 'E:/github/olagoon';
+const REPO = path.resolve(__dirname, '..', '..', '..');
 const BASE = REPO + '/src/pages/[lang]';
-const DIR = REPO + '/TOOLS/i18n-merge/landing-i18n';
+const DIR = __dirname;
 const OUT = DIR + '/_landing-manifest.json';
 
-const PAGES = [
-  'marine-industry/index.astro',
-  'kids-sup.astro',
-  'yoga-sup.astro',
-  'fishing-sup.astro',
-  'whitewater-sup.astro',
-  'privacy.astro',
-  'touring-sup.astro',
-  'all-around-sup.astro',
-  'sup-accessories.astro',
-  'inflatable-sup.astro',
-  'terms.astro',
-  'whitepaper/oem-sup-manufacturing-guide.astro',
-  'ultra-stable-sup.astro',
-  'disclaimer.astro',
-  'olagoon-story.astro',
-];
+// Pages wired into the data-driven landing-i18n workflow (src/data/landing-i18n/<key>.json).
+// Re-run `git grep -l "generated/landing" -- src/pages` after adding a page to keep this list current.
+const PAGES = ['privacy.astro', 'terms.astro', 'disclaimer.astro', 'olagoon-story.astro'];
 
 // minimal JS string-literal scanner
 function scanString(src, i) {
