@@ -117,7 +117,6 @@ const I18N_EXCLUDED = [
   '/assets',
   '/favicon',
   '/llms',
-  '/dock-platform',
   // root-only pages with no /en/ equivalent: without exclusion the EN rewrite
   // below turns them into live 404s (dist root asset exists but is never served)
   '/ai-context',
@@ -126,7 +125,7 @@ const I18N_EXCLUDED = [
   '/bundles',
   '/resources/download-catalog',
   '/research/fusion-lamination-vs-glue',
-  '/research/military-grade-pvc-specs',
+  '/research/pvc-material-specs',
   '/research/quality-testing-standards',
   '/research/uv-printing-vs-eva-block',
 ];
@@ -157,15 +156,13 @@ const LEGACY_REDIRECTS: Record<string, string> = {
   '/solutions/oem-brands': '/solutions/build-your-own-brand/',
   '/solutions/rescue-watercraft': '/solutions/distributors/',
   '/solutions/yacht-tender-solutions': '/solutions/build-your-own-brand/',
-  // Pre-SUP-refactor hyphenated aliases (pages removed in 540908c1) and the
-  // deleted PVC-vs-Hypalon comparison article: same 301 treatment so old
-  // backlinks land on the closest live topic instead of 404.
+  // Pre-SUP-refactor hyphenated aliases (pages removed in 540908c1): same 301
+  // treatment so old backlinks land on the closest live topic instead of 404.
   '/solutions-diving-center-boats': '/solutions/rental-operators/',
   '/solutions-fishing-boat-solutions': '/solutions/',
   '/solutions-marine-tourism-equipment': '/solutions/resorts-hotels/',
   '/solutions-rescue-watercraft': '/solutions/distributors/',
   '/solutions-yacht-tender-solutions': '/solutions/build-your-own-brand/',
-  '/compare/pvc-vs-hypalon': '/research/military-grade-pvc-specs/',
   // Pre-pool-refactor SUP landing pages (removed in the OLagoon pool rebrand):
   // 301 them to the closest live pool page so old backlinks keep resolving.
   '/inflatable-sup': '/pools/',
