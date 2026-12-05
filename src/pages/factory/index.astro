@@ -60,7 +60,7 @@ const flowStages = [
     stage: '05',
     title: 'Pressure Testing & Quality Hold',
     description:
-      'Every chamber is inflated to 1.25× rated pressure (typically 20–25 PSI) and held for 24–48 hours. Pressure sensors log continuously. Chambers exceeding 5% pressure drop are rejected and sent for seam re-inspection.',
+      'Every chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure sensors log continuously. Chambers exceeding 5% pressure drop are rejected and sent for seam re-inspection.',
     qc_check:
       '24h pressure hold log, sensor calibration verified daily, temperature-compensated pressure reading, seam re-test after repair',
     qc_threshold:
@@ -263,7 +263,7 @@ const equipment = [
         <p class="text-sm text-muted leading-relaxed">
           Independent QC lab with 4 testing stages: <strong>raw material inspection</strong> (tensile, tear, UV), <strong
             >48h pressure hold</strong
-          > at 1.25x rated pressure, <strong>seam peel testing</strong>, and <strong>load/balance verification</strong> on
+          > at full rated pressure, <strong>seam peel testing</strong>, and <strong>load/balance verification</strong> on
           every pool.
         </p>
         <div class="mt-4 grid grid-cols-2 gap-2">
@@ -458,7 +458,7 @@ const equipment = [
       <div class="text-center p-6 rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
         <div class="text-3xl font-bold text-sky-600">&lt;5%</div>
         <div class="mt-2 text-sm font-semibold">Max allowable pressure drop</div>
-        <p class="mt-1 text-xs text-muted">Over 24h at 1.25× rated pressure</p>
+        <p class="mt-1 text-xs text-muted">Over 24h at full rated pressure</p>
       </div>
       <div class="text-center p-6 rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
         <div class="text-3xl font-bold text-sky-600">AQL 2.5</div>
@@ -471,9 +471,9 @@ const equipment = [
         <p class="mt-1 text-xs text-muted">Depending on product category</p>
       </div>
       <div class="text-center p-6 rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-        <div class="text-3xl font-bold text-sky-600">1.25×</div>
-        <div class="mt-2 text-sm font-semibold">Test pressure vs rated</div>
-        <p class="mt-1 text-xs text-muted">Safety margin on every chamber</p>
+        <div class="text-3xl font-bold text-sky-600">5–6 PSI</div>
+        <div class="mt-2 text-sm font-semibold">Rated operating pressure</div>
+        <p class="mt-1 text-xs text-muted">Relief valves vent above 6 PSI</p>
       </div>
       <div class="text-center p-6 rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
         <div class="text-3xl font-bold text-sky-600">0%</div>
@@ -575,7 +575,7 @@ const equipment = [
         </div>
         <h3 class="text-lg font-bold">48-Hour Air Retention Test</h3>
         <p class="mt-2 text-sm text-muted leading-relaxed">
-          Every wall chamber is inflated to 125% of rated pressure and held for 48 hours. Pressure drop below 5%
+          Every wall chamber is inflated to its full rated pressure and held for 48 hours. Pressure drop below 5%
           triggers automatic rejection and seam re-inspection.
         </p>
       </div>

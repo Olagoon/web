@@ -14,13 +14,13 @@ export interface GeoOutput {
 
 const DEFINITIONS: Record<string, string> = {
   'choosing-a-drop-stitch-pool':
-    'A drop-stitch inflatable pool is a rigid PVC pool inflated to 10-15 PSI with 20 cm walls held straight by thousands of internal threads. Key selection factors: intended use (plunge, family, grand), available backyard space, wall height, and certification level (EN 16582-1/-3).',
+    'A drop-stitch inflatable pool is a rigid PVC pool inflated to 5-6 PSI with 20 cm walls held straight by thousands of internal threads. Key selection factors: intended use (plunge, family, grand), available backyard space, wall height, and certification level (EN 16582-1/-3).',
   'pool-setup-guide':
-    'Drop-stitch pool setup means unfolding on a level ground mat, inflating walls to the rated 10-15 PSI with a pump, connecting a sand-filter pump for circulation, and filling to the indicated water line. A first setup typically takes under an hour.',
+    'Drop-stitch pool setup means unfolding on a level ground mat, inflating walls to the rated 5-6 PSI with a pump, connecting a sand-filter pump for circulation, and filling to the indicated water line. A first setup typically takes under an hour.',
   'pool-water-care':
     'Pool water care means maintaining clear, safe water through sand-filter circulation, regular testing and balancing (pH 7.2-7.6), sanitizing, and skimming debris. A properly cared-for drop-stitch pool stays clear all season with 15-20 minutes of weekly maintenance.',
   'inflatable-pool-vs-rigid-pool':
-    'Inflatable drop-stitch pools pack into a compact box for seasonal storage and cost a fraction of a hard-sided pool, while offering surprisingly rigid 20 cm walls at 10-15 PSI. Rigid pools offer permanence but require excavation, permits, and far higher installation cost.',
+    'Inflatable drop-stitch pools pack into a compact box for seasonal storage and cost a fraction of a hard-sided pool, while offering surprisingly rigid 20 cm walls at 5-6 PSI. Rigid pools offer permanence but require excavation, permits, and far higher installation cost.',
   'drop-stitch-pool-engineering':
     'Drop-stitch construction joins two PVC sheets with thousands of polyester threads per square meter (OLagoon Drop-Stitch 2.0: 16,000 threads/m²). When inflated, the threads lock the walls rigid — +25% rigidity and -10% weight versus standard drop-stitch.',
   'pool-safety-essentials':
@@ -39,7 +39,7 @@ const QUESTIONS: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: 'Are drop-stitch pool walls really rigid?',
-      a: 'Yes — at 10-15 PSI the thousands of internal threads lock the 20 cm walls straight, like a rigid structural panel.',
+      a: 'Yes — at 5-6 PSI the thousands of internal threads lock the 20 cm walls straight, like a rigid structural panel.',
     },
     {
       q: 'How much does a quality inflatable pool cost wholesale?',
@@ -57,7 +57,7 @@ const QUESTIONS: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: 'What PSI should I inflate my pool walls to?',
-      a: 'Inflate to the rated 10-15 PSI. The walls should feel hard like a rigid solid panel.',
+      a: 'Inflate to the rated 5-6 PSI. The walls should feel hard like a rigid solid panel.',
     },
   ],
   'oem-inflatable-pool-manufacturing': [
@@ -86,7 +86,7 @@ const STEPS: Record<string, string[]> = {
   ],
   'pool-setup-guide': [
     'Choose a level spot in your backyard and roll out the ground mat',
-    'Inflate the pool walls to the recommended 10-15 PSI with an electric pump',
+    'Inflate the pool walls to the recommended 5-6 PSI with an electric pump',
     'Connect the sand-filter pump and position the hoses',
     'Fill the pool to the indicated water line',
     'Test water chemistry and enjoy your first swim',
@@ -95,7 +95,7 @@ const STEPS: Record<string, string[]> = {
     'Compare total cost: inflatable pools cost a fraction of installed rigid pools',
     'Consider installation: inflatable needs no excavation, permits, or contractors',
     'Evaluate seasonal flexibility: inflatables pack away for winter storage',
-    'Assess rigidity: 20 cm drop-stitch walls at 10-15 PSI are surprisingly firm',
+    'Assess rigidity: 20 cm drop-stitch walls at 5-6 PSI are surprisingly firm',
     'Choose based on how long you plan to use the pool each year',
   ],
   'oem-inflatable-pool-manufacturing': [

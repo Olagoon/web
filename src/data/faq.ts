@@ -21,7 +21,7 @@ export const faqs: FaqRecord[] = [
     id: 'operating-pressure',
     question: 'What pressure should I inflate my OLagoon pool to?',
     answer:
-      'OLagoon pools are designed to inflate to 10-15 PSI. At that pressure the 20 cm drop-stitch walls become rigid and stay straight, stiff enough for adults to sit on the edge. Under-inflation makes the walls soft and unstable, so use a pump with a pressure gauge and stop at 15 PSI.',
+      'OLagoon pools are designed to inflate to 5-6 PSI. At that pressure the 20 cm drop-stitch walls become rigid and stay straight, stiff enough for adults to sit on the edge. Under-inflation makes the walls soft and unstable, so use a pump with a pressure gauge and stop at the rated pressure.',
     category: 'product',
     relatedProducts: ['compact-plunge', 'grand-lagoon'],
     relatedGuides: ['pool-setup-guide', 'choosing-a-drop-stitch-pool'],
@@ -138,7 +138,7 @@ export const faqs: FaqRecord[] = [
     id: 'pool-materials',
     question: 'What materials are OLagoon pools made from?',
     answer:
-      'OLagoon pools use marine-grade laminated PVC over a drop-stitch core, the same construction class as premium inflatable boats. The fabric is UV-stabilized for full-season sun exposure, and the 20 cm walls stay rigid at 10-15 PSI. With basic care the material resists abrasion, chlorine, and sunlight for many seasons of use.',
+      'OLagoon pools use marine-grade laminated PVC over a drop-stitch core, the same construction class as premium inflatable boats. The fabric is UV-stabilized for full-season sun exposure, and the 20 cm walls stay rigid at 5-6 PSI. With basic care the material resists abrasion, chlorine, and sunlight for many seasons of use.',
     category: 'product',
     relatedProducts: ['family-oasis'],
     relatedGuides: ['choosing-a-drop-stitch-pool', 'inflatable-pool-vs-rigid-pool'],

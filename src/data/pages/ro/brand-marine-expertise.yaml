@@ -22,7 +22,7 @@ expertise_materials:
       description: '1100 denier PVC fabric — our most versatile material. UV-stabilized, abrasion-resistant, and REACH compliant. Ideal for pools where weight and cost efficiency matter.'
       icon: tabler:droplet
     - title: Drop-Stitch Fabric
-      description: 'High-density drop-stitch fabric with thousands of internal polyester threads — inflates to a rigid core at 10-15 PSI for walls and floors that stay straight all season.'
+      description: 'High-density drop-stitch fabric with thousands of internal polyester threads — inflates to a rigid core at 5-6 PSI for walls and floors that stay straight all season.'
       icon: tabler:building-arch
 expertise_manufacturing:
   tagline: Manufacturing Capabilities
@@ -37,10 +37,10 @@ expertise_manufacturing:
       description: 'Industrial HF welding creates seams stronger than the base material. Consistent temperature and pressure control ensures air-tight seals across every production run.'
       icon: tabler:bolt
     - title: Drop Stitch Core Assembly
-      description: 'Thousands of polyester threads connect top and bottom fabric layers, allowing high-pressure inflation (10-15 PSI operating, 18 PSI rated) for rigid, stable pools.'
+      description: 'Thousands of polyester threads connect top and bottom fabric layers, allowing high-pressure inflation at 5-6 PSI operating pressure for rigid, stable pools.'
       icon: tabler:building-arch
     - title: Pressure Testing
-      description: 'Every inflatable product is pressure-tested before shipping. Pools are tested at 1.25x rated pressure — if it holds there, it will perform all season.'
+      description: 'Every inflatable product is pressure-tested before shipping. Pools are tested at full rated pressure — if it holds there, it will perform all season.'
       icon: tabler:wind
     - title: Seam Strength Testing
       description: 'Random samples from each production batch undergo destructive seam strength testing. Results are logged and traceable to specific production runs.'

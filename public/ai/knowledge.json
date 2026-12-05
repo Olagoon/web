@@ -20,7 +20,7 @@
         { "label": "Width", "value": "4'11\" (1.5 m)" },
         { "label": "Height", "value": "25\" (64 cm)" },
         { "label": "Wall thickness", "value": "8\" (20 cm)" },
-        { "label": "Max pressure", "value": "15 PSI" },
+        { "label": "Max pressure", "value": "6 PSI" },
         { "label": "Weight", "value": "48 lbs (22 kg)" },
         { "label": "Capacity", "value": "2 adults / 530 gal (2,000 L)" },
         { "label": "Warranty", "value": "2-year structural warranty" }
@@ -43,7 +43,7 @@
         { "label": "Width", "value": "6'7\" (2.0 m)" },
         { "label": "Height", "value": "25\" (64 cm)" },
         { "label": "Wall thickness", "value": "8\" (20 cm)" },
-        { "label": "Max pressure", "value": "15 PSI" },
+        { "label": "Max pressure", "value": "6 PSI" },
         { "label": "Weight", "value": "62 lbs (28 kg)" },
         { "label": "Capacity", "value": "4-6 people / 1,190 gal (4,500 L)" },
         { "label": "Warranty", "value": "2-year structural warranty" }
@@ -66,7 +66,7 @@
         { "label": "Width", "value": "8'2\" (2.5 m)" },
         { "label": "Height", "value": "25\" (64 cm)" },
         { "label": "Wall thickness", "value": "8\" (20 cm)" },
-        { "label": "Max pressure", "value": "15 PSI" },
+        { "label": "Max pressure", "value": "6 PSI" },
         { "label": "Weight", "value": "88 lbs (40 kg)" },
         { "label": "Capacity", "value": "8-10 people / 3,170 gal (12,000 L)" },
         { "label": "Warranty", "value": "2-year structural warranty" }
@@ -145,7 +145,7 @@
       "category": "accessory",
       "tags": ["steps", "safety", "seating", "entry"],
       "specs": [
-        { "label": "Material", "value": "Drop-stitch PVC, 15 PSI rated" },
+        { "label": "Material", "value": "Drop-stitch PVC, 5-6 PSI operating" },
         { "label": "Height", "value": "Two-tier, 64 cm top deck" },
         { "label": "Features", "value": "Handrail loops, snap-on wall connectors" },
         { "label": "Load rating", "value": "Static seating for 2 adults" },
@@ -162,7 +162,7 @@
     {
       "id": "drop-stitch-core",
       "title": "Drop-Stitch Core Construction",
-      "summary": "Thousands of internal polyester threads connect top and bottom layers, creating a rigid inflatable structure at 10-15 PSI.",
+      "summary": "Thousands of internal polyester threads connect top and bottom layers, creating a rigid inflatable structure at 5-6 PSI.",
       "description": "Drop-stitch core is the foundational technology behind OLagoon inflatable pools. It provides rigid-body performance from an inflatable platform — straight, sit-on walls that hold pressure all season.",
       "category": "construction",
       "tags": ["drop-stitch", "construction", "rigid", "pvc"]

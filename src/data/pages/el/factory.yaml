@@ -43,7 +43,7 @@ intelligence_cards:
   - title: Quality Lab & Testing
     icon: Q
     icon_bg: green
-    desc: 'Independent QC lab with 4 testing stages: raw material inspection (tensile, tear, UV), 24–48h pressure hold at 1.25x rated pressure on every pool, load/balance verification, and seam peel strength testing by batch sampling every 50 units (ASTM D751).'
+    desc: 'Independent QC lab with 4 testing stages: raw material inspection (tensile, tear, UV), 24–48h pressure hold at full rated pressure on every pool, load/balance verification, and seam peel strength testing by batch sampling every 50 units (ASTM D751).'
     metrics:
       - label: Lab Equipment
         value: 'Tensile tester, temp chamber, leak tank'
@@ -115,7 +115,7 @@ qc_section:
       desc: PVC and drop-stitch fabrics undergo tensile testing (ASTM D751), tear propagation, and UV resistance verification before any batch enters production.
     - step: '2'
       title: 24–48 Hour Air Retention Test
-      desc: Every wall chamber is inflated to 125% of rated pressure and held for 24–48 hours. Pressure drop exceeding 5% triggers automatic rejection and seam re-inspection.
+      desc: Every wall chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure drop exceeding 5% triggers automatic rejection and seam re-inspection.
     - step: '3'
       title: Load & Balance Testing
       desc: Completed pools are loaded to maximum rated capacity and tested for stability and rigidity. Each pool is water-tested before final inspection.
@@ -181,7 +181,7 @@ production_flow:
       responsibility: Assembly team lead + line QC
     - stage: '05'
       title: Pressure Testing & Quality Hold
-      description: 'Every chamber is inflated to 1.25× rated pressure (typically 20–25 PSI) and held for 24–48 hours. Pressure sensors log continuously. Chambers exceeding 5% pressure drop are rejected and sent for seam re-inspection.'
+      description: 'Every chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure sensors log continuously. Chambers exceeding 5% pressure drop are rejected and sent for seam re-inspection.'
       qc_check: '24–48h pressure hold log, sensor calibration verified daily, temperature-compensated pressure reading, seam re-test after repair'
       qc_threshold: 'Max 5% pressure drop over 24–48h at stable temp. Any chamber exceeding this = 100% re-test of entire production batch'
       responsibility: Quality lab (independent of production, reports to management)
@@ -253,16 +253,16 @@ qc_dashboard:
       detail: Every pool, every chamber, every batch
     - value: '<5%'
       label: Max allowable pressure drop
-      detail: Over 24–48h at 1.25× rated pressure
+      detail: Over 24–48h at full rated pressure
     - value: AQL 2.5
       label: Major defect threshold
       detail: Per ISO 2859 sampling standard
     - value: 24–48h
       label: Pressure hold duration
       detail: Depending on product category
-    - value: 1.25×
-      label: Test pressure vs rated
-      detail: Safety margin on every chamber
+    - value: 5–6 PSI
+      label: Rated operating pressure
+      detail: Relief valves vent above 6 PSI
     - value: 0%
       label: Tolerance on safety defects
       detail: Valves, D-rings, seams, buoyancy

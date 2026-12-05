@@ -21,7 +21,7 @@ export const standalonePages: StandalonePage[] = [
       },
       {
         heading: 'Precision Engineering & Design',
-        body: 'Our engineering team leverages advanced CAD software and real-world pressure testing to create drop-stitch pool structures that are rigid at 10-15 PSI, dimensionally stable, and built to hold thousands of liters without bulging.',
+        body: 'Our engineering team leverages advanced CAD software and real-world pressure testing to create drop-stitch pool structures that are rigid at 5-6 PSI, dimensionally stable, and built to hold thousands of liters without bulging.',
       },
       {
         heading: 'Craftsmanship & Manufacturing Excellence',

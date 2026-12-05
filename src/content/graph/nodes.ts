@@ -41,8 +41,8 @@ export const nodes: GraphNode[] = [
     features: {
       en: [
         'Drop-Stitch 2.0 core with 16,000 threads per square meter',
-        'Rigid 20 cm sit-on walls at 10-15 PSI operating pressure',
-        'Double-needle RF-welded seams rated to 18 PSI',
+        'Rigid 20 cm sit-on walls at 5-6 PSI operating pressure',
+        'Double-needle RF-welded seams',
         'UV-stabilized marine-grade PVC walls and floor',
         'Packs away flat for off-season storage',
       ],
@@ -59,7 +59,7 @@ export const nodes: GraphNode[] = [
       en: [
         {
           q: 'Is an inflatable pool really rigid?',
-          a: 'Yes. The Drop-Stitch 2.0 core weaves 16,000 threads per square meter, so at 10-15 PSI the walls feel like a hard-sided pool — no frame, no sagging.',
+          a: 'Yes. The Drop-Stitch 2.0 core weaves 16,000 threads per square meter, so at 5-6 PSI the walls feel like a hard-sided pool — no frame, no sagging.',
         },
         {
           q: 'How long does it take to inflate?',
@@ -363,7 +363,7 @@ export const nodes: GraphNode[] = [
       en: [
         'Molecular-level PVC seam fusion',
         'Double-needle stitching reinforcement',
-        'Seams rated to 18 PSI',
+        'RF-welded seams',
         'Automated welding for repeatable quality',
       ],
     },
@@ -433,12 +433,12 @@ export const nodes: GraphNode[] = [
       nl: 'Hogedrukconstructie',
     },
     description: {
-      en: 'The engineering principle behind rigid inflatable pools: a drop-stitch chamber held at 10-15 PSI operating pressure (18 PSI rated) turns air and fabric into a load-bearing structure.',
+      en: 'The engineering principle behind rigid inflatable pools: a drop-stitch chamber held at a 5-6 PSI operating pressure, with relief valves venting automatically above it, turns air and fabric into a load-bearing structure.',
     },
     features: {
       en: [
-        '10-15 PSI operating pressure',
-        '18 PSI rated safety margin',
+        '5-6 PSI operating pressure',
+        'Relief valve vents at 6-9 PSI',
         '20 cm wall height that stays rigid under load',
         'Pressure relief via high-flow valves',
       ],
@@ -450,7 +450,7 @@ export const nodes: GraphNode[] = [
       en: [
         {
           q: 'What happens if I over-inflate?',
-          a: 'The pool is rated to 18 PSI with a comfortable margin above the 10-15 PSI operating range. A pressure gauge on the pump makes it easy to stay in range.',
+          a: 'The pool operates at 5-6 PSI, and the pressure relief valve vents automatically if pressure climbs above the operating range. A pressure gauge on the pump makes it easy to stay in range.',
         },
       ],
     },
