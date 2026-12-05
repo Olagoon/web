@@ -1,0 +1,97 @@
+name: Turnstile provision (one-shot)
+
+# One-shot: creates a Cloudflare Turnstile widget for olagoon.com (the secret is
+# only returned at widget creation, so it must be captured here), injects it as
+# the TURNSTILE_SECRET on the olagoon-contact worker, and publishes the PUBLIC
+# sitekey to the R2 diag channel (https://assets.olagoon.com/diag/turnstile-sitekey.md).
+# Delete this workflow after the run succeeds.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [".github/workflows/turnstile-provision.yml"]
+
+permissions:
+  contents: read
+
+env:
+  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || '2ac0f11c5362bbba3a7b34693dd56ba4' }}
+
+jobs:
+  provision:
+    name: Create Turnstile widget + inject TURNSTILE_SECRET
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check Cloudflare credentials
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::error::Secret CLOUDFLARE_API_TOKEN is not configured."
+            exit 1
+          fi
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: Create widget, set worker secret, publish sitekey
+        run: |
+          set -euo pipefail
+          AUTH="Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"
+          CT="Content-Type: application/json"
+          API="https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}"
+
+          # --- list existing widgets (informational only; secrets are not returned) ---
+          LIST=$(curl -s "${API}/challenges/widgets?per_page=50" -H "${AUTH}")
+          if printf '%s' "$LIST" | jq -e '.success' >/dev/null 2>&1; then
+            echo "Existing Turnstile widgets: $(printf '%s' "$LIST" | jq -c '[.result[]? | {name, sitekey, domains, mode}]')"
+          else
+            echo "::warning::Turnstile widget list failed: $(printf '%s' "$LIST" | jq -c '.errors // .')"
+          fi
+
+          # --- create a fresh managed widget (secret is only returned at creation) ---
+          NAME="olagoon-prod-$(date -u +%Y%m%d)"
+          RESP=$(curl -s -X POST "${API}/challenges/widgets" -H "${AUTH}" -H "${CT}" \
+            --data "{\"name\":\"${NAME}\",\"domains\":[\"olagoon.com\"],\"mode\":\"managed\"}")
+          if ! printf '%s' "$RESP" | jq -e '.success' >/dev/null; then
+            echo "::error::Turnstile widget create failed (does the API token have Turnstile:Edit?): $(printf '%s' "$RESP" | jq -c '.errors // .')"
+            exit 1
+          fi
+          SITEKEY=$(printf '%s' "$RESP" | jq -r '.result.sitekey')
+          SECRET=$(printf '%s' "$RESP" | jq -r '.result.secret')
+          if [ -z "$SITEKEY" ] || [ "$SITEKEY" = "null" ] || [ -z "$SECRET" ] || [ "$SECRET" = "null" ]; then
+            echo "::error::Widget create returned no sitekey/secret."
+            exit 1
+          fi
+          echo "Turnstile widget created: ${NAME} (sitekey ${SITEKEY}; secret withheld)"
+
+          # --- resolve the D1 database id into the worker config (secret put reads it) ---
+          D1ID=$(curl -s "${API}/d1/database?per_page=100" -H "${AUTH}" \
+            | jq -r '.result[]? | select(.name == "olagoon-inquiries") | .uuid' | head -n 1)
+          if [ -n "$D1ID" ]; then
+            sed -i "s/__D1_DATABASE_ID__/${D1ID}/" workers/contact-worker/wrangler.toml
+          else
+            echo "::warning::D1 database olagoon-inquiries not found; leaving placeholder."
+          fi
+
+          # --- inject TURNSTILE_SECRET into olagoon-contact (value never logged) ---
+          printf '%s' "$SECRET" | npx wrangler secret put TURNSTILE_SECRET -c workers/contact-worker/wrangler.toml
+
+          # --- publish the PUBLIC sitekey to the R2 diag channel ---
+          printf '# Turnstile provision\n\ndate: %s\nwidget: %s\nsitekey: %s\ndomains: olagoon.com\nmode: managed\nworker_secret: TURNSTILE_SECRET set on olagoon-contact\n' \
+            "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$NAME" "$SITEKEY" > /tmp/turnstile-sitekey.md
+          UP=$(curl -s -X PUT "${API}/r2/buckets/olagoon-assets/objects/diag%2Fturnstile-sitekey.md" \
+            -H "${AUTH}" -H "Content-Type: text/markdown" --data-binary @/tmp/turnstile-sitekey.md)
+          if ! printf '%s' "$UP" | jq -e '.success' >/dev/null 2>&1; then
+            echo "::error::R2 diag publish failed: $(printf '%s' "$UP" | jq -c '.errors // .')"
+            exit 1
+          fi
+          echo "Sitekey published: https://assets.olagoon.com/diag/turnstile-sitekey.md"
