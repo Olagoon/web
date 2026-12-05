@@ -4,7 +4,9 @@ import { fileURLToPath, URL } from 'node:url';
 export default defineConfig({
   test: {
     passWithNoTests: true,
-    include: ['tests/**/*.test.ts'],
+    // Unit phase only — build-output tests live in tests/build/ and run via
+    // `npm run test:build` after `npm run build` (they need dist/).
+    include: ['tests/*.test.ts'],
     environment: 'node',
   },
   resolve: {

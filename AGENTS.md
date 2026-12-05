@@ -255,6 +255,7 @@ Then regenerate: `node scripts/generate-data-json.mjs` + `npm run build`.
 
 After changes, always verify:
 
-1. `npm run build` succeeds
-2. `npm run check` passes (astro check + ESLint + Prettier)
-3. Visual check in browser: homepage, blog, dark mode, mobile menu, contact form (verify submission roundtrip end-to-end: form posts JSON → `olagoon-contact` Worker → Resend email)
+1.  `npm run build` succeeds
+2.  `npm run check` passes (astro check + ESLint + Prettier)
+3.  `npm test` (unit: workers security, contact abuse, AI grounding, product spec consistency) and `npm run test:build` (post-build: sitemap, robots, canonical/hreflang/JSON-LD against `dist/`) both pass
+4.  Visual check in browser: homepage, blog, dark mode, mobile menu, contact form (verify submission roundtrip end-to-end: form posts JSON → `olagoon-contact` Worker → Resend email)

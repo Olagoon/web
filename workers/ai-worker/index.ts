@@ -119,7 +119,7 @@ Context:
 ${context || '(no verified product context retrieved)'}`;
 }
 
-function buildSystemPrompt(question: string, context: string): string {
+export function buildSystemPrompt(question: string, context: string): string {
   return isB2BIntent(question) ? b2bSystemPrompt(context) : consumerSystemPrompt(context);
 }
 

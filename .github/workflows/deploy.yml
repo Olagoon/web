@@ -45,6 +45,9 @@ jobs:
       - name: Build (5,941 pages)
         run: npm run build
 
+      - name: Validate build output (sitemap, SEO head, robots)
+        run: npm run test:build
+
       - name: Ensure Cloudflare resources (D1, Vectorize, R2, Pages project)
         run: |
           set -euo pipefail
