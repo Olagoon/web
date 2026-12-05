@@ -133,6 +133,8 @@ interface InquiryFields {
   message: string;
 }
 
+export type { InquiryFields };
+
 interface InquiryMeta {
   submissionKey: string;
   sourceUrl: string;
@@ -150,6 +152,49 @@ interface Env {
   DB?: D1Database;
 }
 
+// Honeypot: bots that fill the hidden "email_confirm" field get a fake success
+// (same shape as a real one) so they stop retrying, but no email is ever sent.
+// Exemption: browser autofill mirrors the user's email address into every field
+// it classifies as email (the honeypot leaks the "email" token via name/id), so
+// an exact match with the email field is treated as human autofill, not a bot.
+export function isHoneypotTripped(emailConfirm: unknown, email: unknown): boolean {
+  const honeypotValue = sanitize(emailConfirm, 500);
+  return Boolean(honeypotValue) && honeypotValue !== sanitize(email, 200);
+}
+
+// Field-level abuse validation shared by the worker and the test suite.
+// Returns the first rejection reason, or null when the inquiry is acceptable.
+export function validateInquiry(fields: InquiryFields): string | null {
+  if (!fields.firstName || !fields.lastName) return 'First and last name required';
+  if (!fields.email) return 'Email required';
+  if (!EMAIL_RE.test(fields.email)) return 'Invalid email';
+  if (!fields.message || fields.message.length < 5) return 'Message too short';
+  if (SPAM_KEYWORDS.test(fields.message) || SPAM_KEYWORDS.test(fields.subject || '')) {
+    return 'Submission rejected';
+  }
+  // Link spam: no URLs in address/name/company/zip, no BBCode [url] anywhere,
+  // and at most 2 raw links inside the message body.
+  if (URL_RE.test(fields.address) || URL_RE.test(fields.firstName) || URL_RE.test(fields.lastName)) {
+    return 'Submission rejected';
+  }
+  if (URL_RE.test(fields.companyName) || URL_RE.test(fields.zip)) {
+    return 'Submission rejected';
+  }
+  if (BBCODE_URL_RE.test(Object.values(fields).join(' '))) {
+    return 'Submission rejected';
+  }
+  const messageLinks = fields.message.match(/https?:\/\/|www\./gi) || [];
+  if (messageLinks.length >= 3) {
+    return 'Submission rejected';
+  }
+  // Disposable mailbox domains observed in spam runs.
+  const emailDomain = (fields.email.split('@')[1] || '').toLowerCase();
+  if (DISPOSABLE_DOMAINS.has(emailDomain)) {
+    return 'Submission rejected';
+  }
+  return null;
+}
+
 function json(body: unknown, status = 200): Response {
   return new Response(JSON.stringify(body), {
     status,
@@ -157,7 +202,7 @@ function json(body: unknown, status = 200): Response {
   });
 }
 
-function sanitize(value: unknown, maxLen = 2000): string {
+export function sanitize(value: unknown, maxLen = 2000): string {
   if (typeof value !== 'string') return '';
   let result = '';
   for (const c of value) {
@@ -278,13 +323,10 @@ export default {
       return json({ success: false, error: 'Invalid request body' }, 400);
     }
 
-    // Honeypot: bots that fill the hidden "email_confirm" field get a fake success
-    // (same shape as a real one) so they stop retrying, but no email is ever sent.
-    // Exemption: browser autofill mirrors the user's email address into every field
-    // it classifies as email (the honeypot leaks the "email" token via name/id), so
-    // an exact match with the email field is treated as human autofill, not a bot.
-    const honeypotValue = sanitize(body.email_confirm, 500);
-    if (honeypotValue && honeypotValue !== sanitize(body.email, 200)) {
+    // Honeypot: bots get a fake success (same shape as a real one) so they stop
+    // retrying, but no email is ever sent. See isHoneypotTripped for the
+    // browser-autofill exemption.
+    if (isHoneypotTripped(body.email_confirm, body.email)) {
       return json({ success: true, id: randomUUID(), receivedAt: new Date().toISOString() });
     }
 
@@ -325,35 +367,9 @@ export default {
     if (isNewsletter && !fields.firstName) fields.firstName = 'Newsletter';
     if (isNewsletter && !fields.lastName) fields.lastName = 'Subscriber';
 
-    if (!fields.firstName || !fields.lastName)
-      return json({ success: false, error: 'First and last name required' }, 400);
-    if (!fields.email) return json({ success: false, error: 'Email required' }, 400);
-    if (!EMAIL_RE.test(fields.email)) return json({ success: false, error: 'Invalid email' }, 400);
-    if (!fields.message || fields.message.length < 5) return json({ success: false, error: 'Message too short' }, 400);
-    if (SPAM_KEYWORDS.test(fields.message) || SPAM_KEYWORDS.test(fields.subject || '')) {
-      return json({ success: false, error: 'Submission rejected' }, 400);
-    }
-
-    // Link spam: no URLs in address/name/company/zip, no BBCode [url] anywhere,
-    // and at most 2 raw links inside the message body.
-    if (URL_RE.test(fields.address) || URL_RE.test(fields.firstName) || URL_RE.test(fields.lastName)) {
-      return json({ success: false, error: 'Submission rejected' }, 400);
-    }
-    if (URL_RE.test(fields.companyName) || URL_RE.test(fields.zip)) {
-      return json({ success: false, error: 'Submission rejected' }, 400);
-    }
-    if (BBCODE_URL_RE.test(Object.values(fields).join(' '))) {
-      return json({ success: false, error: 'Submission rejected' }, 400);
-    }
-    const messageLinks = fields.message.match(/https?:\/\/|www\./gi) || [];
-    if (messageLinks.length >= 3) {
-      return json({ success: false, error: 'Submission rejected' }, 400);
-    }
-
-    // Disposable mailbox domains observed in spam runs.
-    const emailDomain = (fields.email.split('@')[1] || '').toLowerCase();
-    if (DISPOSABLE_DOMAINS.has(emailDomain)) {
-      return json({ success: false, error: 'Submission rejected' }, 400);
+    const validationError = validateInquiry(fields);
+    if (validationError) {
+      return json({ success: false, error: validationError }, 400);
     }
 
     // Fallback keeps the public contact inbox always reachable even if the var/secret is lost.

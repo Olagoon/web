@@ -40,7 +40,8 @@
     "check:i18n": "node scripts/check-translations.mjs --json --fail",
     "fix": "npm run fix:eslint && npm run fix:prettier",
     "fix:eslint": "eslint --fix .",
-    "fix:prettier": "prettier -w ."
+    "fix:prettier": "prettier -w .",
+    "test:build": "vitest run -c vitest.build.config.ts"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.18",
