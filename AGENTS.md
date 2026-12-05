@@ -179,14 +179,14 @@ Deployed Workers: **contact-worker, ai-worker, admin-worker, automation-worker**
 
 ### admin-worker — auth & content safety
 
-- **Required secrets:** `SESSION_SECRET`, `ADMIN_USERNAME`, `ADMIN_PASSWORD_HASH`, `GITHUB_TOKEN` (+ `GITHUB_OWNER`/`GITHUB_REPO` are in `[vars]`). There are **no code fallbacks** anymore — a missing secret returns 503 instead of falling back to `'fallback-secret-change-me'` or hardcoded `admin/admin`.
+- **Required secrets:** `SESSION_SECRET`, `ADMIN_USERNAME` (in `[vars]` = "admin"), `ADMIN_PASSWORD_HASH` (+ `GITHUB_OWNER`/`GITHUB_REPO` in `[vars]`). There are **no code fallbacks** anymore — a missing secret returns 503 instead of falling back to `'fallback-secret-change-me'` / hardcoded `admin/admin`. **Until 2026-12-05 the live worker had NO secrets at all** — the CMS ran on the public repo fallbacks (`admin`/`admin` + public session key); both `SESSION_SECRET` and a PBKDF2 `ADMIN_PASSWORD_HASH` were bootstrapped via one-shot GitHub Actions workflows (secret values generated in CI/local, never committed or logged).
 - **Password formats (dual-mode `verifyAdminPassword`):**
-  1. `pbkdf2$<iterations>$<saltHex>$<hashHex>` (recommended) — generate with `node scripts/hash-admin-password.mjs <password>`, then `npx wrangler secret put ADMIN_PASSWORD_HASH -c workers/admin-worker/wrangler.toml`. Iterations must be 10k–1M, SHA-256.
-  2. Legacy plaintext secret — still accepted so an already-configured secret keeps working; rotate to format 1 at the next maintenance window (one re-login is required after rotating, because new JWTs carry `iss`/`aud` = `olagoon-admin` that old tokens lack).
+  1. `pbkdf2$<iterations>$<saltHex>$<hashHex>` (recommended; this is the live format since 2026-12-05) — generate with `node scripts/hash-admin-password.mjs <password>`, then `npx wrangler secret put ADMIN_PASSWORD_HASH -c workers/admin-worker/wrangler.toml`.
+  2. Legacy plaintext secret — still accepted for compatibility; new JWTs carry `iss`/`aud` = `olagoon-admin`, so rotating secrets logs everyone out once.
 - **Login rate limit:** 5 failures / 15 min / IP (in-memory per isolate, best-effort; pair with a Cloudflare Rate Limiting rule for durable enforcement).
 - **JWT:** HS256 via `jose`, `iss`/`aud` = `olagoon-admin`, `role: admin`, 24h expiry; also accepts the legacy HMAC `ks-admin-session` cookie.
 - **Repo write surface:** all `/api/admin/*` file operations enforce `normalizeRepoPath` (no `..`/null bytes/backslashes), an **11-prefix path whitelist** (`src/config.yaml`, `src/content/{news,products}/`, `src/data/{case-use,contact,pages,post,product,product-texts,site,technology}/`), extension whitelist `{yaml,yml,md,mdx,json}`, branch whitelist `{main,master,draft}`, and a 1M-char content cap. `/api/admin/publish` merges `draft`→`main` with server-fixed base/head. Tests: `tests/security-workers.test.ts`.
-- `GITHUB_OWNER`/`GITHUB_REPO` `[vars]` defaults are deliberately untouched (live CMS works); the CMS also uses the `ks-gh-token` PAT cookie for client-side GitHub calls — known residual risk, accepted.
+- **`GITHUB_TOKEN` is intentionally NOT set on the live worker** — the worker's `/api/admin/{list,read,create,update,delete,publish}` return 500 ("GitHub token not configured") and always have in production. The CMS's real content flow is client-side: Keystatic in the browser commits via the GitHub API using the `ks-gh-token` PAT cookie. The worker's job is the login gate (`/api/auth/*`) and cookie/session management. `GITHUB_OWNER`/`GITHUB_REPO` `[vars]` defaults are deliberately untouched.
 
 ### ai-worker — grounded answers
 
