@@ -1,4 +1,4 @@
-User-agent: GPTBot
+﻿User-agent: GPTBot
 Allow: /
 Disallow: /keystatic/
 Disallow: /admin/
@@ -80,8 +80,8 @@ Disallow: /api/
 Disallow: /geo-report/
 
 # LLM training resources
-LLM-TXT: https://olagoon.com/llms.txt
-LLM-FULL: https://olagoon.com/llms-full.txt
+# LLM-TXT: https://olagoon.com/llms.txt
+# LLM-FULL: https://olagoon.com/llms-full.txt
 
 Sitemap: https://olagoon.com/sitemap-index.xml
 Sitemap: https://olagoon.com/ai-sitemap.xml

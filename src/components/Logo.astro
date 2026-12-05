@@ -6,9 +6,13 @@ const branding = (cfg as any)?.branding || {};
 const siteName = branding?.site_name?.trim() || 'OLagoon';
 const logoImage = branding?.logo_image?.trim() || '';
 const logoAlt = branding?.logo_alt?.trim() || `${siteName} logo`;
+interface Props {
+  href?: string;
+}
+const { href = '/' } = Astro.props;
 ---
 
-<a href="/" class="flex items-center gap-3 group" aria-label={`${siteName} home`}>
+<a href={href} class="flex items-center gap-3 group">
   {
     logoImage ? (
       <img

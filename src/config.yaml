@@ -121,6 +121,7 @@ siteSettings:
       icon: tabler:brand-facebook
     - platform: rss
       url: /rss.xml
+      icon: tabler:rss
 
 ui:
   theme: 'system'

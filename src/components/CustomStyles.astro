@@ -14,15 +14,19 @@ import interLatinWoff2 from '@fontsource-variable/inter/files/inter-latin-wght-n
     --aw-font-serif: 'Inter Variable';
     --aw-font-heading: 'Inter Variable';
 
-    --aw-color-primary: rgb(0 130 148);
+    --aw-color-primary: rgb(0 115 131);
     --aw-color-secondary: rgb(24 36 48);
-    --aw-color-accent: rgb(0 150 172);
+    --aw-color-accent: rgb(0 120 138);
 
     --aw-color-text-heading: rgb(24 36 48);
     --aw-color-text-default: rgb(47 58 68);
-    --aw-color-text-muted: rgb(100 112 124 / 80%);
+    --aw-color-text-muted: rgb(100 112 124);
     --aw-color-bg-page: rgb(247 245 240);
     --aw-color-bg-page-dark: rgb(24 36 48);
+
+    /* WCAG: darken Tailwind grays for light mode so text usage passes 4.5:1 */
+    --color-gray-500: rgb(92 100 113);
+    --color-gray-400: rgb(100 112 124);
 
     ::selection {
       background-color: rgb(0 130 148 / 20%);

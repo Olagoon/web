@@ -223,9 +223,7 @@ const currentLocale = getLangFromUrl(Astro.url);
         <div class="flex items-center md:hidden">
           <ToggleMenu />
         </div>
-        <a class="flex items-center" href={localizeHref(getHomePermalink(), currentLocale)}>
-          <Logo />
-        </a>
+        <Logo href={localizeHref(getHomePermalink(), currentLocale)} />
       </div>
       <div class="flex items-center md:hidden gap-1">
         <button
