@@ -41,6 +41,8 @@ const albums = [
 ];
 ---
 
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+
 <JsonLd
   type="BreadcrumbList"
   data={{
@@ -98,7 +100,6 @@ const albums = [
   }}
 />
 
-<Layout metadata={metadata} breadcrumbs={crumbs}>
   <section class="px-6 sm:px-6 py-16 sm:py-20 lg:py-24 mx-auto max-w-5xl text-center">
     <p class="text-sm font-semibold text-primary uppercase tracking-wider">{SITE.name}</p>
     <h1 class="mt-3 text-4xl md:text-5xl font-bold">Gallery</h1>
