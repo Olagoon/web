@@ -172,6 +172,11 @@ function generateLlmsTxt() {
       '## Preferred AI Summary',
       summary[lang] || summary.en,
       '',
+      '## Machine-Readable Resources',
+      `- [AI Product Feed (JSON)](${base}/ai-product-feed.json): Structured product catalog — pools and accessories with specifications, prices, and URLs`,
+      `- [Knowledge Graph (JSON)](${base}/ai/knowledge.json): Brand, technology, and materials reference data`,
+      `- [Entity Graph (JSON)](${base}/ai/entity-graph.json): Entity relationships across products, technologies, and use cases`,
+      '',
     ];
 
     let content = lines.join('\n');
