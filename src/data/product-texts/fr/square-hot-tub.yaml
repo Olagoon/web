@@ -1,0 +1,39 @@
+name: 'The Square Hot Tub'
+desc: 'Spa gonflable carré — fond isolé de 5 mm, sièges rigides intégrés et empreinte adaptée aux coins pour decks et petites terrasses.'
+definition: "Un spa gonflable carré drop-stitch au fond isolé thermique de 5 mm intégré, avec sièges rigides non flottants intégrés et doubles ports pour chauffages, filtres ou refroidisseurs externes — des bains des quatre saisons qui s'installent aux coins de terrasse."
+problem: "Les petites terrasses et les coins de deck n'ont pas la place d'un spa rectangulaire, et les spas gonflables carrés sans isolation ni sièges ne sont que des pataugeoires chaudes."
+howItWorks: 'La même ingénierie de spa des quatre saisons que le Rectangle Hot Tub, remise en forme pour les espaces exigus : une empreinte carrée adaptée aux coins se glisse dans les angles de deck et les petites terrasses, tandis que des parois drop-stitch rigides fines maximisent la capacité intérieure. Le fond isolé thermique de 5 mm intégré bloque le froid du sol, accélère le chauffage et amortit chaque pas ; les sièges rigides intégrés restent en place sans flotter ; et les parois tiennent roches même à 40 °C (104 °F). Les doubles ports acceptent chauffages, filtres ou refroidisseurs externes.'
+audience: 'Propriétaires et locataires urbains aux petites terrasses, toits-terrasses ou coins de véranda, qui veulent de vrais bains des quatre saisons.'
+ai_use_cases:
+  - 'Spa adapté aux coins pour petites terrasses et decks'
+  - 'Bains chauds des quatre saisons avec un chauffage externe'
+  - 'Cuve compacte de bain de froid pour les routines de récupération'
+ai_specs:
+  shape: 'Carrée'
+  floor: 'Fond isolé thermique haute densité de 5 mm'
+  seats: 'Sièges drop-stitch rigides intégrés — non flottants'
+  walls: 'Drop-stitch haute pression — roches à 40 °C (104 °F)'
+  water_ports: 'Doubles ports pour chauffages, filtres ou refroidisseurs externes'
+  design: 'Empreinte carrée adaptée aux coins ; parois rigides fines maximisant la capacité'
+  warranty: 'Garantie structurelle de 2 ans'
+ai_comparison: "Par rapport au Rectangle Hot Tub, l'empreinte carrée convertit les angles morts en capacité de spa. Par rapport aux spas gonflables carrés standards, le fond isolé, les sièges rigides et les parois prévues pour 40 °C en font un vrai spa des quatre saisons."
+ai_faq:
+  - q: 'Tiendra-t-il sur ma petite terrasse ?'
+    a: "L'empreinte carrée adaptée aux coins est prévue exactement pour ça — angles de deck, terrasses étroites et recoins de véranda qui ne peuvent recevoir un rectangle."
+  - q: 'Est-il aussi chaud que la version rectangulaire ?'
+    a: "Oui. Le même fond isolé de 5 mm et les mêmes parois drop-stitch prévues pour 40 °C — seule l'empreinte change."
+specs:
+  - label: 'Forme'
+    value: 'Carrée'
+  - label: 'Fond'
+    value: 'Isolation thermique haute densité de 5 mm — bloque le froid du sol, accélère le chauffage, amortit sous les pieds'
+  - label: 'Sièges'
+    value: 'Sièges drop-stitch rigides intégrés — restent en place sans flotter'
+  - label: 'Parois'
+    value: 'Drop-stitch haute pression — roches même à 40 °C (104 °F)'
+  - label: "Ports d'eau"
+    value: 'Doubles ports prêts pour chauffages, filtres ou refroidisseurs externes'
+  - label: 'Design'
+    value: 'Empreinte carrée adaptée aux coins ; parois rigides fines maximisant la capacité'
+  - label: "Modes d'utilisation"
+    value: "Bains chauds et bains de froid toute l'année"

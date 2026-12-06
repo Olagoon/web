@@ -35,7 +35,8 @@ src/
   content/             # CMS-editable content (news/*.md, products/*.mdx, */index.json)
   data/pages/          # Page content YAML: 60 EN root files + 31 locale dirs (the content SSOT)
   data/site/           # navigation*.yaml, i18n-config.json (UI strings SSOT)
-  data/products.ts     # 19-product SSOT; translations in product-texts/{locale}/ (product-texts.ts is an empty legacy fallback)
+  data/products.ts     # 19-product SSOT (ai_specs layer; SPEC_KEY_CATALOG 55 keys)
+  data/product-texts/{de,fr,es,it}/{id}.yaml  # per-locale product translations (19 per locale; schema: name/desc/definition/problem/howItWorks/audience/ai_use_cases/ai_specs/ai_comparison/ai_faq/specs) — applied via utils/product-i18n.ts (yamlCache + applyTexts + getLocalizedSpecs); validated by tests/product-texts.test.ts; product-texts.ts is an empty legacy fallback
   layouts/             # Layout.astro, PageLayout.astro, MarkdownLayout.astro
   pages/               # File-based routing; [lang]/ holds the 32-locale routes
   pages/internal/seo/  # SEO/GEO dashboards (10 static pages)

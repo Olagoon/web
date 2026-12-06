@@ -1,0 +1,37 @@
+name: 'The Rectangle Plunge'
+desc: "Piscine drop-stitch rectangulaire aux parois rigides permettant de s'asseoir et aux doubles ports d'entrée/sortie — prête pour filtre et refroidisseur, pour nager ou pour les bains de froid."
+definition: "Une piscine drop-stitch rectangulaire haute résistance dont les parois rigides restent fermes pour s'asseoir ou s'appuyer, avec doubles ports d'eau entrée/sortie pour filtres à sable ou refroidisseurs — idéale pour nager comme pour les bains de froid."
+problem: "La plupart des piscines gonflables n'ont aucun port de plomberie, donc leurs propriétaires ne peuvent brancher ni un vrai filtre ni un refroidisseur — les deux choses qui distinguent une vraie piscine d'entraînement d'une flaque stagnante."
+howItWorks: "Les parois drop-stitch haute résistance se gonflent assez rigides pour s'y asseoir ou s'y appuyer sans se déformer. Les doubles ports d'eau entrée/sortie se raccordent directement à un filtre à sable pour une eau claire au quotidien ou à un refroidisseur pour la thérapie par le froid. Le gonflage rapide permet un montage complet en quelques minutes, et dégonflée, la piscine se replie de façon compacte pour le transport et le rangement."
+audience: "Sportifs et utilisateurs bien-être qui veulent des bains de froid alimentés par refroidisseur, familles qui veulent une eau de nage filtrée, et toute personne voulant la plomberie d'une piscine sans installation permanente."
+ai_use_cases:
+  - 'Thérapie par le froid avec un refroidisseur raccordé'
+  - 'Natation quotidienne avec circulation à filtre à sable'
+  - 'Piscine saisonnière qui se range à plat'
+ai_specs:
+  shape: 'Rectangulaire'
+  walls: "Drop-stitch haute résistance — rigide pour s'asseoir ou s'appuyer"
+  water_ports: 'Doubles ports entrée/sortie pour filtres à sable ou refroidisseurs'
+  use_modes: 'Natation et bains de froid'
+  setup: 'Montage complet en quelques minutes'
+  portability: 'Se replie de façon compacte une fois dégonflée'
+  warranty: 'Garantie structurelle de 2 ans'
+ai_comparison: "Par rapport aux piscines gonflables sans ports, les doubles raccords acceptent une vraie filtration et des refroidisseurs — pas de seaux, pas de siphons. Par rapport aux bains de froid rigides, elle n'exige ni plomberie ni autorisation et se range à plat hors saison."
+ai_faq:
+  - q: 'Puis-je raccorder un refroidisseur ?'
+    a: "Oui. Les doubles ports d'eau entrée/sortie sont prévus pour les refroidisseurs et les filtres à sable — raccordez, faites circuler, et la piscine maintient la température du bain de froid."
+  - q: "Puis-je m'asseoir sur les parois ?"
+    a: "Oui. Les parois drop-stitch haute résistance restent fermes pour s'asseoir ou s'appuyer sans se déformer."
+specs:
+  - label: 'Forme'
+    value: 'Rectangulaire'
+  - label: 'Parois'
+    value: "Drop-stitch haute résistance — rigides pour s'asseoir ou s'appuyer sans se déformer"
+  - label: "Ports d'eau"
+    value: 'Doubles ports entrée/sortie pour filtres à sable ou refroidisseurs'
+  - label: "Modes d'utilisation"
+    value: 'Natation et bains de froid'
+  - label: 'Temps de montage'
+    value: 'Gonflage rapide — montage complet en quelques minutes'
+  - label: 'Transport'
+    value: 'Se replie de façon compacte une fois dégonflée pour le transport et le rangement'

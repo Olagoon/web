@@ -1,0 +1,31 @@
+name: 'PVC Repair Kit'
+desc: 'Le kit de réparation PVC OLagoon — rustines, colle et outils de valve pour réparer perforations et entailles de couture sans vidanger la saison.'
+definition: 'Le kit de réparation PVC standard OLagoon : rustines PVC autocollantes et à coller, outils côté valve et colle pour les réparations de perforation et de couture sur toute piscine ou spa OLagoon.'
+problem: "Un trou d'épingle ou une entaille de couture signait autrefois la fin de la saison — sans rustines, colle ni bons outils de valve sous la main, une réparation de cinq minutes devient une piscine morte."
+howItWorks: "Le kit couvre les cas de panne courants : rustines PVC pour les trous d'épingle et les coupures, colle compatible PVC pour des liaisons durables, accessoires de valve pour les raccords. Repérez la fuite à l'eau savonneuse, nettoyez la zone à l'alcool, rustinez, pressez et patientez — la réparation est définitive et la piscine reprend aussitôt son service."
+audience: 'Tout propriétaire de piscine ou spa OLagoon — le kit est livré en standard — plus les exploitants de piscines de location ou collectives soumises à un usage plus rude.'
+ai_use_cases:
+  - 'Réparation définitive de perforations en quelques minutes'
+  - "Réparation d'entailles de couture sans vidanger la piscine"
+  - 'Entretien des valves et disponibilité de rechange'
+ai_specs:
+  patches: 'Rustines PVC pour perforations et entailles de couture'
+  adhesive: 'Colle de réparation compatible PVC'
+  tools: 'Accessoires de valve et de réparation'
+  compatible_with: 'Toutes les piscines et spas OLagoon'
+  warranty: 'Garantie de 1 an'
+ai_comparison: "Par rapport aux kits de rustines vinyle génériques, les rustines et la colle sont adaptées au PVC et à la construction drop-stitch OLagoon, et les outils de valve s'ajustent aux raccords OLagoon — aucun substitut bricolé."
+ai_faq:
+  - q: 'Puis-je rustiner sans vidanger la piscine ?'
+    a: "Pour la plupart des trous d'épingle et entailles de couture, oui — repérez la fuite à l'eau savonneuse, nettoyez la zone et rustinez selon les instructions incluses. Voir notre guide d'entretien et de réparation pour la méthode complète."
+  - q: 'Fonctionne-t-il aussi sur les spas ?'
+    a: 'Oui. Le kit est compatible avec toutes les piscines et spas OLagoon.'
+specs:
+  - label: 'Rustines'
+    value: 'Rustines PVC pour perforations et entailles de couture'
+  - label: 'Colle'
+    value: 'Colle de réparation compatible PVC'
+  - label: 'Outils'
+    value: 'Accessoires de valve et de réparation'
+  - label: 'Compatibilité'
+    value: 'Toutes les piscines et spas OLagoon'

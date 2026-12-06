@@ -1,0 +1,39 @@
+name: 'The Rectangle Hot Tub'
+desc: 'Spa gonflable rectangulaire au fond isolé de 5 mm, avec sièges rigides intégrés et doubles ports chauffage/filtre/refroidisseur — un vrai spa des quatre saisons.'
+definition: 'Un spa gonflable rectangulaire drop-stitch au fond isolé thermique de 5 mm intégré, avec sièges rigides non flottants intégrés et doubles ports pour chauffages, filtres ou refroidisseurs externes — bains chauds et froids de toutes les saisons, en économie de place.'
+problem: "Les spas gonflables perdent leur chaleur par le fond, n'ont pas de vrais sièges et ramollissent aux températures de spa — leurs propriétaires paient pour chauffer le sol en restant assis au fond d'une pataugeoire."
+howItWorks: "Une couche isolante haute densité de 5 mm intégrée sous le fond bloque le froid du sol, accélère le chauffage, réduit les coûts d'énergie et amortit chaque pas. Les sièges drop-stitch rigides intégrés restent bien en place sans flotter et soutiennent une posture de trempage ergonomique et luxueuse. Les parois drop-stitch haute pression restent roches même à 40 °C (104 °F), et la forme rectangulaire économe en place s'installe aux coins de terrasse et sur les decks, tandis que des parois rigides fines maximisent l'espace pour les jambes. Les doubles ports acceptent chauffages, filtres ou refroidisseurs externes — bains chauds en hiver, bains de froid en été."
+audience: 'Propriétaires voulant un vrai spa des quatre saisons sur terrasse ou deck sans câbler un jacuzzi permanent, et adeptes du bain de froid voulant une cuve pour les deux.'
+ai_use_cases:
+  - "Bains chauds d'hiver sur terrasses et vérandas"
+  - 'Spa des quatre saisons avec un chauffage externe'
+  - 'Cuve double usage bain chaud et bain de froid'
+ai_specs:
+  shape: 'Rectangulaire'
+  floor: 'Fond isolé thermique haute densité de 5 mm'
+  seats: 'Sièges drop-stitch rigides intégrés — non flottants'
+  walls: 'Drop-stitch haute pression — roches à 40 °C (104 °F)'
+  water_ports: 'Doubles ports pour chauffages, filtres ou refroidisseurs externes'
+  design: "Rectangle économe en place ; parois rigides fines maximisant l'espace pour les jambes"
+  warranty: 'Garantie structurelle de 2 ans'
+ai_comparison: "Par rapport aux spas gonflables standards, le fond isolé stoppe la perte de chaleur vers le sol, les sièges rigides vous tiennent hors du fond, et les parois gardent toute leur rigidité à 40 °C. Par rapport aux jacuzzis en acrylique, aucun électricien, aucune grue, et tout se range à plat quand vous ne l'utilisez pas."
+ai_faq:
+  - q: 'Tient-il vraiment à 40 °C ?'
+    a: "Oui. Les parois drop-stitch haute pression restent roches même à une température d'eau de 40 °C (104 °F)."
+  - q: 'Les sièges remontent-ils à la surface ?'
+    a: 'Non. Les sièges drop-stitch intégrés sont rigides et restent fermement en place sans flotter.'
+specs:
+  - label: 'Forme'
+    value: 'Rectangulaire'
+  - label: 'Fond'
+    value: 'Isolation thermique haute densité de 5 mm — bloque le froid du sol, accélère le chauffage, amortit sous les pieds'
+  - label: 'Sièges'
+    value: 'Sièges drop-stitch rigides intégrés — restent en place sans flotter'
+  - label: 'Parois'
+    value: 'Drop-stitch haute pression — roches même à 40 °C (104 °F)'
+  - label: "Ports d'eau"
+    value: 'Doubles ports prêts pour chauffages, filtres ou refroidisseurs externes'
+  - label: 'Design'
+    value: "Empreinte rectangulaire économe en place ; parois rigides fines maximisant l'espace pour les jambes"
+  - label: "Modes d'utilisation"
+    value: "Bains chauds et bains de froid toute l'année"

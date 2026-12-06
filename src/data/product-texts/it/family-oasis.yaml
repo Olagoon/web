@@ -1,0 +1,42 @@
+name: 'The Family Oasis'
+desc: 'La piscina familiare drop-stitch più venduta, 3 m × 2 m, con pareti su cui sedersi, compatibilità con il filtro a sabbia e gonfiaggio in 15 minuti.'
+definition: 'Una piscina familiare gonfiabile ad alta pressione in drop-stitch da 3 m × 2 m, con pareti rigide da 20 cm su cui sedersi, una presa per la pompa a filtro di sabbia e tessuto resistente ai raggi UV per tutta la stagione.'
+problem: 'Le famiglie vogliono una vera piscina in giardino, ma quelle interrate costano oltre 50.000 dollari e quelle gonfiabili economiche si deformano, perdono aria e muoiono in una stagione.'
+howItWorks: "The Family Oasis unisce un nucleo drop-stitch ad alta densità a un PVC di grado marino resistente ai UV. Gonfiata a 5-6 PSI, la parete da 20 cm diventa una panca rigida su cui gli adulti possono sedersi mentre i bambini giocano. La presa idraulica integrata accoglie la pompa a filtro di sabbia OLagoon per un'acqua limpida e in circolo tutta l'estate. Niente murature, niente permessi, niente attrezzi — srotoli, gonfi in 15 minuti e riempi con il tubo da giardino."
+audience: "Famiglie con bambini che vogliono una piscina di dimensioni reali senza opere murarie, e proprietari che necessitano di una piscina stagionale ripiegabile per l'inverno."
+ai_use_cases:
+  - 'Nuoto familiare di dimensioni reali su prato o terrazza'
+  - 'Piscina di giochi estivi per bambini con acqua pulita e filtrata'
+  - 'Punto di ritrovo e relax del fine settimana per 4-6 persone'
+ai_specs:
+  length: '3,0 m (9 ft 10 in)'
+  width: '2,0 m (6 ft 7 in)'
+  height: '64 cm (25 in)'
+  wall_thickness: '20 cm (8 in) drop-stitch'
+  max_pressure: '6 PSI'
+  weight: '28 kg (62 lbs)'
+  capacity: '4-6 persone / 4.500 L (1.190 gal)'
+  warranty: '2 anni di garanzia strutturale'
+ai_comparison: 'Rispetto alle piscine a struttura metallica o ad anello, The Family Oasis non ha pezzi di struttura che si arrugginiscano né anelli che si pieghino — le sue pareti drop-stitch restano dritte e rigide abbastanza da sedercisi. Rispetto alle piscine interrate, si installa in un pomeriggio per meno di 1.500 dollari.'
+ai_faq:
+  - q: 'Quanto dura davvero il montaggio?'
+    a: "Circa 15 minuti di gonfiaggio con la pompa elettrica inclusa e da 1 a 3 ore di riempimento a seconda della pressione dell'acqua. Non servono attrezzi né installazione professionale."
+  - q: 'Gli adulti possono sedersi sul bordo?'
+    a: 'Sì. Le pareti drop-stitch da 20 cm reggono adulti seduti — la stessa tecnologia dei gommoni gonfiabili da diporto.'
+specs:
+  - label: 'Lunghezza'
+    value: '3,0 m (9 ft 10 in)'
+  - label: 'Larghezza'
+    value: '2,0 m (6 ft 7 in)'
+  - label: 'Altezza'
+    value: '64 cm (25 in)'
+  - label: 'Spessore parete'
+    value: '20 cm (8 in) drop-stitch'
+  - label: 'Pressione max'
+    value: '6 PSI'
+  - label: 'Capacità'
+    value: '4-6 persone / 4.500 L (1.190 gal)'
+  - label: 'Peso del prodotto'
+    value: '28 kg (62 lbs)'
+  - label: 'Tempo di montaggio'
+    value: 'Circa 15 minuti'

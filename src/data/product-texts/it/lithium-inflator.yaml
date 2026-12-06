@@ -1,0 +1,34 @@
+name: 'Lithium-Battery Electric Inflator'
+desc: 'Gonfiatore elettrico senza filo a batteria agli ioni di litio con arresto automatico da 0-16 PSI — le modalità alto flusso e alta pressione gonfiano le piscine OLagoon ovunque, senza presa.'
+definition: 'Un gonfiatore elettrico senza filo a batteria agli ioni di litio per le piscine OLagoon — campo di pressione 0-16 PSI, due modalità di flusso da 350 L/min (alto volume) e 70 L/min (alta pressione) e batteria ricaricabile da 11,1 V 6000 mAh.'
+problem: 'Le piscine drop-stitch richiedono una vera pressione, non solo volume — e la presa più vicina raramente si trova dove si trova la piscina. Le pompe di rete la vincolano alla parete; quelle manuali, al terreno.'
+howItWorks: 'Una batteria ricaricabile agli ioni di litio da 11,1 V 6000 mAh alimenta due stadi di flusso: la modalità alto volume da 350 L/min riempie rapidamente le pareti, e la modalità alta pressione da 70 L/min le rifinisce in qualsiasi punto del campo 0-16 PSI con arresto automatico al valore impostato. Fissi la pressione, premi avvio e si allontani — le pareti raggiungono le specifiche senza sovrapressione.'
+audience: 'Proprietari che montano la piscina lontano dalle prese — in fondo al giardino, in campeggio o in spiaggia — e chi vuole gonfiaggio a pulsante con arresto automatico.'
+ai_use_cases:
+  - 'Montaggio della piscina senza presa, ovunque'
+  - 'Gonfiaggio con arresto automatico alla pressione esatta'
+  - 'Ricariche di pressione in piena stagione senza trascinare cavi'
+ai_specs:
+  models: 'HT-790 / HT-790D / HT-790Plus'
+  pressure_range: '0-16 PSI con arresto automatico'
+  flow_rate: '350 L/min (alto volume) / 70 L/min (alta pressione)'
+  battery: 'Batteria ricaricabile agli ioni di litio da 11,1 V 6000 mAh'
+  power_source: 'Senza filo — non richiede presa'
+  warranty: '1 anno di garanzia'
+ai_comparison: "Rispetto alle pompe di rete, va dove va la piscina. Rispetto a quelle manuali, il flusso a due stadi e l'arresto automatico portano le pareti alle specifiche complete senza allenamento né manometro."
+ai_faq:
+  - q: 'Gonfia completamente una piscina drop-stitch?'
+    a: 'Sì. Il campo 0-16 PSI con la modalità alta pressione da 70 L/min rifinisce le pareti drop-stitch fino alla rigidità completa, con arresto automatico alla pressione fissata.'
+  - q: 'Quanti gonfiaggi per carica?'
+    a: "La batteria da 11,1 V 6000 mAh è dimensionata per un montaggio completo della piscina più ricariche di pressione con una sola carica — l'autonomia dipende dalla taglia della piscina e dalla pressione target."
+specs:
+  - label: 'Modelli'
+    value: 'HT-790 / HT-790D / HT-790Plus'
+  - label: 'Campo di pressione'
+    value: '0-16 PSI con arresto automatico'
+  - label: 'Flusso'
+    value: '350 L/min (alto volume) / 70 L/min (alta pressione)'
+  - label: 'Batteria'
+    value: 'Batteria ricaricabile agli ioni di litio da 11,1 V 6000 mAh'
+  - label: 'Alimentazione'
+    value: 'Senza filo — non richiede presa'

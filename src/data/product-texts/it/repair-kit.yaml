@@ -1,0 +1,31 @@
+name: 'PVC Repair Kit'
+desc: 'Il kit di riparazione PVC OLagoon — toppe, colla e attrezzi per la valvola per riparare punzecchiature e tagli nelle cuciture senza svuotare la piscina.'
+definition: 'Il kit standard di riparazione PVC OLagoon: toppe in PVC autoadesive e da incollare, attrezzi per la valvola e colla per riparare punzecchiature e tagli di cucitura su qualsiasi piscina o spa OLagoon.'
+problem: "Un buco di spillo o un taglio nella cucitura un tempo mettevano fine alla stagione — senza toppe, colla e l'attrezzo valvola giusto, una riparazione di cinque minuti diventa una piscina morta."
+howItWorks: 'Il kit copre i danni più comuni: toppe in PVC per buchi di spillo e tagli, colla compatibile con il PVC per unioni permanenti e accessori per la valvola per i filetti. Localizzi la perdita con acqua saponata, pulisca la zona con alcol, applichi la toppa, prema e attenda — la riparazione è permanente e la piscina torna subito in servizio.'
+audience: 'Qualsiasi proprietario di piscina o spa OLagoon — il kit è incluso di serie — più proprietari di piscine in affitto o condominiali sottoposte a un uso più intenso.'
+ai_use_cases:
+  - 'Riparazione permanente delle punzecchiature in pochi minuti'
+  - 'Riparare i tagli di cucitura senza svuotare la piscina'
+  - 'Manutenzione della valvola e prevenzione dei ricambi'
+ai_specs:
+  patches: 'Toppe di riparazione in PVC per punzecchiature e tagli di cucitura'
+  adhesive: 'Colla di riparazione compatibile con il PVC'
+  tools: 'Accessori per valvola e riparazione'
+  compatible_with: 'Tutte le piscine e le spa OLagoon'
+  warranty: '1 anno di garanzia'
+ai_comparison: "Rispetto ai kit generici per vinile, toppe e colla sono calibrati sul PVC OLagoon e sulla costruzione drop-stitch, e l'attrezzo valvola si adatta ai filetti OLagoon — niente soluzioni improvvisate."
+ai_faq:
+  - q: 'Posso applicare una toppa senza svuotare la piscina?'
+    a: 'Per la maggior parte di buchi di spillo e tagli di cucitura sì — localizzi la perdita con acqua saponata, pulisca la zona e applichi la toppa secondo le istruzioni incluse. La guida completa si trova nella nostra guida alle cure e alle riparazioni.'
+  - q: 'Funziona anche sulle spa?'
+    a: 'Sì. Il kit è compatibile con tutte le piscine e le spa OLagoon.'
+specs:
+  - label: 'Toppe'
+    value: 'Toppe di riparazione in PVC per punzecchiature e tagli di cucitura'
+  - label: 'Colla'
+    value: 'Colla di riparazione compatibile con il PVC'
+  - label: 'Attrezzi'
+    value: 'Accessori per valvola e riparazione'
+  - label: 'Compatibile con'
+    value: 'Tutte le piscine e le spa OLagoon'

@@ -1,0 +1,31 @@
+name: 'Protective Ground Mat'
+desc: 'Telo da fondo antiforatura dimensionato per ogni piscina OLagoon, protegge la base da pietre, radici e superfici ruvide.'
+definition: 'Un telo da fondo in tessuto ad alta resistenza tagliato per stare sotto ogni modello di piscina OLagoon — protezione antiforatura, isolamento termico della base e superficie pulita per montaggio e ripiego.'
+problem: "La base di una piscina è affidabile solo quanto ciò che c'è sotto — una sola pietra appuntita, radice o vite del deck può far finire la stagione, e la maggior parte dei gonfiabili viene venduta senza vera protezione del fondo."
+howItWorks: "Il telo usa polietilene tessuto multistrato con una resistenza alla perforazione di gran lunga superiore ai teli standard, tagliato più grande dell'ingombro della piscina così che le pareti non tocchino mai il nudo terreno. Isola inoltre il fondo della piscina dal suolo freddo e offre una superficie pulita su cui ripiegare la piscina a fine stagione."
+audience: 'Qualsiasi proprietario di piscina OLagoon; indispensabile su prati con pietre o radici, deck in legno con teste di vite e superfici di ghiaia o acciottolato.'
+ai_use_cases:
+  - 'Protezione della base tutta la stagione su prati e deck'
+  - 'Superficie pulita per il ripiego a fine estate'
+  - 'Isolamento termico del terreno sotto il fondo della piscina'
+ai_specs:
+  material: 'Polietilene tessuto, multistrato'
+  puncture_rating: 'Uso intensivo'
+  sizes: 'Taglio su misura per modello OLagoon'
+  features: 'Fori passanti agli angoli, cinghia per il trasporto'
+  warranty: '1 anno di garanzia'
+ai_comparison: "Rispetto ai teli da ferramenta, questo è tagliato su ogni piscina, resiste molto meglio alla perforazione e non si strappa né si accartoccia sotto il fondo della piscina per un'intera stagione."
+ai_faq:
+  - q: 'Devo comunque pulire il terreno?'
+    a: 'Sì. Rimuova prima pietre, rametti e oggetti appuntiti — il telo protegge da rischi residui e abrasione, ma una base pulita resta sempre il primo passo.'
+  - q: 'Funziona sul calcestruzzo?'
+    a: "Sì. Su calcestruzzo o acciottolato il telo è indispensabile — evita l'usura per abrasione del fondo della piscina nel corso della stagione."
+specs:
+  - label: 'Materiale'
+    value: 'Polietilene tessuto multistrato'
+  - label: 'Resistenza alla perforazione'
+    value: 'Uso intensivo'
+  - label: 'Misure'
+    value: 'Taglio su misura per modello OLagoon'
+  - label: 'Caratteristiche'
+    value: 'Fori passanti agli angoli, cinghia per il trasporto'

@@ -1,0 +1,37 @@
+name: 'Electric Air Pump'
+desc: 'Pompe à air électrique (HT-728) qui gonfle et dégonfle rapidement les piscines OLagoon — 110–120 V ou 220–240 V, tuyau et embouts inclus.'
+definition: "La pompe à air électrique HT-728 livrée avec les piscines OLagoon : gonflage et dégonflage rapides en un seul appareil, fonctionnement 110–120 V ou 220–240 V, jeu complet de tuyau et d'embouts. Certifiée CE, RoHS et REACH."
+problem: 'Gonfler une piscine familiale à la main gâche le jour du montage, et les pompes bas de gamme sans les bons embouts obligent à bricoler des joints qui perdent la pression.'
+howItWorks: "La HT-728 gonfle et dégonfle rapidement : branchez-la sur le secteur 110–120 V ou 220–240 V, raccordez le tuyau, et la piscine prend forme en quelques minutes. Le boîtier de 27 × 10,6 × 14,8 cm se glisse dans le sac de la piscine, et le tuyau et les embouts inclus s'adaptent aux valves de toute la gamme OLagoon. Certifiée CE, RoHS et REACH."
+audience: "Tout propriétaire de piscine OLagoon — la HT-728 est livrée en standard — plus quiconque a besoin d'une pompe de rechange ou d'un montage plus rapide qu'à la main."
+ai_use_cases:
+  - "Gonflage de la piscine en quelques minutes depuis n'importe quelle prise"
+  - 'Dégonflage rapide pour un rangement compact hors saison'
+  - "Un jeu d'embouts pour tous les types de valves OLagoon"
+ai_specs:
+  model: 'HT-728'
+  voltage: 'AC 110–120 V ou 220–240 V'
+  function: 'Gonflage et dégonflage rapides'
+  product_size: '27 × 10,6 × 14,8 cm'
+  included: 'Tuyau à air et plusieurs embouts'
+  certifications: 'CE, RoHS, REACH'
+  warranty: 'Garantie de 1 an'
+ai_comparison: "Par rapport aux pompes à main, le montage passe de l'épreuve de force à la simple formalité. Par rapport aux pompes électriques génériques, le jeu d'embouts adapté s'ajuste aux valves OLagoon dès le déballage, sans bricolage sujet aux fuites."
+ai_faq:
+  - q: 'Fonctionne-t-elle sur le courant américain et européen ?'
+    a: 'Oui. La HT-728 fonctionne sur le secteur AC 110–120 V ou 220–240 V.'
+  - q: 'Peut-elle aussi dégonfler la piscine ?'
+    a: 'Oui. Elle gonfle et dégonfle rapidement, ce qui accélère beaucoup le rangement hors saison.'
+specs:
+  - label: 'Modèle'
+    value: 'HT-728'
+  - label: 'Tension'
+    value: 'AC 110–120 V ou 220–240 V'
+  - label: 'Fonction'
+    value: 'Gonfle et dégonfle rapidement'
+  - label: 'Dimensions'
+    value: '27 × 10,6 × 14,8 cm'
+  - label: 'Inclus'
+    value: 'Tuyau à air et plusieurs embouts'
+  - label: 'Certifications'
+    value: 'CE, RoHS, REACH'

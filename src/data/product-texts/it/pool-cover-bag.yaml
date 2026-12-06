@@ -1,0 +1,31 @@
+name: 'Pool Cover & Storage Bag'
+desc: 'Copertura piscina su misura più robusta borsa per la conservazione — tiene fuori lo sporco mentre la piscina è montata e la protegge ripiegata nella bassa stagione.'
+definition: "Il set standard OLagoon di copertura e borsa per la conservazione: una copertura su misura che tiene foglie e sporco fuori dall'acqua mentre la piscina è montata, e una robusta borsa per il trasporto che protegge la piscina ripiegata durante la bassa stagione."
+problem: "Una piscina scoperta raccoglie foglie, polline e insetti durante la notte — e una piscina riposta alla bell'e meglio nel capanno accumula graffi e buchi per tutto l'inverno."
+howItWorks: "Due pezzi coprono entrambe le metà della proprietà: la copertura su misura sta sopra tra i bagni e tiene lo sporco fuori dall'acqua, e la robusta borsa per la conservazione accoglie la piscina sgonfiata e ripiegata durante la bassa stagione, proteggendo la copertura in PVC durante trasporto e conservazione. Entrambe sono su misura per ogni modello di piscina OLagoon."
+audience: "Qualsiasi proprietario di piscina OLagoon — il set è incluso di serie con la piscina — più chi ha bisogno di un ricambio dopo l'esposizione UV di stagioni di utilizzo."
+ai_use_cases:
+  - "Tenere l'acqua pulita dallo sporco tra i bagni"
+  - "Proteggere la piscina ripiegata durante l'inverno"
+  - 'Trasporto pulito per affitti e montaggi stagionali'
+ai_specs:
+  cover: 'Copertura piscina OLagoon su misura — tiene fuori foglie, sporco e insetti'
+  storage_bag: 'Robusta borsa per il trasporto della piscina sgonfiata e ripiegata'
+  fit: 'Su misura per ogni modello di piscina OLagoon'
+  use: 'Copertura durante la stagione; borsa per la bassa stagione'
+  warranty: '1 anno di garanzia'
+ai_comparison: 'Rispetto a teli e borse generici, entrambi i pezzi sono tagliati sulle misure esatte OLagoon — niente bordi del telo che sfreghino né borse che restano 30 cm corte dopo il ripiego.'
+ai_faq:
+  - q: 'Mi servono entrambi?'
+    a: "Svolgono compiti diversi: la copertura tiene lo sporco fuori dall'acqua durante la stagione e la borsa protegge la piscina ripiegata in bassa stagione. Entrambe sono incluse di serie con le piscine OLagoon."
+  - q: 'La copertura si adatta al mio modello?'
+    a: 'Sì. Coperture e borse sono su misura per ogni modello di piscina OLagoon — ordinate insieme alla sua piscina, tutto combacia esattamente.'
+specs:
+  - label: 'Copertura'
+    value: 'Copertura piscina OLagoon su misura — tiene fuori foglie, sporco e insetti'
+  - label: 'Borsa per la conservazione'
+    value: 'Robusta borsa per il trasporto della piscina sgonfiata e ripiegata'
+  - label: 'Vestibilità'
+    value: 'Su misura per ogni modello di piscina OLagoon'
+  - label: 'Uso'
+    value: 'Copertura durante la stagione; borsa per la conservazione in bassa stagione'

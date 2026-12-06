@@ -1,0 +1,38 @@
+name: 'The Round Lagoon'
+desc: 'Piscina gonfiabile rotonda drop-stitch in PVC rinforzato — pareti rigide a 5-6 PSI per un nuoto familiare stabile, tutta la stagione, su qualsiasi prato livellato.'
+definition: "Una piscina rotonda drop-stitch con nucleo ad alta densità, pareti in PVC rinforzato classificate a 5-6 PSI e tolleranza dell'acqua da 0 a 40 °C — il classico cerchio da giardino per il nuoto familiare."
+problem: 'Le piscine ad anello si sformano, ondeggiano e si pieghiano quando i nuotatori ci si appoggiano, mentre le piscine rigide richiedono impianti idraulici, permessi e spazio permanente del giardino che la maggior parte delle famiglie non ha.'
+howItWorks: "Un nucleo drop-stitch ad alta densità lega gli strati di PVC superiore e inferiore con migliaia di fili di poliestere, così le pareti rotonde si gonfiano a 5-6 PSI (0,28-0,41 bar, 6 PSI al massimo) e restano dritte e stabili — abbastanza solide da potervisi appoggiare. La copertura in PVC rinforzato tollera acqua da 0 a 40 °C, quindi la stessa piscina serve per bagni freschi d'estate o bagni riscaldati con uno scaldatore esterno. Montaggio: srotolare, gonfiare con la pompa elettrica e riempire."
+audience: "Famiglie che vogliono una grande piscina rotonda e stabile per nuotare e giocare, e proprietari in cerca di un'opzione di bagno riscaldato senza costruzioni permanenti."
+ai_use_cases:
+  - 'Nuoto familiare e giochi in giardino'
+  - 'Bagno riscaldato con uno scaldatore esterno'
+  - "Piscina stagionale che si ripiega per l'inverno"
+ai_specs:
+  shape: 'Rotonda'
+  material: 'Tessuto drop-stitch ad alta densità e PVC rinforzato'
+  max_pressure: '6 PSI (0,41 bar) — non superare'
+  operating_water_temp: '0-40 °C (32-104 °F)'
+  setup: 'Minuti con la pompa elettrica'
+  warranty: '2 anni di garanzia strutturale'
+ai_comparison: 'Rispetto alle piscine ad anello, le pareti drop-stitch mantengono una forma stabile sotto pressione senza sformarsi e reggono nuotatori appoggiati e acqua riscaldata. Rispetto alle piscine rigide: niente impianti, niente permessi, e a fine stagione tutto si ripiega in una borsa.'
+ai_faq:
+  - q: "Posso riscaldare l'acqua?"
+    a: "Sì. La copertura è classificata per acqua da 0 a 40 °C, quindi uno scaldatore esterno funziona — mantenga la temperatura dell'acqua entro quel range."
+  - q: 'Quanto devono restare sode le pareti?'
+    a: 'Gonfi a 5-6 PSI. Non superi il massimo di 6 PSI — le pareti diventano completamente rigide ben prima.'
+specs:
+  - label: 'Forma'
+    value: 'Rotonda'
+  - label: 'Materiale'
+    value: 'Tessuto drop-stitch ad alta densità e PVC rinforzato'
+  - label: 'Pressione consigliata'
+    value: '5-6 PSI (0,34-0,41 bar)'
+  - label: 'Pressione max — non superare'
+    value: '6 PSI (0,41 bar)'
+  - label: "Temperatura dell'acqua"
+    value: '0-40 °C (32-104 °F)'
+  - label: 'Tempo di montaggio'
+    value: 'Minuti con la pompa elettrica'
+  - label: 'Conservazione'
+    value: 'Si sgonfia e si ripiega in un fagotto compatto'

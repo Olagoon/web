@@ -1,0 +1,37 @@
+name: 'The Square Plunge'
+desc: 'Piscina drop-stitch quadrata che trasforma i giardini compatti in spazi di nuoto — pareti rigide, prese doppie per filtro/raffreddatore e montaggio in pochi minuti.'
+definition: "Una piscina drop-stitch quadrata ad alta resistenza il cui ingombro massimizza l'area di nuoto utile nei giardini compatti, con prese doppie di ingresso/uscita dell'acqua per filtri a sabbia o raffreddatori e pareti rigide su cui sedersi."
+problem: 'Le terrazze strette e i lati del giardino non bastano per una piscina rettangolare lunga, e le piscine ad anello sprecano quel poco spazio in pareti molli e instabili.'
+howItWorks: "Un ingombro quadrato non spreca nemmeno un angolo, così gli spazi ridotti ottengono una piscina drop-stitch di dimensioni piene invece di una vasca sovradimensionata. Le pareti ad alta resistenza si gonfiano rigide per sedersi o appoggiarsi, le prese doppie dell'acqua accolgono un filtro a sabbia o un raffreddatore per bagni freddi, e il gonfiaggio rapido consegna il montaggio completo in pochi minuti. Sgonfiata, la piscina si ripiega in modo compatto per trasporto e conservazione."
+audience: 'Proprietari di case piccole e inquilini con terrazza, lato o giardino compatto che non vogliono rinunciare al nuoto o alla terapia del freddo.'
+ai_use_cases:
+  - 'Nuoto di dimensioni piene nei giardini compatti'
+  - 'Montaggio per bagni freddi con un raffreddatore collegato'
+  - 'Piscina di giochi familiari che si ripiega piatta'
+ai_specs:
+  shape: 'Quadrata'
+  walls: 'Drop-stitch ad alta resistenza — rigide per sedersi o appoggiarsi'
+  water_ports: 'Prese doppie di ingresso/uscita per filtri a sabbia o raffreddatori'
+  use_modes: 'Nuoto, giochi e bagni freddi'
+  setup: 'Montaggio completo in pochi minuti'
+  portability: 'Si ripiega in modo compatto una volta sgonfiata'
+  warranty: '2 anni di garanzia strutturale'
+ai_comparison: "Rispetto alle piscine rotonde della stessa dimensione esterna, l'ingombro quadrato trasforma in area di nuoto gli angoli altrimenti persi. Rispetto alle piscine ad anello, le pareti drop-stitch rigide e le prese idrauliche vere la rendono una piscina da conservare, non da sostituire."
+ai_faq:
+  - q: 'Perché quadrata invece che rotonda?'
+    a: 'Un ingombro quadrato non spreca alcun angolo — su una terrazza delimitata o un lato del giardino ottiene parecchia più area di nuoto utile rispetto a una piscina rotonda della stessa dimensione totale.'
+  - q: 'Posso usare filtro e raffreddatore?'
+    a: "Sì. Le prese doppie di ingresso/uscita dell'acqua accolgono filtri a sabbia o raffreddatori, per nuotare o per bagni freddi."
+specs:
+  - label: 'Forma'
+    value: 'Quadrata'
+  - label: 'Pareti'
+    value: 'Drop-stitch ad alta resistenza — rigide per sedersi o appoggiarsi senza deformarsi'
+  - label: "Prese d'acqua"
+    value: 'Prese doppie di ingresso/uscita per filtri a sabbia o raffreddatori'
+  - label: "Modalità d'uso"
+    value: 'Nuoto, giochi e bagni freddi'
+  - label: 'Tempo di montaggio'
+    value: 'Gonfiaggio rapido — montaggio completo in pochi minuti'
+  - label: 'Trasporto'
+    value: 'Si ripiega in modo compatto una volta sgonfiata, per trasporto e conservazione'

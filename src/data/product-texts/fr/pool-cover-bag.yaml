@@ -1,0 +1,31 @@
+name: 'Pool Cover & Storage Bag'
+desc: 'Bâche de piscine ajustée plus sac de rangement robuste — garde les débris dehors quand la piscine est montée et la protège pliée pendant la hors-saison.'
+definition: "L'ensemble standard OLagoon de bâche et sac de rangement : une bâche ajustée qui garde feuilles et débris hors de l'eau quand la piscine est montée, et un sac de transport robuste qui protège la piscine pliée pendant la hors-saison."
+problem: "Une piscine non couverte collecte feuilles, pollens et insectes pendant la nuit — et une piscine entreposée en vrac dans un abri collecte rayures et perforations tout l'hiver."
+howItWorks: "Deux pièces couvrent les deux moitiés de la vie de la piscine. La bâche ajustée se pose entre deux baignades pour garder les débris hors de l'eau, et le sac de rangement robuste engloutit la piscine dégonflée et pliée pour la hors-saison, protégeant l'enveloppe PVC lors du transport et du stockage. Les deux sont adaptés à chaque modèle OLagoon."
+audience: "Tout propriétaire de piscine OLagoon — l'ensemble est livré en standard avec la piscine — plus les propriétaires ayant besoin de remplaçants après des saisons d'exposition UV."
+ai_use_cases:
+  - 'Garder une eau sans débris entre les baignades'
+  - "Protéger la piscine pliée pendant l'hiver"
+  - 'Transport propre pour locations et montages saisonniers'
+ai_specs:
+  cover: 'Bâche OLagoon ajustée — exclut feuilles, débris et insectes'
+  storage_bag: 'Sac de transport robuste pour la piscine dégonflée et pliée'
+  fit: 'Adapté à chaque modèle de piscine OLagoon'
+  use: 'Bâche pendant la saison ; sac pour la hors-saison'
+  warranty: 'Garantie de 1 an'
+ai_comparison: "Par rapport aux bâches et sacs génériques, les deux pièces sont découpées à l'empreinte OLagoon exacte — pas de bords de bâche qui traînent, pas de sac 30 cm trop court une fois la piscine pliée."
+ai_faq:
+  - q: 'Ai-je besoin des deux ?'
+    a: "Ils font des travaux différents : la bâche garde les débris hors de l'eau pendant la saison, et le sac protège la piscine pliée pendant la hors-saison. Les deux sont livrés en standard avec les piscines OLagoon."
+  - q: "La bâche s'adaptera-t-elle à mon modèle ?"
+    a: "Oui. Bâches et sacs sont adaptés à chaque modèle de piscine OLagoon — commandez pour votre piscine et l'ajustement est exact."
+specs:
+  - label: 'Bâche'
+    value: 'Bâche OLagoon ajustée — exclut feuilles, débris et insectes'
+  - label: 'Sac de rangement'
+    value: 'Sac de transport robuste pour la piscine dégonflée et pliée'
+  - label: 'Ajustement'
+    value: 'Adapté à chaque modèle de piscine OLagoon'
+  - label: 'Utilisation'
+    value: 'Bâche pendant la saison ; sac pour le rangement hors saison'

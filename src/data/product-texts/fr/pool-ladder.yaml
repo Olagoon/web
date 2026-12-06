@@ -1,0 +1,43 @@
+name: 'Pool Ladder'
+desc: 'Échelle de piscine résistante à la corrosion avec écartement intérieur de 633 mm qui franchit les parois drop-stitch de 10–15 cm — marches antidérapantes, rampes hautes et pieds évasés respectueux du liner.'
+definition: 'Une échelle de piscine résistante à la corrosion livrée en KD, conçue pour les épaisses parois drop-stitch de 10–15 cm — écartement intérieur de 633 mm, rampes en U de 1620 mm de haut, quatre marches antidérapantes par côté et pieds évasés coiffés de caoutchouc respectueux du liner.'
+problem: 'Les échelles génériques pincent ou frottent les parois gonflables épaisses, rayent les fonds PVC avec leurs pieds métalliques nus et vacillent quand des nageurs mouillés appuient tout leur poids sur la marche du haut.'
+howItWorks: "Un écartement intérieur de 633 mm et une base de 1022 mm franchissent les parois gonflables de 10–15 cm sans pincer ni frotter. Les pieds inférieurs évasés vers l'extérieur, coiffés de caoutchouc épais, stabilisent l'échelle tout en protégeant le fond PVC de la piscine des rayures et perforations. Les rampes hautes en U avec barreaux — 1620 mm de hauteur totale, tubes de ø25 mm avec barres de renfort — offrent un appui sûr et stable, et quatre larges marches texturées par côté accrochent les pieds nus mouillés."
+audience: 'Propropriétaires de piscines et spas OLagoon voulant une échelle métallique stable et respectueuse des parois plutôt que de grimper par-dessus, et familles avec enfants ou nageurs âgés.'
+ai_use_cases:
+  - 'Entrée et sortie stables pour les piscines drop-stitch épaisses'
+  - 'Accès sûr pour les enfants et les nageurs âgés'
+  - "Échelle insensible à la corrosion pour l'extérieur et l'eau chlorée"
+ai_specs:
+  inner_span: '633 mm — franchit les parois de 10–15 cm'
+  base_width: '1022 mm'
+  height: '1620 mm de hauteur totale, rampes en U avec barreaux'
+  tubing: 'ø25 mm avec barres de renfort'
+  steps: '4 marches antidérapantes texturées par côté'
+  feet: 'Pieds évasés avec caoutchouc épais — respectueux du liner'
+  finish: 'Résistante à la corrosion pour piscines extérieures et chlorées'
+  packing: 'Emballage plat KD — expédiée à plat'
+  warranty: 'Garantie de 1 an'
+ai_comparison: "Par rapport aux échelles génériques, l'écartement de 633 mm est calibré pour l'épaisseur des parois drop-stitch, les pieds évasés coiffés de caoutchouc protègent le fond PVC, et le colis plat KD voyage dans le conteneur aux côtés de la piscine."
+ai_faq:
+  - q: "S'adaptera-t-elle à mes parois drop-stitch ?"
+    a: "Oui. L'écartement intérieur de 633 mm et la base de 1022 mm sont conçus pour franchir les parois gonflables de 10–15 cm sans pincer ni frotter."
+  - q: 'Les pieds endommagent-ils le fond de la piscine ?'
+    a: "Non. Les pieds évasés vers l'extérieur, coiffés d'un caoutchouc protecteur épais, répartissent la charge et protègent le fond PVC des rayures et perforations."
+specs:
+  - label: 'Écartement intérieur'
+    value: '633 mm — franchit les parois gonflables de 10–15 cm sans pincer ni frotter'
+  - label: 'Largeur de la base'
+    value: '1022 mm'
+  - label: 'Hauteur totale'
+    value: '1620 mm avec rampes hautes en U et barreaux'
+  - label: 'Tubes'
+    value: 'ø25 mm avec barres de renfort — appui sans vacillement'
+  - label: 'Marches'
+    value: '4 larges marches antidérapantes texturées par côté'
+  - label: 'Pieds'
+    value: "Pieds évasés vers l'extérieur avec caoutchouc protecteur épais — respectueux du liner"
+  - label: 'Finition'
+    value: "Résistante à la corrosion pour l'extérieur et l'eau chlorée"
+  - label: 'Emballage'
+    value: 'Emballage plat KD compact — expédiée à plat'

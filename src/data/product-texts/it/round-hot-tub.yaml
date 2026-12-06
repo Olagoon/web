@@ -1,0 +1,37 @@
+name: 'The Round Hot Tub'
+desc: "Spa gonfiabile rotonda con pareti rigide extra spesse da 15 cm, sedute sociali integrate a 360° e fondo isolato da 5 mm — bagno caldo a circolazione vorticosa e bagno freddo in un'unica vasca."
+definition: "Una spa gonfiabile rotonda drop-stitch con pareti rigide rinforzate da 15 cm, fondo isolato termico da 5 mm, sedute curve ergonomiche integrate in disposizione sociale a 360° e circolazione dell'acqua a vortice senza angoli per un riscaldamento e una filtrazione uniformi."
+problem: 'Le spa gonfiabili con sedute sfalsate staccabili e pareti molli sembrano fragili al bordo, fanno sedere gli utenti in fila invece che in cerchio e scaldano in modo disomogeneo con zone morte dietro le sedute.'
+howItWorks: "Le pareti drop-stitch rinforzate extra spesse da 15 cm distribuiscono la pressione in modo uniforme lungo i 360°, offrendo un appoggio del bordo solido come una roccia, un largo bracciolo e una migliore ritenzione termica delle pareti laterali. Il fondo isolato termico da 5 mm integrato blocca il freddo del terreno, accelera il riscaldamento e ammorbidisce ogni passo. Le sedute curve integrate non galleggianti circondano il perimetro in una disposizione faccia a faccia a 360°, e l'interno rotondo senza angoli genera una circolazione a vortice delicata — riscaldamento e filtrazione uniformi, zero zone morte. Pronta per il calore da spa e per i bagni freddi."
+audience: 'Famiglie e padroni di casa che vogliono una spa sociale faccia a faccia, e appassionati di bagni a quattro stagioni che vogliono un calore uniforme senza zone morte.'
+ai_use_cases:
+  - 'Bagni sociali faccia a faccia con amici e famiglia'
+  - 'Spa a quattro stagioni su verande chiuse e terrazze'
+  - 'Bagno caldo a circolazione vorticosa o bagno freddo'
+ai_specs:
+  shape: 'Rotonda'
+  walls: 'Pareti rigide drop-stitch extra spesse da 15 cm — distribuzione della pressione a 360°, largo bracciolo'
+  floor: 'Fondo isolato termico in alta densità da 5 mm'
+  seats: 'Sedute curve ergonomiche integrate non galleggianti — disposizione sociale a 360°'
+  circulation: 'Flusso a vortice senza angoli — riscaldamento e filtrazione uniformi, zero zone morte'
+  use_modes: 'Riscaldamento da spa calda e bagni freddi'
+  warranty: '2 anni di garanzia strutturale'
+ai_comparison: "Rispetto alle spa quadrate o rettangolari, l'interno rotondo fa sedere tutti faccia a faccia ed elimina le zone morte degli angoli — l'acqua si scalda e si filtra in modo uniforme. Le pareti da 15 cm e il bracciolo sembrano solidi sotto le braccia appoggiate, non molli come i bordi delle spa gonfiabili standard."
+ai_faq:
+  - q: 'Quante persone possono sedersi?'
+    a: "La disposizione di sedute curve a 360° circonda l'intero perimetro, così l'intera tinozza si vive faccia a faccia — la capienza dipende dalla taglia scelta, con tutti dentro la conversazione."
+  - q: 'Perché rotonda per una spa?'
+    a: "Un interno senza angoli crea una circolazione a vortice delicata — l'acqua si scalda e si filtra in modo uniforme senza zone morte, e le sedute integrate mettono tutti dentro la conversazione."
+specs:
+  - label: 'Forma'
+    value: 'Rotonda'
+  - label: 'Pareti'
+    value: 'Pareti rigide drop-stitch extra spesse da 15 cm — distribuzione uniforme della pressione a 360°, appoggio del bordo solido, largo bracciolo'
+  - label: 'Fondo'
+    value: 'Isolamento termico in alta densità da 5 mm — blocca il freddo del terreno, accelera il riscaldamento, ammorbidisce i passi'
+  - label: 'Sedute'
+    value: 'Sedute curve ergonomiche integrate non galleggianti — disposizione faccia a faccia a 360°'
+  - label: 'Circolazione'
+    value: 'Interno rotondo senza angoli che favorisce il flusso a vortice — riscaldamento e filtrazione uniformi, zero zone morte'
+  - label: "Modalità d'uso"
+    value: 'Riscaldamento da spa calda e bagni freddi'

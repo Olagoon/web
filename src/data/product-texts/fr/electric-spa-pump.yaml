@@ -1,0 +1,31 @@
+name: 'Electric SPA Pump'
+desc: "Pompe de spa électrique tout-en-un qui chauffe, filtre et fait circuler les spas OLagoon — avec un modèle WiFi pilotable depuis l'app."
+definition: 'Une pompe de spa électrique tout-en-un pour les spas OLagoon, avec raccords chauffage, vague et filtre, livrée avec tuyaux de raccordement, tuyau de vague gonflable et tuyau de vidange. Disponible en modèles standard et WiFi pilotés par app.'
+problem: "Un spa sans gestion de l'eau adaptée n'est qu'un grand seau — leurs propriétaires jonglent avec des chauffages, filtres et pompes de circulation séparés jamais conçus pour fonctionner ensemble."
+howItWorks: "Un seul appareil chauffe, filtre et fait circuler. Les raccords dédiés chauffage, vague et filtre se branchent directement dans les ports du spa, un tuyau de vague gonflable ajoute un courant de massage doux, et les tuyaux de raccordement et le tuyau de vidange inclus bouclent le circuit. Le modèle LQ177WIFI ajoute le pilotage par app : l'eau atteint la température avant même que vous ne sortiez."
+audience: "Propriétaires des spas Rectangle, Square et Round OLagoon voulant une gestion de l'eau adaptée et conforme à la garantie — et toute personne voulant lancer le chauffage depuis son téléphone."
+ai_use_cases:
+  - 'Chauffage et filtration adaptés pour les spas'
+  - 'Courant de massage par le tuyau de vague gonflable'
+  - "Préchauffage piloté depuis l'app avec le modèle WiFi"
+ai_specs:
+  models: 'LQ177 / LQ177WIFI (pilotage par app)'
+  connectors: 'Raccords chauffage, vague et filtre'
+  included: 'Tuyaux de raccordement, tuyau de vague gonflable, tuyau de vidange'
+  compatible_with: 'Spas OLagoon Rectangle, Square et Round'
+  warranty: 'Garantie de 1 an'
+ai_comparison: "Par rapport à un assemblage de chauffages et pompes séparés, voici un système adapté avec les bons raccords pour les ports OLagoon — et le modèle WiFi ajoute un contrôle du chauffage à distance qu'aucune installation générique n'égale."
+ai_faq:
+  - q: 'Quelle différence entre les deux modèles ?'
+    a: 'Le LQ177 se pilote à la pompe ; le LQ177WIFI ajoute le pilotage par app, pour lancer le chauffage à distance avant de sortir.'
+  - q: 'Fonctionne-t-elle avec tous les spas OLagoon ?'
+    a: 'Oui. Les raccords chauffage, vague et filtre correspondent aux doubles ports des spas OLagoon Rectangle, Square et Round.'
+specs:
+  - label: 'Modèles'
+    value: 'LQ177 / LQ177WIFI (pilotage par app)'
+  - label: 'Connecteurs'
+    value: 'Raccord chauffage, raccord vague, raccord filtre'
+  - label: 'Inclus'
+    value: 'Tuyaux de raccordement, tuyau de vague gonflable, tuyau de vidange'
+  - label: 'Compatibilité'
+    value: 'Spas OLagoon Rectangle, Square et Round'

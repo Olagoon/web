@@ -1,0 +1,31 @@
+name: 'Electric SPA Pump'
+desc: 'Pompa per spa elettrica tutto-in-uno che scalda, filtra e fa circolare le spa OLagoon — con modello WiFi controllabile da app.'
+definition: 'Una pompa per spa elettrica tutto-in-uno per le spa OLagoon, con attacchi per scaldatore, idromassaggio e filtro, fornita con tubi di collegamento, tubo idromassaggio gonfiabile e manichetta di scarico. Disponibile nei modelli standard e WiFi con controllo da app.'
+problem: "Una spa senza una gestione dell'acqua su misura è solo un grande secchio — i proprietari si destreggiano tra scaldatori, filtri e pompe di circolazione separati mai progettati per lavorare insieme."
+howItWorks: "Un solo apparecchio scalda, filtra e fa circolare. Gli attacchi dedicati per scaldatore, idromassaggio e filtro si inseriscono direttamente nelle prese della spa, un tubo idromassaggio gonfiabile aggiunge una delicata corrente di massaggio, e i tubi di collegamento e la manichetta di scarico inclusi chiudono il circuito. Il modello LQ177WIFI aggiunge il controllo da app, così l'acqua raggiunge la temperatura prima ancora che lei esca."
+audience: "Proprietari delle spa OLagoon Rectangle, Square e Round che vogliono una gestione dell'acqua su misura e sicura per la garanzia — e chi vuole partire col riscaldamento direttamente dal telefono."
+ai_use_cases:
+  - 'Riscaldamento e filtrazione su misura per le spa'
+  - 'Corrente di massaggio idromassaggio tramite il tubo gonfiabile'
+  - 'Preriscaldamento controllato da app con il modello WiFi'
+ai_specs:
+  models: 'LQ177 / LQ177WIFI (controllo da app)'
+  connectors: 'Attacchi per scaldatore, idromassaggio e filtro'
+  included: 'Tubi di collegamento, tubo idromassaggio gonfiabile, manichetta di scarico'
+  compatible_with: 'Spa OLagoon Rectangle, Square e Round'
+  warranty: '1 anno di garanzia'
+ai_comparison: "Rispetto all'improvvisazione con scaldatori e pompe separate, questo è un sistema su misura con gli attacchi giusti per le prese OLagoon — e il modello WiFi aggiunge un controllo remoto del riscaldamento che le soluzioni generiche non eguagliano."
+ai_faq:
+  - q: 'Qual è la differenza tra i due modelli?'
+    a: 'La LQ177 si comanda direttamente sulla pompa; la LQ177WIFI aggiunge il controllo da app, per avviare il riscaldamento a distanza prima di uscire.'
+  - q: 'Funziona con tutte le spa OLagoon?'
+    a: 'Sì. Gli attacchi per scaldatore, idromassaggio e filtro corrispondono alle prese doppie delle spa OLagoon Rectangle, Square e Round.'
+specs:
+  - label: 'Modelli'
+    value: 'LQ177 / LQ177WIFI (controllo da app)'
+  - label: 'Atacchi'
+    value: 'Attacco scaldatore, attacco idromassaggio, attacco filtro'
+  - label: 'Incluso'
+    value: 'Tubi di collegamento, tubo idromassaggio gonfiabile, manichetta di scarico'
+  - label: 'Compatibile con'
+    value: 'Spa OLagoon Rectangle, Square e Round'

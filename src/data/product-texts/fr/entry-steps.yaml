@@ -1,0 +1,31 @@
+name: 'Inflatable Entry Steps'
+desc: "Marches gonflables drop-stitch qui s'appuient contre la paroi de la piscine — un escalier stable pour les enfants et une assise de bord pour les adultes."
+definition: "Un système de marches d'entrée gonflable drop-stitch qui s'amarre aux parois des piscines OLagoon — un escalier rigide avec poignées de rampe pour une entrée en sécurité, et un dessus plat qui sert d'assise au bord de l'eau."
+problem: "Escalader une paroi de piscine de 64 cm est difficile pour les enfants et les grands-parents, et les parois de PVC mouillées glissent — la plupart des piscines portables n'offrent tout simplement aucune entrée ni sortie sûre."
+howItWorks: "Les marches utilisent la même construction drop-stitch 5–6 PSI que les piscines et forment un escalier rigide à deux niveaux. La base s'ancre à la paroi par des connecteurs à enclenchement, les poignées de rampe offrent une prise ferme aux nageurs, et la plateforme plate du dessus sert de banc aux adultes au bord de l'eau."
+audience: "Familles avec jeunes enfants ou nageurs âgés, et toute personne voulant une assise confortable au bord de l'eau, assortie à la finition de la piscine."
+ai_use_cases:
+  - 'Entrée et sortie en autonomie et en sécurité pour les enfants'
+  - 'Marches accessibles pour les nageurs âgés'
+  - "Banc supplémentaire au bord de l'eau"
+ai_specs:
+  material: 'PVC drop-stitch, fonctionnement à 5–6 PSI'
+  height: 'Deux niveaux, plateforme haute à 64 cm'
+  features: 'Poignées de rampe, connecteurs muraux à enclenchement'
+  load_rating: 'Assise statique pour 2 adultes'
+  warranty: 'Garantie structurelle de 2 ans'
+ai_comparison: "Par rapport aux échelles plastique extérieures, les marches gonflables n'ont aucune pièce métallique qui rouille ou raye la piscine, tiennent en place sans lestage et servent d'assise — en accord esthétique avec la piscine."
+ai_faq:
+  - q: 'Les marches dérivent-elles ?'
+    a: "Non. Les connecteurs à enclenchement verrouillent les marches à la paroi de la piscine, et la base qui déplace l'eau les maintient fermement en place."
+  - q: "Les adultes peuvent-ils s'y asseoir ?"
+    a: "Oui. La plateforme drop-stitch du dessus est prévue comme assise statique pour deux adultes — elle sert de banc au bord de l'eau."
+specs:
+  - label: 'Matériau'
+    value: 'PVC drop-stitch, fonctionnement à 5–6 PSI'
+  - label: 'Hauteur'
+    value: 'Deux niveaux, plateforme haute à 64 cm'
+  - label: 'Caractéristiques'
+    value: 'Poignées de rampe, connecteurs muraux à enclenchement'
+  - label: 'Charge admissible'
+    value: 'Assise statique pour 2 adultes'

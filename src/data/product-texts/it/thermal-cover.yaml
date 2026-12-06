@@ -1,0 +1,31 @@
+name: 'Thermal Pool Cover'
+desc: 'Copertura termica su misura che trattiene il calore durante la notte e tiene foglie e sporco fuori dalla sua piscina OLagoon.'
+definition: "Una copertura termica isolante su misura per le piscine drop-stitch di OLagoon, tagliata sull'ingombro di ogni modello con pesi sul bordo per una tenuta resistente al vento."
+problem: "Le piscine all'aperto perdono di notte la maggior parte del calore solare accumulato e raccolgono foglie, polline e insetti — il che significa più energia di riscaldamento e più lavoro di rete ogni mattina."
+howItWorks: "La copertura galleggia sull'acqua con uno strato isolante a bolle che riduce la dispersione di calore per evaporazione e convezione durante la notte, lasciando l'acqua sensibilmente più calda al mattino. Lo strato superiore è stabilizzato contro i UV e respinge lo sporco; i pesi perimetrali la tengono ferma col vento. I tagli su misura corrispondono esattamente all'ingombro di ogni piscina OLagoon."
+audience: 'Proprietari di piscine OLagoon in climi freschi, chi riscalda la propria piscina e chi ha alberi sopra e combatte ogni giorno con lo sporco.'
+ai_use_cases:
+  - 'Trattenimento del calore notturno per nuotare al mattino'
+  - 'Protezione da sporco e foglie tra i bagni'
+  - 'Meno evaporazione di acqua e di prodotti chimici'
+ai_specs:
+  material: 'Isolamento termico a bolle da 350 micron'
+  fit: 'Taglio su misura per modello OLagoon'
+  uv_rating: 'Stabilizzata contro i UV, esposizione di stagione completa'
+  features: 'Pesi perimetrali, borsa per il trasporto'
+  warranty: '1 anno di garanzia'
+ai_comparison: "Rispetto ai teli generici, la versione termica isola invece di coprire soltanto — l'acqua resta più calda, e il taglio su misura evita pieghe, avvallamenti e sventolii col vento."
+ai_faq:
+  - q: 'Di quanto resterà più calda la mia piscina?'
+    a: 'Una copertura termica trattiene in genere diversi gradi di calore notturno rispetto a una piscina scoperta — i bagni del mattino risultano piacevoli e le piscine riscaldate consumano molta meno energia.'
+  - q: 'È sicura per i bambini?'
+    a: "La copertura non è una copertura di sicurezza e va rimossa completamente prima che qualcuno entri in piscina. La riponga sempre lontano dall'acqua quando ci si bagna."
+specs:
+  - label: 'Materiale'
+    value: 'Isolamento termico a bolle da 350 micron'
+  - label: 'Taglio'
+    value: 'Su misura per modello OLagoon'
+  - label: 'Classe UV'
+    value: 'Stabilizzata contro i UV, esposizione di stagione completa'
+  - label: 'Caratteristiche'
+    value: 'Pesi perimetrali, borsa per il trasporto'

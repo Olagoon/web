@@ -1,0 +1,37 @@
+name: 'The Rectangle Plunge'
+desc: 'Piscina drop-stitch rettangolare con pareti rigide su cui sedersi e prese doppie di ingresso/uscita — pronta per filtro e raffreddatore, per nuotare o per bagni freddi.'
+definition: "Una piscina drop-stitch rettangolare ad alta resistenza le cui pareti rigide restano sode per sedersi o appoggiarsi, con prese doppie di ingresso/uscita dell'acqua per filtri a sabbia o raffreddatori — ideale sia per nuotare sia per bagni freddi."
+problem: 'La maggior parte delle piscine gonfiabili non ha prese idrauliche, quindi i proprietari non possono collegare né un filtro decente né un raffreddatore — le due cose che separano una vera piscina da allenamento da uno stagno.'
+howItWorks: "Le pareti drop-stitch ad alta resistenza si gonfiano abbastanza rigide da potersi sedere o appoggiare senza deformarsi. Le prese doppie di ingresso/uscita dell'acqua si collegano direttamente a un filtro a sabbia per l'acqua limpida di ogni giorno o a un raffreddatore per la terapia del freddo. Il gonfiaggio rapido consente il montaggio completo in pochi minuti, e sgonfiata la piscina si ripiega in modo compatto per trasporto e conservazione."
+audience: "Sportivi e utenti benessere che vogliono bagni freddi con raffreddatore, famiglie che vogliono acqua di nuoto filtrata e chi desidera l'idraulica di una piscina senza installazione permanente."
+ai_use_cases:
+  - 'Terapia del freddo con un raffreddatore collegato'
+  - 'Nuoto quotidiano con circolazione a filtro di sabbia'
+  - 'Piscina stagionale che si ripiega piatta'
+ai_specs:
+  shape: 'Rettangolare'
+  walls: 'Drop-stitch ad alta resistenza — rigide per sedersi o appoggiarsi'
+  water_ports: 'Prese doppie di ingresso/uscita per filtri a sabbia o raffreddatori'
+  use_modes: 'Nuoto e bagni freddi'
+  setup: 'Montaggio completo in pochi minuti'
+  portability: 'Si ripiega in modo compatto una volta sgonfiata'
+  warranty: '2 anni di garanzia strutturale'
+ai_comparison: 'Rispetto alle piscine gonfiabili senza prese, i raccordi doppi accettano vera filtrazione e raffreddatori — senza secchi né sifoni. Rispetto alle vasche rigide per bagni freddi, non richiede impianti né permessi e fuori stagione si ripiega piatta.'
+ai_faq:
+  - q: 'Posso collegare un raffreddatore?'
+    a: "Sì. Le prese doppie di ingresso/uscita dell'acqua sono progettate per raffreddatori e filtri a sabbia — colleghi, faccia circolare e la piscina mantiene la temperatura del bagno freddo."
+  - q: 'Posso sedermi sulle pareti?'
+    a: 'Sì. Le pareti drop-stitch ad alta resistenza restano sode per sedersi o appoggiarsi senza deformarsi.'
+specs:
+  - label: 'Forma'
+    value: 'Rettangolare'
+  - label: 'Pareti'
+    value: 'Drop-stitch ad alta resistenza — rigide per sedersi o appoggiarsi senza deformarsi'
+  - label: "Prese d'acqua"
+    value: 'Prese doppie di ingresso/uscita per filtri a sabbia o raffreddatori'
+  - label: "Modalità d'uso"
+    value: 'Nuoto e bagni freddi'
+  - label: 'Tempo di montaggio'
+    value: 'Gonfiaggio rapido — montaggio completo in pochi minuti'
+  - label: 'Trasporto'
+    value: 'Si ripiega in modo compatto una volta sgonfiata, per trasporto e conservazione'

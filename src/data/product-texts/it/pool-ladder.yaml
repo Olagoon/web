@@ -1,0 +1,43 @@
+name: 'Pool Ladder'
+desc: 'Scala per piscina resistente alla corrosione con luce interna da 633 mm che abbraccia pareti drop-stitch da 10-15 cm — gradini antiscivolo, corrimano alti e piedi stabilizzati rispettosi del fondo.'
+definition: 'Una scala per piscina resistente alla corrosione in imballaggio KD, progettata per pareti drop-stitch spesse da 10-15 cm — luce interna da 633 mm, corrimano a U alti 1620 mm, quattro gradini antiscivolo per lato e piedi stabilizzati con cappucci in gomma delicati sul fondo.'
+problem: 'Le scale generiche pizzicano o sfregano le pareti gonfiabili spesse, graffiano i fondi in PVC con piedi metallici nudi e traballano quando nuotatori bagnati scaricano tutto il peso sul gradino superiore.'
+howItWorks: "Una luce interna da 633 mm e una base da 1022 mm abbracciano le pareti gonfiabili da 10-15 cm senza pizzicarle né sfregarle. Le gambe inferiori stabilizzate verso l'esterno con spessi cappucci in gomma tengono la scala ferma proteggendo al tempo stesso il fondo in PVC dalla piscina da graffi e fori. I corrimano alti a U con traversa — 1620 mm di altezza totale, tubi da ø25 mm con barre di rinforzo — offrono un appoggio saldo senza dondolio, e quattro larghi gradini testurizzati antiscivolo per lato fanno presa sui piedi nudi e bagnati."
+audience: 'Proprietari di piscine e spa OLagoon che preferiscono una scala metallica stabile e sicura allo scavalco delle pareti, e famiglie con bambini o nuotatori anziani.'
+ai_use_cases:
+  - 'Ingresso e uscita stabili per pareti drop-stitch spesse'
+  - 'Accesso sicuro per bambini e nuotatori anziani'
+  - 'Scala a prova di corrosione per esterni e acqua clorata'
+ai_specs:
+  inner_span: '633 mm — abbraccia pareti da 10-15 cm'
+  base_width: '1022 mm'
+  height: '1620 mm di altezza totale, corrimano a U con traversa'
+  tubing: 'ø25 mm con barre di rinforzo'
+  steps: '4 gradini antiscivolo testurizzati per lato'
+  feet: 'Gambe stabilizzate con spessi cappucci in gomma — delicate sul fondo'
+  finish: 'Resistente alla corrosione per piscine esterne e clorate'
+  packing: 'Imballaggio piatto KD — si spedisce piatta'
+  warranty: '1 anno di garanzia'
+ai_comparison: 'Rispetto alle scale generiche, la luce da 633 mm è dimensionata sullo spessore delle pareti drop-stitch, i piedi stabilizzati con gomma proteggono il fondo in PVC, e il collo piatto KD viaggia nel container insieme alla piscina.'
+ai_faq:
+  - q: 'Si adatta alle mie pareti drop-stitch?'
+    a: 'Sì. La luce interna da 633 mm e la base da 1022 mm sono progettate per abbracciare pareti gonfiabili da 10-15 cm senza pizzicarle né sfregarle.'
+  - q: 'I piedi danneggiano il fondo della piscina?'
+    a: "No. Le gambe stabilizzate verso l'esterno con spessi cappucci in gomma distribuiscono il carico e proteggono il fondo in PVC da graffi e fori."
+specs:
+  - label: 'Luce interna'
+    value: '633 mm — abbraccia le pareti gonfiabili da 10-15 cm senza pizzicarle né sfregarle'
+  - label: 'Larghezza della base'
+    value: '1022 mm'
+  - label: 'Altezza totale'
+    value: '1620 mm con corrimano alti a U e traversa'
+  - label: 'Tubi'
+    value: 'ø25 mm con barre di rinforzo — appoggio saldo senza dondolio'
+  - label: 'Gradini'
+    value: '4 larghi gradini antiscivolo testurizzati per lato'
+  - label: 'Piedi'
+    value: "Gambe stabilizzate verso l'esterno con spessi cappucci in gomma — delicati sul fondo"
+  - label: 'Finitura'
+    value: 'Resistente alla corrosione per esterni e acqua clorata'
+  - label: 'Imballaggio'
+    value: 'Compatto imballaggio piatto KD — si spedisce piatta'

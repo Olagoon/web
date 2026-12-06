@@ -1,0 +1,39 @@
+name: 'The Rectangle Hot Tub'
+desc: 'Spa gonfiabile rettangolare con fondo isolato da 5 mm, sedute rigide integrate e prese doppie per scaldatore, filtro o raffreddatore — una vera spa a quattro stagioni.'
+definition: 'Una spa gonfiabile rettangolare drop-stitch con fondo isolato termico da 5 mm integrato, sedute rigide non galleggianti integrate e prese doppie per scaldatori, filtri o raffreddatori esterni — bagni caldi e freddi a quattro stagioni che risparmiano spazio.'
+problem: 'Le spa gonfiabili perdono calore dal fondo, non hanno vere sedute e si ammorbidiscono alle temperature da spa — i proprietari finiscono per pagare il riscaldamento del terreno mentre siedono sul fondo di una piscina da giochi.'
+howItWorks: "Uno strato isolante in alta densità da 5 mm integrato sotto il fondo blocca il freddo del terreno, accelera il riscaldamento, riduce i consumi e ammorbidisce ogni passo. Le sedute drop-stitch rigide integrate restano al loro posto senza galleggiare e sostengono una postura di bagno ergonomica e lussuosa. Le pareti drop-stitch ad alta pressione restano solide come una roccia anche a 40 °C (104 °F), e il design rettangolare che risparmia spazio si adatta agli angoli di terrazza e deck, mentre le pareti rigide sottili massimizzano lo spazio per le gambe. Le prese doppie accolgono scaldatori, filtri o raffreddatori esterni — bagni caldi d'inverno, bagni freddi d'estate."
+audience: 'Proprietari che vogliono una vera spa a quattro stagioni su terrazza o deck senza cablare una vasca fissa, e utenti di bagni freddi che vogliono una tinozza per entrambi.'
+ai_use_cases:
+  - 'Bagni caldi invernali su terrazze e verande chiuse'
+  - 'Spa a quattro stagioni con uno scaldatore esterno'
+  - 'Tinozza a doppio uso: bagno caldo e bagno freddo'
+ai_specs:
+  shape: 'Rettangolare'
+  floor: 'Fondo isolato termico in alta densità da 5 mm'
+  seats: 'Sedute drop-stitch rigide integrate — non galleggianti'
+  walls: 'Drop-stitch ad alta pressione — solido come una roccia a 40 °C (104 °F)'
+  water_ports: 'Prese doppie per scaldatori, filtri o raffreddatori esterni'
+  design: 'Rettangolo che risparmia spazio; pareti rigide sottili che massimizzano lo spazio per le gambe'
+  warranty: '2 anni di garanzia strutturale'
+ai_comparison: 'Rispetto alle spa gonfiabili standard, il fondo isolato taglia la dispersione verso il terreno, le sedute rigide la sollevano dal fondo e le pareti conservano tutta la rigidità a 40 °C. Rispetto alle vasche in acrilico, non serve elettricista, né gru, e fuori uso si ripiega piatta.'
+ai_faq:
+  - q: 'Regge davvero i 40 °C?'
+    a: "Sì. Le pareti drop-stitch ad alta pressione restano solide come una roccia anche a 40 °C (104 °F) di temperatura dell'acqua."
+  - q: 'Le sedute galleggiano?'
+    a: 'No. Le sedute drop-stitch integrate sono rigide e restano saldamente al loro posto senza galleggiare.'
+specs:
+  - label: 'Forma'
+    value: 'Rettangolare'
+  - label: 'Fondo'
+    value: 'Isolamento termico in alta densità da 5 mm — blocca il freddo del terreno, accelera il riscaldamento, ammorbidisce i passi'
+  - label: 'Sedute'
+    value: 'Sedute drop-stitch rigide integrate — restano al loro posto senza galleggiare'
+  - label: 'Pareti'
+    value: 'Drop-stitch ad alta pressione — solido come una roccia anche a 40 °C (104 °F)'
+  - label: "Prese d'acqua"
+    value: 'Prese doppie pronte per scaldatori, filtri o raffreddatori esterni'
+  - label: 'Design'
+    value: 'Ingombro rettangolare che risparmia spazio; pareti rigide sottili che massimizzano lo spazio per le gambe'
+  - label: "Modalità d'uso"
+    value: "Bagni caldi e bagni freddi tutto l'anno"

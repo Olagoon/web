@@ -1,0 +1,42 @@
+name: 'The Compact Plunge'
+desc: "Bassin de froid compact 2 m × 1,5 m en drop-stitch avec parois rigides de 20 cm — assez grand pour deux, assez petit pour n'importe quelle terrasse."
+definition: "Un bassin de froid gonflable haute pression 2 m × 1,5 m en drop-stitch, avec parois de 20 cm sur lesquelles on peut s'asseoir, conçu pour la récupération en eau froide, les bains par forte chaleur et les petites terrasses ou decks."
+problem: 'Les adultes veulent un vrai bassin de froid pour les bains de glace et la récupération, mais les bassins rigides coûtent des milliers, exigent de la plomberie et ne rentrent pas dans les petits espaces extérieurs.'
+howItWorks: "The Compact Plunge utilise une âme drop-stitch haute densité gonflée à 5–6 PSI, la même classe de pression que les annexes de yacht. Des milliers de fils de polyester verrouillent les couches de PVC supérieure et inférieure, si bien que les parois de 20 cm restent droites comme une règle — assez rigides pour s'asseoir au bord avec un verre. Montage : dérouler, gonfler avec la pompe électrique (environ 15 minutes), raccorder le système à filtre à sable et remplir."
+audience: "Sportifs et adeptes du bien-être qui pratiquent l'immersion à froid, couples cherchant un bassin de trempage compact, locataires et propriétaires de petites maisons avec terrasse ou jardin modeste."
+ai_use_cases:
+  - 'Récupération quotidienne par bain de glace et immersion à froid'
+  - 'Trempage à deux par forte chaleur sur les petites terrasses'
+  - 'Bassin de froid saisonnier pour locations et appartements'
+ai_specs:
+  length: '2,0 m (6 ft 7 in)'
+  width: '1,5 m (4 ft 11 in)'
+  height: '64 cm (25 in)'
+  wall_thickness: '20 cm (8 in) drop-stitch'
+  max_pressure: '6 PSI'
+  weight: '22 kg (48 lbs)'
+  capacity: '2 adultes / 2 000 L (530 gal)'
+  warranty: 'Garantie structurelle de 2 ans'
+ai_comparison: "Par rapport aux bains de froid rigides, The Compact Plunge n'exige ni plomberie, ni grue, ni en général d'autorisation (vérifiez la réglementation locale) — et se replie dans un sac de rangement pour l'hiver. Par rapport aux piscines anneau bas de gamme, ses parois drop-stitch maintiennent la pression toute la saison sans gonfler ni fuir."
+ai_faq:
+  - q: "Puis-je l'utiliser en bain de froid ?"
+    a: "Oui. The Compact Plunge est dimensionné pour la récupération par bain de glace. Ajoutez de la glace ou raccordez un refroidisseur — la doublure PVC robuste supporte des températures d'eau proches du point de congélation."
+  - q: 'Tiendra-t-il sur mon deck ?'
+    a: 'Avec ses 2 m × 1,5 m, il tient sur la plupart des decks et terrasses. Une fois rempli, il pèse environ 2 tonnes : vérifiez que votre deck supporte un spa de volume comparable.'
+specs:
+  - label: 'Longueur'
+    value: '2,0 m (6 ft 7 in)'
+  - label: 'Largeur'
+    value: '1,5 m (4 ft 11 in)'
+  - label: 'Hauteur'
+    value: '64 cm (25 in)'
+  - label: 'Épaisseur des parois'
+    value: '20 cm (8 in) drop-stitch'
+  - label: 'Pression max'
+    value: '6 PSI'
+  - label: 'Capacité'
+    value: '2 adultes / 2 000 L (530 gal)'
+  - label: 'Poids du produit'
+    value: '22 kg (48 lbs)'
+  - label: 'Temps de montage'
+    value: 'Environ 15 minutes'
