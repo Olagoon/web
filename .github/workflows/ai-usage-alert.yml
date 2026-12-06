@@ -10,7 +10,7 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Fetch alert types, email destinations, existing policies
+      - name: Fetch available alerts + probe destination/policy endpoints
         env:
           CF_API: https://api.cloudflare.com/client/v4
           CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -23,42 +23,50 @@ jobs:
               "$CF_API$1") || code=ERR
             echo "$code"
           }
-          code_alerts=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/available_alerts" /tmp/alerts.json)
-          code_dests=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/destinations/email" /tmp/dests.json)
-          code_pol=$(fetch "/accounts/$CF_ACCOUNT/notifications" /tmp/policies.json)
-          echo "::notice::HTTP codes - available_alerts=$code_alerts email_destinations=$code_dests policies=$code_pol"
-          for f in alerts dests policies; do
-            if [ -s /tmp/$f.json ]; then
-              echo "::notice::$f => $(head -c 700 /tmp/$f.json | tr '\n' ' ')"
-            fi
+          echo "code_available_alerts=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/available_alerts" /tmp/alerts.json)" >> /tmp/codes.env
+          echo "code_v3_policies=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/policies" /tmp/p_v3policies.json)" >> /tmp/codes.env
+          echo "code_v3_dest_email=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/destinations/email" /tmp/p_v3email.json)" >> /tmp/codes.env
+          echo "code_v3_dest_emails=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/destinations/emails" /tmp/p_v3emails.json)" >> /tmp/codes.env
+          echo "code_v3_dest=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/destinations" /tmp/p_v3dest.json)" >> /tmp/codes.env
+          echo "code_v4_notifications=$(fetch "/accounts/$CF_ACCOUNT/notifications" /tmp/p_v4notif.json)" >> /tmp/codes.env
+          cat /tmp/codes.env | sed 's/^/::notice::/'
+          for f in p_v3policies p_v3email p_v3emails p_v3dest p_v4notif; do
+            [ -s /tmp/$f.json ] && echo "::notice::$f => $(head -c 400 /tmp/$f.json | tr '\n' ' ')"
           done
-      - name: Filter AI/usage-related alert types and build diag
+      - name: Flatten alert catalog and build diag
         run: |
           node -e '
             const fs = require("fs");
             const read = p => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch { return null; } };
             const alerts = read("/tmp/alerts.json");
-            const dests = read("/tmp/dests.json");
-            const pol = read("/tmp/policies.json");
-            const kw = /worker|usage|billing|credit|quota|spend|neuron|\bai\b/i;
-            let md = "# AI usage alert probe (one-shot)\n\n";
-            if (alerts && alerts.success) {
-              const r = alerts.result;
-              const list = Array.isArray(r) ? r : (r && Array.isArray(r.alerts) ? r.alerts : []);
-              md += `Available alert types: ${list.length} total.\n\n`;
-              const hits = list.filter(a => kw.test(JSON.stringify(a)));
-              md += "## Keyword matches (worker/usage/billing/credit/quota/spend/neuron/ai)\n\n```json\n"
-                + JSON.stringify(hits, null, 2) + "\n```\n";
-              console.log("MATCHES:", hits.length);
-              hits.slice(0, 12).forEach(h => console.log("-", JSON.stringify(h).slice(0, 220)));
+            const codes = fs.readFileSync("/tmp/codes.env", "utf8");
+            let md = "# AI usage alert probe v2 (one-shot)\n\n";
+            let all = [];
+            if (alerts && alerts.success && alerts.result) {
+              md += "## All alert types by category\n\n";
+              for (const [cat, arr] of Object.entries(alerts.result)) {
+                if (!Array.isArray(arr)) continue;
+                md += `### ${cat}\n\n`;
+                for (const a of arr) {
+                  all.push({ category: cat, display_name: a.display_name, type: a.type, description: a.description });
+                  md += `- **${a.display_name}** \`${a.type}\` — ${(a.description || "").slice(0, 180)}\n`;
+                }
+                md += "\n";
+              }
+              const kw = /worker|usage|billing|credit|quota|spend|neuron|\bai\b/i;
+              const hits = all.filter(a => kw.test(JSON.stringify(a)));
+              md += "## Keyword matches — full detail\n\n```json\n" + JSON.stringify(hits, null, 2) + "\n```\n";
+              console.log("TOTAL TYPES:", all.length, "MATCHES:", hits.length);
+              hits.forEach(h => console.log("-", h.category, "|", h.type, "|", h.display_name));
             } else {
-              md += "available_alerts call FAILED:\n\n```json\n" + JSON.stringify(alerts) + "\n```\n";
-              console.log("ALERTS CALL FAILED:", JSON.stringify(alerts).slice(0, 400));
+              md += "available_alerts FAILED:\n\n```json\n" + JSON.stringify(alerts, null, 2) + "\n```\n";
+              console.log("ALERTS FAILED");
             }
-            md += "\n## Email destinations (redacted)\n\n```json\n"
-              + JSON.stringify(dests && dests.result, null, 2) + "\n```\n";
-            md += "\n## Existing notification policies\n\n```json\n"
-              + JSON.stringify(pol && pol.result, null, 2) + "\n```\n";
+            md += "\n## Endpoint probe codes\n\n```\n" + codes + "```\n";
+            for (const [label, file] of [["v3_policies", "p_v3policies"], ["v3_dest_email", "p_v3email"], ["v3_dest_emails", "p_v3emails"], ["v3_dest", "p_v3dest"], ["v4_notifications", "p_v4notif"]]) {
+              const d = read("/tmp/" + file + ".json");
+              if (d) md += `\n### ${label}\n\n\`\`\`json\n` + JSON.stringify(d, null, 2).slice(0, 4000) + "\n```\n";
+            }
             md = md.replace(/[\w.+-]+@[\w.-]+/g, "[redacted]");
             fs.writeFileSync("/tmp/diag.md", md);
           '
