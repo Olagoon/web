@@ -10,7 +10,7 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Fetch available alerts + probe destination/policy endpoints
+      - name: Fetch alert catalog + existing policies
         env:
           CF_API: https://api.cloudflare.com/client/v4
           CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -23,59 +23,116 @@ jobs:
               "$CF_API$1") || code=ERR
             echo "$code"
           }
-          echo "code_available_alerts=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/available_alerts" /tmp/alerts.json)" >> /tmp/codes.env
-          echo "code_v3_policies=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/policies" /tmp/p_v3policies.json)" >> /tmp/codes.env
-          echo "code_v3_dest_email=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/destinations/email" /tmp/p_v3email.json)" >> /tmp/codes.env
-          echo "code_v3_dest_emails=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/destinations/emails" /tmp/p_v3emails.json)" >> /tmp/codes.env
-          echo "code_v3_dest=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/destinations" /tmp/p_v3dest.json)" >> /tmp/codes.env
-          echo "code_v4_notifications=$(fetch "/accounts/$CF_ACCOUNT/notifications" /tmp/p_v4notif.json)" >> /tmp/codes.env
-          cat /tmp/codes.env | sed 's/^/::notice::/'
-          for f in p_v3policies p_v3email p_v3emails p_v3dest p_v4notif; do
-            [ -s /tmp/$f.json ] && echo "::notice::$f => $(head -c 400 /tmp/$f.json | tr '\n' ' ')"
-          done
-      - name: Flatten alert catalog and build diag
+          echo "::notice::available_alerts=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/available_alerts" /tmp/alerts.json) policies=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/policies" /tmp/policies.json)"
+      - name: Extract billing_usage_alert schema and build payload
         run: |
           node -e '
             const fs = require("fs");
             const read = p => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch { return null; } };
             const alerts = read("/tmp/alerts.json");
-            const codes = fs.readFileSync("/tmp/codes.env", "utf8");
-            let md = "# AI usage alert probe v2 (one-shot)\n\n";
-            let all = [];
-            if (alerts && alerts.success && alerts.result) {
-              md += "## All alert types by category\n\n";
-              for (const [cat, arr] of Object.entries(alerts.result)) {
+            const policies = read("/tmp/policies.json");
+            let md = "# AI usage alert probe v3 (one-shot)\n\n";
+            let billingDef = null;
+            if (alerts && alerts.success) {
+              for (const arr of Object.values(alerts.result)) {
                 if (!Array.isArray(arr)) continue;
-                md += `### ${cat}\n\n`;
-                for (const a of arr) {
-                  all.push({ category: cat, display_name: a.display_name, type: a.type, description: a.description });
-                  md += `- **${a.display_name}** \`${a.type}\` — ${(a.description || "").slice(0, 180)}\n`;
-                }
-                md += "\n";
+                for (const a of arr) if (a.type === "billing_usage_alert") { billingDef = a; break; }
               }
-              const kw = /worker|usage|billing|credit|quota|spend|neuron|\bai\b/i;
-              const hits = all.filter(a => kw.test(JSON.stringify(a)));
-              md += "## Keyword matches — full detail\n\n```json\n" + JSON.stringify(hits, null, 2) + "\n```\n";
-              console.log("TOTAL TYPES:", all.length, "MATCHES:", hits.length);
-              hits.forEach(h => console.log("-", h.category, "|", h.type, "|", h.display_name));
+            }
+            if (!billingDef) { fs.writeFileSync("/tmp/decision.txt", "SKIP:no billing_usage_alert in catalog\n"); console.log("SKIP: no billing_usage_alert"); process.exit(0); }
+            md += "## billing_usage_alert definition\n\n```json\n" + JSON.stringify(billingDef, null, 2) + "\n```\n";
+            console.log("BILLING_DEF:", JSON.stringify(billingDef).slice(0, 900));
+            const opts = billingDef.filter_options || [];
+            let productOpt = opts.find(o => /product/i.test(o.Key));
+            let thresholdOpt = opts.find(o => /spend|dollar|usage|threshold|amount|budget|percent/i.test(o.Key) && !/product/i.test(o.Key));
+            let decision = "", payload = null;
+            if (policies && policies.success && Array.isArray(policies.result)
+                && policies.result.some(p => p.alert_type === "billing_usage_alert")) {
+              decision = "SKIP:billing_usage_alert policy already exists";
+            } else if (!productOpt || !Array.isArray(productOpt.AvailableValues) || !productOpt.AvailableValues.length) {
+              decision = "SKIP:product filter has no AvailableValues (schema below)";
             } else {
-              md += "available_alerts FAILED:\n\n```json\n" + JSON.stringify(alerts, null, 2) + "\n```\n";
-              console.log("ALERTS FAILED");
+              const vals = productOpt.AvailableValues.map(String);
+              const product = vals.find(v => /worker.*ai|ai.*worker/i.test(v))
+                || vals.find(v => /^workers_ai$/i.test(v))
+                || vals.find(v => /worker/i.test(v) && /ai/i.test(v));
+              if (!product) { decision = "SKIP:no Workers AI value in product list: " + vals.join(","); }
+              else if (!thresholdOpt) { decision = "SKIP:no threshold filter key (schema below)"; }
+              else if (!policies || !policies.success || !Array.isArray(policies.result) || !policies.result.length) { decision = "SKIP:no existing policy to source email mechanism from"; }
+              else {
+                const budget = policies.result.find(p => p.alert_type === "billing_budget_alert" && p.mechanisms && Array.isArray(p.mechanisms.email) && p.mechanisms.email.length);
+                if (!budget) { decision = "SKIP:no billing_budget_alert policy with email mechanism"; }
+                else {
+                  const emailId = budget.mechanisms.email[0].id;
+                  const isPercent = /percent|%/i.test(thresholdOpt.Key);
+                  const threshold = isPercent ? "80" : "5";
+                  const filters = {};
+                  filters[productOpt.Key] = [product];
+                  filters[thresholdOpt.Key] = [threshold];
+                  payload = {
+                    name: "Workers AI usage alert",
+                    description: "Billing usage threshold alert for Workers AI (auto-provisioned)",
+                    enabled: true,
+                    alert_type: "billing_usage_alert",
+                    mechanisms: { email: [{ id: emailId }] },
+                    filters
+                  };
+                  fs.writeFileSync("/tmp/payload.json", JSON.stringify(payload, null, 2));
+                  md += `## Planned payload\n\nProduct filter key \`${productOpt.Key}\` = \`${product}\`; threshold key \`${thresholdOpt.Key}\` = \`${threshold}\` (${isPercent ? "percent" : "dollars"}); email mechanism reused from default budget policy.\n`;
+                }
+              }
             }
-            md += "\n## Endpoint probe codes\n\n```\n" + codes + "```\n";
-            for (const [label, file] of [["v3_policies", "p_v3policies"], ["v3_dest_email", "p_v3email"], ["v3_dest_emails", "p_v3emails"], ["v3_dest", "p_v3dest"], ["v4_notifications", "p_v4notif"]]) {
-              const d = read("/tmp/" + file + ".json");
-              if (d) md += `\n### ${label}\n\n\`\`\`json\n` + JSON.stringify(d, null, 2).slice(0, 4000) + "\n```\n";
-            }
-            md = md.replace(/[\w.+-]+@[\w.-]+/g, "[redacted]");
-            fs.writeFileSync("/tmp/diag.md", md);
+            if (decision) fs.writeFileSync("/tmp/decision.txt", decision + "\n");
+            else fs.writeFileSync("/tmp/decision.txt", "CREATE\n");
+            fs.writeFileSync("/tmp/diag-partial.md", md);
+            console.log("DECISION:", decision || "CREATE");
           '
-      - name: Publish diag to R2
+          cat /tmp/decision.txt | sed 's/^/::notice::decision: /'
+      - name: Create billing_usage_alert policy for Workers AI (guarded)
         env:
           CF_API: https://api.cloudflare.com/client/v4
           CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
+          set -u
+          if ! grep -q '^CREATE$' /tmp/decision.txt; then
+            echo "::notice::Skipping policy creation ($(cat /tmp/decision.txt))"
+            exit 0
+          fi
+          code=$(curl -sS --max-time 30 -o /tmp/create.json -w '%{http_code}' -X POST \
+            -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
+            --data-binary @/tmp/payload.json \
+            "$CF_API/accounts/$CF_ACCOUNT/alerting/v3/policies") || code=ERR
+          echo "::notice::POST policies HTTP $code $(head -c 700 /tmp/create.json | tr '\n' ' ')"
+          echo "$code" > /tmp/create_code.txt
+      - name: Re-fetch policies and publish diag to R2
+        env:
+          CF_API: https://api.cloudflare.com/client/v4
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -u
+          code=$(curl -sS --max-time 30 -o /tmp/policies2.json -w '%{http_code}' \
+            -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
+            "$CF_API/accounts/$CF_ACCOUNT/alerting/v3/policies") || code=ERR
+          echo "::notice::policies re-fetch HTTP $code"
+          node -e '
+            const fs = require("fs");
+            const read = p => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch { return null; } };
+            let md = "";
+            try { md = fs.readFileSync("/tmp/diag-partial.md", "utf8"); } catch {}
+            const created = read("/tmp/create.json");
+            if (created) md += "\n## Creation response\n\n```json\n" + JSON.stringify(created, null, 2).slice(0, 3000) + "\n```\n";
+            const pol2 = read("/tmp/policies2.json");
+            if (pol2 && pol2.success) {
+              md += "\n## Policies after run\n\n```json\n" + JSON.stringify(pol2.result, null, 2) + "\n```\n";
+              const usage = (pol2.result || []).filter(p => p.alert_type === "billing_usage_alert");
+              console.log("billing_usage_alert policies now:", usage.length);
+              usage.forEach(p => console.log("-", p.name, p.enabled, JSON.stringify(p.filters)));
+            }
+            md = md.replace(/[\w.+-]+@[\w.-]+/g, "[redacted]");
+            fs.writeFileSync("/tmp/diag.md", md);
+          '
           code=$(curl -sS --max-time 30 -o /tmp/put.json -w '%{http_code}' -X PUT \
             -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: text/markdown" \
             --data-binary @/tmp/diag.md \
