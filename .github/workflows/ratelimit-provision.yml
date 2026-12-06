@@ -1,4 +1,4 @@
-name: Rate limit provision (one-shot)
+﻿name: Rate limit provision (one-shot)
 
 # One-shot: creates a durable Cloudflare WAF rate-limiting rule on zone
 # olagoon.com — a backstop behind the per-isolate in-memory limits of the 4
@@ -71,7 +71,7 @@ jobs:
               action:"block",
               ratelimit:{characteristics:$ch, period:60, requests_per_period:60, mitigation_timeout:60}}')
 
-          LIST=$(curl -s "${API}/zones/${ZONE_ID}/rulesets?per_page=100" -H "${AUTH}")
+          LIST=$(curl -s "${API}/zones/${ZONE_ID}/rulesets?per_page=50" -H "${AUTH}")
           if ! printf '%s' "$LIST" | jq -e '.success' >/dev/null; then
             echo "::error::zone rulesets list failed (token needs Zone WAF Read): $(printf '%s' "$LIST" | jq -c '.errors')"
             exit 1
@@ -108,7 +108,7 @@ jobs:
           AUTH="Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"
           API="https://api.cloudflare.com/client/v4"
           AAPI="${API}/accounts/${CLOUDFLARE_ACCOUNT_ID}"
-          LIST=$(curl -s "${API}/zones/${ZONE_ID}/rulesets?per_page=100" -H "${AUTH}")
+          LIST=$(curl -s "${API}/zones/${ZONE_ID}/rulesets?per_page=50" -H "${AUTH}")
           RULESET_ID=$(printf '%s' "$LIST" | jq -r '[.result[]? | select(.phase == "http_ratelimit")] | first | .id // empty')
           if [ -n "${RULESET_ID}" ]; then
             DETAIL=$(curl -s "${API}/zones/${ZONE_ID}/rulesets/${RULESET_ID}" -H "${AUTH}")
