@@ -25,7 +25,6 @@ export const SPEC_KEY_CATALOG = [
   'sizes',
   'load_rating',
   'shape',
-  'recommended_pressure',
   'operating_water_temp',
   'setup',
   'walls',
@@ -460,7 +459,6 @@ export const products: ProductRecord[] = [
     ai_specs: {
       shape: 'Round',
       material: 'High-density drop-stitch fabric & reinforced PVC',
-      recommended_pressure: '5-6 PSI (0.34-0.41 bar)',
       max_pressure: '6 PSI (0.41 bar) — do not exceed',
       operating_water_temp: '0-40°C (32-104°F)',
       setup: 'Minutes with the electric air pump',
