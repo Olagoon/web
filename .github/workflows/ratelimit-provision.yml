@@ -13,7 +13,7 @@ name: Rate limit provision (one-shot)
 #   https://assets.olagoon.com/diag/rate-limit-rules.md
 # Delete this workflow after the run succeeds.
 # 2026-12-06: token granted Zone Rulesets:Edit; re-triggered (free plan => single
-# catch-all rule via the entitlement fallback path).
+# catch-all rule via the entitlement fallback path). Verified token + save, run 2.
 
 on:
   workflow_dispatch:
