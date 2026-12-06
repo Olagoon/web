@@ -1,0 +1,136 @@
+name: Rate limit provision (one-shot)
+
+# One-shot: creates durable Cloudflare WAF rate-limiting rules (Rulesets API,
+# http_ratelimit phase) on zone olagoon.com — a durable backstop behind the
+# per-isolate in-memory limits of the 4 workers:
+#   1. /api/auth/login POST:  10 req / 15 min / IP (worker: 5 failures / 15 min)
+#   2. AI endpoints:          30 req /  1 min / IP (worker: 20 / min)
+#   3. /api/contact*:         20 req / 60 min / IP (worker: 8 / h)
+#   4. /api/* catch-all:      60 req /  1 min / IP (flood backstop)
+# If the zone plan entitlement does not allow 4 rules, falls back to the
+# catch-all rule only. Aborts (no changes) if rules already exist in the phase.
+# Summary published to the R2 diag channel:
+#   https://assets.olagoon.com/diag/rate-limit-rules.md
+# Delete this workflow after the run succeeds.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [".github/workflows/ratelimit-provision.yml"]
+
+permissions:
+  contents: read
+
+env:
+  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || '2ac0f11c5362bbba3a7b34693dd56ba4' }}
+
+jobs:
+  provision:
+    name: Create WAF rate-limiting rules
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check Cloudflare credentials
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::error::Secret CLOUDFLARE_API_TOKEN is not configured."
+            exit 1
+          fi
+
+      - name: Inspect zone plan, token permissions, existing ratelimit rules
+        run: |
+          set -euo pipefail
+          AUTH="Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"
+          API="https://api.cloudflare.com/client/v4"
+          ZONES=$(curl -s "${API}/zones?name=olagoon.com" -H "${AUTH}")
+          if ! printf '%s' "$ZONES" | jq -e '.success' >/dev/null; then
+            echo "::error::zones query failed: $(printf '%s' "$ZONES" | jq -c '.errors // .')"
+            exit 1
+          fi
+          ZONE_ID=$(printf '%s' "$ZONES" | jq -r '.result[0].id')
+          PLAN=$(printf '%s' "$ZONES" | jq -r '.result[0].plan.legacy_id // .result[0].plan.name')
+          echo "ZONE_ID=${ZONE_ID}" >> "$GITHUB_ENV"
+          echo "ZONE_PLAN=${PLAN}" >> "$GITHUB_ENV"
+          echo "Zone: olagoon.com (${ZONE_ID}), plan: ${PLAN}"
+          echo "Token zone permissions: $(printf '%s' "$ZONES" | jq -c '.result[0].permissions')"
+          RL=$(curl -s "${API}/zones/${ZONE_ID}/rulesets/phases/http_ratelimit/entrypoint" -H "${AUTH}")
+          if printf '%s' "$RL" | jq -e '.success' >/dev/null 2>&1; then
+            EXISTING=$(printf '%s' "$RL" | jq '.result.rules | length')
+            echo "Existing http_ratelimit rules: $(printf '%s' "$RL" | jq -c '[.result.rules[]? | {description, expression}]')"
+            echo "HAS_EXISTING=${EXISTING}" >> "$GITHUB_ENV"
+          else
+            echo "http_ratelimit entrypoint read failed: $(printf '%s' "$RL" | jq -c '.errors')"
+            echo "HAS_EXISTING=read_failed" >> "$GITHUB_ENV"
+          fi
+
+      - name: Create rate-limiting rules (entitlement-aware fallback)
+        run: |
+          set -euo pipefail
+          AUTH="Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"
+          API="https://api.cloudflare.com/client/v4"
+          ZONE_ID="${ZONE_ID}"
+
+          if [ "${HAS_EXISTING}" != "0" ] && [ "${HAS_EXISTING}" != "read_failed" ]; then
+            echo "::error::Phase already has ${HAS_EXISTING} rule(s) — refusing to overwrite. Review them in the dashboard (Security > WAF > Rate limiting rules)."
+            exit 1
+          fi
+
+          CH='["cf.colo.id","ip.src"]'
+          mk_rule() { # description expression period rpp mitigation
+            jq -n --arg d "$1" --arg e "$2" --argjson ch "$CH" --argjson p "$3" --argjson r "$4" --argjson m "$5" \
+              '{description:$d, expression:$e, action:"block", ratelimit:{characteristics:$ch, period:$p, requests_per_period:$r, mitigation_timeout:$m}}'
+          }
+
+          R_LOGIN=$(mk_rule "olagoon: /api/auth/login brute-force backstop" \
+            '(http.request.uri.path eq "/api/auth/login" and http.request.method eq "POST")' 900 10 900)
+          R_AI=$(mk_rule "olagoon: AI API flood backstop" \
+            '(http.request.uri.path in {"/api/chat" "/api/ask" "/api/search"} or starts_with(http.request.uri.path, "/api/ai/"))' 60 30 60)
+          R_CONTACT=$(mk_rule "olagoon: contact form spam backstop" \
+            'starts_with(http.request.uri.path, "/api/contact")' 3600 20 3600)
+          R_ALL=$(mk_rule "olagoon: /api/* flood backstop" \
+            'starts_with(http.request.uri.path, "/api/")' 60 60 60)
+
+          try_put() { # rules_json
+            local BODY RESP
+            BODY=$(jq -n --argjson rules "$1" '{rules:$rules}')
+            RESP=$(curl -s -X PUT "${API}/zones/${ZONE_ID}/rulesets/phases/http_ratelimit/entrypoint" \
+              -H "${AUTH}" -H "Content-Type: application/json" --data "$BODY")
+            if ! printf '%s' "$RESP" | jq -e '.success' >/dev/null; then
+              echo "PUT failed: $(printf '%s' "$RESP" | jq -c '.errors')"
+              return 1
+            fi
+            echo "Active rules after PUT: $(printf '%s' "$RESP" | jq -c '[.result.rules[] | {description, action, ratelimit:{period, requests_per_period, mitigation_timeout}}]')"
+            return 0
+          }
+
+          if try_put "[$R_LOGIN,$R_AI,$R_CONTACT,$R_ALL]"; then
+            echo "Provisioned 4 rules (login / AI / contact / catch-all)."
+          else
+            echo "::warning::4-rule ruleset rejected (entitlement or permission) — falling back to the single /api/* backstop."
+            if try_put "[$R_ALL]"; then
+              echo "Provisioned 1 catch-all rule."
+            else
+              echo "::error::Rate-limit ruleset PUT failed even with a single rule (does the token have Zone > Rulesets Edit, or 'Rate Limiting Rules' Edit?)."
+              exit 1
+            fi
+          fi
+
+      - name: Publish summary to R2 diag channel
+        if: success()
+        run: |
+          set -euo pipefail
+          AUTH="Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"
+          AAPI="https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}"
+          GET=$(curl -s "https://api.cloudflare.com/client/v4/zones/${ZONE_ID}/rulesets/phases/http_ratelimit/entrypoint" -H "${AUTH}")
+          RULES_MD=$(printf '%s' "$GET" | jq -r '[.result.rules[]? | "- \(.description): \(.ratelimit.requests_per_period) req / \(.ratelimit.period)s, mitigation \(.ratelimit.mitigation_timeout)s"] | join("\n")')
+          printf '# Rate limit provision\n\ndate: %s\nzone: olagoon.com\nplan: %s\nphase: http_ratelimit\nactive rules:\n%s\n' \
+            "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "${ZONE_PLAN}" "$RULES_MD" > /tmp/rl-diag.md
+          UP=$(curl -s -X PUT "${AAPI}/r2/buckets/olagoon-assets/objects/diag%2Frate-limit-rules.md" \
+            -H "${AUTH}" -H "Content-Type: text/markdown" --data-binary @/tmp/rl-diag.md)
+          if ! printf '%s' "$UP" | jq -e '.success' >/dev/null 2>&1; then
+            echo "::warning::R2 diag publish failed: $(printf '%s' "$UP" | jq -c '.errors')"
+          else
+            echo "Summary published: https://assets.olagoon.com/diag/rate-limit-rules.md"
+          fi
