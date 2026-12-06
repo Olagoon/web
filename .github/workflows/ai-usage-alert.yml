@@ -1,4 +1,3 @@
-# retrigger: notifications write permission granted on CLOUDFLARE_API_TOKEN
 name: AI usage alert probe (one-shot)
 on:
   push:
@@ -11,7 +10,7 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Create billing_usage_alert policy for Workers AI (guarded, iterative candidates)
+      - name: Probe product filter values (create + auto-delete probes)
         env:
           CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -32,53 +31,72 @@ jobs:
               return { status: r.status, json: j };
             };
             (async () => {
-              let md = "# AI usage alert v4 (one-shot)\n\n";
+              let md = "# AI usage alert v5 (one-shot)\n\n";
+              const profile = await call("GET", "/accounts/" + acct + "/billing/profile");
+              md += "## Billing profile\n\n```json\n" + JSON.stringify(profile.json && {
+                billing_type: profile.json.result && profile.json.result.billing_type,
+                account_type: profile.json.result && profile.json.result.account_type,
+                status: profile.status
+              }, null, 2) + "\n```\n";
+              console.log("::notice::billing_profile " + profile.status + " " + JSON.stringify(profile.json && profile.json.result && { billing_type: profile.json.result.billing_type, account_type: profile.json.result.account_type }));
               const pol = await call("GET", "/accounts/" + acct + "/alerting/v3/policies");
               const existing = pol.json && pol.json.success ? pol.json.result : [];
+              const already = existing.some(p => p.alert_type === "billing_usage_alert");
               const emailSrc = existing.find(p => p.alert_type === "billing_budget_alert" && p.mechanisms && Array.isArray(p.mechanisms.email) && p.mechanisms.email.length);
-              if (existing.some(p => p.alert_type === "billing_usage_alert")) {
-                console.log("::notice::billing_usage_alert already exists - nothing to do");
+              if (already) {
+                console.log("::notice::billing_usage_alert already exists - done");
                 fs.writeFileSync("/tmp/diag.md", md + "billing_usage_alert already exists.\n");
-              } else if (!emailSrc) {
-                console.log("::notice::SKIP: no billing_budget_alert policy with email mechanism to reuse");
-                fs.writeFileSync("/tmp/diag.md", md + "SKIP: no email mechanism source.\n");
-              } else {
-                const emailId = emailSrc.mechanisms.email[0].id;
-                const candidates = ["Workers AI", "workers_ai", "WorkersAI"];
-                let created = null;
-                const attempts = [];
-                for (const cand of candidates) {
-                  const payload = {
-                    name: "Workers AI usage alert",
-                    description: "Billing usage threshold alert for Workers AI (auto-provisioned)",
-                    enabled: true,
-                    alert_type: "billing_usage_alert",
-                    mechanisms: { email: [{ id: emailId }] },
-                    filters: { product: [cand], limit: ["5"] }
-                  };
-                  const res = await call("POST", "/accounts/" + acct + "/alerting/v3/policies", payload);
-                  attempts.push({ candidate: cand, status: res.status, json: res.json });
-                  if (res.json && res.json.success) { created = res.json.result; break; }
-                  const errStr = JSON.stringify(res.json || {});
-                  const m = errStr.match(/(?:must be one of|allowed values(?: are)?:?|valid values(?: are)?:?)([^"]{3,400})/i);
-                  if (m) {
-                    const vals = m[1].split(/,|;/).map(s => s.trim().replace(/^\[|\]$/g, "")).filter(Boolean);
-                    const aiVal = vals.find(v => /worker.*ai|ai.*worker/i.test(v));
-                    if (aiVal && !candidates.includes(aiVal)) candidates.push(aiVal);
-                  }
-                }
-                md += "## Creation attempts\n\n```json\n" + JSON.stringify(attempts, null, 2).slice(0, 6000) + "\n```\n";
-                console.log("::notice::attempts " + JSON.stringify(attempts).slice(0, 900));
-                if (created) {
-                  const after = await call("GET", "/accounts/" + acct + "/alerting/v3/policies");
-                  md += "\n## Created policy\n\n```json\n" + JSON.stringify(created, null, 2) + "\n```\n";
-                  if (after.json && after.json.success) md += "\n## Policies after run\n\n```json\n" + JSON.stringify(after.json.result, null, 2) + "\n```\n";
-                  console.log("::notice::CREATED policy id " + created.id + " filters " + JSON.stringify(created.filters));
-                } else {
-                  md += "\nNo candidate succeeded - see attempts above for validation errors.\n";
-                }
-                fs.writeFileSync("/tmp/diag.md", md);
+                return;
               }
+              if (!emailSrc) {
+                console.log("::notice::SKIP: no email mechanism source policy");
+                fs.writeFileSync("/tmp/diag.md", md + "SKIP: no email mechanism source.\n");
+                return;
+              }
+              const emailId = emailSrc.mechanisms.email[0].id;
+              const attempts = [];
+              const kept = [];
+              const cands = [
+                { v: "Argo Smart Routing", probe: true },
+                { v: "Workers", probe: true },
+                { v: "R2", probe: true },
+                { v: "workers-ai", probe: false },
+                { v: "Cloudflare Workers AI", probe: false },
+                { v: "workers ai", probe: false },
+                { v: "AI", probe: false }
+              ];
+              for (const c of cands) {
+                const payload = {
+                  name: c.probe ? "probe-" + c.v + "-tmp" : "Workers AI usage alert",
+                  description: c.probe ? "temporary format probe" : "Billing usage threshold alert for Workers AI (auto-provisioned)",
+                  enabled: true,
+                  alert_type: "billing_usage_alert",
+                  mechanisms: { email: [{ id: emailId }] },
+                  filters: { product: [c.v], limit: ["5"] }
+                };
+                const res = await call("POST", "/accounts/" + acct + "/alerting/v3/policies", payload);
+                const ok = res.json && res.json.success;
+                attempts.push({ candidate: c.v, probe: c.probe, status: res.status, ok, errors: res.json && res.json.errors });
+                if (!ok) continue;
+                const pid = res.json.result && res.json.result.id;
+                if (c.probe) {
+                  const del = await call("DELETE", "/accounts/" + acct + "/alerting/v3/policies/" + pid);
+                  attempts.push({ candidate: c.v, action: "probe-delete", status: del.status, ok: del.json && del.json.success });
+                  continue;
+                }
+                kept.push({ candidate: c.v, id: pid });
+                break;
+              }
+              md += "## Attempt log\n\n```json\n" + JSON.stringify(attempts, null, 2) + "\n```\n";
+              console.log("::notice::attempts " + JSON.stringify(attempts).slice(0, 1200));
+              if (kept.length) {
+                const after = await call("GET", "/accounts/" + acct + "/alerting/v3/policies");
+                md += "\n## Kept policy\n\n```json\n" + JSON.stringify(kept, null, 2) + "\n```\n\n## Policies after run\n\n```json\n" + JSON.stringify(after.json && after.json.result, null, 2) + "\n```\n";
+                console.log("::notice::CREATED " + JSON.stringify(kept));
+              } else {
+                md += "\nNo Workers AI candidate accepted. If probes also failed with 17106, the account has no usage-based billing products (PAYG) and billing_usage_alert is unavailable.\n";
+              }
+              fs.writeFileSync("/tmp/diag.md", md);
             })().catch(e => { console.log("::error::" + String(e).slice(0, 500)); process.exit(1); });
           '
       - name: Publish diag to R2
