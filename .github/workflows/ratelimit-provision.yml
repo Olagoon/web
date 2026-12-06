@@ -55,6 +55,7 @@ jobs:
           echo "ZONE_PLAN=${PLAN}" >> "$GITHUB_ENV"
           echo "Zone: olagoon.com (${ZONE_ID}), plan: ${PLAN}"
           echo "Token zone permissions: $(printf '%s' "$ZONES" | jq -c '.result[0].permissions')"
+          echo "::notice::zone=${ZONE_ID} plan=${PLAN} token_permissions=$(printf '%s' "$ZONES" | jq -c '.result[0].permissions')"
           RL=$(curl -s "${API}/zones/${ZONE_ID}/rulesets/phases/http_ratelimit/entrypoint" -H "${AUTH}")
           if printf '%s' "$RL" | jq -e '.success' >/dev/null 2>&1; then
             EXISTING=$(printf '%s' "$RL" | jq '.result.rules | length')
@@ -93,12 +94,13 @@ jobs:
             'starts_with(http.request.uri.path, "/api/")' 60 60 60)
 
           try_put() { # rules_json
-            local BODY RESP
+            local BODY RESP ERR
             BODY=$(jq -n --argjson rules "$1" '{rules:$rules}')
             RESP=$(curl -s -X PUT "${API}/zones/${ZONE_ID}/rulesets/phases/http_ratelimit/entrypoint" \
               -H "${AUTH}" -H "Content-Type: application/json" --data "$BODY")
             if ! printf '%s' "$RESP" | jq -e '.success' >/dev/null; then
-              echo "PUT failed: $(printf '%s' "$RESP" | jq -c '.errors')"
+              ERR=$(printf '%s' "$RESP" | jq -c '.errors')
+              echo "::error::http_ratelimit PUT failed: ${ERR}"
               return 1
             fi
             echo "Active rules after PUT: $(printf '%s' "$RESP" | jq -c '[.result.rules[] | {description, action, ratelimit:{period, requests_per_period, mitigation_timeout}}]')"
