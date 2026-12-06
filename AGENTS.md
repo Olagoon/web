@@ -204,9 +204,12 @@ Deployed Workers: **contact-worker, ai-worker, admin-worker, automation-worker**
 
 `functions/_middleware.ts` adds `Strict-Transport-Security: max-age=31536000` and an **enforced CSP** (`Content-Security-Policy`) covering GTM/GA, Cloudflare Turnstile, and the Google Maps iframe. It ran in Report-Only mode through 2026-12-05; after a full `dist/` audit (6,068 pages, 8 external origins, zero uncovered) it was switched to enforcing.
 
+### Edge rate limiting (live since 2026-12-06)
+
+A free-plan WAF rate limiting rule is provisioned on the zone (ruleset `d3b8436407884af4b8d6afbb129de3d8`): `/api/*` catch-all, 10 requests / 10 s / per IP, block 10 s (HTTP 429 "error code: 1015"). It is the durable backstop behind the per-isolate in-memory worker limits (login 5/15 min, AI 20/min, contact 8/h). The free plan allows exactly ONE rule with fixed parameters (10 s counting window, 10 s mitigation timeout, characteristics `["cf.colo.id","ip.src"]` — `cf.colo.id` is system-required); manage it in the Cloudflare dashboard under Security → WAF → Rate limiting rules. The provisioning workflow was one-shot and deleted; diag notes: `https://assets.olagoon.com/diag/rate-limit-rules.md`.
+
 ### Recommended platform-side settings (not in code)
 
-- Cloudflare Rate Limiting rules on `/api/auth/login`, `/api/chat*`, `/api/ask*`, `/api/contact*` (worker in-memory limits are per-isolate only).
 - Workers AI usage alerts (the AI binding is usage-based).
 
 ## Important: Static Output + Edge Locale Middleware
