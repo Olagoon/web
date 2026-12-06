@@ -208,9 +208,10 @@ Deployed Workers: **contact-worker, ai-worker, admin-worker, automation-worker**
 
 A free-plan WAF rate limiting rule is provisioned on the zone (ruleset `d3b8436407884af4b8d6afbb129de3d8`): `/api/*` catch-all, 10 requests / 10 s / per IP, block 10 s (HTTP 429 "error code: 1015"). It is the durable backstop behind the per-isolate in-memory worker limits (login 5/15 min, AI 20/min, contact 8/h). The free plan allows exactly ONE rule with fixed parameters (10 s counting window, 10 s mitigation timeout, characteristics `["cf.colo.id","ip.src"]` — `cf.colo.id` is system-required); manage it in the Cloudflare dashboard under Security → WAF → Rate limiting rules. The provisioning workflow was one-shot and deleted; diag notes: `https://assets.olagoon.com/diag/rate-limit-rules.md`.
 
-### Recommended platform-side settings (not in code)
+### Cloudflare notification policies (account-level)
 
-- Workers AI usage alerts (the AI binding is usage-based).
+- **"Default budget alert"** (`billing_budget_alert`, $10 total spend, email mechanism) is auto-created by Cloudflare (2026-11-26) and enabled — it is the current spend-notification layer.
+- **`billing_usage_alert` (per-product usage threshold, e.g. Workers AI) is NOT available on this account**: the alert type is Pay-as-you-go only, and every `product` filter value (including the documented examples) is rejected with API error 17106 "Invalid product selection". Revisit only after the account becomes pay-as-you-go (probe history: `https://assets.olagoon.com/diag/ai-usage-alerts.md`).
 
 ## Important: Static Output + Edge Locale Middleware
 
