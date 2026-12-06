@@ -1,0 +1,75 @@
+name: AI usage alert probe (one-shot)
+on:
+  push:
+    paths: ['.github/workflows/ai-usage-alert.yml']
+permissions: {}
+concurrency:
+  group: ai-usage-alert
+  cancel-in-progress: true
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch alert types, email destinations, existing policies
+        env:
+          CF_API: https://api.cloudflare.com/client/v4
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -u
+          fetch() {
+            code=$(curl -sS --max-time 30 -o "$2" -w '%{http_code}' \
+              -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
+              "$CF_API$1") || code=ERR
+            echo "$code"
+          }
+          code_alerts=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/available_alerts" /tmp/alerts.json)
+          code_dests=$(fetch "/accounts/$CF_ACCOUNT/alerting/v3/destinations/email" /tmp/dests.json)
+          code_pol=$(fetch "/accounts/$CF_ACCOUNT/notifications" /tmp/policies.json)
+          echo "::notice::HTTP codes - available_alerts=$code_alerts email_destinations=$code_dests policies=$code_pol"
+          for f in alerts dests policies; do
+            if [ -s /tmp/$f.json ]; then
+              echo "::notice::$f => $(head -c 700 /tmp/$f.json | tr '\n' ' ')"
+            fi
+          done
+      - name: Filter AI/usage-related alert types and build diag
+        run: |
+          node -e '
+            const fs = require("fs");
+            const read = p => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch { return null; } };
+            const alerts = read("/tmp/alerts.json");
+            const dests = read("/tmp/dests.json");
+            const pol = read("/tmp/policies.json");
+            const kw = /worker|usage|billing|credit|quota|spend|neuron|\bai\b/i;
+            let md = "# AI usage alert probe (one-shot)\n\n";
+            if (alerts && alerts.success) {
+              const r = alerts.result;
+              const list = Array.isArray(r) ? r : (r && Array.isArray(r.alerts) ? r.alerts : []);
+              md += `Available alert types: ${list.length} total.\n\n`;
+              const hits = list.filter(a => kw.test(JSON.stringify(a)));
+              md += "## Keyword matches (worker/usage/billing/credit/quota/spend/neuron/ai)\n\n```json\n"
+                + JSON.stringify(hits, null, 2) + "\n```\n";
+              console.log("MATCHES:", hits.length);
+              hits.slice(0, 12).forEach(h => console.log("-", JSON.stringify(h).slice(0, 220)));
+            } else {
+              md += "available_alerts call FAILED:\n\n```json\n" + JSON.stringify(alerts) + "\n```\n";
+              console.log("ALERTS CALL FAILED:", JSON.stringify(alerts).slice(0, 400));
+            }
+            md += "\n## Email destinations (redacted)\n\n```json\n"
+              + JSON.stringify(dests && dests.result, null, 2) + "\n```\n";
+            md += "\n## Existing notification policies\n\n```json\n"
+              + JSON.stringify(pol && pol.result, null, 2) + "\n```\n";
+            md = md.replace(/[\w.+-]+@[\w.-]+/g, "[redacted]");
+            fs.writeFileSync("/tmp/diag.md", md);
+          '
+      - name: Publish diag to R2
+        env:
+          CF_API: https://api.cloudflare.com/client/v4
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          code=$(curl -sS --max-time 30 -o /tmp/put.json -w '%{http_code}' -X PUT \
+            -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: text/markdown" \
+            --data-binary @/tmp/diag.md \
+            "$CF_API/accounts/$CF_ACCOUNT/r2/buckets/olagoon-assets/objects/diag%2Fai-usage-alerts.md") || code=ERR
+          echo "::notice::R2 publish HTTP $code $(head -c 300 /tmp/put.json | tr '\n' ' ')"
