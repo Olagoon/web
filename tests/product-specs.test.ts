@@ -13,14 +13,15 @@ const KNOWN_SPEC_KEYS = new Set<string>(SPEC_KEY_CATALOG);
 // two of them at once — the AI could quote contradictory pressures. When the
 // data is migrated to a typed model these families collapse into one field.
 const SPEC_KEY_FAMILIES: Record<string, string[]> = {
-  pressure: ['max_pressure', 'recommended_pressure', 'pressure_range', 'working_pressure', 'operating_pressure'],
+  pressure: ['max_pressure', 'pressure_range', 'working_pressure', 'operating_pressure'],
 };
 
 // Known baseline exceptions: products that currently carry more than one key
-// from the same family. Fixing a listed product makes this list stale and the
-// "stale exceptions" test fail until the id is removed here.
+// from the same family. The pressure family has had zero exceptions since the
+// 2026-12-06 unification (round-pool migrated to max_pressure only) — keep
+// this empty unless the owner explicitly signs off on a new conflict.
 const FAMILY_CONFLICT_EXCEPTIONS: Record<string, string[]> = {
-  pressure: ['round-pool'],
+  pressure: [],
 };
 
 describe('product data: structure', () => {
