@@ -1,0 +1,37 @@
+name: 'Electric Air Pump'
+desc: "Pompa elettrica dell'aria di rete (HT-728) che gonfia e sgonfia rapidamente le piscine OLagoon — 110-120 V o 220-240 V, con tubo e ugelli adattatori inclusi."
+definition: "La pompa dell'aria di rete HT-728 inclusa con le piscine OLagoon: gonfiaggio e sgonfiaggio rapidi in un solo apparecchio, alimentazione a 110-120 V o 220-240 V e un set completo di tubo e ugelli adattatori. Certificata CE, RoHS e REACH."
+problem: 'Gonfiare a mano una piscina familiare prosciuga la giornata di montaggio prima ancora di iniziare, e le pompe economiche senza ugelli adatti costringono a tappature improvvisate che perdono pressione.'
+howItWorks: 'La HT-728 gonfia e sgonfia rapidamente: la colleghi alla rete da 110-120 V o 220-240 V, agganci il tubo e la piscina prende forma in pochi minuti. Il telaio da 27 × 10,6 × 14,8 cm scompare nella borsa della piscina, e il tubo e gli ugelli adattatori inclusi si adattano alle valvole di tutta la gamma OLagoon. Certificata CE, RoHS e REACH.'
+audience: 'Qualsiasi proprietario di piscina OLagoon — la HT-728 è inclusa di serie — più chi ha bisogno di una pompa di ricambio o di un montaggio più rapido rispetto alla pompa manuale.'
+ai_use_cases:
+  - 'Gonfiaggio della piscina in pochi minuti a qualsiasi presa'
+  - 'Sgonfiaggio rapido per una conservazione compatta fuori stagione'
+  - 'Un set di ugelli per tutti i tipi di valvola OLagoon'
+ai_specs:
+  model: 'HT-728'
+  voltage: 'AC 110-120 V o 220-240 V'
+  function: 'Gonfiaggio e sgonfiaggio rapidi'
+  product_size: '27 × 10,6 × 14,8 cm'
+  included: "Tubo dell'aria e diversi ugelli adattatori"
+  certifications: 'CE, RoHS, REACH'
+  warranty: '1 anno di garanzia'
+ai_comparison: 'Rispetto alle pompe manuali, trasforma una fatica in una commissione di pochi minuti. Rispetto alle pompe elettriche generiche, il set di ugelli su misura si inserisce direttamente nelle valvole OLagoon senza improvvisazioni che perdono pressione.'
+ai_faq:
+  - q: 'Funziona con la corrente statunitense ed europea?'
+    a: 'Sì. La HT-728 funziona sulla rete AC da 110-120 V o 220-240 V.'
+  - q: 'Sgonfia anche la piscina?'
+    a: 'Sì. Gonfia e sgonfia rapidamente, il che accelera parecchio lo smontaggio fuori stagione.'
+specs:
+  - label: 'Modello'
+    value: 'HT-728'
+  - label: 'Tensione'
+    value: 'AC 110-120 V o 220-240 V'
+  - label: 'Funzione'
+    value: 'Gonfia e sgonfia rapidamente'
+  - label: 'Dimensioni del prodotto'
+    value: '27 × 10,6 × 14,8 cm'
+  - label: 'Incluso'
+    value: "Tubo dell'aria e diversi ugelli adattatori"
+  - label: 'Certificazioni'
+    value: 'CE, RoHS, REACH'

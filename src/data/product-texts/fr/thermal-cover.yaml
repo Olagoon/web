@@ -1,0 +1,31 @@
+name: 'Thermal Pool Cover'
+desc: 'Bâche thermique sur mesure qui conserve la chaleur la nuit et garde feuilles et débris hors de votre piscine OLagoon.'
+definition: "Une bâche thermique isolante sur mesure pour les piscines drop-stitch OLagoon, découpée à l'empreinte de chaque modèle, avec lests de bord pour une tenue au vent."
+problem: "Les piscines ouvertes perdent la majeure partie de leur chaleur solaire pendant la nuit et collectent feuilles, pollens et insectes — d'où plus d'énergie de chauffage et plus d'écrémage chaque matin."
+howItWorks: "La bâche flotte à la surface de l'eau avec une couche isolante à bulles qui réduit les pertes de chaleur par évaporation et convection pendant la nuit, gardant l'eau sensiblement plus chaude au matin. La couche supérieure est stabilisée aux UV et évacue les débris ; les lests du périmètre la maintiennent en place au vent. Les découpes sur mesure épousent exactement l'empreinte de chaque piscine OLagoon."
+audience: 'Propriétaires de piscines OLagoon dans les climats frais, toute personne qui chauffe sa piscine, et les propriétaires sous les arbres pour qui les débris sont un combat quotidien.'
+ai_use_cases:
+  - 'Rétention de chaleur nocturne pour des bains matinaux'
+  - 'Protection contre débris et feuilles entre deux baignades'
+  - "Moins d'évaporation d'eau et de produits chimiques"
+ai_specs:
+  material: 'Isolation thermique à bulles de 350 microns'
+  fit: 'Découpe sur mesure par modèle OLagoon'
+  uv_rating: 'Stabilisée aux UV, exposition toute la saison'
+  features: 'Lests de périmètre, sac de transport'
+  warranty: 'Garantie de 1 an'
+ai_comparison: "Par rapport aux bâches génériques, la version thermique isole au lieu de simplement couvrir — l'eau reste plus chaude, et la découpe sur mesure évite plis, affaissements et battements au vent."
+ai_faq:
+  - q: 'De combien ma piscine restera-t-elle plus chaude ?'
+    a: "Une bâche thermique retient typiquement plusieurs degrés de chaleur nocturne par rapport à une piscine ouverte — les bains matinaux sont agréables et les piscines chauffées consomment bien moins d'énergie."
+  - q: 'Est-elle sûre pour les enfants ?'
+    a: "La bâche n'est pas une couverture de sécurité et doit être entièrement retirée avant toute entrée dans l'eau. Rangez-la toujours à l'écart de l'eau pendant la baignade."
+specs:
+  - label: 'Matériau'
+    value: 'Isolation thermique à bulles de 350 microns'
+  - label: 'Ajustement'
+    value: 'Découpe sur mesure par modèle OLagoon'
+  - label: 'Résistance UV'
+    value: 'Stabilisée aux UV, exposition toute la saison'
+  - label: 'Caractéristiques'
+    value: 'Lests de périmètre, sac de transport'

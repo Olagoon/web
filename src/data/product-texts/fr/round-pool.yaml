@@ -1,0 +1,38 @@
+name: 'The Round Lagoon'
+desc: 'Piscine gonflable ronde drop-stitch en PVC renforcé — parois rigides 5–6 PSI pour une natation familiale stable, toute la saison, sur toute pelouse de niveau.'
+definition: "Une piscine ronde drop-stitch à âme haute densité, parois PVC renforcées classées 5–6 PSI et tolérance d'eau de 0 à 40 °C — le cercle classique du jardin pour la natation familiale."
+problem: "Les piscines anneau se gonflent, vacillent et s'affaissent sous les nageurs qui s'y appuient, tandis que les piscines rigides exigent plomberie, autorisations et un espace de jardin permanent que la plupart des familles n'ont pas."
+howItWorks: "Une âme drop-stitch haute densité lie les couches de PVC supérieure et inférieure par des milliers de fils de polyester, si bien que les parois rondes se gonflent à 5–6 PSI (0,28–0,41 bar, 6 PSI maximum) et se dressent droites et stables — assez solides pour s'y appuyer. L'enveloppe PVC renforcée supporte une eau de 0 à 40 °C : la même piscine prend les bains froids de l'été ou les trempages chauffés avec un chauffage externe. Montage : dérouler, gonfler avec la pompe électrique et remplir."
+audience: 'Les familles qui veulent une piscine ronde grand format et stable pour nager et jouer, et les propriétaires qui veulent une option de trempage chauffé sans construction permanente.'
+ai_use_cases:
+  - 'Natation familiale et jeux dans le jardin'
+  - 'Trempage chauffé avec un chauffage externe'
+  - "Piscine saisonnière qui se replie pour l'hiver"
+ai_specs:
+  shape: 'Ronde'
+  material: 'Toile drop-stitch haute densité et PVC renforcé'
+  max_pressure: '6 PSI (0,41 bar) — ne pas dépasser'
+  operating_water_temp: '0–40 °C (32–104 °F)'
+  setup: 'Quelques minutes avec la pompe électrique'
+  warranty: 'Garantie structurelle de 2 ans'
+ai_comparison: "Par rapport aux piscines anneau, les parois drop-stitch gardent une forme stable sous pression sans se gonfler et survivent aux nageurs appuyés et à l'eau chauffée. Par rapport aux piscines rigides : pas de plomberie, pas d'autorisation, et tout se replie dans un sac de rangement en fin de saison."
+ai_faq:
+  - q: "Puis-je chauffer l'eau ?"
+    a: "Oui. L'enveloppe est prévue pour une eau de 0 à 40 °C, un chauffage externe fonctionne donc — gardez le remplissage dans cette plage."
+  - q: 'Quelle dureté pour les parois ?'
+    a: 'Gonflez à 5–6 PSI. Ne dépassez pas le maximum de 6 PSI — les parois sont entièrement rigides bien avant.'
+specs:
+  - label: 'Forme'
+    value: 'Ronde'
+  - label: 'Matériau'
+    value: 'Toile drop-stitch haute densité et PVC renforcé'
+  - label: 'Pression recommandée'
+    value: '5–6 PSI (0,34–0,41 bar)'
+  - label: 'Pression max — ne pas dépasser'
+    value: '6 PSI (0,41 bar)'
+  - label: "Température de l'eau"
+    value: '0–40 °C (32–104 °F)'
+  - label: 'Temps de montage'
+    value: 'Quelques minutes avec la pompe électrique'
+  - label: 'Rangement'
+    value: 'Se dégonfle et se replie en un paquet compact'

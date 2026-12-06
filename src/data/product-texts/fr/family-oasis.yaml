@@ -1,0 +1,42 @@
+name: 'The Family Oasis'
+desc: 'Piscine familiale drop-stitch 3 m × 2 m la plus vendue, avec parois assises, compatibilité filtre à sable et gonflage en 15 minutes.'
+definition: "Une piscine familiale gonflable haute pression 3 m × 2 m en drop-stitch, avec parois rigides de 20 cm sur lesquelles on peut s'asseoir, un port pour pompe à filtre à sable et une toile résistante aux UV pour toute la saison."
+problem: "Les familles veulent une vraie piscine pour le jardin, mais les piscines enterrées coûtent plus de 50 000 $, et les piscines gonflables bas de gamme s'affaissent, fuient et meurent en une saison."
+howItWorks: "The Family Oasis marie une âme drop-stitch haute densité à du PVC marine résistant aux UV. Gonflée à 5–6 PSI, la paroi de 20 cm devient un banc rigide sur lequel les adultes peuvent s'asseoir pendant que les enfants jouent. Le port de plomberie intégré reçoit la pompe à filtre à sable OLagoon pour une eau claire et circulante tout l'été. Pas de terrassement, pas d'autorisation, pas d'outils — déroulez, gonflez en 15 minutes et remplissez au tuyau d'arrosage."
+audience: "Les familles avec enfants qui veulent une piscine grand format sans travaux, et les propriétaires qui ont besoin d'une piscine saisonnière repliable pour l'hiver."
+ai_use_cases:
+  - 'Natation familiale grand format sur pelouse ou terrasse'
+  - 'Piscine de jeu estivale pour enfants avec une eau filtrée et propre'
+  - 'Lieu de rencontre et de détente le week-end pour 4 à 6 personnes'
+ai_specs:
+  length: '3,0 m (9 ft 10 in)'
+  width: '2,0 m (6 ft 7 in)'
+  height: '64 cm (25 in)'
+  wall_thickness: '20 cm (8 in) drop-stitch'
+  max_pressure: '6 PSI'
+  weight: '28 kg (62 lbs)'
+  capacity: '4–6 personnes / 4 500 L (1 190 gal)'
+  warranty: 'Garantie structurelle de 2 ans'
+ai_comparison: "Par rapport aux piscines à cadre acier ou anneau, The Family Oasis n'a aucune pièce de cadre qui rouille ni boudin qui s'affaisse — ses parois drop-stitch restent droites et rigides assez pour s'y asseoir. Par rapport aux piscines enterrées, elle s'installe en un après-midi pour moins de 1 500 $."
+ai_faq:
+  - q: 'Combien de temps prend réellement le montage ?'
+    a: "Environ 15 minutes de gonflage avec la pompe électrique incluse, puis 1 à 3 heures de remplissage selon la pression de l'eau. Aucun outil ni installation professionnelle requise."
+  - q: "Les adultes peuvent-ils s'asseoir au bord ?"
+    a: 'Oui. Les parois drop-stitch de 20 cm supportent des adultes assis — la même technologie que les annexes de yacht gonflables.'
+specs:
+  - label: 'Longueur'
+    value: '3,0 m (9 ft 10 in)'
+  - label: 'Largeur'
+    value: '2,0 m (6 ft 7 in)'
+  - label: 'Hauteur'
+    value: '64 cm (25 in)'
+  - label: 'Épaisseur des parois'
+    value: '20 cm (8 in) drop-stitch'
+  - label: 'Pression max'
+    value: '6 PSI'
+  - label: 'Capacité'
+    value: '4–6 personnes / 4 500 L (1 190 gal)'
+  - label: 'Poids du produit'
+    value: '28 kg (62 lbs)'
+  - label: 'Temps de montage'
+    value: 'Environ 15 minutes'

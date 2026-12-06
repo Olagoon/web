@@ -1,0 +1,42 @@
+name: 'The Grand Lagoon'
+desc: "Piscine de fête phare 5 m × 2,5 m en drop-stitch, avec parois renforcées, compatibilité marches en bois et de la place pour toute l'équipe."
+definition: 'Une piscine gonflable phare 5 m × 2,5 m haute pression en drop-stitch, avec parois renforcées de 20 cm, doubles ports de filtre et compatibilité accessoires pour marches en bois, auvents et mobilier de bord de piscine.'
+problem: 'Les propriétaires de grands jardins veulent une vraie piscine de fête pour recevoir, mais les piscines permanentes sont un chantier à cinq chiffres et les piscines portables sont trop petites ou trop fragiles pour une foule.'
+howItWorks: "The Grand Lagoon adapte l'ingénierie drop-stitch OLagoon à la taille phare : 5 m × 2,5 m d'espace de nage aux parois droites, portés par la même âme 5–6 PSI. Les coutures renforcées et les doubles ports de plomberie font circuler plus de 10 000 litres dans le système à filtre à sable. Les parois plates et rigides reçoivent les marches d'entrée gonflables et les accessoires de deck en bois — la piscine devient une station balnéaire complète du jardin."
+audience: "Propriétaires de grands jardins, hôtes et organisateurs de fêtes, et lieux d'hospitalité de charme comme les sites de glamping et les locations de vacances."
+ai_use_cases:
+  - 'Fêtes de piscine au jardin pour 8 à 10 nageurs'
+  - "Réceptions estivales avec marches, auvent et assises au bord de l'eau"
+  - 'Piscine de baignade et de jeu commerciale pour glamping et locations'
+ai_specs:
+  length: '5,0 m (16 ft 5 in)'
+  width: '2,5 m (8 ft 2 in)'
+  height: '64 cm (25 in)'
+  wall_thickness: '20 cm (8 in) drop-stitch'
+  max_pressure: '6 PSI'
+  weight: '40 kg (88 lbs)'
+  capacity: '8–10 personnes / 12 000 L (3 170 gal)'
+  warranty: 'Garantie structurelle de 2 ans'
+ai_comparison: "Par rapport à toutes les piscines portables de sa catégorie, The Grand Lagoon est la seule avec de vraies parois rigides permettant de s'asseoir au bord sur 5 m de long. Par rapport à une construction enterrée, elle offre une piscine format fête pour environ 4 % du coût, installée en un après-midi."
+ai_faq:
+  - q: 'Quel sol me faut-il ?'
+    a: 'Toute surface ferme et de niveau — pelouse, pavés ou dalle de béton. Le tapis de sol inclus protège la base ; retirez simplement les objets coupants au préalable.'
+  - q: 'Peut-elle porter un filtre plus puissant ?'
+    a: 'Oui. Les doubles ports de plomberie reçoivent la pompe à filtre à sable OLagoon, et The Grand Lagoon est prévue pour des pompes de circulation supérieures en usage intensif de fête.'
+specs:
+  - label: 'Longueur'
+    value: '5,0 m (16 ft 5 in)'
+  - label: 'Largeur'
+    value: '2,5 m (8 ft 2 in)'
+  - label: 'Hauteur'
+    value: '64 cm (25 in)'
+  - label: 'Épaisseur des parois'
+    value: '20 cm (8 in) drop-stitch, coutures renforcées'
+  - label: 'Pression max'
+    value: '6 PSI'
+  - label: 'Capacité'
+    value: '8–10 personnes / 12 000 L (3 170 gal)'
+  - label: 'Poids du produit'
+    value: '40 kg (88 lbs)'
+  - label: 'Temps de montage'
+    value: 'Environ 15 minutes'

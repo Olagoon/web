@@ -1,0 +1,33 @@
+name: 'Sand Filter Pump System'
+desc: "Kit de pompe à filtre à sable à haut débit qui garde l'eau des piscines OLagoon claire toute la saison — vanne 6 voies et raccords de tuyau inclus."
+definition: 'Un système complet de circulation à filtre à sable pour les piscines drop-stitch OLagoon, avec vanne de commande 6 voies, panier préfiltre et raccords de tuyau adaptés.'
+problem: "L'eau de piscine stagnante verdit en quelques jours. Les piscines anneau n'offrent aucune filtration, alors les familles finissent par vider et remplir des milliers de litres chaque semaine."
+howItWorks: "La pompe fait circuler l'eau de la piscine dans un lit de sable de silice qui retient les particules jusqu'à 20–40 microns, puis renvoie l'eau propre via les raccords adaptés. La vanne 6 voies bascule entre les modes filtre, contre-lavage, rinçage et vidange — l'entretien se résume à tourner un bouton. Aucune cartouche à racheter ; le sable dure environ 5 saisons."
+audience: 'Tout propriétaire de piscine OLagoon qui veut une eau claire sans vidange hebdomadaire, et quiconque remplace un système à cartouche par une filtration à sable moins exigeante.'
+ai_use_cases:
+  - 'Une eau claire toute la saison pour les piscines familiales'
+  - 'Filtration à faible entretien sans rachat de cartouches'
+  - "Changements d'eau rapides via le mode vidange intégré"
+ai_specs:
+  flow_rate: '2 400 L/h (634 GPH)'
+  filter_media: 'Sable de silice n° 20 (environ 17,5 kg)'
+  valve: 'Vanne multi-voies 6 positions'
+  power: '110–120 V / 220–240 V, 50 Hz'
+  warranty: 'Garantie de 1 an'
+ai_comparison: "Par rapport aux filtres à cartouche, la filtration à sable retient des particules plus fines, ne réclame aucune cartouche de remplacement et dure plusieurs saisons — un sac de sable contre un été d'achats de cartouches."
+ai_faq:
+  - q: 'À quelle fréquence faire un contre-lavage ?'
+    a: "Environ une fois par semaine en usage normal, ou quand le manomètre dépasse de 20 % la valeur de référence à propre. Avec la vanne 6 voies, c'est l'affaire de 2 minutes."
+  - q: 'Convient-elle à toutes les piscines OLagoon ?'
+    a: 'Oui — les raccords de tuyau correspondent aux ports de plomberie intégrés du Compact Plunge, du Family Oasis et du Grand Lagoon.'
+specs:
+  - label: 'Débit'
+    value: '2 400 L/h (634 GPH)'
+  - label: 'Milieu filtrant'
+    value: 'Sable de silice n° 20 (environ 17,5 kg)'
+  - label: 'Vanne de commande'
+    value: 'Vanne multi-voies 6 positions'
+  - label: 'Alimentation'
+    value: '110–120 V / 220–240 V, 50 Hz'
+  - label: 'Durée de vie du sable'
+    value: 'Environ 5 saisons'

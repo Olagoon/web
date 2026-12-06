@@ -20,7 +20,7 @@ import { SITE } from 'astrowind:config';
 import { getCanonical, getPermalink } from '~/utils/permalinks';
 import type { MetaData } from '~/types';
 import { products as productRecords } from '~/data/products';
-import { localizeProduct, getLocalizedProducts } from '~/utils/product-i18n';
+import { localizeProduct, getLocalizedProducts, getLocalizedSpecs } from '~/utils/product-i18n';
 import { getGuidesForLang } from '~/i18n/localized-data';
 import { languages, defaultLang } from '~/i18n/config';
 import { getUiForLang } from '~/i18n/generated/ui-all';
@@ -121,7 +121,7 @@ const productCrumbs = [
   { name: localName },
 ];
 
-const specRows = product.specs ?? [];
+const specRows = getLocalizedSpecs(lang || defaultLang, product.slug, product.specs ?? []);
 ---
 
 <ProductLayout metadata={metadata} breadcrumbs={productCrumbs}>
@@ -446,7 +446,7 @@ const specRows = product.specs ?? [];
           summary={rec?.definition || product.definition}
           points={[
             `${rec?.audience || product.audience}`,
-            `Use cases: ${(rec?.ai_use_cases || product.ai_use_cases || []).slice(0, 3).join(', ')}`,
+            `${t('product.useCases') || 'Use cases'}: ${(rec?.ai_use_cases || product.ai_use_cases || []).slice(0, 3).join(', ')}`,
           ]}
         />
       </section>
@@ -722,8 +722,8 @@ const specRows = product.specs ?? [];
   <section class="bg-gray-900 dark:bg-slate-800">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 py-14 md:py-18 text-center">
       <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-white mb-4">
-        {fr('Interested in', 'Intéressé par')}
-        {product.title}?
+        {t('product.finalCtaPrefix') || 'Interested in'}
+        {localName}?
       </h2>
       <p class="text-lg text-white/70 mb-8 max-w-xl mx-auto">{t('product.finalCtaSub')}</p>
       <div class="flex flex-wrap items-center justify-center gap-4">

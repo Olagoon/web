@@ -1,0 +1,42 @@
+name: 'The Grand Lagoon'
+desc: 'Piscina drop-stitch di punta da 5 m × 2,5 m per feste, con pareti extra spesse, compatibilità con gradini in legno e spazio per tutto il gruppo.'
+definition: 'Una piscina gonfiabile di punta ad alta pressione in drop-stitch da 5 m × 2,5 m, con pareti rinforzate da 20 cm, prese doppie per il filtro e compatibilità con accessori come gradini in legno, tendalini e arredi da bordo piscina.'
+problem: 'Chi ha un grande giardino vuole una vera piscina per ricevere ospiti, ma le piscine permanenti sono un cantiere a cinque cifre e quelle portabili sono troppo piccole o troppo fragili per un gruppo numeroso.'
+howItWorks: "The Grand Lagoon porta l'ingegneria drop-stitch di OLagoon alle dimensioni di punta: 5 m × 2,5 m di spazio di nuoto con pareti dritte, spinti dallo stesso nucleo a 5-6 PSI. Le cuciture rinforzate e le prese idrauliche doppie mantengono oltre 10.000 litri in circolo attraverso il sistema a filtro di sabbia. Le pareti piatte e rigide accolgono i gradini gonfiabili d'ingresso e gli accessori da deck in legno, trasformando la piscina in una vera e propria spa da giardino."
+audience: 'Proprietari di grandi giardini, padroni di casa e organizzatori di feste, e attività boutique come glamping e affitti vacanza.'
+ai_use_cases:
+  - 'Feste in piscina in giardino per 8-10 nuotatori'
+  - "Ricevere d'estate con gradini, tendalino e sedute a bordo acqua"
+  - 'Piscina commerciale per bagni e giochi in glamping e affitti'
+ai_specs:
+  length: '5,0 m (16 ft 5 in)'
+  width: '2,5 m (8 ft 2 in)'
+  height: '64 cm (25 in)'
+  wall_thickness: '20 cm (8 in) drop-stitch'
+  max_pressure: '6 PSI'
+  weight: '40 kg (88 lbs)'
+  capacity: '8-10 persone / 12.000 L (3.170 gal)'
+  warranty: '2 anni di garanzia strutturale'
+ai_comparison: "Rispetto a qualsiasi piscina portatile della sua categoria, The Grand Lagoon è l'unica con vere pareti rigide su cui sedersi in 5 metri di lunghezza. Rispetto alla costruzione interrata, offre una piscina in formato festa per circa il 4% del costo, installata in un pomeriggio."
+ai_faq:
+  - q: 'Che fondo mi serve?'
+    a: 'Qualsiasi superficie compatta e livellata — prato, acciottolato o lastra di calcestruzzo. Il telo da fondo incluso protegge la base; rimuova prima solo gli oggetti appuntiti.'
+  - q: 'Può montare un filtro più grande?'
+    a: "Sì. Le prese idrauliche doppie accolgono la pompa a filtro di sabbia OLagoon, e The Grand Lagoon è dimensionata per pompe di circolazione superiori nell'uso intensivo delle feste."
+specs:
+  - label: 'Lunghezza'
+    value: '5,0 m (16 ft 5 in)'
+  - label: 'Larghezza'
+    value: '2,5 m (8 ft 2 in)'
+  - label: 'Altezza'
+    value: '64 cm (25 in)'
+  - label: 'Spessore parete'
+    value: '20 cm (8 in) drop-stitch, cuciture rinforzate'
+  - label: 'Pressione max'
+    value: '6 PSI'
+  - label: 'Capacità'
+    value: '8-10 persone / 12.000 L (3.170 gal)'
+  - label: 'Peso del prodotto'
+    value: '40 kg (88 lbs)'
+  - label: 'Tempo di montaggio'
+    value: 'Circa 15 minuti'

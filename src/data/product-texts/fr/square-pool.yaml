@@ -1,0 +1,37 @@
+name: 'The Square Plunge'
+desc: 'Piscine drop-stitch carrée qui change les jardins compacts en espaces de nage — parois rigides, doubles ports filtre/refroidisseur et montage en quelques minutes.'
+definition: "Une piscine drop-stitch carrée haute résistance dont l'empreinte maximise la surface de nage utilisable dans les jardins compacts, avec doubles ports d'eau entrée/sortie pour filtres à sable ou refroidisseurs et parois rigides permettant de s'asseoir."
+problem: "Les terrasses étroites et les côtés de jardin ne peuvent accueillir une longue piscine rectangulaire, et les piscines anneau gaspillent le peu d'espace disponible en parois gonflées et instables."
+howItWorks: "Une empreinte carrée ne gaspille aucun angle : les espaces exigus obtiennent une piscine drop-stitch grand format plutôt qu'une baignoire surdimensionnée. Les parois haute résistance se gonflent rigides pour s'y asseoir ou s'y appuyer, les doubles ports d'eau acceptent un filtre à sable ou un refroidisseur pour les bains de froid, et le gonflage rapide livre un montage complet en quelques minutes. Dégonflée, la piscine se replie de façon compacte pour le transport et le rangement."
+audience: 'Propriétaires de petites maisons et locataires avec terrasse, passage latéral ou jardin compact qui refusent de renoncer à la natation ou à la thérapie par le froid.'
+ai_use_cases:
+  - 'Natation grand format dans les jardins compacts'
+  - 'Installation de bain de froid avec un refroidisseur raccordé'
+  - 'Piscine de jeu familiale qui se range à plat'
+ai_specs:
+  shape: 'Carrée'
+  walls: "Drop-stitch haute résistance — rigide pour s'asseoir ou s'appuyer"
+  water_ports: 'Doubles ports entrée/sortie pour filtres à sable ou refroidisseurs'
+  use_modes: 'Natation, jeux et bains de froid'
+  setup: 'Montage complet en quelques minutes'
+  portability: 'Se replie de façon compacte une fois dégonflée'
+  warranty: 'Garantie structurelle de 2 ans'
+ai_comparison: "Par rapport aux piscines rondes de même dimension extérieure, l'empreinte carrée transforme les angles perdus en surface de nage. Par rapport aux piscines anneau, des parois drop-stitch rigides et de vrais ports de plomberie en font une piscine qu'on garde, pas une qu'on remplace."
+ai_faq:
+  - q: 'Pourquoi carrée plutôt que ronde ?'
+    a: "Une empreinte carrée ne gaspille aucun angle — sur une terrasse délimitée ou un côté de jardin, vous obtenez nettement plus de surface de nage utilisable qu'avec une piscine ronde de même taille globale."
+  - q: 'Puis-je faire tourner un filtre et un refroidisseur ?'
+    a: "Oui. Les doubles ports d'eau entrée/sortie acceptent filtres à sable ou refroidisseurs, pour nager ou pour les bains de froid."
+specs:
+  - label: 'Forme'
+    value: 'Carrée'
+  - label: 'Parois'
+    value: "Drop-stitch haute résistance — rigides pour s'asseoir ou s'appuyer sans se déformer"
+  - label: "Ports d'eau"
+    value: 'Doubles ports entrée/sortie pour filtres à sable ou refroidisseurs'
+  - label: "Modes d'utilisation"
+    value: 'Natation, jeux et bains de froid'
+  - label: 'Temps de montage'
+    value: 'Gonflage rapide — montage complet en quelques minutes'
+  - label: 'Transport'
+    value: 'Se replie de façon compacte une fois dégonflée pour le transport et le rangement'

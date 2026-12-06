@@ -1,0 +1,33 @@
+name: 'Sand Filter Pump System'
+desc: "Kit di pompa a filtro di sabbia ad alta portata che mantiene limpida l'acqua delle piscine OLagoon tutta la stagione — valvola a 6 vie e raccordi per tubo."
+definition: 'Un sistema completo di circolazione a filtro di sabbia per le piscine drop-stitch di OLagoon, con valvola di controllo a 6 vie, cestello del prefiltro e raccordi per tubo abbinati.'
+problem: "L'acqua di piscina ferma diventa verde in pochi giorni. Le piscine ad anello non hanno opzioni di filtraggio, così le famiglie finiscono per svuotare e riempire migliaia di litri ogni settimana."
+howItWorks: "La pompa fa circolare l'acqua della piscina attraverso un letto di sabbia di silice che trattiene particelle fino a 20-40 micron e restituisce l'acqua pulita attraverso i raccordi abbinati. La valvola a 6 vie alterna le modalità filtra, retrolava, risciacqua e scarica — la manutenzione è girare una manopola. Niente cartucce da comprare; la sabbia dura circa 5 stagioni."
+audience: 'Qualsiasi proprietario di piscina OLagoon che voglia acqua limpida senza svuotarla ogni settimana, e chi sostituisce un sistema a cartuccia con la filtrazione a sabbia a bassa manutenzione.'
+ai_use_cases:
+  - 'Acqua limpida tutta la stagione per piscine familiari'
+  - 'Filtrazione a bassa manutenzione senza ricariche di cartucce'
+  - "Ricambi d'acqua rapidi tramite la modalità di scarico integrata"
+ai_specs:
+  flow_rate: '2.400 L/h (634 GPH)'
+  filter_media: 'Sabbia di silice n. 20 (circa 17,5 kg)'
+  valve: 'Valvola multivia a 6 posizioni'
+  power: '110-120 V / 220-240 V, 50 Hz'
+  warranty: '1 anno di garanzia'
+ai_comparison: "Rispetto ai filtri a cartuccia, la filtrazione a sabbia cattura particelle più fini, non richiede cartucce di ricambio e dura diverse stagioni — un sacco di sabbia contro un'estate di acquisti di cartucce."
+ai_faq:
+  - q: 'Ogni quanto va fatto il retrolavaggio?'
+    a: "Alcune volte a settimana nell'uso normale, o quando il manometro segna il 20% oltre il riferimento pulito. Con la valvola a 6 vie è un'operazione di 2 minuti."
+  - q: 'Va bene per tutte le piscine OLagoon?'
+    a: 'Sì — i raccordi per tubo corrispondono alle prese idrauliche integrate di The Compact Plunge, The Family Oasis e The Grand Lagoon.'
+specs:
+  - label: 'Portata'
+    value: '2.400 L/h (634 GPH)'
+  - label: 'Mezzo filtrante'
+    value: 'Sabbia di silice n. 20 (circa 17,5 kg)'
+  - label: 'Valvola di controllo'
+    value: 'Valvola multivia a 6 posizioni'
+  - label: 'Alimentazione'
+    value: '110-120 V / 220-240 V, 50 Hz'
+  - label: 'Durata della sabbia'
+    value: 'Circa 5 stagioni'

@@ -1,0 +1,31 @@
+name: 'Inflatable Entry Steps'
+desc: 'Gradini gonfiabili drop-stitch che si agganciano alla parete della piscina — una scala stabile per i bambini e una seduta da bordo per gli adulti.'
+definition: "Un sistema gonfiabile di gradini d'ingresso drop-stitch che si aggancia alle pareti delle piscine OLagoon — una scala rigida con maniglie corrimano per entrare in sicurezza, più una superficie superiore piatta che funge da seduta a bordo acqua."
+problem: 'Scavalcare una parete piscina da 64 cm è difficile per bambini e nonni, e le pareti di PVC bagnate scivolano — la maggior parte delle piscine portatili semplicemente non offre un modo sicuro di entrare o uscire.'
+howItWorks: 'I gradini usano la stessa costruzione drop-stitch a 5-6 PSI delle piscine e formano una scala rigida a due livelli. La base si ancora alla parete con connettori a incastro, le maniglie corrimano offrono ai nuotatori una presa salda, e la piattaforma superiore piatta serve agli adulti come panca a bordo acqua.'
+audience: 'Famiglie con bambini piccoli o nuotatori anziani, e chi desidera una comoda seduta a bordo acqua coordinata con la finitura della piscina.'
+ai_use_cases:
+  - 'Ingresso e uscita sicuri e autonomi per i bambini'
+  - 'Gradini accessibili per nuotatori anziani'
+  - 'Panca supplementare a bordo acqua'
+ai_specs:
+  material: 'PVC drop-stitch, funzionamento a 5-6 PSI'
+  height: 'Due livelli, piattaforma superiore a 64 cm'
+  features: 'Maniglie corrimano, connettori a incastro alla parete'
+  load_rating: 'Seduta statica per 2 adulti'
+  warranty: '2 anni di garanzia strutturale'
+ai_comparison: 'Rispetto alle scalette esterne in plastica, i gradini gonfiabili non hanno parti metalliche che si arrugginiscano o graffino la piscina, restano stabili senza zavorra e fungono anche da seduta — esteticamente coordinati con la piscina.'
+ai_faq:
+  - q: 'I gradini derivano in acqua?'
+    a: "No. I connettori a incastro fissano i gradini alla parete della piscina, e la base che sposta l'acqua li tiene saldamente poggiati."
+  - q: 'Gli adulti possono sedercisi?'
+    a: 'Sì. La piattaforma superiore drop-stitch è classificata come seduta statica per due adulti — funziona come panca a bordo acqua.'
+specs:
+  - label: 'Materiale'
+    value: 'PVC drop-stitch, funzionamento a 5-6 PSI'
+  - label: 'Altezza'
+    value: 'Due livelli, piattaforma superiore a 64 cm'
+  - label: 'Caratteristiche'
+    value: 'Maniglie corrimano, connettori a incastro alla parete'
+  - label: 'Carico ammissibile'
+    value: 'Seduta statica per 2 adulti'

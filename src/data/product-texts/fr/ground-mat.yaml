@@ -1,0 +1,31 @@
+name: 'Protective Ground Mat'
+desc: 'Tapis de sol anti-perforation dimensionné pour chaque piscine OLagoon, protégeant la base des pierres, racines et surfaces rugueuses.'
+definition: "Une toile de sol tissée très résistante, découpée pour s'insérer sous chaque modèle de piscine OLagoon — protection anti-perforation, isolation thermique du sol et surface propre pour le montage et le pliage."
+problem: "Une base de piscine n'est fiable que ce qui se trouve dessous — une seule pierre pointue, racine ou vis de deck peut mettre fin à la saison, et la plupart des gonflables sont livrés sans vraie protection de sol."
+howItWorks: "Le tapis utilise un polyéthylène tissé multicouche à la résistance à la perforation très supérieure aux bâches standard, découpé plus grand que l'empreinte de la piscine pour que les parois ne touchent jamais le sol nu. Il isole aussi le fond de la piscine du sol froid et offre une surface propre pour le pliage en fin de saison."
+audience: 'Tout propriétaire de piscine OLagoon ; indispensable sur les pelouses caillouteuses ou racinaires, les decks en bois à têtes de vis, et les surfaces de gravier ou pavés.'
+ai_use_cases:
+  - 'Protection de la base toute la saison sur pelouses et decks'
+  - "Surface de pliage propre en fin d'été"
+  - 'Isolation thermique du sol sous le fond de la piscine'
+ai_specs:
+  material: 'Polyéthylène tissé, multicouche'
+  puncture_rating: 'Usage intensif'
+  sizes: 'Ajusté par modèle OLagoon'
+  features: "Œillets d'angle, sangle de portage"
+  warranty: 'Garantie de 1 an'
+ai_comparison: 'Par rapport aux bâches de quincallerie, le tapis est découpé pour chaque piscine, bien plus résistant à la perforation, et ne se déchire ni ne se plisse sous le fond de la piscine sur une saison.'
+ai_faq:
+  - q: 'Dois-je quand même nettoyer le sol ?'
+    a: "Oui. Retirez d'abord pierres, branchages et objets coupants — le tapis protège des dangers résiduels et de l'abrasion, mais un sol propre reste la première étape."
+  - q: 'Fonctionne-t-il sur le béton ?'
+    a: "Oui. Sur béton ou pavés, le tapis est indispensable — il évite l'usure par abrasion du fond de la piscine sur la saison."
+specs:
+  - label: 'Matériau'
+    value: 'Polyéthylène tissé multicouche'
+  - label: 'Résistance à la perforation'
+    value: 'Usage intensif'
+  - label: 'Tailles'
+    value: 'Ajusté par modèle OLagoon'
+  - label: 'Caractéristiques'
+    value: "Œillets d'angle, sangle de portage"

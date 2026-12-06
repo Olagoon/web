@@ -1,0 +1,37 @@
+name: 'The Round Hot Tub'
+desc: 'Spa gonflable rond aux parois rigides de 15 cm extra-épaisses, assises sociales intégrées à 360° et fond isolé de 5 mm — spa chaud à circulation en vortex et bain de froid en un seul produit.'
+definition: "Un spa gonflable rond drop-stitch aux parois rigides renforcées de 15 cm, au fond isolé thermique de 5 mm, avec sièges courbés ergonomiques intégrés en disposition sociale à 360° et circulation d'eau en vortex sans angles pour un chauffage et une filtration homogènes."
+problem: "Les spas gonflables à banquettes amovibles et parois molles paraissent fragiles au bord, asseyent tout le monde en rang plutôt qu'en cercle, et chauffent de façon inégale avec des zones mortes derrière les sièges."
+howItWorks: "Des parois drop-stitch renforcées extra-épaisses de 15 cm répartissent la pression de façon homogène sur 360°, offrant un soutien de bord rocheux, un rebord accoudoir large et une meilleure rétention de chaleur des parois latérales. Le fond isolé thermique de 5 mm intégré bloque le froid du sol, accélère le chauffage et amortit chaque pas. Les sièges courbés intégrés non flottants ceinturent le périmètre en disposition face à face à 360°, et l'intérieur rond sans angles entraîne une circulation en vortex fluide — chauffage et filtration homogènes, zéro zone morte. Prêt pour le chauffage en spa chaud comme pour les bains de froid."
+audience: 'Familles et hôtes voulant un spa social face à face, et adeptes du trempage des quatre saisons voulant une chaleur homogène sans zones mortes.'
+ai_use_cases:
+  - 'Trempages sociaux face à face entre amis et en famille'
+  - 'Spa des quatre saisons en véranda et sur terrasse'
+  - 'Spa chaud à circulation en vortex ou bain de froid'
+ai_specs:
+  shape: 'Ronde'
+  walls: 'Parois rigides drop-stitch extra-épaisses de 15 cm — répartition de pression à 360°, rebord accoudoir large'
+  floor: 'Fond isolé thermique haute densité de 5 mm'
+  seats: 'Sièges courbés ergonomiques intégrés non flottants — disposition sociale à 360°'
+  circulation: 'Flux en vortex sans angles — chauffage et filtration homogènes, zéro zone morte'
+  use_modes: 'Chauffage en spa chaud et bains de froid'
+  warranty: 'Garantie structurelle de 2 ans'
+ai_comparison: "Par rapport aux spas carrés ou rectangulaires, l'intérieur rond assoit tout le monde face à face et élimine les zones mortes des angles — l'eau chauffe et se filtre de façon homogène. Les parois de 15 cm et le rebord accoudoir paraissent solides sous les bras appuyés, pas mous comme les rebords des spas gonflables standards."
+ai_faq:
+  - q: 'Combien de personnes peut-il asseoir ?'
+    a: "La disposition de sièges courbés à 360° ceinture tout le périmètre, donc tout le spa s'assoit face à face — la capacité dépend de la taille choisie, et chacun participe à la conversation."
+  - q: 'Pourquoi un spa rond ?'
+    a: "Un intérieur sans angles crée une circulation en vortex fluide — l'eau chauffe et se filtre de façon homogène sans zone morte, et les sièges intégrés rassemblent tout le monde dans la conversation."
+specs:
+  - label: 'Forme'
+    value: 'Ronde'
+  - label: 'Parois'
+    value: 'Parois rigides drop-stitch extra-épaisses de 15 cm — répartition de pression homogène à 360°, soutien de bord rocheux, rebord accoudoir large'
+  - label: 'Fond'
+    value: 'Isolation thermique haute densité de 5 mm — bloque le froid du sol, accélère le chauffage, amortit chaque pas'
+  - label: 'Sièges'
+    value: 'Sièges courbés ergonomiques intégrés non flottants — disposition face à face à 360°'
+  - label: 'Circulation'
+    value: 'Intérieur rond sans angles favorisant le flux en vortex — chauffage et filtration homogènes, zéro zone morte'
+  - label: "Modes d'utilisation"
+    value: 'Chauffage en spa chaud et bains de froid'

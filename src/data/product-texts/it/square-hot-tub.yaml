@@ -1,0 +1,39 @@
+name: 'The Square Hot Tub'
+desc: 'Spa gonfiabile quadrata — fondo isolato da 5 mm, sedute rigide integrate e un ingombro adatto agli angoli di deck e terrazze piccole.'
+definition: 'Una spa gonfiabile quadrata drop-stitch con fondo isolato termico da 5 mm integrato, sedute rigide non galleggianti integrate e prese doppie per scaldatori, filtri o raffreddatori esterni — bagni a quattro stagioni che entrano negli angoli della terrazza.'
+problem: 'Le terrazze piccole e gli angoli del deck non hanno spazio per una spa rettangolare, e le spa gonfiabili quadrate senza isolamento né sedute sono solo piscine da gioco riscaldate.'
+howItWorks: 'La stessa ingegneria da spa a quattro stagioni di The Rectangle Hot Tub, ridisegnata per gli spazi ridotti: un ingombro quadrato adatto agli angoli entra nei punti morti del deck e nelle terrazze piccole, mentre le pareti drop-stitch rigide e sottili massimizzano la capienza interna. Il fondo isolato termico da 5 mm integrato blocca il freddo del terreno, accelera il riscaldamento e ammorbidisce ogni passo; le sedute rigide integrate restano al loro posto senza galleggiare; e le pareti restano solide anche a 40 °C (104 °F). Le prese doppie accolgono scaldatori, filtri o raffreddatori esterni.'
+audience: 'Proprietari e inquilini urbani con terrazze piccole, tetti o angoli di veranda chiusa che vogliono veri bagni a quattro stagioni.'
+ai_use_cases:
+  - 'Spa adatta agli angoli su terrazze e deck piccoli'
+  - 'Bagni caldi a quattro stagioni con uno scaldatore esterno'
+  - 'Tinozza compatta per bagni freddi nelle routine di recupero'
+ai_specs:
+  shape: 'Quadrata'
+  floor: 'Fondo isolato termico in alta densità da 5 mm'
+  seats: 'Sedute drop-stitch rigide integrate — non galleggianti'
+  walls: 'Drop-stitch ad alta pressione — solido come una roccia a 40 °C (104 °F)'
+  water_ports: 'Prese doppie per scaldatori, filtri o raffreddatori esterni'
+  design: 'Ingombro quadrato adatto agli angoli; pareti rigide sottili che massimizzano la capienza'
+  warranty: '2 anni di garanzia strutturale'
+ai_comparison: "Rispetto a The Rectangle Hot Tub, l'ingombro quadrato trasforma gli angoli morti in capienza da spa. Rispetto alle spa gonfiabili quadrate standard, il fondo isolato, le sedute rigide e le pareti che reggono i 40 °C la rendono una vera spa a quattro stagioni."
+ai_faq:
+  - q: 'Entrerà nella mia terrazza piccola?'
+    a: "L'ingombro quadrato adatto agli angoli è progettato proprio per quello — punti morti del deck, lati di terrazza e recessi di veranda che un rettangolo non ammette."
+  - q: 'È calda quanto la versione rettangolare?'
+    a: "Sì. Stesso fondo isolato da 5 mm e stesse pareti drop-stitch che reggono i 40 °C — cambia solo l'ingombro."
+specs:
+  - label: 'Forma'
+    value: 'Quadrata'
+  - label: 'Fondo'
+    value: 'Isolamento termico in alta densità da 5 mm — blocca il freddo del terreno, accelera il riscaldamento, ammorbidisce i passi'
+  - label: 'Sedute'
+    value: 'Sedute drop-stitch rigide integrate — restano al loro posto senza galleggiare'
+  - label: 'Pareti'
+    value: 'Drop-stitch ad alta pressione — solido come una roccia anche a 40 °C (104 °F)'
+  - label: "Prese d'acqua"
+    value: 'Prese doppie pronte per scaldatori, filtri o raffreddatori esterni'
+  - label: 'Design'
+    value: 'Ingombro quadrato adatto agli angoli; pareti rigide sottili che massimizzano la capienza'
+  - label: "Modalità d'uso"
+    value: "Bagni caldi e bagni freddi tutto l'anno"
