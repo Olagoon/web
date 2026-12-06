@@ -12,6 +12,8 @@ name: Rate limit provision (one-shot)
 # Summary published to the R2 diag channel:
 #   https://assets.olagoon.com/diag/rate-limit-rules.md
 # Delete this workflow after the run succeeds.
+# 2026-12-06: token granted Zone Rulesets:Edit; re-triggered (free plan => single
+# catch-all rule via the entitlement fallback path).
 
 on:
   workflow_dispatch:
