@@ -1,3 +1,4 @@
+# retrigger: notifications write permission granted on CLOUDFLARE_API_TOKEN
 name: AI usage alert probe (one-shot)
 on:
   push:
