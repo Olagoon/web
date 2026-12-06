@@ -264,9 +264,9 @@ See `TECH.md §3` for full Worker implementation details (wrangler config, 3 MB 
   - Email validation + spam keyword filtering
   - CORS locked to `https://olagoon.com` (foreign `Origin` → 403)
   - Honeypot (`email_confirm`) enforcement + 100 KB body cap (413) + 8 req/h/IP rate limit
-  - Optional Cloudflare Turnstile verification when `TURNSTILE_SECRET` is set
+  - Cloudflare Turnstile verification — **mandatory since 2026-12-06** (`TURNSTILE_SECRET` set on the worker; `PUBLIC_TURNSTILE_SITEKEY` baked at build time)
   - D1 idempotency (`olagoon-inquiries`) + Resend API email sending
-- **Secrets:** `CONTACT_RESEND_API_KEY`, `CONTACT_EMAIL_TO`, `CONTACT_FROM_EMAIL`, `CONTACT_FROM_NAME`, `TURNSTILE_SECRET` (optional)
+- **Secrets:** `CONTACT_RESEND_API_KEY`, `CONTACT_EMAIL_TO`, `CONTACT_FROM_EMAIL`, `CONTACT_FROM_NAME`, `TURNSTILE_SECRET`
 
 ### 4.2 ai-worker (olagoon-ai)
 - **Routes:** `olagoon.com/api/chat*`, `/api/ask*`, `/api/search*`, `/api/embed*`, `/api/ai/*`
@@ -501,7 +501,7 @@ Keystatic CMS provides a form-based navigation editor at `/keystatic/navigation`
 | Email | Resend API (to `info@olagoon.com`, from `web@mail.olagoon.com`) |
 | Fields | firstName, lastName, email, message, companyName, address, tel, subject, country, zip |
 | Validation | Required fields, email regex, spam keyword filter |
-| Captcha | Optional Cloudflare Turnstile — enforced when `TURNSTILE_SECRET` is set on the worker |
+| Captcha | Cloudflare Turnstile (managed) — **mandatory** since 2026-12-06 |
 | Encryption | Not implemented (no AES-256-GCM payload encryption) |
 | Rate limit | 8 req/h/IP (in-worker, best-effort) |
 | Honeypot | Hidden `email_confirm` field enforced by the worker (bot submissions rejected) |
@@ -623,8 +623,9 @@ Per-locale schema helper `createLocaleSchema()` wraps every section in all 32 lo
 4. R2 静态资源增量上传（`scripts/fast-upload-r2.mjs`）
 5. 4 个 Worker 部署（contact/ai/admin/automation，各独立步骤，失败带错误注解）
 6. automation cron `0 2 * * *`（REST `/workers/scripts/olagoon-automation/schedules`；wrangler `[triggers]` 在 CI 会报错，故不用）
-7. Turnstile 密钥同步（需 Secret `CONTACT_TURNSTILE_SECRET`，未设则跳过）
-8. Pages 部署（`wrangler pages deploy dist/`，连带 `functions/` 中间件）
+7. Pages 部署（`wrangler pages deploy dist/`，连带 `functions/` 中间件）
+
+> Turnstile：`TURNSTILE_SECRET` 已直接配置在 olagoon-contact worker 上（managed widget `olagoon-prod-20261206`，2026-12-06 一次性工作流引导，secret 持久跨部署）；站点侧 sitekey 经 Build 步 `PUBLIC_TURNSTILE_SITEKEY` 注入。**勿再加从 repo secret 同步的步骤**——旧值会静默覆盖线上 widget secret。
 
 诊断通道：`::error::`/`::warning::`/`::notice::` 注解在 run 页面公开可见（匿名无法看日志，注解可读）；资源现状也可通过注解中的 zone 记录列表核对。
 

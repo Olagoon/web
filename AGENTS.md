@@ -198,15 +198,15 @@ Deployed Workers: **contact-worker, ai-worker, admin-worker, automation-worker**
 ### contact-worker
 
 - CORS locked to `https://olagoon.com`; `Origin` check rejects foreign origins with 403 (non-browser clients without `Origin` fall through to the rate limiter). Bodies over 100 KB (Content-Length) are rejected with 413. Existing defenses (honeypot, 8 req/h/IP, D1 idempotency, spam keywords) unchanged.
+- **Cloudflare Turnstile is mandatory (since 2026-12-06):** the worker secret `TURNSTILE_SECRET` (managed widget `olagoon-prod-20261206`, domains `olagoon.com`) is set, so every submission must carry a valid `cf-turnstile-response` token (verified via `siteverify`). The public sitekey is baked at build time via `PUBLIC_TURNSTILE_SITEKEY` in `deploy.yml`/`ci.yml` (also rendered when set locally); `src/components/widgets/Turnstile.astro` renders the widget on the contact, newsletter and quotation forms only when that env is set.
 
 ### Edge middleware security headers
 
-`functions/_middleware.ts` adds `Strict-Transport-Security: max-age=31536000` and a **CSP in Report-Only mode** (`Content-Security-Policy-Report-Only`) covering GTM/GA, Cloudflare Turnstile, and the Google Maps iframe. After confirming zero console violation reports on real traffic, switch the header to enforcing `Content-Security-Policy`.
+`functions/_middleware.ts` adds `Strict-Transport-Security: max-age=31536000` and an **enforced CSP** (`Content-Security-Policy`) covering GTM/GA, Cloudflare Turnstile, and the Google Maps iframe. It ran in Report-Only mode through 2026-12-05; after a full `dist/` audit (6,068 pages, 8 external origins, zero uncovered) it was switched to enforcing.
 
 ### Recommended platform-side settings (not in code)
 
 - Cloudflare Rate Limiting rules on `/api/auth/login`, `/api/chat*`, `/api/ask*`, `/api/contact*` (worker in-memory limits are per-isolate only).
-- Set the Turnstile secret on contact-worker (`TURNSTILE_SECRET`) to make captcha mandatory instead of optional.
 - Workers AI usage alerts (the AI binding is usage-based).
 
 ## Important: Static Output + Edge Locale Middleware
