@@ -5,6 +5,7 @@ name: Turnstile provision (one-shot)
 # the TURNSTILE_SECRET on the olagoon-contact worker, and publishes the PUBLIC
 # sitekey to the R2 diag channel (https://assets.olagoon.com/diag/turnstile-sitekey.md).
 # Delete this workflow after the run succeeds.
+# 2026-12-06: token granted Turnstile:Edit; re-triggered.
 
 on:
   workflow_dispatch:
