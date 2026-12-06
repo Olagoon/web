@@ -38,5 +38,8 @@ jobs:
       - run: npm run build
         env:
           NODE_OPTIONS: --max-old-space-size=12288
+          # Match the Deploy build env (see deploy.yml) so CI exercises the
+          # same widget-rendering path.
+          PUBLIC_TURNSTILE_SITEKEY: '0x4AAAAAAGiM4mb_G76F5Ha6'
       - run: npm run test:build
       - run: npm run check:bundle

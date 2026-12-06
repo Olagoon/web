@@ -10,9 +10,11 @@ routes = [{ pattern = "olagoon.com/api/contact*", zone_name = "olagoon.com" }]
 # Overrides: set a CONTACT_EMAIL_TO secret in the Cloudflare dashboard to redirect.
 CONTACT_EMAIL_TO = "info@olagoon.com"
 
-# Anti-spam: TURNSTILE_SECRET (Cloudflare Turnstile widget secret) is synced from the
-# repo secret CONTACT_TURNSTILE_SECRET by .github/workflows/deploy.yml. When absent,
-# the worker skips Turnstile verification and falls back to honeypot + heuristics.
+# Anti-spam: TURNSTILE_SECRET is provisioned directly on this worker (managed
+# widget olagoon-prod-20261206, 2026-12-06) and persists across deploys. With
+# it set, Turnstile verification is mandatory for every submission. Do not add
+# a deploy-time sync from a repo secret — a stale value would overwrite the
+# live widget secret.
 
 # Inquiry archive (source of truth before email notification). The database_id
 # placeholder is injected by CI (deploy.yml "Ensure D1 database" step) via sed;
