@@ -1,58 +1,58 @@
 meta:
-  title: 'Quality & Testing — Manufacturing Control | {SITE}'
-  description: 'OLagoon quality system: independent testing lab, ISO 9001 processes, and every unit tested before shipment. Quality control for inflatable pools manufacturing.'
+  title: 'Qualität & Testing — Fertigungskontrolle | {SITE}'
+  description: 'OLagoon-Qualitätssystem: eigenständiges Prüflabor, ISO-9001-Prozesse und jedes Stück vor dem Versand getestet. Qualitätskontrolle für die Fertigung aufblasbarer Pools.'
   keywords:
-    - 'pool quality control'
-    - 'inflatable pools testing'
-    - 'inflatable pool quality assurance'
-    - 'pool factory quality'
+    - 'Pool-Qualitätskontrolle'
+    - 'Prüfungen aufblasbare Pools'
+    - 'Qualitätssicherung aufblasbarer Pools'
+    - 'Fabrikqualität Pools'
 hero:
-  tagline: Quality Assurance
-  title: Performance & Quality Testing
-  subtitle: Every OLagoon inflatable pools undergoes rigorous performance and quality control testing at our R&D Center before it ships. Our comprehensive pool quality testing provides tangible proof of product excellence for OEM and wholesale buyers.
+  tagline: Qualitätssicherung
+  title: Leistungs- & Qualitätstests
+  subtitle: Jede aufblasbare OLagoon-Einheit durchläuft vor dem Versand strenge Leistungs- und Qualitätskontrolltests in unserem F&E-Zentrum. Unsere umfassenden Pool-Qualitätstests liefern OEM- und Großhandelskunden greifbare Belege für die Produktqualität.
 
 stats:
   - value: 100%
-    label: Units pressure-tested
+    label: Druckgeprüfte Einheiten
   - value: '8'
-    label: Testing protocols
+    label: Prüfprotokolle
   - value: ISO 9001
-    label: Quality certified
-  - value: 2-Year
-    label: Limited warranty
+    label: Qualität zertifiziert
+  - value: 2 Jahre
+    label: Eingeschränkte Garantie
 
 tests:
-  - title: Pressure Testing
-    description: Inflatable chambers are subjected to pressures exceeding their recommended operating limits for extended periods. This verifies the airtightness and structural integrity of the material and seams, ensuring the product can withstand intended use and potential over-inflation without failure or leaks.
+  - title: Druckprüfung
+    description: Aufblasbare Kammern werden über längere Zeiträume Drücken ausgesetzt, die über den empfohlenen Betriebsgrenzen liegen. Das bestätigt die Luftdichtheit und Strukturintegrität von Material und Nähten und stellt sicher, dass das Produkt den vorgesehenen Einsatz und mögliche Über-Inflation ohne Versagen oder Lecks übersteht.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-pressure-testing.webp
-  - title: Impact Testing
-    description: Products are subjected to controlled impacts from various weights and angles. This assesses the material's resistance to punctures, tears, and damage from collisions with obstacles in the water, demonstrating durability and longevity.
+  - title: Impactprüfung
+    description: Die Produkte werden kontrollierten Stößen aus verschiedenen Gewichten und Winkeln ausgesetzt. Das bewertet die Widerstandsfähigkeit des Materials gegen Durchstiche, Risse und Schäden durch Kollisionen mit Hindernissen im Wasser und belegt Haltbarkeit und Langlebigkeit.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-  - title: UV Resistance Testing
-    description: Material samples undergo accelerated UV exposure simulating years of harsh sunlight, then are re-tested for tensile strength retention and colorfastness. This verifies the PVC compounds resist fading, chalking, and cracking, ensuring long-term durability in sunny outdoor environments.
+  - title: UV-Beständigkeitstest
+    description: Materialproben durchlaufen eine beschleunigte UV-Belastung, die Jahre harter Sonneneinstrahlung simuliert, und werden anschließend erneut auf Zugfestigkeitserhalt und Farbechtheit geprüft. Das bestätigt, dass die PVC-Compounds Verblassen, Kreiden und Rissbildung widerstehen und langfristige Haltbarkeit in sonnigen Außenbereichen gewährleistet ist.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-  - title: Abrasion Resistance Testing
-    description: Material samples are rubbed against abrasive surfaces for a specified number of cycles under controlled pressure. This measures the material's ability to withstand wear and tear from repeated use, contact with sand, rocks, or other surfaces, ensuring long-term durability.
+  - title: Abriebprüfung
+    description: Materialproben werden unter kontrolliertem Druck für eine festgelegte Anzahl von Zyklen gegen scheuernde Oberflächen gerieben. Das misst die Fähigkeit des Materials, Abnutzung durch wiederholte Nutzung sowie Kontakt mit Sand, Steinen oder anderen Oberflächen zu widerstehen, und gewährleistet langfristige Haltbarkeit.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-pvc-material-testing.webp
-  - title: Low-Temperature Performance Testing
-    description: Products are tested in cold environments to assess functionality and durability in various temperature conditions, preventing stiffness or cracking in colder waters. Essential for pools destined for winter storage or high-latitude use.
+  - title: Tieftemperatur-Test
+    description: Die Produkte werden in kalten Umgebungen getestet, um Funktionalität und Haltbarkeit bei verschiedenen Temperaturbedingungen zu bewerten und Steifheit oder Rissbildung in kälterem Wasser zu verhindern. Unverzichtbar für Pools, die zur Winterlagerung oder für Einsatzorte in hohen Breitengraden bestimmt sind.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-  - title: Load Capacity Testing
-    description: Products are tested with various weights to determine their maximum load-bearing capacity and ensure they safely support the intended bather load. Every model's rated capacity is verified before release.
+  - title: Belastungstest
+    description: Die Produkte werden mit verschiedenen Gewichten getestet, um ihre maximale Tragfähigkeit zu bestimmen und sicherzustellen, dass sie die vorgesehene Badelast sicher tragen. Die Nennkapazität jedes Modells wird vor der Freigabe verifiziert.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-stock-boat-inventory.webp
-  - title: Stability & Rigidity Testing
-    description: Pool walls and floor are tested for rigidity and shape retention at rated pressure and full water load, verifying that the pool holds its form and stays stable through real-world use. Every model's structural performance is validated before release.
+  - title: Stabilitäts- & Steifigkeitstest
+    description: Wände und Boden werden bei Nenndruck und voller Wasserlast auf Steifigkeit und Formstabilität geprüft. Dabei wird bestätigt, dass der Pool seine Form hält und im realen Einsatz stabil bleibt. Die Strukturleistung jedes Modells wird vor der Freigabe validiert.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-  - title: Watertightness Testing
-    description: Fully assembled products are submerged or subjected to water spray to check for any leaks through seams, valves, or materials. Every pool passes a mandatory watertightness check before shipping.
+  - title: Wasserdichtheitsprüfung
+    description: Vollständig montierte Produkte werden unter Wasser gesetzt oder mit Wasserstrahl beaufschlagt, um Lecks an Nähten, Ventilen oder im Material auszuschließen. Jeder Pool besteht vor dem Versand eine verpflichtende Wasserdichtheitsprüfung.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department-2.webp
 
 testing_section:
-  tagline: Testing Procedures
-  title: Rigorous Testing at Every Stage
+  tagline: Prüfverfahren
+  title: Strenge Tests in jeder Phase
 
 commitment:
-  title: Our Commitment
-  body: Through these rigorous testing procedures, {SITE} provides customers with the assurance that our inflatable pools are not only high-performing but also built to last — ensuring countless enjoyable and safe adventures on the water. Our quality lab operates independently from production and reports directly to management.
-  cta: Request testing documentation
+  title: Unser Versprechen
+  body: Mit diesen strengen Prüfverfahren gibt {SITE} seinen Kunden die Gewissheit, dass unsere aufblasbaren Pools nicht nur leistungsstark, sondern auch langlebig gebaut sind — für unzählige schöne und sichere Stunden im Wasser. Unser Qualitätslabor arbeitet unabhängig von der Produktion und berichtet direkt an die Geschäftsleitung.
+  cta: Test-Dokumentation anfordern
   cta_link: /contact/

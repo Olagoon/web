@@ -1,68 +1,68 @@
 meta:
-  title: 'Quality Lab — Testing & Quality Assurance | {SITE}'
-  description: 'Independent quality lab with ISO 9001 processes at OLagoon: every unit tested before shipment to guarantee inflatable pools quality.'
+  title: 'Qualitätslabor — Prüfung & Qualitätssicherung | {SITE}'
+  description: 'Unabhängiges Qualitätslabor mit ISO-9001-Prozessen bei OLagoon: Jede Einheit wird vor dem Versand getestet, um die Qualität aufblasbarer Pools zu garantieren.'
   keywords:
-    - 'pool quality control'
-    - 'inflatable pool testing lab'
-    - 'iso 9001 pool factory'
-    - 'inflatable pools quality'
+    - 'Pool-Qualitätskontrolle'
+    - 'Prüflabor aufblasbare Pools'
+    - 'ISO-9001-Pool-Fabrik'
+    - 'Qualität aufblasbare Pools'
 hero:
-  tagline: Quality Control Laboratory
-  title: Testing Laboratory & Quality Assurance
-  subtitle: Independent quality lab with ISO 9001 processes — every unit tested before shipment
+  tagline: Qualitätskontroll-Labor
+  title: Prüflabor & Qualitätssicherung
+  subtitle: Unabhängiges Qualitätslabor mit ISO-9001-Prozessen — jede Einheit wird vor dem Versand geprüft
 
-intro: OLagoon operates a dedicated quality control laboratory that operates independently from production. Every batch of raw material and every finished pool passes through documented inspection protocols before release. Our QC team reports directly to management, ensuring impartial quality decisions.
+intro: OLagoon betreibt ein eigenes Qualitätskontroll-Labor, das unabhängig von der Produktion arbeitet. Jede Rohstoffcharge und jeder fertige Pool durchläuft dokumentierte Prüfprotokolle, bevor er freigegeben wird. Unser QC-Team berichtet direkt an die Geschäftsleitung und gewährleistet damit unparteiische Qualitätsentscheidungen.
 
 highlights:
   - value: 100%
-    label: Units pressure-tested
-    detail: Every chamber, every pool
+    label: Druckgeprüfte Einheiten
+    detail: Jede Kammer, jeder Pool
   - value: 24–48 h
-    label: Air retention test duration
-    detail: At full rated pressure
+    label: Dauer des Luftprüfungstests
+    detail: Bei vollem Nenndruck
   - value: '&lt;5%'
-    label: Max allowed pressure drop
-    detail: Over the 24–48 hour hold period
+    label: Maximal erlaubter Druckabfall
+    detail: Über den 24–48-Stunden-Haltezeitraum
   - value: AQL 2.5
-    label: Major defect threshold
-    detail: Per ISO 2859 sampling
+    label: Schwelle für schwerwiegende Mängel
+    detail: Nach ISO-2859-Stichproben
 
 test_procedures:
-  - title: Raw Material Inspection
-    description: Every incoming batch of PVC, drop-stitch fabric, and hardware is tested before acceptance. Tensile strength (ASTM D751), tear resistance (ISO 4674), and UV resistance are verified. Non-conforming materials are quarantined and returned.
+  - title: Rohstoffprüfung
+    description: Jede eingehende Charge PVC, Drop-Stitch-Gewebe und Hardware wird vor der Annahme geprüft. Zugfestigkeit (ASTM D751), Reißfestigkeit (ISO 4674) und UV-Beständigkeit werden verifiziert. Nicht konforme Materialien werden quarantäniert und zurückgeschickt.
     standards:
-      - ASTM D751 (tensile)
-      - ISO 4674 (tear)
+      - ASTM D751 (Zug)
+      - ISO 4674 (Reißfestigkeit)
       - ISO 4892 (UV)
-  - title: In-Process QC Checkpoints
-    description: Production operators perform self-inspection at each stage. QC auditors conduct random sampling throughout the shift. Weld peel tests are performed every 50 units. Dimensional checks happen every 20th panel.
+  - title: Prozessbegleitende QC-Kontrollpunkte
+    description: Die Produktionsmitarbeiter führen an jeder Station Selbstprüfungen durch. QC-Auditoren ziehen während der Schicht Stichproben. Schältests an Schweißnähten erfolgen alle 50 Einheiten. Maßkontrollen finden an jedem 20. Teil statt.
     standards:
-      - ASTM D751 (peel)
-      - Internal 100-point checklist
-      - ISO 2859 sampling
-  - title: 24–48 Hour Air Retention Test
-    description: Every wall chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure sensors log continuously with temperature compensation. Any chamber exceeding 5% pressure drop triggers automatic batch re-inspection.
+      - ASTM D751 (Schältest)
+      - Interne Checkliste mit 100 Punkten
+      - ISO-2859-Stichproben
+  - title: 24–48-Stunden-Luftprüfungstest
+    description: Jede Wandkammer wird auf ihren vollen Nenndruck aufgepumpt und 24–48 Stunden gehalten. Drucksensoren protokollieren kontinuierlich mit Temperaturkompensation. Überschreitet eine Kammer einen Druckabfall von 5%, löst das automatisch eine erneute Chargenprüfung aus.
     standards:
       - EN 16582-1
       - EN 16582-3
-  - title: Load & Balance Testing
-    description: Completed pools are tested at maximum rated capacity for stability and rigidity. Each pool undergoes water testing before final inspection approval.
+  - title: Belastungs- & Gleichgewichtstest
+    description: Fertige Pools werden bei maximaler Nennkapazität auf Stabilität und Steifigkeit geprüft. Jeder Pool durchläuft vor der Endabnahme einen Wassertest.
     standards:
       - EN 16582-3
       - ASTM F2666-26
 
 equipment:
-  - name: Universal Testing Machine (tensile)
-    spec: 5 kN, ASTM D751 compliant
-  - name: Pressure Decay Tester
-    spec: Multi-channel, 0–50 psi, datalogging
-  - name: UV Weathering Chamber
-    spec: ISO 4892, 1,000 h cycles
-  - name: Thickness Gauge (digital)
-    spec: 0.01 mm resolution
-  - name: Peel Tester (weld)
-    spec: Motorized, 50 N capacity
-  - name: Temperature Chamber
-    spec: -40 °C to +100 °C
-  - name: Leak Detection Tank
-    spec: 6 m × 2 m, illuminated
+  - name: Universalprüfmaschine (Zug)
+    spec: 5 kN, ASTM-D751-konform
+  - name: Druckabfall-Prüfgerät
+    spec: Mehrkanal, 0–50 psi, mit Datenaufzeichnung
+  - name: UV-Bewitterungskammer
+    spec: ISO 4892, 1.000-h-Zyklen
+  - name: Dickenmessgerät (digital)
+    spec: 0,01 mm Auflösung
+  - name: Schälprüfgerät (Schweißnaht)
+    spec: Motorisiert, 50 N Kapazität
+  - name: Temperaturkammer
+    spec: -40 °C bis +100 °C
+  - name: Leck-Suchbecken
+    spec: 6 m × 2 m, beleuchtet

@@ -1,89 +1,90 @@
 meta:
-  title: 'RF Welding Center — Dielectric Bonding for Airtight Seams | {SITE}'
-  description: 'Radio-frequency welding technology delivering compliant airtight seams. Peel testing, air-retention validation, and custom seam specifications.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'HF-Schweißzentrum — dielektrische Verbindung für luftdichte Nähte | {SITE}'
+  description: 'Hochfrequenz-Schweißtechnologie für konforme luftdichte Nähte. Abzugprüfung, Luftdichtheitsvalidierung und kundenspezifische Nahtspezifikationen.'
+
+back_text: 'Zurück zum F&E-Zentrum'
+home_label: 'Start'
 
 hero:
-  tagline: 'Lab 03'
-  title: 'RF Welding Center'
-  subtitle: 'Dielectric bonding technology for welds that hold under pressure'
+  tagline: 'Labor 03'
+  title: 'HF-Schweißzentrum'
+  subtitle: 'Dielektrische Verbindungstechnologie für Schweißnähte, die unter Druck halten'
   image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-  image_alt: 'OLagoon RF welding dielectric bonding process'
+  image_alt: 'OLagoon HF-Schweißen — dielektrischer Verbindungsprozess'
 
-intro: 'An inflatable pool is only as reliable as its seams. A single weak weld can compromise an entire chamber — and in a filled pool, a chamber failure is not an inconvenience; it is a safety hazard. At OLagoon, we have invested in a dedicated Radio-Frequency (RF) Welding Center that combines industrial-grade dielectric welding presses with rigorous process control and post-weld testing. Every seam we produce is documented, traceable, and certified to meet or exceed the requirements of EN 16582-1 and EN 16582-3 — the European standards for domestic above-ground swimming pools.'
+intro: 'Ein aufblasbarer Pool ist nur so zuverlässig wie seine Nähte. Eine einzige schwache Schweißnaht kann eine gesamte Kammer kompromittieren — und in einem gefüllten Pool ist ein Kammerausfall keine Unannehmlichkeit, sondern ein Sicherheitsrisiko. Bei OLagoon haben wir in ein dediziertes Hochfrequenz-(HF-)Schweißzentrum investiert, das industrielle dielektrische Schweißpressen mit strenger Prozesskontrolle und Nach-Schweiß-Prüfung kombiniert. Jede Naht, die wir produzieren, ist dokumentiert, rückverfolgbar und zertifiziert, um die Anforderungen von EN 16582-1 und EN 16582-3 zu erfüllen oder zu übertreffen — den europäischen Normen für private Aufstell-Swimmingpools.'
 
 content_html: |
-  <h2>The science behind the seam</h2>
-  <p>RF welding uses high-frequency electromagnetic energy (typically 27.12 MHz) to excite the polar molecules within PVC-coated fabric, generating heat precisely at the material interface. Unlike hot-air or hot-wedge welding, RF welding creates a true molecular bond — the two fabric layers fuse into a single homogeneous material at the weld zone, producing a joint that is as strong as the parent material itself.</p>
+  <h2>Die Wissenschaft hinter der Naht</h2>
+  <p>Das HF-Schweißen nutzt hochfrequente elektromagnetische Energie (typischerweise 27,12 MHz), um die polaren Moleküle im PVC-beschichteten Gewebe anzuregen und Wärme präzise an der Materialgrenzfläche zu erzeugen. Anders als Heißluft- oder Heißkeilschweißen erzeugt das HF-Schweißen eine echte molekulare Verbindung — die beiden Gewebelagen verschmelzen in der Schweißzone zu einem einzigen homogenen Material und bilden eine Naht, die so stark ist wie das Grundmaterial selbst.</p>
 
-  <h2>Welding equipment and process control</h2>
-  <p>Our welding centre is equipped with:</p>
+  <h2>Schweißausrüstung und Prozesskontrolle</h2>
+  <p>Unser Schweißzentrum ist ausgestattet mit:</p>
   <table>
-    <thead><tr><th>Machine</th><th>Power / Capacity</th><th>Application</th></tr></thead>
+    <thead><tr><th>Maschine</th><th>Leistung / Kapazität</th><th>Anwendung</th></tr></thead>
     <tbody>
-      <tr><td>Dielectric RF press 1</td><td>15 kW, platen 2000 × 600 mm</td><td>Main longitudinal seams, seam-band-to-wall joints</td></tr>
-      <tr><td>Dielectric RF press 2</td><td>10 kW, platen 1500 × 500 mm</td><td>Baffle welds, seam-band closure joints, valve patches</td></tr>
-      <tr><td>CNC controlled RF welder</td><td>8 kW, XY table 2500 × 1200 mm</td><td>Curved seams, logo/panel embossing, precision patchwork</td></tr>
-      <tr><td>Hot-wedge automatic welder</td><td>Variable temperature, 1.2 m/min max</td><td>Backup method for thick PVC seam-band fabric and repair work</td></tr>
+      <tr><td>Dielektrische HF-Presse 1</td><td>15 kW, Platte 2000 × 600 mm</td><td>Hauptlängsnähte, Verbindungen Nahtband–Wand</td></tr>
+      <tr><td>Dielektrische HF-Presse 2</td><td>10 kW, Platte 1500 × 500 mm</td><td>Stegschweißnähte, Nahtband-Abschlussverbindungen, Ventil-Patches</td></tr>
+      <tr><td>CNC-gesteuerte HF-Schweißmaschine</td><td>8 kW, XY-Tisch 2500 × 1200 mm</td><td>Gekrümmte Nähte, Logo-/Paneel-Prägung, Präzisions-Patchwork</td></tr>
+      <tr><td>Heißkeil-Automatikschweißgerät</td><td>Variable Temperatur, max. 1,2 m/min</td><td>Ersatzverfahren für dickes PVC-Nahtbandgewebe und Reparaturarbeiten</td></tr>
     </tbody>
   </table>
-  <p>Every RF press is equipped with closed-loop temperature and pressure monitoring. Weld parameters — power, press time, cooling time, electrode pressure — are programmed per material type and recorded in our Manufacturing Execution System (MES) for full traceability.</p>
+  <p>Jede HF-Presse verfügt über geschlossene Temperatur- und Drucküberwachung. Schweißparameter — Leistung, Presszeit, Kühlzeit, Elektrodendruck — werden pro Materialtyp programmiert und in unserem Manufacturing-Execution-System (MES) zur vollständigen Rückverfolgbarkeit erfasst.</p>
 
-  <h2>Weld quality tests — every seam, every pool</h2>
-  <p>Weld integrity is verified through a mandatory four-test protocol:</p>
+  <h2>Schweißnahtprüfungen — jede Naht, jeder Pool</h2>
+  <p>Die Nahtintegrität wird durch ein verpflichtendes Vier-Prüfungen-Protokoll verifiziert:</p>
   <ol>
-    <li><strong>Visual inspection</strong> — 100 % of seams are visually inspected for burn-through, misalignment, contamination, or incomplete fusion. Reject rate threshold: 0.5 % of linear metres.</li>
-    <li><strong>Peel test</strong> — A 25 mm wide strip is cut from a test coupon welded with each production batch. Minimum peel force: 120 N/25 mm for PVC 1100 dtex.</li>
-    <li><strong>Air-retention test</strong> — Every completed chamber is pressurised to 1.5 × working pressure and held for 30 minutes. Pressure drop must not exceed 2 %.</li>
-    <li><strong>Thermal cycling test</strong> — Sample coupons are cycled from -20 °C to +60 °C for 50 cycles, then peel-tested again. Acceptable strength loss: &lt; 10 %.</li>
+    <li><strong>Sichtprüfung</strong> — 100 % der Nähte werden visuell auf Durchbrennen, Versatz, Verunreinigungen oder unvollständiges Verschmelzen geprüft. Ausschussschwelle: 0,5 % der laufenden Meter.</li>
+    <li><strong>Abzugtest</strong> — Ein 25 mm breiter Streifen wird aus einem Prüfmuster geschnitten, das mit jeder Produktionscharge geschweißt wurde. Mindestabzugskraft: 120 N/25 mm für PVC 1100 dtex.</li>
+    <li><strong>Luftdichtheitstest</strong> — Jede fertige Kammer wird auf das 1,5-fache des Betriebsdrucks gepresst und 30 Minuten gehalten. Der Druckabfall darf 2 % nicht überschreiten.</li>
+    <li><strong>Thermozyklustest</strong> — Prüfmuster werden über 50 Zyklen von −20 °C bis +60 °C zyklisiert und anschließend erneut abgezogen. Zulässiger Festigkeitsverlust: &lt; 10 %.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Peel Strength Comparison — RF vs Hot-Air Welding (PVC 1100 dtex)</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Abzugfestigkeitsvergleich — HF- vs. Heißluftschweißen (PVC 1100 dtex)</p>
     <div class="space-y-3">
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">RF Weld</span>
+        <span class="w-24 text-xs font-medium">HF-Naht</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">184 N</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Hot-Air</span>
+        <span class="w-24 text-xs font-medium">Heißluft</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">130 N</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Min</span>
+        <span class="w-24 text-xs font-medium">Minimum</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-green-500 rounded" style="width:48%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">96 N</span>
       </div>
     </div>
-    <p class="text-xs text-gray-400 mt-2">RF welding consistently achieves 90-95 % of parent-material strength, well above the minimum.</p>
+    <p class="text-xs text-gray-400 mt-2">Das HF-Schweißen erreicht konsistent 90–95 % der Festigkeit des Grundmaterials — weit über dem Minimum.</p>
   </div>
 
-  <h2>Professional expertise</h2>
-  <p>Our welding team is led by a senior process engineer with 11 years of experience in dielectric welding of coated textiles. Each operator completes a 6-month in-house certification programme before being allowed to work on production seams. Recertification is required annually, including a practical weld test evaluated against our internal Grade-A standard (peel strength ≥ 160 N/25 mm).</p>
+  <h2>Fachkompetenz</h2>
+  <p>Unser Schweißteam wird von einem erfahrenen Verfahrensingenieur mit 11 Jahren Erfahrung im dielektrischen Schweißen beschichteter Textilien geleitet. Jeder Operator absolviert ein sechsmonatiges internes Zertifizierungsprogramm, bevor er an Produktionsnähten arbeiten darf. Die Rezertifizierung erfolgt jährlich — einschließlich eines praktischen Schweißtests, der gegen unseren internen Grade-A-Standard bewertet wird (Abzugfestigkeit ≥ 160 N/25 mm).</p>
 
-  <h2>Custom welding solutions for unique requirements</h2>
-  <p>We understand that one welding specification does not fit every application. Our RF Welding Center routinely develops custom seam configurations for clients with special requirements:</p>
+  <h2>Individuelle Schweißlösungen für besondere Anforderungen</h2>
+  <p>Wir wissen, dass eine Schweißspezifikation nicht auf jede Anwendung passt. Unser HF-Schweißzentrum entwickelt routinemäßig kundenspezifische Nahtkonfigurationen für Kunden mit Sonderanforderungen:</p>
   <ul>
-    <li><strong>Multi-layer reinforcement patches</strong> — for high-wear areas such as the wall corners and entry points, we develop multi-pass RF welds that integrate a wear-resistant outer layer without compromising flexibility.</li>
-    <li><strong>Conductive or RF-opaque seams</strong> — for specialty applications requiring electromagnetic shielding, we weld in conductive mesh layers within the seam stack-up.</li>
-    <li><strong>Colour-change panel welding</strong> — dual-colour fabric panels (e.g. orange wall + grey floor) welded with a concealed overlap to maintain brand aesthetics without a visible join line.</li>
+    <li><strong>Mehrlagige Verstärkungs-Patches</strong> — für stark beanspruchte Bereiche wie Wandecken und Einstiegspunkte entwickeln wir Mehrfach-HF-Schweißungen, die eine verschleißfeste Außenschicht integrieren, ohne die Flexibilität zu beeinträchtigen.</li>
+    <li><strong>Leitfähige oder HF-opake Nähte</strong> — für Spezialanwendungen mit elektromagnetischer Abschirmung schweißen wir leitfähige Netzlagen in den Nahtaufbau ein.</li>
+    <li><strong>Farbwechsel-Paneel-Schweißen</strong> — zweifarbige Gewebepaneele (z. B. orange Wand + grauer Boden) werden mit verdeckter Überlappung geschweißt, um die Markenästhetik ohne sichtbare Verbindungslinie zu wahren.</li>
   </ul>
 
-  <h2>Our commitment to you</h2>
-  <p>Every pool we deliver carries our weld-quality guarantee: if any seam fails in normal service within the warranty period, we repair or replace the affected chamber at no cost, and a root-cause investigation is performed to prevent recurrence. This is not simply a warranty — it is a commitment to continuous improvement driven by real-world operational data.</p>
-  <p>When you choose OLagoon, you are choosing seams that are engineered, tested, and documented — not just welded. That is the difference between a pool that holds water and a pool that holds up season after season.</p>
+  <h2>Unser Versprechen an Sie</h2>
+  <p>Jeder Pool, den wir ausliefern, trägt unsere Schweißnaht-Qualitätsgarantie: Versagt eine Naht im normalen Betrieb innerhalb der Garantiezeit, reparieren oder ersetzen wir die betroffene Kammer kostenlos, und eine Ursachenanalyse verhindert die Wiederholung. Das ist nicht einfach eine Garantie — es ist ein Bekenntnis zur kontinuierlichen Verbesserung, angetrieben von realen Betriebsdaten.</p>
+  <p>Wenn Sie sich für OLagoon entscheiden, entscheiden Sie sich für Nähte, die konstruiert, geprüft und dokumentiert sind — nicht nur geschweißt. Das ist der Unterschied zwischen einem Pool, der Wasser hält, und einem Pool, der Saison für Saison standhält.</p>
 
 cta:
-  title: 'Discuss your welding requirements'
-  subtitle: 'Custom seam specifications, material compatibility, or process validation.'
-  button_text: 'Contact our welding team'
+  title: 'Besprechen Sie Ihre Schweißanforderungen'
+  subtitle: 'Kundenspezifische Nahtspezifikationen, Materialverträglichkeit oder Prozessvalidierung.'
+  button_text: 'Schweißteam kontaktieren'
   button_link: /contact/
