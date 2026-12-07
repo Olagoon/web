@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'Fabrikausstattung — Zuschnitt, HF-Schweißen & Druck | {SITE}'
+  description: 'Industrieausstattung der OLagoon-Fertigung: PVC-Zuschnitt, HF-Schweißen, Digitaldruck, Montage und Prüfung für aufblasbare Pools.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'Pool-Fertigungsausstattung'
+    - 'Fabrik aufblasbare Pools'
+    - 'HF-Schweißen PVC'
+    - 'Produktion aufblasbarer Pools'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: Ausrüstung
+  title: Fertigungsausstattung & Maschinen
+  subtitle: Industrieausstattung für Zuschnitt, Schweißen, Druck und Montage
+  back_label: Zurück zur Fabrik
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: Zuschnitt & Materialvorbereitung
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+      - name: Automatische PVC-Zuschnittmaschine
+        spec: CNC-gesteuert, 6,5 m × 2,5 m, 0,1 mm Genauigkeit
+        desc: Computergesteuerte automatische Zuschnittmaschine für PVC- und Drop-Stitch-Gewebe. Schachtelsoftware optimiert die Materialausnutzung auf unter 5% Verschnitt.
+      - name: Gewebeausbreitungsmaschine
+        spec: 3 m maximale Breite, spannungsgeregelter Einzug
+        desc: Legt Gewebe in ein- oder mehrlagig mit kontrollierter Spannung, um Verzerrungen vor dem Zuschnitt zu vermeiden.
 
-  - title: Chamber Welding & Bonding
+  - title: Kammerschweißen & Verbinden
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+      - name: Heißsiegelmaschine
+        spec: Heißluftschweißen, stufenlos 200–600 °C, 0,5–5 m/min
+        desc: Heißluft-Siegelmaschine zum Verbinden und Schweißen von PVC und Nahtbändern. Zum Heften, Siegeln und Verbinden von Wandkammern und Bodenfügungen.
+      - name: Dielektrische HF-Presse
+        spec: 15 kW, Platte 2000 × 600 mm
+        desc: Hochfrequenz-Schweißpresse für Längsnähte, Nahtbänder und Großkammer-Fertigung.
+      - name: CNC-gesteuerter HF-Schweißer
+        spec: 8 kW, XY-Tisch 2500 × 1200 mm
+        desc: Programmierbares Schweißen gebogener Nähte für komplexe Geometrien, Logo-Prägung und präzise Flickarbeiten.
 
-  - title: pools Manufacturing
+  - title: Pool-Fertigung
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+      - name: Drop-Stitch-Kern-Laminierpresse
+        spec: Großformatpresse für Drop-Stitch-Kerne bis 5 m Länge
+        desc: Präzises Laminieren von Drop-Stitch-Kernen mit äußeren PVC-Schichten. Jede Lage wird unter Druck verbunden — für gleichbleibende Qualität und Festigkeit.
+      - name: CNC-Fräse (5-Achs)
+        spec: Arbeitsraum 3 m × 2 m × 1 m, wassergekühlte Spindel
+        desc: Bearbeitung von Ventilöffnungen, Griffschlitzen und individuellen Poolkomponenten.
 
-  - title: Pool Printing & Decoration
+  - title: Pool-Druck & Dekoration
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+      - name: Digitaldrucker
+        spec: Hochauflösender Tintendruck, bis 2 m Druckbreite
+        desc: Direktdruck auf Gewebe für vollfarbige Wandgrafiken. Druckt individuelle Muster, Verläufe und fotorealistische Bilder mit UV-beständigen wasserbasierten Tinten.
+      - name: Siebdruckmaschine
+        spec: Manuell und halbautomatisch, Mehrfarben-Registrierung
+        desc: Siebdruck für Pool-Logos, Markenzeichen und wiederkehrende Muster. Liefert langlebige, deckende Drucke mit kräftiger Farbsättigung.
 
-  - title: Assembly & Fitting
+  - title: Montage & Ausstattung
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+      - name: Pool-Montagestation
+        spec: Modular verstellbar, Mehrstationen-Layout
+        desc: Montage von Griffen, D-Ringen, Ventilen, Ablässen und Zubehör auf Poolkörpern.
+      - name: Ventil-Einpresspresse
+        spec: Pneumatisch, Druck einstellbar
+        desc: Präziser Einbau und Versiegelung von Halkey-Roberts- und Leafield-Ventilen.
+      - name: Zubehör-Verbindungspresse
+        spec: 3 m × 1,5 m, temperaturgeregelt
+        desc: Heißverschweißen von Griffen, D-Ringen und Montage-Patches mit der Poolwand bei gleichbleibender Schälfestigkeit.
 
-  - title: Testing & Quality Control
+  - title: Prüfung & Qualitätskontrolle
     items:
-      - name: Universal Tensile Tester
+      - name: Universal-Zugprüfmaschine
         spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+        desc: Prüfung von Bruchkraft, Bruchdehnung und Rissfortpflanzung für Gewebechargen.
+      - name: Luftprüfstand
+        spec: Programmierbar, 30-Minuten-Druckhalteprüfung
+        desc: Automatisierte Druckhalteprüfung jeder Wandkammer vor der Montage.
+      - name: Naht-Schälprüfgerät
+        spec: Motorisierter 180°-Schältest bei 100 mm/min
+        desc: Prüfung der Schälfestigkeit von Schweiß- und Klebenähten nach ASTM D751.
+      - name: Xenon-Bewitterungskammer
+        spec: 2000 h Belastung
+        desc: UV-Beständigkeitstest auf Farbveränderung und Festigkeitserhalt.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: Interesse an einem Werksrundgang?
+  desc: Wir freuen uns über Besucher in unserer Qingdao-Anlage. Sehen Sie unsere Ausrüstung und Prozesse live.
+  label: Besuch vereinbaren →
   link: /contact/
