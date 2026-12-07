@@ -1,106 +1,106 @@
 meta:
-  title: 'Warranty — inflatable pools | {SITE}'
-  description: 'OLagoon warranty and after-sales support for inflatable pools and accessories. Our quality commitment for partners and customers.'
+  title: 'Garanzia — piscine gonfiabili | {SITE}'
+  description: 'Garanzia e assistenza post-vendita OLagoon per piscine gonfiabili e accessori. Il nostro impegno di qualità per partner e clienti.'
   keywords:
-    - 'pool warranty'
-    - 'inflatable pools warranty'
-    - 'inflatable pool guarantee'
-    - 'after-sales support'
-label: 'Warranty'
-headline: 'OLagoon Manufacturer Limited Warranty'
-subtitle: 'OLagoon stands behind the quality of every inflatable pool we manufacture. This Limited Warranty sets forth the terms and coverage for your OLagoon product.'
+    - 'garanzia piscina'
+    - 'garanzia piscine gonfiabili'
+    - 'garanzia piscina gonfiabile'
+    - 'assistenza post-vendita'
+label: 'Garanzia'
+headline: 'Garanzia limitata del produttore OLagoon'
+subtitle: 'OLagoon garantisce la qualità di ogni piscina gonfiabile che produciamo. Questa garanzia limitata definisce i termini e la copertura del vostro prodotto OLagoon.'
 seo:
-  headline: 'OLagoon inflatable pools Warranty — 2-Year Limited Warranty | OLagoon'
-  description: 'OLagoon offers a 2-year limited warranty on pool wall fabric, seams, and drop-stitch core structural integrity. Also covering inflation valves and factory-installed accessories. Full terms and conditions for OLagoon inflatable pools warranty.'
+  headline: 'Garanzia piscine gonfiabili OLagoon — garanzia limitata di 2 anni | OLagoon'
+  description: 'OLagoon offre una garanzia limitata di 2 anni sul tessuto delle pareti, sulle cuciture e sull\u2019integrità strutturale del nucleo drop-stitch. Copre anche le valvole di gonfiaggio e gli accessori installati in fabbrica. Termini completi della garanzia delle piscine gonfiabili OLagoon.'
   datePublished: '2024-01-01'
   dateModified: '2026-12-03'
 body: |
   <p class="text-lg text-gray-600 dark:text-gray-400 mb-8">
-    This Limited Warranty applies to new OLagoon branded inflatable pools and pool accessories purchased directly from OLagoon or from an authorized OLagoon dealer or retailer. The effective date is the verifiable date of original retail purchase.
+    Questa garanzia limitata si applica alle piscine gonfiabili e agli accessori nuovi di marca OLagoon acquistati direttamente da OLagoon o da un rivenditore autorizzato OLagoon. La data di efficacia è la data verificabile dell'acquisto originale al dettaglio.
   </p>
 
   <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 mb-10">
-    <h2 class="text-xl font-bold mb-3">Warranty Coverage &amp; Duration</h2>
+    <h2 class="text-xl font-bold mb-3">Copertura &amp; durata della garanzia</h2>
     <div class="grid md:grid-cols-2 gap-4">
       <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
-        <h3 class="font-bold text-sky-700 dark:text-sky-400">2 Years</h3>
-        <p class="text-sm text-gray-600 mt-1">Pool wall fabric integrity (PVC/laminated)</p>
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">2 anni</h3>
+        <p class="text-sm text-gray-600 mt-1">Integrità del tessuto delle pareti (PVC/laminato)</p>
       </div>
       <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
-        <h3 class="font-bold text-sky-700 dark:text-sky-400">2 Years</h3>
-        <p class="text-sm text-gray-600 mt-1">Drop-stitch core structural integrity</p>
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">2 anni</h3>
+        <p class="text-sm text-gray-600 mt-1">Integrità strutturale del nucleo drop-stitch</p>
       </div>
       <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
-        <h3 class="font-bold text-sky-700 dark:text-sky-400">2 Years</h3>
-        <p class="text-sm text-gray-600 mt-1">Welded seam air-holding capability</p>
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">2 anni</h3>
+        <p class="text-sm text-gray-600 mt-1">Tenuta d'aria delle cuciture saldate</p>
       </div>
       <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
-        <h3 class="font-bold text-sky-700 dark:text-sky-400">2 Years</h3>
-        <p class="text-sm text-gray-600 mt-1">Inflation valve functionality</p>
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">2 anni</h3>
+        <p class="text-sm text-gray-600 mt-1">Funzionamento delle valvole di gonfiaggio</p>
       </div>
       <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
-        <h3 class="font-bold text-sky-700 dark:text-sky-400">1 Year</h3>
-        <p class="text-sm text-gray-600 mt-1">Factory-installed accessories and auxiliary fittings</p>
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">1 anno</h3>
+        <p class="text-sm text-gray-600 mt-1">Accessori e raccordi installati in fabbrica</p>
       </div>
       <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
-        <h3 class="font-bold text-amber-700 dark:text-amber-400">1 Year*</h3>
-        <p class="text-sm text-gray-600 mt-1">Commercial, rental, or community use — all components</p>
+        <h3 class="font-bold text-amber-700 dark:text-amber-400">1 anno*</h3>
+        <p class="text-sm text-gray-600 mt-1">Uso commerciale, a noleggio o comunitario — tutti i componenti</p>
       </div>
     </div>
-    <p class="text-xs text-gray-500 mt-4">*Commercial, governmental, rental, or community use reduces warranty to 1 year. Use outside the manufacturer's published operating guidelines voids the warranty entirely.</p>
+    <p class="text-xs text-gray-500 mt-4">*L'uso commerciale, governativo, a noleggio o comunitario riduce la garanzia a 1 anno. L'utilizzo al di fuori delle linee guida operative pubblicate dal produttore annulla completamente la garanzia.</p>
   </div>
 
-  <h2>What Is Covered</h2>
-  <h3>Pool Wall Fabric (2 Years)</h3>
-  <p>OLagoon warrants the principal wall fabric against porosity deterioration that substantially compromises the pool's ability to maintain operational inflation. This applies to PVC-coated fabric and all other wall fabric materials used in manufacture.</p>
+  <h2>Cosa è coperto</h2>
+  <h3>Tessuto delle pareti (2 anni)</h3>
+  <p>OLagoon garantisce il tessuto principale delle pareti contro il deterioramento della porosità che comprometta sostanzialmente la capacità della piscina di mantenere il gonfiaggio operativo. Si applica al tessuto rivestito in PVC e a tutti gli altri materiali da parete utilizzati in produzione.</p>
 
-  <h3>Drop-Stitch Core Structural Integrity (2 Years)</h3>
-  <p>The internal drop-stitch core is warranted against delamination and structural failure due to defects in materials or workmanship under normal use at the rated operating pressure.</p>
+  <h3>Integrità strutturale del nucleo drop-stitch (2 anni)</h3>
+  <p>Il nucleo drop-stitch interno è garantito contro la delaminazione e i cedimenti strutturali dovuti a difetti di materiali o di lavorazione nell'uso normale alla pressione operativa nominale.</p>
 
-  <h3>Welded Seam Air-Holding Capability (2 Years)</h3>
-  <p>The seams of the pool walls, where joined during manufacture, are warranted against manufacturing defects that result in substantial air leakage through the seam. Periodic inspection and maintenance of appropriate inflation pressures are conditions of coverage.</p>
+  <h3>Tenuta d'aria delle cuciture saldate (2 anni)</h3>
+  <p>Le cuciture delle pareti della piscina, unite durante la produzione, sono garantite contro difetti di fabbricazione che causino perdite d'aria sostanziali attraverso la cucitura. L'ispezione periodica e il mantenimento di adeguate pressioni di gonfiaggio sono condizioni della copertura.</p>
 
-  <h3>Inflation Valve Functionality (2 Years)</h3>
-  <p>Air inflation valves originally installed by OLagoon are warranted against manufacturing defects in materials or workmanship that prevent the valve from holding air as designed.</p>
+  <h3>Funzionamento delle valvole di gonfiaggio (2 anni)</h3>
+  <p>Le valvole di gonfiaggio installate in origine da OLagoon sono garantite contro difetti di fabbricazione nei materiali o nella lavorazione che impediscano alla valvola di trattenere l'aria come previsto.</p>
 
-  <h3>Factory-Installed Accessories (1 Year)</h3>
-  <p>Components and fittings manufactured by OLagoon and originally installed at the factory — including pumps, filters, ladders, and covers — are warranted against defects in material and workmanship for one year. This excludes third-party items, which are covered only by their respective manufacturer warranties.</p>
+  <h3>Accessori installati in fabbrica (1 anno)</h3>
+  <p>I componenti e i raccordi prodotti da OLagoon e installati in origine in fabbrica — tra cui pompe, filtri, scale e coperture — sono garantiti per un anno contro difetti di materiale e di lavorazione. Sono esclusi gli articoli di terze parti, coperti solo dalla garanzia del rispettivo produttore.</p>
 
-  <h2>What Is Not Covered</h2>
+  <h2>Cosa non è coperto</h2>
   <ul>
-    <li>Cosmetic flaws including discoloration, staining, fading, or any alteration in appearance</li>
-    <li>Punctures, cuts, tears, rips, or other physical damage from sharp objects or pets</li>
-    <li>Abrasion, scuffing, or deterioration from friction or contact with rough surfaces</li>
-    <li>Degradation from UV light exposure, weathering, or atmospheric conditions beyond published ratings</li>
-    <li>Damage from improper water chemistry, including unbalanced pH and excessive sanitizer levels</li>
-    <li>Damage from negligence, improper use, abuse, accident, or normal wear and tear</li>
-    <li>Damage from impact, stress, improper support, or inadequate ground preparation</li>
-    <li>Damage from improper inflation/deflation or use of non-approved inflation devices</li>
-    <li>Mold, mildew, or staining from improper drying and storage</li>
-    <li>Third-party equipment, components, or systems (covered by their respective manufacturers)</li>
+    <li>Difetti estetici, tra cui scolorimento, macchie, sbiadimento o qualsiasi alterazione dell'aspetto</li>
+    <li>Fori, tagli, strappi o altri danni fisici causati da oggetti appuntiti o animali domestici</li>
+    <li>Abrasioni, sfregamenti o deterioramenti da attrito o contatto con superfici ruvide</li>
+    <li>Degradazione da esposizione ai raggi UV, agenti atmosferici o condizioni ambientali oltre i valori pubblicati</li>
+    <li>Danni da chimica dell'acqua impropria, incluso pH squilibrato e livelli eccessivi di disinfettante</li>
+    <li>Danni da negligenza, uso improprio, abusi, incidenti o usura normale</li>
+    <li>Danni da urti, sollecitazioni, supporto inadeguato o preparazione del terreno insufficiente</li>
+    <li>Danni da gonfiaggio/sgonfiaggio improprio o uso di dispositivi di gonfiaggio non approvati</li>
+    <li>Muffa, mildio o macchie dovute a un'asciugatura e conservazione inappropriate</li>
+    <li>Attrezzature, componenti o sistemi di terze parti (coperti dai rispettivi produttori)</li>
   </ul>
 
-  <h2>Manufacturer's Obligation &amp; Remedy</h2>
-  <p>OLagoon's sole and exclusive obligation is the repair or replacement, at OLagoon's option, of any component determined to be defective in materials and workmanship and covered under this warranty. Repairs or replacements are performed by OLagoon or its designated authorized service facility. Components repaired or replaced are warranted only for the unexpired portion of the original warranty period.</p>
+  <h2>Obbligo &amp; rimedio del produttore</h2>
+  <p>L'unico ed esclusivo obbligo di OLagoon è la riparazione o la sostituzione, a scelta di OLagoon, di qualsiasi componente riscontrato difettoso nei materiali e nella lavorazione e coperto da questa garanzia. Le riparazioni o sostituzioni sono eseguite da OLagoon o dal suo centro di servizio autorizzato designato. I componenti riparati o sostituiti sono garantiti solo per la parte residua del periodo di garanzia originale.</p>
 
-  <h2>Conditions of Warranty</h2>
+  <h2>Condizioni della garanzia</h2>
   <ul>
-    <li><strong>Registration:</strong> The product must be properly registered as mandated in the warranty terms.</li>
-    <li><strong>Maintenance:</strong> The product must be maintained in accordance with OLagoon's published guidelines, including periodic inspection, correct inflation pressure, balanced water chemistry, and proper seasonal storage.</li>
-    <li><strong>Cooperation:</strong> The purchaser must fully and promptly cooperate with OLagoon in all matters pertaining to warranty claims.</li>
-    <li><strong>Original Purchaser:</strong> This warranty is extended exclusively to the original end-user purchaser and is not transferable.</li>
+    <li><strong>Registrazione:</strong> Il prodotto deve essere correttamente registrato come richiesto dai termini di garanzia.</li>
+    <li><strong>Manutenzione:</strong> Il prodotto deve essere mantenuto secondo le linee guida pubblicate da OLagoon, inclusa l'ispezione periodica, la corretta pressione di gonfiaggio, una chimica dell'acqua equilibrata e un'adeguata conservazione stagionale.</li>
+    <li><strong>Cooperazione:</strong> L'acquirente deve collaborare pienamente e tempestivamente con OLagoon in tutte le questioni relative ai reclami in garanzia.</li>
+    <li><strong>Acquirente originale:</strong> Questa garanzia è concessa esclusivamente all'acquirente utilizzatore finale originale e non è trasferibile.</li>
   </ul>
 
-  <h2>Commercial Use</h2>
-  <p>If the product is used for commercial, governmental, non-profit, rental, community, or any purpose other than private residential use, the warranty period for all components is reduced to one (1) year from the original date of retail purchase. Use outside the manufacturer's published operating guidelines voids the warranty entirely.</p>
+  <h2>Uso commerciale</h2>
+  <p>Se il prodotto è utilizzato per scopi commerciali, governativi, no-profit, a noleggio, comunitari o per qualsiasi scopo diverso dall'uso residenziale privato, il periodo di garanzia di tutti i componenti si riduce a un (1) anno dalla data originale di acquisto al dettaglio. L'utilizzo al di fuori delle linee guida operative pubblicate dal produttore annulla completamente la garanzia.</p>
 
-  <h2>How to Make a Warranty Claim</h2>
-  <p>Contact OLagoon or your authorized dealer with proof of purchase and a detailed description of the issue. OLagoon will review the claim and provide instructions for inspection and service.</p>
-  <p>For warranty service inquiries, please contact us through our <a href="/contact/" class="text-sky-600 underline">contact page</a> with your order number and product details.</p>
+  <h2>Come presentare un reclamo in garanzia</h2>
+  <p>Contatti OLagoon o il suo rivenditore autorizzato con la prova d'acquisto e una descrizione dettagliata del problema. OLagoon esaminerà il reclamo e fornirà le istruzioni per l'ispezione e l'assistenza.</p>
+  <p>Per richieste di assistenza in garanzia, ci contatti tramite la nostra <a href="/it/contact/" class="text-sky-600 underline">pagina di contatto</a> con il numero d'ordine e i dettagli del prodotto.</p>
 
-  <h2>Third-Party Items</h2>
-  <p>Equipment, components, or systems manufactured by third parties (even if installed by OLagoon) are covered exclusively by any warranty offered by their respective manufacturer. OLagoon expressly disclaims any warranty responsibility for such third-party items.</p>
+  <h2>Articoli di terze parti</h2>
+  <p>Attrezzature, componenti o sistemi prodotti da terzi (anche se installati da OLagoon) sono coperti esclusivamente da qualsiasi garanzia offerta dal rispettivo produttore. OLagoon declina espressamente ogni responsabilità di garanzia per tali articoli di terze parti.</p>
 
   <p class="text-sm text-gray-500 mt-8 border-t border-gray-200 dark:border-gray-800 pt-6">
-    This warranty statement is a summary of the complete OLagoon Manufacturer's Limited Warranty. The full legal warranty document governs all warranty terms and conditions. Specifications subject to change without notice. OLagoon is a brand operated by Olagoon LLC.
+    Questa dichiarazione di garanzia è un riassunto della garanzia limitata completa del produttore OLagoon. Il documento legale completo di garanzia disciplina tutti i termini e le condizioni della garanzia. Le specifiche sono soggette a modifiche senza preavviso. OLagoon è un marchio gestito da Olagoon LLC.
   </p>
