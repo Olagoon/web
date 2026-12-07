@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: "Équipements d'usine — découpe, soudage RF & impression | {SITE}"
+  description: 'Équipements de fabrication OLagoon de qualité industrielle : découpe PVC, soudage RF, impression numérique, assemblage et tests pour piscines gonflables.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'équipements fabrication piscines'
+    - 'usine piscines gonflables'
+    - 'soudage rf pvc'
+    - 'production piscines gonflables'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: Équipements
+  title: Équipements & machines de fabrication
+  subtitle: Des équipements de qualité industrielle pour la découpe, le soudage, l'impression et l'assemblage
+  back_label: Retour à l'usine
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: Découpe & préparation des matériaux
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+      - name: Découpeuse automatique PVC
+        spec: Commande CNC, 6,5 m × 2,5 m, précision 0,1 mm
+        desc: Découpeuse automatique pilotée par ordinateur pour les tissus PVC et drop-stitch. Le logiciel d'imbrication optimise l'utilisation des matières avec moins de 5 % de chutes.
+      - name: Enrouleur-dérouleur de tissu
+        spec: Largeur max 3 m, alimentation à tension contrôlée
+        desc: Étend le tissu en une ou plusieurs épaisseurs avec une tension contrôlée pour éviter toute déformation avant la découpe.
 
-  - title: Chamber Welding & Bonding
+  - title: Soudage & assemblage des compartiments
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+      - name: Thermosoudeuse
+        spec: Soudage à air chaud, 200–600 °C variable, 0,5–5 m/min
+        desc: Thermosoudeuse à air chaud pour l'assemblage et le soudage des joints PVC et des bandes de couture. Utilisée pour le pointage, l'étanchéité et la fusion des compartiments de parois et des joints de fond.
+      - name: Presse RF diélectrique
+        spec: 15 kW, plateau 2000 × 600 mm
+        desc: Presse de soudage par radiofréquence pour les coutures longitudinales principales, les bandes de couture et la fabrication des grands compartiments.
+      - name: Soudeuse RF pilotée par CNC
+        spec: 8 kW, table XY 2500 × 1200 mm
+        desc: Soudage programmable de coutures courbes pour géométries complexes, gaufrage de logos et rapiéçage de précision.
 
-  - title: pools Manufacturing
+  - title: Fabrication des piscines
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+      - name: Presse de lamination des noyaux drop-stitch
+        spec: Presse grand format pour noyaux drop-stitch jusqu'à 5 m
+        desc: Lamination de précision des noyaux drop-stitch sur les stratifiés PVC extérieurs. Chaque couche est collée sous pression pour une qualité et une résistance constantes.
+      - name: Fraiseuse CNC (5 axes)
+        spec: Encombrement 3 m × 2 m × 1 m, broche refroidie à eau
+        desc: Usinage des ports de valves, des découpes de poignées et des composants de piscines personnalisés.
 
-  - title: Pool Printing & Decoration
+  - title: Impression & décoration
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+      - name: Imprimante numérique
+        spec: Jet d'encre haute résolution, largeur d'impression jusqu'à 2 m
+        desc: Impression numérique directe sur tissu pour les graphismes pleine couleur des parois. Imprime motifs personnalisés, dégradés et images de qualité photo avec des encres aqueuses résistantes aux UV.
+      - name: Machine de sérigraphie
+        spec: Manuelle et semi-automatique, repérage multicolore
+        desc: Sérigraphie pour logos de piscines, marques et motifs répétitifs. Offre des impressions durables et opaques avec des couleurs saturées et éclatantes.
 
-  - title: Assembly & Fitting
+  - title: Assemblage & équipement
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+      - name: Poste d'assemblage de piscines
+        spec: Modulaire réglable, implantation multi-postes
+        desc: Assemblage des poignées, anneaux en D, valves, raccords de vidange et accessoires sur les corps de piscines.
+      - name: Presse d'installation de valves
+        spec: Pneumatique, pression réglable
+        desc: Installation et scellage de précision des valves Halkey-Roberts et Leafield.
+      - name: Presse de collage des accessoires
+        spec: 3 m × 1,5 m, température contrôlée
+        desc: Thermosoudage des poignées, anneaux en D et patchs de fixation sur les parois avec une résistance au pelage constante.
 
-  - title: Testing & Quality Control
+  - title: Tests & contrôle qualité
     items:
-      - name: Universal Tensile Tester
+      - name: Machine d'essai de traction universelle
         spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+        desc: Tests de force de rupture, d'allongement à la rupture et de propagation des déchirures pour les lots de tissu.
+      - name: Banc de test de rétention d'air
+        spec: Programmable, maintien en pression 30 min
+        desc: Test automatisé de maintien en pression pour chaque compartiment de paroi avant assemblage.
+      - name: Testeur de pelage des coutures
+        spec: Pelage motorisé à 180° à 100 mm/min
+        desc: Test de résistance au pelage des soudures et coutures collées selon ASTM D751.
+      - name: Chambre de vieillissement au xénon
+        spec: Exposition 2000 h
+        desc: Test de résistance aux UV pour le changement de couleur et la rétention de résistance.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: Envie de visiter l'usine ?
+  desc: Nous accueillons les visiteurs dans notre site de Qingdao. Venez voir nos équipements et nos procédés en personne.
+  label: Planifier une visite →
   link: /contact/

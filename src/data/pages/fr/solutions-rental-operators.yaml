@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: "Fournisseur d'équipement de location & solutions de flotte | {SITE}"
+  description: "Fournisseur d'équipement de location de piscines pour les loueurs de fêtes et d'événements. Piscines drop-stitch commerciales à forte rotation, conçues pour la location répétée — PVC résistant aux UV, coutures renforcées, surfaces à séchage rapide. Développez votre activité de location avec OLagoon."
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: Loueurs
+  title: 'Développez votre activité de location<br />en toute confiance'
+  subtitle: "Fournisseur d'équipement de location de piscines pour les loueurs de fêtes et d'événements. Des piscines à forte rotation conçues pour des locations week-end après week-end, toute la saison. Votre agenda ne reste jamais vide."
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: Flotte de piscines OLagoon prête pour les réservations du week-end
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: Conçues pour le rythme de la location
+  subtitle: 'Chaque piscine est conçue pour 500 cycles de location et plus, avec un entretien minimal.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: '500+ cycles de location'
+      description: 'Valves et coutures testées au-delà de 500 montages, démontages et remises en rouleau.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'Tissu résistant aux UV'
+      description: 'Pas de décoloration ni de dégradation après une saison complète en extérieur.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Noyau Drop-Stitch 2.0'
+      description: '16 000 fils/m² — des parois rigides à 5-6 PSI, bien plus robustes que les gonflables génériques.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Surfaces à séchage rapide'
+      description: 'Piscines essuyées et remises en rouleau pour la réservation suivante en moins de 30 minutes.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Stockage compact'
+      description: 'Les piscines se plient dans leurs sacs de rangement — une flotte complète tient dans un fourgon.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Tailles code-couleur'
+      description: 'Votre équipe attrape la bonne piscine du premier coup grâce au code-couleur des tailles.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: Indicateurs d'exploitation
   stats:
-    - title: Pool Setup
+    - title: Installation de la piscine
       amount: '< 30 min'
-    - title: Daily Care
+    - title: Entretien quotidien
       amount: '~15 min'
-    - title: Parts Dispatch
-      amount: '48h'
-    - title: Defect Rate
-      amount: '< 0.5%'
+    - title: Envoi de pièces
+      amount: '48 h'
+    - title: Taux de défauts
+      amount: '< 0,5 %'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: Guide de dimensionnement de flotte
+  subtitle: 'Estimez la taille de flotte et le potentiel de revenus de votre activité de location.'
   tiers:
-    - label: Starter Fleet
+    - label: Flotte de démarrage
       pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
+      revenue: '25 000 $–45 000 $/an'
+    - label: Activité en croissance
       pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
+      revenue: '45 000 $–90 000 $/an'
+    - label: Activité multi-équipes
       pools: '8-12'
-      revenue: '$90K-$150K/yr'
+      revenue: '90 000 $–150 000 $/an'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Prêt à développer votre activité de location ?'
+  subtitle: 'Obtenez les tarifs de location ou comparez les modèles de piscines pour votre activité.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Obtenir les tarifs de location'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Comparer les modèles de piscines'
       href: '/compare/'
       variant: 'secondary'

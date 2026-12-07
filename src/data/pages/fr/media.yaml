@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Centre média — presse & ressources OLagoon | {SITE}'
+  description: 'Le centre média OLagoon : communiqués de presse, ressources de marque et documents de notre entreprise de fabrication de piscines gonflables.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'presse OLagoon'
+    - 'média fabricant piscines'
+    - 'kit de presse piscines gonflables'
+    - 'actualités entreprise piscines'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: Ressources
+  title: Centre média
+  subtitle: Téléchargez les ressources de marque, les visuels produits, les catalogues et les vidéos
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: Images produits
+    desc: Photos produits en haute résolution pour le web, l'impression et la vente au détail.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - Galerie piscines
+      - Galerie piscines drop-stitch
+      - Galerie piscines gonflables
+      - Accessoires & équipements de sécurité
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: Logo & kit de marque
+    desc: Fichiers officiels du logo OLagoon, palette de couleurs, typographie et charte de marque.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - Logo principal (PNG/SVG/EPS)
+      - Icône
+      - Palette de couleurs
+      - Spécifications typographiques
+      - Charte de marque PDF
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: Catalogues PDF
+    desc: Catalogues produits, fiches techniques et documentation technique à télécharger.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - Catalogue produits 2026
+      - Présentation des capacités OEM/ODM
+      - Brochure de la gamme piscines
+      - Spécifications techniques
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: Vidéos
+    desc: Démonstrations produits, visites d'usine, films de marque et témoignages clients.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - Démonstrations produits
+      - Visite de l'usine
+      - Film de marque
+      - Histoires de clients
+      - Guides pratiques
 
-request_access: Request access →
+request_access: Demander l'accès →
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: Besoin d'aide pour trouver des ressources ?
+  desc: Contactez notre équipe de marque pour des demandes de ressources personnalisées, des partenariats média ou des demandes de presse.
   links:
-    - label: Visit our factory
+    - label: Visitez notre usine
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: Découvrez notre site de production de 12 000 m²
+    - label: Charte de marque
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: Découvrez la marque OLagoon
+    - label: Devenez partenaire
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: Demandes OEM, ODM et distribution

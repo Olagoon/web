@@ -1,91 +1,91 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'Contact — partenariats & demandes de produits | {SITE}'
+  description: 'Contactez OLagoon pour tout partenariat, co-branding, marque blanche ou flottes professionnelles. Marque de piscines gonflables, réponse sous 2 jours ouvrés.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'devis distributeur piscines'
+    - 'fournisseur piscines professionnel'
+    - 'contact fabricant piscines'
 hero_text:
   tagline: Contact
-  title: GET IN TOUCH
+  title: CONTACTEZ-NOUS
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: Envoyez-nous un message
+  subtitle: Pour les devis, questions techniques ou demandes de partenariat, écrivez-nous. Nous répondons sous un jour ouvré.
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: Envoyer la demande → Obtenir un devis
+  success_message: Merci ! Votre message est arrivé dans notre boîte de réception. Nous répondrons sous un jour ouvré.
+  error_message: Une erreur est survenue lors de l'envoi de votre message. Veuillez réessayer ou nous écrire directement par e-mail.
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: "Anti-spam : veuillez résoudre l'opération suivante"
   fields:
     - name: country
-      label: Country
+      label: Pays
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: Volume de commande estimé
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: Sélectionnez votre volume estimé...
         - value: sample
-          label: Samples / Prototypes only
+          label: Échantillons / prototypes uniquement
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 unités (échantillons / essai)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 unités
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 unités
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: Plus de 500 unités (tarifs volume)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: Personnalisation nécessaire ?
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: Sélectionnez le type de personnalisation...
         - value: none
-          label: Standard product (no customization)
+          label: Produit standard (sans personnalisation)
         - value: logo
-          label: Custom Logo / Branding only
+          label: Logo / branding personnalisé uniquement
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: Co-branding complet (taille, couleur, graphismes, emballage)
         - value: consultation
-          label: Not sure — need consultation
+          label: Pas sûr — besoin d'un conseil
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: Catégories de produits qui vous intéressent
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: Sélectionnez une catégorie de produits...
         - value: all
-          label: All products / Full catalog
+          label: Tous les produits / catalogue complet
         - value: pool
-          label: pools / inflatable pool
+          label: piscines / piscine gonflable
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: Accessoires de piscine & pièces détachées
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: Accessoires (pompes, rames, sacs)
       step: 1
     - name: firstName
-      label: First Name
+      label: Prénom
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: Nom
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: Société
       row: 2
       step: 2
     - name: email
@@ -94,21 +94,21 @@ contact_form:
       type: email
       step: 2
     - name: tel
-      label: TEL
+      label: TÉL
       row: 3
       type: tel
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: Adresse
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: Code postal
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: Objet
       row: 1
       step: 3
     - name: message
@@ -118,29 +118,29 @@ contact_form:
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: Autres moyens de nous joindre
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: Demandes commerciales
+      description: Devis, configurations, candidatures de revendeurs et commandes en gros.
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: Support technique
+      description: Garantie, réparations, pièces détachées et questions d'utilisation.
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: Presse & partenariats
+      description: Kits média, sponsoring et collaborations sectorielles.
       icon: tabler:news
-    - title: Phone
+    - title: Téléphone
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: E-mail
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
-      description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
+    - title: Siège social
+      description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, États-Unis
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
-  address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
+  title: Notre emplacement
+  subtitle: Rendez-nous visite à notre siège social
+  address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, États-Unis
   zoom: 15
