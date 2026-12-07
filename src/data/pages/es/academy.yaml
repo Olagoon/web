@@ -1,175 +1,180 @@
 meta:
-  title: 'Academy — Pool Care Guides & Learning Center | {SITE}'
-  description: 'OLagoon Academy: drop-stitch pool guides, setup tutorials, water care, safety essentials, and materials knowledge for pool owners and professionals.'
+  title: 'Academia — Guías de cuidado de piscinas y centro de aprendizaje | {SITE}'
+  description: >-
+    Academia OLagoon: guías de piscinas drop-stitch, tutoriales de montaje, cuidado del agua,
+    esenciales de seguridad y conocimiento de materiales para propietarios de piscinas y
+    profesionales.
   keywords:
-    - 'drop stitch pool guide'
-    - 'inflatable pool setup'
-    - 'pool water care'
-    - 'pool safety essentials'
-    - 'pool maintenance'
+    - 'guía piscina drop-stitch'
+    - 'montaje piscina inflable'
+    - 'cuidado del agua de la piscina'
+    - 'esenciales de seguridad en piscinas'
+    - 'mantenimiento de piscinas'
 hero:
-  tagline: OLagoon Academy
-  title: Learning Center
-  subtitle: Guides and tutorials for every pool owner — from first setup to water care, safety, and seasonal maintenance
+  tagline: Academia OLagoon
+  title: Centro de aprendizaje
+  subtitle: Guías y tutoriales para cada propietario de piscina — desde el primer montaje hasta el cuidado del agua, la seguridad y el mantenimiento de temporada
 
 categories:
-  - level: Getting Started
+  - level: Primeros pasos
     color: from-green-500 to-emerald-600
     badge: bg-green-100 text-green-700
     guides:
-      - title: Choosing Your Pool
-        desc: Size, capacity, and placement — how to pick the right drop-stitch pool for your backyard and family.
+      - title: Elegir su piscina
+        desc: Tamaño, capacidad y ubicación — cómo elegir la piscina drop-stitch adecuada para su jardín y su familia.
         slug: choosing-a-drop-stitch-pool
-      - title: First Setup
-        desc: Unbox, inflate, fill, and swim — a complete walkthrough of your first pool setup in under 30 minutes.
+      - title: Primer montaje
+        desc: Desembalar, inflar, llenar y nadar — un recorrido completo de su primer montaje en menos de 30 minutos.
         slug: pool-setup-guide
-      - title: Pool Safety Essentials
-        desc: Supervision rules, entry and exit practice, barrier placement, and everyday water safety habits.
+      - title: Esenciales de seguridad en la piscina
+        desc: Reglas de supervisión, práctica de entrada y salida, colocación de barreras y hábitos cotidianos de seguridad en el agua.
         slug: pool-safety-essentials
-  - level: Water Care
+  - level: Cuidado del agua
     color: from-blue-500 to-indigo-600
     badge: bg-blue-100 text-blue-700
     guides:
-      - title: Water Care Basics
-        desc: Filtration schedules, sanitizer levels, and testing routines for clear, healthy pool water all season.
+      - title: Fundamentos del cuidado del agua
+        desc: Calendarios de filtración, niveles de desinfectante y rutinas de análisis para un agua clara y sana toda la temporada.
         slug: pool-water-care
-      - title: Filtration & Circulation
-        desc: How your sand filter pump works, when to backwash, and how to keep water circulating efficiently.
+      - title: Filtración y circulación
+        desc: Cómo funciona su bomba de filtro de arena, cuándo hacer el lavado a contracorriente y cómo mantener el agua circulando con eficiencia.
         slug: pool-water-care
-      - title: Preventing Algae & Cloudiness
-        desc: Troubleshooting green or cloudy water — causes, quick fixes, and prevention routines.
+      - title: Prevenir algas y turbidez
+        desc: Diagnóstico del agua verde o turbia — causas, soluciones rápidas y rutinas de prevención.
         slug: pool-water-care
-  - level: Technology
+  - level: Tecnología
     color: from-purple-500 to-violet-600
     badge: bg-purple-100 text-purple-700
     guides:
-      - title: Drop-Stitch Engineering
-        desc: How thousands of internal threads turn flexible PVC into a rigid, high-pressure pool structure.
+      - title: Ingeniería drop-stitch
+        desc: Cómo miles de hilos internos convierten el PVC flexible en una estructura de piscina rígida y de alta presión.
         slug: drop-stitch-pool-engineering
-      - title: Inflatable vs Rigid Pools
-        desc: Cost, setup, storage, durability, and feel — a complete comparison for backyard buyers.
+      - title: Piscinas inflables frente a rígidas
+        desc: Coste, montaje, almacenaje, durabilidad y sensación — una comparación completa para compradores de jardín.
         slug: inflatable-pool-vs-rigid-pool
-      - title: Materials Deep Dive
-        desc: PVC layers, UV stabilizers, and reinforced seam bands — what makes a drop-stitch pool last a decade.
+      - title: Análisis profundo de materiales
+        desc: Capas de PVC, estabilizantes UV y bandas de refuerzo de costuras — lo que hace que una piscina drop-stitch dure una década.
         slug: drop-stitch-pool-engineering
-  - level: Maintenance
+  - level: Mantenimiento
     color: from-amber-500 to-orange-600
     badge: bg-amber-100 text-amber-700
     guides:
-      - title: Cleaning & Care
-        desc: Surface cleaning, UV protection, seam inspection, and proper drying before every storage.
+      - title: Limpieza y cuidado
+        desc: Limpieza de superficies, protección UV, inspección de costuras y secado correcto antes de cada almacenaje.
         slug: pool-setup-guide
-      - title: Winter Storage
-        desc: Drain, clean, dry, fold — best practices for storing your pool through the off-season.
+      - title: Almacenaje invernal
+        desc: Vaciar, limpiar, secar, plegar — buenas prácticas para guardar su piscina durante la temporada baja.
         slug: pool-winter-storage
-      - title: Repairs & Patches
-        desc: Fix small punctures and seam issues with the included PVC repair kit — step by step.
+      - title: Reparaciones y parches
+        desc: Arregle pequeños pinchazos y problemas de costura con el kit de reparación de PVC incluido — paso a paso.
         slug: pool-setup-guide
 
-knowledge_center_tagline: 'Knowledge Center'
-knowledge_center_title: 'Pool Ownership & Industry Guides'
-knowledge_center_subtitle: 'Expert knowledge and buying guides for pool owners, facilities operators, and retail partners.'
+knowledge_center_tagline: 'Centro de conocimiento'
+knowledge_center_title: 'Guías de propiedad de piscinas e industria'
+knowledge_center_subtitle: >-
+  Conocimiento experto y guías de compra para propietarios de piscinas, operadores de
+  instalaciones y socios minoristas.
 
 knowledge_sections:
-  - title: 'Buying Knowledge'
-    tagline: 'Drop-Stitch Pool Guides'
-    desc: 'Everything about drop-stitch pools — sizing, materials, construction, and buying advice for families and commercial buyers.'
+  - title: 'Conocimiento de compra'
+    tagline: 'Guías de piscinas drop-stitch'
+    desc: 'Todo sobre las piscinas drop-stitch — tamaños, materiales, construcción y consejos de compra para familias y compradores comerciales.'
     guides:
-      - title: 'How to Choose the Right Pool'
-        desc: 'Complete guide to selecting a drop-stitch pool — size, capacity, material, and intended use.'
+      - title: 'Cómo elegir la piscina adecuada'
+        desc: 'Guía completa para seleccionar una piscina drop-stitch — tamaño, capacidad, material y uso previsto.'
         href: '/v2/choosing-a-drop-stitch-pool/'
-      - title: 'Inflatable vs Rigid Pool'
-        desc: 'Inflatable vs rigid pools — cost, setup, storage, durability, and value compared.'
+      - title: 'Piscina inflable frente a rígida'
+        desc: 'Piscinas inflables frente a rígidas — coste, montaje, almacenaje, durabilidad y valor comparados.'
         href: '/v2/inflatable-pool-vs-rigid-pool/'
-      - title: 'Compact Plunge vs Family vs Grand Lagoon'
-        desc: 'The three OLagoon pool sizes compared — footprint, capacity, and ideal backyard.'
+      - title: 'Compact Plunge frente a Family frente a Grand Lagoon'
+        desc: 'Los tres tamaños de piscina OLagoon comparados — huella, capacidad y jardín ideal.'
         href: '/products/'
-      - title: 'Drop-Stitch vs Traditional Construction'
-        desc: 'Why drop-stitch cores beat vinyl-tube and frame-pool construction in rigidity and lifespan.'
+      - title: 'Construcción drop-stitch frente a tradicional'
+        desc: 'Por qué los núcleos drop-stitch superan a la construcción de tubos de vinilo y de estructura en rigidez y vida útil.'
         href: '/v2/drop-stitch-pool-engineering/'
-  - title: 'Setup & Care Guide'
-    tagline: 'Pool Ownership Knowledge'
-    desc: 'Comprehensive guides on inflatable pool setup, water care, filtration, and maintenance best practices.'
+  - title: 'Guía de montaje y cuidado'
+    tagline: 'Conocimiento de propiedad de piscinas'
+    desc: 'Guías completas sobre montaje de piscinas inflables, cuidado del agua, filtración y buenas prácticas de mantenimiento.'
     guides:
-      - title: 'PVC Material Guide'
-        desc: 'The PVC materials used in OLagoon pool construction — layers, coatings, and UV resistance.'
+      - title: 'Guía de material PVC'
+        desc: 'Los materiales PVC utilizados en la construcción de piscinas OLagoon — capas, recubrimientos y resistencia UV.'
         href: '/learn/materials/'
-      - title: 'How Pools Are Made'
-        desc: 'Manufacturing process — material cutting, drop-stitch bonding, seam welding, pressure testing, and quality control.'
+      - title: 'Cómo se fabrican las piscinas'
+        desc: 'Proceso de fabricación — corte de materiales, unión drop-stitch, soldadura de costuras, pruebas de presión y control de calidad.'
         href: '/learn/inflatable-technology/'
-      - title: 'Water Safety Guide'
-        desc: 'Safety standards, capacity limits, supervision rules, and emergency procedures.'
+      - title: 'Guía de seguridad en el agua'
+        desc: 'Normas de seguridad, límites de capacidad, reglas de supervisión y procedimientos de emergencia.'
         href: '/learn/water-safety/'
-      - title: 'Seasonal Maintenance'
-        desc: 'Cleaning, water care, and protection routines for a season-long clear pool.'
+      - title: 'Mantenimiento de temporada'
+        desc: 'Rutinas de limpieza, cuidado del agua y protección para una piscina clara durante toda la temporada.'
         href: '/v2/pool-water-care/'
-  - title: 'Engineering Knowledge'
-    tagline: 'Technology Hub'
-    desc: 'Technical guides covering pool construction, materials, pressure ratings, and structural testing.'
+  - title: 'Conocimiento de ingeniería'
+    tagline: 'Centro de tecnología'
+    desc: 'Guías técnicas que cubren construcción de piscinas, materiales, presiones de trabajo y pruebas estructurales.'
     guides:
-      - title: 'Pool Types Explained'
-        desc: 'Plunge pools, family pools, swim lounges, and custom shapes — learn the differences.'
+      - title: 'Tipos de piscina explicados'
+        desc: 'Piscinas de inmersión, piscinas familiares, swim lounges y formas personalizadas — conozca las diferencias.'
         href: '/products/'
-      - title: 'Drop-Stitch Technology'
-        desc: 'How thousands of internal threads create rigid, high-pressure inflatable structures.'
+      - title: 'Tecnología drop-stitch'
+        desc: 'Cómo miles de hilos internos crean estructuras inflables rígidas y de alta presión.'
         href: '/learn/drop-stitch-core/'
-      - title: 'Materials Reference'
-        desc: 'PVC denier ratings, fabric weights, UV resistance, and marine-grade materials explained.'
+      - title: 'Referencia de materiales'
+        desc: 'Denier del PVC, pesos de tejido, resistencia UV y materiales de grado marino explicados.'
         href: '/learn/materials/'
-      - title: 'Pressure & Rigidity'
-        desc: 'Why 5–6 PSI operating pressure keeps 20 cm walls rock-solid under full load.'
+      - title: 'Presión y rigidez'
+        desc: 'Por qué una presión de operación de 5–6 PSI mantiene unas paredes de 20 cm sólidas como una roca a plena carga.'
         href: '/learn/inflatable-technology/'
-  - title: 'Safety Knowledge'
-    tagline: 'Water Safety Guides'
-    desc: 'Everything about pool safety — supervision, barriers, first aid, and safe play for all ages.'
+  - title: 'Conocimiento de seguridad'
+    tagline: 'Guías de seguridad en el agua'
+    desc: 'Todo sobre seguridad en piscinas — supervisión, barreras, primeros auxilios y juego seguro para todas las edades.'
     guides:
-      - title: 'Inflatable vs Rigid Pool Safety'
-        desc: 'Safety trade-offs between inflatable and rigid pools — surfaces, edges, and depth.'
+      - title: 'Seguridad: piscinas inflables frente a rígidas'
+        desc: 'Ventajas e inconvenientes de seguridad entre piscinas inflables y rígidas — superficies, bordes y profundidad.'
         href: '/v2/inflatable-pool-vs-rigid-pool/'
-      - title: 'Dimensions & Capacity Guide'
-        desc: 'How length, width, and wall height affect capacity, stability, and safe occupancy.'
+      - title: 'Guía de dimensiones y capacidad'
+        desc: 'Cómo afectan la longitud, la anchura y la altura de pared a la capacidad, la estabilidad y la ocupación segura.'
         href: '/products/'
-      - title: 'Safe Setup & Placement'
-        desc: 'Ground preparation, drainage, and placement rules for a safe pool area.'
+      - title: 'Montaje y ubicación seguros'
+        desc: 'Preparación del terreno, drenaje y reglas de ubicación para una zona de piscina segura.'
         href: '/v2/pool-setup-guide/'
-      - title: 'Choosing Your First Pool'
-        desc: "Beginner's guide to selecting the right drop-stitch pool for your space, budget, and family."
+      - title: 'Elegir su primera piscina'
+        desc: 'Guía para principiantes sobre cómo seleccionar la piscina drop-stitch adecuada para su espacio, presupuesto y familia.'
         href: '/v2/choosing-a-drop-stitch-pool/'
-  - title: 'Rental & Programs Guide'
-    tagline: 'Fleet Management for Rental Businesses'
-    desc: 'Guides on running pool rental and community pool programs for holiday parks, camps, and activity centers.'
+  - title: 'Guía de alquiler y programas'
+    tagline: 'Gestión de flotas para negocios de alquiler'
+    desc: 'Guías sobre cómo gestionar programas de alquiler de piscinas y piscinas comunitarias para parques vacacionales, campamentos y centros de actividades.'
     guides:
-      - title: 'Building Your Rental Fleet'
-        desc: 'How to choose pools for a rental operation — durability, sizing, and ROI considerations.'
+      - title: 'Construir su flota de alquiler'
+        desc: 'Cómo elegir piscinas para un negocio de alquiler — durabilidad, tamaños y consideraciones de ROI.'
         href: '/solutions/rental-operators/'
-      - title: 'Fleet Maintenance Guide'
-        desc: 'Essential maintenance practices to maximize pool lifespan and minimize downtime across a fleet.'
+      - title: 'Guía de mantenimiento de flota'
+        desc: 'Prácticas esenciales de mantenimiento para maximizar la vida útil de las piscinas y minimizar el tiempo de inactividad de una flota.'
         href: '/solutions/rental-operators/'
-  - title: 'Resort & Hospitality Guide'
-    tagline: 'Pools for Hospitality'
-    desc: 'Guides on adding drop-stitch pool programs for resorts, hotels, and vacation properties.'
+  - title: 'Guía de resorts y hostelería'
+    tagline: 'Piscinas para hostelería'
+    desc: 'Guías sobre cómo añadir programas de piscinas drop-stitch para resorts, hoteles y propiedades vacacionales.'
     guides:
-      - title: 'Starting a Resort Pool Program'
-        desc: 'Factors to consider when adding guest pools — sizing, placement, staffing, and revenue modeling.'
+      - title: 'Iniciar un programa de piscinas en su resort'
+        desc: 'Factores a considerar al añadir piscinas para huéspedes — tamaños, ubicación, personal y modelado de ingresos.'
         href: '/solutions/resorts-hotels/'
-      - title: 'Pools vs Built-In Facilities'
-        desc: 'How drop-stitch pools complement built-in facilities for guest experience and flexibility.'
+      - title: 'Piscinas frente a instalaciones fijas'
+        desc: 'Cómo las piscinas drop-stitch complementan las instalaciones fijas para la experiencia del huésped y la flexibilidad.'
         href: '/learn/safety-in-water-sports/'
-  - title: 'Retail & Distribution Guide'
-    tagline: 'Pool Business Partnerships'
-    desc: 'Guides on becoming an OLagoon retail partner or distributor — inventory planning, market positioning, and growth strategies.'
+  - title: 'Guía de venta minorista y distribución'
+    tagline: 'Asociaciones de negocio de piscinas'
+    desc: 'Guías sobre cómo convertirse en socio minorista o distribuidor de OLagoon — planificación de inventario, posicionamiento de mercado y estrategias de crecimiento.'
     guides:
-      - title: 'Becoming a Pool Retailer'
-        desc: 'How to choose product lines, manage inventory, and market pools in your retail store.'
+      - title: 'Convertirse en minorista de piscinas'
+        desc: 'Cómo elegir líneas de producto, gestionar el inventario y comercializar piscinas en su tienda minorista.'
         href: '/solutions/retail-partners/'
-      - title: 'Pools for Commercial Operations'
-        desc: 'Why drop-stitch pools are a versatile product for camps, community centers, and professional operators.'
+      - title: 'Piscinas para operaciones comerciales'
+        desc: 'Por qué las piscinas drop-stitch son un producto versátil para campamentos, centros comunitarios y operadores profesionales.'
         href: '/solutions/rental-operators/'
 
-read_guide: Read guide →
+read_guide: Leer guía →
 
 cta:
-  title: Not sure where to start?
-  desc: Contact our team and we will help you pick the right pool and accessories for your backyard.
-  label: Contact us →
+  title: ¿No sabe por dónde empezar?
+  desc: Contacte con nuestro equipo y le ayudaremos a elegir la piscina y los accesorios adecuados para su jardín.
+  label: Contáctenos →
   link: /contact/

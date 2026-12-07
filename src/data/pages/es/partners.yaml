@@ -1,72 +1,74 @@
 meta:
-  title: 'Partners — Distribution & Wholesale | {SITE}'
-  description: 'Become an OLagoon partner: distribution networks, wholesale pricing, OEM/private label programs, and support for inflatable pool businesses worldwide.'
+  title: 'Socios — Distribución y venta mayorista | {SITE}'
+  description: >-
+    Conviértase en socio de OLagoon: redes de distribución, precios mayoristas, programas
+    OEM/marca blanca y soporte para negocios de piscinas inflables en todo el mundo.
   keywords:
-    - 'pool distribution partner'
-    - 'inflatable pool wholesale'
-    - 'inflatable pools distributor'
-    - 'pool partnership'
+    - 'socio de distribución de piscinas'
+    - 'venta mayorista de piscinas inflables'
+    - 'distribuidor de piscinas inflables'
+    - 'asociación de piscinas'
 hero:
-  tagline: Partners & Distribution
-  title: 'Become an OLagoon Partner<br />— Global Distribution Network'
-  subtitle: "Join OLagoon's global partner network. We work with pool and outdoor distributors, specialty retailers, equipment dealers, and brand partners in 50+ countries."
+  tagline: Socios y distribución
+  title: 'Conviértase en socio de OLagoon<br />— Red de distribución global'
+  subtitle: 'Únase a la red global de socios de OLagoon. Trabajamos con distribuidores de piscinas y productos de exterior, minoristas especializados, concesionarios de equipos y socios de marca en más de 50 países.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global partner and distributor network
+    alt: Red global de socios y distribuidores de OLagoon
 content_programs:
-  tagline: Partner Programs
-  title: 'Partner Programs<br />Built for Growth'
-  subtitle: 'Whether you are a distributor, dealer, or brand partner, OLagoon offers programs designed to support your business.'
+  tagline: Programas para socios
+  title: 'Programas para socios<br />pensados para crecer'
+  subtitle: 'Tanto si es distribuidor, concesionario o socio de marca, OLagoon ofrece programas diseñados para apoyar su negocio.'
   columns: 3
   items:
-    - title: 'Distributor Program'
-      description: 'Exclusive territory distribution with volume pricing, marketing support, and direct factory access. Minimum commitment required based on territory size.'
+    - title: 'Programa de distribución'
+      description: 'Distribución con exclusividad territorial, precios por volumen, apoyo de marketing y acceso directo a fábrica. Compromiso mínimo requerido según el tamaño del territorio.'
       icon: tabler:world
-    - title: 'Dealer Program'
-      description: 'Direct dealer pricing, product training, marketing materials, and warranty support for retail locations and online stores.'
+    - title: 'Programa de concesionarios'
+      description: 'Precios directos de concesionario, formación de producto, materiales de marketing y soporte de garantía para puntos de venta minorista y tiendas online.'
       icon: tabler:building-store
-    - title: 'OEM/ODM Partnership'
-      description: 'Full-service OEM and ODM manufacturing with custom branding, packaging, and product specifications. From concept to container.'
+    - title: 'Asociación OEM/ODM'
+      description: 'Fabricación OEM y ODM de servicio completo con marca personalizada, embalaje y especificaciones de producto. Del concepto al contenedor.'
       icon: tabler:certificate
-    - title: 'Brand Partnership'
-      description: 'Co-branding, private label, and exclusive model programs for established brands in the pool and outdoor recreation space.'
+    - title: 'Asociación de marca'
+      description: 'Programas de co-branding, marca blanca y modelos exclusivos para marcas consolidadas en el ámbito de las piscinas y el ocio al aire libre.'
       icon: tabler:stars
-    - title: 'Government & Institutional'
-      description: 'Preferred supplier programs for government agencies, municipalities, and humanitarian organizations. Tender-ready documentation.'
+    - title: 'Gobierno e instituciones'
+      description: 'Programas de proveedor preferente para organismos públicos, municipios y organizaciones humanitarias. Documentación lista para licitaciones.'
       icon: tabler:building-community
-    - title: 'Resort & Rental Partner'
-      description: 'Fleet pricing, consistent quality, and custom branding for resorts, hotels, and rental operations worldwide.'
+    - title: 'Socio de resorts y alquiler'
+      description: 'Precios de flota, calidad consistente y marca personalizada para resorts, hoteles y negocios de alquiler de todo el mundo.'
       icon: tabler:sun
 content_benefits:
-  tagline: Why Partner With Us
-  title: 'Why Partners Choose OLagoon'
-  subtitle: 'Our partners benefit from real manufacturing capability, consistent quality, and responsive support.'
+  tagline: Por qué asociarse con nosotros
+  title: 'Por qué los socios eligen OLagoon'
+  subtitle: 'Nuestros socios se benefician de una capacidad de fabricación real, una calidad consistente y un soporte receptivo.'
   list:
-    - 'Direct Factory Access: Work directly with our manufacturing team — no middlemen. Get faster responses, better pricing, and full visibility into production.'
-    - 'Customization Ready: Brand your products with custom colors, logos, packaging, and specifications. Minimum order quantities tailored to your market.'
-    - 'Quality Guaranteed: ISO 9001 certified production with CE, UKCA, and BSCI compliance. Every product tested before shipping.'
-    - 'Global Logistics: Shipping from Qingdao, China with FOB, CIF, and DDP options. US warehouse in Montclair, CA for North American distribution.'
-    - 'Marketing Support: Product catalogs, photography, technical documentation, and digital assets to support your sales efforts.'
-    - 'Training & Support: Product training for your sales team, technical support for your customers, and warranty service coordination.'
+    - 'Acceso directo a fábrica: trabaje directamente con nuestro equipo de fabricación — sin intermediarios. Obtenga respuestas más rápidas, mejores precios y total visibilidad de la producción.'
+    - 'Listo para personalizar: marque sus productos con colores, logotipos, embalajes y especificaciones personalizados. Cantidades mínimas de pedido adaptadas a su mercado.'
+    - 'Calidad garantizada: producción certificada ISO 9001 con cumplimiento CE, UKCA y BSCI. Cada producto se ensaya antes del envío.'
+    - 'Logística global: envíos desde Qingdao, China con opciones FOB, CIF y DDP. Almacén en EE. UU. en Montclair, CA para la distribución norteamericana.'
+    - 'Apoyo de marketing: catálogos de producto, fotografía, documentación técnica y recursos digitales para apoyar sus ventas.'
+    - 'Formación y soporte: formación de producto para su equipo de ventas, soporte técnico para sus clientes y coordinación del servicio de garantía.'
 content_process:
-  tagline: How to Become a Partner
-  title: 'Simple Partnership Process'
-  subtitle: 'Our partnership process is straightforward — designed to get you selling OLagoon products quickly.'
+  tagline: Cómo convertirse en socio
+  title: 'Proceso de asociación sencillo'
+  subtitle: 'Nuestro proceso de asociación es directo — diseñado para que empiece a vender productos OLagoon rápidamente.'
   items:
-    - title: 'Step 1: Submit Application'
-      description: 'Complete our partner application form with your company profile, target market, and product interests.'
-    - title: 'Step 2: Qualification Review'
-      description: 'Our partnership team reviews your application and contacts you within 3 business days to discuss opportunities.'
-    - title: 'Step 3: Agreement & Setup'
-      description: 'Sign a partnership agreement, set up your account, and receive partner pricing, marketing materials, and product samples.'
-    - title: 'Step 4: Training & Launch'
-      description: 'Product training, sales support, and marketing collateral provided. You are ready to start selling.'
+    - title: 'Paso 1: envíe la solicitud'
+      description: 'Complete nuestro formulario de solicitud de socio con el perfil de su empresa, su mercado objetivo y sus intereses de producto.'
+    - title: 'Paso 2: revisión de cualificación'
+      description: 'Nuestro equipo de asociaciones revisa su solicitud y le contacta en un plazo de 3 días laborables para comentar oportunidades.'
+    - title: 'Paso 3: acuerdo y configuración'
+      description: 'Firme un acuerdo de asociación, configure su cuenta y reciba precios de socio, materiales de marketing y muestras de producto.'
+    - title: 'Paso 4: formación y lanzamiento'
+      description: 'Formación de producto, soporte de ventas y material de marketing proporcionados. Ya está listo para empezar a vender.'
 cta:
-  title: 'Ready to become an OLagoon partner?'
-  subtitle: 'Apply for partnership and our team will respond within 3 business days.'
+  title: '¿Listo para convertirse en socio de OLagoon?'
+  subtitle: 'Solicite la asociación y nuestro equipo responderá en un plazo de 3 días laborables.'
   actions:
     - variant: primary
-      text: Apply for partnership
+      text: Solicitar la asociación
       href: /contact/
-    - text: View our products
+    - text: Ver nuestros productos
       href: /products/

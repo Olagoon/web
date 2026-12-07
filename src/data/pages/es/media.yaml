@@ -1,64 +1,66 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Centro de prensa — Recursos y notas de prensa de OLagoon | {SITE}'
+  description: >-
+    El centro de prensa de OLagoon: notas de prensa, recursos de marca y materiales de nuestra
+    empresa fabricante de piscinas inflables.
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'prensa OLagoon'
+    - 'medios del fabricante de piscinas'
+    - 'kit de prensa de piscinas inflables'
+    - 'noticias de la empresa de piscinas'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: Recursos
+  title: Centro de prensa
+  subtitle: Descargue recursos de marca, imágenes de producto, catálogos y vídeos
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: Imágenes de producto
+    desc: Fotos de producto en alta resolución para uso web, imprenta y venta minorista.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - Galería de piscinas
+      - Galería de piscinas drop-stitch
+      - Galería de piscinas inflables
+      - Accesorios y equipos de seguridad
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: Logotipo y kit de marca
+    desc: Archivos oficiales del logotipo de OLagoon, paleta de colores, tipografía y manual de marca.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - Logotipo principal (PNG/SVG/EPS)
+      - Isotipo
+      - Paleta de colores
+      - Especificaciones tipográficas
+      - Manual de marca en PDF
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: Catálogos PDF
+    desc: Catálogos de producto, fichas técnicas y documentación técnica para descargar.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - Catálogo de productos 2026
+      - Presentación de capacidades OEM/ODM
+      - Folleto de la serie de piscinas
+      - Especificaciones técnicas
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: Vídeos
+    desc: Demos de producto, visitas a la fábrica, películas de marca y testimonios de clientes.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - Demos de producto
+      - Visita a la fábrica
+      - Película de marca
+      - Historias de clientes
+      - Guías prácticas
 
-request_access: Request access →
+request_access: Solicitar acceso →
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: '¿Necesita ayuda para encontrar recursos?'
+  desc: Contacte con nuestro equipo de marca para solicitudes de recursos personalizados, asociaciones de medios o consultas de prensa.
   links:
-    - label: Visit our factory
+    - label: Visite nuestra fábrica
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: Vea nuestras instalaciones de fabricación de 12.000 m²
+    - label: Manual de marca
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: Conozca la marca OLagoon
+    - label: Colabore con nosotros
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: Consultas OEM, ODM y distribución

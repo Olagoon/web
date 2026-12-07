@@ -1,26 +1,28 @@
 meta:
-  title: 'pool Guides — Buy, Choose, Practice | {SITE}'
-  description: 'OLagoon pool guides: how to buy, choose, and set up inflatable pools. Sizing, materials, and expert tips for beginners and pros.'
+  title: 'Guías de piscinas — Comprar, elegir, practicar | {SITE}'
+  description: >-
+    Guías de piscinas de OLagoon: cómo comprar, elegir y montar piscinas inflables. Tamaños,
+    materiales y consejos expertos para principiantes y profesionales.
   keywords:
-    - 'pool buying guide'
-    - 'how to choose pool'
-    - 'pool sizing guide'
-    - 'inflatable pool tips'
+    - 'guía de compra de piscinas'
+    - 'cómo elegir piscina'
+    - 'guía de tamaños de piscinas'
+    - 'consejos para piscinas inflables'
 hero:
-  tagline: Guides
-  title: New to pool?
-  subtitle: Practical guides to help you choose, use, and enjoy inflatable pools.
+  tagline: Guías
+  title: '¿Nuevo en el mundo de las piscinas?'
+  subtitle: Guías prácticas para ayudarle a elegir, usar y disfrutar de las piscinas inflables.
 
 size_guide:
-  tagline: Size & Specs
-  title: Find the Right Size for Your Needs
-  desc: Compare pool dimensions, water capacity, and recommended uses. Whether you need a compact plunge, a family pool, or a grand swim lounge — our size guide helps you choose the right fit.
-  link_label: 'Full size guide with product specs →'
+  tagline: Tamaño y especificaciones
+  title: Encuentre el tamaño adecuado para sus necesidades
+  desc: Compare dimensiones de piscinas, capacidad de agua y usos recomendados. Tanto si necesita una piscina de inmersión compacta, una piscina familiar o un gran swim lounge — nuestra guía de tamaños le ayuda a elegir la opción correcta.
+  link_label: 'Guía completa de tamaños con especificaciones de producto →'
   link: /size-guide/
   cards:
-    - title: pools
-      desc: Choose size based on your household and intended use. Larger pools (3 m+) fit the whole family. Compact models (2 m) fit patios and small gardens.
-    - title: Large Family Pools
-      desc: Grand Lagoon (5 m × 2.5 m) for real lap swimming and full-family use. Always check your available space and water capacity.
-    - title: All-Around pools
-      desc: Choose size by household and use. Family Oasis (3 m × 2 m) balances play space and backyard footprint. Versatile for recreation and fitness.
+    - title: Piscinas
+      desc: Elija el tamaño según su hogar y el uso previsto. Las piscinas grandes (3 m+) acomodan a toda la familia. Los modelos compactos (2 m) encajan en patios y jardines pequeños.
+    - title: Piscinas familiares grandes
+      desc: Grand Lagoon (5 m × 2,5 m) para nadar largos de verdad y uso de toda la familia. Compruebe siempre el espacio disponible y la capacidad de agua.
+    - title: Piscinas polivalentes
+      desc: Elija el tamaño según su hogar y el uso. Family Oasis (3 m × 2 m) equilibra espacio de juego y huella en el jardín. Versátil para recreo y ejercicio.

@@ -1,44 +1,57 @@
 meta:
-  title: 'Technology — Drop Stitch & Marine-Grade PVC | {SITE}'
-  description: 'OLagoon technologies: drop stitch construction, marine-grade PVC, double-layer builds, and high pressure. Innovation from a professional inflatable pools manufacturer.'
+  title: 'Tecnología — Drop stitch y PVC de grado marino | {SITE}'
+  description: >-
+    Tecnologías de OLagoon: construcción drop stitch, PVC de grado marino, estructuras de doble capa
+    y alta presión. Innovación de un fabricante profesional de piscinas inflables.
   keywords:
-    - 'pool technology'
-    - 'drop stitch construction'
-    - 'high pressure pool'
-    - 'inflatable pools materials'
+    - 'tecnología de piscinas'
+    - 'construcción drop stitch'
+    - 'piscina de alta presión'
+    - 'materiales de piscinas inflables'
 hero:
-  tagline: Technology
-  title: Built for Performance
-  subtitle: Every OLagoon pool is engineered with drop-stitch construction and marine-grade PVC — precision materials and manufacturing methods tested for demanding outdoor use.
+  tagline: Tecnología
+  title: Diseñadas para el rendimiento
+  subtitle: 'Cada piscina de OLagoon está diseñada con construcción drop-stitch y PVC de grado marino — materiales de precisión y métodos de fabricación ensayados para un uso exigente en exteriores.'
 
 sections:
-  - title: Drop-Stitch Core
-    description: Thousands of internal polyester threads connect the top and bottom layers, creating a rigid structure at 5-6 PSI. This is the same technology used in professional inflatable pools and portable hot tubs.
-    imageAlt: DS Core Diagram
-  - title: Marine-Grade PVC
-    description: Multi-layer laminated PVC fabric rated for marine environments. Each layer is fusion-welded rather than glued, eliminating delamination risks. Tested for UV resistance, saltwater corrosion, and abrasion.
-    imageAlt: PVC Layer
-  - title: UV & Chemical Resistance
-    description: Used on all pool models, premium PVC provides superior UV and chemical resistance. Maintains flexibility in extreme temperatures and resists degradation.
+  - title: Núcleo drop-stitch
+    description: >-
+      Miles de hilos internos de poliéster conectan las capas superior e inferior, creando una
+      estructura rígida a 5-6 PSI. Es la misma tecnología utilizada en piscinas inflables
+      profesionales y spas portátiles.
+    imageAlt: Esquema del núcleo drop-stitch
+  - title: PVC de grado marino
+    description: >-
+      Tejido de PVC laminado multicapa calificado para entornos marinos. Cada capa se une por fusión
+      en lugar de pegado, eliminando los riesgos de delaminación. Ensayado para resistencia a los
+      rayos UV, corrosión por agua salada y abrasión.
+    imageAlt: Capa de PVC
+  - title: 'Resistencia a los rayos UV y a los productos químicos'
+    description: >-
+      Utilizado en todos los modelos de piscina, el PVC premium ofrece una resistencia superior a
+      los rayos UV y a los productos químicos. Mantiene la flexibilidad en temperaturas extremas y
+      resiste la degradación.
     imageAlt: PVC
-  - title: Double-Layer Build
-    description: High-stress areas — seam bands, wall bases, and corners — get an extra laminated fabric layer for abrasion resistance and a long service life.
-    imageAlt: Double Layer
+  - title: Estructura de doble capa
+    description: >-
+      Las zonas de alto estrés — bandas de costura, bases de pared y esquinas — reciben una capa
+      adicional de tejido laminado para resistencia a la abrasión y una larga vida útil.
+    imageAlt: Doble capa
 
 related:
-  title: Related
+  title: Relacionado
   links:
-    - text: R&D Center
+    - text: Centro de I+D
       url: /randdcenter
-    - text: Quality Testing
+    - text: Ensayos de calidad
       url: /quality
-    - text: Safety Standards
+    - text: Normas de seguridad
       url: /safety
-    - text: Warranty
+    - text: Garantía
       url: /warranty
-    - text: Tourism & Recreation
+    - text: Turismo y recreo
       url: /use-cases/tourism-recreation
-    - text: Guides
+    - text: Guías
       url: /guides
-    - text: Products
+    - text: Productos
       url: /products

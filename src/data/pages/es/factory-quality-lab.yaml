@@ -1,68 +1,70 @@
 meta:
-  title: 'Quality Lab — Testing & Quality Assurance | {SITE}'
-  description: 'Independent quality lab with ISO 9001 processes at OLagoon: every unit tested before shipment to guarantee inflatable pools quality.'
+  title: 'Laboratorio de calidad — Ensayos y aseguramiento de la calidad | {SITE}'
+  description: >-
+    Laboratorio de calidad independiente con procesos ISO 9001 en OLagoon: cada unidad se ensaya
+    antes del envío para garantizar la calidad de las piscinas inflables.
   keywords:
-    - 'pool quality control'
-    - 'inflatable pool testing lab'
-    - 'iso 9001 pool factory'
-    - 'inflatable pools quality'
+    - 'control de calidad de piscinas'
+    - 'laboratorio de ensayos de piscinas inflables'
+    - 'fábrica de piscinas iso 9001'
+    - 'calidad de piscinas inflables'
 hero:
-  tagline: Quality Control Laboratory
-  title: Testing Laboratory & Quality Assurance
-  subtitle: Independent quality lab with ISO 9001 processes — every unit tested before shipment
+  tagline: Laboratorio de control de calidad
+  title: Laboratorio de ensayos y aseguramiento de la calidad
+  subtitle: Laboratorio de calidad independiente con procesos ISO 9001 — cada unidad ensayada antes del envío
 
-intro: OLagoon operates a dedicated quality control laboratory that operates independently from production. Every batch of raw material and every finished pool passes through documented inspection protocols before release. Our QC team reports directly to management, ensuring impartial quality decisions.
+intro: OLagoon opera un laboratorio de control de calidad dedicado que funciona con independencia de la producción. Cada lote de materia prima y cada piscina terminada pasa por protocolos de inspección documentados antes de su liberación. Nuestro equipo de QC informa directamente a la dirección, garantizando decisiones de calidad imparciales.
 
 highlights:
   - value: 100%
-    label: Units pressure-tested
-    detail: Every chamber, every pool
+    label: Unidades probadas a presión
+    detail: Cada cámara, cada piscina
   - value: 24–48 h
-    label: Air retention test duration
-    detail: At full rated pressure
+    label: Duración de la prueba de retención de aire
+    detail: A plena presión nominal
   - value: '&lt;5%'
-    label: Max allowed pressure drop
-    detail: Over the 24–48 hour hold period
-  - value: AQL 2.5
-    label: Major defect threshold
-    detail: Per ISO 2859 sampling
+    label: Caída de presión máxima permitida
+    detail: Durante el periodo de retención de 24–48 horas
+  - value: AQL 2,5
+    label: Umbral de defectos mayores
+    detail: Según muestreo ISO 2859
 
 test_procedures:
-  - title: Raw Material Inspection
-    description: Every incoming batch of PVC, drop-stitch fabric, and hardware is tested before acceptance. Tensile strength (ASTM D751), tear resistance (ISO 4674), and UV resistance are verified. Non-conforming materials are quarantined and returned.
+  - title: Inspección de materia prima
+    description: Cada lote entrante de PVC, tejido drop-stitch y herrajes se ensaya antes de su aceptación. Se verifican la resistencia a la tracción (ASTM D751), la resistencia al desgarro (ISO 4674) y la resistencia UV. Los materiales no conformes se ponen en cuarentena y se devuelven.
     standards:
-      - ASTM D751 (tensile)
-      - ISO 4674 (tear)
+      - ASTM D751 (tracción)
+      - ISO 4674 (desgarro)
       - ISO 4892 (UV)
-  - title: In-Process QC Checkpoints
-    description: Production operators perform self-inspection at each stage. QC auditors conduct random sampling throughout the shift. Weld peel tests are performed every 50 units. Dimensional checks happen every 20th panel.
+  - title: Puntos de control QC en proceso
+    description: Los operadores de producción realizan autoinspección en cada etapa. Los auditores de QC efectúan muestreos aleatorios a lo largo del turno. Los ensayos de pelado de soldadura se realizan cada 50 unidades. Las comprobaciones dimensionales se hacen cada 20.º panel.
     standards:
-      - ASTM D751 (peel)
-      - Internal 100-point checklist
-      - ISO 2859 sampling
-  - title: 24–48 Hour Air Retention Test
-    description: Every wall chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure sensors log continuously with temperature compensation. Any chamber exceeding 5% pressure drop triggers automatic batch re-inspection.
+      - ASTM D751 (pelado)
+      - Lista de verificación interna de 100 puntos
+      - Muestreo ISO 2859
+  - title: Prueba de retención de aire de 24–48 horas
+    description: Cada cámara de pared se infla a su plena presión nominal y se mantiene durante 24–48 horas. Los sensores de presión registran de forma continua con compensación térmica. Cualquier cámara que supere una caída de presión del 5% activa la reinspección automática del lote.
     standards:
       - EN 16582-1
       - EN 16582-3
-  - title: Load & Balance Testing
-    description: Completed pools are tested at maximum rated capacity for stability and rigidity. Each pool undergoes water testing before final inspection approval.
+  - title: Pruebas de carga y equilibrio
+    description: Las piscinas terminadas se ensayan a su capacidad nominal máxima en estabilidad y rigidez. Cada piscina se prueba con agua antes de la aprobación de la inspección final.
     standards:
       - EN 16582-3
       - ASTM F2666-26
 
 equipment:
-  - name: Universal Testing Machine (tensile)
-    spec: 5 kN, ASTM D751 compliant
-  - name: Pressure Decay Tester
-    spec: Multi-channel, 0–50 psi, datalogging
-  - name: UV Weathering Chamber
-    spec: ISO 4892, 1,000 h cycles
-  - name: Thickness Gauge (digital)
-    spec: 0.01 mm resolution
-  - name: Peel Tester (weld)
-    spec: Motorized, 50 N capacity
-  - name: Temperature Chamber
-    spec: -40 °C to +100 °C
-  - name: Leak Detection Tank
-    spec: 6 m × 2 m, illuminated
+  - name: Máquina universal de ensayos (tracción)
+    spec: 5 kN, conforme con ASTM D751
+  - name: Ensayador de caída de presión
+    spec: Multicanal, 0–50 psi, registro de datos
+  - name: Cámara de envejecimiento UV
+    spec: ISO 4892, ciclos de 1.000 h
+  - name: Calibre de espesor (digital)
+    spec: Resolución de 0,01 mm
+  - name: Ensayador de pelado (soldadura)
+    spec: Motorizado, capacidad de 50 N
+  - name: Cámara térmica
+    spec: -40 °C a +100 °C
+  - name: Tanque de detección de fugas
+    spec: 6 m × 2 m, iluminado

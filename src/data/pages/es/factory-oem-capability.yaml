@@ -1,58 +1,60 @@
 meta:
-  title: 'OEM & Private Label Manufacturing | {SITE}'
-  description: 'From concept to container: customize every detail of your inflatable pools line. Full OEM/ODM service for private label inflatable pool brands.'
+  title: 'Fabricación OEM y marca blanca | {SITE}'
+  description: >-
+    Del concepto al contenedor: personalice cada detalle de su línea de piscinas inflables.
+    Servicio OEM/ODM completo para marcas de piscinas inflables de marca blanca.
   keywords:
-    - 'oem pool manufacturing'
-    - 'private label inflatable pool'
-    - 'oem inflatable pools'
-    - 'custom pool factory'
+    - 'fabricación oem de piscinas'
+    - 'piscina inflable de marca blanca'
+    - 'piscinas inflables oem'
+    - 'fábrica de piscinas personalizadas'
 hero:
-  tagline: OEM/ODM Manufacturing
-  title: OEM & Private Label Manufacturing
-  subtitle: From concept to container — customize every detail of your inflatable pools line
+  tagline: Fabricación OEM/ODM
+  title: Fabricación OEM y marca blanca
+  subtitle: Del concepto al contenedor — personalice cada detalle de su línea de piscinas inflables
 
-intro: OLagoon offers comprehensive OEM and ODM services for brands, distributors, and government agencies worldwide. With 10+ years of export experience and a 12,000 m² ISO 9001 & BSCI certified factory, we handle everything from product design and mold development to full-scale production, packaging, and logistics.
+intro: OLagoon ofrece servicios integrales de OEM y ODM para marcas, distribuidores y organismos públicos de todo el mundo. Con más de 10 años de experiencia en exportación y una fábrica certificada ISO 9001 y BSCI de 12.000 m², nos encargamos de todo, desde el diseño de producto y el desarrollo de moldes hasta la producción a gran escala, el embalaje y la logística.
 
 highlight:
   - value: 10+
-    label: Years OEM experience
-    detail: Since 2012
+    label: Años de experiencia OEM
+    detail: Desde 2012
   - value: 50+
-    label: Export countries
-    detail: Global reach
+    label: Países de exportación
+    detail: Alcance global
   - value: 200+
-    label: Custom projects delivered
-    detail: Across all product lines
+    label: Proyectos personalizados entregados
+    detail: En todas las líneas de producto
   - value: 12–16
-    label: Standard lead time (weeks)
-    detail: 50–100 units, from PO to FOB
+    label: Plazo estándar de entrega (semanas)
+    detail: 50–100 unidades, del PO a FOB
 
 services:
-  - title: Product Design & Engineering
-    description: Our in-house R&D team works with your concept or spec to develop CAD drawings, 3D models, and prototypes. We offer mold design, pool shape optimization, and material selection guidance.
-  - title: Custom Branding & Graphics
-    description: Full-color digital printing, screen printing, embossing, and label options. We develop brand-specific wall graphics, chamber branding, and retail-ready packaging.
-  - title: Material & Specification Customization
-    description: Choose from PVC (standard, eco-friendly, fire-retardant), drop-stitch, and hybrid constructions. Custom wall colors, fabric weights, and reinforcement options.
-  - title: Packaging & Logistics
-    description: Custom retail packaging, private-label boxes, vacuum packing, palletizing, and container loading. FOB Qingdao, CIF, or DDP shipping terms available.
+  - title: Diseño e ingeniería de producto
+    description: Nuestro equipo interno de I+D trabaja con su concepto o especificación para desarrollar planos CAD, modelos 3D y prototipos. Ofrecemos diseño de moldes, optimización de formas de piscina y asesoramiento en selección de materiales.
+  - title: Imagen de marca y gráficos personalizados
+    description: Impresión digital a todo color, serigrafía, repujado y opciones de etiquetado. Desarrollamos gráficos de pared específicos de marca, rotulado de cámaras y embalaje listo para la venta minorista.
+  - title: Personalización de materiales y especificaciones
+    description: Elija entre PVC (estándar, ecológico, ignífugo), drop-stitch y construcciones híbridas. Colores de pared personalizados, gramajes de tejido y opciones de refuerzo.
+  - title: Embalaje y logística
+    description: Embalaje minorista personalizado, cajas de marca blanca, envasado al vacío, paletizado y carga en contenedor. Condiciones de envío FOB Qingdao, CIF o DDP disponibles.
 
 moq_table:
-  - product: inflatable pools
-    standard_moq: 50 units (samples 5–10)
-    custom_moq: 200+ units
-    lead_time: 12–16 weeks
-  - product: Pool Accessories
-    standard_moq: 100–200 units
-    custom_moq: 1,000+ units
-    lead_time: 20–30 days
+  - product: Piscinas inflables
+    standard_moq: 50 unidades (muestras 5–10)
+    custom_moq: 200+ unidades
+    lead_time: 12–16 semanas
+  - product: Accesorios de piscina
+    standard_moq: 100–200 unidades
+    custom_moq: 1.000+ unidades
+    lead_time: 20–30 días
 
 why_us:
-  - title: Vertical Integration
-    description: We own our factory, molds, and supply chain — no middlemen, no subcontractors. This gives us control over quality, cost, and delivery.
-  - title: Dual Certification
-    description: ISO 9001 quality management and BSCI social compliance certification. Factory audit reports available upon request.
-  - title: CE Compliance
-    description: All standard models carry CE certification to EN 16582-1 and EN 16582-3. Custom models can be CE certified through our established process.
-  - title: Low MOQ
-    description: Start with samples from 5–10 units; standard production runs from 50 units. We help emerging brands launch without overcommitting inventory.
+  - title: Integración vertical
+    description: Somos propietarios de nuestra fábrica, nuestros moldes y nuestra cadena de suministro — sin intermediarios, sin subcontratas. Esto nos da control sobre la calidad, el coste y la entrega.
+  - title: Doble certificación
+    description: Gestión de calidad ISO 9001 y certificación de cumplimiento social BSCI. Informes de auditoría de fábrica disponibles a petición.
+  - title: Cumplimiento CE
+    description: Todos los modelos estándar llevan certificación CE según EN 16582-1 y EN 16582-3. Los modelos personalizados pueden certificarse CE a través de nuestro proceso establecido.
+  - title: MOQ bajo
+    description: Empiece con muestras desde 5–10 unidades; tiradas estándar de producción desde 50 unidades. Ayudamos a las marcas emergentes a lanzarse sin comprometer en exceso su inventario.
