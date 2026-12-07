@@ -1,92 +1,95 @@
 meta:
-  title: 'OEM Buyer Guide — Sourcing Inflatable Pools from Asia | {SITE}'
-  description: 'Comprehensive guide for sourcing inflatable pools from Asian manufacturers: factory evaluation checklist, QC protocols, compliance verification, MOQ negotiation, shipping terms, and common pitfalls.'
-back_text: 'Back to Research'
+  title: 'Guía del comprador OEM — Aprovisionamiento de piscinas inflables en Asia | {SITE}'
+  description: >-
+    Guía completa para el aprovisionamiento de piscinas inflables a fabricantes asiáticos: lista de
+    verificación de evaluación de fábricas, protocolos de QC, verificación de cumplimiento,
+    negociación de MOQ, condiciones de envío y errores habituales.
+back_text: 'Volver a Investigación'
 
 hero:
-  tagline: 'Sourcing'
-  title: 'OEM Buyer Guide — Sourcing Inflatable Pools from Asia'
-  subtitle: '12 min read'
+  tagline: 'Aprovisionamiento'
+  title: 'Guía del comprador OEM — Aprovisionamiento de piscinas inflables en Asia'
+  subtitle: '12 min de lectura'
 
 content_html: |
-  <h2>1. Pre-Qualification: What to Look for in a Factory</h2>
+  <h2>1. Precalificación: qué buscar en una fábrica</h2>
 
-  <h3>Compliance Certificates</h3>
+  <h3>Certificados de cumplimiento</h3>
   <ul>
-    <li><strong>ISO 9001:2015</strong> – Quality management system</li>
-    <li><strong>CE certification</strong> – Verify the Notified Body number</li>
-    <li><strong>BSCI / SMETA / SEDEX</strong> – Social compliance audits</li>
-    <li><strong>REACH / RoHS</strong> – Material compliance declarations</li>
+    <li><strong>ISO 9001:2015</strong> – Sistema de gestión de calidad</li>
+    <li><strong>Certificación CE</strong> – Verifique el número del organismo notificado</li>
+    <li><strong>BSCI / SMETA / SEDEX</strong> – Auditorías de cumplimiento social</li>
+    <li><strong>REACH / RoHS</strong> – Declaraciones de cumplimiento de materiales</li>
   </ul>
 
-  <h3>Manufacturing Capabilities</h3>
+  <h3>Capacidades de fabricación</h3>
   <ul>
-    <li>Drop-stitch core weaving in-house vs. outsourced</li>
-    <li>PVC coating / lamination line</li>
-    <li>RF welding and hot air welding equipment</li>
-    <li>In-house mold making (CNC machining)</li>
-    <li>Testing lab (pressure testing, UV aging, tensile testing)</li>
+    <li>Tejido del núcleo drop-stitch propio frente a subcontratado</li>
+    <li>Línea de recubrimiento / laminación de PVC</li>
+    <li>Equipos de soldadura RF y soldadura con aire caliente</li>
+    <li>Fabricación de moldes propia (mecanizado CNC)</li>
+    <li>Laboratorio de ensayos (pruebas de presión, envejecimiento UV, ensayos de tracción)</li>
   </ul>
 
-  <h3>Experience Verification</h3>
+  <h3>Verificación de la experiencia</h3>
   <ul>
-    <li>Years in inflatable pool manufacturing (5+ years minimum)</li>
-    <li>Number of engineers on staff</li>
-    <li>Existing OEM/ODM clients (request references)</li>
-    <li>Export destinations – are they already shipping to your target market?</li>
+    <li>Años en la fabricación de piscinas inflables (mínimo 5 años)</li>
+    <li>Número de ingenieros en plantilla</li>
+    <li>Clientes OEM/ODM existentes (solicite referencias)</li>
+    <li>Destinos de exportación — ¿ya envían a su mercado objetivo?</li>
   </ul>
 
-  <h2>2. Quality Control Protocols</h2>
-  <p>Material incoming QC: tensile strength (ASTM D751 or ISO 1421), tear resistance (ASTM D2261 or ISO 4674), adhesion strength, UV aging spot checks.</p>
-  <p>In-process QC: seam strength monitoring every 50 units, valve torque verification, drop-stitch thread density checks, dimensional checks against CAD drawings.</p>
-  <p>Final inspection: 100% inflation hold test (24 hours, max 5% drop), visual inspection, valve function test, random sample testing (AQL 2.5 or 4.0 per ISO 2859).</p>
+  <h2>2. Protocolos de control de calidad</h2>
+  <p>QC de entrada de materiales: resistencia a la tracción (ASTM D751 o ISO 1421), resistencia al desgarro (ASTM D2261 o ISO 4674), resistencia de adhesión, comprobaciones puntuales de envejecimiento UV.</p>
+  <p>QC en proceso: supervisión de la resistencia de costuras cada 50 unidades, verificación del par de apriete de válvulas, comprobaciones de densidad de hilos drop-stitch, verificaciones dimensionales contra planos CAD.</p>
+  <p>Inspección final: prueba de retención de inflado al 100% (24 horas, caída máxima del 5%), inspección visual, prueba de funcionamiento de válvulas, ensayo por muestreo aleatorio (AQL 2,5 o 4,0 según ISO 2859).</p>
 
-  <h2>3. Compliance Documentation Checklist</h2>
+  <h2>3. Lista de verificación de documentación de cumplimiento</h2>
   <ul>
-    <li>Declaration of Conformity (DoC) referencing correct EU directive</li>
-    <li>CE certificate from notified body</li>
-    <li>Test report from accredited lab</li>
-    <li>Material safety data sheets (MSDS)</li>
-    <li>REACH compliance declaration</li>
-    <li>Bill of Materials with supplier traceability</li>
-    <li>Factory inspection report</li>
+    <li>Declaración de Conformidad (DoC) que referencie la directiva UE correcta</li>
+    <li>Certificado CE del organismo notificado</li>
+    <li>Informe de ensayo de un laboratorio acreditado</li>
+    <li>Fichas de datos de seguridad de materiales (MSDS)</li>
+    <li>Declaración de cumplimiento REACH</li>
+    <li>Lista de materiales con trazabilidad del proveedor</li>
+    <li>Informe de inspección de fábrica</li>
   </ul>
 
-  <h2>4. MOQ Negotiation</h2>
+  <h2>4. Negociación del MOQ</h2>
   <table class="w-full text-sm border-collapse">
     <thead>
       <tr class="bg-gray-100">
-        <th class="p-3 text-left font-semibold text-gray-900 border">Product Type</th>
-        <th class="p-3 text-left font-semibold text-gray-900 border">Standard MOQ</th>
-        <th class="p-3 text-left font-semibold text-gray-900 border">Negotiable Range</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Tipo de producto</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">MOQ estándar</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Rango negociable</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td class="p-3 border">Inflatable Pools</td><td class="p-3 border">50 – 100 units</td><td class="p-3 border">5 – 10 units (trial)</td></tr>
-      <tr><td class="p-3 border">Portable Hot Tubs</td><td class="p-3 border">50 – 100 units</td><td class="p-3 border">5 – 10 units (trial)</td></tr>
-      <tr><td class="p-3 border">Custom / OEM Pools</td><td class="p-3 border">50 – 100 units</td><td class="p-3 border">2 – 5 units (trial)</td></tr>
-      <tr><td class="p-3 border">Accessories &amp; Covers</td><td class="p-3 border">200 – 500 units</td><td class="p-3 border">50 – 100 units (trial)</td></tr>
+      <tr><td class="p-3 border">Piscinas inflables</td><td class="p-3 border">50 – 100 unidades</td><td class="p-3 border">5 – 10 unidades (prueba)</td></tr>
+      <tr><td class="p-3 border">Spas portátiles</td><td class="p-3 border">50 – 100 unidades</td><td class="p-3 border">5 – 10 unidades (prueba)</td></tr>
+      <tr><td class="p-3 border">Piscinas personalizadas / OEM</td><td class="p-3 border">50 – 100 unidades</td><td class="p-3 border">2 – 5 unidades (prueba)</td></tr>
+      <tr><td class="p-3 border">Accesorios y cubiertas</td><td class="p-3 border">200 – 500 unidades</td><td class="p-3 border">50 – 100 unidades (prueba)</td></tr>
     </tbody>
   </table>
 
-  <h2>5. Logistics and Shipping</h2>
-  <p>Common Incoterms: <strong>FOB</strong> (Factory delivers to departure port – most common), <strong>EXW</strong> (Buyer arranges all shipping from factory door), <strong>CIF</strong> (Factory pays freight and insurance to destination port).</p>
-  <p>Inflatable products are low-weight, high-volume – volumetric weight (DIM) often determines shipping cost. Request vacuum-packed packaging to reduce volume by 50–60%. Sea freight from China to EU: 25–35 days; to US West Coast: 15–20 days.</p>
+  <h2>5. Logística y envío</h2>
+  <p>Incoterms habituales: <strong>FOB</strong> (la fábrica entrega en el puerto de salida — el más común), <strong>EXW</strong> (el comprador organiza todo el envío desde la puerta de la fábrica), <strong>CIF</strong> (la fábrica paga el flete y el seguro hasta el puerto de destino).</p>
+  <p>Los productos inflables son de peso ligero y gran volumen — el peso volumétrico (DIM) suele determinar el coste del envío. Solicite embalaje al vacío para reducir el volumen en un 50–60%. Flete marítimo de China a la UE: 25–35 días; a la costa oeste de EE. UU.: 15–20 días.</p>
 
-  <h2>6. Common Pitfalls</h2>
+  <h2>6. Errores habituales</h2>
   <ul>
-    <li><strong>No factory audit:</strong> Always perform or commission a third-party audit (QIMA, SGS, Bureau Veritas)</li>
-    <li><strong>Verbal specs only:</strong> Detailed technical specification sheet signed by both parties</li>
-    <li><strong>Skipping sample approval:</strong> Written sign-off on samples before bulk production</li>
-    <li><strong>No QC during production:</strong> Third-party inspection during production (DUPRO) and before shipment (PSI)</li>
-    <li><strong>Ignoring compliance:</strong> Verify CE/UKCA certification before production</li>
+    <li><strong>Sin auditoría de fábrica:</strong> Realice siempre una auditoría propia o tramite una de un tercero (QIMA, SGS, Bureau Veritas)</li>
+    <li><strong>Solo especificaciones verbales:</strong> Ficha técnica detallada firmada por ambas partes</li>
+    <li><strong>Omitir la aprobación de muestras:</strong> Aprobación por escrito de las muestras antes de la producción en serie</li>
+    <li><strong>Sin QC durante la producción:</strong> Inspección de terceros durante la producción (DUPRO) y antes del envío (PSI)</li>
+    <li><strong>Ignorar el cumplimiento:</strong> Verifique la certificación CE/UKCA antes de la producción</li>
   </ul>
 
-  <h2>7. Why OLagoon</h2>
-  <p>OLagoon has been manufacturing OEM/ODM inflatable pools since 2012. With a 12,000 m&sup2; ISO 9001 certified facility, 25+ engineers, and CE certification across all product lines, we meet every criterion in this guide. We offer trial MOQs for new partners and full compliance documentation packages.</p>
+  <h2>7. Por qué OLagoon</h2>
+  <p>OLagoon fabrica piscinas inflables OEM/ODM desde 2012. Con una instalación certificada ISO 9001 de 12.000 m&sup2;, más de 25 ingenieros y certificación CE en todas las líneas de producto, cumplimos cada criterio de esta guía. Ofrecemos MOQ de prueba para nuevos socios y paquetes completos de documentación de cumplimiento.</p>
 
 cta:
-  title: 'Ready to start sourcing?'
-  subtitle: 'Contact our OEM team to discuss your project requirements.'
-  button_text: 'Request a quote'
+  title: '¿Listo para empezar a abastecerse?'
+  subtitle: 'Contacte con nuestro equipo OEM para hablar de los requisitos de su proyecto.'
+  button_text: 'Solicitar un presupuesto'
   button_link: /contact/

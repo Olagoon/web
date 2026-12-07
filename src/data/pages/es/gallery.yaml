@@ -1,25 +1,27 @@
 meta:
-  title: 'Gallery — inflatable pools | {SITE}'
-  description: 'Browse the OLagoon gallery: inflatable pools, factory, and production photos from our professional inflatable pool factory.'
+  title: 'Galería — Piscinas inflables | {SITE}'
+  description: >-
+    Explore la galería de OLagoon: fotos de piscinas inflables, fábrica y producción de nuestra
+    fábrica profesional de piscinas inflables.
   keywords:
-    - 'pool photos'
-    - 'inflatable pools gallery'
-    - 'inflatable pool pictures'
-    - 'inflatable pools photos'
+    - 'fotos de piscinas'
+    - 'galería de piscinas inflables'
+    - 'imágenes de piscinas inflables'
+    - 'fotos de piscinas inflables'
 hero:
-  tagline: Gallery
-  title: Gallery
-  subtitle: Product shots, factory floor, and adventures on the water
+  tagline: Galería
+  title: Galería
+  subtitle: Fotos de producto, nave de fábrica y aventuras en el agua
 
 albums:
-  - title: pools
-    desc: Drop-stitch inflatable pools for families, swim training, and backyard fun.
+  - title: Piscinas
+    desc: Piscinas inflables drop-stitch para familias, entrenamiento de natación y diversión en el jardín.
     images:
       - https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
       - https://assets.olagoon.com/images/olagoon/hero/tech-meeting-small.webp
       - https://assets.olagoon.com/images/olagoon/hero/olagoon-hero-design-concept.webp
-  - title: Factory & Workshop
-    desc: Our 12,000 m² manufacturing facility in Qingdao, China.
+  - title: Fábrica y taller
+    desc: Nuestras instalaciones de fabricación de 12.000 m² en Qingdao, China.
     images:
       - https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
       - https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
@@ -27,7 +29,7 @@ albums:
       - https://assets.olagoon.com/images/olagoon/factory/olagoon-pressure-testing.webp
 
 cta:
-  title: Want to see more?
-  desc: Follow us on social media for the latest product releases, factory updates, and customer adventures.
+  title: '¿Quiere ver más?'
+  desc: Síganos en redes sociales para las últimas novedades de producto, actualizaciones de fábrica y aventuras de clientes.
   instagram: Instagram
   youtube: YouTube

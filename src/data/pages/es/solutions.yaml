@@ -1,63 +1,66 @@
 meta:
-  title: 'Business Solutions — A Pool Program for Every Business | {SITE}'
-  description: 'OLagoon business solutions: drop-stitch pool programs for resorts, swim schools, rentals, retail, distribution, and private labels. Professional inflatable pool manufacturer for B2B.'
+  title: 'Soluciones de negocio — Un programa de piscinas para cada negocio | {SITE}'
+  description: >-
+    Soluciones de negocio de OLagoon: programas de piscinas drop-stitch para resorts, escuelas de
+    natación, alquileres, venta al por menor, distribución y marcas propias. Fabricante profesional
+    de piscinas inflables para B2B.
   keywords:
-    - 'pool business solutions'
-    - 'inflatable pool supplier'
-    - 'commercial inflatable pools'
-    - 'inflatable pool manufacturer'
+    - 'soluciones de negocio para piscinas'
+    - 'proveedor de piscinas inflables'
+    - 'piscinas inflables comerciales'
+    - 'fabricante de piscinas inflables'
 hero:
-  tagline: Business Solutions
-  title: 'Pool Solutions<br />For Every Business'
-  subtitle: 'From resorts to retail, rental operators to global distributors — OLagoon provides complete drop-stitch pool programs tailored to your business model.'
+  tagline: Soluciones de negocio
+  title: 'Soluciones de piscinas<br />para cada negocio'
+  subtitle: 'De los resorts a la venta al por menor, de los operadores de alquiler a los distribuidores globales — OLagoon ofrece programas completos de piscinas drop-stitch adaptados a su modelo de negocio.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools for business and professional applications
+    alt: Piscinas de OLagoon para aplicaciones de negocio y profesionales
 stats:
-  title: OLagoon at a Glance
+  title: OLagoon de un vistazo
   stats:
-    - title: Years Experience
-      amount: Since 2012
-    - title: Custom Solutions
+    - title: Años de experiencia
+      amount: Desde 2012
+    - title: Soluciones personalizadas
       amount: 100+
-    - title: Markets Served
+    - title: Mercados atendidos
       amount: '50+'
-    - title: Pools Delivered
-      amount: 15,000+
+    - title: Piscinas entregadas
+      amount: 15.000+
 features3_solutions:
-  tagline: Solutions By Business Type
-  title: 'Purpose-Built Pools<br />For Your Business'
+  tagline: Soluciones por tipo de negocio
+  title: 'Piscinas diseñadas<br />para su negocio'
   isBeforeContent: false
   columns: 2
   items:
-    - title: Resorts & Hotels
-      description: 'Complete resort pool programs for hospitality properties — durable drop-stitch pools, custom branding, and staff training support.'
+    - title: Resorts y hoteles
+      description: 'Programas completos de piscinas para propiedades hoteleras — piscinas drop-stitch duraderas, imagen de marca personalizada y soporte de formación del personal.'
       icon: tabler:building
       link: /solutions/resorts-hotels/
-    - title: Swim Schools & Clubs
-      description: 'Shallow, controllable water for lessons and training — commercial-grade pools with supervised-program pricing.'
+    - title: Escuelas y clubes de natación
+      description: 'Agua poco profunda y controlable para clases y entrenamiento — piscinas de grado comercial con precios para programas supervisados.'
       icon: tabler:users
       link: /solutions/swim-school-pool-program/
-    - title: Rental & Events Operators
-      description: 'High-rotation pools engineered for repeated rentals. UV-resistant, quick-dry, compact — designed for the rental grind.'
+    - title: Operadores de alquiler y eventos
+      description: 'Piscinas de alta rotación diseñadas para alquileres repetidos. Resistentes a los rayos UV, de secado rápido y compactas — pensadas para el desgaste del alquiler.'
       icon: tabler:currency-dollar
       link: /solutions/rental-operators/
-    - title: Retail Partners
-      description: 'Sell the fastest-growing inflatable pool brand in your market. Full product line, marketing materials, dropshipping, and competitive margins.'
+    - title: Socios minoristas
+      description: 'Venda la marca de piscinas inflables de mayor crecimiento en su mercado. Línea completa de productos, materiales de marketing, dropshipping y márgenes competitivos.'
       icon: tabler:shopping-cart
       link: /solutions/retail-partners/
-    - title: Distributors
-      description: 'Exclusive territories, complete product portfolio, dedicated account management. Join our global distribution network in 50+ countries.'
+    - title: Distribuidores
+      description: 'Territorios exclusivos, cartera completa de productos y gestión de cuentas dedicada. Únase a nuestra red de distribución global en más de 50 países.'
       icon: tabler:world
       link: /solutions/distributors/
-    - title: Build Your Own Brand
-      description: 'End-to-end OEM/ODM pool manufacturing — design, prototyping, mass production, and logistics. Launch your brand with OLagoon.'
+    - title: Cree su propia marca
+      description: 'Fabricación OEM/ODM de piscinas de principio a fin — diseño, prototipado, producción en serie y logística. Lance su marca con OLagoon.'
       icon: tabler:package
       link: /solutions/build-your-own-brand/
 cta:
-  title: 'Not sure which solution fits your needs?'
-  subtitle: 'Describe your application to our team and we will recommend the right configuration.'
+  title: '¿No sabe qué solución se adapta a sus necesidades?'
+  subtitle: 'Describa su aplicación a nuestro equipo y le recomendaremos la configuración adecuada.'
   actions:
     - variant: primary
-      text: Get a recommendation
+      text: Obtener una recomendación
       href: /contact/

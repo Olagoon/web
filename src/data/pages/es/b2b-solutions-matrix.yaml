@@ -1,75 +1,77 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'Matriz de soluciones para clientes B2B | {SITE}'
+  description: >-
+    Matriz completa de soluciones OLagoon para clientes B2B que cubre 12 tipos de clientes — desde
+    fundadores de startups de exterior hasta operadores de campamentos de verano.
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: Soluciones para clientes B2B
+  title: '12 soluciones B2B<br />a medida de su negocio'
+  subtitle: 'Desde fundadores de startups hasta distribuidores globales — encuentre la solución exacta de OLagoon diseñada para su modelo de negocio, sector y objetivos.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: Fábrica e instalaciones de fabricación de OLagoon
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: Matriz de soluciones para clientes
+  subtitle: 'Cada tipo de cliente, su necesidad principal y la página de solución de OLagoon diseñada para él.'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: Fundador de startup de exterior
+      need: Creación de marca
+      solutionPage: Construya su marca de piscinas
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: Responsable de marca de exterior existente
+      need: Expansión de marca de exterior
+      solutionPage: Expanda una cartera de marcas de exterior
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: Emprendedor de comercio electrónico
+      need: Crecimiento del comercio electrónico
+      solutionPage: Desarrollo de marcas de piscinas para e-commerce
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: Operador de bienestar y spa
+      need: Programación de bienestar
+      solutionPage: Programa de piscinas para bienestar y spa
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: Operador de alquiler y eventos
+      need: Operaciones de alquiler
+      solutionPage: Flota de alquiler de piscinas resistentes
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: Operador de resorts y hoteles
+      need: Servicios para huéspedes
+      solutionPage: Paquete de piscinas para resorts
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: Escuela de natación y programa acuático
+      need: Formación y educación
+      solutionPage: Programa de piscinas para escuelas de natación
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: Operador de villas de lujo y alquiler vacacional
+      need: Experiencia premium para huéspedes
+      solutionPage: Paquete de piscinas para villas de lujo
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: Comprador de cadenas minoristas
+      need: Canal minorista
+      solutionPage: Programa de marca blanca para minoristas
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: Distribuidor regional y socio de cadena de suministro
+      need: Distribución regional
+      solutionPage: Socio regional OEM y de cadena de suministro
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: Agencia de eventos corporativos y activaciones
+      need: Eventos corporativos
+      solutionPage: Paquete de piscinas para eventos corporativos
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: Operador de campamentos de verano y programas juveniles
+      need: Programas juveniles
+      solutionPage: Paquete de piscinas para campamentos de verano
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: '¿No sabe qué solución encaja con su negocio?'
+  subtitle: 'Describa su proyecto a nuestro equipo B2B y le recomendaremos la configuración y los precios adecuados.'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: Hable con nuestro equipo B2B
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: Descargar catálogo
       href: /resources/download-catalog/

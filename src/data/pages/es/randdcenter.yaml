@@ -1,130 +1,132 @@
 meta:
-  title: 'R&D Center | {SITE}'
-  description: 'Research & Development — PVC fabric testing, drop-stitch engineering, RF welding, pressure and load testing, and quality control. Custom R&D services available.'
+  title: 'Centro de I+D | {SITE}'
+  description: >-
+    Investigación y desarrollo — ensayos de tejidos PVC, ingeniería drop-stitch, soldadura RF,
+    pruebas de presión y carga, y control de calidad. Servicios de I+D personalizados disponibles.
 
 hero:
-  tagline: R&D Center
-  title: R & D Center
-  subtitle: Focused on Progress
+  tagline: Centro de I+D
+  title: Centro de I+D
+  subtitle: Enfocado al progreso
 
 intro:
-  - OLagoon's Research and Development (R&D) Center is the driving force behind our mission to revolutionize backyard pools. We empower families globally with safer, more comfortable, and more enjoyable products through relentless innovation in inflatable drop-stitch pools. Our dedicated team of engineers, designers, and passionate product experts are shaping the future of the industry, consistently raising the bar for quality, performance, and sustainability.
-  - Our R&D facility brings together material scientists, design engineers, and production engineers under one roof. From fabric formulation and structural simulation to welding process development and full-scale water testing, every stage of product development is driven by data and validated by testing.
+  - El Centro de Investigación y Desarrollo (I+D) de OLagoon es la fuerza motriz de nuestra misión de revolucionar las piscinas de jardín. Empoderamos a familias de todo el mundo con productos más seguros, cómodos y placenteros mediante una innovación incansable en piscinas inflables drop-stitch. Nuestro dedicado equipo de ingenieros, diseñadores y apasionados expertos en producto están dando forma al futuro del sector, elevando sistemáticamente el listón en calidad, rendimiento y sostenibilidad.
+  - Nuestras instalaciones de I+D reúnen bajo un mismo techo a científicos de materiales, ingenieros de diseño e ingenieros de producción. Desde la formulación de tejidos y la simulación estructural hasta el desarrollo de procesos de soldadura y las pruebas en agua a escala real, cada etapa del desarrollo de producto está impulsada por datos y validada mediante ensayos.
 
 mission:
-  tagline: Our Mission
-  title: Innovating the Future of Inflatable Pools
+  tagline: Nuestra misión
+  title: Innovando el futuro de las piscinas inflables
   pillars:
     - icon: lightning
-      title: Technological Advancement
-      desc: Pioneering new materials, designs, and manufacturing for superior product performance and longevity.
+      title: Avance tecnológico
+      desc: Pioneros en nuevos materiales, diseños y procesos de fabricación para un rendimiento y una longevidad superiores del producto.
     - icon: design
-      title: User-Centric Design
-      desc: Deeply understanding and exceeding user needs through ergonomic and intuitive product design.
+      title: Diseño centrado en el usuario
+      desc: Comprender en profundidad y superar las necesidades del usuario mediante un diseño ergonómico e intuitivo.
     - icon: globe
-      title: Sustainable Practices
-      desc: Minimizing our environmental footprint by utilizing eco-friendly materials and processes.
+      title: Prácticas sostenibles
+      desc: Minimizar nuestra huella medioambiental utilizando materiales y procesos ecológicos.
     - icon: shield
-      title: Uncompromising Safety
-      desc: Ensuring the highest safety standards through rigorous testing and certification.
+      title: Seguridad sin concesiones
+      desc: Garantizar los más altos estándares de seguridad mediante ensayos rigurosos y certificación.
 
 pillars:
-  - title: Technological Advancement
-    desc: Pioneering new materials, designs, and manufacturing processes to deliver superior product performance and longevity.
+  - title: Avance tecnológico
+    desc: Pioneros en nuevos materiales, diseños y procesos de fabricación para ofrecer un rendimiento y una longevidad superiores del producto.
     icon: tech
-  - title: Advanced Materials
-    desc: Investigating cutting-edge PVC, composites, and sustainable alternatives for enhanced product characteristics.
+  - title: Materiales avanzados
+    desc: Investigación de PVC de vanguardia, compuestos y alternativas sostenibles para mejorar las características del producto.
     icon: materials
-  - title: Sustainability
-    desc: 'A Core Commitment: We are dedicated to environmental stewardship through sustainable manufacturing and recyclable materials.'
+  - title: Sostenibilidad
+    desc: 'Un compromiso esencial: nos dedicamos a la protección del medio ambiente mediante una fabricación sostenible y materiales reciclables.'
     icon: sustainability
 
 capabilities:
-  tagline: Capabilities
-  title: R&D Capabilities
-  subtitle: Four core disciplines that give us end-to-end control over product development — from raw material research to final certification.
+  tagline: Capacidades
+  title: Capacidades de I+D
+  subtitle: Cuatro disciplinas centrales que nos dan control de extremo a extremo sobre el desarrollo de producto — desde la investigación de materias primas hasta la certificación final.
   groups:
-    - title: Material Science & Fabric Technology
+    - title: Ciencia de materiales y tecnología de tejidos
       items:
-        - PVC formulation analysis and optimisation
-        - UV stabilisation, flame retardancy, and anti-microbial additive development
-        - Multi-layer fabric lamination and adhesion engineering
-        - Accelerated ageing testing (UV, thermal, humidity, salt spray)
-    - title: Structural Engineering & Performance
+        - Análisis y optimización de formulaciones de PVC
+        - Desarrollo de aditivos de estabilización UV, retardantes de llama y antimicrobianos
+        - Laminación multicapa de tejidos e ingeniería de adhesión
+        - Ensayos de envejecimiento acelerado (UV, térmico, humedad, niebla salina)
+    - title: Ingeniería estructural y rendimiento
       items:
-        - Parametric 3D pool design and FEA-driven shape optimisation
-        - Finite element analysis for structural and impact loads
-        - Scale-model prototyping and performance validation
-        - Custom pool development for special applications
-    - title: Welding & Joining Technology
+        - Diseño paramétrico 3D de piscinas y optimización de formas guiada por FEA
+        - Análisis de elementos finitos para cargas estructurales y de impacto
+        - Prototipado a escala y validación de rendimiento
+        - Desarrollo de piscinas personalizadas para aplicaciones especiales
+    - title: Tecnología de soldadura y unión
       items:
-        - RF dielectric welding process development and optimisation
-        - Hot-air, hot-wedge, and ultrasonic welding methods
-        - Adhesive bonding and seam tape qualification
-        - Weld strength modelling and lifetime prediction
-    - title: Testing, Certification & Compliance
+        - Desarrollo y optimización de procesos de soldadura dieléctrica RF
+        - Métodos de soldadura por aire caliente, cuña caliente y ultrasonido
+        - Unión adhesiva y cualificación de cintas de costura
+        - Modelado de resistencia de soldadura y predicción de vida útil
+    - title: Ensayos, certificación y cumplimiento
       items:
-        - Quality management and CE compliance testing
-        - Independent third-party testing and certification support
-        - Custom test protocol development for procurement qualification
-        - In-service failure analysis and root-cause investigation
+        - Gestión de calidad y ensayos de cumplimiento CE
+        - Ensayos independientes de terceros y soporte a la certificación
+        - Desarrollo de protocolos de ensayo personalizados para cualificación de compras
+        - Análisis de fallos en servicio e investigación de causas raíz
 
 rd_numbers:
-  tagline: Innovation
-  title: R&D by the Numbers
+  tagline: Innovación
+  title: El I+D en cifras
   stats:
     - value: '14'
-      label: R&D engineers & scientists
+      label: Ingenieros y científicos de I+D
     - value: '8'
-      label: Active patents & filings
+      label: Patentes y solicitudes activas
     - value: '6'
-      label: Specialised labs
-    - value: 12 yr
-      label: Average team experience
+      label: Laboratorios especializados
+    - value: 12 años
+      label: Experiencia media del equipo
 
 rd_services:
-  tagline: Custom R&D
-  title: R&D Services for Partners
+  tagline: I+D personalizado
+  title: Servicios de I+D para socios
   services:
-    - title: Custom Material Development
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: OEM / ODM Product Engineering
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: Third-Party Testing & Certification
-      desc: Use our ISO-compliant test facilities for independent material testing, product validation, and certification support.
-  cta: Discuss your R&D requirements →
+    - title: Desarrollo de materiales personalizados
+      desc: Desarrollamos formulaciones de tejido, apilamientos de laminados y sistemas adhesivos a medida de su entorno de operación y sus objetivos de rendimiento.
+    - title: Ingeniería de producto OEM / ODM
+      desc: Desarrollamos formulaciones de tejido, apilamientos de laminados y sistemas adhesivos a medida de su entorno de operación y sus objetivos de rendimiento.
+    - title: Ensayos y certificación de terceros
+      desc: Utilice nuestras instalaciones de ensayo conformes con ISO para ensayos independientes de materiales, validación de producto y soporte a la certificación.
+  cta: Comente sus necesidades de I+D →
   cta_link: /contact/
 
 vision:
-  tagline: Our Vision
-  title: Shaping the Future of Backyard Swimming
-  body: OLagoon strives to lead the inflatable pool industry through continuous innovation, unwavering quality, and a steadfast commitment to safety and sustainability — ultimately enriching backyard summers for families worldwide. The OLagoon R&D Center is where passion meets innovation, setting new standards for the backyard pool industry.
+  tagline: Nuestra visión
+  title: Dando forma al futuro de la natación en el jardín
+  body: OLagoon se esfuerza por liderar el sector de las piscinas inflables mediante la innovación continua, una calidad inquebrantable y un compromiso firme con la seguridad y la sostenibilidad — enriqueciendo en última instancia los veranos de jardín de familias de todo el mundo. El Centro de I+D de OLagoon es donde la pasión se encuentra con la innovación, estableciendo nuevos estándares para el sector de las piscinas de jardín.
 
 labs_section:
-  tagline: Labs
-  title: Our Laboratories
+  tagline: Laboratorios
+  title: Nuestros laboratorios
   labs:
     - image: https://assets.olagoon.com/images/olagoon/randd/olagoon-pvc-material-lab.webp
-      title: PVC Fabric Lab
-      description: Continuous research and testing of PVC fabrics for tensile strength, UV resistance, abrasion, and low-temperature flexibility to ensure long-term reliability in marine environments.
+      title: Laboratorio de tejidos PVC
+      description: Investigación y ensayo continuos de tejidos de PVC en resistencia a la tracción, resistencia UV, abrasión y flexibilidad a baja temperatura para garantizar la fiabilidad a largo plazo en entornos marinos.
       href: /randdcenter/pvc-fabric-lab/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-      title: Design & Engineering Studio
-      description: CAD-driven design and finite element analysis of drop-stitch structures and PVC laminates. Every pool is digitally simulated for stress distribution and impact resistance before the first prototype is built.
+      title: Estudio de diseño e ingeniería
+      description: Diseño asistido por CAD y análisis de elementos finitos de estructuras drop-stitch y laminados de PVC. Cada piscina se simula digitalmente en distribución de tensiones y resistencia al impacto antes de construir el primer prototipo.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-      title: RF Welding Center
-      description: Dedicated radio-frequency welding facility with precision temperature and pressure control, producing high-strength, airtight seams that meet international standards for inflatable pools.
+      title: Centro de soldadura RF
+      description: Instalación dedicada de soldadura por radiofrecuencia con control preciso de temperatura y presión, que produce costuras herméticas de alta resistencia conformes con las normas internacionales para piscinas inflables.
       href: /randdcenter/rf-welding/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-original.webp
-      title: Water Test Tank
-      description: Scale-model and full-size testing in our in-house water tank to verify wall rigidity, seam strength, stability, and load safety margins across a range of conditions.
+      title: Tanque de pruebas en agua
+      description: Ensayos a escala y a tamaño real en nuestro tanque de agua interno para verificar la rigidez de paredes, la resistencia de costuras, la estabilidad y los márgenes de seguridad de carga en una gama de condiciones.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-      title: Prototype Workshop
-      description: Full-scale prototyping and fitting facility where new models are built, fitted, and water-tested. Every prototype undergoes a minimum 20-hour in-water test programme before production approval.
+      title: Taller de prototipos
+      description: Instalación de prototipado y equipamiento a escala real donde se construyen, equipan y prueban en agua los nuevos modelos. Cada prototipo se somete a un programa mínimo de 20 horas de prueba en agua antes de la aprobación para producción.
       href: /randdcenter/prototype-workshop/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-      title: Quality & Inspection Lab
-      description: Dedicated quality assurance lab performing tensile testing, air-retention cycling, seam peel tests, and material certification to ensure every pool leaving the workshop meets our published specifications.
+      title: Laboratorio de calidad e inspección
+      description: Laboratorio dedicado al aseguramiento de la calidad que realiza ensayos de tracción, ciclos de retención de aire, ensayos de pelado de costuras y certificación de materiales para garantizar que cada piscina que sale del taller cumple nuestras especificaciones publicadas.
       href: /randdcenter/quality-inspection-lab/

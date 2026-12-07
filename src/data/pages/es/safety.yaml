@@ -1,32 +1,42 @@
 meta:
-  title: 'Safety — Standards & Certifications | {SITE}'
-  description: 'OLagoon product safety: CE certified inflatable pools, rigorous testing, and compliance with international safety standards.'
+  title: 'Seguridad — Normas y certificaciones | {SITE}'
+  description: >-
+    Seguridad de los productos OLagoon: piscinas inflables certificadas CE, ensayos rigurosos y
+    cumplimiento de las normas internacionales de seguridad.
   keywords:
-    - 'pool safety standards'
-    - 'ce certified inflatable pool'
-    - 'inflatable pools safety'
-    - 'backyard pool compliance'
+    - 'normas de seguridad de piscinas'
+    - 'piscina inflable certificada ce'
+    - 'seguridad de piscinas inflables'
+    - 'cumplimiento de piscinas de jardín'
 hero:
-  tagline: Safety
-  title: Safety Standards & Certification
-  subtitle: Every OLagoon product undergoes rigorous testing and meets international safety standards for family and professional use.
+  tagline: Seguridad
+  title: Normas de seguridad y certificación
+  subtitle: 'Cada producto OLagoon se somete a ensayos rigurosos y cumple las normas internacionales de seguridad para uso familiar y profesional.'
 
 certifications:
-  - title: CE Certification
-    description: All OLagoon pools comply with CE marking requirements under applicable European regulations for domestic inflatable swimming pools, including material safety and structural integrity testing.
-  - title: EN 71-8 Testing
-    description: Inflatable pools intended for domestic use are tested against EN 71-8 requirements for inflatable activity equipment — material strength, entrapment hazards, and structural integrity under load.
-  - title: REACH & RoHS Compliance
-    description: All pool materials — PVC fabrics, adhesives, and valve components — comply with EU REACH and RoHS regulations. No restricted substances, no compromises.
+  - title: Certificación CE
+    description: >-
+      Todas las piscinas de OLagoon cumplen los requisitos del marcado CE conforme a la normativa
+      europea aplicable a piscinas inflables domésticas, incluidos los ensayos de seguridad de
+      materiales e integridad estructural.
+  - title: 'Ensayos según EN 71-8'
+    description: >-
+      Las piscinas inflables destinadas a uso doméstico se ensayan según los requisitos de la
+      EN 71-8 para equipos de actividad inflables — resistencia de materiales, riesgos de
+      atrapamiento e integridad estructural bajo carga.
+  - title: 'Cumplimiento de REACH y RoHS'
+    description: >-
+      Todos los materiales de las piscinas — tejidos de PVC, adhesivos y componentes de válvulas —
+      cumplen los reglamentos REACH y RoHS de la UE. Sin sustancias restringidas, sin concesiones.
 
 related:
-  title: Related
+  title: Relacionado
   links:
-    - text: Pool Safety Essentials Guide
+    - text: Guía de elementos esenciales de seguridad en piscinas
       url: /guides/pool-safety-essentials
-    - text: Technology
+    - text: Tecnología
       url: /technology
-    - text: All Products
+    - text: Todos los productos
       url: /products
-    - text: Guides
+    - text: Guías
       url: /guides

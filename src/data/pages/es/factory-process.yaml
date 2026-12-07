@@ -1,52 +1,54 @@
 meta:
-  title: 'Manufacturing Process — From Raw Material to Pool | {SITE}'
-  description: 'From raw material to backyard-ready pool: every step of the OLagoon manufacturing process under our control, from cutting and welding to testing.'
+  title: 'Proceso de fabricación — De la materia prima a la piscina | {SITE}'
+  description: >-
+    De la materia prima a la piscina lista para el jardín: cada paso del proceso de fabricación de
+    OLagoon bajo nuestro control, desde el corte y la soldadura hasta las pruebas.
   keywords:
-    - 'pool manufacturing process'
-    - 'inflatable pools factory'
-    - 'inflatable pool production steps'
-    - 'pvc welding pool'
+    - 'proceso de fabricación de piscinas'
+    - 'fábrica de piscinas inflables'
+    - 'etapas de producción de piscinas inflables'
+    - 'soldadura pvc piscinas'
 hero:
-  tagline: Process
-  title: Manufacturing Process
-  subtitle: From raw material to backyard-ready pool — every step under our control
-  back_label: Back to Factory
+  tagline: Proceso
+  title: Proceso de fabricación
+  subtitle: De la materia prima a la piscina lista para el jardín — cada paso bajo nuestro control
+  back_label: Volver a la fábrica
   back_link: /factory/
 
-intro: Unlike brands that outsource production to third-party factories, OLagoon owns and operates its entire manufacturing chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom requirements, and deliver consistent product quality batch after batch. Here is how a pool is built in our facility.
+intro: A diferencia de las marcas que subcontratan la producción a fábricas de terceros, OLagoon es propietaria y opera toda su cadena de fabricación. Esta integración vertical nos permite mantener un estricto control de calidad en cada etapa, responder con rapidez a los requisitos personalizados y entregar una calidad de producto consistente lote tras lote. Así se construye una piscina en nuestras instalaciones.
 
 steps:
   - step: '01'
-    title: Material Receipt & Inspection
-    description: Every incoming batch of PVC fabric, drop-stitch material, EVA foam, and hardware is inspected against specification. Fabric samples are tested for tensile strength, thickness uniformity, and UV resistance before release to production. Non-conforming materials are quarantined and returned.
-    duration: 1–2 days
+    title: Recepción e inspección de materiales
+    description: Cada lote entrante de tejido de PVC, material drop-stitch, espuma EVA y herrajes se inspecciona contra especificación. Las muestras de tejido se ensayan en resistencia a la tracción, uniformidad de espesor y resistencia UV antes de su liberación a producción. Los materiales no conformes se ponen en cuarentena y se devuelven.
+    duration: 1–2 días
   - step: '02'
-    title: Automatic PVC Cutting
-    description: Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by pool model and chamber, then bundled for transfer to the welding workshop.
-    duration: 2–4 hours per pool kit
+    title: Corte automático de PVC
+    description: Los tejidos aprobados se extienden en la máquina de corte CNC automática y se cortan con precisión submilimétrica. El anidado optimizado por ordenador dispone los paneles para minimizar el desperdicio — habitualmente por debajo del 5%. Los paneles cortados se etiquetan por modelo de piscina y cámara y se agrupan para su traslado al taller de soldadura.
+    duration: 2–4 horas por kit de piscina
   - step: '03'
-    title: Chamber Heat Sealing & Welding
-    description: Panels are tacked and bonded using heat sealing machines with hot-air welding at controlled temperatures of 200–300 °C. Main seams are reinforced with RF dielectric welding for airtight, high-strength joints. Completed chambers are inflated to 1.5× working pressure for 30-minute air-retention validation.
-    duration: 1–2 days per pool
+    title: Sellado térmico y soldadura de cámaras
+    description: Los paneles se fijan y se unen con máquinas de sellado térmico mediante soldadura con aire caliente a temperaturas controladas de 200–300 °C. Las costuras principales se refuerzan con soldadura dieléctrica de RF para lograr juntas herméticas de alta resistencia. Las cámaras terminadas se inflan a 1,5× la presión de trabajo para una validación de retención de aire de 30 minutos.
+    duration: 1–2 días por piscina
   - step: '04'
-    title: Pool Printing & Decoration
-    description: Pool wall graphics are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and sealed for UV and abrasion resistance.
-    duration: 1–2 days
+    title: Impresión y decoración de piscinas
+    description: Los gráficos de pared se aplican mediante impresión digital para diseños a todo color de calidad fotográfica, y serigrafía para logotipos duraderos y patrones repetitivos. Las impresiones se curan y sellan para resistir los UV y la abrasión.
+    duration: 1–2 días
   - step: '05'
-    title: Final Assembly & Fitting
-    description: Pools are fitted on the assembly line with valves, fittings, and accessories. Each unit follows a 100-point assembly checklist with mandatory sign-off at each stage.
-    duration: 2–4 days
+    title: Ensamblaje final y ajuste
+    description: Las piscinas se equipan en la línea de ensamblaje con válvulas, racores y accesorios. Cada unidad sigue una lista de verificación de ensamblaje de 100 puntos con firma obligatoria en cada etapa.
+    duration: 2–4 días
   - step: '06'
-    title: Quality Testing & Inspection
-    description: 'Every completed pool undergoes mandatory quality gate: chamber air-retention test, hardware function check, fastener torque verification, and cosmetic inspection. Custom and prototype builds also receive full-water trials covering stability and structural integrity.'
-    duration: 1–2 days
+    title: Pruebas de calidad e inspección
+    description: 'Cada piscina terminada supera un control de calidad obligatorio: prueba de retención de aire de cámaras, comprobación funcional de herrajes, verificación del par de apriete de fijaciones e inspección estética. Las construcciones personalizadas y los prototipos reciben además pruebas completas con agua que cubren estabilidad e integridad estructural.'
+    duration: 1–2 días
   - step: '07'
-    title: Packing & Shipping
-    description: Pools are deflated, folded per procedure, packed in heavy-duty woven bags or plywood crates, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.
-    duration: 1 day
+    title: Embalaje y envío
+    description: Las piscinas se desinflan, se pliegan según procedimiento, se embalan en bolsas tejidas de alta resistencia o cajas de madera contrachapada y se cargan para su envío. Cada bulto se etiqueta con modelo, número de serie y destino. Coordinamos con transitarios los envíos en contenedor FCL y LCL a todo el mundo.
+    duration: 1 día
 
 cta:
-  title: See our equipment and machinery
-  desc: Explore the industrial-grade equipment behind every OLagoon pool.
-  label: View equipment →
+  title: Vea nuestros equipos y maquinaria
+  desc: Explore los equipos de grado industrial que hay detrás de cada piscina OLagoon.
+  label: Ver equipos →
   link: /factory/equipment/

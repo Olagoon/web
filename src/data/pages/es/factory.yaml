@@ -1,274 +1,276 @@
 meta:
-  title: 'Factory & Manufacturing — inflatable pools OEM | {SITE}'
-  description: 'Tour the OLagoon factory: 12,000 m² plant with cutting, RF welding, printing, assembly, and quality lab for inflatable pools OEM/ODM manufacturing.'
+  title: 'Fábrica y fabricación — OEM de piscinas inflables | {SITE}'
+  description: >-
+    Recorra la fábrica de OLagoon: planta de 12.000 m² con corte, soldadura RF, impresión,
+    ensamblaje y laboratorio de calidad para la fabricación OEM/ODM de piscinas inflables.
   keywords:
-    - 'pool factory china'
-    - 'inflatable pool factory'
-    - 'oem pool manufacturer'
-    - 'inflatable pools manufacturing'
+    - 'fábrica de piscinas china'
+    - 'fábrica de piscinas inflables'
+    - 'fabricante OEM de piscinas'
+    - 'fabricación de piscinas inflables'
 hero:
-  tagline: Factory
-  title: Factory & Manufacturing
-  subtitle: 12,000 m² of integrated manufacturing — from raw material to finished pool
+  tagline: Fábrica
+  title: Fábrica y fabricación
+  subtitle: 12.000 m² de fabricación integrada — de la materia prima a la piscina terminada
 
 intro:
-  - As the production arm of **Olagoon LLC**, OLagoon's Qingdao Operation Team controls every stage of production — from the arrival of raw PVC and drop-stitch materials to the final pre-delivery inspection of the finished pool. Our manufacturing facility in the Qingdao Economic Development Zone spans 12,000 square metres and houses dedicated workshops for PVC cutting, chamber heat sealing, drop-stitch lamination, pool digital printing, final assembly, and quality testing.
-  - By integrating design, engineering, prototyping, manufacturing, and testing under one roof, we eliminate the inefficiencies of contract manufacturing and maintain direct control over build quality, material selection, and delivery timelines. Every pool that leaves our workshop is built by our people, on our equipment, to our standards.
+  - Como brazo de producción de **Olagoon LLC**, el Equipo de Operaciones de OLagoon en Qingdao controla cada etapa de la producción — desde la llegada del PVC en bruto y los materiales drop-stitch hasta la inspección final previa a la entrega de la piscina terminada. Nuestras instalaciones de fabricación en la Zona de Desarrollo Económico de Qingdao abarcan 12.000 metros cuadrados y albergan talleres dedicados al corte de PVC, el sellado térmico de cámaras, la laminación drop-stitch, la impresión digital de piscinas, el ensamblaje final y las pruebas de calidad.
+  - Al integrar diseño, ingeniería, prototipado, fabricación y pruebas bajo un mismo techo, eliminamos las ineficiencias de la fabricación por contrato y mantenemos control directo sobre la calidad de construcción, la selección de materiales y los plazos de entrega. Cada piscina que sale de nuestro taller está construida por nuestra gente, con nuestros equipos y según nuestros estándares.
 
 stats:
-  - value: 12,000 m²
-    label: Manufacturing floor
+  - value: 12.000 m²
+    label: Nave de fabricación
   - value: 200+
-    label: Skilled workers
-  - value: 15,000+
-    label: pools produced annually
+    label: Trabajadores cualificados
+  - value: 15.000+
+    label: Piscinas producidas al año
   - value: ISO 9001
-    label: Quality certified
+    label: Calidad certificada
 
-intelligence_tagline: Factory Intelligence
-intelligence_title: Explore Our Manufacturing Capabilities
+intelligence_tagline: Inteligencia de fábrica
+intelligence_title: Explore nuestras capacidades de fabricación
 
 intelligence_cards:
-  - title: Production Capacity
+  - title: Capacidad de producción
     icon: C
     icon_bg: blue
-    desc: '12,000 m² facility producing 15,000+ pools/yr across pools and safety equipment lines. 200+ workers, 2 shifts.'
+    desc: 'Instalaciones de 12.000 m² que producen más de 15.000 piscinas al año entre líneas de piscinas y equipos de seguridad. Más de 200 trabajadores, 2 turnos.'
     metrics:
       - label: MOQ
-        value: 'Samples 5–10 · Bulk 50+'
-      - label: Lead Time
-        value: '12–16 weeks (bulk)'
+        value: 'Muestras 5–10 · Volumen 50+'
+      - label: Plazo de entrega
+        value: '12–16 semanas (volumen)'
     link: /factory/capacity/
-    link_label: Full capacity details →
-  - title: Quality Lab & Testing
+    link_label: Detalles completos de capacidad →
+  - title: Laboratorio de calidad y ensayos
     icon: Q
     icon_bg: green
-    desc: 'Independent QC lab with 4 testing stages: raw material inspection (tensile, tear, UV), 24–48h pressure hold at full rated pressure on every pool, load/balance verification, and seam peel strength testing by batch sampling every 50 units (ASTM D751).'
+    desc: 'Laboratorio de QC independiente con 4 etapas de ensayo: inspección de materia prima (tracción, desgarro, UV), retención de presión de 24–48 h a plena presión nominal en cada piscina, verificación de carga/equilibrio y ensayo de resistencia al pelado de costuras por muestreo de lote cada 50 unidades (ASTM D751).'
     metrics:
-      - label: Lab Equipment
-        value: 'Tensile tester, temp chamber, leak tank'
-      - label: Standards
+      - label: Equipos de laboratorio
+        value: 'Máquina de tracción, cámara térmica, tanque de fugas'
+      - label: Normas
         value: 'ISO 9001, CE, AS 1799'
     link: /factory/quality-lab/
-    link_label: 'Lab procedures & equipment →'
-  - title: OEM/ODM Capability
+    link_label: 'Procedimientos y equipos del laboratorio →'
+  - title: Capacidad OEM/ODM
     icon: O
     icon_bg: purple
-    desc: 'End-to-end OEM/ODM services: custom mould design, private-label packaging, custom pool colors, wall graphics (digital & screen printing), and drop-ship logistics.'
+    desc: 'Servicios OEM/ODM de extremo a extremo: diseño de moldes personalizados, embalaje de marca blanca, colores de piscina personalizados, gráficos de pared (impresión digital y serigrafía) y logística drop-ship.'
     metrics:
-      - label: Certifications
+      - label: Certificaciones
         value: 'ISO 9001, BSCI, CE, REACH'
-      - label: Shipping
-        value: 'FOB, CIF, DDP to 50+ countries'
+      - label: Envío
+        value: 'FOB, CIF, DDP a más de 50 países'
     link: /factory/oem-capability/
-    link_label: 'Full OEM services →'
+    link_label: 'Servicios OEM completos →'
 
 workshops_section:
-  tagline: Workshops
-  title: Manufacturing Workshops
+  tagline: Talleres
+  title: Talleres de fabricación
   workshops:
-    - title: PVC Cutting & Material Preparation
-      description: Automatic CNC cutting machines process PVC and drop-stitch fabrics with sub-millimetre precision. Computer-optimised nesting minimises material waste and ensures every panel meets its dimensional specification before welding.
+    - title: Corte de PVC y preparación de materiales
+      description: Máquinas de corte CNC automáticas procesan tejidos de PVC y drop-stitch con precisión submilimétrica. El anidado optimizado por ordenador minimiza el desperdicio de material y garantiza que cada panel cumple su especificación dimensional antes de la soldadura.
       image: https://assets.olagoon.com/images/olagoon/hero/production-dept.webp
-    - title: Chamber Welding & Heat Sealing
-      description: Dedicated welding workshop with heat sealing machines and RF dielectric presses. Hot-air heat sealers bond and fuse PVC wall chambers, while RF welds produce high-strength airtight seams that exceed EN 16582-1 requirements.
+    - title: Soldadura de cámaras y sellado térmico
+      description: Taller de soldadura dedicado con máquinas de sellado térmico y prensas dieléctricas de RF. Los selladores de aire caliente unen y fusionan las cámaras de pared de PVC, mientras que las soldaduras de RF producen costuras herméticas de alta resistencia que superan los requisitos de la EN 16582-1.
       image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-    - title: Drop-Stitch Core Lamination
-      description: Drop-stitch panels are laminated with outer PVC layers on heat-lamination presses. Controlled roller pressure and temperature ensure a consistent bond, and every panel is inspected before it moves to welding.
+    - title: Laminación del núcleo drop-stitch
+      description: Los paneles drop-stitch se laminan con capas externas de PVC en prensas de laminación térmica. La presión de rodillo y la temperatura controladas garantizan una unión consistente, y cada panel se inspecciona antes de pasar a soldadura.
       image: https://assets.olagoon.com/images/olagoon/products/family-oasis.webp
-    - title: Pool Printing & Decoration
-      description: Pools are decorated using digital printing for full-colour graphics and screen printing for logos and repeating patterns. Digital printers produce photo-quality wall designs, while screen printing delivers durable, vivid brand marks.
+    - title: Impresión y decoración de piscinas
+      description: Las piscinas se decoran mediante impresión digital para gráficos a todo color y serigrafía para logotipos y patrones repetitivos. Las impresoras digitales producen diseños de pared de calidad fotográfica, mientras que la serigrafía aporta marcas de marca duraderas y vívidas.
       image: https://assets.olagoon.com/images/olagoon/products/family-oasis.webp
-    - title: Final Assembly & Fitting
-      description: Assembly line where drop-stitch cores are finished with welded seam bands, wall surfaces are applied, and valves, fittings, and accessories are installed. Each pool follows a 100-point assembly checklist signed off by the team lead.
+    - title: Ensamblaje final y ajuste
+      description: Línea de ensamblaje donde los núcleos drop-stitch se terminan con bandas de costura soldadas, se aplican las superficies de pared y se instalan válvulas, racores y accesorios. Cada piscina sigue una lista de verificación de ensamblaje de 100 puntos firmada por el jefe de equipo.
       image: https://assets.olagoon.com/images/olagoon/hero/factory-gate.webp
-    - title: Quality Testing & Inspection
-      description: Every completed pool undergoes mandatory air-retention testing and a full systems check before shipping, with seam peel strength verified by batch sampling every 50 units. Our quality lab operates independently from production and reports directly to management.
+    - title: Pruebas de calidad e inspección
+      description: Cada piscina terminada se somete a pruebas obligatorias de retención de aire y a una comprobación completa de sistemas antes del envío, con la resistencia al pelado de las costuras verificada por muestreo de lote cada 50 unidades. Nuestro laboratorio de calidad opera con independencia de la producción e informa directamente a la dirección.
       image: https://assets.olagoon.com/images/olagoon/factory/olagoon-pressure-testing.webp
 
 equipment_section:
-  tagline: Equipment
-  title: Key Manufacturing Equipment
-  view_full: View full equipment list →
+  tagline: Equipos
+  title: Equipos clave de fabricación
+  view_full: Ver lista completa de equipos →
   view_full_link: /factory/equipment/
   items:
-    - name: Automatic PVC Cutting Machine
-      spec: CNC-controlled, 0.1 mm accuracy
-    - name: Heat Sealing Machine
-      spec: Hot-air, 200–300 °C, for chamber bonding
-    - name: RF Dielectric Welding Press
-      spec: 15 kW, airtight seam welding
-    - name: Drop-Stitch Lamination Moulds
-      spec: Pool moulds up to 14 ft
-    - name: Digital Printer
-      spec: Full-colour pool wall graphics
-    - name: Screen Printing Machine
-      spec: Multi-colour logo printing
+    - name: Máquina de corte automático de PVC
+      spec: Control CNC, precisión de 0,1 mm
+    - name: Máquina de sellado térmico
+      spec: Aire caliente, 200–300 °C, para unión de cámaras
+    - name: Prensa de soldadura dieléctrica de RF
+      spec: 15 kW, soldadura de costuras herméticas
+    - name: Moldes de laminación drop-stitch
+      spec: Moldes de piscina de hasta 14 ft
+    - name: Impresora digital
+      spec: Gráficos de pared a todo color
+    - name: Máquina de serigrafía
+      spec: Impresión de logotipos policromáticos
 
 qc_section:
-  tagline: Quality Control
-  title: Testing & Quality Assurance Process
-  subtitle: Every pool undergoes mandatory testing before shipping. Our quality lab operates independently from production and reports directly to management.
+  tagline: Control de calidad
+  title: Proceso de ensayos y aseguramiento de la calidad
+  subtitle: Cada piscina se somete a pruebas obligatorias antes del envío. Nuestro laboratorio de calidad opera con independencia de la producción e informa directamente a la dirección.
   steps:
     - step: '1'
-      title: Raw Material Inspection
-      desc: PVC and drop-stitch fabrics undergo tensile testing (ASTM D751), tear propagation, and UV resistance verification before any batch enters production.
+      title: Inspección de materia prima
+      desc: Los tejidos de PVC y drop-stitch se someten a ensayos de tracción (ASTM D751), propagación del desgarro y verificación de resistencia UV antes de que cualquier lote entre en producción.
     - step: '2'
-      title: 24–48 Hour Air Retention Test
-      desc: Every wall chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure drop exceeding 5% triggers automatic rejection and seam re-inspection.
+      title: Prueba de retención de aire de 24–48 horas
+      desc: Cada cámara de pared se infla a su plena presión nominal y se mantiene durante 24–48 horas. Una caída de presión superior al 5% provoca el rechazo automático y la reinspección de la costura.
     - step: '3'
-      title: Load & Balance Testing
-      desc: Completed pools are loaded to maximum rated capacity and tested for stability and rigidity. Each pool is water-tested before final inspection.
+      title: Pruebas de carga y equilibrio
+      desc: Las piscinas terminadas se cargan hasta su capacidad nominal máxima y se ensayan en estabilidad y rigidez. Cada piscina se prueba con agua antes de la inspección final.
 
 oem_section:
-  tagline: OEM Projects
-  title: Brand & OEM Partnership Case Studies
-  subtitle: From concept to container — how we help global brands launch and scale their inflatable pools lines.
+  tagline: Proyectos OEM
+  title: Casos de éxito de marcas y asociaciones OEM
+  subtitle: Del concepto al contenedor — cómo ayudamos a las marcas globales a lanzar y escalar sus líneas de piscinas inflables.
   cases:
-    - challenge: European outdoor retailer needed a private-label pool line with unique wall graphics, eco-friendly PVC, and retail-ready packaging — all delivered in 60 days.
-      solution: Developed custom digital print files, sourced REACH-compliant PVC, and compressed sampling from 3 rounds to 1 by co-locating the design team at our Qingdao factory.
-      result: 55 days from signed PO to FOB. 2,400 units across 4 SKUs. Repeat order placed before first container arrived.
-    - challenge: US watersports startup needed a high-performance drop-stitch pool with custom shape, co-branded packaging, and BSCI certification for retail placement.
-      solution: Adapted existing pool mould with modified outline, developed co-branded packaging artwork, and provided full BSCI audit documentation.
-      result: Successfully listed in 3 major US outdoor chains. 5,000+ units in first year with 98% sell-through rate.
-    - challenge: Australian distributor required a CE-certified pool range with custom colours and compliance with Australian standards.
-      solution: Produced pre-production samples with 4 colour variants and coordinated third-party compliance testing.
-      result: 3-model pool range launched in AU/NZ market. Followed by government tender win for 12 patrol pools.
+    - challenge: Un minorista europeo de exterior necesitaba una línea de piscinas de marca blanca con gráficos de pared exclusivos, PVC ecológico y embalaje listo para la venta minorista — todo entregado en 60 días.
+      solution: Desarrollamos archivos de impresión digital personalizados, seleccionamos PVC conforme con REACH y comprimimos el muestreo de 3 rondas a 1 ubicando al equipo de diseño junto a nuestra fábrica de Qingdao.
+      result: 55 días desde el PO firmado hasta FOB. 2.400 unidades en 4 SKUs. Pedido repetido antes de la llegada del primer contenedor.
+    - challenge: Una startup estadounidense de deportes acuáticos necesitaba una piscina drop-stitch de alto rendimiento con forma personalizada, embalaje co-branding y certificación BSCI para su colocación en tiendas.
+      solution: Adaptamos un molde de piscina existente con el contorno modificado, desarrollamos el arte del embalaje co-branding y proporcionamos la documentación completa de auditoría BSCI.
+      result: Listada con éxito en 3 grandes cadenas de exterior de EE. UU. Más de 5.000 unidades el primer año con una tasa de venta del 98%.
+    - challenge: Un distribuidor australiano requería una gama de piscinas certificada CE con colores personalizados y cumplimiento de las normas australianas.
+      solution: Producimos muestras de preproducción con 4 variantes de color y coordinamos los ensayos de cumplimiento de terceros.
+      result: Gama de 3 modelos lanzada en el mercado AU/NZ. Seguida de la adjudicación de una licitación gubernamental para 12 piscinas de patrulla.
 
 faq_section:
-  tagline: FAQ
-  title: B2B & OEM Frequently Asked Questions
+  tagline: Preguntas frecuentes
+  title: Preguntas frecuentes B2B y OEM
   questions:
-    - q: What is the minimum order quantity (MOQ) for OEM inflatable pools?
-      a: Samples and trial orders start at 5–10 units. Standard production MOQ is 50 units. Custom moulds and private-label projects require a minimum of 200 units depending on complexity.
-    - q: Does OLagoon hold BSCI certification?
-      a: Yes. Our factory maintains valid BSCI social compliance certification (audit report available on request). We also hold ISO 9001 for quality management and all products carry CE certification. REACH and RoHS compliance documentation provided with every OEM shipment.
-    - q: What is the typical lead time for an OEM order?
-      a: Production runs take 12–16 weeks for 50–100 units, 10–14 weeks for 300–1,000 units, and 8–12 weeks above 1,000 units, from confirmed PO and deposit to FOB Qingdao. Custom mould development adds 15–20 days for tooling. Expedited production is available for urgent orders and seasonal rushes. Prototype samples typically ship within 15–20 days.
-    - q: Can you ship FOB Qingdao or CIF to our port?
-      a: Yes. We ship FOB Qingdao, CIF major global ports, and DDP for qualified partners. Our logistics team manages container booking, export documentation, and customs clearance. We ship to 50+ countries across EU, US, AU, and Asia markets.
+    - q: ¿Cuál es la cantidad mínima de pedido (MOQ) para piscinas inflables OEM?
+      a: Las muestras y pedidos de prueba empiezan en 5–10 unidades. El MOQ estándar de producción es de 50 unidades. Los moldes personalizados y los proyectos de marca blanca requieren un mínimo de 200 unidades según la complejidad.
+    - q: '¿Tiene OLagoon la certificación BSCI?'
+      a: 'Sí. Nuestra fábrica mantiene una certificación BSCI de cumplimiento social válida (informe de auditoría disponible a petición). También poseemos la ISO 9001 en gestión de calidad y todos los productos llevan certificación CE. La documentación de cumplimiento REACH y RoHS se proporciona con cada envío OEM.'
+    - q: ¿Cuál es el plazo habitual de entrega de un pedido OEM?
+      a: Las tiradas de producción llevan 12–16 semanas para 50–100 unidades, 10–14 semanas para 300–1.000 unidades y 8–12 semanas por encima de 1.000 unidades, desde el PO confirmado y el anticipo hasta FOB Qingdao. El desarrollo de moldes personalizados añade 15–20 días de utillaje. La producción urgente está disponible para pedidos apremiantes y picos de temporada. Las muestras de prototipo suelen enviarse en un plazo de 15–20 días.
+    - q: '¿Pueden enviar FOB Qingdao o CIF a nuestro puerto?'
+      a: 'Sí. Enviamos FOB Qingdao, CIF a los principales puertos globales y DDP para socios cualificados. Nuestro equipo de logística gestiona la reserva de contenedores, la documentación de exportación y el despacho aduanero. Enviamos a más de 50 países de los mercados de la UE, EE. UU., Australia y Asia.'
 
-b2b_moq: 'Samples from 5–10 units. Standard production MOQ: 50 units per model.'
+b2b_moq: 'Muestras desde 5–10 unidades. MOQ estándar de producción: 50 unidades por modelo.'
 
 production_flow:
-  tagline: Production Flow
-  title: From Material to Finished Pool
-  subtitle: Every pool passes through 6 production stages with QC checkpoints at every step. No shortcuts, no skipped inspections.
+  tagline: Flujo de producción
+  title: Del material a la piscina terminada
+  subtitle: Cada piscina pasa por 6 etapas de producción con puntos de control QC en cada paso. Sin atajos, sin inspecciones omitidas.
   stages:
     - stage: '01'
-      title: Material Receiving & Incoming QC
-      description: 'All incoming materials are logged by batch/lot number in our ERP system. PVC fabric rolls, drop-stitch cores, valves, adhesives, and hardware are quarantined until QC sign-off.'
-      qc_check: 'Tensile strength (ASTM D751), tear resistance (ISO 4674), thickness gauge, adhesive viscosity, visual defect scan'
-      qc_threshold: '100% of batches tested. Reject if tensile < 90% of spec, tear < spec min, or any visual defect'
-      responsibility: Incoming QC team (3 inspectors)
+      title: Recepción de material y QC entrante
+      description: 'Todos los materiales entrantes se registran por número de lote en nuestro sistema ERP. Las bobinas de tejido de PVC, los núcleos drop-stitch, las válvulas, los adhesivos y los herrajes se ponen en cuarentena hasta el visto bueno del QC.'
+      qc_check: 'Resistencia a la tracción (ASTM D751), resistencia al desgarro (ISO 4674), calibre de espesor, viscosidad del adhesivo, escaneo visual de defectos'
+      qc_threshold: 'Se ensaya el 100% de los lotes. Rechazo si la tracción es < 90% de la especificación, el desgarro es < al mínimo de la especificación o hay cualquier defecto visual'
+      responsibility: Equipo de QC entrante (3 inspectores)
     - stage: '02'
-      title: CNC Cutting & Material Prep
-      description: 'Computer-optimized nesting lays out panels on PVC stock to minimize waste. Automatic CNC cutting machines maintain 0.1 mm positional accuracy.'
-      qc_check: 'Dimensional check against CAD DXF files, edge quality inspection, panel count verification'
-      qc_threshold: 'Every 20th panel measured. Tolerance ±0.5 mm. Reject batch if >2% out of tolerance'
-      responsibility: Cutting workshop lead
+      title: Corte CNC y preparación de material
+      description: 'El anidado optimizado por ordenador distribuye los paneles sobre el stock de PVC para minimizar el desperdicio. Las máquinas de corte CNC automáticas mantienen una precisión posicional de 0,1 mm.'
+      qc_check: 'Comprobación dimensional contra archivos CAD DXF, inspección de calidad de bordes, verificación del recuento de paneles'
+      qc_threshold: 'Se mide cada 20.º panel. Tolerancia ±0,5 mm. Rechazo del lote si >2% fuera de tolerancia'
+      responsibility: Jefe del taller de corte
     - stage: '03'
-      title: Welding & Drop-Stitch Bonding
-      description: 'Drop-stitch cores are bonded to outer PVC laminates using heat lamination. Wall chambers are RF-welded or hot-air welded. Seam bands are triple-layer fusion bonded.'
-      qc_check: 'Peel test every 50 units (ASTM D751), weld width measurement, hot-air temperature log review, visual seam inspection under backlight'
-      qc_threshold: 'Peel strength min 8 N/cm. Weld width tolerance ±1 mm. Any visible channeling = reject'
-      responsibility: Welding QC (2 inspectors per shift)
+      title: Soldadura y unión drop-stitch
+      description: 'Los núcleos drop-stitch se unen a los laminados externos de PVC mediante laminación térmica. Las cámaras de pared se sueldan por RF o con aire caliente. Las bandas de costura se fusionan en triple capa.'
+      qc_check: 'Ensayo de pelado cada 50 unidades (ASTM D751), medición del ancho de soldadura, revisión del registro de temperatura del aire caliente, inspección visual de costuras bajo luz posterior'
+      qc_threshold: 'Resistencia al pelado mínima de 8 N/cm. Tolerancia del ancho de soldadura ±1 mm. Cualquier canalización visible = rechazo'
+      responsibility: QC de soldadura (2 inspectores por turno)
     - stage: '04'
-      title: Assembly & Fitting
-      description: 'Pools move to final assembly where all components are mated: seam bands glued and welded, valves installed, D-rings, handles, drain ports, and carry bag fitting. Each unit follows a 100-point assembly checklist.'
-      qc_check: '100-point checklist sign-off per unit, valve function test (10 open/close cycles), hardware torque verification, visual inspection'
-      qc_threshold: 'Zero-defect policy on safety-critical items (valves, D-rings, handles). Minor cosmetic: AQL 2.5 (ISO 2859)'
-      responsibility: Assembly team lead + line QC
+      title: Ensamblaje y ajuste
+      description: 'Las piscinas pasan al ensamblaje final donde se acoplan todos los componentes: bandas de costura pegadas y soldadas, válvulas instaladas, anillas en D, asas, puertos de drenaje y bolsa de transporte. Cada unidad sigue una lista de verificación de ensamblaje de 100 puntos.'
+      qc_check: 'Firma de la lista de verificación de 100 puntos por unidad, prueba funcional de válvulas (10 ciclos de apertura/cierre), verificación del par de apriete de herrajes, inspección visual'
+      qc_threshold: 'Política de cero defectos en elementos críticos para la seguridad (válvulas, anillas en D, asas). Estético menor: AQL 2,5 (ISO 2859)'
+      responsibility: Jefe del equipo de ensamblaje + QC de línea
     - stage: '05'
-      title: Pressure Testing & Quality Hold
-      description: 'Every chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure sensors log continuously. Chambers exceeding 5% pressure drop are rejected and sent for seam re-inspection.'
-      qc_check: '24–48h pressure hold log, sensor calibration verified daily, temperature-compensated pressure reading, seam re-test after repair'
-      qc_threshold: 'Max 5% pressure drop over 24–48h at stable temp. Any chamber exceeding this = 100% re-test of entire production batch'
-      responsibility: Quality lab (independent of production, reports to management)
+      title: Pruebas de presión y retención de calidad
+      description: 'Cada cámara se infla a su plena presión nominal y se mantiene durante 24–48 horas. Los sensores de presión registran de forma continua. Las cámaras que superan una caída de presión del 5% se rechazan y se envían a reinspección de costuras.'
+      qc_check: 'Registro de retención de presión de 24–48 h, calibración de sensores verificada a diario, lectura de presión compensada por temperatura, reensayo de costuras tras la reparación'
+      qc_threshold: 'Máximo 5% de caída de presión en 24–48 h a temperatura estable. Cualquier cámara que lo supere = reensayo del 100% de todo el lote de producción'
+      responsibility: Laboratorio de calidad (independiente de la producción, informa a la dirección)
     - stage: '06'
-      title: Final Inspection & Packing
-      description: 'Final visual and functional inspection. Surface defects, color consistency, label/BIN verification, packaging integrity, and accessory completeness. Units are vacuum-packed, boxed, and palletized for container loading.'
-      qc_check: 'Full visual inspection, accessory checklist per SKU, packaging drop test (1 m, random sample), label/bar code scan verification'
-      qc_threshold: 'AQL 2.5 for major defects, AQL 4.0 for minor. Zero tolerance on safety defects. 100% of units visually inspected'
-      responsibility: Final QC team (4 inspectors) + Packing team lead
+      title: Inspección final y embalaje
+      description: 'Inspección visual y funcional final. Defectos de superficie, consistencia de color, verificación de etiquetas/BIN, integridad del embalaje y completitud de accesorios. Las unidades se envasan al vacío, se encartonan y se paletizan para la carga en contenedor.'
+      qc_check: 'Inspección visual completa, lista de verificación de accesorios por SKU, prueba de caída del embalaje (1 m, muestra aleatoria), verificación por escaneo de etiquetas y códigos de barras'
+      qc_threshold: 'AQL 2,5 para defectos mayores, AQL 4,0 para menores. Tolerancia cero en defectos de seguridad. 100% de las unidades inspeccionadas visualmente'
+      responsibility: Equipo de QC final (4 inspectores) + Jefe del equipo de embalaje
 
 workforce:
-  tagline: Our People
-  title: Workforce & Expertise
+  tagline: Nuestra gente
+  title: Plantilla y experiencia
   engineers: 25+
-  engineers_detail: 'Engineers across R&D, mold design, materials lab, and production engineering. Average 7+ years in inflatable manufacturing.'
-  shift_pattern: '2 shifts/day (07:00–15:30, 15:30–00:00). Optional night shift for urgent orders.'
-  training: 'Monthly QC training, quarterly safety drills, annual skills assessment. New hires complete 40-hour induction before working on production line.'
+  engineers_detail: 'Ingenieros repartidos entre I+D, diseño de moldes, laboratorio de materiales e ingeniería de producción. Una media de más de 7 años en fabricación de inflables.'
+  shift_pattern: '2 turnos/día (07:00–15:30, 15:30–00:00). Turno de noche opcional para pedidos urgentes.'
+  training: 'Formación mensual en QC, simulacros de seguridad trimestrales, evaluación anual de competencias. Las nuevas incorporaciones completan 40 horas de inducción antes de trabajar en la línea de producción.'
   departments:
-    - name: R&D & Engineering
+    - name: I+D e ingeniería
       count: 25+
-      role: Product design, mold engineering, materials lab
-    - name: Cutting & Material Prep
+      role: Diseño de producto, ingeniería de moldes, laboratorio de materiales
+    - name: Corte y preparación de material
       count: 15
-      role: CNC cutting, panel preparation, material handling
-    - name: Welding & Lamination
+      role: Corte CNC, preparación de paneles, manejo de materiales
+    - name: Soldadura y laminación
       count: 40
-      role: RF welding, hot-air welding, drop-stitch bonding
-    - name: Pool Core Bonding
+      role: Soldadura RF, soldadura con aire caliente, unión drop-stitch
+    - name: Unión del núcleo de piscina
       count: 30
-      role: Drop-stitch lamination, heat bonding, seam band fusion
-    - name: Assembly & Fitting
+      role: Laminación drop-stitch, unión térmica, fusión de bandas de costura
+    - name: Ensamblaje y ajuste
       count: 35
-      role: Final assembly, hardware installation, systems check
-    - name: Quality Control
+      role: Ensamblaje final, instalación de herrajes, comprobación de sistemas
+    - name: Control de calidad
       count: 12
-      role: Incoming QC, in-process QC, final inspection, lab testing
-    - name: Logistics & Packing
+      role: QC entrante, QC en proceso, inspección final, ensayos de laboratorio
+    - name: Logística y embalaje
       count: 20
-      role: Packaging, container loading, export documentation
-    - name: Management & Admin
+      role: Embalaje, carga de contenedores, documentación de exportación
+    - name: Dirección y administración
       count: 15
-      role: Sales, procurement, HR, finance, compliance
+      role: Ventas, compras, RR. HH., finanzas, cumplimiento
 
 material_traceability:
-  tagline: Traceability
-  title: Material Tracking & Batch Control
-  description: Every batch of raw material is assigned a unique lot number in our ERP system. From arrival through production to the finished product, each pool's bill of materials links back to the original supplier batch. This enables full upstream traceability for any quality or compliance inquiry.
-  system: Custom ERP (Qingdao Vatrad Group internal system) + physical batch tags on each work order
-  coverage: 100% of production materials — PVC, drop-stitch fabric, adhesives, valves, hardware, packaging
-  records_retained: 10 years (per certification requirements)
+  tagline: Trazabilidad
+  title: Seguimiento de materiales y control de lotes
+  description: Cada lote de materia prima recibe un número de lote único en nuestro sistema ERP. Desde la llegada, pasando por la producción, hasta el producto terminado, la lista de materiales de cada piscina se vincula al lote original del proveedor. Esto permite una trazabilidad completa hacia el origen ante cualquier consulta de calidad o cumplimiento.
+  system: ERP propio (sistema interno de Qingdao Vatrad Group) + etiquetas físicas de lote en cada orden de trabajo
+  coverage: 100% de los materiales de producción — PVC, tejido drop-stitch, adhesivos, válvulas, herrajes, embalaje
+  records_retained: 10 años (según requisitos de certificación)
   suppliers:
-    - material: Marine-grade PVC
-      source: Chinese and Korean suppliers
+    - material: PVC de grado marino
+      source: Proveedores chinos y coreanos
       certified: ISO 9001, REACH, RoHS
-    - material: Drop-stitch fabric
-      source: In-house weaving + external partner
-      certified: Internal QC + supplier ISO 9001
-    - material: Valves & Hardware
-      source: Chinese OEM suppliers
-      certified: ISO 9001, material certs per batch
+    - material: Tejido drop-stitch
+      source: Tejido propio + socio externo
+      certified: QC interno + ISO 9001 del proveedor
+    - material: Válvulas y herrajes
+      source: Proveedores OEM chinos
+      certified: ISO 9001, certificados de material por lote
 
 qc_dashboard:
-  tagline: QC by the Numbers
-  title: Quality Control Metrics
-  subtitle: Real pass/fail data from our production line. Our quality lab operates independently from production and reports directly to management.
+  tagline: QC en cifras
+  title: Métricas de control de calidad
+  subtitle: Datos reales de aprobado/suspendido de nuestra línea de producción. Nuestro laboratorio de calidad opera con independencia de la producción e informa directamente a la dirección.
   stats:
     - value: 100%
-      label: Units pressure-tested
-      detail: Every pool, every chamber, every batch
+      label: Unidades probadas a presión
+      detail: Cada piscina, cada cámara, cada lote
     - value: '<5%'
-      label: Max allowable pressure drop
-      detail: Over 24–48h at full rated pressure
-    - value: AQL 2.5
-      label: Major defect threshold
-      detail: Per ISO 2859 sampling standard
-    - value: 24–48h
-      label: Pressure hold duration
-      detail: Depending on product category
+      label: Caída de presión máxima permitida
+      detail: En 24–48 h a plena presión nominal
+    - value: AQL 2,5
+      label: Umbral de defectos mayores
+      detail: Según la norma de muestreo ISO 2859
+    - value: 24–48 h
+      label: Duración de la retención de presión
+      detail: Según la categoría de producto
     - value: 5–6 PSI
-      label: Rated operating pressure
-      detail: Relief valves vent above 6 PSI
+      label: Presión nominal de operación
+      detail: Las válvulas de seguridad purgan por encima de 6 PSI
     - value: 0%
-      label: Tolerance on safety defects
-      detail: Valves, D-rings, seams, buoyancy
+      label: Tolerancia en defectos de seguridad
+      detail: Válvulas, anillas en D, costuras, flotabilidad
 
 process_cta:
-  title: See our manufacturing process
-  desc: Follow a pool through every stage of production — from raw material to backyard-ready pool.
-  label: View production process →
+  title: Vea nuestro proceso de fabricación
+  desc: Siga una piscina a través de cada etapa de producción — de la materia prima a la piscina lista para el jardín.
+  label: Ver proceso de producción →
   link: /factory/process/
