@@ -1,190 +1,190 @@
 meta:
-  title: 'Trust — Quality, Standards & Reputation | {SITE}'
-  description: 'Why trust OLagoon: CE and ISO certifications, integrated factory, global references, and warranty. A professional inflatable pools manufacturer.'
+  title: 'Confiance — qualité, normes & réputation | {SITE}'
+  description: 'Pourquoi faire confiance à OLagoon : certifications CE et ISO, usine intégrée, références mondiales et garantie. Un fabricant professionnel de piscines gonflables.'
   keywords:
-    - 'trusted pool manufacturer'
-    - 'certified inflatable pool factory'
-    - 'reliable pool supplier'
-    - 'certified pool factory'
+    - 'fabricant piscines fiable'
+    - 'usine piscines gonflables certifiée'
+    - 'fournisseur piscines fiable'
+    - 'usine piscines certifiée'
 hero:
-  tagline: 'Built to standards that matter'
-  title: 'Trust OLagoon'
+  tagline: 'Conçu selon des normes qui comptent'
+  title: 'La confiance OLagoon'
   subtitle: |
-    Every product we build is CE certified — tested for safety,<br />
-    durability, and performance. No shortcuts. No exceptions.
-  taglineSection: 'Certified. Tested. Proven.'
+    Chaque produit que nous construisons est certifié CE — testé pour la sécurité,<br />
+    la durabilité et la performance. Aucun raccourci. Aucune exception.
+  taglineSection: 'Certifié. Testé. Prouvé.'
   image: 'https://assets.olagoon.com/images/olagoon/hero/tech-meeting-small.webp'
-  imageAlt: 'OLagoon product undergoing quality testing'
+  imageAlt: 'Produit OLagoon en cours de test qualité'
 
 stats:
-  title: 'OLagoon by the numbers'
+  title: 'OLagoon en chiffres'
   stats:
-    - title: 'CE Certified'
-      description: 'All recreational products meet EU safety standards'
+    - title: 'Certifié CE'
+      description: 'Tous les produits de loisirs respectent les normes de sécurité UE'
     - title: 'ISO 9001'
-      description: 'Quality management system since 2012'
+      description: 'Système de management de la qualité depuis 2012'
     - title: 'BSCI & REACH'
-      description: 'Ethical manufacturing and material compliance'
-    - title: '2-Year Warranty'
-      description: 'On every OLagoon product — no questions asked'
+      description: 'Fabrication éthique et conformité des matériaux'
+    - title: 'Garantie 2 ans'
+      description: 'Sur chaque produit OLagoon — sans discussion'
 
 features3_certifications:
-  title: 'Certifications & Compliance'
-  subtitle: 'Every product is independently tested and certified to international standards.'
+  title: 'Certifications & conformité'
+  subtitle: 'Chaque produit est testé et certifié indépendamment selon les normes internationales.'
   columns: 3
   isBeforeContent: true
   items:
-    - title: 'CE Certification'
-      description: 'All OLagoon pools meet the European CE safety standard for recreational use. Each product undergoes pressure, buoyancy, and load testing before leaving the factory.'
+    - title: 'Certification CE'
+      description: "Toutes les piscines OLagoon respectent la norme européenne de sécurité CE pour un usage de loisirs. Chaque produit passe des tests de pression, de flottabilité et de charge avant de quitter l'usine."
       icon: 'tabler:certificate'
     - title: 'ISO 9001'
-      description: 'Our 12,000 m² Qingdao facility operates under an ISO 9001 quality management system. Every production batch is traceable, documented, and inspected.'
+      description: 'Notre site de Qingdao de 12 000 m² fonctionne sous un système de management de la qualité ISO 9001. Chaque lot de production est traçable, documenté et inspecté.'
       icon: 'tabler:clipboard-check'
-    - title: 'BSCI Social Compliance'
-      description: 'We are BSCI-certified, ensuring ethical labor practices, safe working conditions, and environmental responsibility across our supply chain.'
+    - title: 'Conformité sociale BSCI'
+      description: "Nous sommes certifiés BSCI, garantissant des pratiques de travail éthiques, des conditions de travail sûres et la responsabilité environnementale dans toute notre chaîne d'approvisionnement."
       icon: 'tabler:users'
     - title: 'REACH & RoHS'
-      description: 'All materials — PVC, EVA foam, adhesives — comply with EU REACH and RoHS regulations. No restricted substances, no compromises.'
+      description: 'Tous les matériaux — PVC, mousse EVA, adhésifs — sont conformes aux règlements européens REACH et RoHS. Aucune substance restreinte, aucun compromis.'
       icon: 'tabler:flask'
-    - title: 'Material Testing Lab'
-      description: 'In-house materials lab tests tensile strength, UV resistance, seam integrity, and abrasion for every fabric batch before production.'
+    - title: 'Laboratoire de tests matériaux'
+      description: "Notre laboratoire interne teste la résistance à la traction, la résistance aux UV, l'intégrité des coutures et l'abrasion de chaque lot de tissu avant production."
       icon: 'tabler:microscope'
-    - title: '2-Year Warranty'
-      description: 'Every OLagoon product comes with a two-year warranty against manufacturing defects. We stand behind what we build.'
+    - title: 'Garantie 2 ans'
+      description: 'Chaque produit OLagoon est couvert par une garantie de deux ans contre les défauts de fabrication. Nous assumons ce que nous construisons.'
       icon: 'tabler:shield-check'
 
 testimonials:
-  tagline: 'Customer Trust'
-  title: 'What our customers say'
-  subtitle: 'From first-time swimmers to professional fleet operators — see why they trust OLagoon.'
+  tagline: 'Confiance client'
+  title: 'Ce que disent nos clients'
+  subtitle: 'Des nageurs débutants aux exploitants professionnels de flottes — découvrez pourquoi ils font confiance à OLagoon.'
   items:
-    - content: 'We run OLagoon pools across three holiday properties. Two seasons in, zero failures. The CE certification made our local approvals seamless.'
+    - content: 'Nous exploitons des piscines OLagoon sur trois propriétés de vacances. Deux saisons, zéro panne. La certification CE a rendu nos autorisations locales fluides.'
       name: 'Marco V.'
-      title: 'Resort operator, Croatia'
-    - content: 'As a first-time buyer, I was nervous about quality. The ISO documentation and test reports they shared gave me complete confidence.'
+      title: 'Exploitant de complexe, Croatie'
+    - content: "En tant qu'acheteur pour la première fois, j'étais inquiet pour la qualité. La documentation ISO et les rapports de test qu'ils m'ont transmis m'ont donné entièrement confiance."
       name: 'James T.'
-      title: 'Family Oasis owner, Canada'
-    - content: 'We source our private-label pools from OLagoon. Their QC process is consistent across every batch — that reliability matters when your brand is on the box.'
+      title: "Propriétaire d'un Family Oasis, Canada"
+    - content: 'Nous nous approvisionnons en piscines private label chez OLagoon. Leur processus de CQ est constant sur chaque lot — cette fiabilité compte quand votre marque est sur la boîte.'
       name: 'Andrea S.'
-      title: 'Private-label partner, United States'
+      title: 'Partenaire private label, États-Unis'
 
 steps2_manufacturing:
-  title: 'How we ensure quality'
-  subtitle: 'From raw material inspection to final pressure testing — every product goes through a rigorous quality chain.'
+  title: 'Comment nous garantissons la qualité'
+  subtitle: "De l'inspection des matières premières au test de pression final — chaque produit traverse une chaîne qualité rigoureuse."
   items:
-    - title: 'Raw Material Inspection'
-      description: 'Every roll of PVC fabric is tested for thickness, tensile strength, and UV resistance before entering production.'
+    - title: 'Inspection des matières premières'
+      description: "Chaque rouleau de tissu PVC est testé pour son épaisseur, sa résistance à la traction et sa résistance aux UV avant d'entrer en production."
       icon: 'tabler:search'
-    - title: 'In-Process QC'
-      description: 'Weld seams, valve installations, and chamber bonds are inspected at each station during assembly.'
+    - title: 'CQ en cours de production'
+      description: "Coutures soudées, installations de valves et collages de compartiments sont inspectés à chaque poste pendant l'assemblage."
       icon: 'tabler:eye'
-    - title: 'Pressure Testing'
-      description: 'Every inflatable product is inflated to its full rated PSI and held for 24–48 hours to verify air retention and seam integrity.'
+    - title: 'Tests de pression'
+      description: "Chaque produit gonflable est gonflé à son PSI nominal maximal et maintenu 24 à 48 heures pour vérifier la rétention d'air et l'intégrité des coutures."
       icon: 'tabler:wind'
-    - title: 'Final Inspection'
-      description: 'Each unit is inspected for finish, hardware, and packaging before being approved for shipment. Batch samples go to our lab for destructive testing.'
+    - title: 'Inspection finale'
+      description: "Chaque unité est inspectée pour la finition, la quincaillerie et l'emballage avant approbation d'expédition. Des échantillons de lot partent au laboratoire pour des tests destructifs."
       icon: 'tabler:clipboard-check'
 
 factory_audit:
-  title: 'Factory Audit & Social Compliance'
-  subtitle: 'Our 12,000 m² Qingdao facility is open to third-party audits. We maintain BSCI social compliance certification and welcome customer inspections.'
+  title: "Audit d'usine & conformité sociale"
+  subtitle: 'Notre site de Qingdao de 12 000 m² est ouvert aux audits tierce partie. Nous maintenons la certification de conformité sociale BSCI et accueillons les inspections clients.'
   stats:
-    - value: '12,000 m²'
-      label: 'Production Facility'
+    - value: '12 000 m²'
+      label: 'Site de production'
     - value: '200+'
-      label: 'Skilled Workers'
-    - value: '15,000+'
-      label: 'Annual Unit Capacity'
+      label: 'Ouvriers qualifiés'
+    - value: '15 000+'
+      label: 'Capacité annuelle (unités)'
     - value: 'BSCI'
-      label: 'Social Compliance'
+      label: 'Conformité sociale'
   highlights:
-    - title: 'BSCI Certified'
-      desc: 'amfori BSCI social compliance certification — ethical labour, safe conditions, environmental responsibility.'
+    - title: 'Certifié BSCI'
+      desc: 'Certification de conformité sociale amfori BSCI — travail éthique, conditions sûres, responsabilité environnementale.'
       link: '/certifications/'
-    - title: 'Open for Inspection'
-      desc: 'We welcome customer factory audits. Schedule a visit or virtual tour of our Qingdao production lines.'
+    - title: 'Ouvert aux inspections'
+      desc: "Nous accueillons les audits d'usine de nos clients. Planifiez une visite ou une visite virtuelle de nos lignes de production de Qingdao."
       link: '/factory/'
-    - title: 'Full Traceability'
-      desc: 'Every production batch is documented and traceable — from raw material lot numbers to final QC sign-off.'
+    - title: 'Traçabilité complète'
+      desc: 'Chaque lot de production est documenté et traçable — des numéros de lot de matières premières à la validation finale du CQ.'
     - title: 'ISO 9001:2015'
-      desc: 'Quality management system certified by SGS. Our processes meet international manufacturing standards.'
+      desc: 'Système de management de la qualité certifié par SGS. Nos procédés respectent les normes internationales de fabrication.'
       link: '/certifications/'
 
 warranty_section:
-  title: 'Warranty & After-Sales Support'
-  subtitle: 'We stand behind every product with clear warranty terms, fast claims processing, and genuine replacement parts.'
+  title: 'Garantie & support après-vente'
+  subtitle: "Nous assumons chaque produit avec des conditions de garantie claires, un traitement rapide des réclamations et des pièces de rechange d'origine."
   items:
-    - title: '2-Year Product Warranty'
-      desc: 'All OLagoon products carry a 2-year warranty against manufacturing defects — seam failure, valve defects, and material delamination under normal use.'
-    - title: 'Lifetime Parts Support'
-      desc: 'Genuine replacement parts — valves, seals, repair kits, fittings — available for all models. We maintain moulds and tooling for a minimum of 5 years after production end.'
-    - title: '48-Hour Claim Response'
-      desc: 'Warranty claims acknowledged within 48 hours. Replacement units shipped within 10 business days for approved claims.'
-    - title: 'Global Repair Network'
-      desc: 'Authorised repair centres in 15+ countries. Field repair kits available for remote regions. DIY repair guides for minor damage.'
-    - title: 'OEM Customer Support'
-      desc: 'Dedicated account managers for B2B partners. Quarterly business reviews, inventory planning, and co-branded marketing support.'
-    - title: 'Certification Package'
-      desc: 'Full compliance documentation provided with every shipment — CE Declaration, test reports, material safety data sheets.'
+    - title: 'Garantie produit 2 ans'
+      desc: "Tous les produits OLagoon bénéficient d'une garantie de 2 ans contre les défauts de fabrication — défaillance de couture, défauts de valve et délaminage des matériaux en usage normal."
+    - title: 'Support pièces à vie'
+      desc: "Pièces de rechange d'origine — valves, joints, kits de réparation, raccords — disponibles pour tous les modèles. Nous conservons les moules et outillages au moins 5 ans après la fin de production."
+    - title: 'Réponse aux réclamations sous 48 h'
+      desc: 'Réclamations de garantie accusées sous 48 heures. Unités de remplacement expédiées sous 10 jours ouvrés pour les réclamations approuvées.'
+    - title: 'Réseau de réparation mondial'
+      desc: 'Centres de réparation agréés dans plus de 15 pays. Kits de réparation terrain pour les régions éloignées. Guides de réparation DIY pour les dommages mineurs.'
+    - title: 'Support client OEM'
+      desc: 'Gestionnaires de compte dédiés pour les partenaires B2B. Revues commerciales trimestrielles, planification des stocks et support marketing co-brandé.'
+    - title: 'Dossier de certification'
+      desc: 'Documentation de conformité complète fournie avec chaque expédition — Déclaration CE, rapports de test, fiches de données de sécurité des matériaux.'
       link: '/contact/'
 
 trust_resources:
-  title: 'Trust Resources'
-  subtitle: 'Download our certification portfolio, QC reports, and compliance documentation.'
+  title: 'Ressources de confiance'
+  subtitle: 'Téléchargez notre portefeuille de certifications, nos rapports de CQ et notre documentation de conformité.'
   items:
-    - title: 'Certification Portfolio'
-      desc: 'CE, ISO 9001, BSCI, REACH, RoHS, AS 1799 certificates in one package.'
-    - title: 'QC Testing Standards Report'
-      desc: '24–48 hour pressure hold tests, UV aging per ISO, tensile strength validation — complete methodology.'
-    - title: 'Factory Profile & Audit Report'
-      desc: '12,000 m² facility overview with production line photos and third-party audit summary.'
-    - title: 'Warranty Policy Document'
-      desc: 'Full warranty terms, claims process, and replacement parts pricing.'
-  cta_text: 'Request Trust Resources'
+    - title: 'Portefeuille de certifications'
+      desc: 'Certificats CE, ISO 9001, BSCI, REACH, RoHS, AS 1799 en un seul dossier.'
+    - title: 'Rapport des normes de tests CQ'
+      desc: 'Tests de maintien en pression de 24 à 48 h, vieillissement UV selon ISO, validation de la résistance à la traction — méthodologie complète.'
+    - title: "Profil d'usine & rapport d'audit"
+      desc: "Présentation du site de 12 000 m² avec photos des lignes de production et synthèse d'audit tierce partie."
+    - title: 'Document de politique de garantie'
+      desc: 'Conditions complètes de garantie, processus de réclamation et tarifs des pièces de rechange.'
+  cta_text: 'Demander les ressources de confiance'
   cta_link: '/contact/'
 
 faqs_pool:
-  title: 'pools FAQs'
-  subtitle: 'Common questions about our drop-stitch pool.'
+  title: 'FAQ piscines'
+  subtitle: 'Questions fréquentes sur nos piscines drop-stitch.'
   columns: 2
   items:
-    - title: 'What pool sizes does OLagoon offer?'
-      description: 'We offer three pool sizes — Compact Plunge (2 m × 1.5 m), Family Oasis (3 m × 2 m), and Grand Lagoon (5 m × 2.5 m) — all with 20 cm drop-stitch walls. Each model pairs with matched filtration and accessories.'
-    - title: 'What is the difference between an inflatable pool and a rigid pool?'
-      description: 'An inflatable pool uses drop-stitch construction with thousands of internal threads allowing high air pressure, while a rigid pool is built from steel, resin, or concrete. Inflatable pools offer portability, easy storage, and lower cost without sacrificing structural rigidity.'
-    - title: 'How much water do OLagoon pools hold?'
-      description: 'Capacity depends on the model and fill level — from roughly 1,500 L for the Compact Plunge to over 8,000 L for the Grand Lagoon. Each product page lists the recommended fill level for your specific model.'
-    - title: 'Are OLagoon pools CE certified?'
-      description: 'Yes. All pool models are CE certified under applicable European standards for recreational use.'
-    - title: 'What is the warranty on OLagoon pools?'
-      description: 'All OLagoon pools come with a standard 2-year warranty against manufacturing defects, covering seam failure, valve defects, and material delamination under normal use.'
-    - title: 'How long does it take to set up a pool?'
-      description: 'Plan on under 30 minutes from box to filling: unpack, inflate the 20 cm walls with the included pump, connect the filter, and start filling. No tools or professional installation required.'
+    - title: 'Quelles tailles de piscines OLagoon propose-t-il ?'
+      description: "Nous proposons trois tailles — Compact Plunge (2 m × 1,5 m), Family Oasis (3 m × 2 m) et Grand Lagoon (5 m × 2,5 m) — toutes avec des parois drop-stitch de 20 cm. Chaque modèle s'accompagne d'une filtration et d'accessoires assortis."
+    - title: 'Quelle différence entre une piscine gonflable et une piscine rigide ?'
+      description: "Une piscine gonflable utilise une construction drop-stitch avec des milliers de fils internes permettant une forte pression d'air, tandis qu'une piscine rigide est construite en acier, résine ou béton. Les piscines gonflables offrent portabilité, stockage facile et coût réduit sans sacrifier la rigidité structurelle."
+    - title: "Combien d'eau contiennent les piscines OLagoon ?"
+      description: "La capacité dépend du modèle et du niveau de remplissage — d'environ 1 500 L pour la Compact Plunge à plus de 8 000 L pour la Grand Lagoon. Chaque fiche produit indique le niveau de remplissage recommandé pour votre modèle."
+    - title: 'Les piscines OLagoon sont-elles certifiées CE ?'
+      description: 'Oui. Tous les modèles de piscines sont certifiés CE selon les normes européennes applicables pour un usage de loisirs.'
+    - title: 'Quelle est la garantie des piscines OLagoon ?'
+      description: "Toutes les piscines OLagoon bénéficient d'une garantie standard de 2 ans contre les défauts de fabrication, couvrant la défaillance des coutures, les défauts de valve et le délaminage des matériaux en usage normal."
+    - title: 'Combien de temps faut-il pour installer une piscine ?'
+      description: 'Comptez moins de 30 minutes du carton au remplissage : déballer, gonfler les parois de 20 cm avec la pompe fournie, brancher le filtre et commencer à remplir. Aucun outil ni installation professionnelle requis.'
 
 faqs_materials:
-  title: 'pool Material & Care FAQs'
-  subtitle: 'Common questions about our inflatable pools materials, care, and storage.'
+  title: 'FAQ matériaux & entretien des piscines'
+  subtitle: "Questions fréquentes sur les matériaux, l'entretien et le stockage de nos piscines gonflables."
   columns: 2
   items:
-    - title: 'What materials are used in OLagoon pools?'
-      description: 'We use marine-grade high-tensile PVC with UV-stabilized, abrasion-resistant drop-stitch construction, compliant with EU REACH and RoHS regulations.'
-    - title: 'How long do inflatable pools last?'
-      description: 'With proper care, a quality drop-stitch pool lasts 5–10 years. Regular cleaning, covered storage, and proper winterization significantly extend service life.'
-    - title: 'What maintenance is required for an inflatable pool?'
-      description: 'Basic maintenance includes running the filter pump daily, testing and balancing water chemistry weekly, rinsing the walls at season end, and using the thermal cover to keep debris out and heat in.'
-    - title: 'Can I use salt-water sanitation in an OLagoon pool?'
-      description: 'Yes. Our PVC materials tolerate salt-water sanitation systems. We recommend rinsing the walls thoroughly with fresh water before off-season storage.'
-    - title: 'How do I store an inflatable pool for winter?'
-      description: 'Drain, clean, and dry the pool completely before storage. Fold loosely (avoid tight creases), store in a cool dry place away from direct sunlight, and keep off concrete floors to prevent moisture wicking.'
-    - title: 'What accessories work with OLagoon pools?'
-      description: 'Matched accessories include the sand-filter pump ($249), thermal cover ($129), ground mat ($89), and entry steps ($199) — all sized to your specific model.'
+    - title: 'De quels matériaux sont faites les piscines OLagoon ?'
+      description: "Nous utilisons du PVC marine haute résistance à la traction avec une construction drop-stitch stabilisée anti-UV et résistante à l'abrasion, conforme aux règlements européens REACH et RoHS."
+    - title: 'Combien de temps dure une piscine gonflable ?'
+      description: 'Avec des soins adaptés, une piscine drop-stitch de qualité dure 5 à 10 ans. Un nettoyage régulier, un stockage couvert et un hivernage approprié prolongent nettement sa durée de vie.'
+    - title: 'Quel entretien pour une piscine gonflable ?'
+      description: "L'entretien de base comprend le fonctionnement quotidien de la pompe de filtration, le test et l'équilibrage hebdomadaire de la chimie de l'eau, le rinçage des parois en fin de saison et l'utilisation de la bâche thermique pour garder les débris dehors et la chaleur dedans."
+    - title: "Puis-je utiliser un traitement à l'eau salée dans une piscine OLagoon ?"
+      description: "Oui. Nos matériaux PVC tolèrent les systèmes de traitement à l'eau salée. Nous recommandons de rincer abondamment les parois à l'eau douce avant le stockage hors saison."
+    - title: 'Comment hiverner une piscine gonflable ?'
+      description: "Videz, nettoyez et séchez complètement la piscine avant stockage. Repliez-la sans pliures serrées, entreposez-la dans un endroit frais et sec à l'abri du soleil et évitez les sols en béton pour prévenir les remontées d'humidité."
+    - title: 'Quels accessoires sont compatibles avec les piscines OLagoon ?'
+      description: "Les accessoires assortis incluent la pompe à filtre à sable (249 $), la bâche thermique (129 $), le tapis de sol (89 $) et les marches d'accès (199 $) — tous dimensionnés pour votre modèle."
 
 cta:
-  title: 'Want to see the certifications yourself?'
-  subtitle: 'Request our certification portfolio, factory audit reports, or material compliance documentation. No NDA required.'
+  title: 'Envie de voir les certifications par vous-même ?'
+  subtitle: "Demandez notre portefeuille de certifications, nos rapports d'audit d'usine ou notre documentation de conformité matériaux. Sans accord de confidentialité."
   actions:
     - variant: primary
-      text: 'Request certification docs'
+      text: 'Demander les documents de certification'
       href: '/contact/'
-    - text: 'Visit our factory page'
+    - text: 'Visiter notre page usine'
       href: '/factory/'

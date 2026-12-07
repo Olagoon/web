@@ -1,85 +1,85 @@
 meta:
-  title: 'Our Team — Engineers & Builders | {SITE}'
-  description: 'Founded in 2012 in Qingdao, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts. Meet the team behind the factory.'
+  title: 'Notre équipe — ingénieurs & bâtisseurs | {SITE}'
+  description: "Fondée en 2012 à Qingdao, OLagoon a été bâtie par des ingénieurs maritimes, des spécialistes des matériaux et des passionnés de sports nautiques. Découvrez l'équipe derrière l'usine."
   keywords:
-    - 'OLagoon team'
-    - 'OLagoon engineers'
-    - 'inflatable pools manufacturer'
-    - 'pool factory team'
+    - 'équipe OLagoon'
+    - 'ingénieurs OLagoon'
+    - 'fabricant piscines gonflables'
+    - 'équipe usine piscines'
 hero:
-  tagline: Our Team
-  title: 'The People Behind OLagoon<br />— Engineering Freedom on Water'
-  subtitle: 'Founded in 2012 in Qingdao, China, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts who believed in making professional-grade inflatable watercraft accessible worldwide.'
+  tagline: Notre équipe
+  title: "Les visages derrière OLagoon<br />— l'ingénierie de la liberté sur l'eau"
+  subtitle: 'Fondée en 2012 à Qingdao, en Chine, OLagoon a été créée par des ingénieurs maritimes, des spécialistes des matériaux et des passionnés de sports nautiques convaincus que les embarcations gonflables de qualité professionnelle devaient être accessibles partout dans le monde.'
   image:
     src: /images/team-all.webp
-    alt: OLagoon full team photo — engineering, production, and leadership
+    alt: Photo de toute l'équipe OLagoon — ingénierie, production et direction
 founding:
-  tagline: Our Founding
-  title: 'From a Coastal Workshop<br />to a 12,000 m² Facility'
-  subtitle: 'OLagoon was founded by a team of marine engineers with decades of combined experience in inflatable pools design, PVC fabrication, and global marine equipment manufacturing.'
+  tagline: Nos débuts
+  title: "D'un atelier côtier<br />à un site de 12 000 m²"
+  subtitle: "OLagoon a été fondée par une équipe d'ingénieurs maritimes cumulant des décennies d'expérience en conception de piscines gonflables, en fabrication PVC et en production mondiale d'équipements marins."
   items:
-    - title: 'Founded: 2012'
-      description: 'Established in Qingdao, China — a major maritime hub with deep shipbuilding heritage.'
+    - title: 'Fondation : 2012'
+      description: 'Implantée à Qingdao, en Chine — un grand hub maritime au riche héritage de construction navale.'
       icon: tabler:calendar
-    - title: '200+ Employees'
-      description: 'Including 50+ R&D engineers, quality control specialists, and production technicians.'
+    - title: '200+ collaborateurs'
+      description: 'Dont 50+ ingénieurs R&D, spécialistes du contrôle qualité et techniciens de production.'
       icon: tabler:users
-    - title: '12,000 m² Facility'
-      description: 'Dedicated manufacturing plant with 6 production lines for inflatable pools.'
+    - title: 'Site de 12 000 m²'
+      description: 'Usine dédiée avec 6 lignes de production de piscines gonflables.'
       icon: tabler:building-factory
-    - title: '50+ Countries Served'
-      description: 'Exporting to Europe, Americas, Middle East, Asia-Pacific, and Africa.'
+    - title: '50+ pays servis'
+      description: "Exportations vers l'Europe, les Amériques, le Moyen-Orient, l'Asie-Pacifique et l'Afrique."
       icon: tabler:globe
 leadership:
-  tagline: Leadership
-  title: 'Management & Engineering Leadership'
-  subtitle: 'Our leadership team brings together deep expertise in inflatable pool engineering, international trade, and quality management.'
+  tagline: Direction
+  title: 'Direction générale & ingénierie'
+  subtitle: 'Notre équipe dirigeante réunit une expertise approfondie en ingénierie de piscines gonflables, commerce international et gestion de la qualité.'
   columns: 3
   items:
-    - title: 'Founder & CEO'
+    - title: 'Fondateur & CEO'
       name: 'Toby Liu'
-      description: '15+ years in marine manufacturing. Previously led R&D at a major Chinese inflatable products manufacturer. Holds multiple patents in inflatable pools design.'
+      description: "Plus de 15 ans dans la fabrication maritime. A auparavant dirigé la R&D d'un grand fabricant chinois de produits gonflables. Détient plusieurs brevets en conception de piscines gonflables."
       icon: tabler:crown
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-toby-liu-team.webp
-    - title: 'Chief Engineer'
+    - title: 'Ingénieur en chef'
       name: 'Zhang Wei'
-      description: '20+ years in PVC fabrication and drop-stitch design. Former technical director at a European inflatable products brand.'
+      description: "Plus de 20 ans en fabrication PVC et conception drop-stitch. Ancien directeur technique d'une marque européenne de produits gonflables."
       icon: tabler:engine
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Head of R&D'
+    - title: 'Responsable R&D'
       name: 'Chen Ming'
-      description: 'PhD in Materials Science. Specializes in drop-stitch technology and high-frequency welding processes. 10+ years in textile composites.'
+      description: 'Docteur en science des matériaux. Spécialiste de la technologie drop-stitch et des procédés de soudage haute fréquence. Plus de 10 ans en composites textiles.'
       icon: tabler:flask
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Production Director'
+    - title: 'Directeur de production'
       name: 'Liu Qiang'
-      description: '18+ years in lean manufacturing and production line optimization. Six Sigma Black Belt. Implemented ISO 9001 quality systems.'
+      description: 'Plus de 18 ans en fabrication lean et optimisation de lignes de production. Ceinture noire Six Sigma. A déployé les systèmes qualité ISO 9001.'
       icon: tabler:settings
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Quality Manager'
+    - title: 'Responsable qualité'
       name: 'Wang Fang'
-      description: '12+ years in marine quality control. Certified CE and ISO auditor. Oversees testing for every production batch.'
+      description: 'Plus de 12 ans en contrôle qualité maritime. Auditeur certifié CE et ISO. Supervise les tests de chaque lot de production.'
       icon: tabler:shield-check
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Sales & Operations Director'
+    - title: 'Directrice commerciale & des opérations'
       name: 'Helen Lee'
-      description: '15+ years in international B2B trade. Managed co-brand and distribution partnerships across 30+ countries. Fluent in 4 languages.'
+      description: 'Plus de 15 ans dans le commerce B2B international. A piloté des partenariats de co-branding et de distribution dans plus de 30 pays. Parle couramment 4 langues.'
       icon: tabler:briefcase
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-helen-contact-sales.webp
 philosophy:
-  tagline: Design Philosophy
-  title: 'Engineering-Led Design<br />— Every Detail Matters'
-  subtitle: 'Our engineering philosophy centers on three principles that guide every product we build.'
+  tagline: Philosophie de conception
+  title: "Une conception pilotée par l'ingénierie<br />— chaque détail compte"
+  subtitle: "Notre philosophie d'ingénierie repose sur trois principes qui guident chacun de nos produits."
   list:
-    - 'Reliability First: Every OLagoon product is tested to withstand real-world conditions — from cold-climate installations to tropical resort rentals. We over-engineer where it matters most.'
-    - 'Manufacturing Precision: Our facilities use CNC cutting, high-frequency welding, and automated pressure testing. Every seam, every valve, every fitting meets documented specifications.'
-    - 'Continuous Innovation: Our R&D team evaluates new materials, production methods, and design improvements continuously. We do not wait for problems — we anticipate them.'
+    - "La fiabilité d'abord : chaque produit OLagoon est testé pour résister aux conditions réelles — des installations en climat froid aux locations en resorts tropicaux. Nous surdimensionnons là où c'est essentiel."
+    - 'La précision de fabrication : nos usines utilisent la découpe CNC, le soudage haute fréquence et les tests de pression automatisés. Chaque couture, chaque valve, chaque raccord respecte des spécifications documentées.'
+    - "L'innovation continue : notre équipe R&D évalue en permanence de nouveaux matériaux, procédés de production et améliorations de conception. Nous n'attendons pas les problèmes — nous les anticipons."
 cta:
-  title: 'Want to discuss a project with our team?'
-  subtitle: 'Our engineers are ready to advise on product selection, customization, and co-branded collections.'
+  title: "Envie de parler d'un projet avec notre équipe ?"
+  subtitle: 'Nos ingénieurs sont prêts à vous conseiller sur le choix des produits, la personnalisation et les collections co-brandées.'
   actions:
     - variant: primary
-      text: Contact our team
+      text: Contacter notre équipe
       href: /contact/
-    - text: View our products
+    - text: Voir nos produits
       href: /products/

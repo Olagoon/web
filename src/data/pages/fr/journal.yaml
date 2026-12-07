@@ -1,24 +1,24 @@
 meta:
-  title: 'Journal — Pool Articles & Guides | {SITE}'
-  description: 'The OLagoon journal: articles and guides about inflatable pools, pool care, and the backyard pool industry.'
+  title: 'Journal — articles & guides piscines | {SITE}'
+  description: "Le journal OLagoon : articles et guides sur les piscines gonflables, l'entretien et le secteur de la piscine de jardin."
   keywords:
-    - 'pool journal'
-    - 'inflatable pool articles'
-    - 'inflatable pools blog'
-    - 'pool guides'
+    - 'journal piscines'
+    - 'articles piscines gonflables'
+    - 'blog piscines gonflables'
+    - 'guides piscines'
 hero:
   title: Journal
-  subtitle: Pool guides, gear comparisons, and backyard stories — written for real conditions.
+  subtitle: Guides piscines, comparatifs d'équipements et histoires de jardins — écrits pour de vraies conditions.
 
 latest:
-  tagline: Latest
-  title: Guides & Comparisons
-  browse_all: Browse all 20 →
-  read: Read →
+  tagline: Derniers articles
+  title: Guides & comparatifs
+  browse_all: Tout parcourir (20) →
+  read: Lire →
 
 social_section:
-  tagline: Content × Social
-  title: Every guide becomes 5 social posts
-  subtitle: TikTok · Instagram · X · Pinterest · Reddit — from every article.
-  pipeline_cta: Social Pipeline →
-  guides_cta: Browse Guides
+  tagline: Contenu × réseaux sociaux
+  title: Chaque guide devient 5 publications
+  subtitle: TikTok · Instagram · X · Pinterest · Reddit — à partir de chaque article.
+  pipeline_cta: Pipeline social →
+  guides_cta: Parcourir les guides

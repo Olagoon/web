@@ -1,86 +1,86 @@
 meta:
-  title: 'Global Presence — pool Manufacturer Serving 50+ Countries | {SITE}'
-  description: 'OLagoon exports inflatable pools to 50+ countries across every continent. Professional manufacturer and supplier for brands, distributors, and fleets.'
+  title: 'Présence mondiale — fabricant de piscines au service de 50+ pays | {SITE}'
+  description: 'OLagoon exporte des piscines gonflables vers plus de 50 pays sur tous les continents. Fabricant et fournisseur professionnel pour marques, distributeurs et flottes.'
   keywords:
-    - 'global pool manufacturer'
-    - 'inflatable pool exporter'
-    - 'pool factory china'
-    - 'professional pool supplier'
+    - 'fabricant piscines mondial'
+    - 'exportateur piscines gonflables'
+    - 'usine piscines chine'
+    - 'fournisseur piscines professionnel'
 hero:
-  tagline: Global Presence
-  title: 'Serving 50+ Countries<br />Across Every Continent'
-  subtitle: 'From European resort operators to Australian outdoor retailers to Middle East hospitality groups — OLagoon pools are in backyards worldwide.'
+  tagline: Présence mondiale
+  title: 'Au service de 50+ pays<br />sur tous les continents'
+  subtitle: "Des exploitants de complexes de loisirs européens aux détaillants australiens d'articles de plein air en passant par les groupes hôteliers du Moyen-Orient — les piscines OLagoon s'installent dans les jardins du monde entier."
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global pool manufacturing and distribution
+    alt: Fabrication et distribution mondiales de piscines OLagoon
 stats:
-  title: Global Reach
+  title: Couverture mondiale
   stats:
-    - title: Countries
+    - title: Pays
       amount: '50+'
-    - title: Export Markets
-      amount: Europe, Americas, Asia, Middle East, Oceania
+    - title: Marchés d'exportation
+      amount: Europe, Amériques, Asie, Moyen-Orient, Océanie
     - title: Production
-      amount: Qingdao, China
-    - title: US Warehouse
+      amount: Qingdao, Chine
+    - title: Entrepôt US
       amount: Montclair, CA
 features3_markets:
-  tagline: Key Markets
-  title: 'Regional Expertise<br />for Local Requirements'
-  subtitle: 'We understand that different markets have different regulatory requirements, preferences, and use cases.'
+  tagline: Marchés clés
+  title: 'Une expertise régionale<br />pour des exigences locales'
+  subtitle: 'Nous savons que chaque marché a ses propres exigences réglementaires, préférences et usages.'
   isBeforeContent: false
   columns: 4
   items:
-    - title: Europe & UK
-      description: 'CE-certified products. Strong demand for pools across EU markets. UK distributors appreciate our quick turnaround.'
+    - title: Europe & Royaume-Uni
+      description: "Produits certifiés CE. Forte demande de piscines sur les marchés de l'UE. Nos distributeurs britanniques apprécient notre réactivité."
       icon: tabler:map-pin
-    - title: North America
-      description: 'ASTM F2666 compliant manufacturing. US warehouse in Montclair, CA for fast West Coast delivery. Growing demand for family, resort, and recreational pools.'
+    - title: Amérique du Nord
+      description: 'Fabrication conforme ASTM F2666. Entrepôt US à Montclair, CA pour des livraisons rapides sur la côte Ouest. Demande croissante de piscines familiales, de loisirs et pour complexes.'
       icon: tabler:map-pin
-    - title: Australia & Oceania
-      description: 'Strong market for pools and pool accessories. Australian distributors value our UV-resistant PVC construction in harsh sun conditions. Quick shipping from our Asia facility.'
+    - title: Australie & Océanie
+      description: 'Marché porteur pour les piscines et leurs accessoires. Nos distributeurs australiens apprécient notre construction en PVC résistant aux UV sous un soleil intense. Expédition rapide depuis notre site asiatique.'
       icon: tabler:map-pin
-    - title: Middle East
-      description: 'Growing demand for premium backyard pools. Our commercial-grade pools are popular with resorts, schools, and rental centers. Custom configurations for high-temperature environments.'
+    - title: Moyen-Orient
+      description: 'Demande croissante de piscines de jardin haut de gamme. Nos piscines de qualité commerciale séduisent complexes hôteliers, écoles et centres de location. Configurations personnalisées pour les environnements à haute température.'
       icon: tabler:map-pin
 features3_distribution:
-  tagline: Distribution Network
-  title: 'Partnering with Distributors<br />Worldwide'
-  subtitle: 'We work with established pool equipment distributors, leisure brands, and institutional procurement agencies.'
+  tagline: Réseau de distribution
+  title: 'Des partenariats avec des distributeurs<br />du monde entier'
+  subtitle: "Nous travaillons avec des distributeurs établis d'équipements de piscine, des marques de loisirs et des agences d'achats institutionnels."
   isBeforeContent: false
   columns: 3
   items:
-    - title: Co-Brand Programs
-      description: 'Private label manufacturing for global leisure brands. We handle everything from design to production to drop-shipping.'
+    - title: Programmes de co-branding
+      description: 'Fabrication en private label pour des marques mondiales de loisirs. Nous gérons tout, de la conception à la production en passant par la logistique e-commerce.'
       icon: tabler:building
-    - title: Distributor Network
-      description: 'Authorized distributors in 20+ countries carry stock and provide local support. New distributor inquiries welcome.'
+    - title: Réseau de distributeurs
+      description: "Des distributeurs agréés dans plus de 20 pays détiennent des stocks et assurent l'assistance locale. Toute candidature de nouveau distributeur est bienvenue."
       icon: tabler:users
-    - title: Government & Institutional
-      description: 'Direct supply to resorts, training academies, and institutional procurement programs. Compliance with institutional procurement requirements.'
+    - title: Secteur public & institutionnel
+      description: "Fourniture directe aux complexes de loisirs, centres de formation et programmes d'achats institutionnels. Conformité aux exigences des marchés publics."
       icon: tabler:building-community
 steps2_logistics:
-  title: 'Global Logistics & Support'
-  subtitle: 'From factory to destination — we manage the entire supply chain.'
+  title: 'Logistique & assistance mondiales'
+  subtitle: "De l'usine à la destination — nous gérons toute la chaîne d'approvisionnement."
   items:
-    - title: Shipping Options
-      description: 'Sea freight (FOB Qingdao), air freight for urgent orders, and express courier for samples and spare parts.'
+    - title: Options d'expédition
+      description: 'Fret maritime (FOB Qingdao), fret aérien pour les commandes urgentes et messagerie express pour les échantillons et pièces détachées.'
       icon: tabler:truck-delivery
-    - title: US Warehouse
-      description: 'Stock held in Montclair, CA for fast delivery across North America. West Coast: 2-3 days, Central: 3-4 days, East Coast: 4-5 days.'
+    - title: Entrepôt US
+      description: 'Stock à Montclair, CA pour une livraison rapide partout en Amérique du Nord. Côte Ouest : 2-3 jours, Centre : 3-4 jours, Côte Est : 4-5 jours.'
       icon: tabler:building-warehouse
-    - title: Spare Parts
-      description: 'Genuine OLagoon spare parts and consumables stocked year-round. Common parts ship within 24 hours.'
+    - title: Pièces détachées
+      description: "Pièces détachées et consommables OLagoon d'origine en stock toute l'année. Les pièces courantes sont expédiées sous 24 heures."
       icon: tabler:package
-    - title: Technical Support
-      description: 'Direct line to our engineering team for technical questions, repair advice, and replacement-part support. We support every pool generation we have built.'
+    - title: Assistance technique
+      description: "Ligne directe avec notre équipe d'ingénierie pour les questions techniques, conseils de réparation et support de pièces de rechange. Nous accompagnons chaque génération de piscines que nous avons construite."
       icon: tabler:headset
 cta:
-  title: 'Want to become a distributor?'
-  subtitle: 'We are actively expanding our distribution network. Contact our export team to discuss partnership opportunities.'
+  title: 'Envie de devenir distributeur ?'
+  subtitle: 'Nous développons activement notre réseau de distribution. Contactez notre équipe export pour discuter des opportunités de partenariat.'
   actions:
     - variant: primary
-      text: Partnership inquiry
+      text: Demande de partenariat
       href: /contact/
-    - text: View our product range
+    - text: Voir notre gamme de produits
       href: /products/

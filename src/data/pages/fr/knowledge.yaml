@@ -1,110 +1,110 @@
 meta:
-  title: 'Knowledge — Pool Guides | {SITE}'
-  description: 'OLagoon knowledge base: guides on drop-stitch pools, pool materials, water care, and industry insights for owners and professionals.'
+  title: 'Savoir — guides piscines | {SITE}'
+  description: "Base de connaissances OLagoon : guides sur les piscines drop-stitch, les matériaux, l'entretien de l'eau et les analyses du secteur pour particuliers et professionnels."
   keywords:
-    - 'pool knowledge'
-    - 'drop stitch pool guide'
-    - 'inflatable pool materials'
-    - 'pool care insights'
+    - 'connaissances piscines'
+    - 'guide piscines drop-stitch'
+    - 'matériaux piscines gonflables'
+    - 'conseils entretien piscines'
 hero:
-  tagline: 'Knowledge Graph'
-  title: 'Backyard Pool Knowledge'
+  tagline: 'Graphe de connaissances'
+  title: 'Le savoir de la piscine de jardin'
   subtitle: |
-    A structured knowledge base covering drop-stitch pool technology,<br />
-    water safety, materials engineering, and seasonal pool care.
-  taglineSection: 'Explore. Learn. Swim with confidence.'
+    Une base de connaissances structurée sur la technologie drop-stitch,<br />
+    la sécurité de l'eau, l'ingénierie des matériaux et l'entretien saisonnier de la piscine.
+  taglineSection: 'Explorez. Apprenez. Nagez en confiance.'
 
 clusters:
-  tagline: 'Knowledge Clusters'
-  title: 'Explore by topic'
-  subtitle: 'Deep dives into the technology, safety, and care behind every OLagoon product.'
+  tagline: 'Groupes de connaissances'
+  title: 'Explorez par thème'
+  subtitle: "Analyses approfondies de la technologie, de la sécurité et de l'entretien derrière chaque produit OLagoon."
   items:
-    - title: 'Pool Buying Guides'
-      description: 'From choosing your first pool to comparing sizes — everything about drop-stitch pools.'
+    - title: "Guides d'achat piscines"
+      description: 'Du choix de votre première piscine à la comparaison des tailles — tout sur les piscines drop-stitch.'
       icon: 'tabler:lifebuoy'
       topics:
-        - 'How to choose your first drop-stitch pool'
-        - 'Pool size and capacity guide'
+        - 'Comment choisir votre première piscine drop-stitch'
+        - 'Guide des tailles et de la capacité des piscines'
         - 'Compact Plunge vs Family Oasis vs Grand Lagoon'
-        - 'Common pool buying mistakes to avoid'
-        - 'Inflatable vs rigid pool comparison'
-    - title: 'Pool Engineering & Technology'
-      description: 'Technical guides on drop-stitch pools — materials, construction methods, and manufacturing processes.'
+        - "Erreurs d'achat courantes à éviter"
+        - 'Comparaison piscine gonflable vs piscine rigide'
+    - title: 'Ingénierie & technologie des piscines'
+      description: 'Guides techniques sur les piscines drop-stitch — matériaux, méthodes de construction et procédés de fabrication.'
       icon: 'tabler:microscope'
       topics:
-        - 'Drop-stitch technology deep dive'
-        - 'Marine-grade PVC specifications'
-        - 'Fusion lamination vs adhesive bonding'
-        - 'Reinforced seam-band engineering'
-        - 'Pool valve types and pressure ratings'
-    - title: 'Pool Safety & Maintenance'
-      description: 'Essential safety knowledge for every pool owner — from supervision rules to water care and repair.'
+        - 'Analyse approfondie de la technologie drop-stitch'
+        - 'Spécifications du PVC de qualité marine'
+        - 'Lamination par fusion vs collage adhésif'
+        - 'Ingénierie des bandes de couture renforcées'
+        - 'Types de valves et pressions de service'
+    - title: 'Sécurité & entretien des piscines'
+      description: "Les connaissances de sécurité essentielles pour tout propriétaire de piscine — de la surveillance à l'entretien de l'eau et aux réparations."
       icon: 'tabler:shield'
       topics:
-        - 'Pool safety checklist and supervision rules'
-        - 'Water care and sanitation basics'
-        - 'Pool inflation PSI guide (5–6 PSI)'
-        - 'Pool storage and winter care'
-        - 'PVC repair techniques'
-    - title: 'Pool Setup & Water Care'
-      description: 'Setup routines, filtration schedules, and water chemistry for a season of clear water.'
+        - 'Checklist de sécurité et règles de surveillance'
+        - "Bases de l'entretien et de la désinfection de l'eau"
+        - 'Guide de gonflage en PSI (5–6 PSI)'
+        - 'Stockage et entretien hivernal'
+        - 'Techniques de réparation du PVC'
+    - title: "Installation & traitement de l'eau"
+      description: "Routines d'installation, plannings de filtration et chimie de l'eau pour une saison d'eau limpide."
       icon: 'tabler:droplet'
       topics:
-        - 'First setup: unbox to swim in 30 minutes'
-        - 'Sand filter pump operation and backwashing'
-        - 'Water testing and chemical balance'
-        - 'Algae prevention and troubleshooting'
-        - 'Thermal covers and heat retention'
-    - title: 'Pool Lifestyle & Family'
-      description: 'Getting the most from your pool — family fun, exercise, pets, and entertaining.'
+        - 'Première installation : du déballage à la baignade en 30 minutes'
+        - 'Fonctionnement de la pompe à filtre à sable et rinçage (backwash)'
+        - "Analyse de l'eau et équilibre chimique"
+        - 'Prévention et traitement des algues'
+        - 'Couvertures thermiques et rétention de chaleur'
+    - title: 'Vie de piscine & famille'
+      description: 'Tirer le meilleur de votre piscine — plaisir en famille, exercice, animaux et réceptions.'
       icon: 'tabler:heart'
       topics:
-        - 'Pool games and activities for kids'
-        - 'Water exercise and low-impact fitness'
-        - 'Pool time with dogs and pets'
-        - 'Moving your pool: storage between homes'
-        - 'Pool accessories and gear essentials'
-    - title: 'Pool Comparisons & References'
-      description: 'Side-by-side comparisons to help you make informed decisions.'
+        - 'Jeux et activités de piscine pour les enfants'
+        - 'Exercices aquatiques et fitness à faible impact'
+        - 'La piscine avec chiens et animaux'
+        - 'Déménager sa piscine : stockage entre deux logements'
+        - 'Accessoires et équipements essentiels'
+    - title: 'Comparatifs & références'
+      description: 'Des comparaisons côte à côte pour vous aider à décider en connaissance de cause.'
       icon: 'tabler:chart-bar'
       topics:
-        - 'Inflatable pool vs rigid pool — which is right for you?'
-        - 'PVC material grades explained'
-        - 'Single chamber vs multi-chamber construction'
-        - 'Pool wall heights explained (20 cm standard)'
-        - 'Digital printing vs in-mold graphics'
+        - 'Piscine gonflable vs rigide — laquelle est faite pour vous ?'
+        - 'Grades de PVC expliqués'
+        - 'Construction mono-compartiment vs multi-compartiments'
+        - 'Hauteurs de parois expliquées (standard 20 cm)'
+        - 'Impression numérique vs graphismes dans le moule'
 
 featured_guides:
-  tagline: 'Featured Guides'
-  title: 'Most popular knowledge resources'
+  tagline: 'Guides en vedette'
+  title: 'Les ressources les plus consultées'
   items:
-    - title: 'Pool Setup Guide'
+    - title: "Guide d'installation"
       href: '/guides/pool-setup-guide/'
-    - title: 'Inflatable vs Rigid Pools'
+    - title: 'Gonflables vs piscines rigides'
       href: '/compare/inflatable-vs-hardboard/'
-    - title: 'Water Safety Guide'
+    - title: "Guide de sécurité de l'eau"
       href: '/learn/water-safety/'
-    - title: 'Materials Reference'
+    - title: 'Référence matériaux'
       href: '/learn/materials/'
-    - title: 'Pool Buying Guide'
+    - title: "Guide d'achat"
       href: '/guides/choosing-a-drop-stitch-pool/'
-    - title: 'Pool Filtration Guide'
+    - title: 'Guide de la filtration'
       href: '/guides/pool-filtration-guide/'
-    - title: 'Pool Tech Center'
+    - title: 'Centre technique'
       href: '/research/'
-    - title: 'Pool Water Care'
+    - title: "Entretien de l'eau"
       href: '/guides/pool-water-care/'
-    - title: 'Winter Storage Guide'
+    - title: 'Guide de stockage hivernal'
       href: '/guides/pool-winter-storage/'
-    - title: 'Site Preparation Guide'
+    - title: 'Guide de préparation du terrain'
       href: '/guides/pool-site-preparation/'
 
 cta:
-  title: 'Start exploring'
-  subtitle: 'Dive into our knowledge base and get the information you need for your backyard pool.'
+  title: 'Commencez à explorer'
+  subtitle: "Plongez dans notre base de connaissances et trouvez les informations qu'il vous faut pour votre piscine de jardin."
   actions:
     - variant: primary
-      text: 'Browse all guides'
+      text: 'Parcourir tous les guides'
       href: '/academy/'
-    - text: 'Explore Knowledge Graph'
+    - text: 'Explorer le graphe de connaissances'
       href: '/knowledge/'
