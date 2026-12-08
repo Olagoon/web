@@ -1,103 +1,103 @@
 meta:
-  title: 'Pool Wholesale & Retail Partner Program | {SITE}'
-  description: 'Pool wholesale partner program for retailers and garden centres. Full product line, dropshipping options, competitive wholesale margins from 20–35%, and low MOQ to start.'
+  title: 'Venda por Grosso de Piscinas e Programa de Parceiros de Retalho | {SITE}'
+  description: 'Programa de parceiros de venda por grosso de piscinas para retalhistas e garden centers. Linha completa de produtos, opções de dropshipping, margens competitivas de venda por grosso de 20–35% e MOQ baixo para começar.'
 
 hero:
-  tagline: Retail Partners
-  title: 'Sell Premium Inflatable Pools<br />With Margins That Work'
-  subtitle: 'Become an OLagoon retail partner — carry the fastest-growing inflatable pool brand in your market with full wholesale pricing, dropshipping, professional marketing materials, and dedicated support.'
+  tagline: Parceiros de Retalho
+  title: 'Venda Piscinas Insufláveis Premium<br />Com Margens Que Funcionam'
+  subtitle: 'Torne-se parceiro de retalho OLagoon — comercialize a marca de piscinas insufláveis de crescimento mais rápido no seu mercado com preços completos de venda por grosso, dropshipping, materiais de marketing profissionais e apoio dedicado.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools displayed in a retail store
+    alt: Piscinas OLagoon em exposição numa loja de retalho
 
 margin_section:
-  title: 'Retail Margins & MOQ'
-  subtitle: 'Wholesale pricing tiers designed for retail profitability.'
+  title: 'Margens de Retalho e MOQ'
+  subtitle: 'Escalões de preços de venda por grosso desenhados para a rentabilidade do retalho.'
   items:
-    - tier: 'Basic Partner'
+    - tier: 'Parceiro Básico'
       discount: '20%'
-      moq: '500 units/yr'
-      margin_note: '~$200–350 profit per pool'
+      moq: '500 unidades/ano'
+      margin_note: '~200 $–350 $ de lucro por piscina'
       features:
-        - 'Access to full product line'
-        - 'Marketing materials package'
-        - 'Email support'
-        - 'Product catalog access'
-    - tier: 'Premium Partner'
+        - 'Acesso à linha completa de produtos'
+        - 'Pacote de materiais de marketing'
+        - 'Apoio por e-mail'
+        - 'Acesso ao catálogo de produtos'
+    - tier: 'Parceiro Premium'
       discount: '30%'
-      moq: '2,000+ units/yr'
-      margin_note: '~$350–650 profit per pool'
+      moq: '2 000+ unidades/ano'
+      margin_note: '~350 $–650 $ de lucro por piscina'
       features:
-        - 'Dedicated account manager'
-        - 'Exclusive territory protection'
-        - 'Custom marketing support'
-        - 'First access to new products'
-        - 'Staff training sessions'
-    - tier: 'Flagship Partner'
+        - 'Gestor de conta dedicado'
+        - 'Proteção de território exclusivo'
+        - 'Apoio de marketing personalizado'
+        - 'Primeiro acesso a novos produtos'
+        - 'Sessões de formação de pessoal'
+    - tier: 'Parceiro Flagship'
       discount: '35%+'
-      moq: '5,000+ units/yr'
-      margin_note: '~$650–1,200+ profit per pool'
+      moq: '5 000+ unidades/ano'
+      margin_note: '~650 $–1 200 $+ de lucro por piscina'
       features:
-        - 'Co-branded marketing campaigns'
-        - 'In-store display support'
-        - 'On-site staff training'
-        - 'Joint social media promotions'
-        - 'Priority production allocation'
+        - 'Campanhas de marketing co-branding'
+        - 'Apoio a exposição na loja'
+        - 'Formação de pessoal no local'
+        - 'Promoções conjuntas em redes sociais'
+        - 'Alocação prioritária de produção'
 
 product_line:
-  title: Complete Product Line
-  subtitle: 'A pool for every customer who walks through your door.'
+  title: Linha Completa de Produtos
+  subtitle: 'Uma piscina para cada cliente que atravessa a sua porta.'
   items:
     - name: The Compact Plunge
-      description: 'Entry price point — small patios and couples'
+      description: 'Preço de entrada — pátios pequenos e casais'
     - name: The Family Oasis
-      description: 'Best seller — the volume driver for most stores'
+      description: 'Best-seller — o motor de volume da maioria das lojas'
     - name: The Grand Lagoon
-      description: 'Premium statement piece — higher margin'
-    - name: Sand-Filter Pumps
-      description: 'Essential attachment — bundles with every pool'
-    - name: Covers & Ground Mats
-      description: 'Care add-ons with high attach rates'
-    - name: Entry Steps
-      description: 'Family safety upsell with strong margins'
+      description: 'Peça premium de destaque — margem mais elevada'
+    - name: Bombas de Filtro de Areia
+      description: 'Acessório essencial — combina com cada piscina'
+    - name: Coberturas e Tapetes de Solo
+      description: 'Extras de cuidado com taxas de anexação elevadas'
+    - name: Degraus de Entrada
+      description: 'Venda adicional de segurança familiar com margens fortes'
 
 catalog:
-  title: Retail Partner Resources
-  subtitle: 'Download our comprehensive retail partner kit.'
+  title: Recursos para Parceiros de Retalho
+  subtitle: 'Descarregue o nosso kit abrangente para parceiros de retalho.'
   items:
-    - name: '2026 Product Catalog'
-      desc: 'Full lineup with specs, pricing, and ordering information'
+    - name: 'Catálogo de Produtos 2026'
+      desc: 'Gama completa com especificações, preços e informações de encomenda'
       icon: 'tabler:file-text'
       link: '/resources/download-catalog/'
-    - name: 'Retail Partner Guide'
-      desc: 'Margin calculator, merchandising tips, and best practices'
+    - name: 'Guia do Parceiro de Retalho'
+      desc: 'Calculadora de margens, dicas de merchandising e boas práticas'
       icon: 'tabler:book'
       link: '/resources/download-catalog/'
-    - name: 'Marketing Asset Pack'
-      desc: 'Hi-res product photos, lifestyle images, and POS materials'
+    - name: 'Pacote de Ativos de Marketing'
+      desc: 'Fotos de produto em alta resolução, imagens de lifestyle e materiais de ponto de venda'
       icon: 'tabler:photo'
       link: '/media/'
 
 support:
-  title: Retail Partner Support
-  subtitle: 'Everything you need to sell confidently.'
+  title: Apoio ao Parceiro de Retalho
+  subtitle: 'Tudo o que precisa para vender com confiança.'
   items:
-    - 'High-res product images (professional photography)'
-    - 'Lifestyle photos for social media, website, and catalog'
-    - 'Marketing materials — posters, shelf talkers, banners'
-    - 'Product training videos for staff education'
-    - 'Social media content pack (weekly posts)'
-    - 'SEO-optimized product descriptions'
-    - 'Dropshipping option available — no inventory risk'
-    - 'Net 30 payment terms'
+    - 'Imagens de produto em alta resolução (fotografia profissional)'
+    - 'Fotografias de lifestyle para redes sociais, website e catálogo'
+    - 'Materiais de marketing — cartazes, shelf talkers, banners'
+    - 'Vídeos de formação de produtos para a educação do pessoal'
+    - 'Pacote de conteúdos para redes sociais (publicações semanais)'
+    - 'Descrições de produto otimizadas para SEO'
+    - 'Opção de dropshipping disponível — sem risco de inventário'
+    - 'Condições de pagamento Net 30'
 
 cta:
-  title: 'Ready to become an OLagoon retail partner?'
-  subtitle: 'Apply for partnership or download our retail catalog to get started.'
+  title: 'Pronto para se tornar parceiro de retalho OLagoon?'
+  subtitle: 'Candidate-se à parceria ou descarregue o nosso catálogo de retalho para começar.'
   actions:
-    - text: 'Apply for Partnership'
+    - text: 'Candidatar-se à Parceria'
       href: '/contact/?partner=retail'
       variant: 'primary'
-    - text: 'Download Retail Catalog'
+    - text: 'Descarregar o Catálogo de Retalho'
       href: '/resources/download-catalog/'
       variant: 'secondary'

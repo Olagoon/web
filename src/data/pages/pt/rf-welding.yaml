@@ -1,89 +1,89 @@
 meta:
-  title: 'RF Welding Center — Dielectric Bonding for Airtight Seams | {SITE}'
-  description: 'Radio-frequency welding technology delivering compliant airtight seams. Peel testing, air-retention validation, and custom seam specifications.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Centro de Soldadura RF — Ligação Dielétrica para Costuras Estanques | {SITE}'
+  description: 'Tecnologia de soldadura por radiofrequência que entrega costuras estanques conformes. Testes de descascamento, validação de retenção de ar e especificações de costura personalizadas.'
+back_text: 'Voltar ao Centro de I&D'
+home_label: 'Início'
 
 hero:
   tagline: 'Lab 03'
-  title: 'RF Welding Center'
-  subtitle: 'Dielectric bonding technology for welds that hold under pressure'
+  title: 'Centro de Soldadura RF'
+  subtitle: 'Tecnologia de ligação dielétrica para soldaduras que resistem sob pressão'
   image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-  image_alt: 'OLagoon RF welding dielectric bonding process'
+  image_alt: 'Processo de ligação dielétrica por soldadura RF da OLagoon'
 
-intro: 'An inflatable pool is only as reliable as its seams. A single weak weld can compromise an entire chamber — and in a filled pool, a chamber failure is not an inconvenience; it is a safety hazard. At OLagoon, we have invested in a dedicated Radio-Frequency (RF) Welding Center that combines industrial-grade dielectric welding presses with rigorous process control and post-weld testing. Every seam we produce is documented, traceable, and certified to meet or exceed the requirements of EN 16582-1 and EN 16582-3 — the European standards for domestic above-ground swimming pools.'
+intro: 'Uma piscina insuflável é tão fiável quanto as suas costuras. Uma única soldadura fraca pode comprometer uma câmara inteira — e, numa piscina cheia, uma falha de câmara não é um inconveniente; é um risco de segurança. Na OLagoon, investimos num Centro de Soldadura por Radiofrequência (RF) dedicado que combina prensas de soldadura dielétrica de grau industrial com um rigoroso controlo de processos e testes pós-soldadura. Cada costura que produzimos é documentada, rastreável e certificada como cumprindo ou excedendo os requisitos da EN 16582-1 e da EN 16582-3 — as normas europeias para piscinas domésticas de superfície.'
 
 content_html: |
-  <h2>The science behind the seam</h2>
-  <p>RF welding uses high-frequency electromagnetic energy (typically 27.12 MHz) to excite the polar molecules within PVC-coated fabric, generating heat precisely at the material interface. Unlike hot-air or hot-wedge welding, RF welding creates a true molecular bond — the two fabric layers fuse into a single homogeneous material at the weld zone, producing a joint that is as strong as the parent material itself.</p>
+  <h2>A ciência por trás da costura</h2>
+  <p>A soldadura RF usa energia eletromagnética de alta frequência (tipicamente 27,12 MHz) para excitar as moléculas polares dentro do tecido revestido de PVC, gerando calor precisamente na interface do material. Ao contrário da soldadura por ar quente ou por cunha quente, a soldadura RF cria uma verdadeira ligação molecular — as duas camadas de tecido fundem-se num único material homogéneo na zona de soldadura, produzindo uma junta tão forte quanto o material de origem.</p>
 
-  <h2>Welding equipment and process control</h2>
-  <p>Our welding centre is equipped with:</p>
+  <h2>Equipamento de soldadura e controlo de processos</h2>
+  <p>O nosso centro de soldadura está equipado com:</p>
   <table>
-    <thead><tr><th>Machine</th><th>Power / Capacity</th><th>Application</th></tr></thead>
+    <thead><tr><th>Máquina</th><th>Potência / Capacidade</th><th>Aplicação</th></tr></thead>
     <tbody>
-      <tr><td>Dielectric RF press 1</td><td>15 kW, platen 2000 × 600 mm</td><td>Main longitudinal seams, seam-band-to-wall joints</td></tr>
-      <tr><td>Dielectric RF press 2</td><td>10 kW, platen 1500 × 500 mm</td><td>Baffle welds, seam-band closure joints, valve patches</td></tr>
-      <tr><td>CNC controlled RF welder</td><td>8 kW, XY table 2500 × 1200 mm</td><td>Curved seams, logo/panel embossing, precision patchwork</td></tr>
-      <tr><td>Hot-wedge automatic welder</td><td>Variable temperature, 1.2 m/min max</td><td>Backup method for thick PVC seam-band fabric and repair work</td></tr>
+      <tr><td>Prensa dielétrica RF 1</td><td>15 kW, platen 2000 × 600 mm</td><td>Costuras longitudinais principais, juntas faixa-de-costura-parede</td></tr>
+      <tr><td>Prensa dielétrica RF 2</td><td>10 kW, platen 1500 × 500 mm</td><td>Soldaduras de defletores, juntas de fecho de faixas de costura, remendos de válvulas</td></tr>
+      <tr><td>Soldadora RF controlada por CNC</td><td>8 kW, mesa XY 2500 × 1200 mm</td><td>Costuras curvas, gravação de logótipos/painéis, remendos de precisão</td></tr>
+      <tr><td>Soldadora automática por cunha quente</td><td>Temperatura variável, máx. 1,2 m/min</td><td>Método de backup para tecido espesso de faixas de costura em PVC e trabalhos de reparação</td></tr>
     </tbody>
   </table>
-  <p>Every RF press is equipped with closed-loop temperature and pressure monitoring. Weld parameters — power, press time, cooling time, electrode pressure — are programmed per material type and recorded in our Manufacturing Execution System (MES) for full traceability.</p>
+  <p>Cada prensa RF está equipada com monitorização de temperatura e pressão em circuito fechado. Os parâmetros de soldadura — potência, tempo de prensagem, tempo de arrefecimento, pressão do elétrodo — são programados por tipo de material e registados no nosso Sistema de Execução de Fabrico (MES) para total rastreabilidade.</p>
 
-  <h2>Weld quality tests — every seam, every pool</h2>
-  <p>Weld integrity is verified through a mandatory four-test protocol:</p>
+  <h2>Testes de qualidade de soldadura — cada costura, cada piscina</h2>
+  <p>A integridade das soldaduras é verificada através de um protocolo obrigatório de quatro testes:</p>
   <ol>
-    <li><strong>Visual inspection</strong> — 100 % of seams are visually inspected for burn-through, misalignment, contamination, or incomplete fusion. Reject rate threshold: 0.5 % of linear metres.</li>
-    <li><strong>Peel test</strong> — A 25 mm wide strip is cut from a test coupon welded with each production batch. Minimum peel force: 120 N/25 mm for PVC 1100 dtex.</li>
-    <li><strong>Air-retention test</strong> — Every completed chamber is pressurised to 1.5 × working pressure and held for 30 minutes. Pressure drop must not exceed 2 %.</li>
-    <li><strong>Thermal cycling test</strong> — Sample coupons are cycled from -20 °C to +60 °C for 50 cycles, then peel-tested again. Acceptable strength loss: &lt; 10 %.</li>
+    <li><strong>Inspeção visual</strong> — 100 % das costuras são inspecionadas visualmente quanto a queimaduras, desalinhamento, contaminação ou fusão incompleta. Limiar de taxa de rejeição: 0,5 % dos metros lineares.</li>
+    <li><strong>Teste de descascamento</strong> — É cortada uma tira de 25 mm de um cupom de teste soldado com cada lote de produção. Força mínima de descascamento: 120 N/25 mm para PVC 1100 dtex.</li>
+    <li><strong>Teste de retenção de ar</strong> — Cada câmara concluída é pressurizada a 1,5 × a pressão de trabalho e mantida durante 30 minutos. A queda de pressão não pode exceder 2 %.</li>
+    <li><strong>Teste de ciclagem térmica</strong> — Cupons de amostra são ciclagem de -20 °C a +60 °C durante 50 ciclos e, em seguida, novamente testados ao descascamento. Perda de resistência aceitável: &lt; 10 %.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Peel Strength Comparison — RF vs Hot-Air Welding (PVC 1100 dtex)</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Comparação de Força de Descascamento — RF vs Ar Quente (PVC 1100 dtex)</p>
     <div class="space-y-3">
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">RF Weld</span>
+        <span class="w-24 text-xs font-medium">Soldadura RF</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">184 N</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Hot-Air</span>
+        <span class="w-24 text-xs font-medium">Ar quente</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">130 N</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Min</span>
+        <span class="w-24 text-xs font-medium">Mínimo</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-green-500 rounded" style="width:48%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">96 N</span>
       </div>
     </div>
-    <p class="text-xs text-gray-400 mt-2">RF welding consistently achieves 90-95 % of parent-material strength, well above the minimum.</p>
+    <p class="text-xs text-gray-400 mt-2">A soldadura RF atinge consistentemente 90–95 % da resistência do material de origem, bem acima do mínimo.</p>
   </div>
 
-  <h2>Professional expertise</h2>
-  <p>Our welding team is led by a senior process engineer with 11 years of experience in dielectric welding of coated textiles. Each operator completes a 6-month in-house certification programme before being allowed to work on production seams. Recertification is required annually, including a practical weld test evaluated against our internal Grade-A standard (peel strength ≥ 160 N/25 mm).</p>
+  <h2>Competência profissional</h2>
+  <p>A nossa equipa de soldadura é liderada por um engenheiro de processos sénior com 11 anos de experiência em soldadura dielétrica de têxteis revestidos. Cada operador completa um programa de certificação interno de 6 meses antes de poder trabalhar em costuras de produção. É exigida recertificação anual, incluindo um teste prático de soldadura avaliado face ao nosso padrão interno de Grau A (resistência ao descascamento ≥ 160 N/25 mm).</p>
 
-  <h2>Custom welding solutions for unique requirements</h2>
-  <p>We understand that one welding specification does not fit every application. Our RF Welding Center routinely develops custom seam configurations for clients with special requirements:</p>
+  <h2>Soluções de soldadura personalizadas para requisitos únicos</h2>
+  <p>Compreendemos que uma única especificação de soldadura não serve todas as aplicações. O nosso Centro de Soldadura RF desenvolve rotineiramente configurações de costura personalizadas para clientes com requisitos especiais:</p>
   <ul>
-    <li><strong>Multi-layer reinforcement patches</strong> — for high-wear areas such as the wall corners and entry points, we develop multi-pass RF welds that integrate a wear-resistant outer layer without compromising flexibility.</li>
-    <li><strong>Conductive or RF-opaque seams</strong> — for specialty applications requiring electromagnetic shielding, we weld in conductive mesh layers within the seam stack-up.</li>
-    <li><strong>Colour-change panel welding</strong> — dual-colour fabric panels (e.g. orange wall + grey floor) welded with a concealed overlap to maintain brand aesthetics without a visible join line.</li>
+    <li><strong>Remendos de reforço multicamada</strong> — para zonas de grande desgaste, como os cantos das paredes e pontos de entrada, desenvolvemos soldaduras RF de múltiplas passagens que integram uma camada exterior resistente ao desgaste sem comprometer a flexibilidade.</li>
+    <li><strong>Costuras condutoras ou RF-opacas</strong> — para aplicações especiais que exigem blindagem eletromagnética, soldamos camadas de malha condutora dentro do empilhamento da costura.</li>
+    <li><strong>Soldadura de painéis com mudança de cor</strong> — painéis de tecido bicolor (ex.: parede laranja + fundo cinzento) soldados com uma sobreposição dissimulada para manter a estética da marca sem uma linha de junção visível.</li>
   </ul>
 
-  <h2>Our commitment to you</h2>
-  <p>Every pool we deliver carries our weld-quality guarantee: if any seam fails in normal service within the warranty period, we repair or replace the affected chamber at no cost, and a root-cause investigation is performed to prevent recurrence. This is not simply a warranty — it is a commitment to continuous improvement driven by real-world operational data.</p>
-  <p>When you choose OLagoon, you are choosing seams that are engineered, tested, and documented — not just welded. That is the difference between a pool that holds water and a pool that holds up season after season.</p>
+  <h2>O nosso compromisso consigo</h2>
+  <p>Cada piscina que entregamos transporta a nossa garantia de qualidade de soldadura: se qualquer costura falhar em serviço normal dentro do período de garantia, reparamos ou substituímos a câmara afetada sem custos, e é realizada uma investigação de causa raiz para prevenir a recorrência. Não é simplesmente uma garantia — é um compromisso com a melhoria contínua orientada por dados operacionais reais.</p>
+  <p>Quando escolhe a OLagoon, está a escolher costuras que são projetadas, testadas e documentadas — não apenas soldadas. Essa é a diferença entre uma piscina que retém a água e uma piscina que aguenta época após época.</p>
 
 cta:
-  title: 'Discuss your welding requirements'
-  subtitle: 'Custom seam specifications, material compatibility, or process validation.'
-  button_text: 'Contact our welding team'
+  title: 'Discuta os seus requisitos de soldadura'
+  subtitle: 'Especificações de costura personalizadas, compatibilidade de materiais ou validação de processos.'
+  button_text: 'Contactar a nossa equipa de soldadura'
   button_link: /contact/

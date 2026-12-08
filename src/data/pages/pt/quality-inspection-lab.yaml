@@ -1,120 +1,120 @@
 meta:
-  title: 'Quality & Inspection Lab — ISO-Compliant pool Testing & Certification | {SITE}'
-  description: 'Independent quality verification for inflatable pools. Tensile testing, air-retention cycling, seam peel tests, and material certification. Contact our quality lab for third-party testing.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Laboratório de Qualidade e Inspeção — Testes e Certificação ISO de Piscinas | {SITE}'
+  description: 'Verificação independente da qualidade de piscinas insufláveis. Testes de tração, ciclos de retenção de ar, testes de descascamento de costuras e certificação de materiais. Contacte o nosso laboratório de qualidade para testes por terceiros.'
+back_text: 'Voltar ao Centro de I&D'
+home_label: 'Início'
 
 hero:
   tagline: 'Lab 06'
-  title: 'Quality & Inspection Lab'
-  subtitle: 'Independent verification — every test passed before delivery'
+  title: 'Laboratório de Qualidade e Inspeção'
+  subtitle: 'Verificação independente — cada teste aprovado antes da entrega'
   image: 'https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp'
-  image_alt: 'OLagoon quality inspection laboratory UV testing'
+  image_alt: 'Testes UV no laboratório de inspeção de qualidade OLagoon'
 
-intro: 'Every pool that leaves our workshop carries the certification that it has passed a defined set of quality inspections and material tests. Our Quality & Inspection Lab is an independent function within the organisation — it reports directly to the managing director, not to production — ensuring that no commercial pressure can compromise the inspection gate. If a material batch or a completed pool does not meet the published specification, the lab has the authority to halt shipment until the non-conformance is resolved.'
+intro: 'Cada piscina que sai da nossa oficina transporta a certificação de que passou por um conjunto definido de inspeções de qualidade e testes de materiais. O nosso Laboratório de Qualidade e Inspeção é uma função independente dentro da organização — reporta diretamente ao diretor-geral, não à produção — garantindo que nenhuma pressão comercial pode comprometer o controlo de inspeção. Se um lote de material ou uma piscina concluída não cumpre a especificação publicada, o laboratório tem autoridade para interromper a expedição até que a não conformidade seja resolvida.'
 
 content_html: |
-  <h2>Trust, but verify</h2>
-  <p>The lab operates under a quality management system aligned with principles, and our test methods are based on ISO, ASTM, and EN standards wherever applicable. We maintain detailed records of every test performed, creating a complete traceability chain from raw material receipt to final pool delivery.</p>
+  <h2>Confiar, mas verificar</h2>
+  <p>O laboratório opera sob um sistema de gestão da qualidade alinhado com princípios reconhecidos, e os nossos métodos de teste baseiam-se em normas ISO, ASTM e EN sempre que aplicável. Mantemos registos detalhados de cada teste realizado, criando uma cadeia completa de rastreabilidade desde a receção da matéria-prima até à entrega final da piscina.</p>
 
-  <h2>Test equipment and capabilities</h2>
+  <h2>Equipamento de testes e capacidades</h2>
   <table>
-    <thead><tr><th>Equipment</th><th>Tests Performed</th><th>Standard / Method</th></tr></thead>
+    <thead><tr><th>Equipamento</th><th>Testes Realizados</th><th>Norma / Método</th></tr></thead>
     <tbody>
-      <tr><td>Universal testing machine (50 kN)</td><td>Tensile strength (fabric), peel resistance (seams), tear propagation</td><td>ISO 1421, ISO 4674</td></tr>
-      <tr><td>Air-retention test rig (programmable)</td><td>1000-cycle inflation/deflation endurance, 30 min pressure-hold test</td><td>EN 16582-1 (internal)</td></tr>
-      <tr><td>Seam-peel jig (motorised 180° peel)</td><td>Weld and glued-seam peel strength at 100 mm/min</td><td>ISO 1421 / ASTM D1876</td></tr>
-      <tr><td>Hydrostatic head tester</td><td>Water penetration resistance of fabric (0–1000 mbar)</td><td>ISO 811</td></tr>
-      <tr><td>Digital thickness gauge &amp; micrometre</td><td>Fabric thickness, seam wall thickness, adhesive-film thickness</td><td>ISO 2286-3</td></tr>
-      <tr><td>Environmental chamber</td><td>Temperature conditioning (-40 °C to +80 °C) for cold-crack and heat-ageing tests</td><td>ISO 188, ISO 4675</td></tr>
-      <tr><td>Colour spectrophotometer</td><td>Delta-E colour measurement after UV exposure</td><td>ISO 105-A05 / ASTM D2244</td></tr>
+      <tr><td>Máquina universal de testes (50 kN)</td><td>Resistência à tração (tecido), resistência ao descascamento (costuras), propagação de rasgão</td><td>ISO 1421, ISO 4674</td></tr>
+      <tr><td>Bancada de teste de retenção de ar (programável)</td><td>Resistência de 1000 ciclos de insuflação/desinsuflação, teste de retenção de pressão de 30 min</td><td>EN 16582-1 (interno)</td></tr>
+      <tr><td>Suporte de descascamento de costuras (descascamento motorizado a 180°)</td><td>Resistência ao descascamento de costuras soldadas e coladas a 100 mm/min</td><td>ISO 1421 / ASTM D1876</td></tr>
+      <tr><td>Testador de coluna hidrostática</td><td>Resistência à penetração de água do tecido (0–1000 mbar)</td><td>ISO 811</td></tr>
+      <tr><td>Medidor de espessura digital &amp; micrómetro</td><td>Espessura do tecido, espessura da parede das costuras, espessura do filme adesivo</td><td>ISO 2286-3</td></tr>
+      <tr><td>Câmara ambiental</td><td>Condicionamento de temperatura (-40 °C a +80 °C) para testes de fendilhamento a frio e envelhecimento térmico</td><td>ISO 188, ISO 4675</td></tr>
+      <tr><td>Espectrofotómetro de cor</td><td>Medição de cor Delta-E após exposição UV</td><td>ISO 105-A05 / ASTM D2244</td></tr>
     </tbody>
   </table>
 
-  <h2>The inspection gates — from material to delivery</h2>
-  <p>Every pool follows a defined quality plan with mandatory inspection points. No pool can skip a gate; each gate must be signed off by a quality inspector before the next production stage begins.</p>
+  <h2>Os controlos de inspeção — do material à entrega</h2>
+  <p>Cada piscina segue um plano de qualidade definido com pontos de inspeção obrigatórios. Nenhuma piscina pode saltar um controlo; cada controlo deve ser assinado por um inspetor de qualidade antes de a etapa seguinte de produção começar.</p>
 
   <div class="not-prose my-8">
     <div class="relative">
       <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-blue-200 dark:bg-blue-800"></div>
       <div class="space-y-6 relative">
         <div class="flex gap-4">
-          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gate 1</div>
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Controlo 1</div>
           <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
-            <p class="text-sm font-semibold">Incoming material inspection</p>
-            <p class="text-xs text-gray-500 mt-1">Fabric batch, adhesive batch, hardware — all checked against incoming specification before release to production.</p>
+            <p class="text-sm font-semibold">Inspeção de material à entrada</p>
+            <p class="text-xs text-gray-500 mt-1">Lote de tecido, lote de adesivo, ferragens — todos verificados face à especificação de entrada antes da libertação para produção.</p>
           </div>
         </div>
         <div class="flex gap-4">
-          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gate 2</div>
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Controlo 2</div>
           <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
-            <p class="text-sm font-semibold">In-process weld inspection</p>
-            <p class="text-xs text-gray-500 mt-1">First-off weld coupon tested (peel + visual) at start of each production shift.</p>
+            <p class="text-sm font-semibold">Inspeção de soldadura em processo</p>
+            <p class="text-xs text-gray-500 mt-1">Cupom de primeira soldadura testado (descascamento + visual) no início de cada turno de produção.</p>
           </div>
         </div>
         <div class="flex gap-4">
-          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gate 3</div>
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Controlo 3</div>
           <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
-            <p class="text-sm font-semibold">Chamber air test</p>
-            <p class="text-xs text-gray-500 mt-1">Each chamber pressurised to 1.5 x working pressure, held 30 min. Data logged per serial number.</p>
+            <p class="text-sm font-semibold">Teste de ar das câmaras</p>
+            <p class="text-xs text-gray-500 mt-1">Cada câmara pressurizada a 1,5 x a pressão de trabalho, mantida 30 min. Dados registados por número de série.</p>
           </div>
         </div>
         <div class="flex gap-4">
-          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gate 4</div>
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Controlo 4</div>
           <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
-            <p class="text-sm font-semibold">Pre-delivery inspection</p>
-            <p class="text-xs text-gray-500 mt-1">Complete pool inspected: all fasteners torqued, fittings functional, no cosmetic defects. 100-point checklist.</p>
+            <p class="text-sm font-semibold">Inspeção pré-expedição</p>
+            <p class="text-xs text-gray-500 mt-1">Piscina completa inspecionada: todos os fixadores apertados, acessórios funcionais, sem defeitos cosméticos. Lista de verificação de 100 pontos.</p>
           </div>
         </div>
         <div class="flex gap-4">
-          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gate 5</div>
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Controlo 5</div>
           <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
-            <p class="text-sm font-semibold">Final certification</p>
-            <p class="text-xs text-gray-500 mt-1">Test reports compiled, inspection records reviewed, Certificate of Conformance issued.</p>
+            <p class="text-sm font-semibold">Certificação final</p>
+            <p class="text-xs text-gray-500 mt-1">Relatórios de teste compilados, registos de inspeção revistos, Certificado de Conformidade emitido.</p>
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <h2>Key quality metrics (2025 rolling average)</h2>
+  <h2>Métricas de qualidade chave (média móvel de 2025)</h2>
   <div class="not-prose my-8 grid grid-cols-2 md:grid-cols-4 gap-4">
     <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
-      <span class="block text-2xl font-bold text-blue-600">99.7 %</span>
-      <span class="text-xs text-gray-500">First-pass yield (fabric batch)</span>
+      <span class="block text-2xl font-bold text-blue-600">99,7 %</span>
+      <span class="text-xs text-gray-500">Rendimento de primeira passagem (lote de tecido)</span>
     </div>
     <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
-      <span class="block text-2xl font-bold text-blue-600">&lt; 0.2 %</span>
-      <span class="text-xs text-gray-500">Weld reject rate (linear metre)</span>
+      <span class="block text-2xl font-bold text-blue-600">&lt; 0,2 %</span>
+      <span class="text-xs text-gray-500">Taxa de rejeição de soldadura (metro linear)</span>
     </div>
     <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
       <span class="block text-2xl font-bold text-blue-600">100 %</span>
-      <span class="text-xs text-gray-500">Chambers air-tested before assembly</span>
+      <span class="text-xs text-gray-500">Câmaras testadas ao ar antes da montagem</span>
     </div>
     <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
       <span class="block text-2xl font-bold text-blue-600">EN 16582-1/-3</span>
-      <span class="text-xs text-gray-500">Pool safety standard compliance</span>
+      <span class="text-xs text-gray-500">Conformidade com a norma de segurança de piscinas</span>
     </div>
   </div>
 
-  <h2>Our quality team</h2>
-  <p>The lab is staffed by a quality manager (10 years in marine QA, ASQ Certified Quality Engineer), two quality inspectors (each with Level 2 NDT certification in visual testing), and a materials technician responsible for all physical testing. The team undergoes annual proficiency testing through an independent third-party provider to ensure that our test results remain accurate and reproducible.</p>
+  <h2>A nossa equipa de qualidade</h2>
+  <p>O laboratório é composto por um gestor de qualidade (10 anos em QA marítima, Engenheiro de Qualidade Certificado ASQ), dois inspetores de qualidade (cada um com certificação NDT Nível 2 em testes visuais) e um técnico de materiais responsável por todos os testes físicos. A equipa é submetida anualmente a testes de proficiência através de um fornecedor independente por terceiros, para garantir que os nossos resultados de teste se mantenham precisos e reprodutíveis.</p>
 
-  <h2>Independent testing for clients</h2>
-  <p>Our Quality &amp; Inspection Lab is available for independent testing services. If you need to verify a fabric specification, validate a new adhesive system, or obtain a third-party test report for a procurement qualification, we can perform the tests to the applicable standard and issue a certified test report.</p>
-  <p>Examples of recent third-party testing work:</p>
+  <h2>Testes independentes para clientes</h2>
+  <p>O nosso Laboratório de Qualidade &amp; Inspeção está disponível para serviços de testes independentes. Se precisar de verificar uma especificação de tecido, validar um novo sistema adesivo ou obter um relatório de teste por terceiros para uma qualificação de aquisição, podemos realizar os testes segundo a norma aplicável e emitir um relatório de teste certificado.</p>
+  <p>Exemplos de trabalhos recentes de testes por terceiros:</p>
   <ul>
-    <li>Peel-strength comparison of five competitive adhesive film products for a European institutional procurement programme.</li>
-    <li>Accelerated ageing study (UV + thermal cycling) for a new orange-pigmented PVC formulation, with regular interim measurements at 500 h intervals.</li>
-    <li>Air-retention validation of 50 prototype baffle valves for a new high-pressure chamber design.</li>
+    <li>Comparação de resistência ao descascamento de cinco filmes adesivos concorrentes para um programa institucional de aquisição europeu.</li>
+    <li>Estudo de envelhecimento acelerado (UV + ciclagem térmica) para uma nova formulação de PVC pigmentada de laranja, com medições intercalares regulares a intervalos de 500 h.</li>
+    <li>Validação de retenção de ar de 50 válvulas de deflector protótipo para um novo desenho de câmara de alta pressão.</li>
   </ul>
 
-  <h2>Our commitment to you</h2>
-  <p>When you receive an OLagoon pool, you also receive its quality dossier — a compiled record of the test results that apply to your specific pool. Fabric batch certificate, weld peel tests, chamber air-test logs, and pre-delivery inspection checklist. Every number is traceable. Every inspector is identified. This is not just paperwork — it is our promise that what we delivered is what we specified.</p>
-  <p>If you ever have a quality concern, you can contact the lab directly — the contact details are printed on your certificate of conformance. We take every query seriously and commit to a formal investigation within 48 hours.</p>
+  <h2>O nosso compromisso consigo</h2>
+  <p>Quando recebe uma piscina OLagoon, recebe também o seu dossiê de qualidade — um registo compilado dos resultados de teste aplicáveis à sua piscina específica. Certificado do lote de tecido, testes de descascamento de soldaduras, registos de teste de ar das câmaras e lista de verificação de inspeção pré-expedição. Cada número é rastreável. Cada inspetor é identificado. Não se trata apenas de papelada — é a nossa promessa de que o que entregámos é o que especificámos.</p>
+  <p>Se alguma vez tiver uma preocupação de qualidade, pode contactar o laboratório diretamente — os contactos estão impressos no seu certificado de conformidade. Levamos a sério todas as consultas e comprometemo-nos a uma investigação formal dentro de 48 horas.</p>
 
 cta:
-  title: 'Need independent testing or quality verification?'
-  subtitle: 'Our lab accepts third-party testing work — contact us with your requirements.'
-  button_text: 'Contact the quality lab'
+  title: 'Precisa de testes independentes ou verificação de qualidade?'
+  subtitle: 'O nosso laboratório aceita trabalhos de teste por terceiros — contacte-nos com os seus requisitos.'
+  button_text: 'Contactar o laboratório de qualidade'
   button_link: /contact/

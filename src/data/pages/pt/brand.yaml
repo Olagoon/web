@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'A Marca OLagoon — Engenharia de Piscinas e Parceria | {SITE}'
+  description: 'OLagoon: uma marca de piscinas insufláveis em parceria com marcas de lazer, distribuidores, clubes de natação e empresas através de coleções co-brand, marca própria e programas de distribuição por país.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'marca OLagoon'
+    - 'marca de piscinas insufláveis'
+    - 'fabricante de piscinas na China'
 hero:
-  tagline: Brand
+  tagline: Marca
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Desempenho Oceânico para Cada Surfista
+  cta: Explorar Equipamento →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Explorar Piscinas
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Posicionamento
+  subtitle: Desempenho Oceânico para Cada Surfista
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Produtos
+  cta: Todos os Produtos →
   cta_link: /products/
 
 global_section:
   tagline: Global
-  title: Available in {count} Regions
+  title: Disponível em {count} Regiões
 
 social_section:
   tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  title: O que os surfistas estão a ler
+  read_guide: Ler guia →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Comece a sua jornada no oceano
+  subtitle: Cada produto com certificação CE. Coberto por garantia. Projetado para jardins reais.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: Sobre {BRAND}
