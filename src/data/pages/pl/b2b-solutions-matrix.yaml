@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'Macierz rozwiązań B2B | {SITE}'
+  description: 'Kompletna macierz rozwiązań B2B OLagoon obejmująca 12 typów klientów — od założycieli startupów outdoorowych po operatorów kolonii letnich.'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: Rozwiązania B2B
+  title: '12 rozwiązań B2B<br />dopasowanych do Twojego biznesu'
+  subtitle: 'Od założycieli startupów po globalnych dystrybutorów — znajdź dokładnie to rozwiązanie OLagoon, które zaprojektowano dla Twojego modelu biznesowego, branży i celów.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: Fabryka i zakład produkcyjny OLagoon
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: Macierz rozwiązań dla klientów
+  subtitle: 'Każdy typ klienta, jego kluczowa potrzeba i strona rozwiązania OLagoon zaprojektowana specjalnie dla niego.'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: Założyciel startupu outdoorowego
+      need: Budowanie marki
+      solutionPage: Zbuduj markę basenów
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: Menedżer istniejącej marki outdoorowej
+      need: Ekspansja marki outdoorowej
+      solutionPage: Rozbuduj portfel marki outdoorowej
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: Przedsiębiorca e-commerce
+      need: Wzrost w e-commerce
+      solutionPage: Rozwój marki basenów w e-commerce
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: Operator ośrodka wellness i spa
+      need: Programy wellness
+      solutionPage: Program basenowy wellness i spa
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: Operator najmu i eventów
+      need: Operacje najmu
+      solutionPage: Trwała flota basenów do najmu
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: Operator kurortu i hotelu
+      need: Udogodnienia dla gości
+      solutionPage: Pakiet basenowy dla kurortu
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: Szkoła pływania i program akwatyczny
+      need: Szkolenie i edukacja
+      solutionPage: Program basenowy dla szkoły pływania
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: Operator luksusowych willi i najmu wakacyjnego
+      need: Premium doświadczenie gości
+      solutionPage: Pakiet basenowy dla luksusowej willi
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: Kupujący sieci detalicznej
+      need: Kanał detaliczny
+      solutionPage: Program marki własnej w detalu
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: Dystrybutor regionalny i partner łańcucha dostaw
+      need: Dystrybucja regionalna
+      solutionPage: Regionalny partner OEM i łańcucha dostaw
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: Agencja eventów firmowych i aktywacji
+      need: Eventy firmowe
+      solutionPage: Firmowy pakiet basenowy na eventy
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: Operator kolonii i programów młodzieżowych
+      need: Programy młodzieżowe
+      solutionPage: Pakiet basenowy dla kolonii letnich
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: 'Nie wiesz, które rozwiązanie pasuje do Twojego biznesu?'
+  subtitle: 'Opisz swój projekt naszemu zespołowi B2B, a my rekomendujemy odpowiednią konfigurację i wycenę.'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: Porozmawiaj z zespołem B2B
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: Pobierz katalog
       href: /resources/download-catalog/

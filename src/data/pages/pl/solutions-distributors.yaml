@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'Program partnerski hurtowej dystrybucji basenów | {SITE}'
+  description: 'Dołącz do globalnej sieci hurtowej dystrybucji basenów OLagoon. Wyłączne terytoria, kompletny portfel produktów basenów dmuchanych, konkurencyjne ceny hurtowe i dedykowane zarządzanie kontami w ponad 50 krajach.'
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: Dystrybutorzy
+  title: 'Dołącz do naszej globalnej<br />sieci dystrybucji'
+  subtitle: 'Program partnerski hurtowej dystrybucji basenów z wyłącznymi terytoriami, kompletnym portfelem produktów basenów dmuchanych i wsparciem światowej klasy. OLagoon wysyła do ponad 50 krajów — szukamy uznanych dystrybutorów artykułów outdoorowych i rekreacyjnych.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: Spotkanie zespołu projektowego i inżynieryjnego basenów OLagoon
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: Co otrzymują dystrybutorzy
+  subtitle: 'Wszystko, czego potrzebujesz, aby odnieść sukces na swoim rynku.'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'Wyłączne prawa terytorialne'
+    - 'Kompletny katalog produktów (baseny, akcesoria, części)'
+    - 'Konkurencyjne ceny hurtowe'
+    - 'Materiały marketingowe i sprzedażowe (tłumaczone)'
+    - 'Program szkoleniowy (produkt, sprzedaż, konserwacja)'
+    - 'Wsparcie targowe'
+    - 'Program próbek'
+    - 'Możliwość drop-shippingu'
+    - 'Dedykowany opiekun konta dystrybutora'
+    - '45-60-dniowe warunki płatności'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: Obecna dystrybucja
+  subtitle: 'OLagoon obsługuje obecnie te rynki bezpośrednio.'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
-    - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
+    - name: Europa
+      countries: 'Francja, Niemcy, Wielka Brytania, Hiszpania, Włochy, Holandia, Szwecja, Norwegia, Polska, Grecja'
+    - name: Azja
+      countries: 'Japonia, Korea Południowa, Chiny, Tajlandia, Singapur'
+    - name: Bliski Wschód
+      countries: 'ZEA, Arabia Saudyjska'
+    - name: Ameryki
+      countries: 'USA, Kanada, Brazylia, Meksyk'
     - name: Oceania
-      countries: 'Australia, New Zealand'
-    - name: Africa
-      countries: 'South Africa, Morocco'
+      countries: 'Australia, Nowa Zelandia'
+    - name: Afryka
+      countries: 'Republika Południowej Afryki, Maroko'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'Gotowy zostać dystrybutorem?'
+  subtitle: 'Złóż wniosek o nasz program dystrybucyjny lub pobierz zestaw informacyjny dla dystrybutorów.'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'Złóż wniosek o program dystrybucyjny'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'Pobierz zestaw dystrybutora'
       href: '/resources/download-catalog/'
       variant: 'secondary'

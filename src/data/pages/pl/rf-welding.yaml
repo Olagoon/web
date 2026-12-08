@@ -1,56 +1,56 @@
 meta:
-  title: 'RF Welding Center — Dielectric Bonding for Airtight Seams | {SITE}'
-  description: 'Radio-frequency welding technology delivering compliant airtight seams. Peel testing, air-retention validation, and custom seam specifications.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Centrum spawania RF — łączenie dielektryczne szczelnych szwów | {SITE}'
+  description: 'Technologia spawania częstotliwościami radiowymi zapewniająca zgodne, szczelne szwy. Badania odrywania, walidacja szczelności i niestandardowe specyfikacje spawów.'
+back_text: 'Wróć do centrum R&D'
+home_label: 'Strona główna'
 
 hero:
   tagline: 'Lab 03'
-  title: 'RF Welding Center'
-  subtitle: 'Dielectric bonding technology for welds that hold under pressure'
+  title: 'Centrum spawania RF'
+  subtitle: 'Technologia łączenia dielektrycznego dla spawów, które wytrzymują pod ciśnieniem'
   image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-  image_alt: 'OLagoon RF welding dielectric bonding process'
+  image_alt: 'Proces łączenia dielektrycznego spawaniem RF w OLagoon'
 
-intro: 'An inflatable pool is only as reliable as its seams. A single weak weld can compromise an entire chamber — and in a filled pool, a chamber failure is not an inconvenience; it is a safety hazard. At OLagoon, we have invested in a dedicated Radio-Frequency (RF) Welding Center that combines industrial-grade dielectric welding presses with rigorous process control and post-weld testing. Every seam we produce is documented, traceable, and certified to meet or exceed the requirements of EN 16582-1 and EN 16582-3 — the European standards for domestic above-ground swimming pools.'
+intro: 'Basen dmuchany jest tak niezawodny, jak jego szwy. Jeden słaby spaw może naruszyć całą komorę — a w napełnionym basenie awaria komory to nie niedogodność; to zagrożenie bezpieczeństwa. W OLagoon zainwestowaliśmy w dedykowane Centrum Spawania Częstotliwościami Radiowymi (RF), które łączy przemysłowe prasy spawalnicze dielektryczne z rygorystyczną kontrolą procesu i badaniami pospawalniczymi. Każdy szew, który produkujemy, jest udokumentowany, identyfikowalny i certyfikowany jako spełniający lub przewyższający wymagania EN 16582-1 i EN 16582-3 — europejskich norm dla domowych naziemnych basenów pływackich.'
 
 content_html: |
-  <h2>The science behind the seam</h2>
-  <p>RF welding uses high-frequency electromagnetic energy (typically 27.12 MHz) to excite the polar molecules within PVC-coated fabric, generating heat precisely at the material interface. Unlike hot-air or hot-wedge welding, RF welding creates a true molecular bond — the two fabric layers fuse into a single homogeneous material at the weld zone, producing a joint that is as strong as the parent material itself.</p>
+  <h2>Nauka stojąca za szwem</h2>
+  <p>Spawanie RF wykorzystuje energię elektromagnetyczną wysokiej częstotliwości (zazwyczaj 27,12 MHz) do wzbudzenia cząsteczek polarnych w tkaninie powlekanej PVC, generując ciepło dokładnie na styku materiałów. W przeciwieństwie do spawania gorącym powietrzem lub kliniem, spawanie RF tworzy prawdziwą więź molekularną — dwie warstwy tkaniny stapiają się w jednorodny materiał w strefie spawu, dając połączenie tak wytrzymałe jak materiał wyjściowy.</p>
 
-  <h2>Welding equipment and process control</h2>
-  <p>Our welding centre is equipped with:</p>
+  <h2>Wyposażenie spawalnicze i kontrola procesu</h2>
+  <p>Nasze centrum spawalnicze jest wyposażone w:</p>
   <table>
-    <thead><tr><th>Machine</th><th>Power / Capacity</th><th>Application</th></tr></thead>
+    <thead><tr><th>Maszyna</th><th>Moc / wydajność</th><th>Zastosowanie</th></tr></thead>
     <tbody>
-      <tr><td>Dielectric RF press 1</td><td>15 kW, platen 2000 × 600 mm</td><td>Main longitudinal seams, seam-band-to-wall joints</td></tr>
-      <tr><td>Dielectric RF press 2</td><td>10 kW, platen 1500 × 500 mm</td><td>Baffle welds, seam-band closure joints, valve patches</td></tr>
-      <tr><td>CNC controlled RF welder</td><td>8 kW, XY table 2500 × 1200 mm</td><td>Curved seams, logo/panel embossing, precision patchwork</td></tr>
-      <tr><td>Hot-wedge automatic welder</td><td>Variable temperature, 1.2 m/min max</td><td>Backup method for thick PVC seam-band fabric and repair work</td></tr>
+      <tr><td>Prasa dielektryczna RF 1</td><td>15 kW, płyta 2000 × 600 mm</td><td>Główne szwy podłużne, połączenia taśm szwów ze ścianami</td></tr>
+      <tr><td>Prasa dielektryczna RF 2</td><td>10 kW, płyta 1500 × 500 mm</td><td>Spawy przegród, połączenia zamykania taśm szwów, łatki zaworów</td></tr>
+      <tr><td>Spawarka RF sterowana CNC</td><td>8 kW, stół XY 2500 × 1200 mm</td><td>Szwy zakrzywione, tłoczenie logotypów/paneli, precyzyjne łatanie</td></tr>
+      <tr><td>Automatyczna spawarka klinowa</td><td>Regulowana temperatura, maks. 1,2 m/min</td><td>Metoda zapasowa dla grubych tkanin taśm szwów PVC i prace naprawcze</td></tr>
     </tbody>
   </table>
-  <p>Every RF press is equipped with closed-loop temperature and pressure monitoring. Weld parameters — power, press time, cooling time, electrode pressure — are programmed per material type and recorded in our Manufacturing Execution System (MES) for full traceability.</p>
+  <p>Każda prasa RF jest wyposażona w monitorowanie temperatury i ciśnienia w pętli zamkniętej. Parametry spawania — moc, czas docisku, czas chłodzenia, nacisk elektrody — są programowane dla każdego typu materiału i rejestrowane w naszym Systemie Realizacji Produkcji (MES) dla pełnej identyfikowalności.</p>
 
-  <h2>Weld quality tests — every seam, every pool</h2>
-  <p>Weld integrity is verified through a mandatory four-test protocol:</p>
+  <h2>Badania jakości spawów — każdy szew, każdy basen</h2>
+  <p>Integralność spawów jest weryfikowana obowiązkowym protokołem czterech badań:</p>
   <ol>
-    <li><strong>Visual inspection</strong> — 100 % of seams are visually inspected for burn-through, misalignment, contamination, or incomplete fusion. Reject rate threshold: 0.5 % of linear metres.</li>
-    <li><strong>Peel test</strong> — A 25 mm wide strip is cut from a test coupon welded with each production batch. Minimum peel force: 120 N/25 mm for PVC 1100 dtex.</li>
-    <li><strong>Air-retention test</strong> — Every completed chamber is pressurised to 1.5 × working pressure and held for 30 minutes. Pressure drop must not exceed 2 %.</li>
-    <li><strong>Thermal cycling test</strong> — Sample coupons are cycled from -20 °C to +60 °C for 50 cycles, then peel-tested again. Acceptable strength loss: &lt; 10 %.</li>
+    <li><strong>Inspekcja wizualna</strong> — 100 % szwów jest inspekcjonowanych wizualnie pod kątem przetopień, przesunięć, zanieczyszczeń lub niepełnego stopienia. Próg odsetka braków: 0,5 % metrów bieżących.</li>
+    <li><strong>Próba odrywania</strong> — Pasek o szerokości 25 mm jest wycinany z próbki spawanej z każdą partią produkcyjną. Minimalna siła odrywania: 120 N/25 mm dla PVC 1100 dtex.</li>
+    <li><strong>Badanie szczelności powietrznej</strong> — Każda ukończona komora jest poddawana ciśnieniu 1,5 × roboczego i utrzymywana przez 30 minut. Spadek ciśnienia nie może przekroczyć 2 %.</li>
+    <li><strong>Badanie cykli termicznych</strong> — Próbki są cyklowane od -20 °C do +60 °C przez 50 cykli, a następnie ponownie badane na odrywanie. Dopuszczalna utrata wytrzymałości: &lt; 10 %.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Peel Strength Comparison — RF vs Hot-Air Welding (PVC 1100 dtex)</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Porównanie wytrzymałości na odrywanie — spawanie RF a gorące powietrze (PVC 1100 dtex)</p>
     <div class="space-y-3">
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">RF Weld</span>
+        <span class="w-24 text-xs font-medium">Spaw RF</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">184 N</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Hot-Air</span>
+        <span class="w-24 text-xs font-medium">Gorące powietrze</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
         </div>
@@ -64,26 +64,26 @@ content_html: |
         <span class="text-xs font-bold w-12 text-right">96 N</span>
       </div>
     </div>
-    <p class="text-xs text-gray-400 mt-2">RF welding consistently achieves 90-95 % of parent-material strength, well above the minimum.</p>
+    <p class="text-xs text-gray-400 mt-2">Spawanie RF konsekwentnie osiąga 90-95 % wytrzymałości materiału wyjściowego, znacznie powyżej minimum.</p>
   </div>
 
-  <h2>Professional expertise</h2>
-  <p>Our welding team is led by a senior process engineer with 11 years of experience in dielectric welding of coated textiles. Each operator completes a 6-month in-house certification programme before being allowed to work on production seams. Recertification is required annually, including a practical weld test evaluated against our internal Grade-A standard (peel strength ≥ 160 N/25 mm).</p>
+  <h2>Profesjonalna wiedza specjalistyczna</h2>
+  <p>Naszym zespołem spawalniczym kieruje starszy inżynier procesu z 11-letnim doświadczeniem w spawaniu dielektrycznym tkanin powlekanych. Każdy operator kończy 6-miesięczny program certyfikacji wewnętrznej, zanim zostanie dopuszczony do pracy przy szwach produkcyjnych. Ponowna certyfikacja jest wymagana co roku i obejmuje praktyczny test spawania oceniany według naszego wewnętrznego standardu klasy A (wytrzymałość na odrywanie ≥ 160 N/25 mm).</p>
 
-  <h2>Custom welding solutions for unique requirements</h2>
-  <p>We understand that one welding specification does not fit every application. Our RF Welding Center routinely develops custom seam configurations for clients with special requirements:</p>
+  <h2>Niestandardowe rozwiązania spawalnicze dla unikalnych wymagań</h2>
+  <p>Rozumiemy, że jedna specyfikacja spawania nie pasuje do każdego zastosowania. Nasze Centrum Spawania RF rutynowo opracowuje niestandardowe konfiguracje spawów dla klientów ze szczególnymi wymaganiami:</p>
   <ul>
-    <li><strong>Multi-layer reinforcement patches</strong> — for high-wear areas such as the wall corners and entry points, we develop multi-pass RF welds that integrate a wear-resistant outer layer without compromising flexibility.</li>
-    <li><strong>Conductive or RF-opaque seams</strong> — for specialty applications requiring electromagnetic shielding, we weld in conductive mesh layers within the seam stack-up.</li>
-    <li><strong>Colour-change panel welding</strong> — dual-colour fabric panels (e.g. orange wall + grey floor) welded with a concealed overlap to maintain brand aesthetics without a visible join line.</li>
+    <li><strong>Wielowarstwowe łatki wzmacniające</strong> — dla stref podwyższonego zużycia, takich jak narożniki ścian i punkty wejścia, opracowujemy wieloprzebiegowe spawy RF integrujące odporną na zużycie warstwę zewnętrzną bez uszczerbku dla elastyczności.</li>
+    <li><strong>Spawy przewodzące lub nieprzezroczyste dla RF</strong> — dla zastosowań specjalnych wymagających ekranowania elektromagnetycznego spajamy przewodzące warstwy siatki wewnątrz pakietu spawu.</li>
+    <li><strong>Spawanie paneli ze zmianą koloru</strong> — dwukolorowe panele tkaniny (np. pomarańczowa ściana + szare dno) spawane z zakrytym zakładem, zachowując estetykę marki bez widocznej linii łączenia.</li>
   </ul>
 
-  <h2>Our commitment to you</h2>
-  <p>Every pool we deliver carries our weld-quality guarantee: if any seam fails in normal service within the warranty period, we repair or replace the affected chamber at no cost, and a root-cause investigation is performed to prevent recurrence. This is not simply a warranty — it is a commitment to continuous improvement driven by real-world operational data.</p>
-  <p>When you choose OLagoon, you are choosing seams that are engineered, tested, and documented — not just welded. That is the difference between a pool that holds water and a pool that holds up season after season.</p>
+  <h2>Nasze zobowiązanie wobec Ciebie</h2>
+  <p>Każdy dostarczany basen niesie naszą gwarancję jakości spawów: jeśli jakikolwiek szew ulegnie awarii w normalnej eksploatacji w okresie gwarancji, naprawimy lub wymienimy dotkniętą komorę bez kosztów, a przeprowadzone zostanie dochodzenie przyczyn źródłowych w celu zapobiegania powtórkom. To nie jest po prostu gwarancja — to zobowiązanie do ciągłego doskonalenia napędzane rzeczywistymi danymi operacyjnymi.</p>
+  <p>Wybierając OLagoon, wybierasz szwy, które są zaprojektowane, przetestowane i udokumentowane — a nie tylko zaspawane. To jest różnica między basenem, który trzyma wodę, a basenem, który wytrzymuje sezon po sezonie.</p>
 
 cta:
-  title: 'Discuss your welding requirements'
-  subtitle: 'Custom seam specifications, material compatibility, or process validation.'
-  button_text: 'Contact our welding team'
+  title: 'Omów swoje wymagania spawalnicze'
+  subtitle: 'Niestandardowe specyfikacje spawów, kompatybilność materiałów lub walidacja procesu.'
+  button_text: 'Skontaktuj się z naszym zespołem spawalniczym'
   button_link: /contact/
