@@ -1,130 +1,130 @@
 meta:
-  title: 'R&D Center | {SITE}'
-  description: 'Research & Development — PVC fabric testing, drop-stitch engineering, RF welding, pressure and load testing, and quality control. Custom R&D services available.'
+  title: 'R&D-centrum | {SITE}'
+  description: 'Onderzoek en ontwikkeling — PVC-stoftests, drop-stitch engineering, RF-lassen, druk- en belastingtests en kwaliteitscontrole. Aangepaste R&D-diensten beschikbaar.'
 
 hero:
-  tagline: R&D Center
-  title: R & D Center
-  subtitle: Focused on Progress
+  tagline: 'R&D-centrum'
+  title: 'R & D-centrum'
+  subtitle: 'Gericht op voortgang'
 
 intro:
-  - OLagoon's Research and Development (R&D) Center is the driving force behind our mission to revolutionize backyard pools. We empower families globally with safer, more comfortable, and more enjoyable products through relentless innovation in inflatable drop-stitch pools. Our dedicated team of engineers, designers, and passionate product experts are shaping the future of the industry, consistently raising the bar for quality, performance, and sustainability.
-  - Our R&D facility brings together material scientists, design engineers, and production engineers under one roof. From fabric formulation and structural simulation to welding process development and full-scale water testing, every stage of product development is driven by data and validated by testing.
+  - Het Research and Development (R&D)-centrum van OLagoon is de drijvende kracht achter onze missie om achtertuinzwembaden te revolutioneren. Wij geven families wereldwijd veiligere, comfortabelere en plezieriger producten door middel van meedogenloze innovatie in opblaasbare drop-stitch zwembaden. Ons toegewijde team van engineers, ontwerpers en gepassioneerde productexperts vormt de toekomst van de branche en verhoogt consequent de lat voor kwaliteit, prestaties en duurzaamheid.
+  - Onze R&D-faciliteit brengt materiaalwetenschappers, ontwerpengineers en productie-engineers onder één dak. Van stofformulering en structurele simulatie tot lasprocesontwikkeling en watertests op ware grootte — elke fase van productontwikkeling wordt gedreven door data en gevalideerd door tests.
 
 mission:
-  tagline: Our Mission
-  title: Innovating the Future of Inflatable Pools
+  tagline: 'Onze missie'
+  title: 'De toekomst van opblaasbare zwembaden innoveren'
   pillars:
     - icon: lightning
-      title: Technological Advancement
-      desc: Pioneering new materials, designs, and manufacturing for superior product performance and longevity.
+      title: 'Technologische vooruitgang'
+      desc: 'Pionieren met nieuwe materialen, ontwerpen en productie voor superieure productprestaties en levensduur.'
     - icon: design
-      title: User-Centric Design
-      desc: Deeply understanding and exceeding user needs through ergonomic and intuitive product design.
+      title: 'Gebruikersgericht ontwerp'
+      desc: 'Gebruikersbehoeften diep begrijpen en overtreffen door ergonomisch en intuïtief productontwerp.'
     - icon: globe
-      title: Sustainable Practices
-      desc: Minimizing our environmental footprint by utilizing eco-friendly materials and processes.
+      title: 'Duurzame praktijken'
+      desc: 'Onze milieuvoetafdruk minimaliseren door het gebruik van milieuvriendelijke materialen en processen.'
     - icon: shield
-      title: Uncompromising Safety
-      desc: Ensuring the highest safety standards through rigorous testing and certification.
+      title: 'Onverzoenlijke veiligheid'
+      desc: 'De hoogste veiligheidsnormen garanderen door rigoureuze tests en certificering.'
 
 pillars:
-  - title: Technological Advancement
-    desc: Pioneering new materials, designs, and manufacturing processes to deliver superior product performance and longevity.
+  - title: 'Technologische vooruitgang'
+    desc: 'Pionieren met nieuwe materialen, ontwerpen en productieprocessen om superieure productprestaties en levensduur te leveren.'
     icon: tech
-  - title: Advanced Materials
-    desc: Investigating cutting-edge PVC, composites, and sustainable alternatives for enhanced product characteristics.
+  - title: 'Geavanceerde materialen'
+    desc: 'Onderzoek naar geavanceerde PVC, composieten en duurzame alternatieven voor verbeterde producteigenschappen.'
     icon: materials
-  - title: Sustainability
-    desc: 'A Core Commitment: We are dedicated to environmental stewardship through sustainable manufacturing and recyclable materials.'
+  - title: 'Duurzaamheid'
+    desc: 'Een kernverbintenis: wij zijn toegewijd aan milieuzorg door duurzame productie en recyclebare materialen.'
     icon: sustainability
 
 capabilities:
-  tagline: Capabilities
-  title: R&D Capabilities
-  subtitle: Four core disciplines that give us end-to-end control over product development — from raw material research to final certification.
+  tagline: 'Mogelijkheden'
+  title: 'R&D-mogelijkheden'
+  subtitle: 'Vier kerndisciplines die ons end-to-end controle geven over productontwikkeling — van grondstofonderzoek tot eindcertificering.'
   groups:
-    - title: Material Science & Fabric Technology
+    - title: 'Materiaalwetenschap en stoftechnologie'
       items:
-        - PVC formulation analysis and optimisation
-        - UV stabilisation, flame retardancy, and anti-microbial additive development
-        - Multi-layer fabric lamination and adhesion engineering
-        - Accelerated ageing testing (UV, thermal, humidity, salt spray)
-    - title: Structural Engineering & Performance
+        - 'PVC-formuleringanalyse en -optimalisatie'
+        - 'Ontwikkeling van UV-stabilisatie, vlamvertraging en antimicrobiële additieven'
+        - 'Meerlagige stoflaminatie en adhesie-engineering'
+        - 'Versnelde verouderingstests (UV, thermisch, vocht, zoutsproei)'
+    - title: 'Structurele engineering en prestaties'
       items:
-        - Parametric 3D pool design and FEA-driven shape optimisation
-        - Finite element analysis for structural and impact loads
-        - Scale-model prototyping and performance validation
-        - Custom pool development for special applications
-    - title: Welding & Joining Technology
+        - 'Parametrisch 3D-zwembadontwerp en FEA-gestuurde vormoptimalisatie'
+        - 'Eindige-elementenanalyse voor structurele en impactbelastingen'
+        - 'Schaalmodel-prototyping en prestatievalidatie'
+        - 'Ontwikkeling van aangepaste zwembaden voor speciale toepassingen'
+    - title: 'Las- en verbindingstechnologie'
       items:
-        - RF dielectric welding process development and optimisation
-        - Hot-air, hot-wedge, and ultrasonic welding methods
-        - Adhesive bonding and seam tape qualification
-        - Weld strength modelling and lifetime prediction
-    - title: Testing, Certification & Compliance
+        - 'Ontwikkeling en optimalisatie van RF-diëlektrische lasprocessen'
+        - 'Hetelucht-, heetwig- en ultrasons lasmethoden'
+        - 'Lijmverbinding en naadbandkwalificatie'
+        - 'Lassterkte-modellering en levensduurvoorspelling'
+    - title: 'Tests, certificering en naleving'
       items:
-        - Quality management and CE compliance testing
-        - Independent third-party testing and certification support
-        - Custom test protocol development for procurement qualification
-        - In-service failure analysis and root-cause investigation
+        - 'Kwaliteitsmanagement en CE-nalevingstests'
+        - 'Onafhankelijke tests door derden en certificeringsondersteuning'
+        - 'Ontwikkeling van aangepaste testprotocollen voor inkoopkwalificatie'
+        - 'Foutanalyse tijdens gebruik en onderzoek naar oorzaak'
 
 rd_numbers:
-  tagline: Innovation
-  title: R&D by the Numbers
+  tagline: 'Innovatie'
+  title: 'R&D in cijfers'
   stats:
     - value: '14'
-      label: R&D engineers & scientists
+      label: 'R&D-engineers en -wetenschappers'
     - value: '8'
-      label: Active patents & filings
+      label: 'Actieve octrooien en aanvragen'
     - value: '6'
-      label: Specialised labs
-    - value: 12 yr
-      label: Average team experience
+      label: 'Gespecialiseerde labs'
+    - value: 12 jr
+      label: 'Gemiddelde teamervaring'
 
 rd_services:
-  tagline: Custom R&D
-  title: R&D Services for Partners
+  tagline: 'Aangepaste R&D'
+  title: 'R&D-diensten voor partners'
   services:
-    - title: Custom Material Development
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: OEM / ODM Product Engineering
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: Third-Party Testing & Certification
-      desc: Use our ISO-compliant test facilities for independent material testing, product validation, and certification support.
-  cta: Discuss your R&D requirements →
+    - title: 'Aangepaste materiaalontwikkeling'
+      desc: 'Wij ontwikkelen aangepaste stofformuleringen, laminatenstapels en lijsystemen afgestemd op uw gebruiksomgeving en prestatiadoelen.'
+    - title: 'OEM/ODM-productengineering'
+      desc: 'Wij ontwikkelen aangepaste stofformuleringen, laminatenstapels en lijsystemen afgestemd op uw gebruiksomgeving en prestatiedoelen.'
+    - title: 'Tests en certificering door derden'
+      desc: 'Gebruik onze ISO-conforme testfaciliteiten voor onafhankelijke materiaaltesten, productvalidatie en certificeringsondersteuning.'
+  cta: 'Bespreek uw R&D-eisen →'
   cta_link: /contact/
 
 vision:
-  tagline: Our Vision
-  title: Shaping the Future of Backyard Swimming
-  body: OLagoon strives to lead the inflatable pool industry through continuous innovation, unwavering quality, and a steadfast commitment to safety and sustainability — ultimately enriching backyard summers for families worldwide. The OLagoon R&D Center is where passion meets innovation, setting new standards for the backyard pool industry.
+  tagline: 'Onze visie'
+  title: 'De toekomst van achtertuinzwemmen vormgeven'
+  body: 'OLagoon streeft ernaar de branche van opblaasbare zwembaden te leiden door continue innovatie, onwrikbare kwaliteit en een vaste toewijding aan veiligheid en duurzaamheid — wat uiteindelijk achtertuinzomers voor families wereldwijd verrijkt. Het OLagoon R&D-centrum is waar passie innovatie ontmoet en nieuwe normen stelt voor de achtertuinzwembadbranche.'
 
 labs_section:
-  tagline: Labs
-  title: Our Laboratories
+  tagline: 'Labs'
+  title: 'Onze laboratoria'
   labs:
     - image: https://assets.olagoon.com/images/olagoon/randd/olagoon-pvc-material-lab.webp
-      title: PVC Fabric Lab
-      description: Continuous research and testing of PVC fabrics for tensile strength, UV resistance, abrasion, and low-temperature flexibility to ensure long-term reliability in marine environments.
+      title: 'PVC-stoflab'
+      description: 'Continue onderzoek en tests van PVC-stoffen op treksterkte, UV-weerstand, slijtage en flexibiliteit bij lage temperatuur om langetermijnbetrouwbaarheid in mariene omgevingen te garanderen.'
       href: /randdcenter/pvc-fabric-lab/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-      title: Design & Engineering Studio
-      description: CAD-driven design and finite element analysis of drop-stitch structures and PVC laminates. Every pool is digitally simulated for stress distribution and impact resistance before the first prototype is built.
+      title: 'Ontwerp- en engineeringstudio'
+      description: 'CAD-gestuurd ontwerp en eindige-elementenanalyse van drop-stitch constructies en PVC-laminaten. Elk zwembad wordt digitaal gesimuleerd op spanningsverdeling en stootweerstand voordat het eerste prototype wordt gebouwd.'
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-      title: RF Welding Center
-      description: Dedicated radio-frequency welding facility with precision temperature and pressure control, producing high-strength, airtight seams that meet international standards for inflatable pools.
+      title: 'RF-lasscentrum'
+      description: 'Toegewijde radiofrequentie-lasfaciliteit met nauwkeurige temperatuur- en drukbeheersing, die hoogsterkte, luchtdichte naden produceert die voldoen aan internationale normen voor opblaasbare zwembaden.'
       href: /randdcenter/rf-welding/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-original.webp
-      title: Water Test Tank
-      description: Scale-model and full-size testing in our in-house water tank to verify wall rigidity, seam strength, stability, and load safety margins across a range of conditions.
+      title: 'Watertesttank'
+      description: 'Schaalmodel- en tests op ware grootte in onze eigen watertank om wandstijfheid, naadsterkte, stabiliteit en veiligheidsmarges bij belasting over een reeks condities te verifiëren.'
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-      title: Prototype Workshop
-      description: Full-scale prototyping and fitting facility where new models are built, fitted, and water-tested. Every prototype undergoes a minimum 20-hour in-water test programme before production approval.
+      title: 'Prototypewerkplaats'
+      description: 'Prototyping- en montagefaciliteit op ware grootte waar nieuwe modellen worden gebouwd, gemonteerd en watert. Elk prototype ondergaat minimaal een 20-uurs waterprogramma vóór productiegoedkeuring.'
       href: /randdcenter/prototype-workshop/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-      title: Quality & Inspection Lab
-      description: Dedicated quality assurance lab performing tensile testing, air-retention cycling, seam peel tests, and material certification to ensure every pool leaving the workshop meets our published specifications.
+      title: 'Kwaliteits- en inspectielab'
+      description: 'Toegewijd kwaliteitsborgingslab dat trekttests, luchtretentiecycli, naadschieltests en materiaalcertificering uitvoert om te garanderen dat elk zwembad dat de werkplaats verlaat aan onze gepubliceerde specificaties voldoet.'
       href: /randdcenter/quality-inspection-lab/

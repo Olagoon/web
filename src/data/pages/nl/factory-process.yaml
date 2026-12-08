@@ -1,52 +1,52 @@
 meta:
-  title: 'Manufacturing Process — From Raw Material to Pool | {SITE}'
-  description: 'From raw material to backyard-ready pool: every step of the OLagoon manufacturing process under our control, from cutting and welding to testing.'
+  title: 'Productieproces — van grondstof tot zwembad | {SITE}'
+  description: 'Van grondstof tot achtertuinklaar zwembad: elke stap van het OLagoon-productieproces onder onze controle, van snijden en lassen tot testen.'
   keywords:
-    - 'pool manufacturing process'
-    - 'inflatable pools factory'
-    - 'inflatable pool production steps'
-    - 'pvc welding pool'
+    - 'zwembad productieproces'
+    - 'fabriek opblaasbare zwembaden'
+    - 'productiestappen opblaasbaar zwembad'
+    - 'pvc-lassen zwembad'
 hero:
-  tagline: Process
-  title: Manufacturing Process
-  subtitle: From raw material to backyard-ready pool — every step under our control
-  back_label: Back to Factory
+  tagline: 'Proces'
+  title: 'Productieproces'
+  subtitle: 'Van grondstof tot achtertuinklaar zwembad — elke stap onder onze controle'
+  back_label: 'Terug naar fabriek'
   back_link: /factory/
 
-intro: Unlike brands that outsource production to third-party factories, OLagoon owns and operates its entire manufacturing chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom requirements, and deliver consistent product quality batch after batch. Here is how a pool is built in our facility.
+intro: 'Anders dan merken die productie uitbesteden aan externe fabrieken, bezit en exploiteert OLagoon zijn volledige productieketen. Deze verticale integratie stelt ons in staat strikte kwaliteitscontrole in elke fase te handhaven, snel op aangepaste eisen te reageren en consistente productkwaliteit te leveren, partij na partij. Zo wordt een zwembad in onze locatie gebouwd.'
 
 steps:
   - step: '01'
-    title: Material Receipt & Inspection
-    description: Every incoming batch of PVC fabric, drop-stitch material, EVA foam, and hardware is inspected against specification. Fabric samples are tested for tensile strength, thickness uniformity, and UV resistance before release to production. Non-conforming materials are quarantined and returned.
-    duration: 1–2 days
+    title: 'Materiaalontvangst en inspectie'
+    description: 'Elke inkomende partij PVC-stof, drop-stitch materiaal, EVA-schuim en beslag wordt tegen specificatie gecontroleerd. Stofmonsters worden getest op treksterkte, dikteuniformiteit en UV-weerstand vóór vrijgave naar productie. Niet-conforme materialen worden in quarantaine gehouden en geretourneerd.'
+    duration: '1–2 dagen'
   - step: '02'
-    title: Automatic PVC Cutting
-    description: Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by pool model and chamber, then bundled for transfer to the welding workshop.
-    duration: 2–4 hours per pool kit
+    title: 'Automatisch PVC-snijwerk'
+    description: 'Goedgekeurde stoffen worden op de automatische CNC-snijmachine gelegd en gesneden met submillimeter-nauwkeurigheid. Computergeoptimaliseerde nesteling rangschikt panelen om verspilling te minimaliseren — doorgaans onder 5%. Gesneden panelen worden gelabeld op zwembadmodel en kamer en vervolgens gebundeld voor transport naar de laswerkplaats.'
+    duration: '2–4 uur per zwembadkit'
   - step: '03'
-    title: Chamber Heat Sealing & Welding
-    description: Panels are tacked and bonded using heat sealing machines with hot-air welding at controlled temperatures of 200–300 °C. Main seams are reinforced with RF dielectric welding for airtight, high-strength joints. Completed chambers are inflated to 1.5× working pressure for 30-minute air-retention validation.
-    duration: 1–2 days per pool
+    title: 'Kamerhitteverzegeling en -lassen'
+    description: 'Panelen worden gehecht en verbonden met hitteverzegelingsmachines met hetelucht-lassen bij gecontroleerde temperaturen van 200–300 °C. Hoofdnaden worden versterkt met RF-diëlektrisch lassen voor luchtdichte, hoogsterkte verbindingen. Voltooide kamers worden opgeblazen tot 1,5× werkdruk voor validatie van 30 minuten luchtretentie.'
+    duration: '1–2 dagen per zwembad'
   - step: '04'
-    title: Pool Printing & Decoration
-    description: Pool wall graphics are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and sealed for UV and abrasion resistance.
-    duration: 1–2 days
+    title: 'Zwembaddrukwerk en decoratie'
+    description: "Zwembadwandgraphics worden aangebracht met digitaal drukwerk voor fullcolour ontwerpen in fotokwaliteit en zeefdruk voor duurzame logo's en herhalende patronen. Prints worden gehard en verzegeld voor UV- en slijtageweerstand."
+    duration: '1–2 dagen'
   - step: '05'
-    title: Final Assembly & Fitting
-    description: Pools are fitted on the assembly line with valves, fittings, and accessories. Each unit follows a 100-point assembly checklist with mandatory sign-off at each stage.
-    duration: 2–4 days
+    title: 'Eindassemblage en afmontage'
+    description: 'Zwembaden worden op de assemblagelijn voorzien van ventielen, fittingen en accessoires. Elke eenheid volgt een assemblagecontrolelijst van 100 punten met verplichte goedkeuring in elke fase.'
+    duration: '2–4 dagen'
   - step: '06'
-    title: Quality Testing & Inspection
-    description: 'Every completed pool undergoes mandatory quality gate: chamber air-retention test, hardware function check, fastener torque verification, and cosmetic inspection. Custom and prototype builds also receive full-water trials covering stability and structural integrity.'
-    duration: 1–2 days
+    title: 'Kwaliteitstests en inspectie'
+    description: 'Elk voltooid zwembad ondergaat een verplichte kwaliteitspoort: kamerluchtretentietest, functiecontrole van beslag, verificatie van bevestigingskoppel en cosmetische inspectie. Aangepaste en prototype-builds ontvangen ook volledige waterproeven die stabiliteit en structurele integriteit dekken.'
+    duration: '1–2 dagen'
   - step: '07'
-    title: Packing & Shipping
-    description: Pools are deflated, folded per procedure, packed in heavy-duty woven bags or plywood crates, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.
-    duration: 1 day
+    title: 'Verpakking en verzending'
+    description: 'Zwembaden worden leeggelaten, volgens procedure gevouwen, verpakt in stevige geweven tassen of multiplex kratten en geladen voor verzending. Elk pakket wordt gelabeld met model, serienummer en bestemming. Wij coördineren met expediteurs voor FCL- en LCL-containerversendingen wereldwijd.'
+    duration: '1 dag'
 
 cta:
-  title: See our equipment and machinery
-  desc: Explore the industrial-grade equipment behind every OLagoon pool.
-  label: View equipment →
+  title: 'Bekijk onze apparatuur en machines'
+  desc: 'Ontdek de industriële apparatuur achter elk OLagoon-zwembad.'
+  label: 'Bekijk apparatuur →'
   link: /factory/equipment/

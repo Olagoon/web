@@ -1,98 +1,98 @@
 meta:
-  title: 'Request a Quotation — OEM pool Manufacturing | {SITE}'
-  description: 'Request a detailed quotation for your inflatable pools project. OEM/ODM manufacturing, private label, or custom fleets — we respond within 2 business days.'
+  title: 'Offerte aanvragen — OEM zwembadproductie | {SITE}'
+  description: 'Vraag een gedetailleerde offerte aan voor uw project met opblaasbare zwembaden. OEM/ODM-productie, private label of aangepaste vloten — wij reageren binnen 2 werkdagen.'
   keywords:
-    - 'request pool quote'
-    - 'oem inflatable pool quote'
-    - 'pool factory quotation'
-    - 'inflatable pools price'
+    - 'zwembadofferte aanvragen'
+    - 'offerte opblaasbaar zwembad OEM'
+    - 'offerte zwembadfabriek'
+    - 'prijzen opblaasbare zwembaden'
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Project'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: 'Offerte aanvragen'
+  title: 'Vraag een offerte aan<br />voor uw project'
+  subtitle: 'Vertel ons over uw eisen en ons team reageert binnen 2 werkdagen met een gedetailleerde offerte.'
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: 'Hoe het werkt'
+  subtitle: 'Vier eenvoudige stappen van aanvraag tot offerte.'
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your product type, quantity, and specifications. The more detail you provide, the more accurate your quotation.'
+    - title: 'Stap 1: Dien uw eisen in'
+      description: 'Vul het onderstaande formulier in met uw producttype, hoeveelheid en specificaties. Hoe meer details u geeft, hoe nauwkeuriger uw offerte.'
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our engineering team reviews your requirements and may contact you for clarification. We provide recommendations on product configuration and options.'
+    - title: 'Stap 2: Wij beoordelen en adviseren'
+      description: 'Ons engineeringteam beoordeelt uw eisen en kan contact met u opnemen voor verduidelijking. Wij geven aanbevelingen over productconfiguratie en opties.'
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, MOQ, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'Stap 3: Ontvang uw offerte'
+      description: 'U ontvangt een gedetailleerde offerte met eenheidsprijzen, MOQ, levertijd, betalingsvoorwaarden en verzendopties. Doorgaans binnen 48 uur.'
       icon: tabler:currency-dollar
-    - title: 'Step 4: Sample & Production'
-      description: 'After quote acceptance, we proceed to sample production (if applicable) or directly to mass production. Regular updates throughout the process.'
+    - title: 'Stap 4: Monster en productie'
+      description: 'Na acceptatie van de offerte gaan wij door naar monsterproductie (indien van toepassing) of direct naar massaproductie. Regelmatige updates gedurende het hele proces.'
       icon: tabler:building-factory
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us About Your Project'
-  subtitle: 'All fields with * are required.'
+  tagline: 'Offerteformulier'
+  title: 'Vertel ons over uw project'
+  subtitle: 'Alle velden met * zijn verplicht.'
   contact_fields:
-    firstName: First Name
-    lastName: Last Name
-    companyName: Company Name
-    email: E-mail
+    firstName: 'Voornaam'
+    lastName: 'Achternaam'
+    companyName: 'Bedrijfsnaam'
+    email: 'E-mail'
   fields:
-    - name: Product Category
+    - name: 'Productcategorie'
       type: select
       options:
-        - Inflatable Pools
-        - Portable Hot Tubs
-        - Thermal Cover
-        - Pool Accessory
-        - Custom OEM/ODM
-    - name: Application
+        - 'Opblaasbare zwembaden'
+        - 'Draagbare bubbelbaden'
+        - 'Thermische afdekking'
+        - 'Zwembadaccessoire'
+        - 'Aangepaste OEM/ODM'
+    - name: 'Toepassing'
       type: select
       options:
-        - Backyard / Family
-        - Resort & Hospitality
-        - Therapy & Rehabilitation
-        - Fire & Rescue Training
-        - Municipal / Institutional
-        - OEM / Private Label
-        - Personal / Recreational
-        - Other
-    - name: Quantity
+        - 'Achtertuin / familie'
+        - 'Resort en hospitality'
+        - 'Therapie en revalidatie'
+        - 'Brandweer- en reddingstraining'
+        - 'Gemeentelijk / institutioneel'
+        - 'OEM / private label'
+        - 'Persoonlijk / recreatief'
+        - 'Anders'
+    - name: 'Hoeveelheid'
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: 'bijv. 50 eenheden'
+    - name: 'Doelmarkt'
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: 'bijv. Europa, Noord-Amerika, Midden-Oosten'
+    - name: 'Leverland'
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Material Preference
+      placeholder: 'bijv. Nederland, Duitsland, VS, Australië'
+    - name: 'Materiaalvoorkeur'
       type: select
       options:
-        - No Preference
-        - Marine-Grade PVC (1100 dtex)
-        - Drop-Stitch Core
-        - EVA Foam Padding
-    - name: Filtration & Pump Requirement
+        - 'Geen voorkeur'
+        - 'Marine-grade PVC (1100 dtex)'
+        - 'Drop-stitch kern'
+        - 'EVA-schuimvulling'
+    - name: 'Filtratie- en pompeis'
       type: text
-      placeholder: e.g. standard filtration package, electric pump, custom colors
-    - name: Customization Required
+      placeholder: 'bijv. standaard filtratiepakket, elektrische pomp, aangepaste kleuren'
+    - name: 'Gewenste aanpassing'
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: 'bijv. aangepaste kleuren, branding/logo, verpakking, speciale fittingen'
+    - name: 'Tijdlijn'
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: 'bijv. levering binnen 90 dagen'
+    - name: 'Aanvullende eisen'
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements — include reference drawings, specifications, or links if available
-    - name: Upload Specification
+      placeholder: 'Beschrijf uw toepassing, technische specificaties of speciale eisen — voeg indien beschikbaar referentietekeningen, specificaties of links toe'
+    - name: 'Specificatie uploaden'
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, DWG, DXF)
-    - name: Upload Logo / Artwork
+      placeholder: 'Upload uw specificatieblad, tekening of referentiedocument (PDF, DWG, DXF)'
+    - name: 'Logo / artwork uploaden'
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
+      placeholder: 'Upload uw logo of artwork voor aangepaste branding (AI, EPS, PNG)'
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our sales team and we will respond within 24 hours.'
+  title: 'Liever per e-mail overleggen?'
+  subtitle: 'Stuur uw aanvraag direct naar ons verkoopteam en wij reageren binnen 24 uur.'
   actions:
     - variant: primary
-      text: Email us directly
+      text: 'Mail ons direct'
       href: /contact/

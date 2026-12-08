@@ -1,103 +1,103 @@
 meta:
-  title: 'Pool Wholesale & Retail Partner Program | {SITE}'
-  description: 'Pool wholesale partner program for retailers and garden centres. Full product line, dropshipping options, competitive wholesale margins from 20–35%, and low MOQ to start.'
+  title: 'Groothandel- en retailpartnerprogramma voor zwembaden | {SITE}'
+  description: 'Groothandelspartnerprogramma voor retailers en tuincentra. Volledige productlijn, dropshipping-opties, concurrerende groothandelsmarges van 20-35% en lage MOQ om te starten.'
 
 hero:
-  tagline: Retail Partners
-  title: 'Sell Premium Inflatable Pools<br />With Margins That Work'
-  subtitle: 'Become an OLagoon retail partner — carry the fastest-growing inflatable pool brand in your market with full wholesale pricing, dropshipping, professional marketing materials, and dedicated support.'
+  tagline: 'Retailpartners'
+  title: 'Verkoop premium opblaasbare zwembaden<br />met marges die werken'
+  subtitle: 'Word een OLagoon retailpartner — voer het snelst groeiende merk opblaasbare zwembaden in uw markt met volledige groothandelstarieven, dropshipping, professioneel marketingmateriaal en toegewijde ondersteuning.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools displayed in a retail store
+    alt: 'OLagoon-zwembaden uitgestald in een winkel'
 
 margin_section:
-  title: 'Retail Margins & MOQ'
-  subtitle: 'Wholesale pricing tiers designed for retail profitability.'
+  title: 'Retailmarges en MOQ'
+  subtitle: 'Groothandelstariefniveaus ontworpen voor retailwinstgevendheid.'
   items:
-    - tier: 'Basic Partner'
+    - tier: 'Basispartner'
       discount: '20%'
-      moq: '500 units/yr'
-      margin_note: '~$200–350 profit per pool'
+      moq: '500 eenheden/jr'
+      margin_note: '~$200-350 winst per zwembad'
       features:
-        - 'Access to full product line'
-        - 'Marketing materials package'
-        - 'Email support'
-        - 'Product catalog access'
-    - tier: 'Premium Partner'
+        - 'Toegang tot de volledige productlijn'
+        - 'Pakket marketingmateriaal'
+        - 'E-mailondersteuning'
+        - 'Toegang tot productcatalogus'
+    - tier: 'Premium partner'
       discount: '30%'
-      moq: '2,000+ units/yr'
-      margin_note: '~$350–650 profit per pool'
+      moq: '2.000+ eenheden/jr'
+      margin_note: '~$350-650 winst per zwembad'
       features:
-        - 'Dedicated account manager'
-        - 'Exclusive territory protection'
-        - 'Custom marketing support'
-        - 'First access to new products'
-        - 'Staff training sessions'
-    - tier: 'Flagship Partner'
+        - 'Toegewijde accountmanager'
+        - 'Exclusieve gebiedsbescherming'
+        - 'Aangepaste marketingondersteuning'
+        - 'Eerste toegang tot nieuwe producten'
+        - 'Personeelstrainingssessies'
+    - tier: 'Flagshippartner'
       discount: '35%+'
-      moq: '5,000+ units/yr'
-      margin_note: '~$650–1,200+ profit per pool'
+      moq: '5.000+ eenheden/jr'
+      margin_note: '~$650-1.200+ winst per zwembad'
       features:
-        - 'Co-branded marketing campaigns'
-        - 'In-store display support'
-        - 'On-site staff training'
-        - 'Joint social media promotions'
-        - 'Priority production allocation'
+        - 'Gezamenlijke merkmarketingcampagnes'
+        - 'Ondersteuning bij winkelpresentaties'
+        - 'Personeelstraining op locatie'
+        - 'Gezamenlijke socialmediapromoties'
+        - 'Prioriteitstoewijzing van productie'
 
 product_line:
-  title: Complete Product Line
-  subtitle: 'A pool for every customer who walks through your door.'
+  title: 'Volledige productlijn'
+  subtitle: 'Een zwembad voor elke klant die uw winkel binnenloopt.'
   items:
-    - name: The Compact Plunge
-      description: 'Entry price point — small patios and couples'
-    - name: The Family Oasis
-      description: 'Best seller — the volume driver for most stores'
-    - name: The Grand Lagoon
-      description: 'Premium statement piece — higher margin'
-    - name: Sand-Filter Pumps
-      description: 'Essential attachment — bundles with every pool'
-    - name: Covers & Ground Mats
-      description: 'Care add-ons with high attach rates'
-    - name: Entry Steps
-      description: 'Family safety upsell with strong margins'
+    - name: 'De Compact Plunge'
+      description: "Instapprijs — kleine patio's en stellen"
+    - name: 'De Family Oasis'
+      description: 'Bestseller — de volumedrijver voor de meeste winkels'
+    - name: 'De Grand Lagoon'
+      description: 'Premium statement-stuk — hogere marge'
+    - name: 'Zandfilterpompen'
+      description: 'Essentiële accessoire — gebundeld met elk zwembad'
+    - name: 'Covers en grondmatten'
+      description: 'Verzorgingsadd-ons met hoge bijverkoop'
+    - name: 'Instaptrappen'
+      description: 'Veiligheidsupsell voor gezinnen met sterke marges'
 
 catalog:
-  title: Retail Partner Resources
-  subtitle: 'Download our comprehensive retail partner kit.'
+  title: 'Bronnen voor retailpartners'
+  subtitle: 'Download onze complete retailpartnerkit.'
   items:
-    - name: '2026 Product Catalog'
-      desc: 'Full lineup with specs, pricing, and ordering information'
+    - name: 'Productcatalogus 2026'
+      desc: 'Volledig assortiment met specificaties, prijzen en bestelinformatie'
       icon: 'tabler:file-text'
       link: '/resources/download-catalog/'
-    - name: 'Retail Partner Guide'
-      desc: 'Margin calculator, merchandising tips, and best practices'
+    - name: 'Gids voor retailpartners'
+      desc: 'Margecalculator, merchandise-tips en best practices'
       icon: 'tabler:book'
       link: '/resources/download-catalog/'
-    - name: 'Marketing Asset Pack'
-      desc: 'Hi-res product photos, lifestyle images, and POS materials'
+    - name: 'Marketingassetpakket'
+      desc: "Productfoto's in hoge resolutie, lifestylebeelden en POS-materiaal"
       icon: 'tabler:photo'
       link: '/media/'
 
 support:
-  title: Retail Partner Support
-  subtitle: 'Everything you need to sell confidently.'
+  title: 'Ondersteuning voor retailpartners'
+  subtitle: 'Alles wat u nodig heeft om met vertrouwen te verkopen.'
   items:
-    - 'High-res product images (professional photography)'
-    - 'Lifestyle photos for social media, website, and catalog'
-    - 'Marketing materials — posters, shelf talkers, banners'
-    - 'Product training videos for staff education'
-    - 'Social media content pack (weekly posts)'
-    - 'SEO-optimized product descriptions'
-    - 'Dropshipping option available — no inventory risk'
-    - 'Net 30 payment terms'
+    - 'Productafbeeldingen in hoge resolutie (professionele fotografie)'
+    - "Lifestylefoto's voor social media, website en catalogus"
+    - 'Marketingmateriaal — posters, shelf talkers, banners'
+    - "Producttrainingsvideo's voor personeelseducatie"
+    - 'Socialmediacontentpakket (wekelijkse posts)'
+    - 'SEO-geoptimaliseerde productbeschrijvingen'
+    - 'Dropshipping-optie beschikbaar — geen voorraadrisico'
+    - 'Betalingsvoorwaarden: netto 30 dagen'
 
 cta:
-  title: 'Ready to become an OLagoon retail partner?'
-  subtitle: 'Apply for partnership or download our retail catalog to get started.'
+  title: 'Klaar om OLagoon retailpartner te worden?'
+  subtitle: 'Meld u aan voor het partnerschap of download onze retailcatalogus om te beginnen.'
   actions:
-    - text: 'Apply for Partnership'
+    - text: 'Aanmelden voor partnerschap'
       href: '/contact/?partner=retail'
       variant: 'primary'
-    - text: 'Download Retail Catalog'
+    - text: 'Download retailcatalogus'
       href: '/resources/download-catalog/'
       variant: 'secondary'

@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'B2B-klantoplossingenmatrix | {SITE}'
+  description: 'Complete OLagoon B2B-klantoplossingenmatrix met 12 klanttypen — van oprichters van buitensportstartups tot exploitanten van zomerkampen.'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: 'B2B-klantoplossingen'
+  title: '12 B2B-oplossingen<br />afgestemd op uw bedrijf'
+  subtitle: 'Van startup-oprichters tot mondiale distributeurs — vind de exacte OLagoon-oplossing ontworpen voor uw bedrijfsmodel, branche en doelen.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: 'OLagoon-fabriek en productielocatie'
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: 'Matrix klantoplossingen'
+  subtitle: 'Elk klanttype, hun kernbehoefte en de OLagoon-oplossingspagina die voor hen is ontworpen.'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: 'Oprichter buitensportstartup'
+      need: 'Merkcreatie'
+      solutionPage: 'Bouw uw zwembadmerk'
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: 'Manager bestaand buitensportmerk'
+      need: 'Uitbreiding buitensportmerk'
+      solutionPage: 'Breid een buitensportmerkportefeuille uit'
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: 'E-commerce-ondernemer'
+      need: 'E-commerce-groei'
+      solutionPage: 'Ontwikkeling e-commerce zwembadmerk'
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: 'Exploitant wellness en spa'
+      need: 'Wellnessprogrammering'
+      solutionPage: 'Zwembadprogramma voor wellness en spa'
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: 'Exploitant verhuur en evenementen'
+      need: 'Verhuurexploitatie'
+      solutionPage: 'Duurzame zwembadverhuurvloot'
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: 'Exploitant resort en hotel'
+      need: 'Gastenvoorzieningen'
+      solutionPage: 'Resort-zwembadpakket'
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: 'Zwemschool en waterprogramma'
+      need: 'Training en educatie'
+      solutionPage: 'Zwembadprogramma voor zwemscholen'
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: "Exploitant luxueuze villa's en vakantiehuizen"
+      need: 'Premium gastbeleving'
+      solutionPage: "Zwembadpakket voor luxueuze villa's"
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: 'Inkoper retailketen'
+      need: 'Verkoopkanaal retail'
+      solutionPage: 'Private label programma voor retail'
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: 'Regionale distributeur en toeleveringsketenpartner'
+      need: 'Regionale distributie'
+      solutionPage: 'Regionale OEM- en toeleveringsketenpartner'
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: 'Bureau voor bedrijfsevenementen en activeringen'
+      need: 'Bedrijfsevenementen'
+      solutionPage: 'Zwembadpakket voor bedrijfsevenementen'
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: 'Exploitant zomerkamp en jeugdprogramma'
+      need: "Jeugdprogramma's"
+      solutionPage: 'Zwembadpakket voor zomerkampen'
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: 'Niet zeker welke oplossing bij uw bedrijf past?'
+  subtitle: 'Beschrijf uw project aan ons B2B-team en wij bevelen de juiste configuratie en prijzen aan.'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: 'Praat met ons B2B-team'
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: 'Download de catalogus'
       href: /resources/download-catalog/

@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Mediacentrum — pers en OLagoon-bronnen | {SITE}'
+  description: 'Het OLagoon-mediacentrum: persberichten, merkassets en bronnen van onze fabriek voor opblaasbare zwembaden.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'OLagoon pers'
+    - 'media zwembadfabrikant'
+    - 'perskit opblaasbaar zwembad'
+    - 'nieuws zwembadbedrijf'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: 'Bronnen'
+  title: 'Mediacentrum'
+  subtitle: "Download merkassets, productbeelden, catalogi en video's"
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: 'Productafbeeldingen'
+    desc: "Productfoto's in hoge resolutie voor web, drukwerk en detailhandel."
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - 'Galerij zwembaden'
+      - 'Galerij drop-stitch zwembaden'
+      - 'Galerij opblaasbare zwembaden'
+      - 'Accessoires en veiligheidsuitrusting'
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: 'Logo en merkkit'
+    desc: 'Officiële OLagoon-logobestanden, kleurenpalet, typografie en merkrichtlijnen.'
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - 'Primair logo (PNG/SVG/EPS)'
+      - 'Icoonmerk'
+      - 'Kleurenpalet'
+      - 'Typografiespecificaties'
+      - 'Merkrichtlijnen PDF'
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: 'PDF-catalogi'
+    desc: 'Productcatalogi, specificatiebladen en technische documentatie om te downloaden.'
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - 'Productcatalogus 2026'
+      - 'OEM/ODM-capaciteitspresentatie'
+      - 'Brochure zwembadseries'
+      - 'Technische specificaties'
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: "Video's"
+    desc: 'Productdemonstraties, fabrieksrondleidingen, merkfilms en klantgetuigenissen.'
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - 'Productdemonstraties'
+      - 'Fabrieksrondleiding'
+      - 'Merkfilm'
+      - 'Klantverhalen'
+      - 'Instructiegidsen'
 
-request_access: Request access →
+request_access: 'Toegang aanvragen →'
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: 'Hulp nodig bij het vinden van assets?'
+  desc: 'Neem contact op met ons merkteam voor aangepaste assetaanvragen, mediapartnerschappen of persvragen.'
   links:
-    - label: Visit our factory
+    - label: 'Bezoek onze fabriek'
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: 'Bekijk onze productielocatie van 12.000 m²'
+    - label: 'Merkrichtlijnen'
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: 'Meer over het merk OLagoon'
+    - label: 'Word onze partner'
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: 'OEM-, ODM- en distributieaanvragen'

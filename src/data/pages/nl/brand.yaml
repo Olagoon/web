@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'Het merk OLagoon — zwembadconstructie en partnerschap | {SITE}'
+  description: "OLagoon: een merk van opblaasbare zwembaden dat samenwerkt met vrijetijdsmerken, distributeurs, zwemclubs en bedrijven via co-branded collecties, private label en landendistributieprogramma's."
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'OLagoon merk'
+    - 'merk opblaasbare zwembaden'
+    - 'Chinese zwembadfabrikant'
 hero:
-  tagline: Brand
+  tagline: 'Merk'
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Oceaanprestaties voor elke surfer
+  cta: 'Ontdek de uitrusting →'
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: 'Ontdek de zwembaden'
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: 'Positionering'
+  subtitle: Oceaanprestaties voor elke surfer
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: 'Producten'
+  cta: 'Alle producten →'
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: 'Wereldwijd'
+  title: "Verkrijgbaar in {count} regio's"
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: 'Sociaal'
+  title: 'Wat surfers lezen'
+  read_guide: 'Lees de gids →'
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: 'Begin aan uw oceaanreis'
+  subtitle: 'Elk product CE-gecertificeerd. Gedekt door garantie. Gebouwd voor echte achtertuinen.'
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: 'Over {BRAND}'
