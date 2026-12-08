@@ -1,68 +1,68 @@
 meta:
-  title: 'How Drop Stitch Works — The Engineering Behind Inflatable Rigid Cores | {SITE}'
-  description: 'Deep dive into drop stitch technology: how thousands of internal threads turn flexible PVC into a rigid, high-pressure core. Construction methods, materials, quality indicators, and applications across the OLagoon pool lineup.'
-back_text: 'Back to Research'
+  title: "Come funziona il drop-stitch — l'ingegneria dietro i nuclei rigidi gonfiabili | {SITE}"
+  description: 'Approfondimento sulla tecnologia drop-stitch: come migliaia di fili interni trasformano il PVC flessibile in un nucleo rigido ad alta pressione. Metodi costruttivi, materiali, indicatori di qualità e applicazioni nella gamma piscine OLagoon.'
+back_text: 'Torna alla ricerca'
 
 hero:
-  tagline: 'Technology'
-  title: 'How Drop Stitch Works — The Engineering Behind Inflatable Rigid Cores'
-  subtitle: '8 min read'
+  tagline: 'Tecnologia'
+  title: "Come funziona il drop-stitch — l'ingegneria dietro i nuclei rigidi gonfiabili"
+  subtitle: 'Lettura di 8 min'
 
 content_html: |
-  <h2>What Is Drop Stitch?</h2>
-  <p>Drop stitch (also called "drop-stitch fabric" or "drop-stitch core") is a construction method in which thousands of individual polyester threads connect the top and bottom layers of a fabric shell. When the shell is inflated, these threads act as internal tension members — they prevent the top and bottom panels from bulging outward into a round shape, forcing the panel to remain flat and rigid.</p>
-  <p>The result is a lightweight, portable structure that can withstand 5 – 6 PSI of internal pressure — comparable to the rigidity of a hard-walled pool but fully deflatable for storage and transport.</p>
+  <h2>Cos'è il drop-stitch?</h2>
+  <p>Il drop-stitch (detto anche "tessuto drop-stitch" o "nucleo drop-stitch") è un metodo costruttivo in cui migliaia di singoli fili in poliestere collegano gli strati superiore e inferiore di un guscio in tessuto. Quando il guscio viene gonfiato, questi fili agiscono come elementi interni di trazione — impediscono ai pannelli superiore e inferiore di rigonfiarsi verso l'esterno in una forma rotonda, forzando il pannello a restare piatto e rigido.</p>
+  <p>Il risultato è una struttura leggera e portabile che può sopportare 5 – 6 PSI di pressione interna — paragonabile alla rigidità di una piscina con pareti rigide ma completamente sgonfiabile per lo stoccaggio e il trasporto.</p>
 
-  <h2>How It Works: The Physics</h2>
-  <p>In a conventional inflatable structure (like a balloon or an air mattress), the internal air pressure pushes equally in all directions. Without internal restraint, the structure becomes cylindrical or spherical. Drop stitch solves this by introducing tensile reinforcement:</p>
+  <h2>Come funziona: la fisica</h2>
+  <p>In una struttura gonfiabile convenzionale (come un palloncino o un materasso ad aria), la pressione dell'aria interna spinge ugualmente in tutte le direzioni. Senza vincoli interni, la struttura diventa cilindrica o sferica. Il drop-stitch risolve questo introducendo un rinforzo a trazione:</p>
   <ul>
-    <li>Thousands of threads connect the top and bottom fabric layers</li>
-    <li>When inflated, the air pressure tries to push the top and bottom apart</li>
-    <li>The threads resist this separation, transferring the load into tension along the thread axis</li>
-    <li>The result is a flat, rigid panel that resists bending</li>
+    <li>Migliaia di fili collegano gli strati di tessuto superiore e inferiore</li>
+    <li>Una volta gonfiata, la pressione dell'aria cerca di separare superiore e inferiore</li>
+    <li>I fili resistono a questa separazione, trasferendo il carico in trazione lungo l'asse del filo</li>
+    <li>Il risultato è un pannello piatto e rigido che resiste alla flessione</li>
   </ul>
-  <p>The thread density (typically 12,000 – 16,000 threads per square metre) determines the maximum pressure the panel can withstand. Higher density = higher pressure capacity = greater rigidity.</p>
+  <p>La densità dei fili (tipicamente 12.000 – 16.000 fili per metro quadrato) determina la pressione massima che il pannello può sopportare. Densità più alta = maggiore capacità di pressione = rigidità maggiore.</p>
 
-  <h2>Construction Process</h2>
+  <h2>Processo costruttivo</h2>
   <ol>
-    <li><strong>Weaving:</strong> Polyester threads are woven simultaneously into two separate layers of base fabric (typically 1,100 DTEX or 1,680 DTEX PVC-coated polyester). The threads are loop-woven between the layers at a 90&deg; angle.</li>
-    <li><strong>Coating:</strong> The woven base fabric is coated with PVC (or occasionally TPU) using a knife-coating or calendar-coating process. This seals the threads and creates the air-tight membrane.</li>
-    <li><strong>Layer bonding:</strong> The drop-stitch core is bonded to outer laminated layers (typically 0.9 mm or 1.2 mm PVC) using heat lamination or adhesive.</li>
-    <li><strong>Welding:</strong> Seam bands are welded along the edges using hot air welding, RF welding, or high-frequency welding to create the side walls of the pool.</li>
-    <li><strong>Valve installation:</strong> Boston valves or Halkey-Roberts valves are installed, typically with a pressure relief mechanism to prevent over-inflation.</li>
+    <li><strong>Tessitura:</strong> I fili in poliestere vengono tessuti simultaneamente in due strati separati di tessuto base (tipicamente poliestere rivestito in PVC da 1.100 DTEX o 1.680 DTEX). I fili vengono tessuti ad anello tra gli strati con un angolo di 90&deg;.</li>
+    <li><strong>Rivestimento:</strong> Il tessuto base tessuto viene rivestito con PVC (o occasionalmente TPU) tramite un processo di rivestimento a coltello o calandratura. Questo sigilla i fili e crea la membrana ermetica.</li>
+    <li><strong>Legame degli strati:</strong> Il nucleo drop-stitch viene legato a strati laminati esterni (tipicamente PVC da 0,9 mm o 1,2 mm) tramite laminazione a caldo o adesivo.</li>
+    <li><strong>Saldatura:</strong> Le fasce di cucitura vengono saldate lungo i bordi con saldatura ad aria calda, saldatura RF o saldatura ad alta frequenza per creare le pareti laterali della piscina.</li>
+    <li><strong>Installazione valvole:</strong> Vengono installate valvole Boston o Halkey-Roberts, tipicamente con un meccanismo di sfiato per prevenire il sovragonfiaggio.</li>
   </ol>
 
-  <h2>Key Quality Indicators</h2>
+  <h2>Principali indicatori di qualità</h2>
   <table class="w-full text-sm border-collapse">
     <thead>
       <tr class="bg-gray-100">
-        <th class="p-3 text-left font-semibold text-gray-900 border">Parameter</th>
-        <th class="p-3 text-left font-semibold text-gray-900 border">Entry Level</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Parametro</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Livello base</th>
         <th class="p-3 text-left font-semibold text-gray-900 border">Premium</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td class="p-3 border">Thread density</td><td class="p-3 border">12,000 threads / m²</td><td class="p-3 border">16,000 threads / m²</td></tr>
-      <tr><td class="p-3 border">Base fabric</td><td class="p-3 border">1,100 DTEX</td><td class="p-3 border">1,680 DTEX</td></tr>
-      <tr><td class="p-3 border">PVC thickness</td><td class="p-3 border">0.6 – 0.9 mm</td><td class="p-3 border">1.0 – 1.2 mm</td></tr>
-      <tr><td class="p-3 border">Seam construction</td><td class="p-3 border">Folded &amp; glued</td><td class="p-3 border">Welded &amp; fusion-bonded</td></tr>
+      <tr><td class="p-3 border">Densità dei fili</td><td class="p-3 border">12.000 fili / m²</td><td class="p-3 border">16.000 fili / m²</td></tr>
+      <tr><td class="p-3 border">Tessuto base</td><td class="p-3 border">1.100 DTEX</td><td class="p-3 border">1.680 DTEX</td></tr>
+      <tr><td class="p-3 border">Spessore PVC</td><td class="p-3 border">0,6 – 0,9 mm</td><td class="p-3 border">1,0 – 1,2 mm</td></tr>
+      <tr><td class="p-3 border">Costruzione cuciture</td><td class="p-3 border">Piegato &amp; incollato</td><td class="p-3 border">Saldato &amp; legato a fusione</td></tr>
     </tbody>
   </table>
 
-  <h2>Applications</h2>
+  <h2>Applicazioni</h2>
   <ul>
-    <li><strong>Pool walls &amp; floors:</strong> 15 – 20 cm thickness, 5 – 6 PSI operating pressure, 12,000 – 16,000 threads/m²</li>
-    <li><strong>Hot tub shells:</strong> Lower-pressure drop stitch for comfortable seating walls with flat faces</li>
+    <li><strong>Pareti e fondi delle piscine:</strong> spessore di 15 – 20 cm, pressione operativa di 5 – 6 PSI, 12.000 – 16.000 fili/m²</li>
+    <li><strong>Gusci di vasche idromassaggio:</strong> drop-stitch a bassa pressione per pareti di seduta comode con facce piatte</li>
   </ul>
 
-  <h2>Drop Stitch vs. Rigid-Frame Pools</h2>
-  <p>Steel-frame and hard-sided pools use rigid walls with foam or steel reinforcement. They are stiff and permanent — but they cannot be moved or stored. Drop stitch trades some of that permanence for full portability. For most families, modern drop-stitch pools at 5 – 6 PSI are comparably rigid for swimming and play, with none of the installation burden.</p>
+  <h2>Drop-stitch vs piscine a struttura rigida</h2>
+  <p>Le piscine con struttura in acciaio e a pareti rigide usano pareti rigide con rinforzo in schiuma o acciaio. Sono rigide e permanenti — ma non possono essere spostate o riposte. Il drop-stitch sacrifica parte di quella permanenza in cambio della piena portabilità. Per la maggior parte delle famiglie, le moderne piscine drop-stitch a 5 – 6 PSI sono comparabili in rigidità per nuoto e gioco, senza nessun onere di installazione.</p>
 
-  <h2>How OLagoon Uses Drop Stitch</h2>
-  <p>OLagoon uses a 1,680 DTEX drop-stitch core across its pool lineup, with 16,000 threads per square metre and a reinforced PVC outer laminate. Pools operate at a 5–6 PSI working pressure with pressure relief valves that vent automatically at 6–9 PSI, and undergo a 24–48 hour pressure hold test before shipment. Seams are hot-air welded with triple-layer fusion, and pressure relief valves are standard across all models.</p>
+  <h2>Come OLagoon usa il drop-stitch</h2>
+  <p>OLagoon utilizza un nucleo drop-stitch da 1.680 DTEX in tutta la sua gamma piscine, con 16.000 fili per metro quadrato e un laminato esterno in PVC rinforzato. Le piscine operano a una pressione di esercizio di 5–6 PSI con valvole di sfiato che scaricano automaticamente a 6–9 PSI, e sono sottoposte a un test di tenuta in pressione di 24–48 ore prima della spedizione. Le cuciture sono saldate ad aria calda con fusione a triplo strato e le valvole di sfiato sono standard su tutti i modelli.</p>
 
 cta:
-  title: 'Want to learn more about drop stitch?'
-  subtitle: 'Contact us for technical specifications and OEM inquiries.'
-  button_text: 'Contact sales'
+  title: 'Volete saperne di più sul drop-stitch?'
+  subtitle: 'Contattateci per specifiche tecniche e richieste OEM.'
+  button_text: 'Contatta le vendite'
   button_link: /contact/

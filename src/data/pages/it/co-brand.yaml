@@ -1,105 +1,113 @@
 meta:
-  title: 'Co-Brand With OLagoon — Limited Co-Branded Pool Collections | {SITE}'
-  description: 'OLagoon creates limited co-branded inflatable pool collections with qualified clubs, resorts, events, communities, and country partners. Co-branded products remain OLagoon products — designed, engineered, and backed by the OLagoon brand.'
+  title: 'Co-branding con OLagoon — collezioni co-branded a edizione limitata | {SITE}'
+  description: >-
+    OLagoon crea collezioni co-branded a edizione limitata di piscine gonfiabili con club, resort,
+    eventi, community e partner nazionali qualificati. I prodotti co-branded restano prodotti OLagoon
+    — progettati, ingegnerizzati e garantiti dal marchio OLagoon.
   keywords:
-    - 'co-brand inflatable pools'
-    - 'pool co-branded collection'
-    - 'inflatable pool partnership'
-    - 'pool for clubs and resorts'
-    - 'pool brand collaboration'
-    - 'OLagoon co-branding'
+    - 'piscine gonfiabili co-branded'
+    - 'collezione piscine co-branded'
+    - 'partnership piscine gonfiabili'
+    - 'piscine per club e resort'
+    - 'collaborazione marchi piscine'
+    - 'co-branding OLagoon'
 hero:
-  tagline: 'Co-Brand With OLagoon'
-  title: 'Create a<br />Co-Branded Collection'
-  subtitle: 'OLagoon is a global inflatable pool brand building exclusive country partnerships and limited co-branded collections with qualified pool and leisure businesses. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand.'
+  tagline: 'Co-branding con OLagoon'
+  title: 'Create una<br />collezione co-branded'
+  subtitle: 'OLagoon è un marchio globale di piscine gonfiabili che costruisce partnership nazionali esclusive e collezioni co-branded a edizione limitata con aziende qualificate del settore piscine e tempo libero. I prodotti co-branded restano prodotti OLagoon — progettati, ingegnerizzati, controllati nella qualità e garantiti dal marchio OLagoon.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Avviate un progetto di co-branding'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Request the Co-Brand Pack'
+    - text: 'Richiedete il Co-Brand Pack'
       href: /contact/?subject=Co-Brand Pack
       variant: secondary
-    - text: 'Explore the Country Partnership'
+    - text: 'Scoprite la partnership nazionale'
       href: /distributor-program/
       variant: secondary
 stats:
   - value: '1'
-    label: 'Country call / market for each distributor'
+    label: 'Un paese / mercato per ogni distributore'
   - value: '50+'
-    label: 'Countries served with partners'
+    label: 'Paesi serviti con partner'
   - value: '12–15'
-    label: 'PSI drop-stitch rigidity, collection standard'
+    label: 'PSI di rigidità drop-stitch, standard della collezione'
   - value: '100%'
-    label: 'Pressure-tested unit by unit before shipping'
+    label: 'Unità testate in pressione una per una prima della spedizione'
 features:
-  title: 'What Co-Branding Means at OLagoon'
-  subtitle: 'Co-branding is our design-partnership program — built around the OLagoon brand, territory protection, and limited collections, not unbranded production.'
+  title: 'Cosa significa co-branding in OLagoon'
+  subtitle: 'Il co-branding è il nostro programma di partnership di design — costruito attorno al marchio OLagoon, alla protezione territoriale e alle collezioni limitate, non alla produzione non marchiata.'
   columns: 3
   items:
-    - title: 'OLagoon Products Stay OLagoon Products'
-      description: 'A co-branded collection is a limited edition of OLagoon pools with your identity woven in. It is never unbranded, never a third-party brand, and never an open private-label program.'
+    - title: 'I prodotti OLagoon restano prodotti OLagoon'
+      description: "Una collezione co-branded è un'edizione limitata di piscine OLagoon con la vostra identità integrata. Non è mai senza marchio, mai un marchio di terzi e mai un programma private label aperto."
       icon: 'tabler:trademark'
-    - title: 'Designed With You'
-      description: 'Your colors, naming, and story shape the collection. Our design and engineering team handles layouts, graphics, packaging, and documentation from brief to delivery.'
+    - title: 'Progettata con voi'
+      description: 'I vostri colori, naming e storia plasmano la collezione. Il nostro team di design e ingegneria si occupa di layout, grafiche, imballaggi e documentazione dal brief alla consegna.'
       icon: 'tabler:pencil'
-    - title: 'For Clubs, Resorts, Events & Communities'
-      description: 'Fleet collections for swim schools and resorts, event editions for festivals and community series — all carrying the OLagoon quality and warranty.'
+    - title: 'Per club, resort, eventi e community'
+      description: 'Collezioni per flotte di scuole di nuoto e resort, edizioni per eventi per festival e serie comunitarie — tutte con la qualità e la garanzia OLagoon.'
       icon: 'tabler:users'
-    - title: 'Protects Country Partners'
-      description: 'Co-branding runs alongside our one-country-one-distributor model. National partners keep their territory; co-brand collections do not open the door to parallel brands in their market.'
+    - title: 'Tutela dei partner nazionali'
+      description: 'Il co-branding si affianca al nostro modello un-paese-un-distributore. I partner nazionali mantengono il loro territorio; le collezioni co-branded non aprono la porta a marchi paralleli nel loro mercato.'
       icon: 'tabler:shield-check'
-    - title: 'Engineering & Quality Standards'
-      description: 'Every collection ships from our certified supply chain with CE and ISO 9001 documentation, pressure-testing, and the same QC checkpoints as our core range.'
+    - title: 'Standard di ingegneria e qualità'
+      description: 'Ogni collezione parte dalla nostra catena di fornitura certificata con documentazione CE e ISO 9001, test in pressione e gli stessi punti di controllo QC della nostra gamma principale.'
       icon: 'tabler:certificate'
-    - title: 'Becomes a Brand Asset'
-      description: 'A limited co-branded collection builds your own story — sell-through margin, media content, and a reason for members to come back season after season.'
+    - title: 'Diventa un asset di marchio'
+      description: 'Una collezione co-branded limitata costruisce la vostra storia — margini di vendita, contenuti media e una ragione per far tornare i membri stagione dopo stagione.'
       icon: 'tabler:star'
 table:
-  title: 'Co-Brand Collection Tiers'
-  subtitle: 'Typical co-brand collection terms. Prices in USD, FOB Qingdao. Custom print designs add 15–20 working days for development; new molds are quoted per project.'
-  caption: 'All co-branded products remain OLagoon products and carry the OLagoon brand identity. Project scope, exclusivity window, and final terms are agreed in the Co-Brand Project Agreement.'
+  title: 'Livelli delle collezioni co-branded'
+  subtitle: 'Termini tipici delle collezioni co-branded. Prezzi in USD, FOB Qingdao. Le stampe personalizzate aggiungono 15–20 giorni lavorativi di sviluppo; i nuovi stampi sono preventivati per progetto.'
+  caption: "Tutti i prodotti co-branded restano prodotti OLagoon e portano l'identità del marchio OLagoon. Ambito del progetto, finestra di esclusiva e condizioni finali vengono concordati nel Co-Brand Project Agreement."
   head:
-    - Co-Brand Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Livello co-brand
+    - Ordine minimo (unità)
+    - Tempi di consegna
+    - Pagamento
   rows:
-    - [Pilot Collection, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Standard Co-Branded Collection, 50–100, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Large / Multi-Region Collection, 100+, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [New Mold or Deep Localization, 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
+    - [Collezione pilota, 30–50, 12–16 settimane, 30% acconto / 70% prima della spedizione]
+    - [Collezione co-branded standard, 50–100, 12–16 settimane, 30% acconto / 70% prima della spedizione]
+    - [Collezione grande / multiregione, 100+, 10–14 settimane, 30% acconto / 70% prima della spedizione]
+    - [
+        Nuovo stampo o localizzazione profonda,
+        200+,
+        12–16 settimane + 15–20 giorni di stampaggio,
+        30% acconto / 70% prima della spedizione,
+      ]
 faqs:
-  title: 'Co-Brand — FAQ'
-  subtitle: 'How OLagoon co-branding works, and how it differs from OEM and private label.'
+  title: 'Co-branding — FAQ'
+  subtitle: 'Come funziona il co-branding OLagoon e in cosa differisce da OEM e private label.'
   items:
-    - title: 'Is co-branding the same as OEM or private label?'
-      description: 'No. OLagoon no longer runs an open OEM/private-label program. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand. Your identity appears as a co-brand, not as an unbranded third-party product.'
-    - title: 'Who can start a co-brand project?'
-      description: 'Qualified pool and leisure businesses: existing country partners, swim schools, resorts and hotels, event organizers, and communities. Send us a project brief and we confirm applicability before design work begins.'
-    - title: 'Will co-branding conflict with my country distributor?'
-      description: 'No. The one-country-one-distributor model takes priority. Co-brand collections are coordinated with the local country partner where one exists, so no parallel or competing brand appears inside a protected territory.'
-    - title: 'What is the minimum order for a co-brand collection?'
-      description: 'Pilot collections start at 30–50 units. Standard collections are 50–100 units; large or multi-region editions are 100+ units. Custom development timelines are agreed per project.'
-    - title: 'What amounts to OLagoon quality versus partner input?'
-      description: 'OLagoon owns product design, engineering, materials, construction, QC, and warranty. Partners contribute collection concept, naming, colors, graphics input, and go-to-market. This keeps one quality standard across every collection.'
-    - title: 'How do I apply?'
-      description: 'Complete the co-brand inquiry form with your business, market, and collection idea. We review fit, then respond within 3 business days with a proposal and the Co-Brand Project Agreement.'
+    - title: 'Il co-branding è la stessa cosa di OEM o private label?'
+      description: 'No. OLagoon non gestisce più un programma OEM/private label aperto. I prodotti co-branded restano prodotti OLagoon — progettati, ingegnerizzati, controllati nella qualità e garantiti dal marchio OLagoon. La vostra identità appare come co-brand, non come prodotto di terzi senza marchio.'
+    - title: 'Chi può avviare un progetto di co-branding?'
+      description: "Aziende qualificate del settore piscine e tempo libero: partner nazionali esistenti, scuole di nuoto, resort e hotel, organizzatori di eventi e community. Inviaci un brief di progetto e confermiamo l'idoneità prima dell'avvio del design."
+    - title: 'Il co-branding sarà in conflitto con il mio distributore nazionale?'
+      description: 'No. Il modello un-paese-un-distributore ha la priorità. Le collezioni co-branded sono coordinate con il partner nazionale locale dove presente, così nessun marchio parallelo o concorrente compare in un territorio protetto.'
+    - title: "Qual è l'ordine minimo per una collezione co-branded?"
+      description: 'Le collezioni pilota partono da 30–50 unità. Le collezioni standard sono di 50–100 unità; le edizioni grandi o multiregione sono di 100+ unità. I tempi di sviluppo personalizzato sono concordati per progetto.'
+    - title: "Cosa spetta a OLagoon rispetto all'apporto del partner?"
+      description: 'OLagoon possiede design del prodotto, ingegneria, materiali, costruzione, QC e garanzia. I partner contribuiscono con concept della collezione, naming, colori, input grafici e go-to-market. Questo mantiene un unico standard di qualità in ogni collezione.'
+    - title: 'Come si fa domanda?'
+      description: "Compilate il modulo di richiesta co-brand con la vostra azienda, il mercato e l'idea della collezione. Valutiamo l'idoneità e rispondiamo entro 3 giorni lavorativi con una proposta e il Co-Brand Project Agreement."
 cta:
-  title: 'Build a limited collection your members will remember.'
-  subtitle: 'Start a co-brand project with OLagoon and turn your club, resort, or community into a season-long attraction — backed by OLagoon engineering and warranty.'
+  title: 'Costruite una collezione limitata che i vostri membri ricorderanno.'
+  subtitle: "Avviate un progetto di co-branding con OLagoon e trasformate il vostro club, resort o community in un'attrazione per tutta la stagione — con l'ingegneria e la garanzia OLagoon."
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Avviate un progetto di co-branding'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Explore Country Partnership'
+    - text: 'Scoprite la partnership nazionale'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Co-Brand With'
-  sentence: 'OLagoon co-brands with established pool and leisure businesses — country partners, swim schools, resorts and hotels, event organizers, and community programs — that want a distinctive, limited collection built on a reliable global brand.'
+  tagline: 'Con chi facciamo co-branding'
+  sentence: 'OLagoon fa co-branding con aziende affermate del settore piscine e tempo libero — partner nazionali, scuole di nuoto, resort e hotel, organizzatori di eventi e programmi comunitari — che vogliono una collezione limitata e distintiva costruita su un marchio globale affidabile.'
   audiences:
-    - 'Country Distributors'
-    - 'Swim & Aquatic Clubs'
-    - 'Resorts & Hotels'
-    - 'Event & Festival Organizers'
-    - 'Community Programs'
+    - 'Distributori nazionali'
+    - 'Club di nuoto e sport acquatici'
+    - 'Resort e hotel'
+    - 'Organizzatori di eventi e festival'
+    - 'Programmi comunitari'

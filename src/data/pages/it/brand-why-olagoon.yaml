@@ -1,72 +1,75 @@
 meta:
-  title: 'Why OLagoon — 7 Reasons Global Brands Choose Us | {SITE}'
-  description: 'Why global brands choose OLagoon: CE and ISO certifications, flexible MOQ, custom molds, and 30-day lead times from a professional inflatable pools factory.'
+  title: 'Perché OLagoon — 7 motivi per cui i marchi globali ci scelgono | {SITE}'
+  description: >-
+    Perché i marchi globali scelgono OLagoon: certificazioni CE e ISO, MOQ flessibili, stampi
+    personalizzati e tempi di consegna di 30 giorni da una fabbrica professionale di piscine
+    gonfiabili.
   keywords:
-    - 'why choose OLagoon'
-    - 'inflatable pools manufacturer'
-    - 'pool factory china'
-    - 'inflatable pool supplier'
+    - 'perché scegliere OLagoon'
+    - 'produttore di piscine gonfiabili'
+    - 'fabbrica di piscine cina'
+    - 'fornitore di piscine gonfiabili'
 hero:
-  tagline: Why OLagoon
-  title: 'Seven Reasons Why Global Brands<br />Choose OLagoon'
-  subtitle: 'Not all manufacturers are created equal. Here is what makes OLagoon the preferred partner for distributors, brands, and operators worldwide.'
+  tagline: Perché OLagoon
+  title: 'Sette motivi per cui i marchi globali<br />scelgono OLagoon'
+  subtitle: 'Non tutti i produttori sono uguali. Ecco cosa rende OLagoon il partner preferito di distributori, marchi e operatori di tutto il mondo.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-    alt: OLagoon manufacturing quality and expertise
+    alt: Qualità e competenza produttiva OLagoon
 stats:
-  title: Trust in Numbers
+  title: La fiducia in cifre
   stats:
-    - title: Years in Business
-      amount: Since 2012
-    - title: Pools Built
-      amount: 15,000+
-    - title: Repeat Customers
+    - title: Anni di attività
+      amount: Dal 2012
+    - title: Piscine costruite
+      amount: 15.000+
+    - title: Clienti di ritorno
       amount: '85%'
-    - title: Warranty Claims
+    - title: Reclami in garanzia
       amount: '<2%'
 features3_reasons:
-  tagline: Why Choose OLagoon
-  title: 'Seven Reasons to Partner With Us'
+  tagline: Perché scegliere OLagoon
+  title: 'Sette motivi per collaborare con noi'
   isBeforeContent: false
   columns: 3
   items:
-    - title: '1. Real Manufacturing, Not Trading'
-      description: 'We own and operate a 12,000 m² factory. When you partner with OLagoon, you work directly with the people who design, engineer, and build your products — no middlemen.'
+    - title: '1. Produzione reale, non trading'
+      description: 'Possediamo e gestiamo una fabbrica di 12.000 m². Collaborando con OLagoon lavorate direttamente con chi progetta, ingegnerizza e costruisce i vostri prodotti — senza intermediari.'
       icon: tabler:building-factory
-    - title: '2. Engineering-Led Approach'
-      description: 'Our design process starts with the use case, not the product category. We optimize wall structure, material selection, and configuration for how the pool will actually be used.'
+    - title: "2. Approccio guidato dall'ingegneria"
+      description: "Il nostro processo di design parte dal caso d'uso, non dalla categoria di prodotto. Ottimizziamo struttura delle pareti, selezione dei materiali e configurazione in base a come verrà effettivamente usata la piscina."
       icon: tabler:engine
-    - title: '3. Certified Quality'
-      description: 'CE certified, ISO quality system, BSCI compliant, REACH compliant, USCG approved. Every product meets international standards — not just claims.'
+    - title: '3. Qualità certificata'
+      description: 'Certificazione CE, sistema di qualità ISO, conformità BSCI, REACH, approvazione USCG. Ogni prodotto rispetta gli standard internazionali — non solo a parole.'
       icon: tabler:certificate
-    - title: '4. Flexible Co-Branding'
-      description: 'Seam-band colors, wall layout, branding, packaging — we customize to your specifications. No minimum order pressure. Start with a prototype, scale with confidence.'
+    - title: '4. Co-branding flessibile'
+      description: "Colori delle bande di cucitura, layout delle pareti, branding, imballaggio — personalizziamo secondo le vostre specifiche. Nessuna pressione sull'ordine minimo. Iniziate con un prototipo, crescete con fiducia."
       icon: tabler:adjustments
-    - title: '5. Global Logistics'
-      description: 'US warehouse in California, direct shipping from Qingdao, air freight for urgent orders. We handle customs paperwork and documentation.'
+    - title: '5. Logistica globale'
+      description: 'Magazzino USA in California, spedizioni dirette da Qingdao, trasporto aereo per ordini urgenti. Gestiamo dogane e documentazione.'
       icon: tabler:truck-delivery
-    - title: '6. Lifetime Support'
-      description: 'We support every pool generation we have built. Genuine spare parts, technical advice, repair guidance — our team is available when you need us.'
+    - title: '6. Supporto a vita'
+      description: 'Supportiamo ogni generazione di piscine che abbiamo costruito. Ricambi originali, consulenza tecnica, guida alle riparazioni — il nostro team è disponibile quando ne avete bisogno.'
       icon: tabler:lifebuoy
-    - title: '7. Honest Specifications'
-      description: 'Real load ratings, real dimensions, real weight. No marketing inflation. What we publish is what you get — verified by independent testing.'
+    - title: '7. Specifiche oneste'
+      description: 'Carichi nominali reali, dimensioni reali, peso reale. Nessuna esagerazione di marketing. Ciò che pubblichiamo è ciò che ricevete — verificato da prove indipendenti.'
       icon: tabler:ruler-measure
 testimonials:
-  tagline: Trusted by Brands Worldwide
-  title: What Our Partners Say
+  tagline: La fiducia dei marchi in tutto il mondo
+  title: Cosa dicono i nostri partner
   items:
-    - content: 'We have worked with several manufacturers in China, but OLagoon stands out for their engineering support and consistent quality. They treat our brand as their own.'
-      name: '— Co-Brand Partner, European Leisure Brand'
-    - content: 'Their pools have been in service with our fleet for over 5 years. Minimal maintenance, excellent UV resistance. The 5-year warranty gives us confidence.'
-      name: '— Fleet Operator, Middle East Resort Group'
-    - content: 'The OLagoon team helped us develop a custom pools design from concept to production in 90 days. The quality exceeded our expectations.'
-      name: '— Distributor, Australian Watersports'
+    - content: 'Abbiamo lavorato con diversi produttori in Cina, ma OLagoon si distingue per il supporto ingegneristico e la qualità costante. Trattano il nostro marchio come fosse il loro.'
+      name: '— Partner co-brand, marchio europeo di tempo libero'
+    - content: 'Le loro piscine sono in servizio nella nostra flotta da oltre 5 anni. Manutenzione minima, eccellente resistenza UV. La garanzia di 5 anni ci dà fiducia.'
+      name: '— Operatore di flotta, gruppo resort del Medio Oriente'
+    - content: 'Il team OLagoon ci ha aiutato a sviluppare un design personalizzato di piscine dal concept alla produzione in 90 giorni. La qualità ha superato le nostre aspettative.'
+      name: '— Distributore, watersport australiani'
 cta:
-  title: 'Ready to experience the difference?'
-  subtitle: 'Contact our team to discuss your project. No commitment required — just honest advice about manufacturing.'
+  title: 'Pronti a scoprire la differenza?'
+  subtitle: 'Contattate il nostro team per discutere il vostro progetto. Nessun impegno richiesto — solo consigli sinceri sulla produzione.'
   actions:
     - variant: primary
-      text: Talk to our team
+      text: Parlate con il nostro team
       href: /contact/
-    - text: Download product catalog
+    - text: Scaricate il catalogo prodotti
       href: /resources/download-catalog/

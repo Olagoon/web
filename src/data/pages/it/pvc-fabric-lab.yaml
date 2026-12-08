@@ -1,51 +1,51 @@
 meta:
-  title: 'PVC Fabric Lab — Material Testing for inflatable pools | {SITE}'
-  description: 'Scientific material testing from fibre to finished pool. Tensile strength, UV weathering, low-temperature flexibility, and abrasion resistance for PVC fabrics. Contact our lab team for a custom fabric specification.'
-back_text: 'Back to R&D Center'
+  title: 'Laboratorio tessuti PVC — prove sui materiali per piscine gonfiabili | {SITE}'
+  description: "Prove scientifiche sui materiali, dalla fibra alla piscina finita. Resistenza alla trazione, invecchiamento UV, flessibilità a bassa temperatura e resistenza all'abrasione per i tessuti PVC. Contattate il nostro team di laboratorio per una specifica tessuto personalizzata."
+back_text: 'Torna al centro R&S'
 home_label: 'Home'
 
 hero:
   tagline: 'Lab 01'
-  title: 'PVC Fabric Lab'
-  subtitle: 'Scientific material testing — from fibre to finished pool'
+  title: 'Laboratorio tessuti PVC'
+  subtitle: 'Prove scientifiche sui materiali — dalla fibra alla piscina finita'
   image: 'https://assets.olagoon.com/images/olagoon/randd/olagoon-pvc-material-lab.webp'
-  image_alt: 'OLagoon PVC fabric material testing laboratory'
+  image_alt: 'Laboratorio di prova sui materiali tessuti PVC OLagoon'
 
-intro: 'The wall and floor fabric is the single most critical material in an inflatable pool. It must withstand constant UV exposure, repeated inflation cycles, abrasion against docks and debris, and extreme temperature swings — all while maintaining its structural integrity for years. At OLagoon, our PVC Fabric Lab is dedicated exclusively to the characterisation, validation, and continuous improvement of the fabrics we use in every pool we build.'
+intro: "Il tessuto di pareti e fondo è il materiale più critico di una piscina gonfiabile. Deve resistere all'esposizione UV costante, ai cicli di gonfiaggio ripetuti, all'abrasione contro banchine e detriti e a escursioni termiche estreme — il tutto mantenendo la propria integrità strutturale per anni. In OLagoon, il nostro laboratorio tessuti PVC è dedicato esclusivamente alla caratterizzazione, validazione e al continuo miglioramento dei tessuti che utilizziamo in ogni piscina che costruiamo."
 
 content_html: |
-  <h2>The foundation of every inflatable pools</h2>
-  <p>We do not rely solely on supplier data sheets. Every batch of PVC fabric that enters our workshop is independently tested in-house. This guarantees that the material specification we publish is the material performance you receive — lot after lot, year after year.</p>
+  <h2>Il fondamento di ogni piscina gonfiabile</h2>
+  <p>Non ci affidiamo esclusivamente alle schede tecniche dei fornitori. Ogni lotto di tessuto PVC che entra nella nostra officina viene testato in modo indipendente e interno. Questo garantisce che la specifica del materiale che pubblichiamo sia la prestazione che ricevete — lotto dopo lotto, anno dopo anno.</p>
 
-  <h2>Standardised testing equipment</h2>
-  <p>Our fabric lab is equipped with industrial-grade instruments that conform to ISO, ASTM, and EN test methods:</p>
+  <h2>Attrezzatura di prova standardizzata</h2>
+  <p>Il nostro laboratorio tessuti è dotato di strumenti di livello industriale conformi ai metodi di prova ISO, ASTM ed EN:</p>
   <table>
-    <thead><tr><th>Equipment</th><th>Parameters Measured</th><th>Standard</th></tr></thead>
+    <thead><tr><th>Attrezzatura</th><th>Parametri misurati</th><th>Standard</th></tr></thead>
     <tbody>
-      <tr><td>Universal tensile tester (50 kN)</td><td>Breaking force, elongation at break, tear propagation</td><td>ISO 1421 / ASTM D751</td></tr>
-      <tr><td>Xenon-arc weathering chamber</td><td>UV resistance (colour change, strength retention after 2000 h)</td><td>ISO 4892 / ASTM G155</td></tr>
-      <tr><td>Low-temperature flex tester</td><td>Crack point at -30 °C to -50 °C</td><td>ISO 4675 / ASTM D2136</td></tr>
-      <tr><td>Taber abrasion tester</td><td>Weight loss after 1000 cycles (CS-10 wheel)</td><td>ASTM D3389 / ISO 5470-1</td></tr>
-      <tr><td>Thickness gauge (digital, 0.001 mm resolution)</td><td>Uniformity across roll width</td><td>ISO 2286-3</td></tr>
-      <tr><td>Hydrostatic head tester</td><td>Water penetration resistance</td><td>ISO 811</td></tr>
+      <tr><td>Macchina universale per trazione (50 kN)</td><td>Forza di rottura, allungamento a rottura, propagazione della lacerazione</td><td>ISO 1421 / ASTM D751</td></tr>
+      <tr><td>Cellula di invecchiamento all'arco allo xeno</td><td>Resistenza UV (variazione di colore, mantenimento della resistenza dopo 2000 h)</td><td>ISO 4892 / ASTM G155</td></tr>
+      <tr><td>Tester di flessione a bassa temperatura</td><td>Punto di crepacchiatura da -30 °C a -50 °C</td><td>ISO 4675 / ASTM D2136</td></tr>
+      <tr><td>Tester di abrasione Taber</td><td>Perdita di peso dopo 1000 cicli (ruota CS-10)</td><td>ASTM D3389 / ISO 5470-1</td></tr>
+      <tr><td>Spessimetro (digitale, risoluzione 0,001 mm)</td><td>Uniformità sull' larghezza del rotolo</td><td>ISO 2286-3</td></tr>
+      <tr><td>Tester di colonna idrostatica</td><td>Resistenza alla penetrazione dell'acqua</td><td>ISO 811</td></tr>
     </tbody>
   </table>
-  <p class="text-sm text-gray-500">* All equipment is calibrated annually by third-party accredited laboratories.</p>
+  <p class="text-sm text-gray-500">* Tutte le attrezzature sono tarate annualmente da laboratori accreditati di terze parti.</p>
 
-  <h2>From data to decision: a typical test workflow</h2>
-  <p>When a new fabric candidate arrives, it follows a standardised seven-step qualification process:</p>
+  <h2>Dai dati alla decisione: un flusso di prova tipico</h2>
+  <p>Quando arriva un nuovo tessuto candidato, segue un processo di qualificazione standardizzato in sette passaggi:</p>
   <ol>
-    <li><strong>Receipt inspection</strong> — visual check for surface defects, pinholes, and dimensional compliance.</li>
-    <li><strong>Thickness mapping</strong> — 20-point measurement across the roll; CV &lt; 3% is required for acceptance.</li>
-    <li><strong>Tensile testing</strong> — 5 specimens in warp and weft directions. Minimum 3500 N/50 mm for 1100 dtex PVC.</li>
-    <li><strong>UV conditioning</strong> — 1000 h exposure in xenon-arc chamber; minimum 80 % strength retention required.</li>
-    <li><strong>Cold crack</strong> — 4 h at -35 °C, then 180° bend over a 25 mm mandrel. No visible cracking.</li>
-    <li><strong>Abrasion resistance</strong> — 1000 cycles, weight loss ≤ 0.05 g.</li>
-    <li><strong>Approval sign-off</strong> — only after all seven gates are passed is the fabric released for production.</li>
+    <li><strong>Ispezione alla ricezione</strong> — controllo visivo di difetti superficiali, microfori e conformità dimensionale.</li>
+    <li><strong>Mappatura dello spessore</strong> — misurazione in 20 punti sull'intero rotolo; per l'accettazione è richiesto CV &lt; 3%.</li>
+    <li><strong>Prova di trazione</strong> — 5 provini in direzione ordito e trama. Minimo 3500 N/50 mm per PVC 1100 dtex.</li>
+    <li><strong>Condizionamento UV</strong> — 1000 h di esposizione nella cellula all'arco allo xeno; richiesto un mantenimento minimo dell'80% della resistenza.</li>
+    <li><strong>Creapaciatura a freddo</strong> — 4 h a -35 °C, poi piega a 180° su un mandrino da 25 mm. Nessuna crepa visibile.</li>
+    <li><strong>Resistenza all'abrasione</strong> — 1000 cicli, perdita di peso ≤ 0,05 g.</li>
+    <li><strong>Approvazione finale</strong> — solo dopo il superamento di tutte e sette le porte il tessuto viene rilasciato per la produzione.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Typical PVC 1100 dtex — Tensile Retention After UV Exposure</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">PVC tipico 1100 dtex — Mantenimento della trazione dopo esposizione UV</p>
     <div class="flex items-end gap-3 h-40">
       <div class="flex-1 flex flex-col items-center">
         <div class="w-full bg-blue-600 rounded-t" style="height:100%"></div>
@@ -65,38 +65,38 @@ content_html: |
       </div>
       <div class="flex-1 flex flex-col items-center">
         <div class="w-full bg-gray-300 rounded-t" style="height:65%"></div>
-        <span class="text-xs mt-1">Competitor<br />~65%</span>
+        <span class="text-xs mt-1">Concorrente<br />~65%</span>
       </div>
     </div>
-    <p class="text-xs text-gray-400 mt-2">Our PVC 1100 dtex fabric retains &gt; 80 % tensile strength after 2000 h xenon-arc exposure, compared to typical industry grades that drop below 70 %.</p>
+    <p class="text-xs text-gray-400 mt-2">Il nostro tessuto PVC 1100 dtex mantiene oltre l'80% della resistenza a trazione dopo 2000 h di esposizione all'arco allo xeno, rispetto ai gradi industriali tipici che scendono sotto il 70%.</p>
   </div>
 
-  <h2>Our professional team</h2>
-  <p>The lab is staffed by two full-time material engineers, each holding a degree in polymer science or textile engineering with a minimum of six years of industry experience. They are supported by three technicians who perform day-to-day testing and data logging. The team regularly participates in inter-laboratory round-robin trials organised by the International Organization for Standardization (ISO) to validate the accuracy of our test methods.</p>
+  <h2>Il nostro team professionale</h2>
+  <p>Il laboratorio è composto da due ingegneri dei materiali a tempo pieno, ciascuno con una laurea in scienza dei polimeri o ingegneria tessile e un minimo di sei anni di esperienza nel settore. Sono supportati da tre tecnici che eseguono le prove quotidiane e la registrazione dei dati. Il team partecipa regolarmente a prove inter-laboratorio circolari organizzate dall'Organizzazione Internazionale per la Standardizzazione (ISO) per validare l'accuratezza dei nostri metodi di prova.</p>
 
-  <h2>Solving your toughest material challenges</h2>
-  <p>Every climate is different. A pool operating under tropical sun faces vastly different UV and temperature loads than a seasonal pool in northern latitudes. Our Fabric Lab helps you select — or develop — a fabric specification that is optimised for your operating profile.</p>
-  <p>Recent custom solutions include:</p>
+  <h2>Risolvere le vostre sfide materiali più difficili</h2>
+  <p>Ogni clima è diverso. Una piscina che opera sotto il sole tropicale affronta carichi UV e termici molto diversi da quelli di una piscina stagionale alle latitudini settentrionali. Il nostro laboratorio tessuti vi aiuta a selezionare — o sviluppare — una specifica tessuto ottimizzata per il vostro profilo operativo.</p>
+  <p>Le soluzioni personalizzate recenti includono:</p>
   <ul>
-    <li>A high-abrasion PVC blend for a rental operator whose pools are set up daily on rough ground and decking (+40 % abrasion life).</li>
-    <li>A low-temperature PVC formulation for an Arctic expedition, tested to -50 °C without embrittlement.</li>
-    <li>A colour-stabilised teal fabric for a resort pool fleet, maintaining its fresh look after 3 years of tropical sun exposure.</li>
+    <li>Una miscela PVC ad alta resistenza all'abrasione per un operatore di noleggio le cui piscine vengono montate ogni giorno su terreno ruvido e decking (+40% di vita all'abrasione).</li>
+    <li>Una formulazione PVC per basse temperature per una spedizione artica, testata fino a -50 °C senza fragilizzazione.</li>
+    <li>Un tessuto teal stabilizzato nel colore per una flotta di piscine di un resort, che mantiene il suo aspetto fresco dopo 3 anni di esposizione al sole tropicale.</li>
   </ul>
-  <p>We do not sell "off-the-shelf" fabrics and hope they work. We test, validate, and recommend — or create — a tailored solution for your specific mission profile. That is the OLagoon difference.</p>
+  <p>Non vendiamo tessuti "da catalogo" sperando che funzionino. Testiamo, validiamo e raccomandiamo — o creiamo — una soluzione su misura per il vostro specifico profilo di missione. Questa è la differenza OLagoon.</p>
 
-  <h2>How we serve you</h2>
-  <p>When you bring a material challenge to us, here is what you can expect:</p>
+  <h2>Come vi serviamo</h2>
+  <p>Quando ci portate una sfida materiale, ecco cosa potete aspettarvi:</p>
   <ol>
-    <li><strong>Consultation</strong> — we discuss your operating environment, performance targets, and budget.</li>
-    <li><strong>Proposal</strong> — a test plan is drafted with clear pass/fail criteria and a timeline.</li>
-    <li><strong>Execution</strong> — our lab runs the tests and produces a detailed report with raw data and comparative analysis.</li>
-    <li><strong>Recommendation</strong> — we present a fabric specification, including alternative options if multiple materials meet your requirements.</li>
-    <li><strong>Follow-up</strong> — after delivery, we remain available to support any in-service material questions.</li>
+    <li><strong>Consulenza</strong> — discutiamo il vostro ambiente operativo, gli obiettivi di prestazione e il budget.</li>
+    <li><strong>Proposta</strong> — viene redatto un piano di prove con chiari criteri di superamento/scarto e una tempistica.</li>
+    <li><strong>Esecuzione</strong> — il nostro laboratorio esegue le prove e produce un report dettagliato con dati grezzi e analisi comparativa.</li>
+    <li><strong>Raccomandazione</strong> — presentiamo una specifica tessuto, includendo opzioni alternative se più materiali soddisfano i vostri requisiti.</li>
+    <li><strong>Seguito</strong> — dopo la consegna, rimaniamo disponibili per supportare qualsiasi domanda sui materiali in esercizio.</li>
   </ol>
-  <p>Our goal is not simply to sell you a pool. It is to ensure that the pool you receive performs reliably in the conditions you use it in — and that starts with the fabric.</p>
+  <p>Il nostro obiettivo non è semplicemente vendervi una piscina. È garantire che la piscina che ricevete funzioni in modo affidabile nelle condizioni in cui la usate — e questo inizia dal tessuto.</p>
 
 cta:
-  title: 'Need a custom fabric specification?'
-  subtitle: 'Contact our material engineering team to discuss your requirements.'
-  button_text: 'Contact our lab team'
+  title: 'Serve una specifica tessuto personalizzata?'
+  subtitle: 'Contattate il nostro team di ingegneria dei materiali per discutere le vostre esigenze.'
+  button_text: 'Contattate il nostro team di laboratorio'
   button_link: /contact/

@@ -1,68 +1,70 @@
 meta:
-  title: 'Certifications — CE, ISO 9001 & Compliance | {SITE}'
-  description: 'OLagoon quality certifications: CE (EN 16582-1/-3), ISO 9001:2015, BSCI. Compliance and safety for an inflatable pool manufacturer.'
+  title: 'Certificazioni — CE, ISO 9001 e conformità | {SITE}'
+  description: >-
+    Certificazioni di qualità OLagoon: CE (EN 16582-1/-3), ISO 9001:2015, BSCI. Conformità e sicurezza
+    per un produttore di piscine gonfiabili.
   keywords:
-    - 'ce certification pool'
-    - 'iso 9001 pool'
-    - 'pool compliance'
-    - 'inflatable pool certification'
+    - 'certificazione CE piscine'
+    - 'iso 9001 piscine'
+    - 'conformità piscine'
+    - 'certificazione piscine gonfiabili'
 hero:
-  tagline: Certifications & Standards
-  title: 'Quality Certifications<br />& Compliance Standards'
-  subtitle: 'OLagoon pool manufacturing is certified to international pool safety standards, quality management systems, and environmental regulations — CE, ISO 9001, UKCA, BSCI, and REACH.'
+  tagline: Certificazioni e norme
+  title: 'Certificazioni di qualità<br />e standard di conformità'
+  subtitle: 'La produzione di piscine OLagoon è certificata secondo gli standard internazionali di sicurezza delle piscine, i sistemi di gestione della qualità e le normative ambientali — CE, ISO 9001, UKCA, BSCI e REACH.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-    alt: OLagoon quality certifications and compliance documentation
+    alt: Certificazioni di qualità e documentazione di conformità OLagoon
 content_certifications:
-  tagline: Our Certifications
-  title: 'Certified Quality,<br />Globally Recognized'
-  subtitle: 'Every OLagoon product is backed by certifications that demonstrate our commitment to quality, safety, and environmental responsibility.'
+  tagline: Le nostre certificazioni
+  title: 'Qualità certificata,<br />riconosciuta a livello globale'
+  subtitle: 'Ogni prodotto OLagoon è supportato da certificazioni che dimostrano il nostro impegno per qualità, sicurezza e responsabilità ambientale.'
   items:
-    - title: 'CE Certified'
-      description: 'All OLagoon products comply with European CE marking requirements for residential swimming pools, ensuring safety, health, and environmental protection standards are met.'
+    - title: 'Certificazione CE'
+      description: 'Tutti i prodotti OLagoon sono conformi ai requisiti di marcatura CE europea per le piscine residenziali, garantendo il rispetto degli standard di sicurezza, salute e tutela ambientale.'
       icon: tabler:certificate
     - title: 'ISO 9001:2015'
-      description: 'Our quality management system is ISO 9001:2015 certified, covering design, manufacturing, and distribution of inflatable pools and accessories.'
+      description: 'Il nostro sistema di gestione della qualità è certificato ISO 9001:2015 e copre progettazione, produzione e distribuzione di piscine gonfiabili e accessori.'
       icon: tabler:clipboard-check
-    - title: 'UKCA Marked'
-      description: 'Products sold in the UK market carry UKCA marking, confirming compliance with UK regulations for residential swimming pools and related products.'
+    - title: 'Marcatura UKCA'
+      description: 'I prodotti venduti sul mercato britannico riportano la marcatura UKCA, a conferma della conformità alle normative del Regno Unito per piscine residenziali e prodotti correlati.'
       icon: tabler:shield
-    - title: 'BSCI Compliant'
-      description: 'OLagoon is BSCI (Business Social Compliance Initiative) audited, demonstrating ethical manufacturing practices, fair labor conditions, and supply chain responsibility.'
+    - title: 'Conformità BSCI'
+      description: 'OLagoon è soggetta a audit BSCI (Business Social Compliance Initiative), a dimostrazione di pratiche produttive etiche, condizioni di lavoro eque e responsabilità nella catena di fornitura.'
       icon: tabler:heart-handshake
-    - title: 'REACH Compliant'
-      description: 'All materials used in OLagoon products comply with EU REACH regulations for chemical safety, ensuring no restricted substances in our PVC, EVA, or components.'
+    - title: 'Conformità REACH'
+      description: 'Tutti i materiali utilizzati nei prodotti OLagoon sono conformi al regolamento UE REACH sulla sicurezza chimica: nessuna sostanza vietata nel nostro PVC, EVA o componenti.'
       icon: tabler:flask
-    - title: 'Material Testing'
-      description: 'Fabrics are tested for tensile strength, tear resistance, UV degradation, and cold-crack performance. Every production batch is sampled and verified.'
+    - title: 'Test sui materiali'
+      description: 'I tessuti sono testati per resistenza alla trazione, alla lacerazione, degrado UV e resistenza al freddo. Ogni lotto di produzione viene campionato e verificato.'
       icon: tabler:test-pipe
 content_factory:
-  tagline: Factory Standards
-  title: 'Manufacturing Excellence<br />— Built to Specification'
-  subtitle: 'Our 12,000 m² facility operates under strict quality control protocols at every stage of production.'
+  tagline: Standard di fabbrica
+  title: 'Eccellenza produttiva<br />— costruita secondo specifica'
+  subtitle: 'Il nostro stabilimento di 12.000 m² opera sotto protocolli di controllo qualità rigorosi in ogni fase della produzione.'
   list:
-    - 'Incoming Material Inspection: All raw materials — PVC fabric, EVA foam, adhesives, hardware — are tested against specifications before entering production.'
-    - 'In-Process Quality Control: Every production stage has documented QC checkpoints. Weld strength, seam alignment, valve installation, and fitting torque are verified inline.'
-    - 'Pressure Testing: Every inflatable chamber is pressure-tested at full rated pressure for 24–48 hours. Pressure drop must stay below 5% for a passing grade.'
-    - 'Final Inspection: Completed products are inspected for dimensional accuracy, cosmetic finish, accessory completeness, and packaging integrity before shipping.'
-    - 'Batch Traceability: Every product carries a serial number linked to production batch records, enabling full traceability from raw material to finished goods.'
+    - 'Ispezione materiali in entrata: tutte le materie prime — tessuto PVC, schiuma EVA, adesivi, ferramenta — vengono testate rispetto alle specifiche prima di entrare in produzione.'
+    - 'Controllo qualità in processo: ogni fase di produzione ha punti di controllo QC documentati. Resistenza delle saldature, allineamento delle cuciture, installazione delle valvole e coppia di serraggio dei raccordi vengono verificati in linea.'
+    - 'Test in pressione: ogni camera gonfiabile è testata in pressione alla massima pressione nominale per 24–48 ore. Il calo di pressione deve rimanere sotto il 5% per superare il test.'
+    - "Ispezione finale: i prodotti completati vengono ispezionati per precisione dimensionale, finitura estetica, completezza degli accessori e integrità dell'imballaggio prima della spedizione."
+    - 'Tracciabilità dei lotti: ogni prodotto porta un numero di serie collegato ai registri del lotto di produzione, garantendo la piena tracciabilità dalla materia prima al prodotto finito.'
 content_safety:
-  tagline: Pool Safety Standards
-  title: 'Safety First<br />— Designed for Reliable Operation'
-  subtitle: 'OLagoon products are designed and tested to meet international pool safety standards for residential and commercial use.'
+  tagline: Standard di sicurezza delle piscine
+  title: 'La sicurezza prima di tutto<br />— progettate per un esercizio affidabile'
+  subtitle: 'I prodotti OLagoon sono progettati e testati per soddisfare gli standard internazionali di sicurezza delle piscine per uso residenziale e commerciale.'
   items:
     - title: 'EN 16582-1 / EN 16582-3'
-      description: 'Inflatable pools comply with EN 16582-1 and EN 16582-3 standards for construction, stability, safety, and load capacity.'
+      description: 'Le piscine gonfiabili sono conformi agli standard EN 16582-1 ed EN 16582-3 per costruzione, stabilità, sicurezza e capacità di carico.'
       icon: tabler:shield-check
-    - title: 'US Standards Compliance'
-      description: 'Pools for the US market meet ASTM F2666-26 and ANSI/PHTA/ICC-4 (2025) requirements for residential above-ground swimming pools.'
+    - title: 'Conformità agli standard USA'
+      description: 'Le piscine per il mercato statunitense soddisfano i requisiti ASTM F2666-26 e ANSI/PHTA/ICC-4 (2025) per le piscine residenziali fuori terra.'
       icon: tabler:certificate
 cta:
-  title: 'Need certified products for your project?'
-  subtitle: 'Contact our team to discuss certification requirements, documentation, and compliance for your market.'
+  title: 'Serve un prodotto certificato per il vostro progetto?'
+  subtitle: 'Contattate il nostro team per discutere requisiti di certificazione, documentazione e conformità per il vostro mercato.'
   actions:
     - variant: primary
-      text: Request certification docs
+      text: Richiedete la documentazione di certificazione
       href: /contact/
-    - text: View our quality page
+    - text: Visitate la nostra pagina sulla qualità
       href: /quality/

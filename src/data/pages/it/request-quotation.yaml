@@ -1,98 +1,98 @@
 meta:
-  title: 'Request a Quotation — OEM pool Manufacturing | {SITE}'
-  description: 'Request a detailed quotation for your inflatable pools project. OEM/ODM manufacturing, private label, or custom fleets — we respond within 2 business days.'
+  title: 'Richiedete un preventivo — produzione OEM di piscine | {SITE}'
+  description: 'Richiedete un preventivo dettagliato per il vostro progetto di piscine gonfiabili. Produzione OEM/ODM, private label o flotte personalizzate — rispondiamo entro 2 giorni lavorativi.'
   keywords:
-    - 'request pool quote'
-    - 'oem inflatable pool quote'
-    - 'pool factory quotation'
-    - 'inflatable pools price'
+    - 'richiedi preventivo piscine'
+    - 'preventivo piscine gonfiabili OEM'
+    - 'preventivo fabbrica piscine'
+    - 'prezzi piscine gonfiabili'
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Project'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Ottieni un preventivo
+  title: 'Richiedete un preventivo<br />per il vostro progetto'
+  subtitle: 'Raccontateci le vostre esigenze e il nostro team risponderà con un preventivo dettagliato entro 2 giorni lavorativi.'
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Come funziona
+  subtitle: 'Quattro semplici passaggi dalla richiesta al preventivo.'
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your product type, quantity, and specifications. The more detail you provide, the more accurate your quotation.'
+    - title: 'Passo 1: inviate le vostre esigenze'
+      description: 'Compilate il modulo qui sotto con tipo di prodotto, quantità e specifiche. Più dettagli fornite, più preciso sarà il preventivo.'
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our engineering team reviews your requirements and may contact you for clarification. We provide recommendations on product configuration and options.'
+    - title: 'Passo 2: esaminiamo e consigliamo'
+      description: 'Il nostro team di ingegneria esamina le vostre esigenze e potrebbe contattarvi per chiarimenti. Forniamo raccomandazioni su configurazione e opzioni del prodotto.'
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, MOQ, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'Passo 3: ricevete il preventivo'
+      description: 'Ricevete un preventivo dettagliato con prezzi unitari, MOQ, tempi di consegna, condizioni di pagamento e opzioni di spedizione. Tipicamente entro 48 ore.'
       icon: tabler:currency-dollar
-    - title: 'Step 4: Sample & Production'
-      description: 'After quote acceptance, we proceed to sample production (if applicable) or directly to mass production. Regular updates throughout the process.'
+    - title: 'Passo 4: campione e produzione'
+      description: "Dopo l'accettazione del preventivo, procediamo con la produzione di campioni (se applicabile) o direttamente con la produzione in serie. Aggiornamenti regolari durante tutto il processo."
       icon: tabler:building-factory
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us About Your Project'
-  subtitle: 'All fields with * are required.'
+  tagline: Modulo di richiesta
+  title: 'Raccontateci il vostro progetto'
+  subtitle: 'Tutti i campi con * sono obbligatori.'
   contact_fields:
-    firstName: First Name
-    lastName: Last Name
-    companyName: Company Name
+    firstName: Nome
+    lastName: Cognome
+    companyName: Nome dell'azienda
     email: E-mail
   fields:
-    - name: Product Category
+    - name: Categoria di prodotto
       type: select
       options:
-        - Inflatable Pools
-        - Portable Hot Tubs
-        - Thermal Cover
-        - Pool Accessory
-        - Custom OEM/ODM
-    - name: Application
+        - Piscine gonfiabili
+        - Vasche idromassaggio portatili
+        - Copertura termica
+        - Accessorio per piscina
+        - OEM/ODM personalizzato
+    - name: Applicazione
       type: select
       options:
-        - Backyard / Family
-        - Resort & Hospitality
-        - Therapy & Rehabilitation
-        - Fire & Rescue Training
-        - Municipal / Institutional
-        - OEM / Private Label
-        - Personal / Recreational
-        - Other
-    - name: Quantity
+        - Giardino / Famiglia
+        - Resort e ospitalità
+        - Terapia e riabilitazione
+        - Formazione antincendio e soccorso
+        - Comunale / Istituzionale
+        - OEM / Private label
+        - Personale / Ricreativo
+        - Altro
+    - name: Quantità
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: es. 50 unità
+    - name: Mercato di riferimento
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: es. Europa, Nord America, Medio Oriente
+    - name: Paese di consegna
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Material Preference
+      placeholder: es. Italia, Emirati Arabi, USA, Australia
+    - name: Preferenza materiale
       type: select
       options:
-        - No Preference
-        - Marine-Grade PVC (1100 dtex)
-        - Drop-Stitch Core
-        - EVA Foam Padding
-    - name: Filtration & Pump Requirement
+        - Nessuna preferenza
+        - PVC di grado marino (1100 dtex)
+        - Nucleo drop-stitch
+        - Imbottitura in schiuma EVA
+    - name: Esigenze di filtrazione e pompa
       type: text
-      placeholder: e.g. standard filtration package, electric pump, custom colors
-    - name: Customization Required
+      placeholder: es. pacchetto filtrazione standard, pompa elettrica, colori personalizzati
+    - name: Personalizzazione richiesta
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: es. colori personalizzati, branding/logo, imballaggio, raccordi speciali
+    - name: Tempistiche
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: es. consegna entro 90 giorni
+    - name: Requisiti aggiuntivi
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements — include reference drawings, specifications, or links if available
-    - name: Upload Specification
+      placeholder: Descrivete la vostra applicazione, le specifiche tecniche o eventuali esigenze particolari — includete disegni di riferimento, specifiche o link se disponibili
+    - name: Carica specifica
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, DWG, DXF)
-    - name: Upload Logo / Artwork
+      placeholder: Caricate la vostra scheda tecnica, un disegno o un documento di riferimento (PDF, DWG, DXF)
+    - name: Carica logo / grafica
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
+      placeholder: Caricate il vostro logo o la grafica per il branding personalizzato (AI, EPS, PNG)
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our sales team and we will respond within 24 hours.'
+  title: 'Preferite discuterne via email?'
+  subtitle: 'Inviate la vostra richiesta direttamente al nostro team commerciale e risponderemo entro 24 ore.'
   actions:
     - variant: primary
-      text: Email us directly
+      text: Scriveteci direttamente
       href: /contact/
