@@ -1,32 +1,32 @@
 meta:
-  title: 'Safety — Standards & Certifications | {SITE}'
-  description: 'OLagoon product safety: CE certified inflatable pools, rigorous testing, and compliance with international safety standards.'
+  title: 'Bezpečnost — normy a certifikace | {SITE}'
+  description: 'Bezpečnost produktů OLagoon: CE certifikované nafukovací bazény, přísné testování a soulad s mezinárodními bezpečnostními normami.'
   keywords:
-    - 'pool safety standards'
-    - 'ce certified inflatable pool'
-    - 'inflatable pools safety'
-    - 'backyard pool compliance'
+    - 'bezpečnostní normy pro bazény'
+    - 'ce certifikovaný nafukovací bazén'
+    - 'bezpečnost nafukovacích bazénů'
+    - 'shoda bazénů na zahradě'
 hero:
-  tagline: Safety
-  title: Safety Standards & Certification
-  subtitle: Every OLagoon product undergoes rigorous testing and meets international safety standards for family and professional use.
+  tagline: 'Bezpečnost'
+  title: 'Bezpečnostní normy a certifikace'
+  subtitle: 'Každý produkt OLagoon prochází přísným testováním a splňuje mezinárodní bezpečnostní normy pro rodinné i profesionální použití.'
 
 certifications:
-  - title: CE Certification
-    description: All OLagoon pools comply with CE marking requirements under applicable European regulations for domestic inflatable swimming pools, including material safety and structural integrity testing.
-  - title: EN 71-8 Testing
-    description: Inflatable pools intended for domestic use are tested against EN 71-8 requirements for inflatable activity equipment — material strength, entrapment hazards, and structural integrity under load.
-  - title: REACH & RoHS Compliance
-    description: All pool materials — PVC fabrics, adhesives, and valve components — comply with EU REACH and RoHS regulations. No restricted substances, no compromises.
+  - title: 'Certifikace CE'
+    description: 'Všechny bazény OLagoon splňují požadavky označení CE v souladu s příslušnými evropskými předpisy pro domácí nafukovací plavecké bazény, včetně testování bezpečnosti materiálů a strukturální integrity.'
+  - title: 'Testování EN 71-8'
+    description: 'Nafukovací bazény určené pro domácí použití jsou testovány podle požadavků EN 71-8 na nafukovací vybavení pro aktivity — pevnost materiálu, rizika uvěznění a strukturální integrity pod zátěží.'
+  - title: 'Shoda s REACH a RoHS'
+    description: 'Všechny materiály bazénů — PVC tkaniny, lepidla a komponenty ventilů — splňují předpisy EU REACH a RoHS. Žádné omezené látky, žádné kompromisy.'
 
 related:
-  title: Related
+  title: 'Související'
   links:
-    - text: Pool Safety Essentials Guide
+    - text: 'Průvodce základy bezpečnosti bazénů'
       url: /guides/pool-safety-essentials
-    - text: Technology
+    - text: 'Technologie'
       url: /technology
-    - text: All Products
+    - text: 'Všechny produkty'
       url: /products
-    - text: Guides
+    - text: 'Průvodci'
       url: /guides

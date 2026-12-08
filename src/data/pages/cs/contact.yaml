@@ -1,91 +1,91 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'Kontakt — poptávky partnerství a produktů | {SITE}'
+  description: 'Kontaktujte OLagoon ohledně partnerství, co-brandu, private labelu či profesionálních flotil. Značka nafukovacích bazénů — odpovídáme do 2 pracovních dnů.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'cenová nabídka distributora bazénů'
+    - 'profesionální dodavatel bazénů'
+    - 'kontakt na výrobce bazénů'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: Kontakt
+  title: SPOJTE SE S NÁMI
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: Pošlete nám zprávu
+  subtitle: Pro cenové nabídky, technické dotazy či poptávky partnerství nám napište. Odpovídáme do jednoho pracovního dne.
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: Odeslat poptávku → Získat nabídku
+  success_message: Díky! Vaše zpráva dorazila do naší schránky. Odpovíme do jednoho pracovního dne.
+  error_message: Při odesílání zprávy se něco pokazilo. Zkuste to znovu nebo nám napište přímo e-mail.
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'Antispam: vyřešte prosím následující'
   fields:
     - name: country
-      label: Country
+      label: Země
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: Odhadovaný objem objednávky
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: Vyberte odhadovaný objem...
         - value: sample
-          label: Samples / Prototypes only
+          label: Pouze vzorky / prototypy
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 kusů (vzorky / zkušební)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 kusů
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 kusů
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ kusů (objemové ceny)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: Potřebujete customizaci?
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: Vyberte typ customizace...
         - value: none
-          label: Standard product (no customization)
+          label: Standardní produkt (bez customizace)
         - value: logo
-          label: Custom Logo / Branding only
+          label: Pouze vlastní logo / brandování
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: Plný co-brand (velikost, barva, grafika, obaly)
         - value: consultation
-          label: Not sure — need consultation
+          label: Nevím — potřebuji konzultaci
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: Produktové kategorie zájmu
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: Vyberte kategorii produktů...
         - value: all
-          label: All products / Full catalog
+          label: Všechny produkty / celý katalog
         - value: pool
-          label: pools / inflatable pool
+          label: Bazény / nafukovací bazén
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: Bazénové příslušenství a náhradní díly
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: Příslušenství (čerpadla, pádla, tašky)
       step: 1
     - name: firstName
-      label: First Name
+      label: Jméno
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: Příjmení
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: Název společnosti
       row: 2
       step: 2
     - name: email
@@ -94,53 +94,53 @@ contact_form:
       type: email
       step: 2
     - name: tel
-      label: TEL
+      label: Telefon
       row: 3
       type: tel
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: Adresa
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: PSČ
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: Předmět
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: Zpráva
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: Další způsoby, jak nás kontaktovat
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: Obchodní poptávky
+      description: Cenové nabídky, konfigurace, dealerské žádosti a hromadné objednávky.
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: Technická podpora
+      description: Záruka, opravy, náhradní díly a provozní dotazy.
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: Tisk a partnerství
+      description: Mediální balíčky, sponzoring a oborová spolupráce.
       icon: tabler:news
-    - title: Phone
+    - title: Telefon
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: E-mail
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
+    - title: Sídlo
       description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
+  title: Naše lokace
+  subtitle: Navštivte nás v našem sídle
   address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
   zoom: 15
