@@ -1,95 +1,95 @@
 meta:
-  title: 'Prototype Workshop — Full-Scale Pool Prototyping & Water Testing | {SITE}'
-  description: 'From CAD to backyard-ready pool in 8-12 weeks. Our Prototype Workshop builds, fits, and water-tests custom inflatable pools. Start your prototype project today.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Warsztat prototypów — prototypowanie basenów w pełnej skali i próby wodne | {SITE}'
+  description: 'Od CAD do basenu gotowego do ogrodu w 8–12 tygodni. Nasz Warsztat Prototypów buduje, wyposaża i poddaje próbom wodnym niestandardowe baseny dmuchane. Rozpocznij swój projekt prototypowy już dziś.'
+back_text: 'Wróć do centrum R&D'
+home_label: 'Strona główna'
 
 hero:
   tagline: 'Lab 05'
-  title: 'Prototype Workshop'
-  subtitle: 'From CAD model to water-ready pool — built, fitted, and proven'
+  title: 'Warsztat prototypów'
+  subtitle: 'Od modelu CAD do basenu gotowego do wody — zbudowany, wyposażony i sprawdzony'
   image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-  image_alt: 'OLagoon prototype workshop pool fabrication'
+  image_alt: 'Produkcja basenów w warsztacie prototypów OLagoon'
 
-intro: 'A CAD model, no matter how detailed, cannot reveal how a pool will actually perform until it meets the water. That is why our Prototype Workshop is designed to translate engineering data into a physical, water-ready pool as quickly and accurately as possible. Every new OLagoon model — and every significant custom build — passes through this workshop before the production tooling is committed.'
+intro: 'Model CAD, niezależnie od szczegółowości, nie pokaże, jak basen rzeczywiście sprawdzi się w praktyce, dopóki nie spotka się z wodą. Dlatego nasz Warsztat Prototypów jest zaprojektowany tak, aby przekładać dane inżynieryjne na fizyczny, gotowy do wody basen tak szybko i dokładnie, jak to możliwe. Każdy nowy model OLagoon — i każda znacząca budowa niestandardowa — przechodzi przez ten warsztat, zanim uruchomione zostanie oprzyrządowanie produkcyjne.'
 
 content_html: |
-  <h2>Where design becomes reality</h2>
-  <p>The workshop is fully equipped for simultaneous fabrication of walls, floor, and fittings. This parallel-workflow approach cuts prototype lead time to 8-12 weeks from engineering release, compared to the industry norm of 16-20 weeks. When your application demands a specialised solution, we can move from concept to full-water validation in under three months.</p>
+  <h2>Tu projekt staje się rzeczywistością</h2>
+  <p>Warsztat jest w pełni wyposażony do równoległej produkcji ścian, dna i okuć. Podejście równoległego przepływu skraca czas realizacji prototypu do 8–12 tygodni od wydania inżynieryjnego, w porównaniu z branżową normą 16–20 tygodni. Gdy Twoje zastosowanie wymaga specjalistycznego rozwiązania, potrafimy przejść od koncepcji do pełnej walidacji wodnej w niecałe trzy miesiące.</p>
 
-  <h2>Workshop capabilities</h2>
+  <h2>Możliwości warsztatu</h2>
   <table>
-    <thead><tr><th>Workstation</th><th>Equipment</th><th>Purpose</th></tr></thead>
+    <thead><tr><th>Stanowisko</th><th>Wyposażenie</th><th>Cel</th></tr></thead>
     <tbody>
-      <tr><td>Wall &amp; floor fabrication</td><td>CNC fabric cutter, heat-lamination press, drop-stitch core preparation station</td><td>Full-scale wall and floor production in all three construction types</td></tr>
-      <tr><td>Seam band &amp; chamber assembly</td><td>RF welding press, hot-air tacking station, inflation test jig</td><td>Fabrication of full-size seam band and chamber assemblies with all baffles and valves</td></tr>
-      <tr><td>Fitting &amp; assembly</td><td>Handle and D-ring welding fixtures, valve installation jigs, accessory bonding station</td><td>Complete outfitting: handles, D-rings, valves, drain fittings, accessories</td></tr>
-      <tr><td>Instrumentation bay</td><td>GPS speed sensor, pressure transducers, accelerometers, thermocouple array, data-logger</td><td>Water-test instrumentation installation and calibration</td></tr>
+      <tr><td>Produkcja ścian i dna</td><td>Cięcie tkanin CNC, prasa do laminowania termicznego, stanowisko przygotowania rdzeni drop-stitch</td><td>Produkcja ścian i dna w pełnej skali we wszystkich trzech typach konstrukcji</td></tr>
+      <tr><td>Montaż taśm szwów i komór</td><td>Prasa spawalnicza RF, stanowisko przyspawania punktowego gorącym powietrzem, przyrząd do testów nadmuchiwania</td><td>Produkcja taśm szwów i zespołów komór w pełnym rozmiarze ze wszystkimi przegrodami i zaworami</td></tr>
+      <tr><td>Wyposażanie i montaż</td><td>Przyrządy do spawania rączek i D-ringów, szablony montażu zaworów, stanowisko łączenia akcesoriów</td><td>Kompletne wyposażenie: rączki, D-ringi, zawory, króćce spustowe, akcesoria</td></tr>
+      <tr><td>Stanowisko instrumentacji</td><td>Czujnik prędkości GPS, przetworniki ciśnienia, akcelerometry, macierz termopar, rejestrator danych</td><td>Instalacja i kalibracja instrumentacji prób wodnych</td></tr>
     </tbody>
   </table>
 
-  <h2>The prototype journey — step by step</h2>
+  <h2>Podróż prototypu — krok po kroku</h2>
   <ol>
-    <li><strong>Engineering handover</strong> — The design package (3D model, FEA report, bill of materials, layup schedule) is formally reviewed by the workshop lead and the project engineer. Any manufacturing concerns are flagged and resolved before cutting begins.</li>
-    <li><strong>Wall &amp; floor production</strong> — The walls and floor are built according to the engineering specification. For single-layer construction: the drop-stitch core is laminated with the specified PVC skin. For double-layer construction: the additional skin is applied over the base laminate before the pattern is cut. For fused construction: the lamination parameters are loaded from the approved process sheet and verified on a first-off coupon.</li>
-    <li><strong>Seam band fabrication</strong> — Fabric is cut using CNC-pattern templates, then RF-welded into full-size seam bands and chambers. Each chamber is inflated to test pressure and left for 24 h for initial stabilisation.</li>
-    <li><strong>Assembly &amp; fitting</strong> — Walls and floor are mated. Handles and D-rings are fitted, drain fittings and carry handles are installed, the inflation valve is torqued in, and the seam bands are aligned.</li>
-    <li><strong>Static tests</strong> — Before the pool is filled, it undergoes: structural check (full water load + 30 % reserve), chamber pressure-hold test, valve leak-down test, handle and mount pull-test.</li>
-    <li><strong>Water trial programme</strong> — 20 hours of in-water testing, detailed below.</li>
-    <li><strong>Prototype review</strong> — A formal sign-off meeting is held with engineering, production, and quality teams. Any required design changes are documented and incorporated into the production release.</li>
+    <li><strong>Przekazanie inżynieryjne</strong> — Pakiet projektowy (model 3D, raport MES, specyfikacja materiałów, harmonogram układów) jest formalnie przeglądany przez kierownika warsztatu i inżyniera projektu. Wszelkie uwagi produkcyjne są oznaczane i rozwiązywane przed rozpoczęciem cięcia.</li>
+    <li><strong>Produkcja ścian i dna</strong> — Ściany i dno powstają według specyfikacji inżynieryjnej. Dla konstrukcji jednowarstwowej: rdzeń drop-stitch jest laminowany określonym pokryciem PVC. Dla konstrukcji dwuwarstwowej: dodatkowe pokrycie jest nakładane na laminat bazowy przed wycięciem wzoru. Dla konstrukcji stapianej: parametry laminowania są wczytywane z zatwierdzonej karty procesu i weryfikowane na próbce pierwszego wyrobu.</li>
+    <li><strong>Produkcja taśm szwów</strong> — Tkanina jest cięta z użyciem szablonów wzorców CNC, a następnie spawana RF w taśmy szwów i komory w pełnym rozmiarze. Każda komora jest nadmuchiwana do ciśnienia testowego i pozostawiana na 24 h do wstępnej stabilizacji.</li>
+    <li><strong>Montaż i wyposażanie</strong> — Ściany i dno są łączone. Rączki i D-ringi są montowane, króćce spustowe i rączki transportowe instalowane, zawór pompowania wkręcany z określonym momentem, a taśmy szwów wyrównywane.</li>
+    <li><strong>Testy statyczne</strong> — Przed napełnieniem basen przechodzi: kontrolę konstrukcyjną (pełne obciążenie wodą + 30% zapasu), test utrzymania ciśnienia komór, test szczelności zaworów, test pociągowy rączek i mocowań.</li>
+    <li><strong>Program prób wodnych</strong> — 20 godzin testów w wodzie, szczegółowo opisanych poniżej.</li>
+    <li><strong>Przegląd prototypu</strong> — Odbywa się formalne spotkanie zatwierdzające z zespołami inżynierii, produkcji i jakości. Wszelkie wymagane zmiany projektowe są dokumentowane i włączane do wydania produkcyjnego.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-Hour Water Trial Programme — Test Schedule</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-godzinny program prób wodnych — harmonogram testów</p>
     <div class="space-y-2 text-sm">
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">First fill — inflation check, wall alignment, and top-edge rigidity check</span>
+        <span class="flex-1">Pierwsze napełnienie — kontrola nadmuchania, wyrównanie ścian i kontrola sztywności górnej krawędzi</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">4 h</span>
-        <span class="flex-1">Pressure trial — full-pressure hold, top-edge firmness, and sustained rigidity at 3 checkpoints</span>
+        <span class="flex-1">Próba ciśnieniowa — utrzymanie pełnego ciśnienia, twardość górnej krawędzi i trwała sztywność w 3 punktach kontrolnych</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Stability test — wall rigidity, floor firmness, and seating comfort under full load</span>
+        <span class="flex-1">Test stabilności — sztywność ścian, twardość dna i komfort siedzenia przy pełnym obciążeniu</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Edge-load test — seated load at four points along the top edge; deflection measured at the wall</span>
+        <span class="flex-1">Test obciążenia krawędzi — obciążenie siedzące w czterech punktach wzdłuż górnej krawędzi; ugięcie mierzone na ścianie</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Uneven-load test — offset load with 4 occupants of varying weight at the wall edge</span>
+        <span class="flex-1">Test obciążenia nierównomiernego — obciążenie przesunięte z 4 użytkownikami o różnej wadze przy krawędzi ściany</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Endurance run — 3 h continuous filtration cycle; monitoring of chamber pressure, wall temperature, and seam condition</span>
+        <span class="flex-1">Przebieg wytrzymałościowy — 3 h ciągłego cyklu filtracji; monitorowanie ciśnienia komór, temperatury ścian i stanu szwów</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">Final inspection — post-trial inspection of all components, tighten/check all fasteners, document findings</span>
+        <span class="flex-1">Kontrola końcowa — inspekcja wszystkich komponentów po próbach, dokręcenie/sprawdzenie wszystkich złączy, udokumentowanie ustaleń</span>
       </div>
     </div>
   </div>
 
-  <h2>Custom prototyping for unique applications</h2>
-  <p>The Prototype Workshop is where we solve the problems that standard production pools cannot address. Recent examples include:</p>
+  <h2>Prototypowanie niestandardowe dla unikalnych zastosowań</h2>
+  <p>Warsztat Prototypów to miejsce, w którym rozwiązujemy problemy, których standardowa produkcja basenów nie potrafi obsłużyć. Ostatnie przykłady:</p>
   <ul>
-    <li>A rapid-deploy training pool for a fire-and-rescue academy, requiring integrated grab handles, reinforced entry points, and a heavy-duty floor for daily training drills — all prototyped, fitted, and tested at our facility.</li>
-    <li>A mobile therapy pool for a sports rehabilitation clinic, with a chiller-compatible circulation system, sealed equipment ports, and an insulated double-layer wall designed to hold temperature.</li>
-    <li>A compact family pool for a resort chain, where the prototype was used to validate stability, seating comfort, and durability under daily guest use before the client committed to a fleet of twelve.</li>
+    <li>Szybko-rozkładalny basen treningowy dla akademii pożarniczo-ratowniczej, wymagający zintegrowanych uchwytów, wzmocnionych punktów wejścia i wytrzymałego dna do codziennych ćwiczeń treningowych — wszystko zprototypowane, wyposażone i przetestowane w naszym zakładzie.</li>
+    <li>Mobilny basen terapeutyczny dla kliniki rehabilitacji sportowej, z układem cyrkulacji kompatybilnym z chillerem, uszczelnionymi portami sprzętowymi i izolowaną dwuwarstwową ścianą zaprojektowaną do utrzymywania temperatury.</li>
+    <li>Kompaktowy basen rodzinny dla sieci kurortów, gdzie prototyp posłużył do walidacji stabilności, komfortu siedzenia i trwałości przy codziennym użytkowaniu przez gości, zanim klient zdecydował się na flotę dwunastu sztuk.</li>
   </ul>
 
-  <h2>Our prototyping team</h2>
-  <p>The workshop is staffed by eight multi-skilled fabrication technicians, each cross-trained in at least two of the three core disciplines (walls, chambers, fittings). The team lead is a master fabricator with 16 years of experience spanning custom one-off builds to production series. Every prototype is assigned a dedicated project engineer who serves as the single point of contact for the client throughout the build and trial process.</p>
+  <h2>Nasz zespół prototypowy</h2>
+  <p>W warsztacie pracuje ośmiu wszechstronnych techników produkcji, każdy przeszkolony krzyżowo w co najmniej dwóch z trzech kluczowych dyscyplin (ściany, komory, okucia). Kierownik zespołu jest mistrzem produkcji z 16-letnim doświadczeniem obejmującym unikatowe budowy jednosztuczowe i serie produkcyjne. Każdy prototyp otrzymuje dedykowanego inżyniera projektu, który jest jedynym punktem kontaktu dla klienta w trakcie budowy i prób.</p>
 
-  <h2>Client involvement</h2>
-  <p>We actively encourage our clients to attend key milestones during the prototype build — particularly the initial fit-out review and the water trial. Your operational feedback during these stages is invaluable in fine-tuning the pool before it enters production. We do not build in a vacuum; we build in partnership with you.</p>
-  <p>The 20-hour water trial is also an opportunity for your team to familiarise themselves with the pool's operation, layout, and maintenance requirements, ensuring a smooth transition to service when the production pools are delivered.</p>
+  <h2>Udział klienta</h2>
+  <p>Aktywnie zachęcamy klientów do udziału w kluczowych kamieniach milowych budowy prototypu — szczególnie podczas przeglądu wyposażenia początkowego i prób wodnych. Twoja opinia operacyjna na tych etapach jest bezcenna przy dostrajaniu basenu przed wejściem do produkcji. Nie budujemy w próżni; budujemy w partnerstwie z Tobą.</p>
+  <p>20-godzinna próba wodna to także okazja dla Twojego zespołu, aby zapoznać się z obsługą basenu, jego układem i wymogami konserwacji, co zapewnia płynne przejście do eksploatacji po dostawie basenów produkcyjnych.</p>
 
 cta:
-  title: 'Start your prototype project'
-  subtitle: 'Tell us about the pool you need and we will propose a prototype development plan.'
-  button_text: 'Contact our prototyping team'
+  title: 'Rozpocznij swój projekt prototypowy'
+  subtitle: 'Opowiedz nam o basenie, którego potrzebujesz, a zaproponujemy plan rozwoju prototypu.'
+  button_text: 'Skontaktuj się z naszym zespołem prototypowym'
   button_link: /contact/

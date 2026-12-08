@@ -1,52 +1,52 @@
 meta:
-  title: 'Manufacturing Process — From Raw Material to Pool | {SITE}'
-  description: 'From raw material to backyard-ready pool: every step of the OLagoon manufacturing process under our control, from cutting and welding to testing.'
+  title: 'Proces produkcji — od surowca do basenu | {SITE}'
+  description: 'Od surowca do basenu gotowego do ogrodu: każdy etap procesu produkcji OLagoon pod naszą kontrolą — od cięcia i spawania po testowanie.'
   keywords:
-    - 'pool manufacturing process'
-    - 'inflatable pools factory'
-    - 'inflatable pool production steps'
-    - 'pvc welding pool'
+    - 'proces produkcji basenów'
+    - 'fabryka basenów dmuchanych'
+    - 'etapy produkcji basenów dmuchanych'
+    - 'spawanie PVC basenów'
 hero:
-  tagline: Process
-  title: Manufacturing Process
-  subtitle: From raw material to backyard-ready pool — every step under our control
-  back_label: Back to Factory
+  tagline: Proces
+  title: Proces produkcji
+  subtitle: Od surowca do basenu gotowego do ogrodu — każdy etap pod naszą kontrolą
+  back_label: Wróć do fabryki
   back_link: /factory/
 
-intro: Unlike brands that outsource production to third-party factories, OLagoon owns and operates its entire manufacturing chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom requirements, and deliver consistent product quality batch after batch. Here is how a pool is built in our facility.
+intro: W przeciwieństwie do marek zlecających produkcję zewnętrznym fabrykom, OLagoon posiada i prowadzi cały swój łańcuch produkcyjny. Ta integracja pionowa pozwala nam utrzymywać ścisłą kontrolę jakości na każdym etapie, szybko odpowiadać na wymagania niestandardowe i dostarczać spójną jakość produktu partia po partii. Tak powstaje basen w naszym zakładzie.
 
 steps:
   - step: '01'
-    title: Material Receipt & Inspection
-    description: Every incoming batch of PVC fabric, drop-stitch material, EVA foam, and hardware is inspected against specification. Fabric samples are tested for tensile strength, thickness uniformity, and UV resistance before release to production. Non-conforming materials are quarantined and returned.
-    duration: 1–2 days
+    title: Przyjęcie i kontrola materiałów
+    description: Każda przyjmowana partia tkaniny PVC, materiału drop-stitch, pianki EVA i okuć jest sprawdzana względem specyfikacji. Próbki tkanin są badane pod kątem wytrzymałości na rozciąganie, równomierności grubości i odporności UV przed dopuszczeniem do produkcji. Materiały niezgodne trafiają do kwarantanny i są zwracane.
+    duration: 1–2 dni
   - step: '02'
-    title: Automatic PVC Cutting
-    description: Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by pool model and chamber, then bundled for transfer to the welding workshop.
-    duration: 2–4 hours per pool kit
+    title: Automatyczne cięcie PVC
+    description: Zatwierdzone tkaniny trafiają na automatyczną maszynę tnącą CNC i są cięte z dokładnością poniżej milimetra. Komputerowo zoptymalizowany rozkroj rozmieszcza panele tak, aby zminimalizować odpady — zazwyczaj poniżej 5%. Wycięte panele są etykietowane według modelu basenu i komory, a następnie kompletowane do przeniesienia do warsztatu spawalniczego.
+    duration: 2–4 godziny na zestaw basenu
   - step: '03'
-    title: Chamber Heat Sealing & Welding
-    description: Panels are tacked and bonded using heat sealing machines with hot-air welding at controlled temperatures of 200–300 °C. Main seams are reinforced with RF dielectric welding for airtight, high-strength joints. Completed chambers are inflated to 1.5× working pressure for 30-minute air-retention validation.
-    duration: 1–2 days per pool
+    title: Zgrzewanie termiczne i spawanie komór
+    description: Panele są punktowo łączone i stapiane na zgrzewarkach termicznych ze spawaniem gorącym powietrzem w kontrolowanych temperaturach 200–300 °C. Główne szwy są wzmacniane spawaniem dielektrycznym RF dla szczelnych, wysokowytrzymałych połączeń. Ukończone komory są nadmuchiwane do 1,5× ciśnienia roboczego na 30-minutową walidację szczelności.
+    duration: 1–2 dni na basen
   - step: '04'
-    title: Pool Printing & Decoration
-    description: Pool wall graphics are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and sealed for UV and abrasion resistance.
-    duration: 1–2 days
+    title: Druk i dekorowanie basenów
+    description: Grafiki ścian basenów są nanoszone drukiem cyfrowym dla projektów pełnokolorowych w jakości foto oraz sitodrukiem dla trwałych logotypów i wzorów powtarzalnych. Nadruki są utrwalane i uszczelniane dla odporności na UV i ścieranie.
+    duration: 1–2 dni
   - step: '05'
-    title: Final Assembly & Fitting
-    description: Pools are fitted on the assembly line with valves, fittings, and accessories. Each unit follows a 100-point assembly checklist with mandatory sign-off at each stage.
-    duration: 2–4 days
+    title: Montaż końcowy i wyposażanie
+    description: Na linii montażowej baseny otrzymują zawory, okucia i akcesoria. Każda sztuka przechodzi 100-punktową listę kontrolną montażu z obowiązkowym zatwierdzeniem na każdym etapie.
+    duration: 2–4 dni
   - step: '06'
-    title: Quality Testing & Inspection
-    description: 'Every completed pool undergoes mandatory quality gate: chamber air-retention test, hardware function check, fastener torque verification, and cosmetic inspection. Custom and prototype builds also receive full-water trials covering stability and structural integrity.'
-    duration: 1–2 days
+    title: Testy jakości i inspekcja
+    description: 'Każdy ukończony basen przechodzi obowiązkowy punkt kontrolny jakości: test szczelności komór, sprawdzenie funkcji okuć, weryfikację momentów dokręcania złącz oraz inspekcję kosmetyczną. Budowy niestandardowe i prototypowe przechodzą dodatkowo pełne próby wodne obejmujące stabilność i integralność konstrukcji.'
+    duration: 1–2 dni
   - step: '07'
-    title: Packing & Shipping
-    description: Pools are deflated, folded per procedure, packed in heavy-duty woven bags or plywood crates, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.
-    duration: 1 day
+    title: Pakowanie i wysyłka
+    description: Powietrze z basenów jest spuszczane, baseny są składane według procedury, pakowane w wytrzymałe worki tkane lub skrzynie ze sklejki i ładowane do wysyłki. Każda paczka otrzymuje etykietę z modelem, numerem seryjnym i miejscem przeznaczenia. Współpracujemy ze spedytorami przy wysyłkach kontenerowych FCL i LCL na cały świat.
+    duration: 1 dzień
 
 cta:
-  title: See our equipment and machinery
-  desc: Explore the industrial-grade equipment behind every OLagoon pool.
-  label: View equipment →
+  title: Zobacz nasze wyposażenie i maszyny
+  desc: Poznaj przemysłowe wyposażenie, które stoi za każdym basenem OLagoon.
+  label: Zobacz wyposażenie →
   link: /factory/equipment/

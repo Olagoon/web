@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'Marka OLagoon — inżynieria basenowa i partnerstwo | {SITE}'
+  description: 'OLagoon: marka basenów dmuchanych współpracująca z markami rekreacyjnymi, dystrybutorami, klubami pływackimi i przedsiębiorstwami poprzez kolekcje co-brandingowe, markę własną i programy dystrybucji krajowej.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'marka OLagoon'
+    - 'marka basenów dmuchanych'
+    - 'chiński producent basenów'
 hero:
-  tagline: Brand
+  tagline: Marka
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Wydajność oceaniczna dla każdego surfera
+  cta: Poznaj sprzęt →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Poznaj baseny
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Pozycja
+  subtitle: Wydajność oceaniczna dla każdego surfera
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Produkty
+  cta: Wszystkie produkty →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: Globalnie
+  title: Dostępne w {count} regionach
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: Społeczność
+  title: Co czytają surferzy
+  read_guide: Przeczytaj poradnik →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Rozpocznij swoją oceaniczną podróż
+  subtitle: Każdy produkt z certyfikatem CE. Objęty gwarancją. Zaprojektowany do prawdziwych ogrodów.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: O marce {BRAND}

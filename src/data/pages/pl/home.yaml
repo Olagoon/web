@@ -1,168 +1,172 @@
 meta:
-  title: OLagoon Drop-Stitch Inflatable Pools | Your Backyard Lagoon, Engineered Like a Yacht
+  title: Baseny dmuchane drop-stitch OLagoon | Twoja laguna w ogrodzie, zaprojektowana jak jacht
   description: >-
-    OLagoon drop-stitch inflatable pools bring yacht-grade engineering to your backyard — rigid
-    20 cm walls at 5–6 PSI, integrated sand filtration, and 15-minute inflation. Three sizes from
-    2 m to 5 m, shipped free in the contiguous US.
+    Baseny dmuchane drop-stitch OLagoon przenoszą inżynierię klasy jachtowej do Twojego ogrodu —
+    sztywne ściany 20 cm przy 5–6 PSI, zintegrowana filtracja piaskowa i nadmuchanie w 15 minut.
+    Trzy rozmiary od 2 m do 5 m, z darmową dostawą w kontynentalnych USA.
   keywords:
-    - drop-stitch inflatable pool
-    - inflatable pool
-    - backyard inflatable pool
-    - plunge pool
-    - family pool
-    - portable swimming pool
-    - rigid inflatable pool
+    - basen dmuchany drop-stitch
+    - basen dmuchany
+    - ogrodowy basen dmuchany
+    - basen plunge
+    - basen rodzinny
+    - przenośny basen pływacki
+    - sztywny basen dmuchany
 hero:
-  tagline: Drop-Stitch Inflatable Pools
-  title: Your Backyard Lagoon, Engineered Like a Yacht.
-  slogan: Rigid at 5–6 PSI. Ready in an afternoon.
+  tagline: Baseny dmuchane drop-stitch
+  title: Twoja laguna w ogrodzie, zaprojektowana jak jacht.
+  slogan: Sztywny przy 5–6 PSI. Gotowy w jedno popołudnie.
   subtitle: >-
-    OLagoon pools inflate to yacht-tender pressure with 20 cm sit-on walls, integrated sand
-    filtration, and none of the digging, permits, or five-figure budgets of a built-in pool.
+    Baseny OLagoon nadmuchują się do ciśnienia jachtowego tendera — ze ścianami siedziskowymi
+    20 cm, zintegrowaną filtracją piaskową i bez kopania, pozwoleń oraz pięciocyfrowych budżetów
+    wbudowanego basenu.
   bullets:
-    - 5–6 PSI drop-stitch walls
-    - 20 cm sit-on rigid walls
-    - 15-minute inflation
-    - 2-year structural warranty
+    - ściany drop-stitch 5–6 PSI
+    - sztywne ściany siedziskowe 20 cm
+    - nadmuchanie w 15 minut
+    - 2-letnia gwarancja strukturalna
   actions:
     - variant: primary
-      text: Explore the Pools
+      text: Poznaj baseny
       href: /products/
-    - text: Find Your Size
+    - text: Znajdź swój rozmiar
       href: /size-guide/
-    - text: Why OLagoon
+    - text: Dlaczego OLagoon
       href: /about/
   image:
     src: /images/olagoon/hero/pool-lagoon-hero.webp
-    alt: An OLagoon drop-stitch inflatable pool set up on a sunny backyard lawn
+    alt: Basen dmuchany drop-stitch OLagoon rozstawiony na słonecznym trawniku przydomowego ogrodu
 collection:
-  tagline: The Pool Collection
-  title: Three Lagoons. Pick Your Size.
+  tagline: Kolekcja basenów
+  title: Trzy laguny. Wybierz swój rozmiar.
   subtitle: >-
-    From a two-person plunge to a 5-metre party lagoon — the same drop-stitch engineering and
-    rigid walls, in three footprints.
+    Od dwuosobowego basenu chłodzącego po 5-metrową lagunę imprezową — ta sama inżynieria
+    drop-stitch i sztywne ściany w trzech wymiarach.
   cta:
-    text: Compare All Models
+    text: Porównaj wszystkie modele
     href: /products/compare/
 who_we_serve:
-  tagline: Which Lagoon Fits?
-  title: Find the Pool That Fits Your Backyard
-  subtitle: Start with your space and who is swimming — every OLagoon pool shares the same yacht-grade core.
+  tagline: Która laguna pasuje do Ciebie?
+  title: Znajdź basen idealny do Twojego ogrodu
+  subtitle: Wyjdź od przestrzeni i od tego, kto będzie pływał — każdy basen OLagoon ma ten sam rdzeń klasy jachtowej.
   items:
-    - title: Small Patios & Cold Plunges
-      keywords: plunge pool, compact inflatable pool, cold plunge
+    - title: Małe patio i zimne kąpiele
+      keywords: basen plunge, kompaktowy basen dmuchany, zimna kąpiel
       description: >-
-        A 2 m × 1.5 m plunge pool with sit-on walls — big enough for two, small enough for a
-        patio, deck, or garden corner.
+        Basen chłodzący 2 m × 1,5 m ze ścianami siedziskowymi — wystarczająco duży dla dwóch
+        osób, wystarczająco mały na patio, taras lub zakątek ogrodu.
       icon: tabler:ripple
-      cta: View the Compact Plunge
+      cta: Zobacz Compact Plunge
       link: /products/compact-plunge/
-    - title: Family Backyards
-      keywords: family pool, kids pool, backyard swimming
+    - title: Rodzinne ogrody
+      keywords: basen rodzinny, basen dla dzieci, pływanie w ogrodzie
       description: >-
-        The best-selling 3 m × 2 m family pool — real swimming for 4–6 people, filtered water,
-        and walls the adults can sit on.
+        Najlepiej sprzedający się basen rodzinny 3 m × 2 m — prawdziwe pływanie dla 4–6 osób,
+        filtrowana woda i ściany, na których mogą usiąść dorośli.
       icon: tabler:users
-      cta: View the Family Oasis
+      cta: Zobacz Family Oasis
       link: /products/family-oasis/
-    - title: Full-Size Entertaining
-      keywords: party pool, large inflatable pool, 5m pool
+    - title: Imprezy w pełnym rozmiarze
+      keywords: basen imprezowy, duży basen dmuchany, basen 5 m
       description: >-
-        A flagship 5 m × 2.5 m lagoon for pool parties and entertaining — space for 8–10
-        swimmers and the whole summer crew.
+        Flagowa laguna 5 m × 2,5 m na basenowe imprezy — miejsce dla 8–10 pływaków i całej
+        letniej ekipy.
       icon: tabler:beach
-      cta: View the Grand Lagoon
+      cta: Zobacz Grand Lagoon
       link: /products/grand-lagoon/
 business_solutions:
-  tagline: Engineered Like a Yacht
-  title: Yacht-Grade Construction, Backyard-Sized
+  tagline: Zaprojektowany jak jacht
+  title: Konstrukcja klasy jachtowej w ogrodowym rozmiarze
   subtitle: >-
-    The same drop-stitch technology that keeps yacht tenders rigid at sea keeps OLagoon walls
-    ruler-straight in your garden.
+    Ta sama technologia drop-stitch, która na morzu utrzymuje sztywność jachtowych tenderów,
+    sprawia, że ściany OLagoon są w Twoim ogrodzie proste jak od linijki.
   items:
-    - title: High-Density Drop-Stitch Core
+    - title: Rdzeń drop-stitch o wysokiej gęstości
       description: >-
-        Thousands of polyester threads lock the top and bottom PVC layers together, so the pool
-        runs hard at 5–6 PSI without bulging.
+        Tysiące poliestrowych nici spina górne i dolne warstwy PVC, dzięki czemu basen pracuje
+        twardo przy 5–6 PSI bez wybrzuszeń.
       icon: tabler:grid-dots
-    - title: 20 cm Sit-On Walls
+    - title: Ściany siedziskowe 20 cm
       description: >-
-        Rigid, flat-topped walls rated for seated adults — benches built into the pool, not
-        sagging vinyl rings.
+        Sztywne, zakończone płasko ściany zaprojektowane tak, by mogli na nich siadać dorośli —
+        ławki wbudowane w basen, a nie wiotkie pierścienie winylowe.
       icon: tabler:layout-navbar
-    - title: Integrated Filtration
+    - title: Zintegrowana filtracja
       description: >-
-        Matched plumbing ports accept the OLagoon sand-filter pump, keeping thousands of litres
-        clear all season without cartridge refills.
+        Dopasowane przyłącza hydrauliczne współpracują z pompą filtracyjno-piaskową OLagoon,
+        utrzymując tysiące litrów czystej wody przez cały sezon bez wymiany wkładów.
       icon: tabler:filter
-    - title: Tested Before It Ships
+    - title: Testowany przed wysyłką
       description: >-
-        Every pool is pressure-tested and inspected before packing, and backed by a 2-year
-        structural warranty.
+        Każdy basen przechodzi test ciśnieniowy i kontrolę przed pakowaniem oraz jest objęty
+        2-letnią gwarancją strukturalną.
       icon: tabler:shield-check
 proof_points:
-  title: Numbers That Hold Water
-  subtitle: Engineering and quality you can verify — on the label and in the backyard.
+  title: Liczby, które się bronią
+  subtitle: Inżynieria i jakość, które możesz zweryfikować — na etykiecie i w ogrodzie.
   items:
     - metric: 5–6 PSI
-      label: Operating Pressure
-      detail: Yacht-tender pressure class
+      label: Ciśnienie robocze
+      detail: Klasa ciśnienia jachtowych tenderów
     - metric: 20 cm
-      label: Rigid Wall Thickness
-      detail: Straight, sit-on strong
+      label: Grubość sztywnej ściany
+      detail: Prosta, wytrzymała, do siadania
     - metric: 15 min
-      label: Setup Time
-      detail: Unroll, inflate, fill
-    - metric: 2-year
-      label: Structural Warranty
-      detail: On every pool
+      label: Czas montażu
+      detail: Rozłóż, nadmuchaj, napełnij
+    - metric: 2 lata
+      label: Gwarancja strukturalna
+      detail: Na każdy basen
 accessories:
-  tagline: Pool Essentials
-  title: Everything Your Lagoon Needs
+  tagline: Basenowe niezbędniki
+  title: Wszystko, czego potrzebuje Twoja laguna
   subtitle: >-
-    Filtration, heat retention, base protection, and safe entry — designed to pair with every
-    OLagoon pool.
+    Filtracja, utrzymywanie ciepła, ochrona podłoża i bezpieczne wejście — zaprojektowane
+    z myślą o każdym basenie OLagoon.
 faqs:
-  title: Backyard Pool FAQs
-  subtitle: Common questions from OLagoon owners about setup, care, and storage.
+  title: Częste pytania o basen ogrodowy
+  subtitle: Typowe pytania właścicieli basenów OLagoon o montaż, pielęgnację i przechowywanie.
   items:
-    - q: How long does setup take?
+    - q: Ile trwa montaż?
       a: >-
-        About 15 minutes to inflate with the electric pump, then 1–3 hours to fill depending on
-        your water pressure. No tools, no professional installation — unroll, inflate, connect
-        the filter, and fill with a garden hose.
-    - q: How rigid are the walls really?
+        Około 15 minut nadmuchania pompą elektryczną, a następnie 1–3 godziny napełniania,
+        w zależności od ciśnienia wody. Bez narzędzi i bez fachowego montażu — rozłóż, nadmuchaj,
+        podłącz filtr i napełnij wodą z węża ogrodowego.
+    - q: Jak sztywne są naprawdę te ściany?
       a: >-
-        OLagoon pools run at 5–6 PSI — the same pressure class as inflatable yacht tenders.
-        Thousands of drop-stitch threads lock the wall layers together, so the 20 cm walls stay
-        ruler-straight and adults can sit on the edge.
-    - q: What does maintenance involve?
+        Baseny OLagoon pracują przy 5–6 PSI — tej samej klasie ciśnienia co dmuchane tendery
+        jachtowe. Tysiące nici drop-stitch spina warstwy ścian, dzięki czemu 20 cm ściany
+        pozostają proste jak od linijki, a dorośli mogą siadać na krawędzi.
+    - q: Na czym polega konserwacja?
       a: >-
-        The sand-filter pump circulates and cleans the water; backwash it about once a week with
-        the 6-way valve. Keep the thermal cover on between swims to keep debris out. The filter
-        sand lasts about 5 seasons — no cartridge refills.
-    - q: Can I leave it up all summer?
+        Pompa z filtrem piaskowym krąży i czyści wodę; płukanie wsteczne wykonuj mniej więcej
+        raz w tygodniu zaworem 6-drogowym. Trzymaj pokrywę termiczną między kąpielami, aby
+        odpady nie wpadały do wody. Piasek filtracyjny wystarcza na około 5 sezonów — bez
+        wymiany wkładów.
+    - q: Czy mogę zostawić basen na całe lato?
       a: >-
-        Yes. The UV-resistant PVC fabric is rated for full-season exposure. Use the included
-        ground mat on any surface, keep filtration running, and cover the pool overnight to
-        retain warmth and keep it clean.
-    - q: What surface can it go on?
+        Tak. Materiał PVC odporny na UV jest przeznaczony do ekspozycji przez cały sezon.
+        Używaj dołączonej maty podłożowej na każdej nawierzchni, utrzymuj filtrację w ruchu
+        i przykrywaj basen na noc, aby zatrzymać ciepło i utrzymać czystość.
+    - q: Na jakiej nawierzchni można go ustawić?
       a: >-
-        Any firm, level surface — lawn, pavers, or a concrete pad. Remove stones and sharp
-        objects first and lay the protective ground mat underneath. Filled pools are heavy, so
-        confirm decks are rated for a similar water volume.
-    - q: What happens in winter?
+        Na każdej twardej, równej powierzchni — trawniku, kostce brukowej lub wylewce
+        betonowej. Najpierw usuń kamienie i ostre przedmioty, a pod spód połóż ochronną matę
+        podłożową. Napełniony basen jest ciężki, upewnij się więc, że taras jest projektowany
+        na podobną objętość wody.
+    - q: Co dzieje się zimą?
       a: >-
-        Drain, deflate, and fold the pool into its storage bag for indoor storage. That is the
-        point of drop-stitch: a full-size pool that packs into a box and comes back next summer.
+        Opróżnij basen, spuść powietrze i złóż go do pokrowca transportowego na przechowywanie
+        w pomieszczeniu. Na tym polega drop-stitch — pełnowymiarowy basen, który mieści się
+        w kartonie i wraca kolejnego lata.
 cta:
-  title: Ready to Build Your Backyard Lagoon?
+  title: Gotowi zbudować swoją lagunę w ogrodzie?
   subtitle: >-
-    Pick your size, add filtration, and be swimming this weekend — free shipping in the
-    contiguous US.
+    Wybierz rozmiar, dodaj filtrację i pływaj już w ten weekend — darmowa dostawa
+    w kontynentalnych USA.
   actions:
     - variant: primary
-      text: Become a Dealer
+      text: Zostań dealerem
       href: /oem-odm-manufacturer/
-    - text: Contact Us
+    - text: Skontaktuj się z nami
       href: /contact/

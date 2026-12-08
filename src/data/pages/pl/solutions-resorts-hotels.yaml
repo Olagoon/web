@@ -1,116 +1,116 @@
 meta:
-  title: 'Resort & Hotel Pool Supplier | Resort Pool Programs | {SITE}'
-  description: 'Resort pool supplier for hotels and resorts worldwide. Commercial-grade drop-stitch pool packages, custom branding, staff training, and guest-ready installation in a single day.'
+  title: 'Dostawca basenów dla kurortów i hoteli | Programy basenowe | {SITE}'
+  description: 'Dostawca basenów dla hoteli i kurortów na całym świecie. Komercyjne pakiety basenów drop-stitch, personalizacja marki, szkolenia personelu i instalacja gotowa na gości w jeden dzień.'
 
 hero:
-  tagline: Resorts & Hotels
-  title: 'Turn Your Lawn Into a Guest Magnet<br />With Premium Pool Programs'
-  subtitle: 'OLagoon equips resorts worldwide with commercial-grade drop-stitch pools — from 2-pool boutique packages to 6+ pool flagship programs. Custom branding, staff training, and replacement parts included.'
+  tagline: Kurorty i hotele
+  title: 'Zamień swój trawnik w magnes na gości<br />z programami basenowymi premium'
+  subtitle: 'OLagoon wyposaża kurorty na całym świecie w komercyjne baseny drop-stitch — od butikowych pakietów 2-basenowych po flagowe programy 6+ basenów. Personalizacja marki, szkolenia personelu i części zamienne w zestawie.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Resort guests enjoying a drop-stitch pool on the lawn
+    alt: Goście kurortu cieszący się basenem drop-stitch na trawniku
 
 roi_section:
-  title: 'The Resort Pool Amenity Model'
-  subtitle: 'How resorts add guest-ready pool experiences in a single season — without permanent construction.'
+  title: 'Model basenowego udogodnienia kurortowego'
+  subtitle: 'Jak kurorty dodają gotowe na gości doświadczenia basenowe w jednym sezonie — bez trwałej budowy.'
   metrics:
-    - metric: '1 Day'
-      label: Installation Time
-      detail: A complete pool zone set up in a day — no construction; permits vary by jurisdiction
-    - metric: '90% Less'
-      label: vs In-Ground Construction
-      detail: Typical investment compared with a permanent pool build
+    - metric: '1 dzień'
+      label: Czas instalacji
+      detail: Kompletna strefa basenowa rozstawiona w jeden dzień — bez budowy; pozwolenia zależą od jurysdykcji
+    - metric: 'O 90% mniej'
+      label: w porównaniu z budową w gruncie
+      detail: Typowa inwestycja w porównaniu z budową trwałego basenu
     - metric: '20 cm'
-      label: Sit-On Walls
-      detail: Shallow, supervision-friendly water depth for families
+      label: Ściany do siedzenia
+      detail: Płytkie, przyjazne nadzorowi głębokości wody dla rodzin
     - metric: '48h'
-      label: Parts Dispatch
-      detail: Replacement parts shipped worldwide within 48 hours
+      label: Wysyłka części
+      detail: Części zamienne wysyłane na cały świat w ciągu 48 godzin
 
 packages:
-  title: Resort Package System
-  subtitle: 'Choose the package that fits your guest capacity and season length. All packages include a 2-year warranty and CE certification.'
+  title: System pakietów kurortowych
+  subtitle: 'Wybierz pakiet dopasowany do liczby gości i długości sezonu. Wszystkie pakiety obejmują 2-letnią gwarancję i certyfikację CE.'
   items:
-    - name: Starter Package
-      tagline: 'For boutique resorts and cabin parks'
+    - name: Pakiet startowy
+      tagline: 'Dla butikowych kurortów i parków domków'
       features:
-        - '2 pools (Family Oasis 3 m × 2 m)'
-        - '2 sand-filter pump systems'
-        - 'Thermal covers + ground mats'
-        - 'Entry steps for easy access'
-        - 'Custom logo print on every pool'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $30K–$45K per season'
-      cta_text: 'Get Starter Package'
-    - name: Premium Package
-      tagline: 'For family resorts, 50-100 guests/day'
+        - '2 baseny (Family Oasis 3 m × 2 m)'
+        - '2 systemy pomp z filtrem piaskowym'
+        - 'Pokrywy termiczne + maty podłożowe'
+        - 'Schodki wejściowe dla łatwego dostępu'
+        - 'Niestandardowy druk logo na każdym basenie'
+        - '2-letnia gwarancja + certyfikacja CE'
+      revenue: 'Kompletny program od 30-45 tys. $ za sezon'
+      cta_text: 'Uzyskaj pakiet startowy'
+    - name: Pakiet premium
+      tagline: 'Dla kurortów rodzinnych, 50-100 gości/dzień'
       features:
-        - '4 pools (Family Oasis + Grand Lagoon flagship)'
-        - '4 sand-filter pump systems'
-        - 'Complete accessory sets (covers, mats, steps)'
-        - 'Full custom branding on every pool'
-        - 'Staff training session (online)'
-        - '48-hour replacement parts dispatch'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $45K–$70K per season'
+        - '4 baseny (Family Oasis + flagowy Grand Lagoon)'
+        - '4 systemy pomp z filtrem piaskowym'
+        - 'Kompletne zestawy akcesoriów (pokrywy, maty, schodki)'
+        - 'Pełna personalizacja marki na każdym basenie'
+        - 'Sesja szkoleniowa dla personelu (online)'
+        - '48-godzinna wysyłka części zamiennych'
+        - '2-letnia gwarancja + certyfikacja CE'
+      revenue: 'Kompletny program od 45-70 tys. $ za sezon'
       popular: true
-      cta_text: 'Get Premium Package'
-    - name: Flagship Package
-      tagline: 'For large resorts & resort groups'
+      cta_text: 'Uzyskaj pakiet premium'
+    - name: Pakiet flagowy
+      tagline: 'Dla dużych kurortów i grup kurortów'
       features:
-        - '6+ pools including the Grand Lagoon flagship'
-        - 'Complete accessory sets (pumps, covers, mats, steps)'
-        - 'On-site staff training (2 days)'
-        - 'Dedicated account manager'
-        - 'Priority replacement parts (24h dispatch)'
-        - 'Full custom branding across the fleet'
-        - 'Marketing photo & video package'
-        - '2-year warranty + CE certified'
-      revenue: 'Custom programs from $70K per season'
-      cta_text: 'Get Flagship Package'
+        - '6+ basenów, w tym flagowy Grand Lagoon'
+        - 'Kompletne zestawy akcesoriów (pompy, pokrywy, maty, schodki)'
+        - 'Szkolenie personelu na miejscu (2 dni)'
+        - 'Dedykowany opiekun konta'
+        - 'Priorytetowe części zamienne (wysyłka 24h)'
+        - 'Pełna personalizacja marki całej floty'
+        - 'Pakiet zdjęć i filmów marketingowych'
+        - '2-letnia gwarancja + certyfikacja CE'
+      revenue: 'Programy niestandardowe od 70 tys. $ za sezon'
+      cta_text: 'Uzyskaj pakiet flagowy'
 
 case_study:
-  quote: 'Two pools, one morning of setup, zero construction permits. By the first weekend our lawn had become the most photographed spot at the resort.'
-  author: 'General Manager'
-  location: 'Lakeside family resort, Minnesota, USA'
+  quote: 'Dwa baseny, jeden poranek montażu, zero pozwoleń budowlanych. Po pierwszym weekendzie nasz trawnik stał się najczęściej fotografowanym miejscem kurortu.'
+  author: 'Dyrektor generalny'
+  location: 'Nadjeziorny kurort rodzinny, Minnesota, USA'
   results:
-    - label: 'Setup Time'
-      value: '1 Morning'
-    - label: 'Investment vs In-Ground'
+    - label: 'Czas montażu'
+      value: '1 poranek'
+    - label: 'Inwestycja vs budowa w gruncie'
       value: '-90%'
-    - label: 'Warranty'
-      value: '2 Years'
+    - label: 'Gwarancja'
+      value: '2 lata'
 
 features:
-  title: Why Resorts Choose OLagoon
-  subtitle: 'Commercial-grade durability, global logistics, and a partner who understands hospitality.'
+  title: Dlaczego kurorty wybierają OLagoon
+  subtitle: 'Trwałość klasy komercyjnej, globalna logistyka i partner, który rozumie hotelarstwo.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Every pool is cycle-tested to survive season after season of daily guest use.'
+    - title: 'Ponad 500 cykli wypożyczeń'
+      description: 'Każdy basen jest testowany cyklowo, aby przetrwać sezon po sezonie codziennego użytkowania przez gości.'
       icon: 'tabler:shield-check'
-    - title: '48h Parts Dispatch'
-      description: 'Replacement parts shipped within 48 hours — your guest experience never waits.'
+    - title: 'Wysyłka części w 48h'
+      description: 'Części zamienne wysyłane w ciągu 48 godzin — doświadczenie Twoich gości nigdy nie czeka.'
       icon: 'tabler:truck-delivery'
-    - title: 'Custom Branding'
-      description: 'Match your resort identity with custom colors and logo on every pool.'
+    - title: 'Personalizacja marki'
+      description: 'Dopasuj tożsamość swojego kurortu dzięki niestandardowym kolorom i logo na każdym basenie.'
       icon: 'tabler:palette'
-    - title: 'Staff Training'
-      description: 'Online and on-site training on setup, water care, and supervision for your activities team.'
+    - title: 'Szkolenie personelu'
+      description: 'Szkolenia online i na miejscu z montażu, pielęgnacji wody i nadzoru dla Twojego zespołu animacji.'
       icon: 'tabler:school'
-    - title: 'Global Logistics'
-      description: 'Shipping to 50+ countries with consolidated freight options.'
+    - title: 'Globalna logistyka'
+      description: 'Wysyłka do ponad 50 krajów ze skonsolidowanymi opcjami frachtu.'
       icon: 'tabler:world'
-    - title: 'CE Certified'
-      description: 'Every pool CE-marked, REACH-compliant, and built in an ISO 9001:2015 factory.'
+    - title: 'Certyfikacja CE'
+      description: 'Każdy basen z oznakowaniem CE, zgodny z REACH, wyprodukowany w fabryce ISO 9001:2015.'
       icon: 'tabler:certificate'
 
 cta:
-  title: 'Ready to turn your lawn into a guest magnet?'
-  subtitle: 'Get your resort package quote or download our complete resort catalog.'
+  title: 'Gotowy zamienić swój trawnik w magnes na gości?'
+  subtitle: 'Uzyskaj wycenę pakietu kurortowego lub pobierz nasz kompletny katalog kurortowy.'
   actions:
-    - text: 'Get Resort Package'
+    - text: 'Uzyskaj pakiet kurortowy'
       href: '/contact/?package=resort'
       variant: 'primary'
-    - text: 'Download Resort Catalog'
+    - text: 'Pobierz katalog kurortowy'
       href: '/resources/download-catalog/'
       variant: 'secondary'

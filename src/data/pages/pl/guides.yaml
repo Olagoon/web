@@ -1,26 +1,26 @@
 meta:
-  title: 'pool Guides — Buy, Choose, Practice | {SITE}'
-  description: 'OLagoon pool guides: how to buy, choose, and set up inflatable pools. Sizing, materials, and expert tips for beginners and pros.'
+  title: 'Poradniki basenowe — zakup, wybór, praktyka | {SITE}'
+  description: 'Poradniki basenowe OLagoon: jak kupować, wybierać i ustawiać baseny dmuchane. Wymiary, materiały i eksperckie wskazówki dla początkujących i zaawansowanych.'
   keywords:
-    - 'pool buying guide'
-    - 'how to choose pool'
-    - 'pool sizing guide'
-    - 'inflatable pool tips'
+    - 'poradnik zakupu basenu'
+    - 'jak wybrać basen'
+    - 'poradnik wymiarów basenu'
+    - 'wskazówki baseny dmuchane'
 hero:
-  tagline: Guides
-  title: New to pool?
-  subtitle: Practical guides to help you choose, use, and enjoy inflatable pools.
+  tagline: Poradniki
+  title: Dopiero zaczynasz przygodę z basenem?
+  subtitle: Praktyczne poradniki, które pomogą Ci wybierać, używać i cieszyć się basenami dmuchanymi.
 
 size_guide:
-  tagline: Size & Specs
-  title: Find the Right Size for Your Needs
-  desc: Compare pool dimensions, water capacity, and recommended uses. Whether you need a compact plunge, a family pool, or a grand swim lounge — our size guide helps you choose the right fit.
-  link_label: 'Full size guide with product specs →'
+  tagline: Wymiary i specyfikacje
+  title: Znajdź odpowiedni rozmiar dla swoich potrzeb
+  desc: Porównaj wymiary basenów, pojemność wodną i zalecane zastosowania. Niezależnie od tego, czy potrzebujesz kompaktowego basenu do zanurzania, basenu rodzinnego czy dużej strefy pływackiej — nasz poradnik rozmiarów pomoże Ci wybrać właściwe dopasowanie.
+  link_label: 'Pełny poradnik rozmiarów ze specyfikacjami produktów →'
   link: /size-guide/
   cards:
-    - title: pools
-      desc: Choose size based on your household and intended use. Larger pools (3 m+) fit the whole family. Compact models (2 m) fit patios and small gardens.
-    - title: Large Family Pools
-      desc: Grand Lagoon (5 m × 2.5 m) for real lap swimming and full-family use. Always check your available space and water capacity.
-    - title: All-Around pools
-      desc: Choose size by household and use. Family Oasis (3 m × 2 m) balances play space and backyard footprint. Versatile for recreation and fitness.
+    - title: Baseny
+      desc: Wybierz rozmiar w oparciu o gospodarstwo domowe i zamierzone zastosowanie. Większe baseny (3 m+) pomieszczą całą rodzinę. Kompaktowe modele (2 m) pasują na patio i małe ogrody.
+    - title: Duże baseny rodzinne
+      desc: Grand Lagoon (5 m × 2,5 m) do prawdziwego pływania na długość i użytku całej rodziny. Zawsze sprawdzaj dostępną przestrzeń i pojemność wodną.
+    - title: Baseny uniwersalne
+      desc: Wybierz rozmiar według gospodarstwa i zastosowania. Family Oasis (3 m × 2 m) równoważy przestrzeń do zabawy i miejsce w ogrodzie. Uniwersalny do rekreacji i fitness.

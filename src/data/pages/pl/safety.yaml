@@ -1,32 +1,32 @@
 meta:
-  title: 'Safety — Standards & Certifications | {SITE}'
-  description: 'OLagoon product safety: CE certified inflatable pools, rigorous testing, and compliance with international safety standards.'
+  title: 'Bezpieczeństwo — normy i certyfikaty | {SITE}'
+  description: 'Bezpieczeństwo produktów OLagoon: certyfikowane CE baseny dmuchane, rygorystyczne badania i zgodność z międzynarodowymi normami bezpieczeństwa.'
   keywords:
-    - 'pool safety standards'
-    - 'ce certified inflatable pool'
-    - 'inflatable pools safety'
-    - 'backyard pool compliance'
+    - 'normy bezpieczeństwa basenów'
+    - 'certyfikowany CE basen dmuchany'
+    - 'bezpieczeństwo basenów dmuchanych'
+    - 'zgodność basenu ogrodowego'
 hero:
-  tagline: Safety
-  title: Safety Standards & Certification
-  subtitle: Every OLagoon product undergoes rigorous testing and meets international safety standards for family and professional use.
+  tagline: Bezpieczeństwo
+  title: Normy bezpieczeństwa i certyfikacja
+  subtitle: Każdy produkt OLagoon przechodzi rygorystyczne badania i spełnia międzynarodowe normy bezpieczeństwa dla użytku rodzinnego i profesjonalnego.
 
 certifications:
-  - title: CE Certification
-    description: All OLagoon pools comply with CE marking requirements under applicable European regulations for domestic inflatable swimming pools, including material safety and structural integrity testing.
-  - title: EN 71-8 Testing
-    description: Inflatable pools intended for domestic use are tested against EN 71-8 requirements for inflatable activity equipment — material strength, entrapment hazards, and structural integrity under load.
-  - title: REACH & RoHS Compliance
-    description: All pool materials — PVC fabrics, adhesives, and valve components — comply with EU REACH and RoHS regulations. No restricted substances, no compromises.
+  - title: Certyfikacja CE
+    description: Wszystkie baseny OLagoon spełniają wymagania oznakowania CE zgodnie z właściwymi rozporządzeniami europejskimi dla domowych dmuchanych basenów pływackich, włącznie z badaniami bezpieczeństwa materiałów i integralności konstrukcyjnej.
+  - title: Badania EN 71-8
+    description: Baseny dmuchane przeznaczone do użytku domowego są badane według wymagań EN 71-8 dla dmuchanego sprzętu aktywnościowego — wytrzymałość materiałów, zagrożenia zakleszczeniem i integralność konstrukcyjna pod obciążeniem.
+  - title: Zgodność z REACH i RoHS
+    description: Wszystkie materiały basenu — tkaniny PVC, kleje i elementy zaworów — są zgodne z unijnymi rozporządzeniami REACH i RoHS. Żadnych substancji ograniczonych, żadnych kompromisów.
 
 related:
-  title: Related
+  title: Powiązane
   links:
-    - text: Pool Safety Essentials Guide
+    - text: Poradnik podstaw bezpieczeństwa basenowego
       url: /guides/pool-safety-essentials
-    - text: Technology
+    - text: Technologia
       url: /technology
-    - text: All Products
+    - text: Wszystkie produkty
       url: /products
-    - text: Guides
+    - text: Poradniki
       url: /guides

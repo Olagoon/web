@@ -1,68 +1,68 @@
 meta:
-  title: 'How Drop Stitch Works — The Engineering Behind Inflatable Rigid Cores | {SITE}'
-  description: 'Deep dive into drop stitch technology: how thousands of internal threads turn flexible PVC into a rigid, high-pressure core. Construction methods, materials, quality indicators, and applications across the OLagoon pool lineup.'
-back_text: 'Back to Research'
+  title: 'Jak działa drop stitch — inżynieria stojąca za dmuchanymi sztywnymi rdzeniami | {SITE}'
+  description: 'Dogłębna analiza technologii drop stitch: jak tysiące wewnętrznych nitek zamieniają elastyczne PVC w sztywny, wysokociśnieniowy rdzeń. Metody konstrukcji, materiały, wskaźniki jakości i zastosowania w linii basenów OLagoon.'
+back_text: 'Wróć do badań'
 
 hero:
-  tagline: 'Technology'
-  title: 'How Drop Stitch Works — The Engineering Behind Inflatable Rigid Cores'
-  subtitle: '8 min read'
+  tagline: 'Technologia'
+  title: 'Jak działa drop stitch — inżynieria stojąca za dmuchanymi sztywnymi rdzeniami'
+  subtitle: 'Czas czytania: 8 min'
 
 content_html: |
-  <h2>What Is Drop Stitch?</h2>
-  <p>Drop stitch (also called "drop-stitch fabric" or "drop-stitch core") is a construction method in which thousands of individual polyester threads connect the top and bottom layers of a fabric shell. When the shell is inflated, these threads act as internal tension members — they prevent the top and bottom panels from bulging outward into a round shape, forcing the panel to remain flat and rigid.</p>
-  <p>The result is a lightweight, portable structure that can withstand 5 – 6 PSI of internal pressure — comparable to the rigidity of a hard-walled pool but fully deflatable for storage and transport.</p>
+  <h2>Czym jest drop stitch?</h2>
+  <p>Drop stitch (nazywany też „tkaniną drop-stitch” lub „rdzeniem drop-stitch”) to metoda konstrukcji, w której tysiące pojedynczych nitek poliestrowych łączy górne i dolne warstwy powłoki tkaninowej. Gdy powłoka jest nadmuchana, nitki działają jako wewnętrzne elementy rozciągane — zapobiegają wybrzuszeniu górnego i dolnego panelu na zewnątrz w kierunku okrągłego kształtu, wymuszając pozostanie panelu płaskim i sztywnym.</p>
+  <p>Wynikiem jest lekka, przenośna konstrukcja, która wytrzymuje 5 – 6 PSI ciśnienia wewnętrznego — porównywalna sztywnością z basenem o twardych ścianach, ale w pełni odpuszczana do przechowywania i transportu.</p>
 
-  <h2>How It Works: The Physics</h2>
-  <p>In a conventional inflatable structure (like a balloon or an air mattress), the internal air pressure pushes equally in all directions. Without internal restraint, the structure becomes cylindrical or spherical. Drop stitch solves this by introducing tensile reinforcement:</p>
+  <h2>Jak to działa: fizyka</h2>
+  <p>W konwencjonalnej konstrukcji dmuchanej (jak balon czy materac powietrzny) ciśnienie wewnętrznego powietrza pcha równomiernie we wszystkich kierunkach. Bez wewnętrznego oporu konstrukcja staje się cylindryczna lub kulista. Drop stitch rozwiązuje to, wprowadzając wzmocnienie rozciągane:</p>
   <ul>
-    <li>Thousands of threads connect the top and bottom fabric layers</li>
-    <li>When inflated, the air pressure tries to push the top and bottom apart</li>
-    <li>The threads resist this separation, transferring the load into tension along the thread axis</li>
-    <li>The result is a flat, rigid panel that resists bending</li>
+    <li>Tysiące nitek łączy górne i dolne warstwy tkaniny</li>
+    <li>Po napompowaniu ciśnienie powietrza próbuje rozdzielić górę i dół</li>
+    <li>Nitki opierają się temu rozdzieleniu, przenosząc obciążenie na rozciąganie wzdłuż osi nitki</li>
+    <li>Wynikiem jest płaski, sztywny panel opierający się zginaniu</li>
   </ul>
-  <p>The thread density (typically 12,000 – 16,000 threads per square metre) determines the maximum pressure the panel can withstand. Higher density = higher pressure capacity = greater rigidity.</p>
+  <p>Gęstość nitek (zazwyczaj 12 000 – 16 000 nitek na metr kwadratowy) określa maksymalne ciśnienie, które panel wytrzyma. Wyższa gęstość = wyższa zdolność ciśnieniowa = większa sztywność.</p>
 
-  <h2>Construction Process</h2>
+  <h2>Proces konstrukcji</h2>
   <ol>
-    <li><strong>Weaving:</strong> Polyester threads are woven simultaneously into two separate layers of base fabric (typically 1,100 DTEX or 1,680 DTEX PVC-coated polyester). The threads are loop-woven between the layers at a 90&deg; angle.</li>
-    <li><strong>Coating:</strong> The woven base fabric is coated with PVC (or occasionally TPU) using a knife-coating or calendar-coating process. This seals the threads and creates the air-tight membrane.</li>
-    <li><strong>Layer bonding:</strong> The drop-stitch core is bonded to outer laminated layers (typically 0.9 mm or 1.2 mm PVC) using heat lamination or adhesive.</li>
-    <li><strong>Welding:</strong> Seam bands are welded along the edges using hot air welding, RF welding, or high-frequency welding to create the side walls of the pool.</li>
-    <li><strong>Valve installation:</strong> Boston valves or Halkey-Roberts valves are installed, typically with a pressure relief mechanism to prevent over-inflation.</li>
+    <li><strong>Tkanie:</strong> Nitki poliestrowe są tkane jednocześnie w dwóch oddzielnych warstwach tkaniny bazowej (zazwyczaj poliester powlekany PVC 1,100 DTEX lub 1,680 DTEX). Nitki są tkane pętelkowo między warstwami pod kątem 90&deg;.</li>
+    <li><strong>Powlekanie:</strong> Tkana tkanina bazowa jest powlekana PVC (lub sporadycznie TPU) metodą powlekania nożowego lub kalandrowania. Uszczelnia to nitki i tworzy membranę szczelną powietrznie.</li>
+    <li><strong>Laminowanie warstw:</strong> Rdzeń drop-stitch jest łączony z zewnętrznymi warstwami laminowanymi (zazwyczaj PVC 0,9 mm lub 1,2 mm) metodą laminowania termicznego lub klejenia.</li>
+    <li><strong>Spawanie:</strong> Taśmy szwów są spawane wzdłuż krawędzi metodą spawania gorącym powietrzem, spawania RF lub spawania wysokoczęstotliwościowego, tworząc ściany boczne basenu.</li>
+    <li><strong>Montaż zaworów:</strong> Montowane są zawory Boston lub Halkey-Roberts, zazwyczaj z mechanizmem upustu ciśnienia zapobiegającym przepompowaniu.</li>
   </ol>
 
-  <h2>Key Quality Indicators</h2>
+  <h2>Kluczowe wskaźniki jakości</h2>
   <table class="w-full text-sm border-collapse">
     <thead>
       <tr class="bg-gray-100">
-        <th class="p-3 text-left font-semibold text-gray-900 border">Parameter</th>
-        <th class="p-3 text-left font-semibold text-gray-900 border">Entry Level</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Parametr</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Poziom podstawowy</th>
         <th class="p-3 text-left font-semibold text-gray-900 border">Premium</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td class="p-3 border">Thread density</td><td class="p-3 border">12,000 threads / m²</td><td class="p-3 border">16,000 threads / m²</td></tr>
-      <tr><td class="p-3 border">Base fabric</td><td class="p-3 border">1,100 DTEX</td><td class="p-3 border">1,680 DTEX</td></tr>
-      <tr><td class="p-3 border">PVC thickness</td><td class="p-3 border">0.6 – 0.9 mm</td><td class="p-3 border">1.0 – 1.2 mm</td></tr>
-      <tr><td class="p-3 border">Seam construction</td><td class="p-3 border">Folded &amp; glued</td><td class="p-3 border">Welded &amp; fusion-bonded</td></tr>
+      <tr><td class="p-3 border">Gęstość nitek</td><td class="p-3 border">12 000 nitek / m²</td><td class="p-3 border">16 000 nitek / m²</td></tr>
+      <tr><td class="p-3 border">Tkanina bazowa</td><td class="p-3 border">1,100 DTEX</td><td class="p-3 border">1,680 DTEX</td></tr>
+      <tr><td class="p-3 border">Grubość PVC</td><td class="p-3 border">0,6 – 0,9 mm</td><td class="p-3 border">1,0 – 1,2 mm</td></tr>
+      <tr><td class="p-3 border">Konstrukcja szwów</td><td class="p-3 border">Składane i klejone</td><td class="p-3 border">Spawane i stapiane</td></tr>
     </tbody>
   </table>
 
-  <h2>Applications</h2>
+  <h2>Zastosowania</h2>
   <ul>
-    <li><strong>Pool walls &amp; floors:</strong> 15 – 20 cm thickness, 5 – 6 PSI operating pressure, 12,000 – 16,000 threads/m²</li>
-    <li><strong>Hot tub shells:</strong> Lower-pressure drop stitch for comfortable seating walls with flat faces</li>
+    <li><strong>Ściany i dna basenów:</strong> grubość 15 – 20 cm, ciśnienie robocze 5 – 6 PSI, 12 000 – 16 000 nitek/m²</li>
+    <li><strong>Powłoki jacuzzi:</strong> Drop stitch niższego ciśnienia dla wygodnych ścian siedzisk z płaskimi powierzchniami</li>
   </ul>
 
-  <h2>Drop Stitch vs. Rigid-Frame Pools</h2>
-  <p>Steel-frame and hard-sided pools use rigid walls with foam or steel reinforcement. They are stiff and permanent — but they cannot be moved or stored. Drop stitch trades some of that permanence for full portability. For most families, modern drop-stitch pools at 5 – 6 PSI are comparably rigid for swimming and play, with none of the installation burden.</p>
+  <h2>Drop stitch a baseny szkieletowe</h2>
+  <p>Baseny ze szkieletem stalowym i twardymi ścianami wykorzystują sztywne ściany ze wzmocnieniem z pianki lub stali. Są sztywne i trwałe — ale nie da się ich przenieść ani schować. Drop stitch wymienia część tej trwałości na pełną przenośność. Dla większości rodzin nowoczesne baseny drop-stitch przy 5 – 6 PSI są porównywalnie sztywne do pływania i zabawy, bez żadnego obciążenia montażem.</p>
 
-  <h2>How OLagoon Uses Drop Stitch</h2>
-  <p>OLagoon uses a 1,680 DTEX drop-stitch core across its pool lineup, with 16,000 threads per square metre and a reinforced PVC outer laminate. Pools operate at a 5–6 PSI working pressure with pressure relief valves that vent automatically at 6–9 PSI, and undergo a 24–48 hour pressure hold test before shipment. Seams are hot-air welded with triple-layer fusion, and pressure relief valves are standard across all models.</p>
+  <h2>Jak OLagoon wykorzystuje drop stitch</h2>
+  <p>OLagoon stosuje rdzeń drop-stitch 1,680 DTEX w całej swojej linii basenów, z 16 000 nitek na metr kwadratowy i wzmocnionym laminatem zewnętrznym PVC. Baseny pracują przy ciśnieniu roboczym 5–6 PSI z zaworami upustowymi otwierającymi się automatycznie przy 6–9 PSI i przechodzą 24–48-godzinny test utrzymania ciśnienia przed wysyłką. Szwy są spawane gorącym powietrzem ze stopieniem trójwarstwowym, a zawory upustowe są standardem we wszystkich modelach.</p>
 
 cta:
-  title: 'Want to learn more about drop stitch?'
-  subtitle: 'Contact us for technical specifications and OEM inquiries.'
-  button_text: 'Contact sales'
+  title: 'Chcesz dowiedzieć się więcej o drop stitch?'
+  subtitle: 'Skontaktuj się z nami w sprawie specyfikacji technicznych i zapytań OEM.'
+  button_text: 'Skontaktuj się ze sprzedażą'
   button_link: /contact/
