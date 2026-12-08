@@ -1,146 +1,146 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'Contact — partnerschaps- en productaanvragen | {SITE}'
+  description: 'Neem contact op met OLagoon voor partnerschaps-, co-brand- en private-labelaanvragen of professionele vloten. Opblaasbare zwembaden merk, wij reageren binnen 2 werkdagen.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'zwembaddistributeur offerte'
+    - 'professionele zwembadleverancier'
+    - 'contact zwembadfabrikant'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: 'Contact'
+  title: 'NEEM CONTACT OP'
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: 'Stuur ons een bericht'
+  subtitle: 'Voor offertes, technische vragen of partnerschapsaanvragen, stuur ons een regel. Wij antwoorden binnen één werkdag.'
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: 'Verstuur aanvraag → Ontvang een offerte'
+  success_message: 'Bedankt! Uw bericht is in onze inbox beland. Wij reageren binnen één werkdag.'
+  error_message: 'Er ging iets mis bij het verzenden van uw bericht. Probeer het opnieuw of mail ons direct.'
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'Anti-spam: lost u het volgende op'
   fields:
     - name: country
-      label: Country
+      label: 'Land'
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: 'Geschatte ordervolume'
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: 'Selecteer uw geschatte volume...'
         - value: sample
-          label: Samples / Prototypes only
+          label: 'Alleen monsters / prototypen'
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: '5–10 eenheden (monsters / proef)'
         - value: '50-100'
-          label: 50–100 units
+          label: '50–100 eenheden'
         - value: '100-500'
-          label: 100–500 units
+          label: '100–500 eenheden'
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: '500+ eenheden (volumeprijzen)'
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: 'Aanpassing nodig?'
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: 'Selecteer type aanpassing...'
         - value: none
-          label: Standard product (no customization)
+          label: 'Standaardproduct (geen aanpassing)'
         - value: logo
-          label: Custom Logo / Branding only
+          label: 'Alleen aangepast logo / branding'
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: 'Volledige co-brand (maat, kleur, graphics, verpakking)'
         - value: consultation
-          label: Not sure — need consultation
+          label: 'Niet zeker — overleg nodig'
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: 'Productcategorieën van interesse'
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: 'Selecteer productcategorie...'
         - value: all
-          label: All products / Full catalog
+          label: 'Alle producten / volledige catalogus'
         - value: pool
-          label: pools / inflatable pool
+          label: 'zwembaden / opblaasbaar zwembad'
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: 'Zwembadaccessoires en reserveonderdelen'
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: 'Accessoires (pompen, roeispanen, tassen)'
       step: 1
     - name: firstName
-      label: First Name
+      label: 'Voornaam'
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: 'Achternaam'
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: 'Bedrijfsnaam'
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: 'E-mail'
       row: 3
       type: email
       step: 2
     - name: tel
-      label: TEL
+      label: 'TEL'
       row: 3
       type: tel
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: 'Adres'
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: 'Postcode'
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: 'Onderwerp'
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: 'Bericht'
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: 'Andere manieren om ons te bereiken'
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: 'Verkoopvragen'
+      description: 'Offertes, configuraties, dealeraanvragen en bulkorders.'
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: 'Technische ondersteuning'
+      description: 'Garantie, reparaties, reserveonderdelen en gebruikersvragen.'
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: 'Pers en partnerschappen'
+      description: 'Perskits, sponsoring en samenwerking in de branche.'
       icon: tabler:news
-    - title: Phone
+    - title: 'Telefoon'
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: 'E-mail'
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
-      description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
+    - title: 'Hoofdkantoor'
+      description: '1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, VS'
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
-  address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
+  title: 'Onze locatie'
+  subtitle: 'Bezoek ons op ons hoofdkantoor'
+  address: '1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, VS'
   zoom: 15
