@@ -1,81 +1,81 @@
 meta:
-  title: 'Learn — Pool Education | {SITE}'
-  description: 'Learn with OLagoon: inflatable pool tutorials, water care basics, setup guides, and pool education for owners and businesses.'
+  title: 'Imparare — educazione sulle piscine | {SITE}'
+  description: "Imparate con OLagoon: tutorial sulle piscine gonfiabili, basi della cura dell'acqua, guide al montaggio ed educazione per proprietari e aziende."
   keywords:
-    - 'learn pool'
-    - 'inflatable pool tutorial'
-    - 'inflatable pools education'
-    - 'pool maintenance'
+    - 'imparare piscine'
+    - 'tutorial piscina gonfiabile'
+    - 'educazione piscine gonfiabili'
+    - 'manutenzione piscine'
 hero:
-  tagline: 'Water Exploration Knowledge'
-  title: 'Learn'
+  tagline: "Conoscenze per l'esplorazione dell'acqua"
+  title: 'Imparare'
   subtitle: |
-    Guides, tutorials, and deep dives — everything you need to explore<br />
-    water with confidence. From choosing your first pool to mastering advanced techniques.
-  taglineSection: 'Knowledge for every pool owner. From first-time buyer to seasoned pro.'
+    Guide, tutorial e approfondimenti — tutto ciò che serve per esplorare<br />
+    l'acqua con fiducia. Dalla scelta della prima piscina al padroneggiare le tecniche avanzate.
+  taglineSection: 'Conoscenze per ogni proprietario di piscina. Dal principiante al professionista esperto.'
 
 featured:
-  tagline: 'Featured Topics'
-  title: 'Start your learning journey'
-  subtitle: 'Whether you are new to pool ownership or looking to level up, our guides have you covered.'
+  tagline: 'Argomenti in evidenza'
+  title: 'Iniziate il vostro percorso di apprendimento'
+  subtitle: 'Che siate nuovi alla piscina o vogliate migliorarvi, le nostre guide fanno al caso vostro.'
   items:
-    - title: 'pool Basics'
-      description: 'Everything a new owner needs to know — pool types, pump operation, water care, and first-day tips.'
+    - title: 'Basi della piscina'
+      description: "Tutto ciò che un nuovo proprietario deve sapere — tipi di piscina, funzionamento della pompa, cura dell'acqua e consigli per il primo giorno."
       icon: 'tabler:lifebuoy'
       href: '/learn/water-safety/'
-    - title: 'Inflatable vs rigid pools'
-      description: 'Which is right for you? We compare portability, performance, durability, and cost side by side.'
+    - title: 'Piscine gonfiabili vs rigide'
+      description: 'Quale fa per voi? Confrontiamo portabilità, prestazioni, durabilità e costo fianco a fianco.'
       icon: 'tabler:arrows-left-right'
       href: '/compare/technology/'
-    - title: 'Water Safety'
-      description: 'Essential safety knowledge every pool owner should have — supervision, filtration, maintenance, and more.'
+    - title: 'Sicurezza in acqua'
+      description: 'Conoscenze essenziali di sicurezza per ogni proprietario di piscina — sorveglianza, filtrazione, manutenzione e altro.'
       icon: 'tabler:shield'
       href: '/learn/water-safety/'
-    - title: 'Materials Guide'
-      description: 'PVC grades, drop-stitch technology, denier ratings — understand what your gear is made of.'
+    - title: 'Guida ai materiali'
+      description: 'Gradi PVC, tecnologia drop-stitch, valutazioni denier — capite di cosa è fatta la vostra attrezzatura.'
       icon: 'tabler:flask'
       href: '/learn/materials/'
-    - title: 'pool Size Guide'
-      description: 'Find the right pool length, width, and depth for your space, household, and swimming style.'
+    - title: 'Guida alle dimensioni'
+      description: 'Trovate lunghezza, larghezza e profondità giuste per il vostro spazio, la vostra famiglia e il vostro stile di nuoto.'
       icon: 'tabler:ruler'
       href: '/size-guide/'
-    - title: 'Intermediate Techniques'
-      description: 'Step up your swimming with advanced strokes, turning techniques, and rough-water handling.'
+    - title: 'Tecniche intermedie'
+      description: "Migliorate il vostro nuoto con stili avanzati, tecniche di virata e gestione dell'acqua moscia."
       icon: 'tabler:droplet'
       href: '/learn/intermediate-techniques/'
 
 categories:
-  tagline: 'Categories'
-  title: 'Explore by topic'
-  subtitle: 'All learning content organized by skill level and interest.'
+  tagline: 'Categorie'
+  title: 'Esplorate per argomento'
+  subtitle: 'Tutti i contenuti di apprendimento organizzati per livello e interesse.'
   columns:
-    - title: 'Beginner'
+    - title: 'Principiante'
       items:
-        - 'pool Basics — start here'
-        - 'Inflatable vs rigid pools'
-        - 'Water Safety Essentials'
-        - 'How to Choose Your pool'
-        - 'Pump & Pack Guide'
-    - title: 'Intermediate'
+        - 'Basi della piscina — iniziate da qui'
+        - 'Piscine gonfiabili vs rigide'
+        - 'Elementi essenziali di sicurezza in acqua'
+        - 'Come scegliere la vostra piscina'
+        - 'Guida a pompa e imballaggio'
+    - title: 'Intermedio'
       items:
-        - 'swimming Techniques'
-        - 'Inflatable Technology'
-        - 'Materials Reference'
-        - 'PVC Grades Comparison'
-        - 'Drop-Stitch Core Explained'
-    - title: 'Advanced & Professional'
+        - 'Tecniche di nuoto'
+        - 'Tecnologia gonfiabile'
+        - 'Riferimento sui materiali'
+        - 'Confronto tra gradi PVC'
+        - 'Nucleo drop-stitch spiegato'
+    - title: 'Avanzato e professionale'
       items:
-        - 'Fleet Operations'
-        - 'Commercial-Grade Equipment'
-        - 'Safety & Care Protocols'
-        - 'Custom Builds & OEM'
+        - 'Gestione di flotte'
+        - 'Attrezzatura di livello commerciale'
+        - 'Protocolli di sicurezza e cura'
+        - 'Costruzioni personalizzate e OEM'
 
 cta:
-  title: 'Still have questions?'
-  subtitle: 'Ask our AI guide for personalized answers about gear, safety, and techniques.'
+  title: 'Avete ancora domande?'
+  subtitle: 'Chiedete alla nostra guida AI risposte personalizzate su attrezzatura, sicurezza e tecniche.'
   actions:
     - variant: primary
-      text: 'Ask the Water Advisor AI'
+      text: 'Chiedi al consulente AI'
       href: '/ai-answer-center/'
-    - text: 'Browse all guides'
+    - text: 'Sfoglia tutte le guide'
       href: '/academy/'

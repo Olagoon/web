@@ -1,158 +1,160 @@
 meta:
-  title: 'Our Story — Inflatable Pool Manufacturer | {SITE}'
-  description: 'From a coastal workshop to a global pool manufacturer: the OLagoon story of engineering freedom on water with a 12,000 m² certified factory.'
+  title: 'La nostra storia — Produttore di piscine gonfiabili | {SITE}'
+  description: >-
+    Da un'officina costiera a un produttore globale di piscine: la storia di OLagoon, libertà
+    ingegnerizzata sull'acqua, con una fabbrica certificata di 12.000 m².
   keywords:
-    - 'OLagoon history'
-    - 'OLagoon brand'
-    - 'inflatable pools manufacturer'
-    - 'inflatable pool factory'
+    - 'storia OLagoon'
+    - 'marchio OLagoon'
+    - 'produttore di piscine gonfiabili'
+    - 'fabbrica di piscine gonfiabili'
 hero:
-  tagline: Our Story
-  title: 'OLagoon — Engineering Freedom On Water'
-  subtitle: 'From a coastal workshop to a global pool manufacturer — our journey is built on a stubborn belief: pools should be engineered like they matter, because they do.'
+  tagline: La nostra storia
+  title: "OLagoon — Libertà ingegnerizzata sull'acqua"
+  subtitle: "Da un'officina costiera a un produttore globale di piscine — il nostro viaggio è fondato su una convinzione ostinata: le piscine dovrebbero essere progettate come se contassero, perché contano."
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon factory and pool manufacturing facility in Qingdao
+    alt: Fabbrica OLagoon e stabilimento di produzione piscine a Qingdao
 
 stats:
-  title: OLagoon by the Numbers
+  title: OLagoon in cifre
   stats:
-    - title: Founded
+    - title: Fondazione
       amount: 2012
-    - title: Facility
-      amount: '12,000 m²'
-    - title: Countries Served
+    - title: Struttura
+      amount: '12.000 m²'
+    - title: Paesi serviti
       amount: '50+'
-    - title: Annual Capacity
-      amount: '15,000+ units'
-    - title: Employees
+    - title: Capacità annua
+      amount: '15.000+ unità'
+    - title: Dipendenti
       amount: '200+'
-    - title: R&D Engineers
+    - title: Ingegneri R&S
       amount: '14+'
 
 timeline:
   - year: '2012'
-    title: 'Marine Manufacturing Foundation'
-    body: 'OLagoon began as a specialized watercraft workshop in Qingdao, China, committed to marine craftsmanship and watercraft manufacturing. The early focus was building reliable inflatable products through practical engineering experience and manufacturing discipline.'
+    title: 'Fondazioni nella produzione marina'
+    body: "OLagoon è nata come officina specializzata in imbarcazioni a Qingdao, in Cina, impegnata nell'artigianato marino e nella costruzione di mezzi acquatici. L'obiettivo iniziale era costruire prodotti gonfiabili affidabili attraverso l'esperienza ingegneristica pratica e la disciplina produttiva."
   - year: '2015'
-    title: 'First Export & CE Certification'
-    body: "Initial export orders reached Japan and Korea. CE certification was achieved for core product lines, marking OLagoon's entry into international markets. The company began serving commercial and recreational users beyond China."
+    title: 'Prima esportazione e certificazione CE'
+    body: "I primi ordini di esportazione hanno raggiunto Giappone e Corea. La certificazione CE è stata ottenuta per le linee di prodotto principali, segnando l'ingresso di OLagoon nei mercati internazionali. L'azienda ha iniziato a servire utenti commerciali e ricreativi oltre la Cina."
   - year: '2018'
-    title: 'Factory Expansion'
-    body: 'Relocated to a 12,000 m² production facility. Added RF welding lines and drop-stitch production capacity, enabling larger-scale manufacturing and improved quality control systems.'
+    title: 'Ampliamento della fabbrica'
+    body: 'Trasferimento in uno stabilimento di produzione di 12.000 m². Aggiunte linee di saldatura RF e capacità di produzione drop-stitch, permettendo una produzione su larga scala e sistemi di controllo qualità migliorati.'
   - year: '2020'
-    title: 'R&D Center Established'
-    body: 'Opened a dedicated R&D center with PVC fabric lab, hydrodynamic test tank, and CAD/FEA simulation studio. Product development expanded to focus on lightweight construction, improved durability, and user-centered design.'
+    title: 'Nasce il centro R&S'
+    body: "Aperto un centro R&S dedicato con laboratorio tessuti PVC, vasca di prova idrodinamica e studio di simulazione CAD/FEA. Lo sviluppo prodotto si è ampliato verso costruzioni leggere, maggiore durata e design centrato sull'utente."
   - year: '2022'
-    title: 'Certification & Global Growth'
-    body: 'Achieved ISO 9001 certification. Expanded to 14 R&D engineers and 200+ workers. Products reached customers across Europe, Americas, and Asia-Pacific through distributor and co-brand partnerships.'
+    title: 'Certificazione e crescita globale'
+    body: 'Ottenuta la certificazione ISO 9001. Cresciuti fino a 14 ingegneri R&S e oltre 200 operai. I prodotti hanno raggiunto clienti in Europa, Americhe e Asia-Pacifico attraverso partenariati di distribuzione e co-brand.'
   - year: '2024'
-    title: 'Innovation & Design Studio'
-    body: 'Launched full-service design and innovation studio for custom co-brand projects, from concept to production. Strengthened professional marine applications including rescue, commercial, and government contracts.'
+    title: 'Studio di design e innovazione'
+    body: 'Lanciato uno studio completo di design e innovazione per progetti co-brand personalizzati, dal concept alla produzione. Rafforzate le applicazioni marine professionali tra cui soccorso, commerciale e contratti governativi.'
   - year: '2026'
-    title: 'Building The Future Of Water Exploration'
-    body: "Today, OLagoon continues to develop pool systems and accessories — connecting people and organizations with the world's waters. 50+ countries served, 15,000+ units annual capacity."
+    title: "Costruire il futuro dell'esplorazione dell'acqua"
+    body: 'Oggi OLagoon continua a sviluppare sistemi di piscine e accessori — collegando persone e organizzazioni con le acque del mondo. Oltre 50 paesi serviti, capacità annua di 15.000+ unità.'
 
 content_founding:
-  tagline: The Beginning
-  title: 'Born on the Waterfront'
-  subtitle: 'OLagoon started in a Qingdao workshop in 2012 with one pool and a vision: to build inflatable pools that could handle real family use, season after season.'
+  tagline: L'inizio
+  title: 'Nata sul lungomare'
+  subtitle: "OLagoon è partita in un'officina di Qingdao nel 2012 con una piscina e una visione: costruire piscine gonfiabili capaci di reggere l'uso reale di una famiglia, stagione dopo stagione."
   paragraphs:
-    - 'In 2012, our founders saw a gap in the market — most inflatable watercraft were either affordable but unreliable, or high-quality but prohibitively expensive. They believed there was room for a manufacturer that delivered both quality and value.'
-    - 'The first hull was built by hand, tested in local waters, and refined based on real feedback from fishermen and small commercial operators. That feedback loop — build, test, listen, improve — remains at the core of our engineering philosophy today.'
-    - 'By 2015, word had spread beyond Qingdao. International distributors began requesting samples. What started as a local workshop was becoming a global supplier.'
+    - 'Nel 2012 i nostri fondatori hanno visto un vuoto nel mercato — la maggior parte dei mezzi gonfiabili era abbordabile ma inaffidabile, oppure di alta qualità ma proibitivamente costosa. Credevano ci fosse spazio per un produttore che offrisse insieme qualità e valore.'
+    - 'Il primo scafo è stato costruito a mano, collaudato nelle acque locali e perfezionato sulla base dei feedback reali di pescatori e piccoli operatori commerciali. Quel circuito — costruire, testare, ascoltare, migliorare — resta oggi al centro della nostra filosofia ingegneristica.'
+    - 'Nel 2015 la voce si era sparsa oltre Qingdao. I distributori internazionali hanno iniziato a richiedere campioni. Quello che era nato come officicina locale stava diventando un fornitore globale.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-    alt: OLagoon early production workshop and manufacturing
+    alt: Prima officina produttiva e produzione OLagoon
 
 content_growth:
-  tagline: Growth & Innovation
-  title: 'From Workshop to 12,000 m² Facility'
-  subtitle: 'Continuous investment in people, equipment, and process has transformed OLagoon into a modern pool manufacturing facility.'
+  tagline: Crescita e innovazione
+  title: "Da un'officina a una struttura da 12.000 m²"
+  subtitle: 'Gli investimenti continui in persone, attrezzature e processi hanno trasformato OLagoon in uno stabilimento produttivo moderno.'
   paragraphs:
-    - 'As demand grew, so did our facility. We expanded from a small workshop to a 12,000 m² factory with dedicated production lines for pools and accessories.'
-    - 'We invested in CNC cutting machines, high-frequency welding equipment, drop stitch production lines, and comprehensive testing rigs — allowing us to control every aspect of production quality.'
-    - 'Today, our team of 200+ includes design engineers, material scientists, quality control specialists, and skilled craftspeople — many of whom have been with OLagoon since the early days.'
+    - 'Con la crescita della domanda è cresciuta anche la nostra struttura. Siamo passati da una piccola officina a una fabbrica di 12.000 m² con linee di produzione dedicate a piscine e accessori.'
+    - 'Abbiamo investito in macchine per il taglio CNC, attrezzature per la saldatura ad alta frequenza, linee di produzione drop-stitch e banchi di collaudo completi — permettendoci di controllare ogni aspetto della qualità produttiva.'
+    - 'Oggi il nostro team di oltre 200 persone include ingegneri di design, scienziati dei materiali, specialisti di controllo qualità e artigiani qualificati — molti dei quali sono con OLagoon fin dai primi giorni.'
 
 philosophy:
-  tagline: 'Brand Philosophy'
-  title: 'Engineering Freedom On Water'
-  body: 'Freedom on water is not only about movement. It represents discovering new places, creating outdoor experiences, connecting people with nature, and enabling professional missions. Engineering makes that freedom possible.'
+  tagline: 'Filosofia del marchio'
+  title: "Libertà ingegnerizzata sull'acqua"
+  body: "La libertà sull'acqua non riguarda solo il movimento. Rappresenta scoprire nuovi luoghi, creare esperienze outdoor, connettere le persone con la natura e rendere possibili missioni professionali. L'ingegneria rende possibile quella libertà."
   pillars:
-    - title: 'Reliability First'
-      body: 'Water environments demand trust. OLagoon products are designed around stability, durability, safety, and consistent performance.'
-    - title: 'Human-Centered Design'
-      body: 'Products should serve people, not technology. Every design decision begins with understanding how people use our pools, where they use them, and what challenges they face.'
-    - title: 'Accessible Exploration'
-      body: 'Water should not belong only to experts. OLagoon creates equipment that allows more people to safely experience rivers, lakes, oceans, and coastal environments.'
-    - title: 'Continuous Innovation'
-      body: 'Innovation is not only creating new products. It is improving every detail — materials, structures, manufacturing, and user experience.'
+    - title: 'Affidabilità prima di tutto'
+      body: 'Gli ambienti acquatici esigono fiducia. I prodotti OLagoon sono progettati attorno a stabilità, durata, sicurezza e prestazioni costanti.'
+    - title: 'Design centrato sulla persona'
+      body: 'I prodotti devono servire le persone, non la tecnologia. Ogni decisione di design parte dal capire come le persone usano le nostre piscine, dove le usano e quali sfide affrontano.'
+    - title: 'Esplorazione accessibile'
+      body: "L'acqua non dovrebbe appartenere solo agli esperti. OLagoon crea attrezzature che permettono a più persone di vivere in sicurezza fiumi, laghi, oceani e ambienti costieri."
+    - title: 'Innovazione continua'
+      body: "L'innovazione non è solo creare nuovi prodotti. È migliorare ogni dettaglio — materiali, strutture, produzione ed esperienza d'uso."
 
 engineeringDna:
-  tagline: 'Engineering DNA'
-  title: 'How OLagoon Creates Products'
+  tagline: 'DNA ingegneristico'
+  title: 'Come OLagoon crea i prodotti'
   areas:
-    - title: 'Material Science'
-      body: 'OLagoon focuses on selecting appropriate materials for different pool environments and climates. Key considerations include abrasion resistance, UV resistance, pressure stability, and long-term durability.'
-      items: ['Abrasion Resistance', 'UV Resistance', 'Pressure Stability', 'Long-Term Durability']
-    - title: 'Structural Engineering'
-      body: 'Inflatable pools require precise balance between rigidity, weight, portability, and stability. OLagoon engineering focuses on optimizing these factors through drop-stitch core technology and advanced seam construction.'
-      items: ['Rigidity', 'Weight Optimization', 'Portability', 'Stability']
-    - title: 'Manufacturing Precision'
-      body: 'Every product goes through controlled processes: material preparation, precision cutting, welding and bonding, assembly, quality inspection, and performance verification.'
-      items: ['Material Prep', 'Precision Cutting', 'Welding & Bonding', 'Assembly & QC']
-    - title: 'User Scenario Engineering'
-      body: 'Products are developed around real applications — recreation, adventure, and professional use — ensuring each design meets the specific demands of its intended environment.'
-      items: ['Recreation', 'Adventure', 'Professional', 'Commercial']
+    - title: 'Scienza dei materiali'
+      body: "OLagoon si concentra sulla selezione dei materiali adeguati ai diversi ambienti e climi delle piscine. Le considerazioni chiave includono resistenza all'abrasione, resistenza UV, stabilità in pressione e durata nel lungo periodo."
+      items: ["Resistenza all'abrasione", 'Resistenza UV', 'Stabilità in pressione', 'Durata nel lungo periodo']
+    - title: 'Ingegneria strutturale'
+      body: "Le piscine gonfiabili richiedono un equilibrio preciso tra rigidità, peso, portabilità e stabilità. L'ingegneria OLagoon si concentra sull'ottimizzazione di questi fattori tramite la tecnologia del nucleo drop-stitch e costruzioni avanzate delle cuciture."
+      items: ['Rigidità', 'Ottimizzazione del peso', 'Portabilità', 'Stabilità']
+    - title: 'Precisione produttiva'
+      body: 'Ogni prodotto attraversa processi controllati: preparazione dei materiali, taglio di precisione, saldatura e laminazione, assemblaggio, ispezione qualità e verifica delle prestazioni.'
+      items: ['Preparazione materiali', 'Taglio di precisione', 'Saldatura e laminazione', 'Assemblaggio e QC']
+    - title: "Ingegneria degli scenari d'uso"
+      body: "I prodotti sono sviluppati attorno ad applicazioni reali — svago, avventura e uso professionale — garantendo che ogni design soddisfi le richieste specifiche dell'ambiente previsto."
+      items: ['Svago', 'Avventura', 'Professionale', 'Commerciale']
 
 trustSignals:
-  tagline: 'Trust Signals'
-  title: 'Why OLagoon Is A Reliable Partner'
+  tagline: 'Segnali di fiducia'
+  title: 'Perché OLagoon è un partner affidabile'
   manufacturing:
-    title: 'Manufacturing Capability'
-    body: '12,000 m² production facility with 200+ skilled workers and 14+ R&D engineers. ISO 9001 certified quality management system. Annual output of 15,000+ pool units serving 50+ countries.'
+    title: 'Capacità produttiva'
+    body: 'Struttura di produzione di 12.000 m² con oltre 200 operai qualificati e oltre 14 ingegneri R&S. Sistema di gestione della qualità certificato ISO 9001. Produzione annua di 15.000+ piscine verso oltre 50 paesi.'
     stats:
-      - label: 'Facility Size'
-        value: '12,000 m²'
-      - label: 'Workforce'
+      - label: 'Dimensione struttura'
+        value: '12.000 m²'
+      - label: 'Personale'
         value: '200+'
-      - label: 'R&D Engineers'
+      - label: 'Ingegneri R&S'
         value: '14+'
-      - label: 'Annual Capacity'
-        value: '15,000+'
+      - label: 'Capacità annua'
+        value: '15.000+'
   quality:
-    title: 'Quality Commitment'
-    body: 'From material inspection to final testing, OLagoon maintains systematic quality processes to deliver dependable pool products. Every unit undergoes pressure testing, seam inspection, and performance verification before shipping.'
+    title: 'Impegno per la qualità'
+    body: "Dall'ispezione dei materiali ai collaudi finali, OLagoon mantiene processi qualitativi sistematici per fornire prodotti affidabili. Ogni unità è sottoposta a collaudi in pressione, ispezione delle cuciture e verifica delle prestazioni prima della spedizione."
     items:
-      - 'CE Certified — All products meet European safety standards'
-      - 'ISO 9001:2015 — Quality management system certified'
-      - 'UKCA Marked — UK market conformity'
-      - 'FCC Compliant — US electronic component compliance'
+      - 'Certificazione CE — Tutti i prodotti rispettano le norme di sicurezza europee'
+      - 'ISO 9001:2015 — Sistema di gestione della qualità certificato'
+      - 'Marcatura UKCA — Conformità al mercato britannico'
+      - 'Conformità FCC — Componenti elettronici conformi per gli USA'
   global:
-    title: 'Global Presence'
-    body: 'OLagoon serves customers across multiple global markets, supporting distributors, outdoor brands, and commercial pool buyers in 50+ countries across Europe, Asia-Pacific, Americas, Middle East, and Africa.'
+    title: 'Presenza globale'
+    body: 'OLagoon serve clienti in molteplici mercati globali, supportando distributori, marchi outdoor e acquirenti commerciali di piscine in oltre 50 paesi tra Europa, Asia-Pacifico, Americhe, Medio Oriente e Africa.'
 
 comparison:
-  tagline: 'Brand Positioning'
-  title: 'OLagoon in the Market'
-  position: 'Engineering-focused pool brand combining inflatable manufacturing expertise with co-branded collections, custom solutions, and deep manufacturing experience.'
+  tagline: 'Posizionamento del marchio'
+  title: 'OLagoon nel mercato'
+  position: "Marchio di piscine focalizzato sull'ingegneria che unisce competenza nella produzione di gonfiabili, collezioni co-branded, soluzioni personalizzate e una profonda esperienza produttiva."
   strengths:
-    - 'Inflatable pool engineering expertise'
-    - 'Full co-brand and private-label capability'
-    - 'Custom product development and design'
-    - '12,000 m² ISO 9001 certified production facility'
+    - 'Competenza ingegneristica nelle piscine gonfiabili'
+    - 'Piena capacità co-brand e private label'
+    - 'Sviluppo e design di prodotti personalizzati'
+    - 'Struttura di produzione di 12.000 m² certificata ISO 9001'
   bestFor:
-    - 'Outdoor recreation users seeking reliable inflatable pools'
-    - 'Resort and commercial operators requiring commercial-grade pool equipment'
-    - 'Brand partners seeking co-branded collections'
-    - 'Professional rescue and training organizations'
+    - 'Utilizzatori outdoor in cerca di piscine gonfiabili affidabili'
+    - 'Operatori di resort e commerciali che richiedono attrezzature di grado commerciale'
+    - 'Partner di marchio in cerca di collezioni co-branded'
+    - 'Organizzazioni professionali di soccorso e formazione'
 
 cta:
-  title: 'Ready to partner with a manufacturer<br />that cares about quality?'
-  subtitle: 'Contact our team to discuss your co-brand or private-label project — no minimum order pressure, just honest advice.'
+  title: 'Pronti a collaborare con un produttore<br />che si preoccupa della qualità?'
+  subtitle: "Contattate il nostro team per discutere il vostro progetto co-brand o private label — nessuna pressione sull'ordine minimo, solo consigli sinceri."
   actions:
     - variant: primary
-      text: Start a conversation
+      text: Iniziamo a parlare
       href: /contact/
-    - text: Explore our products
+    - text: Esplorate i nostri prodotti
       href: /products/

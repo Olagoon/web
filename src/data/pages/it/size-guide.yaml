@@ -1,60 +1,60 @@
 meta:
-  title: Size & Specs Guide — Drop-Stitch Inflatable Pools | {SITE}
-  description: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory. Find the right inflatable pool size for your backyard.
+  title: 'Guida a dimensioni e specifiche — piscine gonfiabili drop-stitch | {SITE}'
+  description: 'Dimensioni, capacità e usi consigliati per ogni piscina e accessorio OLagoon. Trovate la giusta dimensione di piscina gonfiabile per il vostro giardino.'
   keywords:
-    - inflatable pool size guide
-    - drop-stitch pool dimensions
-    - inflatable pool specs
-    - pool size chart
+    - 'guida alle dimensioni piscine gonfiabili'
+    - 'dimensioni piscina drop-stitch'
+    - 'specifiche piscina gonfiabile'
+    - 'tabella dimensioni piscina'
 hero:
-  title: Size & Specs Guide
-  subtitle: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory.
+  title: 'Guida a dimensioni e specifiche'
+  subtitle: 'Dimensioni, capacità e usi consigliati per ogni piscina e accessorio OLagoon.'
 categories:
-  pool: Drop-stitch inflatable pools with rigid 20 cm sit-on walls. Choose by backyard size, household, and how many people will swim.
-  accessory: Accessories and maintenance equipment to complement your OLagoon pool. Universal fit across all three pool models.
+  pool: 'Piscine gonfiabili drop-stitch con pareti rigide da 20 cm su cui sedersi. Scegliete in base allo spazio del giardino, alla famiglia e a quante persone nuoteranno.'
+  accessory: 'Accessori e attrezzature di manutenzione per completare la vostra piscina OLagoon. Compatibili con tutti e tre i modelli di piscina.'
 table:
   headers:
-    product: Product
-    length: Length
-    width: Width
-    weight: Weight
-    max_load: Capacity
-    best_for: Best For
+    product: 'Prodotto'
+    length: 'Lunghezza'
+    width: 'Larghezza'
+    weight: 'Peso'
+    max_load: 'Capacità'
+    best_for: 'Ideale per'
 how_to_choose:
-  title: How to Choose the Right Size
+  title: 'Come scegliere la dimensione giusta'
   cards:
-    - title: Measure Your Space
-      description: Allow at least 60 cm of clear walkway around the pool. The Compact Plunge fits most patios and decks; the Family Oasis needs a small lawn; the Grand Lagoon suits a large backyard.
-    - title: Count Your Swimmers
-      description: Two adults? The Compact Plunge. A family of four to six? The Family Oasis. Regular pool parties of eight or more? The Grand Lagoon.
-    - title: Check Your Ground
-      description: Any firm, level surface works — lawn, pavers, or a concrete pad. Lay the protective ground mat first and confirm decks are rated for a filled pool.
+    - title: 'Misurate lo spazio disponibile'
+      description: 'Lasciate almeno 60 cm di passaggio libero attorno alla piscina. La Compact Plunge si adatta alla maggior parte di patio e terrazzi; la Family Oasis richiede un piccolo prato; la Grand Lagoon è adatta a un grande giardino.'
+    - title: 'Contate i nuotatori'
+      description: 'Due adulti? La Compact Plunge. Una famiglia da quattro a sei persone? La Family Oasis. Feste in piscina regolari con otto persone o più? La Grand Lagoon.'
+    - title: 'Verificate il terreno'
+      description: 'Qualsiasi superficie solida e livellata va bene — prato, pavimentazione o una base in cemento. Stendete prima il tappetino protettivo e verificate che i terrazzi siano dimensionati per una piscina piena.'
 finder:
-  title: Find Your Pool
-  subtitle: Answer three quick questions and we will match you with the right pool.
-  q_experience: Who will use it?
-  exp_beginner: Adults only
-  exp_beginner_hint: Plunge, soak, and recovery
-  exp_intermediate: Family with kids
-  exp_intermediate_hint: Play and swim together
-  exp_advanced: Entertaining crowds
-  exp_advanced_hint: Parties and gatherings
-  q_use: How will you use your pool?
-  use_allaround: Cold plunge & recovery
-  use_touring: Family fun & kids play
-  use_yoga: Soaking & relaxation
-  use_fishing: Pool parties
-  use_performance: Fitness & exercise
-  use_family: Family & multi-person
-  use_kids: Kids & teens
-  q_weight: Backyard size
-  w_lt140: Small patio or deck
-  w_140_180: Small to mid lawn
-  w_180_230: Mid to large lawn
-  w_gt230: Large backyard
-  results_title: Your matches
-  results_hint: Select your swimmers, planned use, and backyard size to see your pool matches.
-  badge_best: Best Match
-  view_details: View details
-  start_over: Start over
-  compare_all: Compare all pools
+  title: 'Trova la tua piscina'
+  subtitle: 'Rispondete a tre domande rapide e vi abbineremo la piscina giusta.'
+  q_experience: 'Chi la userà?'
+  exp_beginner: 'Solo adulti'
+  exp_beginner_hint: 'Immersione, relax e recupero'
+  exp_intermediate: 'Famiglia con bambini'
+  exp_intermediate_hint: 'Gioco e nuoto insieme'
+  exp_advanced: 'Intrattenimento di gruppi'
+  exp_advanced_hint: 'Feste e riunioni'
+  q_use: 'Come userete la vostra piscina?'
+  use_allaround: 'Immersione fredda e recupero'
+  use_touring: 'Divertimento in famiglia e giochi per bambini'
+  use_yoga: 'Relax e immersione'
+  use_fishing: 'Feste in piscina'
+  use_performance: 'Fitness ed esercizio fisico'
+  use_family: 'Famiglia e più persone'
+  use_kids: 'Bambini e adolescenti'
+  q_weight: 'Dimensione del giardino'
+  w_lt140: 'Patio o terrazzo piccolo'
+  w_140_180: 'Prato piccolo-medio'
+  w_180_230: 'Prato medio-grande'
+  w_gt230: 'Grande giardino'
+  results_title: 'I vostri abbinamenti'
+  results_hint: "Selezionate i nuotatori, l'uso previsto e la dimensione del giardino per vedere le piscine adatte a voi."
+  badge_best: 'Miglior abbinamento'
+  view_details: 'Vedi i dettagli'
+  start_over: 'Ricomincia'
+  compare_all: 'Confronta tutte le piscine'
