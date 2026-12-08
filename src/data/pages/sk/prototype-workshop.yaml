@@ -1,95 +1,95 @@
 meta:
-  title: 'Prototype Workshop — Full-Scale Pool Prototyping & Water Testing | {SITE}'
-  description: 'From CAD to backyard-ready pool in 8-12 weeks. Our Prototype Workshop builds, fits, and water-tests custom inflatable pools. Start your prototype project today.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Prototypová dielňa — prototypovanie bazénov v plnom meradle a testovanie na vode | {SITE}'
+  description: 'Od CAD po bazén pripravený na záhradu za 8–12 týždňov. Naša prototypová dielňa stavia, osádza a testuje na vode zákazkové nafukovacie bazény. Začnite svoj prototypový projekt ešte dnes.'
+back_text: 'Späť na centrum R&D'
+home_label: 'Domov'
 
 hero:
   tagline: 'Lab 05'
-  title: 'Prototype Workshop'
-  subtitle: 'From CAD model to water-ready pool — built, fitted, and proven'
+  title: 'Prototypová dielňa'
+  subtitle: 'Od CAD modelu po bazén pripravený k vode — postavený, osadený a overený'
   image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-  image_alt: 'OLagoon prototype workshop pool fabrication'
+  image_alt: 'Výroba bazéna v prototypovej dielni OLagoon'
 
-intro: 'A CAD model, no matter how detailed, cannot reveal how a pool will actually perform until it meets the water. That is why our Prototype Workshop is designed to translate engineering data into a physical, water-ready pool as quickly and accurately as possible. Every new OLagoon model — and every significant custom build — passes through this workshop before the production tooling is committed.'
+intro: 'CAD model, hocakokoľvek detailný, neodhalí, ako sa bazén reálne zachová, kým sa nestretne s vodou. Preto je naša prototypová dielňa navrhnutá tak, aby preložila inžinierske dáta do fyzického bazéna pripraveného k vode čo najrýchlejšie a najpresnejšie. Každý nový model OLagoon — a každá významná zákazková stavba — prejde touto dielňou, než sa zaviaže do výrobných foriem.'
 
 content_html: |
-  <h2>Where design becomes reality</h2>
-  <p>The workshop is fully equipped for simultaneous fabrication of walls, floor, and fittings. This parallel-workflow approach cuts prototype lead time to 8-12 weeks from engineering release, compared to the industry norm of 16-20 weeks. When your application demands a specialised solution, we can move from concept to full-water validation in under three months.</p>
+  <h2>Kde sa dizajn stáva realitou</h2>
+  <p>Dielňa je plne vybavená na súbežnú výrobu stien, podlahy a osadenia. Tento prístup paralelného workflow skracuje dodaciu lehotu prototypu na 8–12 týždňov od uvoľenia z konštrukčného oddelenia, oproti priemyselnému štandardu 16–20 týždňov. Keď vaša aplikácia vyžaduje špecializované riešenie, dokážeme sa dostať od konceptu k plnému overeniu na vode za menej než tri mesiace.</p>
 
-  <h2>Workshop capabilities</h2>
+  <h2>Schopnosti dielne</h2>
   <table>
-    <thead><tr><th>Workstation</th><th>Equipment</th><th>Purpose</th></tr></thead>
+    <thead><tr><th>Pracovisko</th><th>Vybavenie</th><th>Účel</th></tr></thead>
     <tbody>
-      <tr><td>Wall &amp; floor fabrication</td><td>CNC fabric cutter, heat-lamination press, drop-stitch core preparation station</td><td>Full-scale wall and floor production in all three construction types</td></tr>
-      <tr><td>Seam band &amp; chamber assembly</td><td>RF welding press, hot-air tacking station, inflation test jig</td><td>Fabrication of full-size seam band and chamber assemblies with all baffles and valves</td></tr>
-      <tr><td>Fitting &amp; assembly</td><td>Handle and D-ring welding fixtures, valve installation jigs, accessory bonding station</td><td>Complete outfitting: handles, D-rings, valves, drain fittings, accessories</td></tr>
-      <tr><td>Instrumentation bay</td><td>GPS speed sensor, pressure transducers, accelerometers, thermocouple array, data-logger</td><td>Water-test instrumentation installation and calibration</td></tr>
+      <tr><td>Výroba stien a podlahy</td><td>CNC strihací stroj tkaniny, tepelný laminačný lis, stanica prípravy jadier drop-stitch</td><td>Výroba stien a podlahy v plnom meradle vo všetkých troch typoch konštrukcie</td></tr>
+      <tr><td>Skladanie švových pásov a komôr</td><td>VF zvárací lis, stanica horúcovzdušného pripevňovania, testovacie prípravky na nafukovanie</td><td>Výroba švových pásov a komorých zostáv v plnej veľkosti so všetkými prepážkami a ventilmi</td></tr>
+      <tr><td>Osadenie a montáž</td><td>Zváracie prípravky madiel a D-krúžkov, upínacie zariadenia ventilov, stanica lepenia príslušenstva</td><td>Kompletné osadenie: madlá, D-krúžky, ventily, vypúšťacie hrdlá, príslušenstvo</td></tr>
+      <tr><td>Inštrumentačný prístav</td><td>GPS rýchlostný senzor, tlakové snímače, akcelerometre, pole termočlánkov, záznamník dát</td><td>Inštalácia a kalibrácia inštrumentácie pre vodné testy</td></tr>
     </tbody>
   </table>
 
-  <h2>The prototype journey — step by step</h2>
+  <h2>Cesta prototypu — krok za krokom</h2>
   <ol>
-    <li><strong>Engineering handover</strong> — The design package (3D model, FEA report, bill of materials, layup schedule) is formally reviewed by the workshop lead and the project engineer. Any manufacturing concerns are flagged and resolved before cutting begins.</li>
-    <li><strong>Wall &amp; floor production</strong> — The walls and floor are built according to the engineering specification. For single-layer construction: the drop-stitch core is laminated with the specified PVC skin. For double-layer construction: the additional skin is applied over the base laminate before the pattern is cut. For fused construction: the lamination parameters are loaded from the approved process sheet and verified on a first-off coupon.</li>
-    <li><strong>Seam band fabrication</strong> — Fabric is cut using CNC-pattern templates, then RF-welded into full-size seam bands and chambers. Each chamber is inflated to test pressure and left for 24 h for initial stabilisation.</li>
-    <li><strong>Assembly &amp; fitting</strong> — Walls and floor are mated. Handles and D-rings are fitted, drain fittings and carry handles are installed, the inflation valve is torqued in, and the seam bands are aligned.</li>
-    <li><strong>Static tests</strong> — Before the pool is filled, it undergoes: structural check (full water load + 30 % reserve), chamber pressure-hold test, valve leak-down test, handle and mount pull-test.</li>
-    <li><strong>Water trial programme</strong> — 20 hours of in-water testing, detailed below.</li>
-    <li><strong>Prototype review</strong> — A formal sign-off meeting is held with engineering, production, and quality teams. Any required design changes are documented and incorporated into the production release.</li>
+    <li><strong>Predanie z konštrukčného oddelenia</strong> — Balík dizajnu (3D model, FEA správa, kusovník, rozvrženie vrstiev) formálne skontroluje vedúci dielne a projektový inžinier. Všetky výrobné ťažkosti sa označia a vyriešia pred začiatkom strihu.</li>
+    <li><strong>Výroba stien a podlahy</strong> — Steny a podlaha sa stavajú podľa inžinierskej špecifikácie. Pri jednovrstvovej konštrukcii: jadro drop-stitch sa laminuje určenou PVC povrchovou vrstvou. Pri dvojvrstvovej konštrukcii: dodatočná vrstva sa nanáša na základný laminát pred vyrezaním tvaru. Pri fúznej konštrukcii: parametre laminácie sa nahrajú zo schváleného technologického listu a overia sa na prvej skúšobnici.</li>
+    <li><strong>Výroba švových pásov</strong> — Tkanina sa striha pomocou CNC šablón vzorov a následne VF zvára do švových pásov a komôr v plnej veľkosti. Každá komora sa nafúka na skúšobný tlak a nechá 24 h na počiatočnú stabilizáciu.</li>
+    <li><strong>Montáž a osadenie</strong> — Steny a podlaha sa spájajú. Madlá a D-krúžky sa osadia, vypúšťacie hrdlá a prenosné madlá sa nainštalujú, nafukovací ventil sa dotiahne a švové pásy sa vyrovnajú.</li>
+    <li><strong>Statické testy</strong> — Pred napustením bazén podstúpi: štruktúrnu kontrolu (plné zaťaženie vodou + 30 % rezerva), test udržania tlaku komôr, test úniku ventilu, ťahový test madlí a úchytov.</li>
+    <li><strong>Program vodných skúšok</strong> — 20 hodín testovania vo vode, podrobne nižšie.</li>
+    <li><strong>Revízia prototypu</strong> — Koná sa formálna schôdza k podpisu s tímami konštrukcie, výroby a kvality. Všetky potrebné dizajnové zmeny sa zdokumentujú a premietnu do výrobného uvoľnenia.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-Hour Water Trial Programme — Test Schedule</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20hodinový program vodných skúšok — testovací harmonogram</p>
     <div class="space-y-2 text-sm">
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">First fill — inflation check, wall alignment, and top-edge rigidity check</span>
+        <span class="flex-1">Prvé napustenie — kontrola nafúknutia, vyrovnanie stien a kontrola tuhosti hornej hrany</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">4 h</span>
-        <span class="flex-1">Pressure trial — full-pressure hold, top-edge firmness, and sustained rigidity at 3 checkpoints</span>
+        <span class="flex-1">Tlaková skúška — udržanie plného tlaku, pevnosť hornej hrany a trvalá tuhosť v 3 kontrolných bodoch</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Stability test — wall rigidity, floor firmness, and seating comfort under full load</span>
+        <span class="flex-1">Test stability — tuhosť stien, pevnosť podlahy a komfort sedenia pri plnom zaťažení</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Edge-load test — seated load at four points along the top edge; deflection measured at the wall</span>
+        <span class="flex-1">Test zaťaženia hrany — sedenie v štyroch bodoch pozdĺž hornej hrany; priehyb meraný na stene</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Uneven-load test — offset load with 4 occupants of varying weight at the wall edge</span>
+        <span class="flex-1">Test nerovnomerného zaťaženia — odsadené zaťaženie s 4 osobami rôznej hmotnosti na okraji steny</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Endurance run — 3 h continuous filtration cycle; monitoring of chamber pressure, wall temperature, and seam condition</span>
+        <span class="flex-1">Výdržový beh — 3 h nepretržitý filtračný cyklus; sledovanie tlaku komôr, teploty stien a stavu švov</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">Final inspection — post-trial inspection of all components, tighten/check all fasteners, document findings</span>
+        <span class="flex-1">Finálna kontrola — povádzková kontrola všetkých komponentov po skúške, dotiahnutie/kontrola všetkých upevnení, dokumentácia zistení</span>
       </div>
     </div>
   </div>
 
-  <h2>Custom prototyping for unique applications</h2>
-  <p>The Prototype Workshop is where we solve the problems that standard production pools cannot address. Recent examples include:</p>
+  <h2>Zákazkové prototypovanie pre unikátne aplikácie</h2>
+  <p>Prototypová dielňa je miestom, kde riešime problémy, ktoré štandardné výrobné bazény nezvládajú. Nedávne príklady:</p>
   <ul>
-    <li>A rapid-deploy training pool for a fire-and-rescue academy, requiring integrated grab handles, reinforced entry points, and a heavy-duty floor for daily training drills — all prototyped, fitted, and tested at our facility.</li>
-    <li>A mobile therapy pool for a sports rehabilitation clinic, with a chiller-compatible circulation system, sealed equipment ports, and an insulated double-layer wall designed to hold temperature.</li>
-    <li>A compact family pool for a resort chain, where the prototype was used to validate stability, seating comfort, and durability under daily guest use before the client committed to a fleet of twelve.</li>
+    <li>Rýchlo nasaditeľný tréningový bazén pre akadémiu požiarnej a záchrannej služby, vyžadujúci integrované úchytové madlá, zosilnené vstupné body a odolnú podlahu na každodenné tréningové cvičenia — všetko prototypované, osadené a otestované v našom zariadení.</li>
+    <li>Mobilný terapeutický bazén pre športovú rehabilitačnú kliniku, s cirkulačným systémom kompatibilným s chladičom, utesnenými portami pre vybavenie a izolovanou dvojvrstvovou stenou navrhnutou na udržanie teploty.</li>
+    <li>Kompaktný rodinný bazén pre reťazec resortov, kde prototyp slúžil na overenie stability, komfortu sedenia a odolnosti pri každodennom používaní hosťami, než sa klient zaviazal k flotile dvanástich kusov.</li>
   </ul>
 
-  <h2>Our prototyping team</h2>
-  <p>The workshop is staffed by eight multi-skilled fabrication technicians, each cross-trained in at least two of the three core disciplines (walls, chambers, fittings). The team lead is a master fabricator with 16 years of experience spanning custom one-off builds to production series. Every prototype is assigned a dedicated project engineer who serves as the single point of contact for the client throughout the build and trial process.</p>
+  <h2>Náš prototypový tím</h2>
+  <p>V dielni pracuje osem všestranne schopných výrobných technikov, z ktorých každý je zaškolený aspoň v dvoch z troch základných disciplín (steny, komory, osadenie). Vedúci tímu je majster výroby s 16 rokmi skúseností od zákazkových kusov po výrobné série. Každý prototyp dostáva vyhradeného projektového inžiniera, ktorý je jediným kontaktným miestom pre klienta počas celej stavby a skúšok.</p>
 
-  <h2>Client involvement</h2>
-  <p>We actively encourage our clients to attend key milestones during the prototype build — particularly the initial fit-out review and the water trial. Your operational feedback during these stages is invaluable in fine-tuning the pool before it enters production. We do not build in a vacuum; we build in partnership with you.</p>
-  <p>The 20-hour water trial is also an opportunity for your team to familiarise themselves with the pool's operation, layout, and maintenance requirements, ensuring a smooth transition to service when the production pools are delivered.</p>
+  <h2>Účasť klienta</h2>
+  <p>Klientov aktívne vyzývame k účasti na kľúčových míľnikoch počas stavby prototypu — najmä na počiatočnej revízii osadenia a vodnej skúške. Vaša prevádzková spätná väzba v týchto fázach je neoceniteľná pre doladenie bazéna pred vstupom do výroby. Nestaviame vo vákuu; staviame v partnerstve s vami.</p>
+  <p>20hodinová vodná skúška je tiež príležitosťou pre váš tím spoznať prevádzku, usporiadanie a požiadavky na údržbu bazéna, čo zaisťuje plynulý prechod do prevádzky, keď dorazia výrobné bazény.</p>
 
 cta:
-  title: 'Start your prototype project'
-  subtitle: 'Tell us about the pool you need and we will propose a prototype development plan.'
-  button_text: 'Contact our prototyping team'
+  title: 'Začnite svoj prototypový projekt'
+  subtitle: 'Povedzte nám, aký bazén potrebujete, a my navrhneme plán vývoja prototypu.'
+  button_text: 'Kontaktovať náš prototypový tím'
   button_link: /contact/

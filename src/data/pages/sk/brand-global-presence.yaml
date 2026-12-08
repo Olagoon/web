@@ -1,86 +1,86 @@
 meta:
-  title: 'Global Presence — pool Manufacturer Serving 50+ Countries | {SITE}'
-  description: 'OLagoon exports inflatable pools to 50+ countries across every continent. Professional manufacturer and supplier for brands, distributors, and fleets.'
+  title: 'Globálna pôsobnosť — výrobca bazénov obsluhujúci 50+ krajín | {SITE}'
+  description: 'OLagoon vyváža nafukovacie bazény do viac než 50 krajín na všetkých kontinentoch. Profesionálny výrobca a dodávateľ pre značky, distribútorov a flotily.'
   keywords:
-    - 'global pool manufacturer'
-    - 'inflatable pool exporter'
-    - 'pool factory china'
-    - 'professional pool supplier'
+    - 'globálny výrobca bazénov'
+    - 'exportér nafukovacích bazénov'
+    - 'továreň na bazény v Číne'
+    - 'profesionálny dodávateľ bazénov'
 hero:
-  tagline: Global Presence
-  title: 'Serving 50+ Countries<br />Across Every Continent'
-  subtitle: 'From European resort operators to Australian outdoor retailers to Middle East hospitality groups — OLagoon pools are in backyards worldwide.'
+  tagline: Globálna pôsobnosť
+  title: 'Obsluhujeme 50+ krajín<br />na všetkých kontinentoch'
+  subtitle: 'Od európskych prevádzkovateľov resortov cez austrálskych outdoorových maloobchodníkov po hotelové skupiny na Blízkom východe — bazény OLagoon sú na záhradách po celom svete.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global pool manufacturing and distribution
+    alt: Celosvetová výroba a distribúcia bazénov OLagoon
 stats:
-  title: Global Reach
+  title: Globálny dosah
   stats:
-    - title: Countries
+    - title: Krajiny
       amount: '50+'
-    - title: Export Markets
-      amount: Europe, Americas, Asia, Middle East, Oceania
-    - title: Production
-      amount: Qingdao, China
-    - title: US Warehouse
+    - title: Exportné trhy
+      amount: Európa, Amerika, Ázia, Blízky východ, Oceánia
+    - title: Výroba
+      amount: Qingdao, Čína
+    - title: Sklad v USA
       amount: Montclair, CA
 features3_markets:
-  tagline: Key Markets
-  title: 'Regional Expertise<br />for Local Requirements'
-  subtitle: 'We understand that different markets have different regulatory requirements, preferences, and use cases.'
+  tagline: Kľúčové trhy
+  title: 'Regionálna odbornosť<br />pre miestne požiadavky'
+  subtitle: 'Chápeme, že rôzne trhy majú rôzne regulačné požiadavky, preferencie a spôsoby použitia.'
   isBeforeContent: false
   columns: 4
   items:
-    - title: Europe & UK
-      description: 'CE-certified products. Strong demand for pools across EU markets. UK distributors appreciate our quick turnaround.'
+    - title: Európa a Veľká Británia
+      description: 'Produkty s certifikáciou CE. Silný dopyt po bazénoch na trhoch EÚ. Britskí distribútori oceňujú naše rýchle dodacie lehoty.'
       icon: tabler:map-pin
-    - title: North America
-      description: 'ASTM F2666 compliant manufacturing. US warehouse in Montclair, CA for fast West Coast delivery. Growing demand for family, resort, and recreational pools.'
+    - title: Severná Amerika
+      description: 'Výroba v súlade s ASTM F2666. Sklad v USA v kalifornskom Montclaire pre rýchle dodanie na západné pobrežie. Rastúci dopyt po rodinných, resortových a rekreačných bazénoch.'
       icon: tabler:map-pin
-    - title: Australia & Oceania
-      description: 'Strong market for pools and pool accessories. Australian distributors value our UV-resistant PVC construction in harsh sun conditions. Quick shipping from our Asia facility.'
+    - title: Austrália a Oceánia
+      description: 'Silný trh s bazénmi a bazénovým príslušenstvom. Austrálski distribútori oceňujú našu UV odolnú konštrukciu z PVC v drsnom slnku. Rýchla doprava z nášho ázijského zariadenia.'
       icon: tabler:map-pin
-    - title: Middle East
-      description: 'Growing demand for premium backyard pools. Our commercial-grade pools are popular with resorts, schools, and rental centers. Custom configurations for high-temperature environments.'
+    - title: Blízky východ
+      description: 'Rastúci dopyt po prémiových záhradných bazénoch. Naše komerčné bazény sú obľúbené u resortov, škôl a požičovní. Zakázkové konfigurácie pre prostredie s vysokými teplotami.'
       icon: tabler:map-pin
 features3_distribution:
-  tagline: Distribution Network
-  title: 'Partnering with Distributors<br />Worldwide'
-  subtitle: 'We work with established pool equipment distributors, leisure brands, and institutional procurement agencies.'
+  tagline: Distribučná sieť
+  title: 'Partnerstvo s distribútormi<br />po celom svete'
+  subtitle: 'Spolupracujeme s etablovanými distribútormi bazénového vybavenia, voľnočasovými značkami a inštitucionálnymi nákupnými agentúrami.'
   isBeforeContent: false
   columns: 3
   items:
-    - title: Co-Brand Programs
-      description: 'Private label manufacturing for global leisure brands. We handle everything from design to production to drop-shipping.'
+    - title: Co-brand programy
+      description: 'Výroba private label pre globálne voľnočasové značky. Riešime všetko od dizajnu cez výrobu až po drop-shipping.'
       icon: tabler:building
-    - title: Distributor Network
-      description: 'Authorized distributors in 20+ countries carry stock and provide local support. New distributor inquiries welcome.'
+    - title: Distribučná sieť
+      description: 'Autorizovaní distribútori v 20+ krajinách držia zásoby a poskytujú miestnu podporu. Nové distribučné dopyty vítame.'
       icon: tabler:users
-    - title: Government & Institutional
-      description: 'Direct supply to resorts, training academies, and institutional procurement programs. Compliance with institutional procurement requirements.'
+    - title: Vládny a inštitucionálny sektor
+      description: 'Priame dodávky pre resorty, výcvikové akadémie a inštitucionálne nákupné programy. Súlad s požiadavkami inštitucionálnych zákaziek.'
       icon: tabler:building-community
 steps2_logistics:
-  title: 'Global Logistics & Support'
-  subtitle: 'From factory to destination — we manage the entire supply chain.'
+  title: 'Globálna logistika a podpora'
+  subtitle: 'Od továrne k cieľu — riadime celý dodávateľský reťazec.'
   items:
-    - title: Shipping Options
-      description: 'Sea freight (FOB Qingdao), air freight for urgent orders, and express courier for samples and spare parts.'
+    - title: Možnosti dopravy
+      description: 'Námorná preprava (FOB Qingdao), letecká preprava pre naliehavé objednávky a expresný kuriér pre vzorky a náhradné diely.'
       icon: tabler:truck-delivery
-    - title: US Warehouse
-      description: 'Stock held in Montclair, CA for fast delivery across North America. West Coast: 2-3 days, Central: 3-4 days, East Coast: 4-5 days.'
+    - title: Sklad v USA
+      description: 'Zásoby v kalifornskom Montclaire pre rýchle dodanie po celej Severnej Amerike. Západné pobrežie: 2–3 dni, stred: 3–4 dni, východné pobrežie: 4–5 dní.'
       icon: tabler:building-warehouse
-    - title: Spare Parts
-      description: 'Genuine OLagoon spare parts and consumables stocked year-round. Common parts ship within 24 hours.'
+    - title: Náhradné diely
+      description: 'Pôvodné náhradné diely a spotrebný materiál OLagoon skladované celoročne. Bežné diely odosielame do 24 hodín.'
       icon: tabler:package
-    - title: Technical Support
-      description: 'Direct line to our engineering team for technical questions, repair advice, and replacement-part support. We support every pool generation we have built.'
+    - title: Technická podpora
+      description: 'Priama linka na náš inžiniersky tím pre technické otázky, rady k opravám a podporu náhradných dielov. Podporujeme každú generáciu bazénov, ktorú sme vyrobili.'
       icon: tabler:headset
 cta:
-  title: 'Want to become a distributor?'
-  subtitle: 'We are actively expanding our distribution network. Contact our export team to discuss partnership opportunities.'
+  title: 'Chcete sa stať distribútorom?'
+  subtitle: 'Našu distribučnú sieť aktívne rozširujeme. Kontaktujte náš exportný tím a prediskutujte príležitosti partnerstva.'
   actions:
     - variant: primary
-      text: Partnership inquiry
+      text: Dopyt partnerstva
       href: /contact/
-    - text: View our product range
+    - text: Zobraziť náš sortiment
       href: /products/

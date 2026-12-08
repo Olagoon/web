@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'Vybavenie továrne — strih, VF zváranie a tlač | {SITE}'
+  description: 'Priemyselné výrobné vybavenie OLagoon: strih PVC, VF zváranie, digitálna tlač, montáž a testovanie nafukovacích bazénov.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'výrobné vybavenie bazénov'
+    - 'továreň na nafukovacie bazény'
+    - 'vf zváranie pvc'
+    - 'výroba nafukovacích bazénov'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: Vybavenie
+  title: Výrobné vybavenie a stroje
+  subtitle: Priemyselné vybavenie naprieč strihom, zváraním, tlačou a montážou
+  back_label: Späť na továreň
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: Strih a príprava materiálu
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+      - name: Automatický strihací stroj na PVC
+        spec: CNC riadenie, 6,5 m × 2,5 m, presnosť 0,1 mm
+        desc: Počítačom riadený automatický strihací stroj na tkaniny PVC a drop-stitch. Softvér na rozloženie optimalizuje využitie materiálu na odpad pod 5 %.
+      - name: Rozprestierací stroj tkaniny
+        spec: Max šírka 3 m, napäťovo riadený posun
+        desc: Pokladá tkaninu v jednej alebo viacerých vrstvách s riadeným napätím, aby sa zabránilo deformácii pred strihom.
 
-  - title: Chamber Welding & Bonding
+  - title: Zváranie komôr a spájanie
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+      - name: Stroj na tepelné utesňovanie
+        spec: Horúcovzdušné zváranie, nastaviteľné 200–600 °C, 0,5–5 m/min
+        desc: Horúcovzdušný stroj na tepelné utesňovanie na spájanie a zváranie PVC a spojov švových pásikov. Používa sa na pripevňovanie, utesňovanie a tavenie komôr stien a podlahových spojov.
+      - name: Dielektrický VF lis
+        spec: 15 kW, doska 2000 × 600 mm
+        desc: Vysokofrekvenčný zvárací lis pre hlavné pozdĺžne švy, švové pásiky a výrobu veľkých komôr.
+      - name: VF zváračka s CNC riadením
+        spec: 8 kW, XY stôl 2500 × 1200 mm
+        desc: Programovateľné zváranie zakrivených švov pre zložité geometrie, reliéfné razenie log a precíznu záplatovanie.
 
-  - title: pools Manufacturing
+  - title: Výroba bazénov
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+      - name: Laminačný lis jadier drop-stitch
+        spec: Veľkoformátový lis pre jadrá drop-stitch do dĺžky 5 m
+        desc: Precízna laminácia jadier drop-stitch na vonkajšie PVC lamináty. Každá vrstva je spojená pod tlakom pre konzistentnú kvalitu a pevnosť.
+      - name: CNC frézka (5osová)
+        spec: Pracovný priestor 3 m × 2 m × 1 m, vodou chladené vreteno
+        desc: Obrábanie ventilových otvorov, výrezov madiel a zakázkových komponentov bazénov.
 
-  - title: Pool Printing & Decoration
+  - title: Tlač a dekorácia bazénov
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+      - name: Digitálna tlačiareň
+        spec: Inkjet vo vysokom rozlíšení, šírka tlače až 2 m
+        desc: Digitálna tlač priamo na tkaninu pre plnofarebnú grafiku stien bazénov. Tlačí zakázkové vzory, prechody a fotografické motívy vo foto kvalite s UV odolnými vodou riediteľnými farbami.
+      - name: Sietotlačový stroj
+        spec: Ručný a poloautomatický, viacfarebná registrácia
+        desc: Sietotlač log bazénov, značiek a opakujúcich sa vzorov. Poskytuje odolné krycie tlače s živou sýtosťou farieb.
 
-  - title: Assembly & Fitting
+  - title: Montáž a osadenie
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+      - name: Montážna stanica bazénov
+        spec: Modulárne nastaviteľné, viacstanovišťové usporiadanie
+        desc: Montáž madiel, D-krúžkov, ventilov, vypúšťacích hrdiel a príslušenstva na telá bazénov.
+      - name: Lis na inštaláciu ventilov
+        spec: Pneumatický, nastaviteľný tlak
+        desc: Precízna inštalácia a utesnenie ventilov Halkey-Roberts a Leafield.
+      - name: Lis na lepenie príslušenstva
+        spec: 3 m × 1,5 m, s teplotnou reguláciou
+        desc: Tepelné zváranie madiel, D-krúžkov a montážnych záplat na steny bazénov s konzistentnou pevnosťou v odtrhnutí.
 
-  - title: Testing & Quality Control
+  - title: Testovanie a kontrola kvality
     items:
-      - name: Universal Tensile Tester
+      - name: Univerzálny ťahový tester
         spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+        desc: Testovanie trhacej sily, predĺženia pri pretrhnutí a šírenia trhlín u šarží tkanív.
+      - name: Testovacie zariadenie na udržanie vzduchu
+        spec: Programovateľné, 30minutové držanie tlaku
+        desc: Automatizovaný test držania tlaku pre každú komoru steny pred montážou.
+      - name: Odtrhový tester švov
+        spec: Motorizovaný odtrh 180° pri 100 mm/min
+        desc: Testovanie pevnosti zvarov a lepených švov v odtrhnutí podľa ASTM D751.
+      - name: Klimatická komora s xenónovou lampou
+        spec: 2 000 h expozície
+        desc: Testovanie UV odolnosti pre zmenu farby a zachovanie pevnosti.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: Zaujíma vás prehliadka továrne?
+  desc: Návštevy nášho závodu v Qingdau vítame. Pozrite sa na naše vybavenie a procesy na vlastné oči.
+  label: Naplánovať návštevu →
   link: /contact/

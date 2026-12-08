@@ -1,63 +1,63 @@
 meta:
-  title: 'Business Solutions — A Pool Program for Every Business | {SITE}'
-  description: 'OLagoon business solutions: drop-stitch pool programs for resorts, swim schools, rentals, retail, distribution, and private labels. Professional inflatable pool manufacturer for B2B.'
+  title: 'Obchodné riešenia — bazénový program pre každý podnik | {SITE}'
+  description: 'Obchodné riešenia OLagoon: drop-stitch bazénové programy pre rezorty, plavecké školy, požičovne, maloobchod, distribúciu a private label. Profesionálny výrobca nafukovacích bazénov pre B2B.'
   keywords:
-    - 'pool business solutions'
-    - 'inflatable pool supplier'
-    - 'commercial inflatable pools'
-    - 'inflatable pool manufacturer'
+    - 'obchodné riešenia pre bazény'
+    - 'dodávateľ nafukovacích bazénov'
+    - 'komerčné nafukovacie bazény'
+    - 'výrobca nafukovacích bazénov'
 hero:
-  tagline: Business Solutions
-  title: 'Pool Solutions<br />For Every Business'
-  subtitle: 'From resorts to retail, rental operators to global distributors — OLagoon provides complete drop-stitch pool programs tailored to your business model.'
+  tagline: 'Obchodné riešenia'
+  title: 'Bazénové riešenia<br />pre každý podnik'
+  subtitle: 'Od rezortov po maloobchod, od prevádzkovateľov požičovní po globálnych distribútorov — OLagoon poskytuje kompletné drop-stitch bazénové programy šité na mieru vášmu obchodnému modelu.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools for business and professional applications
+    alt: 'Bazény OLagoon pre obchodné a profesionálne aplikácie'
 stats:
-  title: OLagoon at a Glance
+  title: 'OLagoon v skratke'
   stats:
-    - title: Years Experience
-      amount: Since 2012
-    - title: Custom Solutions
-      amount: 100+
-    - title: Markets Served
+    - title: 'Roky skúseností'
+      amount: 'Od roku 2012'
+    - title: 'Zakázkové riešenia'
+      amount: '100+'
+    - title: 'Obslúžené trhy'
       amount: '50+'
-    - title: Pools Delivered
-      amount: 15,000+
+    - title: 'Doručené bazény'
+      amount: '15 000+'
 features3_solutions:
-  tagline: Solutions By Business Type
-  title: 'Purpose-Built Pools<br />For Your Business'
+  tagline: 'Riešenia podľa typu podniku'
+  title: 'Účelovo postavené bazény<br />pre váš podnik'
   isBeforeContent: false
   columns: 2
   items:
-    - title: Resorts & Hotels
-      description: 'Complete resort pool programs for hospitality properties — durable drop-stitch pools, custom branding, and staff training support.'
+    - title: 'Rezorty a hotely'
+      description: 'Kompletné rezortné bazénové programy pre hotelierstvo — odolné drop-stitch bazény, zakázkové brandovanie a podpora školenia personálu.'
       icon: tabler:building
       link: /solutions/resorts-hotels/
-    - title: Swim Schools & Clubs
-      description: 'Shallow, controllable water for lessons and training — commercial-grade pools with supervised-program pricing.'
+    - title: 'Plavecké školy a kluby'
+      description: 'Mieľka, regulovateľná voda pre výučbu a tréning — komerčné bazény s cenami pre programy s dohľadom.'
       icon: tabler:users
       link: /solutions/swim-school-pool-program/
-    - title: Rental & Events Operators
-      description: 'High-rotation pools engineered for repeated rentals. UV-resistant, quick-dry, compact — designed for the rental grind.'
+    - title: 'Prevádzkovatelia požičovní a akcií'
+      description: 'Bazény s vysokou rotáciou navrhnuté pre opakované požičiavanie. Odolné proti UV, rýchloschnúce, kompaktné — stvorené pre náročnú prevádzku požičovní.'
       icon: tabler:currency-dollar
       link: /solutions/rental-operators/
-    - title: Retail Partners
-      description: 'Sell the fastest-growing inflatable pool brand in your market. Full product line, marketing materials, dropshipping, and competitive margins.'
+    - title: 'Maloobchodní partneri'
+      description: 'Predávajte najrýchlejšie rastúcu značku nafukovacích bazénov na vašom trhu. Kompletná produktová rada, marketingové materiály, dropshipping a konkurencieschopné marže.'
       icon: tabler:shopping-cart
       link: /solutions/retail-partners/
-    - title: Distributors
-      description: 'Exclusive territories, complete product portfolio, dedicated account management. Join our global distribution network in 50+ countries.'
+    - title: 'Distribútori'
+      description: 'Exkluzívne územia, kompletné produktové portfólio, vyhradená správa účtu. Pridajte sa k našej globálnej distribučnej sieti vo viac než 50 krajinách.'
       icon: tabler:world
       link: /solutions/distributors/
-    - title: Build Your Own Brand
-      description: 'End-to-end OEM/ODM pool manufacturing — design, prototyping, mass production, and logistics. Launch your brand with OLagoon.'
+    - title: 'Vybudujte si vlastnú značku'
+      description: 'Komplexná výroba bazénov OEM/ODM — dizajn, prototypovanie, sériová výroba a logistika. Spustite svoju značku s OLagoon.'
       icon: tabler:package
       link: /solutions/build-your-own-brand/
 cta:
-  title: 'Not sure which solution fits your needs?'
-  subtitle: 'Describe your application to our team and we will recommend the right configuration.'
+  title: 'Neviete, ktoré riešenie vám vyhovuje?'
+  subtitle: 'Opíšte nášmu tímu svoju aplikáciu a my vám odporúčame správnu konfiguráciu.'
   actions:
     - variant: primary
-      text: Get a recommendation
+      text: 'Získať odporúčanie'
       href: /contact/

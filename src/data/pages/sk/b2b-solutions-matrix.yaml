@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'Matica B2B riešení pre klientov | {SITE}'
+  description: 'Kompletná matica B2B riešení OLagoon pre klientov pokrývajúca 12 typov zákazníkov — od zakladateľov outdoorových startupov po prevádzkovateľov letných táborov.'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: B2B riešenia pre klientov
+  title: '12 B2B riešení<br />prispôsobených vášmu byznysu'
+  subtitle: 'Od zakladateľov startupov po globálnych distribútorov — nájdite presné riešenie OLagoon navrhnuté pre váš byznys model, odbor a ciele.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: Továreň a výrobný závod OLagoon
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: Matica riešení pre klientov
+  subtitle: 'Každý typ zákazníka, jeho hlavná potreba a stránka riešenia OLagoon navrhnutá práve preň.'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: Zakladateľ outdoorového startupu
+      need: Tvorba značky
+      solutionPage: Vybudujte si svoju značku bazénov
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: Manažér existujúcej outdoorovej značky
+      need: Expanzia outdoorovej značky
+      solutionPage: Rozšírte portfólio outdoorovej značky
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: Podnikateľ v e-commerce
+      need: Rast v e-commerce
+      solutionPage: Vývoj e-commerce značky bazénov
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: Prevádzkovateľ wellness a spa
+      need: Wellness programy
+      solutionPage: Wellness a spa bazénový program
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: Prevádzkovateľ požičovní a eventov
+      need: Požičovací prevádzok
+      solutionPage: Odolná požičovacia flotila bazénov
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: Prevádzkovateľ resortu a hotela
+      need: Vybavenie pre hostí
+      solutionPage: Resortový balík bazénov
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: Plavecká škola a akvatický program
+      need: Výcvik a vzdelávanie
+      solutionPage: Bazénový program pre plavecké školy
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: Prevádzkovateľ luxusných vil a dovolenkových prenájmov
+      need: Prémiový zážitok pre hostí
+      solutionPage: Luxusný vilový balík bazénov
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: Nakupujúci maloobchodného reťazca
+      need: Maloobchodný kanál
+      solutionPage: Maloobchodný private-label program
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: Regionálny distribútor a partner dodávateľského reťazca
+      need: Regionálna distribúcia
+      solutionPage: Regionálny OEM partner dodávateľského reťazca
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: Agentúra firemných eventov a aktivácií
+      need: Firemné akcie
+      solutionPage: Balík bazénov pre firemné akcie
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: Prevádzkovateľ letných táborov a programov pre mládež
+      need: Programy pre mládež
+      solutionPage: Táborový balík bazénov
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: 'Neviete, ktoré riešenie sadne vášmu byznysu?'
+  subtitle: 'Opíšte svoj projekt nášmu B2B tímu a odporučíme vám správnu konfiguráciu a ceny.'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: Prehovorte si s naším B2B tímom
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: Stiahnuť katalóg
       href: /resources/download-catalog/

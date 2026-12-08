@@ -1,122 +1,122 @@
 meta:
-  title: 'About OLagoon — Inflatable Pool Brand & Manufacturer | {SITE}'
-  description: 'OLagoon is a global inflatable pool brand, operated by Olagoon LLC and built by our Qingdao Operation Team. Discover our story, engineering, certified quality, and country partner programs.'
+  title: 'O značke OLagoon — značka a výrobca nafukovacích bazénov | {SITE}'
+  description: 'OLagoon je globálna značka nafukovacích bazénov, ktorú prevádzkuje spoločnosť Olagoon LLC a buduje ju náš prevádzkový tím v Qingdao. Objavte náš príbeh, inžinierstvo, certifikovanú kvalitu a programy partnerských krajín.'
   keywords:
-    - 'inflatable pools brand'
-    - 'inflatable pool brand'
-    - 'country pool distributor'
-    - 'co-branded pool collections'
+    - 'značka nafukovacích bazénov'
+    - 'značka nafukovacieho bazéna'
+    - 'distributor bazénov'
+    - 'co-branded kolekcie bazénov'
 hero:
-  tagline: About us
+  tagline: O nás
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/round-drop-stitch-wall-rings.webp
-    alt: OLagoon round drop-stitch pool wall rings
+    alt: Okrúhle prstence stien bazéna OLagoon so štruktúrou drop-stitch
   title: |
-    Pool engineering, <br />
-    built the <span class="text-accent dark:text-white">OLagoon</span> way
-  subtitle: 'We started in a Qingdao workshop with one pool and a stubborn belief: backyard products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every pool still passes through the same hands that started the company.'
+    Bazénové inžinierstvo, <br />
+    postavené spôsobom <span class="text-accent dark:text-white">OLagoon</span>
+  subtitle: 'Začali sme v qingdaoskej dielni s jedným bazénom a tvrdohlavým presvedčením: záhradné produkty by mali byť inžiniersky spracované, ako by na nich záležalo — pretože záleží. Dnes expedujeme do viac než 50 krajín, ale každý bazén stále prechádza rukami ľudí, ktorí firmu založili.'
 
 stats:
-  title: By the numbers
+  title: V číslach
   columns: 4
   stats:
-    - title: Pools delivered
-      amount: '2,400+'
-    - title: Countries shipped
+    - title: Dodaných bazénov
+      amount: '2 400+'
+    - title: Krajín expedície
       amount: '40'
-    - title: Years of combined experience
+    - title: Rokov súhrnných skúseností
       amount: '60'
-    - title: Average warranty response (hours)
+    - title: Priemerná odozva na záručný prípad (hodiny)
       amount: '24'
 
 features3_what_we_build:
-  title: What we build
-  subtitle: 'We started in a Qingdao workshop with one pool and a stubborn belief: backyard products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every pool still passes through the same hands that started the company.'
+  title: Čo vyrábame
+  subtitle: 'Začali sme v qingdaoskej dielni s jedným bazénom a tvrdohlavým presvedčením: záhradné produkty by mali byť inžiniersky spracované, ako by na nich záležalo — pretože záleží. Dnes expedujeme do viac než 50 krajín, ale každý bazén stále prechádza rukami ľudí, ktorí firmu založili.'
   columns: 3
   isBeforeContent: true
   items:
-    - title: Inflatable Pools
-      description: Family inflatable pools from 9 ft to 12 ft with rigid drop-stitch walls for full-size backyard swimming.
+    - title: Nafukovacie bazény
+      description: Rodinné nafukovacie bazény od 9 do 12 stôp s tuhými stenami drop-stitch pre plnohodnotné kúpanie na záhrade.
       icon: tabler:pool
-    - title: Portable Hot Tubs
-      description: Portable hot tubs that heat, filter, and inflate in minutes — spa comfort without plumbing or wiring.
+    - title: Prenosné vírivky
+      description: Prenosné vírivky, ktoré ohrievajú, filtrujú a nafukujú sa v priebehu niekoľkých minút — spa komfort bez inštalatérskych a elektrických prác.
       icon: tabler:ripple
-    - title: Premium Pool Packages
-      description: Complete pool packages with covers, filtration, and entry steps — everything a backyard needs, in one delivery.
+    - title: Prémiové bazénové sady
+      description: Kompletné bazénové sady s krytinami, filtráciou a vstupnými schodíkmi — všetko, čo záhrada potrebuje, v jednej dodávke.
       icon: tabler:crown
 
 features3_more:
   columns: 3
   isAfterContent: true
   items:
-    - title: Accessories
-      description: Filters, pumps, covers, and accessories. All matched to our pools.
+    - title: Príslušenstvo
+      description: Filtre, čerpadlá, krytiny a príslušenstvo. Všetko zladené s našimi bazénmi.
       icon: tabler:package
-    - title: Repair & service
-      description: In-house pool repair, liner replacement and accessory upgrades.
+    - title: Opravy a servis
+      description: Vlastné opravy bazénov, výmena fólií a modernizácia príslušenstva.
       icon: tabler:tool
-    - title: Custom builds
-      description: Project-by-project design for commercial, resort, and institutional customers.
+    - title: Zakázková výroba
+      description: Dizajn projekt od projektu pre komerčných, resortových a inštitucionálnych zákazníkov.
       icon: tabler:hammer
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-    alt: Pool design and engineering discussion
+    alt: Diskusia o dizajne a inžinierstve bazénov
 
 steps2_values:
-  title: Our values
-  subtitle: Three principles that have shaped every product since day one.
+  title: Naše hodnoty
+  subtitle: Tri princípy, ktoré formovali každý produkt od prvého dňa.
   items:
-    - title: Build like it carries your family
-      description: Every pool, weld and fastener is treated as if our own families will use it.
+    - title: Stavať, akoby na tom išla vlastná rodina
+      description: S každým bazénom, zvárom a spojovacím materiálom zaobchádzame, akoby ho používali naše vlastné rodiny.
       icon: tabler:heart
-    - title: Engineer before we sell
-      description: Every design is prototyped, pressure-tested, and certified before a single unit goes on sale.
+    - title: Najprv inžinierstvo, potom predaj
+      description: Každý dizajn je zprototypovaný, tlakovo vyskúšaný a certifikovaný skôr, než sa predá jediný kus.
       icon: tabler:settings
-    - title: Support that outlasts the warranty
-      description: Twenty-year-old pools still call us for spare parts, and we still pick up.
+    - title: Podpora, ktorá prežije záruku
+      description: Majitelia dvadsaťročných bazénov nám stále volajú po náhradné diely — a my stále zdvíhame telefón.
       icon: tabler:headset
 
 steps2_milestones:
-  title: Milestones
-  subtitle: A short version of the OLagoon story.
+  title: Medzníky
+  subtitle: Stručná verzia príbehu OLagoon.
   isReversed: true
   items:
-    - title: Founded in a coastal workshop
-      description: Started by two marine engineers with a CNC mill and a stubborn idea.
+    - title: Založené v pobrežnej dielni
+      description: Začali dvaja námorní inžinieri s CNC frézkou a tvrdohlavým nápadom.
       icon: tabler:building-factory
-    - title: First 1,000 pools delivered
-      description: Reached in our seventh year, mostly through word of mouth and repeat customers.
+    - title: Prvých 1 000 bazénov dodaných
+      description: Dosiahli sme to v siedmom roku, väčšinou vďaka ústnemu odporúčaniu a opakujúcim sa zákazníkom.
       icon: tabler:circle-check
-    - title: International export programme
-      description: Now shipping to 40+ countries with localised support partners on five continents.
+    - title: Medzinárodný exportný program
+      description: Dnes expedujeme do 40+ krajín s lokálnymi partnermi podpory na piatich kontinentoch.
       icon: tabler:world
 
 features2_locations:
-  title: Our locations
-  tagline: Find us
+  title: Naše lokality
+  tagline: Nájdite nás
   columns: 3
   items:
-    - title: Headquarters & workshop
-      description: Qingdao, China — our design studio, factory, and main workshop under one roof.
-    - title: EU service centre
-      description: European warehouse and service centre handling spares, warranty claims, and fast local delivery.
-    - title: APAC partner network
-      description: Authorised service partners in Australia, Japan, Singapore and Hong Kong.
+    - title: Sídlo a dielňa
+      description: Qingdao, Čína — naše dizajnové štúdio, továreň a hlavná dielňa pod jednou strechou.
+    - title: Servisné centrum pre EÚ
+      description: Európsky sklad a servisné centrum, ktoré zaisťuje náhradné diely, záručné reklamácie a rýchlu miestnu dodávku.
+    - title: Partnerská sieť APAC
+      description: Autorizovaní servisní partneri v Austrálii, Japonsku, Singapure a Hongkongu.
 
-brand_hub_tagline: Brand
-brand_hub_title: Explore Our Brand
-brand_hub_subtitle: Dive deeper into our pool engineering expertise, global presence, and the principles that drive us.
+brand_hub_tagline: Značka
+brand_hub_title: Preskúmajte našu značku
+brand_hub_subtitle: Ponorte sa hlbšie do nášho bazénového inžinierstva, globálnej pôsobnosti a princípov, ktoré nás ženú vpred.
 
 brand_hub_cards:
-  - title: Engineering Expertise
-    desc: Decades of material science, precision manufacturing, and real-world testing — from PVC fabrication to drop-stitch technology.
+  - title: Inžinierska odbornosť
+    desc: Dekády materiálových vied, presná výroba a testovanie v reálnych podmienkach — od spracovania PVC po technológiu drop-stitch.
     link: /brand-marine-expertise/
-    link_label: 'Learn more →'
-  - title: Global Presence
-    desc: Shipping to 50+ countries from our Qingdao facility with authorized service partners across Europe, Asia-Pacific, and the Americas.
+    link_label: 'Dozvedieť sa viac →'
+  - title: Globálna pôsobnosť
+    desc: Expedícia do 50+ krajín z nášho zariadenia v Qingdao s autorizovanými servisnými partnermi po celej Európe, ázijsko-pacifickom regióne i Amerikách.
     link: /brand-global-presence/
-    link_label: 'Learn more →'
-  - title: Why OLagoon
-    desc: A brand built on verified quality — dual certification (ISO 9001 + BSCI), CE compliance, and exclusive country partnerships with limited co-branded collections for pool and leisure businesses.
+    link_label: 'Dozvedieť sa viac →'
+  - title: Prečo OLagoon
+    desc: Značka postavená na overenej kvalite — duálna certifikácia (ISO 9001 + BSCI), súlad s CE a exkluzívne partnerské programy v jednotlivých krajinách s obmedzenými co-branded kolekciami pre bazénové a voľnočasové firmy.
     link: /brand-why-olagoon/
-    link_label: 'Learn more →'
+    link_label: 'Dozvedieť sa viac →'

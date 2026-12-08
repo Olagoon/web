@@ -1,130 +1,130 @@
 meta:
-  title: 'R&D Center | {SITE}'
-  description: 'Research & Development — PVC fabric testing, drop-stitch engineering, RF welding, pressure and load testing, and quality control. Custom R&D services available.'
+  title: 'Centrum R&D | {SITE}'
+  description: 'Výskum a vývoj — testovanie tkanín PVC, inžinierstvo drop-stitch, RF zváranie, tlakové a záťažové testovanie a kontrola kvality. Zákazkové R&D služby k dispozícii.'
 
 hero:
-  tagline: R&D Center
-  title: R & D Center
-  subtitle: Focused on Progress
+  tagline: Centrum R&D
+  title: Centrum R & D
+  subtitle: Zamerané na pokrok
 
 intro:
-  - OLagoon's Research and Development (R&D) Center is the driving force behind our mission to revolutionize backyard pools. We empower families globally with safer, more comfortable, and more enjoyable products through relentless innovation in inflatable drop-stitch pools. Our dedicated team of engineers, designers, and passionate product experts are shaping the future of the industry, consistently raising the bar for quality, performance, and sustainability.
-  - Our R&D facility brings together material scientists, design engineers, and production engineers under one roof. From fabric formulation and structural simulation to welding process development and full-scale water testing, every stage of product development is driven by data and validated by testing.
+  - Centrum výskumu a vývoja (R&D) spoločnosti OLagoon je hnacou silou našej misie revolucionizovať záhradné bazény. Rodinám po celom svete poskytujeme bezpečnejšie, pohodlnejšie a príjemnejšie produkty vďaka neúnavnej inovácii v nafukovacích bazénoch drop-stitch. Náš vyhradený tím inžinierov, dizajnérov a zapálených produktových expertov formuje budúcnosť odvetvia a priebežne zvyšuje latku kvality, výkonu a udržateľnosti.
+  - Naše R&D zariadenie spája materiálových vedcov, konštruktérov a výrobných inžinierov pod jednou strechou. Od formulácie tkanín a štrukturálnej simulácie po vývoj zváracích procesov a testovanie na vode v plnom meradle — každá fáza vývoja produktu je riadená dátami a validovaná testovaním.
 
 mission:
-  tagline: Our Mission
-  title: Innovating the Future of Inflatable Pools
+  tagline: Naša misia
+  title: Inovujeme budúcnosť nafukovacích bazénov
   pillars:
     - icon: lightning
-      title: Technological Advancement
-      desc: Pioneering new materials, designs, and manufacturing for superior product performance and longevity.
+      title: Technologický pokrok
+      desc: Priekopníctvo v nových materiáloch, dizajne a výrobe pre vynikajúci výkon a životnosť produktu.
     - icon: design
-      title: User-Centric Design
-      desc: Deeply understanding and exceeding user needs through ergonomic and intuitive product design.
+      title: Dizajn zameraný na používateľa
+      desc: Hlboké porozumenie potrebám používateľov a ich prekračovanie prostredníctvom ergonomického a intuitívneho dizajnu produktu.
     - icon: globe
-      title: Sustainable Practices
-      desc: Minimizing our environmental footprint by utilizing eco-friendly materials and processes.
+      title: Udržateľné praktiky
+      desc: Minimalizácia nášho environmentálneho odtlačku využívaním ekologických materiálov a procesov.
     - icon: shield
-      title: Uncompromising Safety
-      desc: Ensuring the highest safety standards through rigorous testing and certification.
+      title: Neústupná bezpečnosť
+      desc: Zabezpečenie najvyšších bezpečnostných štandardov prísnym testovaním a certifikáciou.
 
 pillars:
-  - title: Technological Advancement
-    desc: Pioneering new materials, designs, and manufacturing processes to deliver superior product performance and longevity.
+  - title: Technologický pokrok
+    desc: Priekopníctvo v nových materiáloch, dizajne a výrobných procesoch pre vynikajúci výkon a životnosť produktu.
     icon: tech
-  - title: Advanced Materials
-    desc: Investigating cutting-edge PVC, composites, and sustainable alternatives for enhanced product characteristics.
+  - title: Pokročilé materiály
+    desc: Skúmanie špičkových PVC, kompozitov a udržateľných alternatív pre vylepšené vlastnosti produktu.
     icon: materials
-  - title: Sustainability
-    desc: 'A Core Commitment: We are dedicated to environmental stewardship through sustainable manufacturing and recyclable materials.'
+  - title: Udržateľnosť
+    desc: 'Zásadný záväzok: Sme oddaní environmentálnej zodpovednosti prostredníctvom udržateľnej výroby a recyklovateľných materiálov.'
     icon: sustainability
 
 capabilities:
-  tagline: Capabilities
-  title: R&D Capabilities
-  subtitle: Four core disciplines that give us end-to-end control over product development — from raw material research to final certification.
+  tagline: Schopnosti
+  title: Schopnosti R&D
+  subtitle: Štyri základné disciplíny, ktoré nám dávajú komplexnú kontrolu nad vývojom produktu — od výskumu surovín po finálnu certifikáciu.
   groups:
-    - title: Material Science & Fabric Technology
+    - title: Materiálová veda a technológie tkanín
       items:
-        - PVC formulation analysis and optimisation
-        - UV stabilisation, flame retardancy, and anti-microbial additive development
-        - Multi-layer fabric lamination and adhesion engineering
-        - Accelerated ageing testing (UV, thermal, humidity, salt spray)
-    - title: Structural Engineering & Performance
+        - Analýza a optimalizácia formulácií PVC
+        - Vývoj aditív pre UV stabilizáciu, samozhášavosť a antimikrobiálnu ochranu
+        - Viacvrstvová laminácia tkanín a inžinierstvo priľnavosti
+        - Zrýchlené testovanie starnutia (UV, tepelné, vlhkosť, soľná hmla)
+    - title: Štrukturálne inžinierstvo a výkon
       items:
-        - Parametric 3D pool design and FEA-driven shape optimisation
-        - Finite element analysis for structural and impact loads
-        - Scale-model prototyping and performance validation
-        - Custom pool development for special applications
-    - title: Welding & Joining Technology
+        - Parametrický 3D dizajn bazénov a optimalizácia tvaru riadená FEA
+        - Analýza konečných prvkov pre štrukturálne a nárazové záťaže
+        - Prototypovanie v zmenšenom meradle a validácia výkonu
+        - Vývoj zákazkových bazénov pre špeciálne aplikácie
+    - title: Zváracie a spájacie technológie
       items:
-        - RF dielectric welding process development and optimisation
-        - Hot-air, hot-wedge, and ultrasonic welding methods
-        - Adhesive bonding and seam tape qualification
-        - Weld strength modelling and lifetime prediction
-    - title: Testing, Certification & Compliance
+        - Vývoj a optimalizácia procesov VF dielektrického zvárania
+        - Metódy horúcovzdušného, horúkoklínového a ultrazvukového zvárania
+        - Lepiace spájanie a kvalifikácia švových pásov
+        - Modelovanie pevnosti zvarov a predikcia životnosti
+    - title: Testovanie, certifikácia a súlad
       items:
-        - Quality management and CE compliance testing
-        - Independent third-party testing and certification support
-        - Custom test protocol development for procurement qualification
-        - In-service failure analysis and root-cause investigation
+        - Manažment kvality a testovanie súladu CE
+        - Podpora nezávislého testovania a certifikácie treťou stranou
+        - Vývoj zákazkových testovacích protokolov pre kvalifikáciu obstarávania
+        - Analýza porúch v prevádzke a vyšetrovanie príčin
 
 rd_numbers:
-  tagline: Innovation
-  title: R&D by the Numbers
+  tagline: Inovácie
+  title: 'R&D v číslach'
   stats:
     - value: '14'
-      label: R&D engineers & scientists
+      label: Inžinieri a vedci R&D
     - value: '8'
-      label: Active patents & filings
+      label: Aktívne patenty a prihlášky
     - value: '6'
-      label: Specialised labs
-    - value: 12 yr
-      label: Average team experience
+      label: Špecializované laboratóriá
+    - value: 12 rokov
+      label: Priemerná skúsenosť tímu
 
 rd_services:
-  tagline: Custom R&D
-  title: R&D Services for Partners
+  tagline: Zákazkové R&D
+  title: R&D služby pre partnerov
   services:
-    - title: Custom Material Development
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: OEM / ODM Product Engineering
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: Third-Party Testing & Certification
-      desc: Use our ISO-compliant test facilities for independent material testing, product validation, and certification support.
-  cta: Discuss your R&D requirements →
+    - title: Vývoj zákazkových materiálov
+      desc: Vyvíjame zákazkové formulácie tkanín, vrstvené lamináty a lepiace systémy prispôsobené vášmu prevádzkovému prostrediu a výkonnostným cieľom.
+    - title: Produktové inžinierstvo OEM / ODM
+      desc: Vyvíjame zákazkové formulácie tkanín, vrstvené lamináty a lepiace systémy prispôsobené vášmu prevádzkovému prostrediu a výkonnostným cieľom.
+    - title: Testovanie a certifikácia treťou stranou
+      desc: Využite naše testovacie zariadenia v súlade s ISO pre nezávislé testovanie materiálov, validáciu produktov a podporu certifikácie.
+  cta: Prediskutujte svoje R&D požiadavky →
   cta_link: /contact/
 
 vision:
-  tagline: Our Vision
-  title: Shaping the Future of Backyard Swimming
-  body: OLagoon strives to lead the inflatable pool industry through continuous innovation, unwavering quality, and a steadfast commitment to safety and sustainability — ultimately enriching backyard summers for families worldwide. The OLagoon R&D Center is where passion meets innovation, setting new standards for the backyard pool industry.
+  tagline: Naša vízia
+  title: Formujeme budúcnosť plávania na záhrade
+  body: OLagoon usiluje o vedenie odvetvia nafukovacích bazénov prostredníctvom priebežných inovácií, neochvejnej kvality a pevného záväzku k bezpečnosti a udržateľnosti — čím obohacuje záhradné letá rodín po celom svete. Centrum R&D OLagoon je miestom, kde sa stretáva vášeň s inováciou a kde sa stanovujú nové štandardy odvetvia záhradných bazénov.
 
 labs_section:
-  tagline: Labs
-  title: Our Laboratories
+  tagline: Laboratóriá
+  title: Naše laboratóriá
   labs:
     - image: https://assets.olagoon.com/images/olagoon/randd/olagoon-pvc-material-lab.webp
-      title: PVC Fabric Lab
-      description: Continuous research and testing of PVC fabrics for tensile strength, UV resistance, abrasion, and low-temperature flexibility to ensure long-term reliability in marine environments.
+      title: Laboratórium tkanín PVC
+      description: Priebežný výskum a testovanie tkanín PVC na pevnosť v ťahu, UV odolnosť, odieranie a ohybnosť pri nízkych teplotách pre zabezpečenie dlhodobej spoľahlivosti v námornom prostredí.
       href: /randdcenter/pvc-fabric-lab/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-      title: Design & Engineering Studio
-      description: CAD-driven design and finite element analysis of drop-stitch structures and PVC laminates. Every pool is digitally simulated for stress distribution and impact resistance before the first prototype is built.
+      title: Dizajn a inžinierske štúdio
+      description: CAD riadený dizajn a analýza konečných prvkov štruktúr drop-stitch a PVC laminátov. Každý bazén je digitálne simulovaný na rozloženie napätia a odolnosť proti nárazu, než sa postaví prvý prototyp.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-      title: RF Welding Center
-      description: Dedicated radio-frequency welding facility with precision temperature and pressure control, producing high-strength, airtight seams that meet international standards for inflatable pools.
+      title: Centrum RF zvárania
+      description: Vyhradené zariadenie vysokofrekvenčného zvárania s presnou reguláciou teploty a tlaku, produkujúce vysokopevné vzduchotesné švy spĺňajúce medzinárodné štandardy pre nafukovacie bazény.
       href: /randdcenter/rf-welding/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-original.webp
-      title: Water Test Tank
-      description: Scale-model and full-size testing in our in-house water tank to verify wall rigidity, seam strength, stability, and load safety margins across a range of conditions.
+      title: Vodná testovacia nádrž
+      description: Testovanie modelov v zmenšenom meradle aj v plnej veľkosti v našej internej nádrži na overenie tuhosti stien, pevnosti švov, stability a bezpečnostných rezerv záťaže v rôznych podmienkach.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-      title: Prototype Workshop
-      description: Full-scale prototyping and fitting facility where new models are built, fitted, and water-tested. Every prototype undergoes a minimum 20-hour in-water test programme before production approval.
+      title: Prototypová dielňa
+      description: Zariadenie pre prototypovanie a osadzovanie v plnom meradle, kde sa stavajú, osadzujú a testujú na vode nové modely. Každý prototyp podstupuje minimálne 20hodinový testovací program vo vode pred schválením výroby.
       href: /randdcenter/prototype-workshop/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-      title: Quality & Inspection Lab
-      description: Dedicated quality assurance lab performing tensile testing, air-retention cycling, seam peel tests, and material certification to ensure every pool leaving the workshop meets our published specifications.
+      title: Laboratórium kontroly a inšpekcie kvality
+      description: Vyhradené laboratórium zabezpečenia kvality vykonávajúce ťahové testovanie, cykly udržania vzduchu, odtrhové testy švov a certifikáciu materiálov, aby každý bazén opúšťajúci dielňu spĺňal naše zverejnené špecifikácie.
       href: /randdcenter/quality-inspection-lab/

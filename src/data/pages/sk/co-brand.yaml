@@ -1,105 +1,110 @@
 meta:
-  title: 'Co-Brand With OLagoon — Limited Co-Branded Pool Collections | {SITE}'
-  description: 'OLagoon creates limited co-branded inflatable pool collections with qualified clubs, resorts, events, communities, and country partners. Co-branded products remain OLagoon products — designed, engineered, and backed by the OLagoon brand.'
+  title: 'Co-brand s OLagoon — limitované co-branded kolekcie bazénov | {SITE}'
+  description: 'OLagoon vytvára limitované co-branded kolekcie nafukovacích bazénov s overenými klubmi, resortmi, akciami, komunitami a partnermi v jednotlivých krajinách. Co-branded produkty zostávajú produktmi OLagoon — navrhnuté, skonštruované a kryté zárukou značky OLagoon.'
   keywords:
-    - 'co-brand inflatable pools'
-    - 'pool co-branded collection'
-    - 'inflatable pool partnership'
-    - 'pool for clubs and resorts'
-    - 'pool brand collaboration'
-    - 'OLagoon co-branding'
+    - 'co-brand nafukovacie bazény'
+    - 'co-branded kolekcie bazénov'
+    - 'partnerstvo nafukovacích bazénov'
+    - 'bazény pre kluby a resorty'
+    - 'kolaborácia bazénových značiek'
+    - 'co-branding OLagoon'
 hero:
-  tagline: 'Co-Brand With OLagoon'
-  title: 'Create a<br />Co-Branded Collection'
-  subtitle: 'OLagoon is a global inflatable pool brand building exclusive country partnerships and limited co-branded collections with qualified pool and leisure businesses. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand.'
+  tagline: 'Co-brand s OLagoon'
+  title: 'Vytvorte<br />co-branded kolekciu'
+  subtitle: 'OLagoon je globálna značka nafukovacích bazénov budujúca exkluzívne partnerské programy v jednotlivých krajinách a limitované co-branded kolekcie s overenými bazénovými a voľnočasovými firmami. Co-branded produkty zostávajú produktmi OLagoon — navrhnuté, skonštruované, kvalitatívne overené a kryté zárukou značky OLagoon.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Zahajte co-brand projekt'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Request the Co-Brand Pack'
+    - text: 'Vyžiadajte si co-brand balík'
       href: /contact/?subject=Co-Brand Pack
       variant: secondary
-    - text: 'Explore the Country Partnership'
+    - text: 'Preskúmajte partnerský program v krajine'
       href: /distributor-program/
       variant: secondary
 stats:
   - value: '1'
-    label: 'Country call / market for each distributor'
+    label: 'Jedna krajina / jeden trh pre každého distribútora'
   - value: '50+'
-    label: 'Countries served with partners'
+    label: 'Krajín obsluhovaných s partnermi'
   - value: '12–15'
-    label: 'PSI drop-stitch rigidity, collection standard'
-  - value: '100%'
-    label: 'Pressure-tested unit by unit before shipping'
+    label: 'Tuhosť drop-stitch v PSI, štandard kolekcií'
+  - value: '100 %'
+    label: 'Tlakovo testované kus po kuse pred odoslaním'
 features:
-  title: 'What Co-Branding Means at OLagoon'
-  subtitle: 'Co-branding is our design-partnership program — built around the OLagoon brand, territory protection, and limited collections, not unbranded production.'
+  title: 'Čo co-branding u OLagoon znamená'
+  subtitle: 'Co-branding je náš program dizajnového partnerstva — postavený na značke OLagoon, ochrane teritória a limitovaných kolekciách, nie na výrobe bez značky.'
   columns: 3
   items:
-    - title: 'OLagoon Products Stay OLagoon Products'
-      description: 'A co-branded collection is a limited edition of OLagoon pools with your identity woven in. It is never unbranded, never a third-party brand, and never an open private-label program.'
+    - title: 'Produkty OLagoon zostávajú produktmi OLagoon'
+      description: 'Co-branded kolekcia je limitovanou edíciou bazénov OLagoon s vpletenou vašou identitou. Nikdy bez značky, nikdy ako značka tretej strany a nikdy ako otvorený private-label program.'
       icon: 'tabler:trademark'
-    - title: 'Designed With You'
-      description: 'Your colors, naming, and story shape the collection. Our design and engineering team handles layouts, graphics, packaging, and documentation from brief to delivery.'
+    - title: 'Navrhnuté s vami'
+      description: 'Vaše farby, pomenovanie a príbeh formujú kolekciu. Náš dizajnový a inžiniersky tím rieši rozloženie, grafiku, obaly a dokumentáciu od zadania po dodanie.'
       icon: 'tabler:pencil'
-    - title: 'For Clubs, Resorts, Events & Communities'
-      description: 'Fleet collections for swim schools and resorts, event editions for festivals and community series — all carrying the OLagoon quality and warranty.'
+    - title: 'Pre kluby, resorty, akcie a komunity'
+      description: 'Flotilové kolekcie pre plavecké školy a resorty, eventové edície pre festivaly a komunitné série — všetko s kvalitou a zárukou OLagoon.'
       icon: 'tabler:users'
-    - title: 'Protects Country Partners'
-      description: 'Co-branding runs alongside our one-country-one-distributor model. National partners keep their territory; co-brand collections do not open the door to parallel brands in their market.'
+    - title: 'Chrání partnerov v krajinách'
+      description: 'Co-branding beží popri našom modeli jedna krajina–jeden distribútor. Národní partneri si svoje teritórium ponechávajú; co-brand kolekcie neotvárajú dvere paralelným značkám na ich trhu.'
       icon: 'tabler:shield-check'
-    - title: 'Engineering & Quality Standards'
-      description: 'Every collection ships from our certified supply chain with CE and ISO 9001 documentation, pressure-testing, and the same QC checkpoints as our core range.'
+    - title: 'Inžinierske a kvalitatívne štandardy'
+      description: 'Každá kolekcia sa odosiela z našej certifikovanej dodávateľskej siete s CE a ISO 9001 dokumentáciou, tlakovým testovaním a rovnakými QC kontrolami ako naša základná rada.'
       icon: 'tabler:certificate'
-    - title: 'Becomes a Brand Asset'
-      description: 'A limited co-branded collection builds your own story — sell-through margin, media content, and a reason for members to come back season after season.'
+    - title: 'Stáva sa aktívom značky'
+      description: 'Limitovaná co-branded kolekcia buduje váš vlastný príbeh — predajnú maržu, mediálny obsah a dôvod, prečo sa členovia vracajú sezónu za sezónou.'
       icon: 'tabler:star'
 table:
-  title: 'Co-Brand Collection Tiers'
-  subtitle: 'Typical co-brand collection terms. Prices in USD, FOB Qingdao. Custom print designs add 15–20 working days for development; new molds are quoted per project.'
-  caption: 'All co-branded products remain OLagoon products and carry the OLagoon brand identity. Project scope, exclusivity window, and final terms are agreed in the Co-Brand Project Agreement.'
+  title: 'Úrovne co-brand kolekcií'
+  subtitle: 'Typické podmienky co-brand kolekcií. Ceny v USD, FOB Qingdao. Zakázkové tlačové dizajny pridávajú 15–20 pracovných dní na vývoj; nové formy sa oceňujú projekt od projektu.'
+  caption: 'Všetky co-branded produkty zostávajú produktmi OLagoon a nesú identitu značky OLagoon. Rozsah projektu, exkluzívne okno a konečné podmienky sa dojednávajú v Co-Brand Projektovej dohode.'
   head:
-    - Co-Brand Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Úroveň co-brandu
+    - Minimálna objednávka (kusy)
+    - Dodacia lehota
+    - Platba
   rows:
-    - [Pilot Collection, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Standard Co-Branded Collection, 50–100, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Large / Multi-Region Collection, 100+, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [New Mold or Deep Localization, 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
+    - [Pilotná kolekcia, 30–50, 12–16 týždňov, 30% záloha / 70% pred odoslaním]
+    - [Štandardná co-branded kolekcia, 50–100, 12–16 týždňov, 30% záloha / 70% pred odoslaním]
+    - [Veľká / multiregionálna kolekcia, 100+, 10–14 týždňov, 30% záloha / 70% pred odoslaním]
+    - [
+        Nová forma alebo hlboká lokalizácia,
+        200+,
+        12–16 týždňov + 15–20 dní na nástroje,
+        30% záloha / 70% pred odoslaním,
+      ]
 faqs:
-  title: 'Co-Brand — FAQ'
-  subtitle: 'How OLagoon co-branding works, and how it differs from OEM and private label.'
+  title: 'Co-brand — časté otázky'
+  subtitle: 'Ako funguje co-branding OLagoon a čím sa líši od OEM a private labelu.'
   items:
-    - title: 'Is co-branding the same as OEM or private label?'
-      description: 'No. OLagoon no longer runs an open OEM/private-label program. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand. Your identity appears as a co-brand, not as an unbranded third-party product.'
-    - title: 'Who can start a co-brand project?'
-      description: 'Qualified pool and leisure businesses: existing country partners, swim schools, resorts and hotels, event organizers, and communities. Send us a project brief and we confirm applicability before design work begins.'
-    - title: 'Will co-branding conflict with my country distributor?'
-      description: 'No. The one-country-one-distributor model takes priority. Co-brand collections are coordinated with the local country partner where one exists, so no parallel or competing brand appears inside a protected territory.'
-    - title: 'What is the minimum order for a co-brand collection?'
-      description: 'Pilot collections start at 30–50 units. Standard collections are 50–100 units; large or multi-region editions are 100+ units. Custom development timelines are agreed per project.'
-    - title: 'What amounts to OLagoon quality versus partner input?'
-      description: 'OLagoon owns product design, engineering, materials, construction, QC, and warranty. Partners contribute collection concept, naming, colors, graphics input, and go-to-market. This keeps one quality standard across every collection.'
-    - title: 'How do I apply?'
-      description: 'Complete the co-brand inquiry form with your business, market, and collection idea. We review fit, then respond within 3 business days with a proposal and the Co-Brand Project Agreement.'
+    - title: 'Je co-branding to isté čo OEM alebo private label?'
+      description: 'Nie. OLagoon už nevedie otvorený OEM/private-label program. Co-branded produkty zostávajú produktmi OLagoon — navrhnuté, skonštruované, kvalitatívne overené a kryté zárukou značky OLagoon. Vaša identita sa objavuje ako co-brand, nie ako neznačkový produkt tretej strany.'
+    - title: 'Kto môže zahájiť co-brand projekt?'
+      description: 'Overené bazénové a voľnočasové firmy: existujúci partneri v krajinách, plavecké školy, resorty a hotely, organizátori akcií a komunity. Pošlite nám projektové zadanie a my potvrdíme vhodnosť pred zahájením dizajnovej práce.'
+    - title: 'Nebude co-branding v konflikte s mojím distribútorom v krajine?'
+      description: 'Nie. Model jedna krajina–jeden distribútor má prednosť. Co-brand kolekcie sa koordinujú s miestnym partnerom v krajine, ak existuje, takže sa v chránenom teritóriu neobjaví žiadna paralelná ani konkurenčná značka.'
+    - title: 'Aká je minimálna objednávka co-brand kolekcie?'
+      description: 'Pilotné kolekcie začínajú na 30–50 kusoch. Štandardné kolekcie majú 50–100 kusov; veľké či multiregionálne edície 100+ kusov. Harmonogramy zakázkového vývoja sa dojednávajú projekt od projektu.'
+    - title: 'Čo patrí do kvality OLagoon a čo predstavuje vklad partnera?'
+      description: 'OLagoon vlastní dizajn produktu, inžinierstvo, materiály, konštrukciu, QC a záruku. Partneri prispievajú konceptom kolekcie, pomenovaním, farbami, grafickými podkladami a uvedením na trh. Tým zostáva naprieč všetkými kolekciami jediný štandard kvality.'
+    - title: 'Ako sa prihlásim?'
+      description: 'Vyplňte co-brand dopytový formulár s údajmi o vašej firme, trhu a nápade na kolekciu. Zhodnotíme vhodnosť a do 3 pracovných dní odpovieme návrhom a Co-Brand Projektovou dohodou.'
 cta:
-  title: 'Build a limited collection your members will remember.'
-  subtitle: 'Start a co-brand project with OLagoon and turn your club, resort, or community into a season-long attraction — backed by OLagoon engineering and warranty.'
+  title: 'Vybudujte limitovanú kolekciu, na ktorú si vaši členovia spomenú.'
+  subtitle: 'Zahajte co-brand projekt s OLagoon a premeňte svoj klub, resort alebo komunitu na celosezónnu atrakciu — so záštitou inžinierstva a záruky OLagoon.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Zahajte co-brand projekt'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Explore Country Partnership'
+    - text: 'Preskúmajte partnerský program v krajine'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Co-Brand With'
-  sentence: 'OLagoon co-brands with established pool and leisure businesses — country partners, swim schools, resorts and hotels, event organizers, and community programs — that want a distinctive, limited collection built on a reliable global brand.'
+  tagline: 'S kým tvoríme co-brand'
+  sentence: 'OLagoon vytvára co-branded kolekcie s etablovanými bazénovými a voľnočasovými firmami — partnermi v krajinách, plaveckými školami, resortmi a hotelmi, organizátormi akcií a komunitnými programami — ktoré chcú výraznú limitovanú kolekciu postavenú na spoľahlivej globálnej značke.'
   audiences:
-    - 'Country Distributors'
-    - 'Swim & Aquatic Clubs'
-    - 'Resorts & Hotels'
-    - 'Event & Festival Organizers'
-    - 'Community Programs'
+    - 'Distribútori v krajinách'
+    - 'Plavecké a akvatické kluby'
+    - 'Resorty a hotely'
+    - 'Organizátori akcií a festivalov'
+    - 'Komunitné programy'
