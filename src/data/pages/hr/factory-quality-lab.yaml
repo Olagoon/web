@@ -1,68 +1,68 @@
 meta:
-  title: 'Quality Lab — Testing & Quality Assurance | {SITE}'
-  description: 'Independent quality lab with ISO 9001 processes at OLagoon: every unit tested before shipment to guarantee inflatable pools quality.'
+  title: 'Laboratorij kvalitete — ispitivanje i osiguranje kvalitete | {SITE}'
+  description: 'Neovisni laboratorij kvalitete s ISO 9001 procesima u OLagoonu: svaka jedinica ispitana prije otpreme radi jamstva kvalitete bazena na napuhavanje.'
   keywords:
-    - 'pool quality control'
-    - 'inflatable pool testing lab'
-    - 'iso 9001 pool factory'
-    - 'inflatable pools quality'
+    - 'kontrola kvalitete bazena'
+    - 'ispitni laboratorij bazena na napuhavanje'
+    - 'iso 9001 tvornica bazena'
+    - 'kvaliteta bazena na napuhavanje'
 hero:
-  tagline: Quality Control Laboratory
-  title: Testing Laboratory & Quality Assurance
-  subtitle: Independent quality lab with ISO 9001 processes — every unit tested before shipment
+  tagline: Laboratorij kontrole kvalitete
+  title: Ispitni laboratorij i osiguranje kvalitete
+  subtitle: Neovisni laboratorij kvalitete s ISO 9001 procesima — svaka jedinica ispitana prije otpreme
 
-intro: OLagoon operates a dedicated quality control laboratory that operates independently from production. Every batch of raw material and every finished pool passes through documented inspection protocols before release. Our QC team reports directly to management, ensuring impartial quality decisions.
+intro: OLagoon vodi namjenski laboratorij kontrole kvalitete koji radi neovisno o proizvodnji. Svaka serija sirovine i svaki dovršeni bazen prije puštanja prolazi kroz dokumentirane protokole pregleda. Naš QC tim izvještava izravno upravi, što osigurava nepristrane odluke o kvaliteti.
 
 highlights:
-  - value: 100%
-    label: Units pressure-tested
-    detail: Every chamber, every pool
+  - value: 100 %
+    label: Jedinica ispitano pod tlakom
+    detail: Svaka komora, svaki bazen
   - value: 24–48 h
-    label: Air retention test duration
-    detail: At full rated pressure
-  - value: '&lt;5%'
-    label: Max allowed pressure drop
-    detail: Over the 24–48 hour hold period
-  - value: AQL 2.5
-    label: Major defect threshold
-    detail: Per ISO 2859 sampling
+    label: Trajanje ispitivanja zadržavanja zraka
+    detail: Pri punom nazivnom tlaku
+  - value: '&lt;5 %'
+    label: Maks. dopušteni pad tlaka
+    detail: Tijekom 24–48-satnog perioda držanja
+  - value: AQL 2,5
+    label: Prag glavnih grešaka
+    detail: Prema uzorkovanju ISO 2859
 
 test_procedures:
-  - title: Raw Material Inspection
-    description: Every incoming batch of PVC, drop-stitch fabric, and hardware is tested before acceptance. Tensile strength (ASTM D751), tear resistance (ISO 4674), and UV resistance are verified. Non-conforming materials are quarantined and returned.
+  - title: Kontrola sirovina
+    description: Svaka pristigla serija PVC-a, drop-stitch tkanine i okova ispituje se prije primanja. Provjeravaju se vlačna čvrstoća (ASTM D751), otpornost na kidanje (ISO 4674) i UV otpornost. Neusklađeni materijali idu u karantenu i vraćaju se.
     standards:
-      - ASTM D751 (tensile)
-      - ISO 4674 (tear)
+      - ASTM D751 (vlačno)
+      - ISO 4674 (kidanje)
       - ISO 4892 (UV)
-  - title: In-Process QC Checkpoints
-    description: Production operators perform self-inspection at each stage. QC auditors conduct random sampling throughout the shift. Weld peel tests are performed every 50 units. Dimensional checks happen every 20th panel.
+  - title: QC kontrolne točke u procesu
+    description: Proizvodni operateri provode samokontrolu u svakoj fazi. QC revizori tijekom smjene provode slučajno uzorkovanje. Ispitivanja ljuštenja zavara izvode se svakih 50 jedinica. Dimenzijske provjere rade se na svakom 20. panelu.
     standards:
-      - ASTM D751 (peel)
-      - Internal 100-point checklist
-      - ISO 2859 sampling
-  - title: 24–48 Hour Air Retention Test
-    description: Every wall chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure sensors log continuously with temperature compensation. Any chamber exceeding 5% pressure drop triggers automatic batch re-inspection.
+      - ASTM D751 (ljuštenje)
+      - Interni kontrolni popis od 100 točaka
+      - Uzorkovanje ISO 2859
+  - title: Ispitivanje zadržavanja zraka 24–48 sati
+    description: Svaka komora stijenke napuhuje se na pun nazivni tlak i drži 24–48 sati. Senzori tlaka neprestano zapisuju s kompenzacijom temperature. Svaka komora s padom tlaka većim od 5 % pokreće automatski ponovni pregled cijele serije.
     standards:
       - EN 16582-1
       - EN 16582-3
-  - title: Load & Balance Testing
-    description: Completed pools are tested at maximum rated capacity for stability and rigidity. Each pool undergoes water testing before final inspection approval.
+  - title: Ispitivanje opterećenja i ravnoteže
+    description: Dovršeni bazeni ispituju se pri maksimalnom nazivnom kapacitetu na stabilnost i krutost. Svaki bazen prije odobrenja završnog pregleda prolazi ispitivanje s vodom.
     standards:
       - EN 16582-3
       - ASTM F2666-26
 
 equipment:
-  - name: Universal Testing Machine (tensile)
-    spec: 5 kN, ASTM D751 compliant
-  - name: Pressure Decay Tester
-    spec: Multi-channel, 0–50 psi, datalogging
-  - name: UV Weathering Chamber
-    spec: ISO 4892, 1,000 h cycles
-  - name: Thickness Gauge (digital)
-    spec: 0.01 mm resolution
-  - name: Peel Tester (weld)
-    spec: Motorized, 50 N capacity
-  - name: Temperature Chamber
-    spec: -40 °C to +100 °C
-  - name: Leak Detection Tank
-    spec: 6 m × 2 m, illuminated
+  - name: Univerzalni ispitni stroj (vlačni)
+    spec: 5 kN, u skladu s ASTM D751
+  - name: Uređaj za ispitivanje pada tlaka
+    spec: Višekanalni, 0–50 psi, bilježenje podataka
+  - name: UV klimatska komora
+    spec: ISO 4892, ciklusi 1.000 h
+  - name: Mjernik debljine (digitalni)
+    spec: Rezolucija 0,01 mm
+  - name: Uređaj za ispitivanje ljuštenja (zavari)
+    spec: Motoriziran, kapacitet 50 N
+  - name: Temperaturna komora
+    spec: -40 °C do +100 °C
+  - name: Spremnik za otkrivanje nepropusnosti
+    spec: 6 m × 2 m, osvijetljen

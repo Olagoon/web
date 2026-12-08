@@ -1,130 +1,130 @@
 meta:
-  title: 'R&D Center | {SITE}'
-  description: 'Research & Development — PVC fabric testing, drop-stitch engineering, RF welding, pressure and load testing, and quality control. Custom R&D services available.'
+  title: 'R&D centar | {SITE}'
+  description: 'Istraživanje i razvoj — ispitivanje PVC tkanina, drop-stitch inženjering, VF zavarivanje, ispitivanje tlaka i opterećenja te kontrola kvalitete. R&D usluge po mjeri dostupne su.'
 
 hero:
-  tagline: R&D Center
-  title: R & D Center
-  subtitle: Focused on Progress
+  tagline: R&D centar
+  title: R & D centar
+  subtitle: Fokusirano na napredak
 
 intro:
-  - OLagoon's Research and Development (R&D) Center is the driving force behind our mission to revolutionize backyard pools. We empower families globally with safer, more comfortable, and more enjoyable products through relentless innovation in inflatable drop-stitch pools. Our dedicated team of engineers, designers, and passionate product experts are shaping the future of the industry, consistently raising the bar for quality, performance, and sustainability.
-  - Our R&D facility brings together material scientists, design engineers, and production engineers under one roof. From fabric formulation and structural simulation to welding process development and full-scale water testing, every stage of product development is driven by data and validated by testing.
+  - Centar za istraživanje i razvoj (R&D) OLagoona pokretačka je sila naše misije revolucioniranja dvorišnih bazena. Obiteljima diljem svijeta omogućujemo sigurnije, udobnije i ugodnije proizvode kroz neumornu inovaciju u bazenima na napuhavanje od drop-stitch materijala. Naš posvećeni tim inženjera, dizajnera i strastvenih stručnjaka za proizvode oblikuje budućnost industrije i stalno podiže ljestvicu kvalitete, performansi i održivosti.
+  - Naš R&D objekt okuplja znanstvenike materijala, konstrukcijske i proizvodne inženjere pod jednim krovom. Od formulacije tkanina i strukturnih simulacija do razvoja procesa zavarivanja i ispitivanja na vodi u punom mjerilu, svaka faza razvoja proizvoda vođena je podacima i validirana ispitivanjem.
 
 mission:
-  tagline: Our Mission
-  title: Innovating the Future of Inflatable Pools
+  tagline: Naša misija
+  title: Inoviramo budućnost bazena na napuhavanje
   pillars:
     - icon: lightning
-      title: Technological Advancement
-      desc: Pioneering new materials, designs, and manufacturing for superior product performance and longevity.
+      title: Tehnološki napredak
+      desc: Pionirstvo u novim materijalima, dizajnu i proizvodnji za vrhunske performanse i dugotrajnost proizvoda.
     - icon: design
-      title: User-Centric Design
-      desc: Deeply understanding and exceeding user needs through ergonomic and intuitive product design.
+      title: Dizajn usmjeren na korisnika
+      desc: Duboko razumijevanje i premašivanje korisničkih potreba kroz ergonomski i intuitivni dizajn proizvoda.
     - icon: globe
-      title: Sustainable Practices
-      desc: Minimizing our environmental footprint by utilizing eco-friendly materials and processes.
+      title: Održive prakse
+      desc: Minimiziranje našeg ekološkog otiska korištenjem ekoloških materijala i procesa.
     - icon: shield
-      title: Uncompromising Safety
-      desc: Ensuring the highest safety standards through rigorous testing and certification.
+      title: Nekompromisna sigurnost
+      desc: Osiguravanje najviših standarda sigurnosti kroz stroga ispitivanja i certifikaciju.
 
 pillars:
-  - title: Technological Advancement
-    desc: Pioneering new materials, designs, and manufacturing processes to deliver superior product performance and longevity.
+  - title: Tehnološki napredak
+    desc: Pionirstvo u novim materijalima, dizajnu i proizvodnim procesima za vrhunske performanse i dugotrajnost proizvoda.
     icon: tech
-  - title: Advanced Materials
-    desc: Investigating cutting-edge PVC, composites, and sustainable alternatives for enhanced product characteristics.
+  - title: Napredni materijali
+    desc: Istraživanje najsuvremenijih PVC-a, kompozita i održivih alternativa za poboljšane karakteristike proizvoda.
     icon: materials
-  - title: Sustainability
-    desc: 'A Core Commitment: We are dedicated to environmental stewardship through sustainable manufacturing and recyclable materials.'
+  - title: Održivost
+    desc: 'Temeljna obveza: Posvećeni smo skrbi za okoliš kroz održivu proizvodnju i reciklabilne materijale.'
     icon: sustainability
 
 capabilities:
-  tagline: Capabilities
-  title: R&D Capabilities
-  subtitle: Four core disciplines that give us end-to-end control over product development — from raw material research to final certification.
+  tagline: Mogućnosti
+  title: R&D mogućnosti
+  subtitle: Četiri temeljne discipline koje nam daju potpunu kontrolu nad razvojem proizvoda — od istraživanja sirovina do završne certifikacije.
   groups:
-    - title: Material Science & Fabric Technology
+    - title: Znanost o materijalima i tehnologija tkanina
       items:
-        - PVC formulation analysis and optimisation
-        - UV stabilisation, flame retardancy, and anti-microbial additive development
-        - Multi-layer fabric lamination and adhesion engineering
-        - Accelerated ageing testing (UV, thermal, humidity, salt spray)
-    - title: Structural Engineering & Performance
+        - Analiza i optimizacija PVC formulacija
+        - Razvoj aditiva za UV stabilizaciju, samougašivanje i antimikrobnu zaštitu
+        - Višeslojna laminacija tkanina i inženjering adhezije
+        - Ubrzano ispitivanje starenja (UV, toplinsko, vlažnost, slana magla)
+    - title: Konstrukcijski inženjering i performanse
       items:
-        - Parametric 3D pool design and FEA-driven shape optimisation
-        - Finite element analysis for structural and impact loads
-        - Scale-model prototyping and performance validation
-        - Custom pool development for special applications
-    - title: Welding & Joining Technology
+        - Parametarski 3D dizajn bazena i optimizacija oblika vođena FEA-om
+        - Analiza konačnih elemenata za strukturna i udarna opterećenja
+        - Izrada prototipa u smanjenom mjerilu i validacija performansi
+        - Razvoj bazena po mjeri za posebne primjene
+    - title: Tehnologije zavarivanja i spajanja
       items:
-        - RF dielectric welding process development and optimisation
-        - Hot-air, hot-wedge, and ultrasonic welding methods
-        - Adhesive bonding and seam tape qualification
-        - Weld strength modelling and lifetime prediction
-    - title: Testing, Certification & Compliance
+        - Razvoj i optimizacija procesa VF dielektričkog zavarivanja
+        - Metode zavarivanja vrućim zrakom, vrućim klinom i ultrazvukom
+        - Ljepljivo spajanje i kvalifikacija traka šavova
+        - Modeliranje čvrstoće zavara i predviđanje vijeka trajanja
+    - title: Ispitivanje, certifikacija i sukladnost
       items:
-        - Quality management and CE compliance testing
-        - Independent third-party testing and certification support
-        - Custom test protocol development for procurement qualification
-        - In-service failure analysis and root-cause investigation
+        - Upravljanje kvalitetom i ispitivanje sukladnosti CE
+        - Podrška za neovisna ispitivanja i certifikaciju trećih strana
+        - Razvoj ispitnih protokola po mjeri za kvalifikaciju u nabavi
+        - Analiza kvarova u upotrebi i istraga korijenskih uzroka
 
 rd_numbers:
-  tagline: Innovation
-  title: R&D by the Numbers
+  tagline: Inovacije
+  title: 'R&D u brojkama'
   stats:
     - value: '14'
-      label: R&D engineers & scientists
+      label: R&D inženjera i znanstvenika
     - value: '8'
-      label: Active patents & filings
+      label: Aktivnih patenata i prijava
     - value: '6'
-      label: Specialised labs
-    - value: 12 yr
-      label: Average team experience
+      label: Specijaliziranih laboratorija
+    - value: 12 god.
+      label: Prosječno iskustvo tima
 
 rd_services:
-  tagline: Custom R&D
-  title: R&D Services for Partners
+  tagline: R&D po mjeri
+  title: R&D usluge za partnere
   services:
-    - title: Custom Material Development
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: OEM / ODM Product Engineering
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: Third-Party Testing & Certification
-      desc: Use our ISO-compliant test facilities for independent material testing, product validation, and certification support.
-  cta: Discuss your R&D requirements →
+    - title: Razvoj materijala po mjeri
+      desc: Razvijamo formulacije tkanina po mjeri, višeslojne laminate i ljepilne sustave prilagođene vašem radnom okruženju i ciljevima performansi.
+    - title: Produktni inženjering OEM / ODM
+      desc: Razvijamo formulacije tkanina po mjeri, višeslojne laminate i ljepilne sustave prilagođene vašem radnom okruženju i ciljevima performansi.
+    - title: Ispitivanje i certifikacija treće strane
+      desc: Iskoristite naše ISO-usklađene ispitne objekte za neovisno ispitivanje materijala, validaciju proizvoda i podršku certifikaciji.
+  cta: Razgovarajte o svojim R&D zahtjevima →
   cta_link: /contact/
 
 vision:
-  tagline: Our Vision
-  title: Shaping the Future of Backyard Swimming
-  body: OLagoon strives to lead the inflatable pool industry through continuous innovation, unwavering quality, and a steadfast commitment to safety and sustainability — ultimately enriching backyard summers for families worldwide. The OLagoon R&D Center is where passion meets innovation, setting new standards for the backyard pool industry.
+  tagline: Naša vizija
+  title: Oblikujemo budućnost dvorišnog plivanja
+  body: OLagoon teži vodstvu u industriji bazena na napuhavanje kroz kontinuirane inovacije, nepokolebljivu kvalitetu i čvrstu predanost sigurnosti i održivosti — čime obogaćuje dvorišna ljeta obiteljima diljem svijeta. R&D centar OLagoon mjesto je gdje se strast susreće s inovacijom i gdje se postavljaju novi standardi industrije dvorišnih bazena.
 
 labs_section:
-  tagline: Labs
-  title: Our Laboratories
+  tagline: Laboratoriji
+  title: Naši laboratoriji
   labs:
     - image: https://assets.olagoon.com/images/olagoon/randd/olagoon-pvc-material-lab.webp
-      title: PVC Fabric Lab
-      description: Continuous research and testing of PVC fabrics for tensile strength, UV resistance, abrasion, and low-temperature flexibility to ensure long-term reliability in marine environments.
+      title: Laboratorij za PVC tkanine
+      description: Kontinuirano istraživanje i ispitivanje PVC tkanina na vlačnu čvrstoću, UV otpornost, habanje i savitljivost na niskim temperaturama radi osiguranja dugotrajne pouzdanosti u morskim okruženjima.
       href: /randdcenter/pvc-fabric-lab/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-      title: Design & Engineering Studio
-      description: CAD-driven design and finite element analysis of drop-stitch structures and PVC laminates. Every pool is digitally simulated for stress distribution and impact resistance before the first prototype is built.
+      title: Studio za dizajn i inženjering
+      description: CAD-vođeni dizajn i analiza konačnih elemenata drop-stitch struktura i PVC laminata. Svaki se bazen digitalno simulira na raspodjelu naprezanja i otpornost na udar prije izrade prvog prototipa.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-      title: RF Welding Center
-      description: Dedicated radio-frequency welding facility with precision temperature and pressure control, producing high-strength, airtight seams that meet international standards for inflatable pools.
+      title: Centar za VF zavarivanje
+      description: Posvećeni objekt zavarivanja radiofrekvencijom s preciznom kontrolom temperature i tlaka, koji proizvodi čvrste, zrakonepropusne šavove u skladu s međunarodnim normama za bazene na napuhavanje.
       href: /randdcenter/rf-welding/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-original.webp
-      title: Water Test Tank
-      description: Scale-model and full-size testing in our in-house water tank to verify wall rigidity, seam strength, stability, and load safety margins across a range of conditions.
+      title: Ispitni spremnik vode
+      description: Ispitivanje modela u smanjenom mjerilu i u punoj veličini u našem internom spremniku vode radi provjere krutosti stijenki, čvrstoće šavova, stabilnosti i sigurnosnih rezervi opterećenja u različitim uvjetima.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-      title: Prototype Workshop
-      description: Full-scale prototyping and fitting facility where new models are built, fitted, and water-tested. Every prototype undergoes a minimum 20-hour in-water test programme before production approval.
+      title: Radionica za prototipove
+      description: Objekt za izradu i opremanje prototipova u punom mjerilu gdje se novi modeli grade, opremaju i ispituju na vodi. Svaki prototip prolazi minimalno 20-satni program ispitivanja u vodi prije proizvodnog odobrenja.
       href: /randdcenter/prototype-workshop/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-      title: Quality & Inspection Lab
-      description: Dedicated quality assurance lab performing tensile testing, air-retention cycling, seam peel tests, and material certification to ensure every pool leaving the workshop meets our published specifications.
+      title: Laboratorij kontrole i inspekcije kvalitete
+      description: Posvećeni laboratorij osiguravanja kvalitete koji provodi vlačna ispitivanja, cikluse zadržavanja zraka, ispitivanja ljuštenja šavova i certifikaciju materijala kako bi svaki bazen koji napušta radionicu ispunjavao naše objavljene specifikacije.
       href: /randdcenter/quality-inspection-lab/

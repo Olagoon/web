@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'Oprema tvornice — rezanje, VF zavarivanje i tisak | {SITE}'
+  description: 'Industrijska proizvodna oprema OLagoona: rezanje PVC-a, VF zavarivanje, digitalni tisak, montaža i ispitivanje bazena na napuhavanje.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'proizvodna oprema za bazene'
+    - 'tvornica bazena na napuhavanje'
+    - 'vf zavarivanje pvc'
+    - 'proizvodnja bazena na napuhavanje'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: Oprema
+  title: Proizvodna oprema i strojevi
+  subtitle: Industrijska oprema za rezanje, zavarivanje, tisak i montažu
+  back_label: Natrag na tvornicu
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: Rezanje i priprema materijala
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+      - name: Automatski stroj za rezanje PVC-a
+        spec: CNC upravljanje, 6,5 m × 2,5 m, točnost 0,1 mm
+        desc: Računalno upravljan automatski stroj za rezanje PVC i drop-stitch tkanina. Softver za raspored optimizira iskorištenje materijala na otpad ispod 5 %.
+      - name: Stroj za rasprostiranje tkanine
+        spec: Maks. širina 3 m, posm reguliran naponom
+        desc: Polaže tkaninu u jednom ili više slojeva s kontroliranim naponom kako bi se spriječila deformacija prije rezanja.
 
-  - title: Chamber Welding & Bonding
+  - title: Zavarivanje komora i spajanje
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+      - name: Stroj za toplinsko brtvljenje
+        spec: Zavarivanje vrućim zrakom, podesivo 200–600 °C, 0,5–5 m/min
+        desc: Stroj za toplinsko brtvljenje vrućim zrakom za spajanje i zavarivanje PVC-a i spojeva traka šavova. Koristi se za učvršćivanje, brtvljenje i taljenje komora stijenki i podnih spojeva.
+      - name: Dielektrička VF preša
+        spec: 15 kW, ploča 2000 × 600 mm
+        desc: Visokofrekventna zavarivačka preša za glavne uzdužne šavove, trake šavova i izradu velikih komora.
+      - name: VF zavarivač s CNC upravljanjem
+        spec: 8 kW, XY stol 2500 × 1200 mm
+        desc: Programirano zavarivanje zakrivljenih šavova za složene geometrije, reljefno utiskivanje logotipa i precizno krpljenje.
 
-  - title: pools Manufacturing
+  - title: Proizvodnja bazena
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+      - name: Preša za laminaciju drop-stitch jezgri
+        spec: Velikoformatna preša za drop-stitch jezgre do duljine 5 m
+        desc: Precizna laminacija drop-stitch jezgri na vanjske PVC laminate. Svaki sloj spaja se pod tlakom za ujednačenu kvalitetu i čvrstoću.
+      - name: CNC glodilica (5-osna)
+        spec: Radni prostor 3 m × 2 m × 1 m, vodom hlađeno vreteno
+        desc: Obrada otvora ventila, izreza ručki i prilagođenih komponenata bazena.
 
-  - title: Pool Printing & Decoration
+  - title: Tisak i ukrašavanje bazena
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+      - name: Digitalni pisač
+        spec: Inkjet visoke razlučivosti, širina tiska do 2 m
+        desc: Digitalni tisak izravno na tkaninu za višebojnu grafiku stijenki bazena. Ispisuje prilagođene uzorke, prijelaze i fotografije u foto kvaliteti s UV-otpornim vodotopljivim bojama.
+      - name: Stroj za sitotisak
+        spec: Ručni i poluautomatski, višebojno registriranje
+        desc: Sitotisak logotipa bazena, znakova marke i ponavljajućih uzoraka. Daje trajne pokrivne otiske sa živom zasićenošću boja.
 
-  - title: Assembly & Fitting
+  - title: Montaža i ugradnja
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+      - name: Montažna stanica bazena
+        spec: Modularno podesiva, višepostajni raspored
+        desc: Montaža ručki, D-prstenova, ventila, odvodnih priključaka i opreme na tijela bazena.
+      - name: Preša za ugradnju ventila
+        spec: Pneumatska, podesiv tlak
+        desc: Precizna ugradnja i brtvljenje ventila Halkey-Roberts i Leafield.
+      - name: Preša za lijepljenje opreme
+        spec: 3 m × 1,5 m, regulacija temperature
+        desc: Toplinsko zavarivanje ručki, D-prstenova i naljepaka za montažu na stijenke bazena s ujednačenom čvrstoćom ljuštenja.
 
-  - title: Testing & Quality Control
+  - title: Ispitivanje i kontrola kvalitete
     items:
-      - name: Universal Tensile Tester
+      - name: Univerzalni uređaj za vlačno ispitivanje
         spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+        desc: Ispitivanje sile prekida, izduženja pri prekidu i širenja kidanja za serije tkanina.
+      - name: Uređaj za ispitivanje zadržavanja zraka
+        spec: Programabilno, 30-minutno držanje tlaka
+        desc: Automatizirano ispitivanje držanja tlaka za svaku komoru stijenke prije montaže.
+      - name: Uređaj za ispitivanje ljuštenja šavova
+        spec: Motorizirano ljuštenje 180° pri 100 mm/min
+        desc: Ispitivanje čvrstoće zavara i lijepljenih šavova na ljuštenje prema ASTM D751.
+      - name: Ksenonska klimatska komora
+        spec: 2.000 h izloženosti
+        desc: Ispitivanje UV otpornosti za promjenu boje i zadržavanje čvrstoće.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: Zanima li vas obilazak tvornice?
+  desc: Posjetitelje našeg postrojenja u Qingdaou rado primamo. Pogledajte našu opremu i procese uživo.
+  label: Dogovorite posjet →
   link: /contact/

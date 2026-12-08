@@ -1,24 +1,24 @@
 meta:
-  title: 'Journal — Pool Articles & Guides | {SITE}'
-  description: 'The OLagoon journal: articles and guides about inflatable pools, pool care, and the backyard pool industry.'
+  title: 'Dnevnik — članci i vodiči o bazenima | {SITE}'
+  description: 'Dnevnik OLagoon: članci i vodiči o bazenima na napuhavanje, njezi bazena i industriji dvorišnih bazena.'
   keywords:
-    - 'pool journal'
-    - 'inflatable pool articles'
-    - 'inflatable pools blog'
-    - 'pool guides'
+    - 'dnevnik o bazenima'
+    - 'članci o bazenima na napuhavanje'
+    - 'blog o bazenima na napuhavanje'
+    - 'vodiči za bazene'
 hero:
-  title: Journal
-  subtitle: Pool guides, gear comparisons, and backyard stories — written for real conditions.
+  title: Dnevnik
+  subtitle: Vodiči za bazene, usporedbe opreme i dvorišne priče — pisane za stvarne uvjete.
 
 latest:
-  tagline: Latest
-  title: Guides & Comparisons
-  browse_all: Browse all 20 →
-  read: Read →
+  tagline: Najnovije
+  title: Vodiči i usporedbe
+  browse_all: Pregledaj svih 20 →
+  read: Čitaj →
 
 social_section:
-  tagline: Content × Social
-  title: Every guide becomes 5 social posts
-  subtitle: TikTok · Instagram · X · Pinterest · Reddit — from every article.
+  tagline: Sadržaj × društvene mreže
+  title: Iz svakog vodiča nastaje 5 objava na društvenim mrežama
+  subtitle: 'TikTok · Instagram · X · Pinterest · Reddit — iz svakog članka.'
   pipeline_cta: Social Pipeline →
-  guides_cta: Browse Guides
+  guides_cta: Pregledaj vodiče
