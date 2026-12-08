@@ -1,98 +1,98 @@
 meta:
-  title: 'Request a Quotation — OEM pool Manufacturing | {SITE}'
-  description: 'Request a detailed quotation for your inflatable pools project. OEM/ODM manufacturing, private label, or custom fleets — we respond within 2 business days.'
+  title: 'Zatraži ponudu — OEM proizvodnja bazena | {SITE}'
+  description: 'Zatražite detaljnu ponudu za svoj projekt bazena na napuhavanje. OEM/ODM proizvodnja, private label ili flote po mjeri — odgovaramo u roku od 2 radna dana.'
   keywords:
-    - 'request pool quote'
-    - 'oem inflatable pool quote'
-    - 'pool factory quotation'
-    - 'inflatable pools price'
+    - 'zatraži ponudu bazen'
+    - 'ponuka oem bazen na napuhavanje'
+    - 'cjenovna ponuka tvornice bazena'
+    - 'cijena bazena na napuhavanje'
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Project'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Dobijte ponudu
+  title: 'Zatražite ponudu<br />za svoj projekt'
+  subtitle: 'Recite nam o svojim zahtjevima, a naš tim će odgovoriti detaljnom ponudom u roku od 2 radna dana.'
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Kako funkcionira
+  subtitle: 'Četiri jednostavna koraka od upita do ponude.'
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your product type, quantity, and specifications. The more detail you provide, the more accurate your quotation.'
+    - title: 'Korak 1: Pošaljite svoje zahtjeve'
+      description: 'Ispunite donji obrazac s vrstom proizvoda, količinom i specifikacijama. Što više detalja navedete, to će vaša ponuda biti preciznija.'
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our engineering team reviews your requirements and may contact you for clarification. We provide recommendations on product configuration and options.'
+    - title: 'Korak 2: Pregledavamo i savjetujemo'
+      description: 'Naš inženjerski tim pregledava vaše zahtjeve i može vas kontaktirati radi razjašnjenja. Dajemo preporuke za konfiguraciju proizvoda i opcije.'
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, MOQ, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'Korak 3: Primite svoju ponudu'
+      description: 'Primite detaljnu ponudu koja uključuje cijenu po jedinici, MOQ, rok isporuke, uvjete plaćanja i opcije transporta. U pravilu u roku od 48 sati.'
       icon: tabler:currency-dollar
-    - title: 'Step 4: Sample & Production'
-      description: 'After quote acceptance, we proceed to sample production (if applicable) or directly to mass production. Regular updates throughout the process.'
+    - title: 'Korak 4: Uzorak i proizvodnja'
+      description: 'Nakon prihvaćanja ponude prelazimo na proizvodnju uzorka (ako je primjenjivo) ili izravno na serijsku proizvodnju. Redovne obavijesti tijekom cijelog procesa.'
       icon: tabler:building-factory
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us About Your Project'
-  subtitle: 'All fields with * are required.'
+  tagline: Obrazac ponude
+  title: 'Recite nam o svom projektu'
+  subtitle: 'Sva polja s * su obavezna.'
   contact_fields:
-    firstName: First Name
-    lastName: Last Name
-    companyName: Company Name
+    firstName: Ime
+    lastName: Prezime
+    companyName: Naziv tvrtke
     email: E-mail
   fields:
-    - name: Product Category
+    - name: Kategorija proizvoda
       type: select
       options:
-        - Inflatable Pools
-        - Portable Hot Tubs
-        - Thermal Cover
-        - Pool Accessory
-        - Custom OEM/ODM
-    - name: Application
+        - Bazeni na napuhavanje
+        - Prenosni jacuzziji
+        - Toplinski pokrov
+        - Oprema za bazene
+        - OEM/ODM po mjeri
+    - name: Primjena
       type: select
       options:
-        - Backyard / Family
-        - Resort & Hospitality
-        - Therapy & Rehabilitation
-        - Fire & Rescue Training
-        - Municipal / Institutional
-        - OEM / Private Label
-        - Personal / Recreational
-        - Other
-    - name: Quantity
+        - Dvorište / Obitelj
+        - Odmarališta i hotelijerstvo
+        - Terapija i rehabilitacija
+        - Obuka vatrogasno-spasilačke službe
+        - Općinsko / Institucionalno
+        - OEM / Private label
+        - Osobno / Rekreativno
+        - Ostalo
+    - name: Količina
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: npr. 50 jedinica
+    - name: Ciljno tržište
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: npr. Europa, Sjeverna Amerika, Bliski istok
+    - name: Zemlja isporuke
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Material Preference
+      placeholder: npr. Italija, UAE, SAD, Australija
+    - name: Preferencija materijala
       type: select
       options:
-        - No Preference
-        - Marine-Grade PVC (1100 dtex)
-        - Drop-Stitch Core
-        - EVA Foam Padding
-    - name: Filtration & Pump Requirement
+        - Bez preferencije
+        - Morski PVC (1100 dtex)
+        - Drop-stitch jezgra
+        - EVA pjenasta ispuna
+    - name: Zahtjev za filtraciju i crpku
       type: text
-      placeholder: e.g. standard filtration package, electric pump, custom colors
-    - name: Customization Required
+      placeholder: npr. standardni filtarski paket, električna crpka, prilagođene boje
+    - name: Potrebna prilagodba
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: npr. prilagođene boje, brendiranje/logo, pakiranje, posebni priključci
+    - name: Vremenski okvir
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: npr. isporuka u roku od 90 dana
+    - name: Dodatni zahtjevi
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements — include reference drawings, specifications, or links if available
-    - name: Upload Specification
+      placeholder: Opišite svoju primjenu, tehničke specifikacije ili posebne zahtjeve — priložite referentne nacrte, specifikacije ili poveznice ako su dostupne
+    - name: Prenesite specifikaciju
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, DWG, DXF)
-    - name: Upload Logo / Artwork
+      placeholder: Prenesite svoj tehnički list, nacrt ili referentni dokument (PDF, DWG, DXF)
+    - name: Prenesite logo / grafiku
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
+      placeholder: Prenesite svoj logo ili grafiku za brendiranje po mjeri (AI, EPS, PNG)
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our sales team and we will respond within 24 hours.'
+  title: 'Radije razgovarate e-poštom?'
+  subtitle: 'Pošaljite svoj upit izravno našem prodajnom timu i odgovorit ćemo u roku od 24 sata.'
   actions:
     - variant: primary
-      text: Email us directly
+      text: Pišite nam izravno
       href: /contact/

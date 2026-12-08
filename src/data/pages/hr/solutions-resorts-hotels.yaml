@@ -1,116 +1,116 @@
 meta:
-  title: 'Resort & Hotel Pool Supplier | Resort Pool Programs | {SITE}'
-  description: 'Resort pool supplier for hotels and resorts worldwide. Commercial-grade drop-stitch pool packages, custom branding, staff training, and guest-ready installation in a single day.'
+  title: 'Dobavljač bazena za odmarališta i hotele | Bazenski programi za odmarališta | {SITE}'
+  description: 'Dobavljač bazena za hotele i odmarališta diljem svijeta. Komercijalni paketi drop-stitch bazena, brendiranje po mjeri, osposobljavanje osoblja i instalacija spremna za goste u jednom danu.'
 
 hero:
-  tagline: Resorts & Hotels
-  title: 'Turn Your Lawn Into a Guest Magnet<br />With Premium Pool Programs'
-  subtitle: 'OLagoon equips resorts worldwide with commercial-grade drop-stitch pools — from 2-pool boutique packages to 6+ pool flagship programs. Custom branding, staff training, and replacement parts included.'
+  tagline: Odmarališta i hoteli
+  title: 'Pretvorite svoj travnjak u magnet za goste<br />premium bazenskim programima'
+  subtitle: 'OLagoon oprema odmarališta diljem svijeta komercijalnim drop-stitch bazenima — od butik paketa s 2 bazena do flagship programa sa 6+ bazena. Brendiranje po mjeri, osposobljavanje osoblja i rezervni dijelovi uključeni.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Resort guests enjoying a drop-stitch pool on the lawn
+    alt: Gosti odmarališta uživaju u drop-stitch bazenu na travnjaku
 
 roi_section:
-  title: 'The Resort Pool Amenity Model'
-  subtitle: 'How resorts add guest-ready pool experiences in a single season — without permanent construction.'
+  title: 'Model bazenskog sadržaja za odmarališta'
+  subtitle: 'Kako odmarališta dodaju bazenske doživljaje spremne za goste u jednoj sezoni — bez trajne gradnje.'
   metrics:
-    - metric: '1 Day'
-      label: Installation Time
-      detail: A complete pool zone set up in a day — no construction; permits vary by jurisdiction
-    - metric: '90% Less'
-      label: vs In-Ground Construction
-      detail: Typical investment compared with a permanent pool build
+    - metric: '1 dan'
+      label: Vrijeme instalacije
+      detail: 'Kompletna bazenska zona postavljena u jednom danu — bez gradnje; dozvole se razlikuju ovisno o jurisdikciji'
+    - metric: '90 % manje'
+      label: 'u odnosu na ukopani bazen'
+      detail: 'Tipična investicija u usporedbi s izgradnjom trajnog bazena'
     - metric: '20 cm'
-      label: Sit-On Walls
-      detail: Shallow, supervision-friendly water depth for families
+      label: Stijenke za sjedenje
+      detail: 'Plitka dubina vode pogodna za nadzor, idealna za obitelji'
     - metric: '48h'
-      label: Parts Dispatch
-      detail: Replacement parts shipped worldwide within 48 hours
+      label: Slanje dijelova
+      detail: 'Rezervni dijelovi šalju se diljem svijeta u roku od 48 sati'
 
 packages:
-  title: Resort Package System
-  subtitle: 'Choose the package that fits your guest capacity and season length. All packages include a 2-year warranty and CE certification.'
+  title: Sustav paketa za odmarališta
+  subtitle: 'Odaberite paket koji odgovara vašem kapacitetu gostiju i duljini sezone. Svi paketi uključuju 2-godišnje jamstvo i CE certifikaciju.'
   items:
-    - name: Starter Package
-      tagline: 'For boutique resorts and cabin parks'
+    - name: Startni paket
+      tagline: 'Za butik odmarališta i parkove kuća za odmor'
       features:
-        - '2 pools (Family Oasis 3 m × 2 m)'
-        - '2 sand-filter pump systems'
-        - 'Thermal covers + ground mats'
-        - 'Entry steps for easy access'
-        - 'Custom logo print on every pool'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $30K–$45K per season'
-      cta_text: 'Get Starter Package'
-    - name: Premium Package
-      tagline: 'For family resorts, 50-100 guests/day'
+        - '2 bazena (Family Oasis 3 m × 2 m)'
+        - '2 sustava pješčane filtracije s crpkom'
+        - 'Toplinske pokrove + podloge'
+        - 'Ulazne stepenice za lagan pristup'
+        - 'Tisak logotipa po mjeri na svakom bazenu'
+        - '2-godišnje jamstvo + CE certifikacija'
+      revenue: 'Kompletan program od 30.000–45.000 $ po sezoni'
+      cta_text: 'Nabavite startni paket'
+    - name: Premium paket
+      tagline: 'Za obiteljska odmarališta, 50–100 gostiju/dan'
       features:
-        - '4 pools (Family Oasis + Grand Lagoon flagship)'
-        - '4 sand-filter pump systems'
-        - 'Complete accessory sets (covers, mats, steps)'
-        - 'Full custom branding on every pool'
-        - 'Staff training session (online)'
-        - '48-hour replacement parts dispatch'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $45K–$70K per season'
+        - '4 bazena (Family Oasis + flagship Grand Lagoon)'
+        - '4 sustava pješčane filtracije s crpkom'
+        - 'Kompletni setovi opreme (pokrovi, podloge, stepenice)'
+        - 'Potpuno brendiranje po mjeri na svakom bazenu'
+        - 'Osposobljavanje osoblja (online)'
+        - 'Slanje rezervnih dijelova u 48 sati'
+        - '2-godišnje jamstvo + CE certifikacija'
+      revenue: 'Kompletan program od 45.000–70.000 $ po sezoni'
       popular: true
-      cta_text: 'Get Premium Package'
-    - name: Flagship Package
-      tagline: 'For large resorts & resort groups'
+      cta_text: 'Nabavite Premium paket'
+    - name: Flagship paket
+      tagline: 'Za velika odmarališta i grupe odmarališta'
       features:
-        - '6+ pools including the Grand Lagoon flagship'
-        - 'Complete accessory sets (pumps, covers, mats, steps)'
-        - 'On-site staff training (2 days)'
-        - 'Dedicated account manager'
-        - 'Priority replacement parts (24h dispatch)'
-        - 'Full custom branding across the fleet'
-        - 'Marketing photo & video package'
-        - '2-year warranty + CE certified'
-      revenue: 'Custom programs from $70K per season'
-      cta_text: 'Get Flagship Package'
+        - '6+ bazena uključujući flagship Grand Lagoon'
+        - 'Kompletni setovi opreme (crpke, pokrovi, podloge, stepenice)'
+        - 'Osposobljavanje osoblja na lokaciji (2 dana)'
+        - 'Posvećeni voditelj računa'
+        - 'Prioritetni rezervni dijelovi (slanje u 24h)'
+        - 'Potpuno brendiranje po mjeri cijele flote'
+        - 'Marketinški foto i video paket'
+        - '2-godišnje jamstvo + CE certifikacija'
+      revenue: 'Programi po mjeri od 70.000 $ po sezoni'
+      cta_text: 'Nabavite Flagship paket'
 
 case_study:
-  quote: 'Two pools, one morning of setup, zero construction permits. By the first weekend our lawn had become the most photographed spot at the resort.'
-  author: 'General Manager'
-  location: 'Lakeside family resort, Minnesota, USA'
+  quote: 'Dva bazena, jedno jutro postavljanja, nula građevinskih dozvola. Već prvog vikenda naš travnjak postao je najfotografiranije mjesto u odmaralištu.'
+  author: 'Glavni direktor'
+  location: 'Obiteljsko odmaralište uz jezero, Minnesota, SAD'
   results:
-    - label: 'Setup Time'
-      value: '1 Morning'
-    - label: 'Investment vs In-Ground'
-      value: '-90%'
-    - label: 'Warranty'
-      value: '2 Years'
+    - label: 'Vrijeme postavljanja'
+      value: '1 jutro'
+    - label: 'Investicija u odnosu na ukopani bazen'
+      value: '-90 %'
+    - label: Jamstvo
+      value: '2 godine'
 
 features:
-  title: Why Resorts Choose OLagoon
-  subtitle: 'Commercial-grade durability, global logistics, and a partner who understands hospitality.'
+  title: Zašto odmarališta biraju OLagoon
+  subtitle: 'Komercijalna izdržljivost, globalna logistika i partner koji razumije ugostiteljstvo.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Every pool is cycle-tested to survive season after season of daily guest use.'
+    - title: '500+ najamnih ciklusa'
+      description: 'Svaki bazen ispitivan je ciklički kako bi preživio sezonu za sezonom svakodnevne upotrebe gostiju.'
       icon: 'tabler:shield-check'
-    - title: '48h Parts Dispatch'
-      description: 'Replacement parts shipped within 48 hours — your guest experience never waits.'
+    - title: 'Slanje dijelova u 48h'
+      description: 'Rezervni dijelovi šalju se u roku od 48 sati — doživljaj vaših gostiju nikad ne čeka.'
       icon: 'tabler:truck-delivery'
-    - title: 'Custom Branding'
-      description: 'Match your resort identity with custom colors and logo on every pool.'
+    - title: Brendiranje po mjeri
+      description: 'Uskladite identitet svog odmarališta s bojama i logotipom po mjeri na svakom bazenu.'
       icon: 'tabler:palette'
-    - title: 'Staff Training'
-      description: 'Online and on-site training on setup, water care, and supervision for your activities team.'
+    - title: Osposobljavanje osoblja
+      description: 'Online i osposobljavanje na lokaciji o postavljanju, njezi vode i nadzoru za vaš animacijski tim.'
       icon: 'tabler:school'
-    - title: 'Global Logistics'
-      description: 'Shipping to 50+ countries with consolidated freight options.'
+    - title: Globalna logistika
+      description: 'Isporuka u više od 50 zemalja s mogućnošću konsolidiranog prijevoza.'
       icon: 'tabler:world'
-    - title: 'CE Certified'
-      description: 'Every pool CE-marked, REACH-compliant, and built in an ISO 9001:2015 factory.'
+    - title: CE certifikacija
+      description: 'Svaki bazen s CE oznakom, u skladu s REACH-om, proizveden u tvornici s ISO 9001:2015.'
       icon: 'tabler:certificate'
 
 cta:
-  title: 'Ready to turn your lawn into a guest magnet?'
-  subtitle: 'Get your resort package quote or download our complete resort catalog.'
+  title: 'Spremni pretvoriti svoj travnjak u magnet za goste?'
+  subtitle: 'Nabavite ponudu za paket odmarališta ili preuzmite naš kompletan katalog za odmarališta.'
   actions:
-    - text: 'Get Resort Package'
+    - text: 'Nabavite paket odmarališta'
       href: '/contact/?package=resort'
       variant: 'primary'
-    - text: 'Download Resort Catalog'
+    - text: 'Preuzmite katalog za odmarališta'
       href: '/resources/download-catalog/'
       variant: 'secondary'

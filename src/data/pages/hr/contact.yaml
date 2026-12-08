@@ -1,91 +1,91 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'Kontakt — upiti o partnerstvu i proizvodima | {SITE}'
+  description: 'Kontaktirajte OLagoon za partnerstva, co-brand, private-label upite ili profesionalne flote. Marka bazena na napuhavanje — odgovaramo u roku od 2 radna dana.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'ponuda distributera bazena'
+    - 'profesionalni dobavljač bazena'
+    - 'kontakt proizvođača bazena'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: Kontakt
+  title: JAVITE NAM SE
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: Pošaljite nam poruku
+  subtitle: Za ponude, tehnička pitanja ili upite o partnerstvu, slobodno nam pišite. Odgovaramo u roku od jednog radnog dana.
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: Pošaljite upit → Zatražite ponudu
+  success_message: Hvala! Vaša poruka je stigla u naš sandučić. Odgovorit ćemo u roku od jednog radnog dana.
+  error_message: Nešto je pošlo po krivu pri slanju vaše poruke. Pokušajte ponovno ili nam pošaljite e-mail izravno.
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'Zaštita od spama: riješite sljedeće'
   fields:
     - name: country
-      label: Country
+      label: Zemlja
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: Procijenjeni obujam narudžbe
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: Odaberite procijenjeni obujam...
         - value: sample
-          label: Samples / Prototypes only
+          label: Samo uzorci / prototipovi
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 jedinica (uzorci / probno)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 jedinica
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 jedinica
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ jedinica (volumenske cijene)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: Trebate li prilagodbu?
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: Odaberite vrstu prilagodbe...
         - value: none
-          label: Standard product (no customization)
+          label: Standardni proizvod (bez prilagodbe)
         - value: logo
-          label: Custom Logo / Branding only
+          label: Samo prilagođeni logotip / brendiranje
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: Puni co-brand (veličina, boja, grafika, pakiranje)
         - value: consultation
-          label: Not sure — need consultation
+          label: Nisam siguran — potrebna mi je konzultacija
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: Kategorije proizvoda od interesa
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: Odaberite kategoriju proizvoda...
         - value: all
-          label: All products / Full catalog
+          label: Svi proizvodi / cijeli katalog
         - value: pool
-          label: pools / inflatable pool
+          label: Bazeni / bazen na napuhavanje
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: Oprema za bazene i rezervni dijelovi
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: Oprema (crpke, vesla, torbe)
       step: 1
     - name: firstName
-      label: First Name
+      label: Ime
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: Prezime
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: Naziv tvrtke
       row: 2
       step: 2
     - name: email
@@ -94,53 +94,53 @@ contact_form:
       type: email
       step: 2
     - name: tel
-      label: TEL
+      label: Telefon
       row: 3
       type: tel
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: Adresa
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: Poštanski broj
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: Predmet
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: Poruka
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: Drugi načini da nas kontaktirate
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: Prodajni upiti
+      description: Ponude, konfiguracije, prijave dilera i velike narudžbe.
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: Tehnička podrška
+      description: Jamstvo, popravci, rezervni dijelovi i pitanja o radu.
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: Mediji i partnerstva
+      description: Medijski materijali, sponzorstva i suradnja u industriji.
       icon: tabler:news
-    - title: Phone
+    - title: Telefon
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: E-mail
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
+    - title: Sjedište
       description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
+  title: Naša lokacija
+  subtitle: Posjetite nas u našem sjedištu
   address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
   zoom: 15

@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'Marka OLagoon — bazenski inženjering i partnerstvo | {SITE}'
+  description: 'OLagoon: marka bazena na napuhavanje koja surađuje s markama za slobodno vrijeme, distributerima, plivačkim klubovima i poduzećima putem co-branded kolekcija, private labela i programa distribucije po državama.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'marka OLagoon'
+    - 'marka bazena na napuhavanje'
+    - 'kineski proizvođač bazena'
 hero:
-  tagline: Brand
+  tagline: Marka
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Oceanska izvedba za svakog surfera
+  cta: Istražite opremu →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Istražite bazene
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Pozicija
+  subtitle: Oceanska izvedba za svakog surfera
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Proizvodi
+  cta: Svi proizvodi →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: Globalno
+  title: Dostupno u {count} regija
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: Društvene mreže
+  title: Što čitaju surferi
+  read_guide: Pročitajte vodič →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Započnite svoje putovanje oceanom
+  subtitle: Svaki proizvod CE certificiran. Uz jamstvo. Inženjerski izvedeno za stvarna dvorišta.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: O marki {BRAND}

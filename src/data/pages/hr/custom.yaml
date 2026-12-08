@@ -1,89 +1,89 @@
 meta:
-  title: 'Custom Lab — Custom Inflatable Pool | {SITE}'
-  description: 'Custom inflatable pool: bespoke design, logo, custom mold, and production. Private-label pool partner, MOQ 50 units, CE certified.'
+  title: 'Custom Lab — bazen na napuhavanje po mjeri | {SITE}'
+  description: 'Bazen na napuhavanje po mjeri: dizajn po narudžbi, logotip, prilagođeni kalup i proizvodnja. Private-label partner za bazene, MOQ 50 jedinica, CE certifikacija.'
   keywords:
-    - 'custom inflatable pool manufacturer'
-    - 'custom inflatable pools'
-    - 'inflatable pool with logo'
-    - 'private label inflatable pools'
-    - 'inflatable pool manufacturing'
+    - 'proizvođač bazena na napuhavanje po mjeri'
+    - 'bazeni na napuhavanje po mjeri'
+    - 'bazen na napuhavanje s logotipom'
+    - 'private-label bazeni na napuhavanje'
+    - 'proizvodnja bazena na napuhavanje'
 hero:
   tagline: OLagoon Custom Lab
-  title: Design Your Own<br />pools
-  subtitle: Custom pool partner offering co-brand, private label, and bespoke inflatable pool production for businesses worldwide. From a single prototype to full production runs.
-  cta: Start your project
+  title: Dizajnirajte svoj<br />bazen
+  subtitle: Partner za bazene po mjeri koji nudi co-brand, private label i proizvodnju bazena na napuhavanje po narudžbi za tvrtke širom svijeta. Od jednog prototipa do punih proizvodnih serija.
+  cta: Započnite svoj projekt
   footer_link: /contact/
 
 steps_section:
-  tagline: How it works
-  title: From concept to production
-  subtitle: Four steps from your idea to a finished, sea-ready product.
+  tagline: Kako funkcionira
+  title: Od koncepta do proizvodnje
+  subtitle: Četiri koraka od vaše ideje do gotovog proizvoda spremnog za vodu.
   steps:
     - num: '01'
-      title: Choose Your Pool
-      desc: Select from our core pool models — family, plunge, lounge, or kids. Pick size, material, and colour.
+      title: Odaberite svoj bazen
+      desc: Odaberite iz naše osnovne linije modela bazena — obiteljski, kupkaoni, ležaljkaški ili dječji. Odredite veličinu, materijal i boju.
     - num: '02'
-      title: Upload Your Design
-      desc: Send us your logo, artwork, or brand guidelines. Our design team prepares a digital proof.
+      title: Prenesite svoj dizajn
+      desc: Pošaljite nam svoj logotip, grafiku ili smjernice marke. Naš dizajnerski tim priprema digitalni prikaz.
     - num: '03'
-      title: AI Mockup Review
-      desc: View a photorealistic AI-generated mockup of your custom pool before production begins.
+      title: Pregled AI makete
+      desc: Pogledajte fotorealističnu AI maketu vašeg bazena po mjeri prije početka proizvodnje.
     - num: '04'
-      title: Production & Delivery
-      desc: Once approved, your order enters our production line. Lead times from 30 days.
+      title: Proizvodnja i isporuka
+      desc: Nakon odobrenja vaša narudžba ulazi u našu proizvodnu liniju. Rokovi isporuke od 30 dana.
 
 services_section:
-  tagline: Services
-  title: Manufacturing services for global brands
-  subtitle: Flexible engagement models — from contract manufacturing to full-service brand building.
+  tagline: Usluge
+  title: Proizvodne usluge za globalne marke
+  subtitle: Fleksibilni modeli suradnje — od ugovorne proizvodnje do izgradnje marke ključ u ruke.
   items:
-    - title: Co-Brand Production
-      desc: We produce your designs to spec — your IP, your drawings, your quality standards. Full NDA protection.
+    - title: Co-brand proizvodnja
+      desc: Proizvodimo vaše dizajne prema specifikaciji — vaš IP, vaši nacrti, vaši standardi kvalitete. Puna NDA zaštita.
       icon: ⚙️
-    - title: Design Solutions
-      desc: Choose from 50+ proven platforms and customise size, colour, graphics, and packaging.
+    - title: Dizajnerska rješenja
+      desc: Odaberite među 50+ provjerenih platformi i prilagodite veličinu, boju, grafiku i pakiranje.
       icon: '🎨'
-    - title: Private Label
-      desc: Your brand on our products — logo, packaging, hang tags, manuals. Retail-ready out of the box.
+    - title: Private label
+      desc: Vaša marka na našim proizvodima — logotip, pakiranje, vješalice s oznakama, priručnici. Spremno za maloprodaju izravno iz kutije.
       icon: '🎨'
-    - title: Custom Branding
-      desc: Liner printing, wall graphics, seam-band colours, and custom labels — full brand integration.
+    - title: Prilagođeno brendiranje
+      desc: Tiskanje folije, grafika stijenki, boje traka šavova i prilagođene oznake — potpuna integracija marke.
       icon: ⚙️
 
 capabilities_section:
-  tagline: Capabilities
-  title: Production & customisation capabilities
-  subtitle: Everything you need to know before placing your order.
+  tagline: Mogućnosti
+  title: Proizvodne mogućnosti i mogućnosti prilagodbe
+  subtitle: Sve što trebate znati prije slanja narudžbe.
   capabilities:
-    - label: Order volume
-      value: MOQ 50 units (pool)
-    - label: Lead time
-      value: 12–16 weeks standard (50–100 units); 15–20 days for prototypes
-    - label: Customisation
-      value: Size, shape, colour, graphics, packaging, hardware
-    - label: Materials
-      value: PVC, drop-stitch, EVA, aluminium
-    - label: Printing
-      value: Digital (CMYK), screen printing, heat transfer, sublimation
-    - label: Certification
-      value: CE, UKCA, FCC (support for global compliance)
+    - label: Obujam narudžbe
+      value: MOQ 50 jedinica (bazen)
+    - label: Rok isporuke
+      value: 12–16 tjedana standardno (50–100 jedinica); 15–20 dana za prototipove
+    - label: Prilagodba
+      value: Veličina, oblik, boja, grafika, pakiranje, okov
+    - label: Materijali
+      value: PVC, drop-stitch, EVA, aluminij
+    - label: Ispis
+      value: Digitalni (CMYK), sitotisak, termotransfer, sublimacija
+    - label: Certifikacija
+      value: CE, UKCA, FCC (podrška za globalnu sukladnost)
 
 why_section:
-  tagline: Why OLagoon
-  title: One factory. One standard. Zero compromises.
+  tagline: Zašto OLagoon
+  title: Jedna tvornica. Jedan standard. Nikakvih kompromisa.
   points:
-    - text: 12,000 m² integrated manufacturing facility
-      highlight: 12,000 m²
-    - text: 200+ skilled workers and engineers
+    - text: Integrirano proizvodno postrojenje od 12.000 m²
+      highlight: 12.000 m²
+    - text: 200+ vještih radnika i inženjera
       highlight: 200+
-    - text: 15,000+ pools produced annually
-      highlight: 15,000+
-    - text: ISO 9001-certified quality management
+    - text: 15.000+ bazena proizvedeno godišnje
+      highlight: 15.000+
+    - text: Upravljanje kvalitetom certificirano prema ISO 9001
       highlight: ISO 9001
-    - text: CE certified products for EU market
+    - text: Proizvodi s CE certifikacijom za tržište EU
       highlight: CE
-  cta: View factory details
+  cta: Pogledajte detalje o tvornici
   cta_link: /factory/
   contact:
-    title: Ready to discuss your project?
-    desc: Our team responds within 24 hours with a preliminary quote.
+    title: Spremni razgovarati o svom projektu?
+    desc: Naš tim odgovara u roku od 24 sata s preliminarnom ponudom.
