@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'Dodavatel bazénů pro půjčovny a řešení pro flotu | {SITE}'
+  description: 'Dodavatel vybavení pro půjčování bazénů pro provozovatele půjčoven na party a akce. Komerční drop-stitch bazény pro vysokou rotaci navržené pro opakované půjčování — odolná PVC proti UV, zpevněné švy, rychleschnoucí povrchy. Rozšiřte své půjčovnictví s OLagoon.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: 'Provozovatelé půjčoven'
+  title: 'Rozšiřte své půjčovnictví<br />sebevědomě'
+  subtitle: 'Dodavatel vybavení pro půjčování bazénů pro provozovatele půjčoven na party a akce. Bazény pro vysokou rotaci navržené pro půjčování víkend za víkendem celou sezónu. Váš kalendář nikdy neleží ladem.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: 'Půjčovní flota bazénů OLagoon připravená na víkendové rezervace'
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: 'Stvořeno pro náročný provoz půjčoven'
+  subtitle: 'Každý bazén je navržen pro 500+ půjčovních cyklů s minimální údržbou.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: '500+ půjčovních cyklů'
+      description: 'Ventily a švy testované na více než 500 postavení, složení a sbalení.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'Tkanina odolná proti UV'
+      description: 'Bez vyblednutí nebo degradace po celou sezónu venkovního používání.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Drop-stitch jádro 2.0'
+      description: '16 000 nití/m² — tuhé stěny při 5–6 PSI, mnohem odolnější než generické nafukovací produkty.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Rychleschnoucí povrchy'
+      description: 'Bazény setřené a sbalené pro další rezervaci do 30 minut.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Kompaktní skladování'
+      description: 'Bazény se skládají do úložních vaků — celá půjčovní flota se vejde do jednoho dodávkového vozu.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Barevně odlišené velikosti'
+      description: 'Personál okamžitě sáhne po správném bazénu díky barevnému kódování velikostí.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: 'Provozní metriky'
   stats:
-    - title: Pool Setup
+    - title: 'Postavení bazénu'
       amount: '< 30 min'
-    - title: Daily Care
+    - title: 'Denní péče'
       amount: '~15 min'
-    - title: Parts Dispatch
+    - title: 'Odeslání dílů'
       amount: '48h'
-    - title: Defect Rate
-      amount: '< 0.5%'
+    - title: 'Míra vad'
+      amount: '< 0,5 %'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: 'Průvodce velikostí floty'
+  subtitle: 'Odhádněte velikost floty a potenciál příjmů vaší půjčovny.'
   tiers:
-    - label: Starter Fleet
-      pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
-      pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
-      pools: '8-12'
-      revenue: '$90K-$150K/yr'
+    - label: 'Startovací flota'
+      pools: '2–3'
+      revenue: '25 000–45 000 $/rok'
+    - label: 'Rostoucí provoz'
+      pools: '4–6'
+      revenue: '45 000–90 000 $/rok'
+    - label: 'Provoz s více posádkami'
+      pools: '8–12'
+      revenue: '90 000–150 000 $/rok'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Připraveni rozšířit své půjčovnictví?'
+  subtitle: 'Získejte ceny pro půjčovny nebo porovnejte modely bazénů pro váš provoz.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Získat ceny pro půjčovny'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Porovnat modely bazénů'
       href: '/compare/'
       variant: 'secondary'

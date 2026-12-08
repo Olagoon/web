@@ -1,98 +1,98 @@
 meta:
-  title: 'Request a Quotation — OEM pool Manufacturing | {SITE}'
-  description: 'Request a detailed quotation for your inflatable pools project. OEM/ODM manufacturing, private label, or custom fleets — we respond within 2 business days.'
+  title: 'Vyžádat nabídku — OEM výroba bazénů | {SITE}'
+  description: 'Vyžádejte si podrobnou nabídku pro svůj projekt nafukovacích bazénů. OEM/ODM výroba, private label nebo zakázkové flotily — odpovídáme do 2 pracovních dnů.'
   keywords:
-    - 'request pool quote'
-    - 'oem inflatable pool quote'
-    - 'pool factory quotation'
-    - 'inflatable pools price'
+    - 'vyžádat nabídku bazén'
+    - 'nabídka oem nafukovací bazén'
+    - 'cenová nabídka továrny na bazény'
+    - 'cena nafukovacích bazénů'
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Project'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Získejte nabídku
+  title: 'Vyžádejte si nabídku<br />pro svůj projekt'
+  subtitle: 'Řekněte nám o svých požadavcích a náš tým odpoví podrobnou nabídkou do 2 pracovních dnů.'
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Jak to funguje
+  subtitle: 'Čtyři jednoduché kroky od dotazu k nabídce.'
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your product type, quantity, and specifications. The more detail you provide, the more accurate your quotation.'
+    - title: 'Krok 1: Uveďte své požadavky'
+      description: 'Vyplňte níže uvedený formulář s typem produktu, množstvím a specifikacemi. Čím více detailů uvedete, tím přesnější bude vaše nabídka.'
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our engineering team reviews your requirements and may contact you for clarification. We provide recommendations on product configuration and options.'
+    - title: 'Krok 2: Zkontrolujeme a poradíme'
+      description: 'Náš inženýrský tým zkontroluje vaše požadavky a může vás kontaktovat pro upřesnění. Poskytujeme doporučení ke konfiguraci produktu a možnostem.'
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, MOQ, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'Krok 3: Obdržíte svou nabídku'
+      description: 'Obdržíte podrobnou nabídku včetně ceny za kus, MOQ, dodací lhůty, platebních podmínek a možností dopravy. Obvykle do 48 hodin.'
       icon: tabler:currency-dollar
-    - title: 'Step 4: Sample & Production'
-      description: 'After quote acceptance, we proceed to sample production (if applicable) or directly to mass production. Regular updates throughout the process.'
+    - title: 'Krok 4: Vzorek a výroba'
+      description: 'Po přijetí nabídky přejdeme k výrobě vzorku (pokud je relevantní) nebo přímo k velkosériové výrobě. Průběžné aktualizace po celý proces.'
       icon: tabler:building-factory
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us About Your Project'
-  subtitle: 'All fields with * are required.'
+  tagline: Formulář nabídky
+  title: 'Řekněte nám o svém projektu'
+  subtitle: 'Všechna pole s * jsou povinná.'
   contact_fields:
-    firstName: First Name
-    lastName: Last Name
-    companyName: Company Name
+    firstName: Jméno
+    lastName: Příjmení
+    companyName: Název společnosti
     email: E-mail
   fields:
-    - name: Product Category
+    - name: Kategorie produktu
       type: select
       options:
-        - Inflatable Pools
-        - Portable Hot Tubs
-        - Thermal Cover
-        - Pool Accessory
-        - Custom OEM/ODM
-    - name: Application
+        - Nafukovací bazény
+        - Přenositelné vířivé vany
+        - Termokryt
+        - Příslušenství bazénů
+        - Zakázkové OEM/ODM
+    - name: Aplikace
       type: select
       options:
-        - Backyard / Family
-        - Resort & Hospitality
-        - Therapy & Rehabilitation
-        - Fire & Rescue Training
-        - Municipal / Institutional
-        - OEM / Private Label
-        - Personal / Recreational
-        - Other
-    - name: Quantity
+        - Zahrada / Rodina
+        - Resorty a hotelnictví
+        - Terapie a rehabilitace
+        - Trénink požární a záchranné služby
+        - Obecní / Institucionální
+        - OEM / Private label
+        - Osobní / Rekreační
+        - Jiné
+    - name: Množství
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: např. 50 kusů
+    - name: Cílový trh
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: např. Evropa, Severní Amerika, Blízký východ
+    - name: Země dodání
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Material Preference
+      placeholder: např. Itálie, SAE, USA, Austrálie
+    - name: Preference materiálu
       type: select
       options:
-        - No Preference
-        - Marine-Grade PVC (1100 dtex)
-        - Drop-Stitch Core
-        - EVA Foam Padding
-    - name: Filtration & Pump Requirement
+        - Bez preference
+        - Mořské PVC (1100 dtex)
+        - Jádro drop-stitch
+        - EVA pěnová výplň
+    - name: Požadavek na filtraci a pumpu
       type: text
-      placeholder: e.g. standard filtration package, electric pump, custom colors
-    - name: Customization Required
+      placeholder: např. standardní filtrační sestava, elektrická pumpa, vlastní barvy
+    - name: Požadované přizpůsobení
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: např. vlastní barvy, branding/logo, obaly, speciální osazení
+    - name: Časový harmonogram
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: např. dodání do 90 dnů
+    - name: Další požadavky
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements — include reference drawings, specifications, or links if available
-    - name: Upload Specification
+      placeholder: Popište svou aplikaci, technické specifikace nebo jakékoli zvláštní požadavky — přiložte referenční výkresy, specifikace nebo odkazy, pokud jsou k dispozici
+    - name: Nahrát specifikaci
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, DWG, DXF)
-    - name: Upload Logo / Artwork
+      placeholder: Nahrajte svůj specifikační list, výkres nebo referenční dokument (PDF, DWG, DXF)
+    - name: Nahrát logo / grafiku
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
+      placeholder: Nahrajte své logo nebo grafiku pro zakázkový branding (AI, EPS, PNG)
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our sales team and we will respond within 24 hours.'
+  title: 'Raději e-mail?'
+  subtitle: 'Pošlete svůj dotaz přímo našemu prodejnímu týmu a odpovíme do 24 hodin.'
   actions:
     - variant: primary
-      text: Email us directly
+      text: Napište nám přímo
       href: /contact/

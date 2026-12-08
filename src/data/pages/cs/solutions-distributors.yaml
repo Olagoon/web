@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'Partnerský program velkoobchodní distribuce bazénů | {SITE}'
+  description: 'Připojte se ke globální distribuční síti velkoobchodu s bazény OLagoon. Exkluzivní území, kompletní portfolio nafukovacích bazénů, konkurenceschopné velkoobchodní ceny a vyhrazená správa účtů ve více než 50 zemích.'
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: 'Distributoři'
+  title: 'Připojte se k naší globální<br />distribuční síti'
+  subtitle: 'Partnerský program velkoobchodní distribuce bazénů s exkluzivními územími, kompletním portfoliem nafukovacích bazénů a špičkovou podporou. OLagoon dodává do více než 50 zemí — hledáme zavedené distributory outdoorového a volnočasového sortimentu.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: 'Setkání designérského a inženýrského týmu bazénů OLagoon'
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: 'Co distributoři získávají'
+  subtitle: 'Vše, co potřebujete k úspěchu na vašem trhu.'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'Práva k exkluzivnímu území'
+    - 'Kompletní produktový katalog (bazény, příslušenství, náhradní díly)'
+    - 'Konkurenceschopné velkoobchodní ceny'
+    - 'Marketingové a prodejní materiály (přeložené)'
+    - 'Školicí program (produkt, prodej, údržba)'
+    - 'Podpora na obchodních veletrzích'
+    - 'Vzorkový program'
+    - 'Možnost drop-shippingu'
+    - 'Vyhrazený manažer distributorského účtu'
+    - 'Platební podmínky 45–60 dní'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: 'Současná distribuce'
+  subtitle: 'OLagoon v současnosti obsluhuje tyto trhy přímo.'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
-    - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
-    - name: Oceania
-      countries: 'Australia, New Zealand'
-    - name: Africa
-      countries: 'South Africa, Morocco'
+    - name: 'Evropa'
+      countries: 'Francie, Německo, Velká Británie, Španělsko, Itálie, Nizozemsko, Švédsko, Norsko, Polsko, Řecko'
+    - name: 'Asie'
+      countries: 'Japonsko, Jižní Korea, Čína, Thajsko, Singapur'
+    - name: 'Blízký východ'
+      countries: 'SAE, Saúdská Arábie'
+    - name: 'Amerika'
+      countries: 'USA, Kanada, Brazílie, Mexiko'
+    - name: 'Oceánie'
+      countries: 'Austrálie, Nový Zéland'
+    - name: 'Afrika'
+      countries: 'Jihoafrická republika, Maroko'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'Připraveni stát se distributorem?'
+  subtitle: 'Podejte si přihlášku do našeho distributorského programu nebo si stáhněte naši informační sadu pro distributory.'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'Přihlásit se do distributorského programu'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'Stáhnout sadu pro distributory'
       href: '/resources/download-catalog/'
       variant: 'secondary'

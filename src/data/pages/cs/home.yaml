@@ -1,168 +1,171 @@
 meta:
-  title: OLagoon Drop-Stitch Inflatable Pools | Your Backyard Lagoon, Engineered Like a Yacht
+  title: Nafukovací bazény OLagoon se strukturou drop-stitch | Vaše zahradní laguna, postavená jako jachta
   description: >-
-    OLagoon drop-stitch inflatable pools bring yacht-grade engineering to your backyard — rigid
-    20 cm walls at 5–6 PSI, integrated sand filtration, and 15-minute inflation. Three sizes from
-    2 m to 5 m, shipped free in the contiguous US.
+    Nafukovací bazény OLagoon se strukturou drop-stitch přinášejí na vaši zahradu inženýrství na
+    úrovni jachet — tuhé 20cm stěny při 5–6 PSI, integrovanou pískovou filtraci a nafouknutí za
+    15 minut. Tři velikosti od 2 m do 5 m, doprava zdarma po souvislém území USA.
   keywords:
-    - drop-stitch inflatable pool
-    - inflatable pool
-    - backyard inflatable pool
-    - plunge pool
-    - family pool
-    - portable swimming pool
-    - rigid inflatable pool
+    - nafukovací bazén se strukturou drop-stitch
+    - nafukovací bazén
+    - zahradní nafukovací bazén
+    - kupelový bazén
+    - rodinný bazén
+    - přenosný bazén
+    - tuhý nafukovací bazén
 hero:
-  tagline: Drop-Stitch Inflatable Pools
-  title: Your Backyard Lagoon, Engineered Like a Yacht.
-  slogan: Rigid at 5–6 PSI. Ready in an afternoon.
+  tagline: Nafukovací bazény se strukturou drop-stitch
+  title: Vaše zahradní laguna, postavená jako jachta.
+  slogan: Tuhý při 5–6 PSI. Připraven za jedno odpoledne.
   subtitle: >-
-    OLagoon pools inflate to yacht-tender pressure with 20 cm sit-on walls, integrated sand
-    filtration, and none of the digging, permits, or five-figure budgets of a built-in pool.
+    Bazény OLagoon se nafouknou na tlak jachtových člunů — s 20cm stěnami, na které se dá sedět,
+    integrovanou pískovou filtrací a bez veškerého kopání, stavebních povolení a pětimístných
+    rozpočtů vestavěného bazénu.
   bullets:
-    - 5–6 PSI drop-stitch walls
-    - 20 cm sit-on rigid walls
-    - 15-minute inflation
-    - 2-year structural warranty
+    - stěny drop-stitch na 5–6 PSI
+    - 20cm tuhé stěny na sezení
+    - nafouknutí za 15 minut
+    - 2letá strukturální záruka
   actions:
     - variant: primary
-      text: Explore the Pools
+      text: Prozkoumat bazény
       href: /products/
-    - text: Find Your Size
+    - text: Najděte svou velikost
       href: /size-guide/
-    - text: Why OLagoon
+    - text: Proč OLagoon
       href: /about/
   image:
     src: /images/olagoon/hero/pool-lagoon-hero.webp
-    alt: An OLagoon drop-stitch inflatable pool set up on a sunny backyard lawn
+    alt: Nafukovací bazén OLagoon se strukturou drop-stitch postavený na slunečném trávníku zahrady
 collection:
-  tagline: The Pool Collection
-  title: Three Lagoons. Pick Your Size.
+  tagline: Kolekce bazénů
+  title: Tři laguny. Vyberte si svou velikost.
   subtitle: >-
-    From a two-person plunge to a 5-metre party lagoon — the same drop-stitch engineering and
-    rigid walls, in three footprints.
+    Od dvoumístného kupelového bazénu po pětimetrovou party lagunu — stejné drop-stitch
+    inženýrství a tuhé stěny ve třech půdorysech.
   cta:
-    text: Compare All Models
+    text: Porovnat všechny modely
     href: /products/compare/
 who_we_serve:
-  tagline: Which Lagoon Fits?
-  title: Find the Pool That Fits Your Backyard
-  subtitle: Start with your space and who is swimming — every OLagoon pool shares the same yacht-grade core.
+  tagline: Která laguna vám sedne?
+  title: Najděte bazén, který padne na vaši zahradu
+  subtitle: >-
+    Začněte prostorem a tím, kdo se bude koupat — každý bazén OLagoon má stejné jádro na úrovni
+    jachet.
   items:
-    - title: Small Patios & Cold Plunges
-      keywords: plunge pool, compact inflatable pool, cold plunge
+    - title: Malé terasy a studené koupele
+      keywords: kupelový bazén, kompaktní nafukovací bazén, studená koupel
       description: >-
-        A 2 m × 1.5 m plunge pool with sit-on walls — big enough for two, small enough for a
-        patio, deck, or garden corner.
+        Kupelový bazén 2 m × 1,5 m se stěnami na sezení — dost velký pro dva, dost malý pro
+        terasu, palubu nebo kout zahrady.
       icon: tabler:ripple
-      cta: View the Compact Plunge
+      cta: Zobrazit Compact Plunge
       link: /products/compact-plunge/
-    - title: Family Backyards
-      keywords: family pool, kids pool, backyard swimming
+    - title: Rodinné zahrady
+      keywords: rodinný bazén, dětský bazén, koupání na zahradě
       description: >-
-        The best-selling 3 m × 2 m family pool — real swimming for 4–6 people, filtered water,
-        and walls the adults can sit on.
+        Nejprodávanější rodinný bazén 3 m × 2 m — skutečné plavání pro 4–6 osob, filtrovaná voda
+        a stěny, na které se dospělí mohou posadit.
       icon: tabler:users
-      cta: View the Family Oasis
+      cta: Zobrazit Family Oasis
       link: /products/family-oasis/
-    - title: Full-Size Entertaining
-      keywords: party pool, large inflatable pool, 5m pool
+    - title: Zábava v plné velikosti
+      keywords: party bazén, velký nafukovací bazén, bazén 5 m
       description: >-
-        A flagship 5 m × 2.5 m lagoon for pool parties and entertaining — space for 8–10
-        swimmers and the whole summer crew.
+        Vlajková laguna 5 m × 2,5 m pro pool party a posezení s přáteli — prostor pro 8–10 plavců
+        a celou letní partu.
       icon: tabler:beach
-      cta: View the Grand Lagoon
+      cta: Zobrazit Grand Lagoon
       link: /products/grand-lagoon/
 business_solutions:
-  tagline: Engineered Like a Yacht
-  title: Yacht-Grade Construction, Backyard-Sized
+  tagline: Inženýrství jako u jachet
+  title: Konstrukce na úrovni jachet, velikost zahrady
   subtitle: >-
-    The same drop-stitch technology that keeps yacht tenders rigid at sea keeps OLagoon walls
-    ruler-straight in your garden.
+    Stejná technologie drop-stitch, díky které zůstávají jachtové čluny tuhé na moři, drží stěny
+    OLagoon dokonale rovné ve vaší zahradě.
   items:
-    - title: High-Density Drop-Stitch Core
+    - title: Vysoce husté jádro drop-stitch
       description: >-
-        Thousands of polyester threads lock the top and bottom PVC layers together, so the pool
-        runs hard at 5–6 PSI without bulging.
+        Tisíce polyesterových vláken spojují horní a spodní PVC vrstvu, takže bazén zůstává tuhý
+        při 5–6 PSI bez vyklenutí.
       icon: tabler:grid-dots
-    - title: 20 cm Sit-On Walls
+    - title: 20cm stěny na sezení
       description: >-
-        Rigid, flat-topped walls rated for seated adults — benches built into the pool, not
-        sagging vinyl rings.
+        Tuhé stěny s plochým horním okrajem dimenzované pro sedící dospělé — lavičky zabudované
+        v bazénu, nikoli povislé vinylové prstence.
       icon: tabler:layout-navbar
-    - title: Integrated Filtration
+    - title: Integrovaná filtrace
       description: >-
-        Matched plumbing ports accept the OLagoon sand-filter pump, keeping thousands of litres
-        clear all season without cartridge refills.
+        Přizpůsobená potrubní hrdla přijímají pískové filtrální čerpadlo OLagoon a udržují tisíce
+        litrů čisté vody celou sezónu bez výměny kazet.
       icon: tabler:filter
-    - title: Tested Before It Ships
+    - title: Testováno před odesláním
       description: >-
-        Every pool is pressure-tested and inspected before packing, and backed by a 2-year
-        structural warranty.
+        Každý bazén projde před zabalením tlakovou zkouškou a kontrolou a je kryt 2letou
+        strukturální zárukou.
       icon: tabler:shield-check
 proof_points:
-  title: Numbers That Hold Water
-  subtitle: Engineering and quality you can verify — on the label and in the backyard.
+  title: Čísla, která drží vodu
+  subtitle: Inženýrství a kvalita, které můžete ověřit — na štítku i na zahradě.
   items:
     - metric: 5–6 PSI
-      label: Operating Pressure
-      detail: Yacht-tender pressure class
+      label: Provozní tlak
+      detail: Třída tlaku jachtových člunů
     - metric: 20 cm
-      label: Rigid Wall Thickness
-      detail: Straight, sit-on strong
+      label: Tloušťka tuhé stěny
+      detail: Rovná, odolná na sezení
     - metric: 15 min
-      label: Setup Time
-      detail: Unroll, inflate, fill
-    - metric: 2-year
-      label: Structural Warranty
-      detail: On every pool
+      label: Čas přípravy
+      detail: Rozložte, nafoukněte, napusťte
+    - metric: 2letá
+      label: Strukturální záruka
+      detail: Na každý bazén
 accessories:
-  tagline: Pool Essentials
-  title: Everything Your Lagoon Needs
+  tagline: Bazénové nezbytnosti
+  title: Vše, co vaše laguna potřebuje
   subtitle: >-
-    Filtration, heat retention, base protection, and safe entry — designed to pair with every
-    OLagoon pool.
+    Filtrace, udržení tepla, ochrana podkladu a bezpečný vstup — navrženo tak, aby ladilo s
+    každým bazénem OLagoon.
 faqs:
-  title: Backyard Pool FAQs
-  subtitle: Common questions from OLagoon owners about setup, care, and storage.
+  title: Časté otázky k zahradnímu bazénu
+  subtitle: Běžné otázky majitelů OLagoon ohledně instalace, péče a uskladnění.
   items:
-    - q: How long does setup take?
+    - q: Jak dlouho trvá instalace?
       a: >-
-        About 15 minutes to inflate with the electric pump, then 1–3 hours to fill depending on
-        your water pressure. No tools, no professional installation — unroll, inflate, connect
-        the filter, and fill with a garden hose.
-    - q: How rigid are the walls really?
+        Nafouknutí s elektrickou pumpou trvá asi 15 minut, poté 1–3 hodiny napouštění v
+        závislosti na tlaku vody. Žádné nářadí, žádná profesionální montáž — rozložte, nafoukněte,
+        připojte filtraci a napusťte zahradní hadicí.
+    - q: Jak tuhé jsou stěny doopravdy?
       a: >-
-        OLagoon pools run at 5–6 PSI — the same pressure class as inflatable yacht tenders.
-        Thousands of drop-stitch threads lock the wall layers together, so the 20 cm walls stay
-        ruler-straight and adults can sit on the edge.
-    - q: What does maintenance involve?
+        Bazény OLagoon pracují při 5–6 PSI — stejné třídě tlaku jako nafukovací jachtové čluny.
+        Tisíce drop-stitch vláken spojují vrstvy stěn, takže 20cm stěny zůstávají dokonale rovné
+        a dospělí se mohou posadit na okraj.
+    - q: Co zahrnuje údržba?
       a: >-
-        The sand-filter pump circulates and cleans the water; backwash it about once a week with
-        the 6-way valve. Keep the thermal cover on between swims to keep debris out. The filter
-        sand lasts about 5 seasons — no cartridge refills.
-    - q: Can I leave it up all summer?
+        Pískové filtrální čerpadlo obíhá a čistí vodu; přibližně jednou týdně proveďte zpětný
+        proplach pomocí 6cestného ventilu. Mezi koupáním držte tepelnou krytinu, aby se do vody
+        nedostaly nečistoty. Filtrační písek vydrží asi 5 sezón — žádná výměna kazet.
+    - q: Může bazén stát celé léto?
       a: >-
-        Yes. The UV-resistant PVC fabric is rated for full-season exposure. Use the included
-        ground mat on any surface, keep filtration running, and cover the pool overnight to
-        retain warmth and keep it clean.
-    - q: What surface can it go on?
+        Ano. UV odolná PVC tkanina je dimenzovaná na vystavení po celou sezónu. Na jakémkoli
+        povrchu použijte přiloženou podložku, nechte filtraci běžet a přes noc bazén zakryjte,
+        aby si udržel teplo a čistotu.
+    - q: Na jaký povrch bazén položit?
       a: >-
-        Any firm, level surface — lawn, pavers, or a concrete pad. Remove stones and sharp
-        objects first and lay the protective ground mat underneath. Filled pools are heavy, so
-        confirm decks are rated for a similar water volume.
-    - q: What happens in winter?
+        Na jakýkoli pevný a rovný povrch — trávník, dlažbu nebo betonovou plochu. Nejprve
+        odstraňte kameny a ostré předměty a položte ochrannou podložku. Naplněný bazén je těžký,
+        proto se u dřevěných teras přesvědčete, že jsou dimenzované na podobný objem vody.
+    - q: Co se stane v zimě?
       a: >-
-        Drain, deflate, and fold the pool into its storage bag for indoor storage. That is the
-        point of drop-stitch: a full-size pool that packs into a box and comes back next summer.
+        Bazén vypusťte, spusťte vzduch a složte jej do úložné tašky pro uskladnění v interiéru.
+        To je podstata drop-stitch: celý bazén se vejde do krabice a příští léto se vrátí.
 cta:
-  title: Ready to Build Your Backyard Lagoon?
+  title: Připraveni postavit si svou zahradní lagunu?
   subtitle: >-
-    Pick your size, add filtration, and be swimming this weekend — free shipping in the
-    contiguous US.
+    Vyberte velikost, přidejte filtraci a o víkendu se už koupejte — doprava zdarma po souvislém
+    území USA.
   actions:
     - variant: primary
-      text: Become a Dealer
+      text: Staňte se dealerem
       href: /oem-odm-manufacturer/
-    - text: Contact Us
+    - text: Kontaktujte nás
       href: /contact/

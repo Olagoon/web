@@ -1,26 +1,26 @@
 meta:
-  title: 'pool Guides — Buy, Choose, Practice | {SITE}'
-  description: 'OLagoon pool guides: how to buy, choose, and set up inflatable pools. Sizing, materials, and expert tips for beginners and pros.'
+  title: 'Průvodci bazény — nákup, výběr, praxe | {SITE}'
+  description: 'Průvodci OLagoon: jak kupovat, vybírat a instalovat nafukovací bazény. Rozměry, materiály a odborné tipy pro začátečníky i profesionály.'
   keywords:
-    - 'pool buying guide'
-    - 'how to choose pool'
-    - 'pool sizing guide'
-    - 'inflatable pool tips'
+    - 'průvodce nákupem bazénu'
+    - 'jak vybrat bazén'
+    - 'průvodce velikostí bazénu'
+    - 'tipy pro nafukovací bazény'
 hero:
-  tagline: Guides
-  title: New to pool?
-  subtitle: Practical guides to help you choose, use, and enjoy inflatable pools.
+  tagline: Průvodci
+  title: 'Začínáte s bazénem?'
+  subtitle: Praktičtí průvodci, kteří vám pomohou vybírat, používat a užívat si nafukovací bazény.
 
 size_guide:
-  tagline: Size & Specs
-  title: Find the Right Size for Your Needs
-  desc: Compare pool dimensions, water capacity, and recommended uses. Whether you need a compact plunge, a family pool, or a grand swim lounge — our size guide helps you choose the right fit.
-  link_label: 'Full size guide with product specs →'
+  tagline: Velikost a specifikace
+  title: Najděte správnou velikost pro své potřeby
+  desc: Porovnejte rozměry bazénů, objem vody a doporučené využití. Ať potřebujete kompaktní kupelový bazén, rodinný bazén nebo velký plavecký salonní bazén — náš průvodce velikostí vám pomůže vybrat správné řešení.
+  link_label: 'Kompletní průvodce velikostí se specifikacemi produktů →'
   link: /size-guide/
   cards:
-    - title: pools
-      desc: Choose size based on your household and intended use. Larger pools (3 m+) fit the whole family. Compact models (2 m) fit patios and small gardens.
-    - title: Large Family Pools
-      desc: Grand Lagoon (5 m × 2.5 m) for real lap swimming and full-family use. Always check your available space and water capacity.
-    - title: All-Around pools
-      desc: Choose size by household and use. Family Oasis (3 m × 2 m) balances play space and backyard footprint. Versatile for recreation and fitness.
+    - title: Bazény
+      desc: Velikost volte podle své domácnosti a zamýšleného využití. Větší bazény (3 m+) pojmou celou rodinu. Kompaktní modely (2 m) se hodí na terasy a malé zahrady.
+    - title: Velké rodinné bazény
+      desc: Grand Lagoon (5 m × 2,5 m) pro skutečné plavání délek a využití celou rodinou. Vždy si ověřte dostupný prostor a objem vody.
+    - title: Univerzální bazény
+      desc: Velikost volte podle domácnosti a využití. Family Oasis (3 m × 2 m) vyvažuje prostor pro hru a záběr na zahradě. Univerzální pro rekreaci i fitness.

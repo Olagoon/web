@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'Značka OLagoon — bazénové inženýrství a partnerství | {SITE}'
+  description: 'OLagoon: značka nafukovacích bazénů partnerující s volnočasovými značkami, distributory, plaveckými kluby a firmami prostřednictvím co-branded kolekcí, private labelu a programů distribuce v jednotlivých zemích.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'značka OLagoon'
+    - 'značka nafukovacích bazénů'
+    - 'čínský výrobce bazénů'
 hero:
-  tagline: Brand
+  tagline: Značka
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Výkon z oceánu pro každého surfaře
+  cta: Prozkoumat vybavení →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Prozkoumat bazény
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Pozice
+  subtitle: Výkon z oceánu pro každého surfaře
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Produkty
+  cta: Všechny produkty →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: Globálně
+  title: Dostupné v {count} regionech
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: Sociální sítě
+  title: Co surfaři čtou
+  read_guide: Přečíst průvodce →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Začněte svou oceánskou cestu
+  subtitle: Každý produkt s certifikací CE. Se zárukou. Postavené pro skutečné zahrady.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: O značce {BRAND}

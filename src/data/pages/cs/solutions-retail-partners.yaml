@@ -1,103 +1,103 @@
 meta:
-  title: 'Pool Wholesale & Retail Partner Program | {SITE}'
-  description: 'Pool wholesale partner program for retailers and garden centres. Full product line, dropshipping options, competitive wholesale margins from 20–35%, and low MOQ to start.'
+  title: 'Velkoobchod s bazény a partnerský program pro maloobchod | {SITE}'
+  description: 'Velkoobchodní partnerský program s bazény pro maloobchodníky a zahradní centra. Kompletní produktová řada, možnosti dropshippingu, konkurenceschopné velkoobchodní marže 20–35 % a nízké MOQ na start.'
 
 hero:
-  tagline: Retail Partners
-  title: 'Sell Premium Inflatable Pools<br />With Margins That Work'
-  subtitle: 'Become an OLagoon retail partner — carry the fastest-growing inflatable pool brand in your market with full wholesale pricing, dropshipping, professional marketing materials, and dedicated support.'
+  tagline: 'Maloobchodní partneři'
+  title: 'Prodávejte prémiové nafukovací bazény<br />s maržemi, které fungují'
+  subtitle: 'Staňte se maloobchodním partnerem OLagoon — nabízejte nejrychleji rostoucí značku nafukovacích bazénů na vašem trhu s kompletními velkoobchodními cenami, dropshippingem, profesionálními marketingovými materiály a vyhrazenou podporou.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools displayed in a retail store
+    alt: 'Bazény OLagoon vystavené v maloobchodním obchodě'
 
 margin_section:
-  title: 'Retail Margins & MOQ'
-  subtitle: 'Wholesale pricing tiers designed for retail profitability.'
+  title: 'Maloobchodní marže a MOQ'
+  subtitle: 'Velkoobchodní cenové úrovně navržené pro maloobchodní ziskovost.'
   items:
-    - tier: 'Basic Partner'
-      discount: '20%'
-      moq: '500 units/yr'
-      margin_note: '~$200–350 profit per pool'
+    - tier: 'Základní partner'
+      discount: '20 %'
+      moq: '500 ks/rok'
+      margin_note: '~200–350 $ zisku na bazén'
       features:
-        - 'Access to full product line'
-        - 'Marketing materials package'
-        - 'Email support'
-        - 'Product catalog access'
-    - tier: 'Premium Partner'
-      discount: '30%'
-      moq: '2,000+ units/yr'
-      margin_note: '~$350–650 profit per pool'
+        - 'Přístup k celé produktové řadě'
+        - 'Balíček marketingových materiálů'
+        - 'E-mailová podpora'
+        - 'Přístup k produktovému katalogu'
+    - tier: 'Prémiový partner'
+      discount: '30 %'
+      moq: '2 000+ ks/rok'
+      margin_note: '~350–650 $ zisku na bazén'
       features:
-        - 'Dedicated account manager'
-        - 'Exclusive territory protection'
-        - 'Custom marketing support'
-        - 'First access to new products'
-        - 'Staff training sessions'
-    - tier: 'Flagship Partner'
-      discount: '35%+'
-      moq: '5,000+ units/yr'
-      margin_note: '~$650–1,200+ profit per pool'
+        - 'Vyhrazený manažer účtu'
+        - 'Ochrana exkluzivního území'
+        - 'Zakázková marketingová podpora'
+        - 'První přístup k novým produktům'
+        - 'Školicí seance pro personál'
+    - tier: 'Vlajkový partner'
+      discount: '35 %+'
+      moq: '5 000+ ks/rok'
+      margin_note: '~650–1 200+ $ zisku na bazén'
       features:
-        - 'Co-branded marketing campaigns'
-        - 'In-store display support'
-        - 'On-site staff training'
-        - 'Joint social media promotions'
-        - 'Priority production allocation'
+        - 'Společné marketingové kampaně s ko-brandováním'
+        - 'Podpora prezentace v prodejně'
+        - 'Osobní školení personálu'
+        - 'Společné propagace na sociálních sítích'
+        - 'Přednostní alokace výroby'
 
 product_line:
-  title: Complete Product Line
-  subtitle: 'A pool for every customer who walks through your door.'
+  title: 'Kompletní produktová řada'
+  subtitle: 'Bazén pro každého zákazníka, který vejde do vašich dveří.'
   items:
-    - name: The Compact Plunge
-      description: 'Entry price point — small patios and couples'
-    - name: The Family Oasis
-      description: 'Best seller — the volume driver for most stores'
-    - name: The Grand Lagoon
-      description: 'Premium statement piece — higher margin'
-    - name: Sand-Filter Pumps
-      description: 'Essential attachment — bundles with every pool'
-    - name: Covers & Ground Mats
-      description: 'Care add-ons with high attach rates'
-    - name: Entry Steps
-      description: 'Family safety upsell with strong margins'
+    - name: 'Compact Plunge'
+      description: 'Vstupní cenová hladina — malé terasy a páry'
+    - name: 'Family Oasis'
+      description: 'Nejprodávanější — motor objemu prodeje pro většinu prodejen'
+    - name: 'Grand Lagoon'
+      description: 'Prémiový kus s působivým dojmem — vyšší marže'
+    - name: 'Čerpadla s pískovou filtrací'
+      description: 'Esenciální příslušenství — balí se s každým bazénem'
+    - name: 'Kryty a podložky'
+      description: 'Doplňky péče s vysokou mírou přikupování'
+    - name: 'Vstupní schůdky'
+      description: 'Rodinný bezpečnostní upsell se silnými maržemi'
 
 catalog:
-  title: Retail Partner Resources
-  subtitle: 'Download our comprehensive retail partner kit.'
+  title: 'Zdroje pro maloobchodní partnery'
+  subtitle: 'Stáhněte si náš komplexní balíček pro maloobchodní partnery.'
   items:
-    - name: '2026 Product Catalog'
-      desc: 'Full lineup with specs, pricing, and ordering information'
+    - name: 'Produktový katalog 2026'
+      desc: 'Kompletní nabídka se specifikacemi, cenami a informacemi k objednávání'
       icon: 'tabler:file-text'
       link: '/resources/download-catalog/'
-    - name: 'Retail Partner Guide'
-      desc: 'Margin calculator, merchandising tips, and best practices'
+    - name: 'Průvodce maloobchodním partnerem'
+      desc: 'Kalkulačka marží, tipy pro merchandising a osvědčené postupy'
       icon: 'tabler:book'
       link: '/resources/download-catalog/'
-    - name: 'Marketing Asset Pack'
-      desc: 'Hi-res product photos, lifestyle images, and POS materials'
+    - name: 'Balíček marketingových podkladů'
+      desc: 'Produktové fotografie ve vysokém rozlišení, lifestyle snímky a materiály pro prodejní místa'
       icon: 'tabler:photo'
       link: '/media/'
 
 support:
-  title: Retail Partner Support
-  subtitle: 'Everything you need to sell confidently.'
+  title: 'Podpora maloobchodních partnerů'
+  subtitle: 'Vše, co potřebujete k sebevědomému prodeji.'
   items:
-    - 'High-res product images (professional photography)'
-    - 'Lifestyle photos for social media, website, and catalog'
-    - 'Marketing materials — posters, shelf talkers, banners'
-    - 'Product training videos for staff education'
-    - 'Social media content pack (weekly posts)'
-    - 'SEO-optimized product descriptions'
-    - 'Dropshipping option available — no inventory risk'
-    - 'Net 30 payment terms'
+    - 'Produktové fotografie ve vysokém rozlišení (profesionální fotografie)'
+    - 'Lifestyle fotografie pro sociální sítě, web a katalog'
+    - 'Marketingové materiály — plakáty, cenovky, bannery'
+    - 'Produktová školicí videa pro vzdělávání personálu'
+    - 'Balíček obsahu pro sociální sítě (týdenní příspěvky)'
+    - 'SEO optimalizované produktové popisy'
+    - 'Možnost dropshippingu — žádné riziko inventáře'
+    - 'Platební podmínky 30 dní'
 
 cta:
-  title: 'Ready to become an OLagoon retail partner?'
-  subtitle: 'Apply for partnership or download our retail catalog to get started.'
+  title: 'Připraveni stát se maloobchodním partnerem OLagoon?'
+  subtitle: 'Podejte si přihlášku o partnerství nebo si stáhněte náš maloobchodní katalog.'
   actions:
-    - text: 'Apply for Partnership'
+    - text: 'Žádat o partnerství'
       href: '/contact/?partner=retail'
       variant: 'primary'
-    - text: 'Download Retail Catalog'
+    - text: 'Stáhnout maloobchodní katalog'
       href: '/resources/download-catalog/'
       variant: 'secondary'
