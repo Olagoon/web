@@ -1,52 +1,52 @@
 meta:
-  title: 'Manufacturing Process — From Raw Material to Pool | {SITE}'
-  description: 'From raw material to backyard-ready pool: every step of the OLagoon manufacturing process under our control, from cutting and welding to testing.'
+  title: 'Výrobný proces — od suroviny po bazén | {SITE}'
+  description: 'Od suroviny po bazén pripravený na záhradu: každý krok výrobného procesu OLagoon pod našou kontrolou, od strihu a zvárania po testovanie.'
   keywords:
-    - 'pool manufacturing process'
-    - 'inflatable pools factory'
-    - 'inflatable pool production steps'
-    - 'pvc welding pool'
+    - 'výrobný proces bazénov'
+    - 'továreň na nafukovacie bazény'
+    - 'výrobné kroky nafukovacích bazénov'
+    - 'zváranie pvc bazénov'
 hero:
-  tagline: Process
-  title: Manufacturing Process
-  subtitle: From raw material to backyard-ready pool — every step under our control
-  back_label: Back to Factory
+  tagline: Proces
+  title: Výrobný proces
+  subtitle: Od suroviny po bazén pripravený na záhradu — každý krok pod našou kontrolou
+  back_label: Späť na továreň
   back_link: /factory/
 
-intro: Unlike brands that outsource production to third-party factories, OLagoon owns and operates its entire manufacturing chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom requirements, and deliver consistent product quality batch after batch. Here is how a pool is built in our facility.
+intro: Na rozdiel od značiek, ktoré outsourcingujú výrobu tretím stranám, OLagoon vlastní a prevádzkuje celý svoj výrobný reťazec. Táto vertikálna integrácia nám umožňuje udržiavať prísnu kontrolu kvality v každej fáze, rýchlo reagovať na zakázkové požiadavky a dodávať konzistentnú kvalitu produktu šaržu za šaržou. Takto sa v našom závode staví bazén.
 
 steps:
   - step: '01'
-    title: Material Receipt & Inspection
-    description: Every incoming batch of PVC fabric, drop-stitch material, EVA foam, and hardware is inspected against specification. Fabric samples are tested for tensile strength, thickness uniformity, and UV resistance before release to production. Non-conforming materials are quarantined and returned.
-    duration: 1–2 days
+    title: Príjem a kontrola materiálu
+    description: Každá prichádzajúca šarža tkaniny PVC, materiálu drop-stitch, EVA peny a kovaní sa kontroluje voči špecifikácii. Vzorky tkanív sa pred uvoľnením do výroby testujú na pevnosť v ťahu, rovnomernosť hrúbky a UV odolnosť. Nevyhovujúce materiály končia v karanténe a vracajú sa.
+    duration: 1–2 dni
   - step: '02'
-    title: Automatic PVC Cutting
-    description: Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by pool model and chamber, then bundled for transfer to the welding workshop.
-    duration: 2–4 hours per pool kit
+    title: Automatický strih PVC
+    description: Schválené tkaniny sa pokladajú na automatický CNC strihací stroj a strihajú s presnosťou pod milimeter. Počítačovo optimalizované rozloženie umiestňuje diely tak, aby minimalizovalo odpad — zvyčajne pod 5 %. Vystrihnuté diely sa označujú podľa modelu bazéna a komory a viažu sa na presun do zvaracej dielne.
+    duration: 2–4 hodiny na sadu bazéna
   - step: '03'
-    title: Chamber Heat Sealing & Welding
-    description: Panels are tacked and bonded using heat sealing machines with hot-air welding at controlled temperatures of 200–300 °C. Main seams are reinforced with RF dielectric welding for airtight, high-strength joints. Completed chambers are inflated to 1.5× working pressure for 30-minute air-retention validation.
-    duration: 1–2 days per pool
+    title: Tepelné utesňovanie a zváranie komôr
+    description: Diely sa pripevňujú a spájajú na strojoch tepelného utesňovania s horúcovzdušným zváraním pri riadených teplotách 200–300 °C. Hlavné švy sa zosilňujú VF dielektrickým zváraním pre vzduchotesné spoje s vysokou pevnosťou. Hotové komory sa nafukujú na 1,5násobok pracovného tlaku na 30minutové overenie udržania vzduchu.
+    duration: 1–2 dni na bazén
   - step: '04'
-    title: Pool Printing & Decoration
-    description: Pool wall graphics are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and sealed for UV and abrasion resistance.
-    duration: 1–2 days
+    title: Tlač a dekorácia bazénov
+    description: Grafika stien bazénov sa aplikuje digitálnou tlačou pre plnofarebné dizajny vo foto kvalite a sietotlačou pre odolné logá a opakujúce sa vzory. Tlače sa vytvrdzujú a utesňujú pre odolnosť voči UV žiareniu a oderu.
+    duration: 1–2 dni
   - step: '05'
-    title: Final Assembly & Fitting
-    description: Pools are fitted on the assembly line with valves, fittings, and accessories. Each unit follows a 100-point assembly checklist with mandatory sign-off at each stage.
-    duration: 2–4 days
+    title: Finálna montáž a osadenie
+    description: Bazény sa na montážnej linke osadzujú ventilmi, hrdlami a príslušenstvom. Každý kus nasleduje 100bodovú montážnu checklistu s povinným podpisom v každej fáze.
+    duration: 2–4 dni
   - step: '06'
-    title: Quality Testing & Inspection
-    description: 'Every completed pool undergoes mandatory quality gate: chamber air-retention test, hardware function check, fastener torque verification, and cosmetic inspection. Custom and prototype builds also receive full-water trials covering stability and structural integrity.'
-    duration: 1–2 days
+    title: Testovanie a kontrola kvality
+    description: 'Každý dokončený bazén podstupuje povinnú kvalitatívnu bránu: test udržania vzduchu komôr, kontrolu funkcie kovaní, overenie utahovacích momentov a kontrolu vzhľadu. Zakázkové a prototypové kusy rovnako absolvujú plné vodné skúšky zahŕňajúce stabilitu a konštrukčnú integritu.'
+    duration: 1–2 dni
   - step: '07'
-    title: Packing & Shipping
-    description: Pools are deflated, folded per procedure, packed in heavy-duty woven bags or plywood crates, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.
-    duration: 1 day
+    title: Balenie a expedícia
+    description: Bazény sa vypustia, zložia podľa postupu, zabalia do odolných tkaných vriec alebo preglejkových debien a naložia na expedíciu. Každý balík je označený modelom, sériovým číslom a destináciou. S prepravcami koordinujeme kontajnerové zásielky FCL a LCL po celom svete.
+    duration: 1 deň
 
 cta:
-  title: See our equipment and machinery
-  desc: Explore the industrial-grade equipment behind every OLagoon pool.
-  label: View equipment →
+  title: Pozrite sa na naše vybavenie a stroje
+  desc: Preskúmajte priemyselné vybavenie, ktoré stojí za každým bazénom OLagoon.
+  label: Zobraziť vybavenie →
   link: /factory/equipment/

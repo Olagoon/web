@@ -1,120 +1,120 @@
 meta:
-  title: 'Quality & Inspection Lab — ISO-Compliant pool Testing & Certification | {SITE}'
-  description: 'Independent quality verification for inflatable pools. Tensile testing, air-retention cycling, seam peel tests, and material certification. Contact our quality lab for third-party testing.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Laboratórium kontroly a inšpekcie kvality — testovanie a certifikácia bazénov v súlade s ISO | {SITE}'
+  description: 'Nezávislé overovanie kvality nafukovacích bazénov. Ťahové testovanie, cykly udržania vzduchu, odtrhové testy švov a certifikácia materiálov. Kontaktujte naše laboratórium kvality pre testovanie treťou stranou.'
+back_text: 'Späť na centrum R&D'
+home_label: 'Domov'
 
 hero:
   tagline: 'Lab 06'
-  title: 'Quality & Inspection Lab'
-  subtitle: 'Independent verification — every test passed before delivery'
+  title: 'Laboratórium kontroly a inšpekcie kvality'
+  subtitle: 'Nezávislé overenie — každý test zdolaný pred dodaním'
   image: 'https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp'
-  image_alt: 'OLagoon quality inspection laboratory UV testing'
+  image_alt: 'UV testovanie v inšpekčnom laboratóriu kvality OLagoon'
 
-intro: 'Every pool that leaves our workshop carries the certification that it has passed a defined set of quality inspections and material tests. Our Quality & Inspection Lab is an independent function within the organisation — it reports directly to the managing director, not to production — ensuring that no commercial pressure can compromise the inspection gate. If a material batch or a completed pool does not meet the published specification, the lab has the authority to halt shipment until the non-conformance is resolved.'
+intro: 'Každý bazén, ktorý opúšťa našu dielňu, nesie certifikáciu, že prešiel definovanou sadou kontrol kvality a materiálových testov. Naše laboratórium kontroly a inšpekcie kvality je nezávislou funkciou v organizácii — podáva správy priamo riaditeľovi, nie výrobe — čo zaisťuje, že žiadny komerčný tlak nemôže kompromitovať inšpekčnú bránu. Ak materiálová šarža alebo hotový bazén nevyhovuje zverejnenej špecifikácii, laboratórium má právomoc zastaviť expedíciu, kým sa nesúlad nevyrieši.'
 
 content_html: |
-  <h2>Trust, but verify</h2>
-  <p>The lab operates under a quality management system aligned with principles, and our test methods are based on ISO, ASTM, and EN standards wherever applicable. We maintain detailed records of every test performed, creating a complete traceability chain from raw material receipt to final pool delivery.</p>
+  <h2>Dôveruj, ale overuj</h2>
+  <p>Laboratórium funguje pod systémom manažmentu kvality v súlade s príslušnými princípmi a naše testovacie metódy vychádzajú zo štandardov ISO, ASTM a EN, kde je to relevantné. Uchovávame podrobné záznamy o každom vykonanom teste, čím vzniká kompletný reťazec sledovateľnosti od prevzatia suroviny po dodanie hotového bazéna.</p>
 
-  <h2>Test equipment and capabilities</h2>
+  <h2>Testovacie vybavenie a schopnosti</h2>
   <table>
-    <thead><tr><th>Equipment</th><th>Tests Performed</th><th>Standard / Method</th></tr></thead>
+    <thead><tr><th>Vybavenie</th><th>Vykonávané testy</th><th>Štandard / metóda</th></tr></thead>
     <tbody>
-      <tr><td>Universal testing machine (50 kN)</td><td>Tensile strength (fabric), peel resistance (seams), tear propagation</td><td>ISO 1421, ISO 4674</td></tr>
-      <tr><td>Air-retention test rig (programmable)</td><td>1000-cycle inflation/deflation endurance, 30 min pressure-hold test</td><td>EN 16582-1 (internal)</td></tr>
-      <tr><td>Seam-peel jig (motorised 180° peel)</td><td>Weld and glued-seam peel strength at 100 mm/min</td><td>ISO 1421 / ASTM D1876</td></tr>
-      <tr><td>Hydrostatic head tester</td><td>Water penetration resistance of fabric (0–1000 mbar)</td><td>ISO 811</td></tr>
-      <tr><td>Digital thickness gauge &amp; micrometre</td><td>Fabric thickness, seam wall thickness, adhesive-film thickness</td><td>ISO 2286-3</td></tr>
-      <tr><td>Environmental chamber</td><td>Temperature conditioning (-40 °C to +80 °C) for cold-crack and heat-ageing tests</td><td>ISO 188, ISO 4675</td></tr>
-      <tr><td>Colour spectrophotometer</td><td>Delta-E colour measurement after UV exposure</td><td>ISO 105-A05 / ASTM D2244</td></tr>
+      <tr><td>Univerzálny testovací stroj (50 kN)</td><td>Pevnosť v ťahu (tkanina), odolnosť v odtrhu (švy), šírenie trhlín</td><td>ISO 1421, ISO 4674</td></tr>
+      <tr><td>Testovacie zariadenie na udržanie vzduchu (programovateľné)</td><td>1 000cyklová výdrž nafukovania/vypúšťania, 30minútový test držania tlaku</td><td>EN 16582-1 (interný)</td></tr>
+      <tr><td>Odtrhový prípravok švov (motorizovaný odtrh 180°)</td><td>Pevnosť zvarov a lepených švov v odtrhu pri 100 mm/min</td><td>ISO 1421 / ASTM D1876</td></tr>
+      <tr><td>Tester hydrostatického tlaku</td><td>Odolnosť tkaniny proti prenikaniu vody (0–1 000 mbar)</td><td>ISO 811</td></tr>
+      <tr><td>Digitálne meradlo hrúbky a mikrometer</td><td>Hrúbka tkaniny, hrúbka steny švu, hrúbka lepiacej fólie</td><td>ISO 2286-3</td></tr>
+      <tr><td>Klimatická komora</td><td>Teplotné kondicionovanie (-40 °C až +80 °C) pre testy mrazového praskania a teplotného starnutia</td><td>ISO 188, ISO 4675</td></tr>
+      <tr><td>Farebný spektrofotometer</td><td>Meranie farby Delta-E po UV expozícii</td><td>ISO 105-A05 / ASTM D2244</td></tr>
     </tbody>
   </table>
 
-  <h2>The inspection gates — from material to delivery</h2>
-  <p>Every pool follows a defined quality plan with mandatory inspection points. No pool can skip a gate; each gate must be signed off by a quality inspector before the next production stage begins.</p>
+  <h2>Inšpekčné brány — od materiálu po dodanie</h2>
+  <p>Každý bazén nasleduje definovaný plán kvality s povinnými kontrolnými bodmi. Žiadny bazén nemôže bránu preskočiť; každú bránu musí pred začatím ďalšej výrobnej fázy podpísať kontrolór kvality.</p>
 
   <div class="not-prose my-8">
     <div class="relative">
       <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-blue-200 dark:bg-blue-800"></div>
       <div class="space-y-6 relative">
         <div class="flex gap-4">
-          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gate 1</div>
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Brána 1</div>
           <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
-            <p class="text-sm font-semibold">Incoming material inspection</p>
-            <p class="text-xs text-gray-500 mt-1">Fabric batch, adhesive batch, hardware — all checked against incoming specification before release to production.</p>
+            <p class="text-sm font-semibold">Kontrola prichádzajúceho materiálu</p>
+            <p class="text-xs text-gray-500 mt-1">Šarža tkaniny, šarža lepidla, kovania — všetko skontrolované voči vstupnej špecifikácii pred uvoľnením do výroby.</p>
           </div>
         </div>
         <div class="flex gap-4">
-          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gate 2</div>
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Brána 2</div>
           <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
-            <p class="text-sm font-semibold">In-process weld inspection</p>
-            <p class="text-xs text-gray-500 mt-1">First-off weld coupon tested (peel + visual) at start of each production shift.</p>
+            <p class="text-sm font-semibold">Priebežná kontrola zvarov</p>
+            <p class="text-xs text-gray-500 mt-1">Prvá zváracia skúšobnica testovaná (odtrh + vizuálna kontrola) na začiatku každej výrobnej zmeny.</p>
           </div>
         </div>
         <div class="flex gap-4">
-          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gate 3</div>
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Brána 3</div>
           <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
-            <p class="text-sm font-semibold">Chamber air test</p>
-            <p class="text-xs text-gray-500 mt-1">Each chamber pressurised to 1.5 x working pressure, held 30 min. Data logged per serial number.</p>
+            <p class="text-sm font-semibold">Vzduchový test komôr</p>
+            <p class="text-xs text-gray-500 mt-1">Každá komora natlakovaná na 1,5násobok pracovného tlaku, držané 30 min. Dáta zaznamenávané po sériových číslach.</p>
           </div>
         </div>
         <div class="flex gap-4">
-          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gate 4</div>
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Brána 4</div>
           <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
-            <p class="text-sm font-semibold">Pre-delivery inspection</p>
-            <p class="text-xs text-gray-500 mt-1">Complete pool inspected: all fasteners torqued, fittings functional, no cosmetic defects. 100-point checklist.</p>
+            <p class="text-sm font-semibold">Kontrola pred dodaním</p>
+            <p class="text-xs text-gray-500 mt-1">Kompletný bazén skontrolovaný: všetky upevnenia dotiahnuté, osadenie funkčné, žiadne vady vzhľadu. 100bodový checklist.</p>
           </div>
         </div>
         <div class="flex gap-4">
-          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gate 5</div>
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Brána 5</div>
           <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
-            <p class="text-sm font-semibold">Final certification</p>
-            <p class="text-xs text-gray-500 mt-1">Test reports compiled, inspection records reviewed, Certificate of Conformance issued.</p>
+            <p class="text-sm font-semibold">Finálna certifikácia</p>
+            <p class="text-xs text-gray-500 mt-1">Zostavené testovacie správy, skontrolované inšpekčné záznamy, vydaný Certifikát zhody.</p>
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <h2>Key quality metrics (2025 rolling average)</h2>
+  <h2>Kľúčové metriky kvality (klzavý priemer 2025)</h2>
   <div class="not-prose my-8 grid grid-cols-2 md:grid-cols-4 gap-4">
     <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
-      <span class="block text-2xl font-bold text-blue-600">99.7 %</span>
-      <span class="text-xs text-gray-500">First-pass yield (fabric batch)</span>
+      <span class="block text-2xl font-bold text-blue-600">99,7 %</span>
+      <span class="text-xs text-gray-500">Úspešnosť prvého prechodu (šarža tkaniny)</span>
     </div>
     <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
-      <span class="block text-2xl font-bold text-blue-600">&lt; 0.2 %</span>
-      <span class="text-xs text-gray-500">Weld reject rate (linear metre)</span>
+      <span class="block text-2xl font-bold text-blue-600">&lt; 0,2 %</span>
+      <span class="text-xs text-gray-500">Miera zamietnutia zvarov (bežný meter)</span>
     </div>
     <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
       <span class="block text-2xl font-bold text-blue-600">100 %</span>
-      <span class="text-xs text-gray-500">Chambers air-tested before assembly</span>
+      <span class="text-xs text-gray-500">Komory testované na vzduch pred montážou</span>
     </div>
     <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
       <span class="block text-2xl font-bold text-blue-600">EN 16582-1/-3</span>
-      <span class="text-xs text-gray-500">Pool safety standard compliance</span>
+      <span class="text-xs text-gray-500">Súlad s bezpečnostným štandardom bazénov</span>
     </div>
   </div>
 
-  <h2>Our quality team</h2>
-  <p>The lab is staffed by a quality manager (10 years in marine QA, ASQ Certified Quality Engineer), two quality inspectors (each with Level 2 NDT certification in visual testing), and a materials technician responsible for all physical testing. The team undergoes annual proficiency testing through an independent third-party provider to ensure that our test results remain accurate and reproducible.</p>
+  <h2>Náš tím kvality</h2>
+  <p>V laboratóriu pracuje manažér kvality (10 rokov v námornej QA, ASQ Certified Quality Engineer), dvaja kontrolóri kvality (každý s certifikáciou NDT úrovne 2 vo vizuálnom testovaní) a technik materiálov zodpovedný za všetko fyzikálne testovanie. Tím podstupuje každoročné testovanie spôsobilosti u nezávislého poskytovateľa tretej strany, aby boli naše výsledky testov presné a reprodukovateľné.</p>
 
-  <h2>Independent testing for clients</h2>
-  <p>Our Quality &amp; Inspection Lab is available for independent testing services. If you need to verify a fabric specification, validate a new adhesive system, or obtain a third-party test report for a procurement qualification, we can perform the tests to the applicable standard and issue a certified test report.</p>
-  <p>Examples of recent third-party testing work:</p>
+  <h2>Nezávislé testovanie pre klientov</h2>
+  <p>Naše laboratórium kontroly a inšpekcie kvality je k dispozícii pre nezávislé testovacie služby. Ak potrebujete overiť špecifikáciu tkaniny, validovať nový lepiaci systém alebo získať správu tretej strany pre kvalifikáciu obstarávania, môžeme vykonať testy podľa príslušného štandardu a vydať certifikovanú testovaciu správu.</p>
+  <p>Príklady nedávnej testovacej práce tretích strán:</p>
   <ul>
-    <li>Peel-strength comparison of five competitive adhesive film products for a European institutional procurement programme.</li>
-    <li>Accelerated ageing study (UV + thermal cycling) for a new orange-pigmented PVC formulation, with regular interim measurements at 500 h intervals.</li>
-    <li>Air-retention validation of 50 prototype baffle valves for a new high-pressure chamber design.</li>
+    <li>Porovnanie pevnosti v odtrhu piatich konkurenčných lepiacich fólií pre európsky inštitucionálny obstarávací program.</li>
+    <li>Štúdia zrýchleného starnutia (UV + teplotné cyklovanie) pre novú PVC formuláciu s oranžovým pigmentom s pravidelnými priebežnými meraniami po 500 h.</li>
+    <li>Validácia udržania vzduchu 50 prototypových prepážkových ventilov pre nový dizajn vysokotlakovej komory.</li>
   </ul>
 
-  <h2>Our commitment to you</h2>
-  <p>When you receive an OLagoon pool, you also receive its quality dossier — a compiled record of the test results that apply to your specific pool. Fabric batch certificate, weld peel tests, chamber air-test logs, and pre-delivery inspection checklist. Every number is traceable. Every inspector is identified. This is not just paperwork — it is our promise that what we delivered is what we specified.</p>
-  <p>If you ever have a quality concern, you can contact the lab directly — the contact details are printed on your certificate of conformance. We take every query seriously and commit to a formal investigation within 48 hours.</p>
+  <h2>Náš záväzok voči vám</h2>
+  <p>Keď dostanete bazén OLagoon, dostávate aj jeho kvalitatívny spis — zostavený záznam výsledkov testov, ktoré sa vzťahujú k vášmu konkrétnemu bazénu. Certifikát šarže tkaniny, odtrhové testy zvarov, záznamy vzduchových testov komôr a checklist kontroly pred dodaním. Každé číslo je sledovateľné. Každý kontrolór je identifikovaný. To nie je len papierovanie — je to náš sľub, že to, čo sme dodali, je to, čo sme špecifikovali.</p>
+  <p>Ak niekedy budete mať kvalitatívne pochybnosti, môžete laboratórium kontaktovať priamo — kontaktné údaje sú vytlačené na vašom certifikáte zhody. Každý dotaz berieme vážne a zaväzujeme sa k formálnemu preskúmaniu do 48 hodín.</p>
 
 cta:
-  title: 'Need independent testing or quality verification?'
-  subtitle: 'Our lab accepts third-party testing work — contact us with your requirements.'
-  button_text: 'Contact the quality lab'
+  title: 'Potrebujete nezávislé testovanie alebo overenie kvality?'
+  subtitle: 'Naše laboratórium prijíma zákazky tretích strán — kontaktujte nás so svojimi požiadavkami.'
+  button_text: 'Kontaktovať laboratórium kvality'
   button_link: /contact/

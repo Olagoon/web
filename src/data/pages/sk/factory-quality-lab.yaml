@@ -1,68 +1,68 @@
 meta:
-  title: 'Quality Lab — Testing & Quality Assurance | {SITE}'
-  description: 'Independent quality lab with ISO 9001 processes at OLagoon: every unit tested before shipment to guarantee inflatable pools quality.'
+  title: 'Laboratórium kvality — testovanie a zabezpečenie kvality | {SITE}'
+  description: 'Nezávislé laboratórium kvality s procesmi ISO 9001 v OLagoon: každý kus testovaný pred expedíciou, aby bola zaručená kvalita nafukovacích bazénov.'
   keywords:
-    - 'pool quality control'
-    - 'inflatable pool testing lab'
-    - 'iso 9001 pool factory'
-    - 'inflatable pools quality'
+    - 'kontrola kvality bazénov'
+    - 'testovacie laboratórium nafukovacích bazénov'
+    - 'iso 9001 továreň na bazény'
+    - 'kvalita nafukovacích bazénov'
 hero:
-  tagline: Quality Control Laboratory
-  title: Testing Laboratory & Quality Assurance
-  subtitle: Independent quality lab with ISO 9001 processes — every unit tested before shipment
+  tagline: Laboratórium kontroly kvality
+  title: Testovacie laboratórium a zabezpečenie kvality
+  subtitle: Nezávislé laboratórium kvality s procesmi ISO 9001 — každý kus testovaný pred expedíciou
 
-intro: OLagoon operates a dedicated quality control laboratory that operates independently from production. Every batch of raw material and every finished pool passes through documented inspection protocols before release. Our QC team reports directly to management, ensuring impartial quality decisions.
+intro: OLagoon prevádzkuje vyhradené laboratórium kontroly kvality, ktoré pracuje nezávisle od výroby. Každá šarža suroviny a každý hotový bazén prechádza pred uvoľnením zdokumentovanými kontrolnými protokolmi. Náš tím QC podáva správy priamo manažmentu, čo zabezpečuje nestranné rozhodnutia o kvalite.
 
 highlights:
-  - value: 100%
-    label: Units pressure-tested
-    detail: Every chamber, every pool
+  - value: 100 %
+    label: Tlakovo testovaných kusov
+    detail: Každá komora, každý bazén
   - value: 24–48 h
-    label: Air retention test duration
-    detail: At full rated pressure
-  - value: '&lt;5%'
-    label: Max allowed pressure drop
-    detail: Over the 24–48 hour hold period
-  - value: AQL 2.5
-    label: Major defect threshold
-    detail: Per ISO 2859 sampling
+    label: Doba testu udržania vzduchu
+    detail: Pri plnom menovitom tlaku
+  - value: '&lt;5 %'
+    label: Max povolený pokles tlaku
+    detail: Za 24–48hodinové obdobie držania
+  - value: AQL 2,5
+    label: Prah hlavných chýb
+    detail: Podľa vzorkovania ISO 2859
 
 test_procedures:
-  - title: Raw Material Inspection
-    description: Every incoming batch of PVC, drop-stitch fabric, and hardware is tested before acceptance. Tensile strength (ASTM D751), tear resistance (ISO 4674), and UV resistance are verified. Non-conforming materials are quarantined and returned.
+  - title: Kontrola surovín
+    description: Každá prichádzajúca šarža PVC, tkaniny drop-stitch a kovaní sa testuje pred prijatím. Overuje sa pevnosť v ťahu (ASTM D751), odolnosť voči trhaniu (ISO 4674) a UV odolnosť. Nevyhovujúce materiály končia v karanténe a vracajú sa.
     standards:
-      - ASTM D751 (tensile)
-      - ISO 4674 (tear)
+      - ASTM D751 (ťah)
+      - ISO 4674 (trhanie)
       - ISO 4892 (UV)
-  - title: In-Process QC Checkpoints
-    description: Production operators perform self-inspection at each stage. QC auditors conduct random sampling throughout the shift. Weld peel tests are performed every 50 units. Dimensional checks happen every 20th panel.
+  - title: Priebežné QC kontrolné body
+    description: Výrobní operátori vykonávajú sebakontrolu v každej fáze. QC audítori počas zmeny vykonávajú náhodné vzorkovanie. Odtrhové testy zvarov sa vykonávajú každých 50 kusov. Rozmerné kontroly prebiehajú pri každom 20. diele.
     standards:
-      - ASTM D751 (peel)
-      - Internal 100-point checklist
-      - ISO 2859 sampling
-  - title: 24–48 Hour Air Retention Test
-    description: Every wall chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure sensors log continuously with temperature compensation. Any chamber exceeding 5% pressure drop triggers automatic batch re-inspection.
+      - ASTM D751 (odtrh)
+      - Interná 100bodová checklist
+      - Vzorkovanie ISO 2859
+  - title: 24–48hodinový test udržania vzduchu
+    description: Každá komora steny sa nafúkne na plný menovitý tlak a udržuje 24–48 hodín. Tlakové senzory priebežne zaznamenávajú s kompenzáciou teploty. Akákoľvek komora s poklesom tlaku presahujúcim 5 % spustí automatickú rekontrolu celej šarže.
     standards:
       - EN 16582-1
       - EN 16582-3
-  - title: Load & Balance Testing
-    description: Completed pools are tested at maximum rated capacity for stability and rigidity. Each pool undergoes water testing before final inspection approval.
+  - title: Testovanie zaťaženia a rovnováhy
+    description: Hotové bazény sa testujú pri maximálnej menovitej kapacite na stabilitu a tuhosť. Každý bazén absolvuje pred schválením finálnej kontroly vodné testovanie.
     standards:
       - EN 16582-3
       - ASTM F2666-26
 
 equipment:
-  - name: Universal Testing Machine (tensile)
-    spec: 5 kN, ASTM D751 compliant
-  - name: Pressure Decay Tester
-    spec: Multi-channel, 0–50 psi, datalogging
-  - name: UV Weathering Chamber
-    spec: ISO 4892, 1,000 h cycles
-  - name: Thickness Gauge (digital)
-    spec: 0.01 mm resolution
-  - name: Peel Tester (weld)
-    spec: Motorized, 50 N capacity
-  - name: Temperature Chamber
-    spec: -40 °C to +100 °C
-  - name: Leak Detection Tank
-    spec: 6 m × 2 m, illuminated
+  - name: Univerzálny testovací stroj (ťahový)
+    spec: 5 kN, v súlade s ASTM D751
+  - name: Tester poklesu tlaku
+    spec: Viackanálový, 0–50 psi, so záznamom údajov
+  - name: UV klimatická komora
+    spec: ISO 4892, cykly 1 000 h
+  - name: Meradlo hrúbky (digitálne)
+    spec: Rozlíšenie 0,01 mm
+  - name: Odtrhový tester (zvary)
+    spec: Motorizovaný, kapacita 50 N
+  - name: Teplotná komora
+    spec: -40 °C až +100 °C
+  - name: Nádrž na detekciu netesností
+    spec: 6 m × 2 m, s osvetlením

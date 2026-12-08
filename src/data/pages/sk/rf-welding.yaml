@@ -1,89 +1,89 @@
 meta:
-  title: 'RF Welding Center — Dielectric Bonding for Airtight Seams | {SITE}'
-  description: 'Radio-frequency welding technology delivering compliant airtight seams. Peel testing, air-retention validation, and custom seam specifications.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Centrum VF zvárania — dielektrické spájanie pre vzduchotesné švy | {SITE}'
+  description: 'Technológia vysokofrekvenčného zvárania zaisťujúca konformné vzduchotesné švy. Testy odtrhnutia, validácia udržania vzduchu a zakázkové špecifikácie švov.'
+back_text: 'Späť na centrum R&D'
+home_label: 'Domov'
 
 hero:
-  tagline: 'Lab 03'
-  title: 'RF Welding Center'
-  subtitle: 'Dielectric bonding technology for welds that hold under pressure'
+  tagline: 'Laboratórium 03'
+  title: 'Centrum VF zvárania'
+  subtitle: 'Dielektrická technológia spájania pre zváry, ktoré vydržia tlak'
   image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-  image_alt: 'OLagoon RF welding dielectric bonding process'
+  image_alt: 'Proces dielektrického spájania VF zvárania OLagoon'
 
-intro: 'An inflatable pool is only as reliable as its seams. A single weak weld can compromise an entire chamber — and in a filled pool, a chamber failure is not an inconvenience; it is a safety hazard. At OLagoon, we have invested in a dedicated Radio-Frequency (RF) Welding Center that combines industrial-grade dielectric welding presses with rigorous process control and post-weld testing. Every seam we produce is documented, traceable, and certified to meet or exceed the requirements of EN 16582-1 and EN 16582-3 — the European standards for domestic above-ground swimming pools.'
+intro: 'Nafukovací bazén je rovnako spoľahlivý ako jeho švy. Jediný slabý zvar môže ohroziť celú komoru — a v naplnenom bazéne nie je zlyhanie komory nepríjemnosťou; je to bezpečnostné riziko. V OLagoon sme investovali do vyhradeného Centra VF (vysokofrekvenčného) zvárania, ktoré kombinuje priemyselné dielektrické zváracie lisy s prísnou kontrolou procesu a pozváracími testami. Každý šev, ktorý vyrobíme, je dokumentovaný, sledovateľný a certifikovaný tak, aby spĺňal alebo prekračoval požiadavky noriem EN 16582-1 a EN 16582-3 — európskych noriem pre domáce nadzemné plavecké bazény.'
 
 content_html: |
-  <h2>The science behind the seam</h2>
-  <p>RF welding uses high-frequency electromagnetic energy (typically 27.12 MHz) to excite the polar molecules within PVC-coated fabric, generating heat precisely at the material interface. Unlike hot-air or hot-wedge welding, RF welding creates a true molecular bond — the two fabric layers fuse into a single homogeneous material at the weld zone, producing a joint that is as strong as the parent material itself.</p>
+  <h2>Veda za švom</h2>
+  <p>VF zváranie využíva vysokofrekvenčnú elektromagnetickú energiu (zvyčajne 27,12 MHz) na budenie polárnych molekúl v PVC potiahnutej tkanine, čím vzniká teplo presne na rozhraní materiálu. Na rozdiel od horúcovzdušného alebo horúkoklínového zvárania vytvára VF zváranie skutočné molekulárne spojenie — obe vrstvy tkaniny sa v zvarovej zóne spájajú do jedného homogénneho materiálu a vzniká spoj, ktorý je rovnako pevný ako základný materiál sám.</p>
 
-  <h2>Welding equipment and process control</h2>
-  <p>Our welding centre is equipped with:</p>
+  <h2>Zváracie zariadenia a riadenie procesu</h2>
+  <p>Naše zváracie centrum je vybavené:</p>
   <table>
-    <thead><tr><th>Machine</th><th>Power / Capacity</th><th>Application</th></tr></thead>
+    <thead><tr><th>Stroj</th><th>Výkon / Kapacita</th><th>Použitie</th></tr></thead>
     <tbody>
-      <tr><td>Dielectric RF press 1</td><td>15 kW, platen 2000 × 600 mm</td><td>Main longitudinal seams, seam-band-to-wall joints</td></tr>
-      <tr><td>Dielectric RF press 2</td><td>10 kW, platen 1500 × 500 mm</td><td>Baffle welds, seam-band closure joints, valve patches</td></tr>
-      <tr><td>CNC controlled RF welder</td><td>8 kW, XY table 2500 × 1200 mm</td><td>Curved seams, logo/panel embossing, precision patchwork</td></tr>
-      <tr><td>Hot-wedge automatic welder</td><td>Variable temperature, 1.2 m/min max</td><td>Backup method for thick PVC seam-band fabric and repair work</td></tr>
+      <tr><td>Dielektrický VF lis 1</td><td>15 kW, doska 2000 × 600 mm</td><td>Hlavné pozdĺžne švy, spoje zvarového pásu so stenou</td></tr>
+      <tr><td>Dielektrický VF lis 2</td><td>10 kW, doska 1500 × 500 mm</td><td>Zvary priehradok, uzatváracie spoje zvarového pásu, záplaty ventilov</td></tr>
+      <tr><td>VF zváračka s CNC riadením</td><td>8 kW, XY stôl 2500 × 1200 mm</td><td>Zakrivené švy, reliéfne tvary log/panelov, precízne záplatovanie</td></tr>
+      <tr><td>Automatická horúkoklínová zváračka</td><td>Variabilná teplota, max. 1,2 m/min</td><td>Záložná metóda pre silnú tkaninu zvarových pásov PVC a opravy</td></tr>
     </tbody>
   </table>
-  <p>Every RF press is equipped with closed-loop temperature and pressure monitoring. Weld parameters — power, press time, cooling time, electrode pressure — are programmed per material type and recorded in our Manufacturing Execution System (MES) for full traceability.</p>
+  <p>Každý VF lis je vybavený uzavretou slučkou monitorovania teploty a tlaku. Zvarové parametre — výkon, čas lisovania, doba chladenia, tlak elektródy — sú programované podľa typu materiálu a zaznamenávané do nášho systému riadenia výroby (MES) pre plnú sledovateľnosť.</p>
 
-  <h2>Weld quality tests — every seam, every pool</h2>
-  <p>Weld integrity is verified through a mandatory four-test protocol:</p>
+  <h2>Testy kvality zvarov — každý šev, každý bazén</h2>
+  <p>Integrita zvarov je overovaná povinným protokolom štyroch testov:</p>
   <ol>
-    <li><strong>Visual inspection</strong> — 100 % of seams are visually inspected for burn-through, misalignment, contamination, or incomplete fusion. Reject rate threshold: 0.5 % of linear metres.</li>
-    <li><strong>Peel test</strong> — A 25 mm wide strip is cut from a test coupon welded with each production batch. Minimum peel force: 120 N/25 mm for PVC 1100 dtex.</li>
-    <li><strong>Air-retention test</strong> — Every completed chamber is pressurised to 1.5 × working pressure and held for 30 minutes. Pressure drop must not exceed 2 %.</li>
-    <li><strong>Thermal cycling test</strong> — Sample coupons are cycled from -20 °C to +60 °C for 50 cycles, then peel-tested again. Acceptable strength loss: &lt; 10 %.</li>
+    <li><strong>Vizuálna kontrola</strong> — 100 % švov je vizuálne kontrolovaných na prepálenie, nesúosovosť, kontamináciu alebo neúplné spojenie. Prahová hodnota miery zamietnutia: 0,5 % lineárnych metrov.</li>
+    <li><strong>Test odtrhnutia</strong> — Pás o šírke 25 mm sa vyreže zo skúšobného vzorku zvareného s každou výrobnou dávkou. Minimálna sila odtrhnutia: 120 N/25 mm pre PVC 1100 dtex.</li>
+    <li><strong>Test udržania vzduchu</strong> — Každá dokončená komora je natlakovaná na 1,5 × pracovný tlak a udržiavaná 30 minút. Pokles tlaku nesmie prekročiť 2 %.</li>
+    <li><strong>Test teplotných cyklov</strong> — Skúšobné vzorky prechádzajú 50 cyklami od -20 °C do +60 °C a potom sú znovu testované na odtrhnutie. Prijateľná strata pevnosti: &lt; 10 %.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Peel Strength Comparison — RF vs Hot-Air Welding (PVC 1100 dtex)</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Porovnanie odtrhovej pevnosti — VF vs horúcovzdušné zváranie (PVC 1100 dtex)</p>
     <div class="space-y-3">
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">RF Weld</span>
+        <span class="w-24 text-xs font-medium">VF zvar</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">184 N</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Hot-Air</span>
+        <span class="w-24 text-xs font-medium">Horúcovzdušné</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">130 N</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Min</span>
+        <span class="w-24 text-xs font-medium">Min.</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-green-500 rounded" style="width:48%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">96 N</span>
       </div>
     </div>
-    <p class="text-xs text-gray-400 mt-2">RF welding consistently achieves 90-95 % of parent-material strength, well above the minimum.</p>
+    <p class="text-xs text-gray-400 mt-2">VF zváranie konzistentne dosahuje 90–95 % pevnosti základného materiálu, výrazne nad minimom.</p>
   </div>
 
-  <h2>Professional expertise</h2>
-  <p>Our welding team is led by a senior process engineer with 11 years of experience in dielectric welding of coated textiles. Each operator completes a 6-month in-house certification programme before being allowed to work on production seams. Recertification is required annually, including a practical weld test evaluated against our internal Grade-A standard (peel strength ≥ 160 N/25 mm).</p>
+  <h2>Profesionálna odbornosť</h2>
+  <p>Náš zvárací tím vedie senior procesný inžinier s 11 rokmi skúseností s dielektrickým zváraním potiahnutých textílií. Každý operátor absolvuje šesťmesačný interný certifikačný program, kým mu je umožnené pracovať na výrobných švoch. Recertifikácia je vyžadovaná každoročne, vrátane praktického zvarového testu hodnoteného podľa nášho interného štandardu triedy A (pevnosť v odtrhnutí ≥ 160 N/25 mm).</p>
 
-  <h2>Custom welding solutions for unique requirements</h2>
-  <p>We understand that one welding specification does not fit every application. Our RF Welding Center routinely develops custom seam configurations for clients with special requirements:</p>
+  <h2>Zakázkové zváracie riešenia pre jedinečné požiadavky</h2>
+  <p>Chápeme, že jedna zváracia špecifikácia nevyhovuje každej aplikácii. Naše Centrum VF zvárania rutinne vyvíja zakázkové konfigurácie švov pre klientov so špeciálnymi požiadavkami:</p>
   <ul>
-    <li><strong>Multi-layer reinforcement patches</strong> — for high-wear areas such as the wall corners and entry points, we develop multi-pass RF welds that integrate a wear-resistant outer layer without compromising flexibility.</li>
-    <li><strong>Conductive or RF-opaque seams</strong> — for specialty applications requiring electromagnetic shielding, we weld in conductive mesh layers within the seam stack-up.</li>
-    <li><strong>Colour-change panel welding</strong> — dual-colour fabric panels (e.g. orange wall + grey floor) welded with a concealed overlap to maintain brand aesthetics without a visible join line.</li>
+    <li><strong>Viacvrstvové zosilňujúce záplaty</strong> — pre namáhané oblasti ako rohy stien a vstupné miesta vyvíjame viacprúchodové VF zvary, ktoré integrujú odolnú vonkajšiu vrstvu bez ohrozenia flexibility.</li>
+    <li><strong>Vodivé alebo VF nepriehľadné švy</strong> — pre špeciálne aplikácie vyžadujúce elektromagnetické tienenie zvaríme do vrstiev švu vodivú sieťovinu.</li>
+    <li><strong>Zváranie panelov so zmenou farby</strong> — dvojfarebné panely tkaniny (napr. oranžová stena + šedá podlaha) zvarené so skrytým presahom na zachovanie estetiky značky bez viditeľnej spojovacej línie.</li>
   </ul>
 
-  <h2>Our commitment to you</h2>
-  <p>Every pool we deliver carries our weld-quality guarantee: if any seam fails in normal service within the warranty period, we repair or replace the affected chamber at no cost, and a root-cause investigation is performed to prevent recurrence. This is not simply a warranty — it is a commitment to continuous improvement driven by real-world operational data.</p>
-  <p>When you choose OLagoon, you are choosing seams that are engineered, tested, and documented — not just welded. That is the difference between a pool that holds water and a pool that holds up season after season.</p>
+  <h2>Náš záväzok k vám</h2>
+  <p>Každý bazén, ktorý dodáme, nesie našu záruku kvality zvarov: ak ktorýkoľvek šev zlyhá pri normálnej prevádzke v záručnej lehote, dotknutú komoru bezplatne opravíme alebo vymeníme a vykonáme vyšetrovanie príčiny zlyhania, aby sa zabránilo opakovaniu. To nie je len záruka — je to záväzok k neustálemu zlepšovaniu poháňaný reálnymi prevádzkovými údajmi.</p>
+  <p>Keď si vyberiete OLagoon, vyberáte si švy, ktoré sú konštruované, testované a dokumentované — nielen zvarené. To je rozdiel medzi bazénom, ktorý udrží vodu, a bazénom, ktorý vydrží sezónu za sezónou.</p>
 
 cta:
-  title: 'Discuss your welding requirements'
-  subtitle: 'Custom seam specifications, material compatibility, or process validation.'
-  button_text: 'Contact our welding team'
+  title: 'Prediskutujte svoje zváracie požiadavky'
+  subtitle: 'Zakázkové špecifikácie švov, kompatibilita materiálov alebo validácia procesu.'
+  button_text: 'Kontaktovať náš zvárací tím'
   button_link: /contact/

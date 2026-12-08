@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Mediálne centrum — tlač a zdroje OLagoon | {SITE}'
+  description: 'Mediálne centrum OLagoon: tlačové správy, značkové assety a zdroje z našej spoločnosti vyrábajúcej nafukovacie bazény.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'OLagoon tlač'
+    - 'médiá výrobcu bazénov'
+    - 'tlačový kit nafukovací bazén'
+    - 'správy spoločnosti'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: Zdroje
+  title: Mediálne centrum
+  subtitle: Stiahnite si značkové assety, produktové fotografie, katalógy a videá
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: Produktové fotografie
+    desc: Produktové fotografie vo vysokom rozlíšení pre web, tlač a maloobchod.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - Galéria bazénov
+      - Galéria bazénov drop-stitch
+      - Galéria nafukovacích bazénov
+      - Príslušenstvo a bezpečnostné vybavenie
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: Logo a brand kit
+    desc: Oficiálne súbory loga OLagoon, farebná paleta, typografia a značkové smernice.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - Primárne logo (PNG/SVG/EPS)
+      - Ikonová značka
+      - Farebná paleta
+      - Špecifikácie typografie
+      - Značkové smernice PDF
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: PDF katalógy
+    desc: Produktové katalógy, specifikačné listy a technická dokumentácia na stiahnutie.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - Produktový katalóg 2026
+      - Prezentácia OEM/ODM schopností
+      - Brožúra rady bazénov
+      - Technické špecifikácie
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: Videá
+    desc: Produktové demá, prehliadky továrne, značkové filmy a referencie zákazníkov.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - Produktové demá
+      - Prehliadka továrne
+      - Značkový film
+      - Príbehy zákazníkov
+      - Praktickí sprievodcovia
 
-request_access: Request access →
+request_access: Vyžiadať prístup →
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: Potrebujete pomoc s hľadaním assetov?
+  desc: Kontaktujte náš značkový tím kvôli zákazkovým požiadavkám na assety, mediálnym partnerstvám alebo tlačovým dotazom.
   links:
-    - label: Visit our factory
+    - label: Navštívte našu továreň
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: Pozrite si náš výrobný závod o rozlohe 12 000 m²
+    - label: Značkové smernice
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: Dozviete sa viac o značke OLagoon
+    - label: Spolupracujte s nami
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: Dotazy OEM, ODM a distribúcie
