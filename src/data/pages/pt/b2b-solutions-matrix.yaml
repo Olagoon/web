@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'Matriz de Soluções B2B para Clientes | {SITE}'
+  description: 'Matriz completa de soluções OLagoon para clientes B2B, abrangendo 12 tipos de clientes — desde fundadores de startups de exterior a operadores de colónias de verão.'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: Soluções B2B para Clientes
+  title: '12 Soluções B2B<br />À Medida do Seu Negócio'
+  subtitle: 'Desde fundadores de startups a distribuidores globais — encontre a solução OLagoon exata concebida para o seu modelo de negócio, setor e objetivos.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: Fábrica e instalação de fabrico OLagoon
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: Matriz de Soluções para Clientes
+  subtitle: 'Cada tipo de cliente, a sua necessidade central e a página de solução OLagoon concebida para ele.'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: Fundador de Startup de Exterior
+      need: Criação de Marca
+      solutionPage: Construa a Sua Marca de Piscinas
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: Gestor de Marca de Exterior Existente
+      need: Expansão de Marca de Exterior
+      solutionPage: Expandir um Portefólio de Marca de Exterior
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: Empreendedor de E-commerce
+      need: Crescimento de E-commerce
+      solutionPage: Desenvolvimento de Marca de Piscinas para E-commerce
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: Operador de Bem-Estar e Spa
+      need: Programas de Bem-Estar
+      solutionPage: Programa de Piscinas para Bem-Estar e Spa
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: Operador de Aluguer e Eventos
+      need: Operações de Aluguer
+      solutionPage: Frota de Aluguer de Piscinas Resistentes
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: Operador de Resort e Hotel
+      need: Comodidades para Hóspedes
+      solutionPage: Pacote de Piscina para Resort
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: Escola de Natação e Programa Aquático
+      need: Formação e Educação
+      solutionPage: Programa de Piscinas para Escolas de Natação
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: Operador de Villas de Luxo e Alojamentos Turísticos
+      need: Experiência Premium para Hóspedes
+      solutionPage: Pacote de Piscina para Villas de Luxo
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: Comprador de Cadeia Retalhista
+      need: Canal Retalhista
+      solutionPage: Programa de Marca Própria Retalhista
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: Distribuidor Regional e Parceiro de Cadeia de Abastecimento
+      need: Distribuição Regional
+      solutionPage: Parceiro OEM Regional e de Cadeia de Abastecimento
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: Agência de Eventos Corporativos e Ativações
+      need: Eventos Corporativos
+      solutionPage: Pacote de Piscina para Eventos Corporativos
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: Operador de Colónias de Verão e Programas Juvenis
+      need: Programas Juvenis
+      solutionPage: Pacote de Piscina para Colónias de Verão
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: 'Não tem a certeza de qual a solução adequada ao seu negócio?'
+  subtitle: 'Descreva o seu projeto à nossa equipa B2B e recomendaremos a configuração e os preços certos.'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: Falar com a Nossa Equipa B2B
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: Descarregar Catálogo
       href: /resources/download-catalog/

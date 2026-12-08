@@ -1,96 +1,96 @@
 meta:
-  title: 'Case Studies — Pool Partnership & OEM Projects | {SITE}'
-  description: 'Real projects, real results: resort pool programs, private label lines, dealer distribution, and community pools. See how OLagoon supports its partners.'
+  title: 'Estudos de Caso — Parcerias de Piscinas e Projetos OEM | {SITE}'
+  description: 'Projetos reais, resultados reais: programas de piscinas para resorts, linhas de marca própria, distribuição por revendedores e piscinas comunitárias. Veja como a OLagoon apoia os seus parceiros.'
   keywords:
-    - 'pool case studies'
-    - 'inflatable pool partnership projects'
-    - 'drop stitch pool brand references'
-    - 'OEM pool project examples'
+    - 'estudos de caso de piscinas'
+    - 'projetos de parceria de piscinas insufláveis'
+    - 'referências de marcas de piscinas drop-stitch'
+    - 'exemplos de projetos OEM de piscinas'
 hero:
-  tagline: Case Studies
-  title: 'Real Projects, Real Results<br />— OLagoon in Action'
-  subtitle: 'See how OLagoon partners with dealers, brands, and operators worldwide to deliver drop-stitch pool solutions for every application.'
+  tagline: Estudos de Caso
+  title: 'Projetos Reais, Resultados Reais<br />— A OLagoon em Ação'
+  subtitle: 'Veja como a OLagoon estabelece parcerias com revendedores, marcas e operadores em todo o mundo para entregar soluções de piscinas drop-stitch para cada aplicação.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon case studies — custom pool manufacturing projects
+    alt: Estudos de caso OLagoon — projetos de fabrico de piscinas personalizadas
 features3_cases:
-  tagline: Featured Cases
-  title: 'Custom Solutions<br />For Real Challenges'
+  tagline: Casos em Destaque
+  title: 'Soluções Personalizadas<br />para Desafios Reais'
   isBeforeContent: false
   columns: 3
   items:
-    - title: Caribbean Resort Pool Program
+    - title: Programa de Piscinas para Resort nas Caraíbas
       customer: Paradise Island Resorts Ltd
       country: Bahamas
-      industry: Hospitality & Resort Operations
-      challenge: 'Luxury resort wanted to add guest swimming capacity without a construction project. Needed 12 pools across three properties, custom resort branding, matched filtration, and delivery before peak season — all within 60 days.'
-      solution: 'Produced 12 Family Oasis pools with custom resort graphics, 8 sand filter pumps, thermal covers, and entry steps. Each pool was pressure-tested and branded with the customer livery. All units shipped from Qingdao within 55 days.'
-      product: Family Oasis Resort Package
-      results: 'All 12 pools delivered on time for peak season. Pools have been in daily operation for 18+ months with zero material failures. The resort ordered 6 additional units in year two.'
+      industry: Hospitalidade e Operações de Resort
+      challenge: 'Um resort de luxo queria acrescentar capacidade de natação para hóspedes sem uma obra de construção. Necessitava de 12 piscinas em três propriedades, imagem de marca personalizada do resort, filtração correspondente e entrega antes da época alta — tudo em 60 dias.'
+      solution: 'Produzimos 12 piscinas Family Oasis com grafismos personalizados do resort, 8 bombas de filtro de areia, coberturas térmicas e degraus de entrada. Cada piscina foi testada quanto à pressão e identificada com a imagem do cliente. Todas as unidades foram expedidas de Qingdao em 55 dias.'
+      product: Pacote Family Oasis para Resort
+      results: 'As 12 piscinas foram entregues a tempo para a época alta. Estão em operação diária há mais de 18 meses sem quaisquer falhas de material. O resort encomendou 6 unidades adicionais no segundo ano.'
       image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-      quote: 'The Family Oasis pools became our most requested guest amenity. Setup took minutes, water care is simple, and the resort branding looks fantastic.'
+      quote: 'As piscinas Family Oasis tornaram-se a comodidade mais solicitada pelos hóspedes. A montagem demorou minutos, os cuidados com a água são simples e a imagem de marca do resort fica fantástica.'
       icon: tabler:beach
-    - title: Australian Distributor Private-Label Program
+    - title: Programa de Marca Própria de Distribuidor Australiano
       customer: Pacific Leisure Pty Ltd
-      country: Australia
-      industry: Private Label & Distribution
-      challenge: 'Australian distributor needed a private-label pool range at competitive pricing to compete with direct-to-consumer imports. Required models covering plunge, family, and lounge segments, with custom graphics, retail packaging, and drop-ship fulfillment.'
-      solution: 'Developed a 3-model private-label line (2 m plunge, 3 m family, 5 m lounge) with exclusive Australian graphics package. Custom retail packaging with QR codes linking to setup videos. Drop-ship logistics configured from Qingdao direct to Australian retail stores.'
-      product: Custom Pool Line (3 models)
-      results: 'Concept to first shipment in 90 days. Retail sell-through rate of 85% in first season. Distributor expanded the partnership with accessory SKUs in year two.'
+      country: Austrália
+      industry: Marca Própria e Distribuição
+      challenge: 'Um distribuidor australiano necessitava de uma gama de piscinas de marca própria a preços competitivos para rivalizar com importações diretas ao consumidor. Exigia modelos que cobrissem os segmentos de imersão, familiar e lounge, com grafismos personalizados, embalagem retalhista e expedição direta.'
+      solution: 'Desenvolvemos uma linha de marca própria com 3 modelos (imersão de 2 m, familiar de 3 m, lounge de 5 m) com pacote gráfico exclusivo para a Austrália. Embalagem retalhista personalizada com códigos QR ligados a vídeos de montagem. Logística de drop-ship configurada de Qingdao diretamente para as lojas australianas.'
+      product: Linha de Piscinas Personalizada (3 modelos)
+      results: 'Do conceito à primeira expedição em 90 dias. Taxa de escoamento retalhista de 85% na primeira temporada. O distribuidor expandiu a parceria com SKUs de acessórios no segundo ano.'
       image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-      quote: 'OLagoon delivered a complete pool line in 90 days — from initial design to retail floor. The quality matches brands selling at twice the price point.'
+      quote: 'A OLagoon entregou uma linha completa de piscinas em 90 dias — do design inicial ao balcão retalhista. A qualidade equipara-se a marcas que vendem ao dobro do preço.'
       icon: tabler:currency-dollar
-    - title: US Community Pool Program
+    - title: Programa de Piscinas Comunitárias nos EUA
       customer: Riverside Parks & Recreation
-      country: United States
-      industry: Municipal & Community Programs
-      challenge: 'City parks department needed seasonal swimming capacity for three neighborhood parks without permanent pool construction budgets. Required durable pools, easy staff setup, and ADA-considerate entry options for public programs.'
-      solution: 'Supplied 6 Grand Lagoon pools with sand filter pumps, ground mats, entry steps, and thermal covers. High-visibility safety graphics, reinforced construction, and staff training materials were included with each unit.'
-      product: Grand Lagoon Community Package
-      results: 'Pools deployed across 3 parks for two seasons. Operating in sustained heat and heavy public use with no degradation. Summer program attendance doubled.'
+      country: Estados Unidos
+      industry: Programas Municipais e Comunitários
+      challenge: 'O departamento municipal de parques necessitava de capacidade de natação sazonal para três parques de bairro sem orçamento para construção de piscinas permanentes. Exigia piscinas resistentes, montagem simples pelas equipas e opções de entrada que tivessem em conta a acessibilidade para programas públicos.'
+      solution: 'Fornecemos 6 piscinas Grand Lagoon com bombas de filtro de areia, tapetes de solo, degraus de entrada e coberturas térmicas. Grafismos de segurança de alta visibilidade, construção reforçada e materiais de formação das equipas incluídos com cada unidade.'
+      product: Pacote Comunitário Grand Lagoon
+      results: 'Piscinas implementadas em 3 parques ao longo de duas temporadas. Em funcionamento com calor intenso e utilização pública intensiva, sem degradação. A frequência do programa de verão duplicou.'
       image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-      quote: 'The Grand Lagoon pools survived two summers of daily public use with only routine water care. Our staff can set one up in under 30 minutes.'
+      quote: 'As piscinas Grand Lagoon sobreviveram a dois verões de utilização pública diária com apenas os cuidados de rotina com a água. A nossa equipa monta uma em menos de 30 minutos.'
       icon: tabler:building-community
-    - title: European White-Label Partnership
+    - title: Parceria White-Label Europeia
       customer: NordPool Equipment BV
-      country: Netherlands
-      industry: White Label & Brand Licensing
-      challenge: 'Established European outdoor brand wanted to enter the backyard pool market without investing in manufacturing. Needed a white-label partner capable of producing a 3-model pool line with private branding, CE documentation, and exclusive EU distribution rights.'
-      solution: 'Established white-label manufacturing agreement for a 3-model line. Each model branded with customer logos and color scheme. CE certification documentation prepared per model. Exclusive EU distribution rights granted with minimum order commitments.'
-      product: Custom Pool Line (3 models)
-      results: 'Multi-year agreement signed. First production run of 50 units shipped within 75 days. Brand launched at a major trade show with positive dealer reception.'
+      country: Países Baixos
+      industry: White Label e Licenciamento de Marcas
+      challenge: 'Uma marca europeia de exterior estabelecida queria entrar no mercado de piscinas de quintal sem investir em fabrico. Necessitava de um parceiro white-label capaz de produzir uma linha de 3 modelos com marca própria, documentação CE e direitos exclusivos de distribuição na UE.'
+      solution: 'Estabelecemos um acordo de fabrico white-label para uma linha de 3 modelos. Cada modelo identificado com os logótipos e o esquema de cores do cliente. Documentação de certificação CE preparada por modelo. Direitos exclusivos de distribuição na UE concedidos com compromissos de encomenda mínima.'
+      product: Linha de Piscinas Personalizada (3 modelos)
+      results: 'Acordo plurianual assinado. Primeira série de produção de 50 unidades expedida em 75 dias. Marca lançada numa grande feira setorial com receção positiva por parte dos revendedores.'
       image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-      quote: 'Working with OLagoon allowed us to enter the pool market without building a factory — they delivered a complete turnkey solution with CE documentation and dealer support.'
+      quote: 'Trabalhar com a OLagoon permitiu-nos entrar no mercado de piscinas sem construir uma fábrica — entregaram uma solução completa chave na mão com documentação CE e apoio a revendedores.'
       icon: tabler:building
-    - title: Holiday Park Rental Fleet
+    - title: Frota de Aluguer de Parque de Férias
       customer: SunnyFields Holiday Parks
-      country: France
-      industry: Tourism & Rental Operations
-      challenge: 'Chain of 5 holiday parks wanted to offer pool rentals to guests at campsites without permanent infrastructure. Needed a durable fleet with fast turnover, simple water care, and compact off-season storage.'
-      solution: 'Produced a 15-pool fleet of Compact Plunge and Family Oasis models with matched filtration, quick-drain valve configurations, and shared spare-parts kits. Staff training covered setup, water care, and turnover procedures.'
-      product: Rental Fleet (15 units)
-      results: 'Fleet launched across 5 parks in spring. Rental utilization reached 70% in the first season. Pools stack in a storage room over winter with zero winterization cost.'
+      country: França
+      industry: Turismo e Operações de Aluguer
+      challenge: 'Uma cadeia com 5 parques de férias queria oferecer aluguer de piscinas aos hóspedes em parques de campismo sem infraestrutura permanente. Necessitava de uma frota resistente com rotação rápida, cuidados simples com a água e armazenamento compacto fora de temporada.'
+      solution: 'Produzimos uma frota de 15 piscinas dos modelos Compact Plunge e Family Oasis com filtração correspondente, configurações de válvulas de drenagem rápida e kits partilhados de peças sobresselentes. A formação das equipas cobriu a montagem, os cuidados com a água e os procedimentos de rotação.'
+      product: Frota de Aluguer (15 unidades)
+      results: 'Frota lançada em 5 parques na primavera. A taxa de utilização do aluguer atingiu 70% na primeira temporada. As piscinas empilham-se numa sala de arrumação durante o inverno com custo de invernagem zero.'
       image: 'https://assets.olagoon.com/images/olagoon/products/compact-plunge.webp'
-      quote: 'The complete package approach meant we received everything we needed in one shipment — pools, filters, and spares, all branded and ready for guests.'
+      quote: 'A abordagem de pacote completo significou que recebemos tudo o que precisávamos numa única expedição — piscinas, filtros e peças sobresselentes, todas identificadas e prontas para os hóspedes.'
       icon: tabler:sun
-    - title: US Retail Chain Rollout
+    - title: Lançamento em Cadeia Retalhista nos EUA
       customer: GreatOutdoors Retail Co.
-      country: United States
-      industry: Retail & Distribution
-      challenge: 'National outdoor retailer wanted a premium inflatable pool program for the spring season across 40 stores. Required reliable supply of 800 units, retail-ready packaging, in-store display materials, and a warranty support process.'
-      solution: 'Built a 3-SKU retail program (Compact Plunge, Family Oasis, sand filter pump) with shelf-ready packaging, planogram displays, and a dedicated warranty line. Production scheduled across two runs with QA sampling at each stage. 800 units delivered to regional DCs in phases.'
-      product: Retail Pool Program (800 units)
-      results: 'Program sold through 92% by mid-summer. Warranty claims below 0.5%. Retailer renewed the program for the following season with expanded accessory SKUs.'
+      country: Estados Unidos
+      industry: Retalho e Distribuição
+      challenge: 'Um retalhista nacional de artigos de exterior queria um programa premium de piscinas insufláveis para a temporada de primavera em 40 lojas. Exigia abastecimento fiável de 800 unidades, embalagem pronta para retalho, materiais de exposição em loja e um processo de apoio à garantia.'
+      solution: 'Construímos um programa retalhista de 3 SKUs (Compact Plunge, Family Oasis, bomba de filtro de areia) com embalagem pronta para prateleira, exposições planogram e uma linha dedicada de garantia. Produção programada em duas séries com amostragem QA em cada fase. 800 unidades entregues em centros de distribuição regionais por fases.'
+      product: Programa Retalhista de Piscinas (800 unidades)
+      results: 'Programa esgotado a 92% em meados do verão. Reclamações ao abrigo da garantia abaixo de 0,5%. O retalhista renovou o programa para a temporada seguinte com SKUs de acessórios adicionais.'
       image: 'https://assets.olagoon.com/images/olagoon/products/sand-filter-pump.webp'
-      quote: 'OLagoon gave us a turnkey seasonal program — the pools sold through fast, and their warranty handling kept our customer service team out of trouble.'
+      quote: 'A OLagoon deu-nos um programa sazonal chave na mão — as piscinas escoaram rapidamente e o tratamento da garantia manteve a nossa equipa de apoio ao cliente longe de problemas.'
       icon: tabler:shield
 cta:
-  title: 'Have a project you want to discuss?'
-  subtitle: 'Every OLagoon partnership starts with a conversation. Tell us about your requirements and we will develop a solution.'
+  title: 'Tem um projeto que gostaria de discutir?'
+  subtitle: 'Cada parceria OLagoon começa com uma conversa. Fale-nos dos seus requisitos e desenvolveremos uma solução.'
   actions:
     - variant: primary
-      text: Start your project
+      text: Inicie o seu projeto
       href: /contact/
-    - text: View our capabilities
+    - text: Ver as nossas capacidades
       href: /factory/

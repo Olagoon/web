@@ -1,86 +1,86 @@
 meta:
-  title: 'Global Presence — pool Manufacturer Serving 50+ Countries | {SITE}'
-  description: 'OLagoon exports inflatable pools to 50+ countries across every continent. Professional manufacturer and supplier for brands, distributors, and fleets.'
+  title: 'Presença Global — Fabricante de Piscinas ao Serviço de 50+ Países | {SITE}'
+  description: 'A OLagoon exporta piscinas insufláveis para mais de 50 países em todos os continentes. Fabricante e fornecedor profissional para marcas, distribuidores e frotas.'
   keywords:
-    - 'global pool manufacturer'
-    - 'inflatable pool exporter'
-    - 'pool factory china'
-    - 'professional pool supplier'
+    - 'fabricante global de piscinas'
+    - 'exportador de piscinas insufláveis'
+    - 'fábrica de piscinas na China'
+    - 'fornecedor profissional de piscinas'
 hero:
-  tagline: Global Presence
-  title: 'Serving 50+ Countries<br />Across Every Continent'
-  subtitle: 'From European resort operators to Australian outdoor retailers to Middle East hospitality groups — OLagoon pools are in backyards worldwide.'
+  tagline: Presença Global
+  title: 'Ao Serviço de 50+ Países<br />em Todos os Continentes'
+  subtitle: 'De operadores de resorts europeus a retalhistas australianos de exterior e grupos hoteleiros do Médio Oriente — as piscinas OLagoon estão em quintais de todo o mundo.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global pool manufacturing and distribution
+    alt: Fabrico e distribuição global de piscinas OLagoon
 stats:
-  title: Global Reach
+  title: Alcance Global
   stats:
-    - title: Countries
+    - title: Países
       amount: '50+'
-    - title: Export Markets
-      amount: Europe, Americas, Asia, Middle East, Oceania
-    - title: Production
+    - title: Mercados de Exportação
+      amount: Europa, Américas, Ásia, Médio Oriente, Oceania
+    - title: Produção
       amount: Qingdao, China
-    - title: US Warehouse
+    - title: Armazém nos EUA
       amount: Montclair, CA
 features3_markets:
-  tagline: Key Markets
-  title: 'Regional Expertise<br />for Local Requirements'
-  subtitle: 'We understand that different markets have different regulatory requirements, preferences, and use cases.'
+  tagline: Mercados-Chave
+  title: 'Especialização Regional<br />para Requisitos Locais'
+  subtitle: 'Compreendemos que mercados diferentes têm requisitos regulamentares, preferências e casos de utilização diferentes.'
   isBeforeContent: false
   columns: 4
   items:
-    - title: Europe & UK
-      description: 'CE-certified products. Strong demand for pools across EU markets. UK distributors appreciate our quick turnaround.'
+    - title: Europa e Reino Unido
+      description: 'Produtos certificados CE. Forte procura de piscinas nos mercados da UE. Os distribuidores britânicos apreciam a nossa rápida resposta.'
       icon: tabler:map-pin
-    - title: North America
-      description: 'ASTM F2666 compliant manufacturing. US warehouse in Montclair, CA for fast West Coast delivery. Growing demand for family, resort, and recreational pools.'
+    - title: América do Norte
+      description: 'Fabrico conforme a norma ASTM F2666. Armazém nos EUA em Montclair, CA, para entrega rápida na Costa Oeste. Crescente procura de piscinas familiares, de resort e recreativas.'
       icon: tabler:map-pin
-    - title: Australia & Oceania
-      description: 'Strong market for pools and pool accessories. Australian distributors value our UV-resistant PVC construction in harsh sun conditions. Quick shipping from our Asia facility.'
+    - title: Austrália e Oceânia
+      description: 'Forte mercado para piscinas e acessórios. Os distribuidores australianos valorizam a nossa construção em PVC resistente a UV sob sol rigoroso. Expedição rápida a partir da nossa instalação na Ásia.'
       icon: tabler:map-pin
-    - title: Middle East
-      description: 'Growing demand for premium backyard pools. Our commercial-grade pools are popular with resorts, schools, and rental centers. Custom configurations for high-temperature environments.'
+    - title: Médio Oriente
+      description: 'Crescente procura de piscinas premium para quintais. As nossas piscinas de grau comercial são populares junto de resorts, escolas e centros de aluguer. Configurações personalizadas para ambientes de alta temperatura.'
       icon: tabler:map-pin
 features3_distribution:
-  tagline: Distribution Network
-  title: 'Partnering with Distributors<br />Worldwide'
-  subtitle: 'We work with established pool equipment distributors, leisure brands, and institutional procurement agencies.'
+  tagline: Rede de Distribuição
+  title: 'Parcerias com Distribuidores<br />em Todo o Mundo'
+  subtitle: 'Trabalhamos com distribuidores estabelecidos de equipamento para piscinas, marcas de lazer e agências de compras institucionais.'
   isBeforeContent: false
   columns: 3
   items:
-    - title: Co-Brand Programs
-      description: 'Private label manufacturing for global leisure brands. We handle everything from design to production to drop-shipping.'
+    - title: Programas Co-Brand
+      description: 'Fabrico de marca própria para marcas globais de lazer. Tratamos de tudo — do design à produção e à expedição direta.'
       icon: tabler:building
-    - title: Distributor Network
-      description: 'Authorized distributors in 20+ countries carry stock and provide local support. New distributor inquiries welcome.'
+    - title: Rede de Distribuidores
+      description: 'Distribuidores autorizados em mais de 20 países com stock e apoio local. Novas candidaturas de distribuidores são bem-vindas.'
       icon: tabler:users
-    - title: Government & Institutional
-      description: 'Direct supply to resorts, training academies, and institutional procurement programs. Compliance with institutional procurement requirements.'
+    - title: Setor Governamental e Institucional
+      description: 'Fornecimento direto a resorts, academias de formação e programas de compras institucionais. Conformidade com os requisitos de compras institucionais.'
       icon: tabler:building-community
 steps2_logistics:
-  title: 'Global Logistics & Support'
-  subtitle: 'From factory to destination — we manage the entire supply chain.'
+  title: 'Logística e Apoio Global'
+  subtitle: 'Da fábrica ao destino — gerimos toda a cadeia de abastecimento.'
   items:
-    - title: Shipping Options
-      description: 'Sea freight (FOB Qingdao), air freight for urgent orders, and express courier for samples and spare parts.'
+    - title: Opções de Expedição
+      description: 'Transporte marítimo (FOB Qingdao), transporte aéreo para encomendas urgentes e estafeta expressa para amostras e peças sobresselentes.'
       icon: tabler:truck-delivery
-    - title: US Warehouse
-      description: 'Stock held in Montclair, CA for fast delivery across North America. West Coast: 2-3 days, Central: 3-4 days, East Coast: 4-5 days.'
+    - title: Armazém nos EUA
+      description: 'Stock mantido em Montclair, CA, para entrega rápida em toda a América do Norte. Costa Oeste: 2–3 dias, Centro: 3–4 dias, Costa Leste: 4–5 dias.'
       icon: tabler:building-warehouse
-    - title: Spare Parts
-      description: 'Genuine OLagoon spare parts and consumables stocked year-round. Common parts ship within 24 hours.'
+    - title: Peças Sobresselentes
+      description: 'Peças e consumíveis genuínos OLagoon em stock todo o ano. Peças comuns expedidas em 24 horas.'
       icon: tabler:package
-    - title: Technical Support
-      description: 'Direct line to our engineering team for technical questions, repair advice, and replacement-part support. We support every pool generation we have built.'
+    - title: Apoio Técnico
+      description: 'Linha direta para a nossa equipa de engenharia para questões técnicas, aconselhamento de reparação e apoio a peças de substituição. Apoiamos cada geração de piscina que construímos.'
       icon: tabler:headset
 cta:
-  title: 'Want to become a distributor?'
-  subtitle: 'We are actively expanding our distribution network. Contact our export team to discuss partnership opportunities.'
+  title: 'Quer tornar-se distribuidor?'
+  subtitle: 'Estamos ativamente a expandir a nossa rede de distribuição. Contacte a nossa equipa de exportação para discutir oportunidades de parceria.'
   actions:
     - variant: primary
-      text: Partnership inquiry
+      text: Consulta de parceria
       href: /contact/
-    - text: View our product range
+    - text: Ver a nossa gama de produtos
       href: /products/

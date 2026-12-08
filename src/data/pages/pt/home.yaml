@@ -1,168 +1,174 @@
 meta:
-  title: OLagoon Drop-Stitch Inflatable Pools | Your Backyard Lagoon, Engineered Like a Yacht
+  title: >-
+    Piscinas Insufláveis Drop-Stitch OLagoon | A Sua Lagoa de Jardim, com Engenharia de Nível de
+    Iate
   description: >-
-    OLagoon drop-stitch inflatable pools bring yacht-grade engineering to your backyard — rigid
-    20 cm walls at 5–6 PSI, integrated sand filtration, and 15-minute inflation. Three sizes from
-    2 m to 5 m, shipped free in the contiguous US.
+    As piscinas insufláveis drop-stitch da OLagoon trazem engenharia de nível de iate para o seu
+    jardim — paredes rígidas de 20 cm a 5–6 PSI, filtração de areia integrada e insuflação em 15
+    minutos. Três tamanhos, de 2 m a 5 m, com expedição gratuita nos EUA contíguos.
   keywords:
-    - drop-stitch inflatable pool
-    - inflatable pool
-    - backyard inflatable pool
-    - plunge pool
-    - family pool
-    - portable swimming pool
-    - rigid inflatable pool
+    - piscina insuflável drop-stitch
+    - piscina insuflável
+    - piscina insuflável de jardim
+    - piscina de imersão
+    - piscina familiar
+    - piscina portátil
+    - piscina insuflável rígida
 hero:
-  tagline: Drop-Stitch Inflatable Pools
-  title: Your Backyard Lagoon, Engineered Like a Yacht.
-  slogan: Rigid at 5–6 PSI. Ready in an afternoon.
+  tagline: Piscinas Insufláveis Drop-Stitch
+  title: A Sua Lagoa de Jardim, com Engenharia de Nível de Iate.
+  slogan: Rígida a 5–6 PSI. Pronta numa tarde.
   subtitle: >-
-    OLagoon pools inflate to yacht-tender pressure with 20 cm sit-on walls, integrated sand
-    filtration, and none of the digging, permits, or five-figure budgets of a built-in pool.
+    As piscinas OLagoon insuflam-se até à pressão de um bote de iate, com paredes de 20 cm onde
+    pode sentar-se, filtração de areia integrada e nenhuma das escavações, licenças ou orçamentos
+    de cinco dígitos de uma piscina embutida.
   bullets:
-    - 5–6 PSI drop-stitch walls
-    - 20 cm sit-on rigid walls
-    - 15-minute inflation
-    - 2-year structural warranty
+    - Paredes drop-stitch a 5–6 PSI
+    - Paredes rígidas de 20 cm para sentar
+    - Insuflação em 15 minutos
+    - Garantia estrutural de 2 anos
   actions:
     - variant: primary
-      text: Explore the Pools
+      text: Explorar as Piscinas
       href: /products/
-    - text: Find Your Size
+    - text: Encontre o Seu Tamanho
       href: /size-guide/
-    - text: Why OLagoon
+    - text: Porque a OLagoon
       href: /about/
   image:
     src: /images/olagoon/hero/pool-lagoon-hero.webp
-    alt: An OLagoon drop-stitch inflatable pool set up on a sunny backyard lawn
+    alt: Uma piscina insuflável drop-stitch OLagoon montada num relvado ensolarado de um jardim
 collection:
-  tagline: The Pool Collection
-  title: Three Lagoons. Pick Your Size.
+  tagline: A Coleção de Piscinas
+  title: Três Lagoas. Escolha o Seu Tamanho.
   subtitle: >-
-    From a two-person plunge to a 5-metre party lagoon — the same drop-stitch engineering and
-    rigid walls, in three footprints.
+    De uma piscina de imersão para duas pessoas a uma lagoa de festa de 5 metros — a mesma
+    engenharia drop-stitch e as mesmas paredes rígidas, em três dimensões.
   cta:
-    text: Compare All Models
+    text: Comparar Todos os Modelos
     href: /products/compare/
 who_we_serve:
-  tagline: Which Lagoon Fits?
-  title: Find the Pool That Fits Your Backyard
-  subtitle: Start with your space and who is swimming — every OLagoon pool shares the same yacht-grade core.
+  tagline: Qual é a Lagoa Certa?
+  title: Encontre a Piscina Ideal para o Seu Jardim
+  subtitle: Comece pelo seu espaço e por quem vai nadar — todas as piscinas OLagoon partilham o mesmo núcleo de nível náutico.
   items:
-    - title: Small Patios & Cold Plunges
-      keywords: plunge pool, compact inflatable pool, cold plunge
+    - title: Pequenos Pátios & Imersões Frias
+      keywords: piscina de imersão, piscina insuflável compacta, imersão a frio
       description: >-
-        A 2 m × 1.5 m plunge pool with sit-on walls — big enough for two, small enough for a
-        patio, deck, or garden corner.
+        Uma piscina de imersão de 2 m × 1,5 m com paredes para sentar — grande o suficiente para
+        duas pessoas, pequena o suficiente para um pátio, um deck ou um canto do jardim.
       icon: tabler:ripple
-      cta: View the Compact Plunge
+      cta: Ver a Compact Plunge
       link: /products/compact-plunge/
-    - title: Family Backyards
-      keywords: family pool, kids pool, backyard swimming
+    - title: Jardins Familiares
+      keywords: piscina familiar, piscina para crianças, natação no jardim
       description: >-
-        The best-selling 3 m × 2 m family pool — real swimming for 4–6 people, filtered water,
-        and walls the adults can sit on.
+        A piscina familiar mais vendida, de 3 m × 2 m — verdadeira natação para 4–6 pessoas, água
+        filtrada e paredes onde os adultos se podem sentar.
       icon: tabler:users
-      cta: View the Family Oasis
+      cta: Ver a Family Oasis
       link: /products/family-oasis/
-    - title: Full-Size Entertaining
-      keywords: party pool, large inflatable pool, 5m pool
+    - title: Entretenimento em Grande
+      keywords: piscina de festa, piscina insuflável grande, piscina de 5 m
       description: >-
-        A flagship 5 m × 2.5 m lagoon for pool parties and entertaining — space for 8–10
-        swimmers and the whole summer crew.
+        Uma lagoa de referência de 5 m × 2,5 m para festas e receções — espaço para 8–10 nadadores
+        e para toda a turma do verão.
       icon: tabler:beach
-      cta: View the Grand Lagoon
+      cta: Ver a Grand Lagoon
       link: /products/grand-lagoon/
 business_solutions:
-  tagline: Engineered Like a Yacht
-  title: Yacht-Grade Construction, Backyard-Sized
+  tagline: Engenharia de Nível de Iate
+  title: Construção de Nível de Iate, à Escala do Jardim
   subtitle: >-
-    The same drop-stitch technology that keeps yacht tenders rigid at sea keeps OLagoon walls
-    ruler-straight in your garden.
+    A mesma tecnologia drop-stitch que mantém os botes de iate rígidos no mar mantém as paredes
+    OLagoon retas como uma régua no seu jardim.
   items:
-    - title: High-Density Drop-Stitch Core
+    - title: Núcleo Drop-Stitch de Alta Densidade
       description: >-
-        Thousands of polyester threads lock the top and bottom PVC layers together, so the pool
-        runs hard at 5–6 PSI without bulging.
+        Milhares de fios de poliéster unem as camadas de PVC superior e inferior, permitindo que a
+        piscina funcione a 5–6 PSI sem se deformar.
       icon: tabler:grid-dots
-    - title: 20 cm Sit-On Walls
+    - title: Paredes de 20 cm para Sentar
       description: >-
-        Rigid, flat-topped walls rated for seated adults — benches built into the pool, not
-        sagging vinyl rings.
+        Paredes rígidas de topo plano classificadas para adultos sentados — bancos integrados na
+        piscina, não anéis de vinil que cedem.
       icon: tabler:layout-navbar
-    - title: Integrated Filtration
+    - title: Filtração Integrada
       description: >-
-        Matched plumbing ports accept the OLagoon sand-filter pump, keeping thousands of litres
-        clear all season without cartridge refills.
+        Portas de ligação hidráulica compatíveis aceitam a bomba de filtro de areia OLagoon,
+        mantendo milhares de litros cristalinos durante toda a temporada sem substituir cartuchos.
       icon: tabler:filter
-    - title: Tested Before It Ships
+    - title: Testada Antes da Expedição
       description: >-
-        Every pool is pressure-tested and inspected before packing, and backed by a 2-year
-        structural warranty.
+        Cada piscina é testada à pressão e inspecionada antes do embalamento, e coberta por uma
+        garantia estrutural de 2 anos.
       icon: tabler:shield-check
 proof_points:
-  title: Numbers That Hold Water
-  subtitle: Engineering and quality you can verify — on the label and in the backyard.
+  title: Números à Prova de Água
+  subtitle: Engenharia e qualidade que pode verificar — no rótulo e no jardim.
   items:
     - metric: 5–6 PSI
-      label: Operating Pressure
-      detail: Yacht-tender pressure class
+      label: Pressão de Funcionamento
+      detail: Classe de pressão de botes de iate
     - metric: 20 cm
-      label: Rigid Wall Thickness
-      detail: Straight, sit-on strong
+      label: Espessura da Parede Rígida
+      detail: Retas e resistentes para sentar
     - metric: 15 min
-      label: Setup Time
-      detail: Unroll, inflate, fill
-    - metric: 2-year
-      label: Structural Warranty
-      detail: On every pool
+      label: Tempo de Montagem
+      detail: Desenrolar, insuflar, encher
+    - metric: 2 anos
+      label: Garantia Estrutural
+      detail: Em todas as piscinas
 accessories:
-  tagline: Pool Essentials
-  title: Everything Your Lagoon Needs
+  tagline: Essenciais para a Piscina
+  title: Tudo o Que a Sua Lagoa Necessita
   subtitle: >-
-    Filtration, heat retention, base protection, and safe entry — designed to pair with every
-    OLagoon pool.
+    Filtração, retenção de calor, proteção da base e entrada segura — desenhados para acompanhar
+    cada piscina OLagoon.
 faqs:
-  title: Backyard Pool FAQs
-  subtitle: Common questions from OLagoon owners about setup, care, and storage.
+  title: Perguntas Frequentes sobre Piscinas de Jardim
+  subtitle: Perguntas comuns dos proprietários OLagoon sobre montagem, manutenção e arrumação.
   items:
-    - q: How long does setup take?
+    - q: Quanto tempo demora a montagem?
       a: >-
-        About 15 minutes to inflate with the electric pump, then 1–3 hours to fill depending on
-        your water pressure. No tools, no professional installation — unroll, inflate, connect
-        the filter, and fill with a garden hose.
-    - q: How rigid are the walls really?
+        Cerca de 15 minutos para insuflar com a bomba elétrica, depois 1–3 horas a encher,
+        dependendo da pressão da água. Sem ferramentas, sem instalação profissional — desenrole,
+        insufle, ligue o filtro e encha com uma mangueira de jardim.
+    - q: Quão rígidas são as paredes na realidade?
       a: >-
-        OLagoon pools run at 5–6 PSI — the same pressure class as inflatable yacht tenders.
-        Thousands of drop-stitch threads lock the wall layers together, so the 20 cm walls stay
-        ruler-straight and adults can sit on the edge.
-    - q: What does maintenance involve?
+        As piscinas OLagoon funcionam a 5–6 PSI — a mesma classe de pressão dos botes insufláveis
+        de iate. Milhares de fios drop-stitch unem as camadas da parede, pelo que as paredes de
+        20 cm se mantêm retas como uma régua e os adultos podem sentar-se na borda.
+    - q: O que implica a manutenção?
       a: >-
-        The sand-filter pump circulates and cleans the water; backwash it about once a week with
-        the 6-way valve. Keep the thermal cover on between swims to keep debris out. The filter
-        sand lasts about 5 seasons — no cartridge refills.
-    - q: Can I leave it up all summer?
+        A bomba de filtro de areia faz circular e limpa a água; faça a retrolavagem cerca de uma
+        vez por semana com a válvula de 6 vias. Mantenha a cobertura térmica colocada entre os
+        banhos para impedir a entrada de detritos. A areia do filtro dura cerca de 5 temporadas —
+        sem substituição de cartuchos.
+    - q: Posso deixá-la montada todo o verão?
       a: >-
-        Yes. The UV-resistant PVC fabric is rated for full-season exposure. Use the included
-        ground mat on any surface, keep filtration running, and cover the pool overnight to
-        retain warmth and keep it clean.
-    - q: What surface can it go on?
+        Sim. O tecido de PVC resistente aos UV está classificado para exposição durante toda a
+        temporada. Utilize o tapete de solo incluído em qualquer superfície, mantenha a filtração
+        a funcionar e cubra a piscina durante a noite para reter o calor e mantê-la limpa.
+    - q: Em que superfície pode ser instalada?
       a: >-
-        Any firm, level surface — lawn, pavers, or a concrete pad. Remove stones and sharp
-        objects first and lay the protective ground mat underneath. Filled pools are heavy, so
-        confirm decks are rated for a similar water volume.
-    - q: What happens in winter?
+        Em qualquer superfície firme e nivelada — relva, pavimento ou laje de betão. Remova
+        primeiro as pedras e os objetos pontiagudos e coloque o tapete protetor por baixo. As
+        piscinas cheias são pesadas, por isso confirme que os decks estão classificados para um
+        volume de água semelhante.
+    - q: O que acontece no inverno?
       a: >-
-        Drain, deflate, and fold the pool into its storage bag for indoor storage. That is the
-        point of drop-stitch: a full-size pool that packs into a box and comes back next summer.
+        Esvazie, desinsufle e dobre a piscina no seu saco de arrumação para armazenamento
+        interior. É essa a vantagem do drop-stitch: uma piscina de dimensões completas que cabe
+        numa caixa e regressa no próximo verão.
 cta:
-  title: Ready to Build Your Backyard Lagoon?
+  title: Pronto para Construir a Sua Lagoa de Jardim?
   subtitle: >-
-    Pick your size, add filtration, and be swimming this weekend — free shipping in the
-    contiguous US.
+    Escolha o seu tamanho, adicione filtração e esteja a nadar já neste fim de semana — expedição
+    gratuita nos EUA contíguos.
   actions:
     - variant: primary
-      text: Become a Dealer
+      text: Torne-se um Revendedor
       href: /oem-odm-manufacturer/
-    - text: Contact Us
+    - text: Contacte-Nos
       href: /contact/
