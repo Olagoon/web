@@ -1,32 +1,32 @@
 meta:
-  title: 'Safety — Standards & Certifications | {SITE}'
-  description: 'OLagoon product safety: CE certified inflatable pools, rigorous testing, and compliance with international safety standards.'
+  title: 'Безбедност — стандарди и сертификати | {SITE}'
+  description: 'Безбедност OLagoon производа: CE сертификовани базени на надувавање, строга испитивања и усаглашеност са међународним стандардима безбедности.'
   keywords:
-    - 'pool safety standards'
-    - 'ce certified inflatable pool'
-    - 'inflatable pools safety'
-    - 'backyard pool compliance'
+    - 'стандарди безбедности базена'
+    - 'ce сертификовани базен на надувавање'
+    - 'безбедност базена на надувавање'
+    - 'усаглашеност дворишних базена'
 hero:
-  tagline: Safety
-  title: Safety Standards & Certification
-  subtitle: Every OLagoon product undergoes rigorous testing and meets international safety standards for family and professional use.
+  tagline: Безбедност
+  title: Стандарди безбедности и сертификација
+  subtitle: Сваки OLagoon производ пролази строга испитивања и испуњава међународне стандарде безбедности за породичну и професионалну употребу.
 
 certifications:
-  - title: CE Certification
-    description: All OLagoon pools comply with CE marking requirements under applicable European regulations for domestic inflatable swimming pools, including material safety and structural integrity testing.
-  - title: EN 71-8 Testing
-    description: Inflatable pools intended for domestic use are tested against EN 71-8 requirements for inflatable activity equipment — material strength, entrapment hazards, and structural integrity under load.
-  - title: REACH & RoHS Compliance
-    description: All pool materials — PVC fabrics, adhesives, and valve components — comply with EU REACH and RoHS regulations. No restricted substances, no compromises.
+  - title: CE сертификација
+    description: Сви OLagoon базени испуњавају захтеве CE обележја у складу са примењивим европским прописима за домаће базене на надувавање, укључујући испитивање безбедности материјала и структурног интегритета.
+  - title: Испитивање EN 71-8
+    description: Базени на надувавање намењени за кућну употребу испитују се према захтевима EN 71-8 за опрему на надувавање за активности — чврстоћа материјала, опасности од заплитања и структурни интегритет под оптерећењем.
+  - title: Усаглашеност са REACH-ом и RoHS-ом
+    description: Сви материјали базена — PVC ткива, лепила и компоненте вентила — усаглашени су са ЕУ прописима REACH и RoHS. Без ограничених супстанци, без компромиса.
 
 related:
-  title: Related
+  title: Повезано
   links:
-    - text: Pool Safety Essentials Guide
+    - text: Водич кроз основе безбедности базена
       url: /guides/pool-safety-essentials
-    - text: Technology
+    - text: Технологија
       url: /technology
-    - text: All Products
+    - text: Сви производи
       url: /products
-    - text: Guides
+    - text: Водичи
       url: /guides

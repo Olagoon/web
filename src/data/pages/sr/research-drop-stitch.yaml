@@ -1,68 +1,68 @@
 meta:
-  title: 'How Drop Stitch Works — The Engineering Behind Inflatable Rigid Cores | {SITE}'
-  description: 'Deep dive into drop stitch technology: how thousands of internal threads turn flexible PVC into a rigid, high-pressure core. Construction methods, materials, quality indicators, and applications across the OLagoon pool lineup.'
-back_text: 'Back to Research'
+  title: 'Како функционише drop stitch — инжењеринг иза крутих језгара на надувавање | {SITE}'
+  description: 'Детаљно зароњавање у drop stitch технологију: како хиљаде унутрашњих нити претварају савитљив PVC у круто језгро под високим притиском. Методе конструкције, материјали, показатељи квалитета и примене кроз линију OLagoon базена.'
+back_text: 'Назад на истраживање'
 
 hero:
-  tagline: 'Technology'
-  title: 'How Drop Stitch Works — The Engineering Behind Inflatable Rigid Cores'
-  subtitle: '8 min read'
+  tagline: 'Технологија'
+  title: 'Како функционише drop stitch — инжењеринг иза крутих језгара на надувавање'
+  subtitle: 'Читање 8 min'
 
 content_html: |
-  <h2>What Is Drop Stitch?</h2>
-  <p>Drop stitch (also called "drop-stitch fabric" or "drop-stitch core") is a construction method in which thousands of individual polyester threads connect the top and bottom layers of a fabric shell. When the shell is inflated, these threads act as internal tension members — they prevent the top and bottom panels from bulging outward into a round shape, forcing the panel to remain flat and rigid.</p>
-  <p>The result is a lightweight, portable structure that can withstand 5 – 6 PSI of internal pressure — comparable to the rigidity of a hard-walled pool but fully deflatable for storage and transport.</p>
+  <h2>Шта је drop stitch?</h2>
+  <p>Drop stitch (назива се и „drop-stitch ткиво“ или „drop-stitch језгро“) метода је конструкције у којој хиљаде појединачних полиестерских нити повезују горњи и доњи слој ткивног омотача. Када је омотач надуван, те нити делују као унутрашњи затезни елементи — спречавају горње и доње плоче да се избоче у округли облик, терајући плочу да остане равна и крута.</p>
+  <p>Резултат је лака, преносива конструкција која може да издржи унутрашњи притисак од 5 – 6 PSI — упоредива са крутости базена са крутим зидовима, али се у потпуности може издувати за складиштење и транспорт.</p>
 
-  <h2>How It Works: The Physics</h2>
-  <p>In a conventional inflatable structure (like a balloon or an air mattress), the internal air pressure pushes equally in all directions. Without internal restraint, the structure becomes cylindrical or spherical. Drop stitch solves this by introducing tensile reinforcement:</p>
+  <h2>Како ради: физика</h2>
+  <p>У конвенционалној конструкцији на надувавање (попут балона или ваздушног душека) унутрашњи притисак ваздуха гура једнако у свим правцима. Без унутрашњег ограничења конструкција постаје цилиндрична или лоптаста. Drop stitch то решава увођењем затезне арматуре:</p>
   <ul>
-    <li>Thousands of threads connect the top and bottom fabric layers</li>
-    <li>When inflated, the air pressure tries to push the top and bottom apart</li>
-    <li>The threads resist this separation, transferring the load into tension along the thread axis</li>
-    <li>The result is a flat, rigid panel that resists bending</li>
+    <li>Хиљаде нити повезује горњи и доњи слој ткива</li>
+    <li>Када је надувано, притисак ваздуха покушава да раздвоји горњи и доњи слој</li>
+    <li>Нити се опиру том раздвајању преносећи оптерећење у затезни напон дуж осе нити</li>
+    <li>Резултат је равна, крута плоча која се опире савијању</li>
   </ul>
-  <p>The thread density (typically 12,000 – 16,000 threads per square metre) determines the maximum pressure the panel can withstand. Higher density = higher pressure capacity = greater rigidity.</p>
+  <p>Густина нити (типично 12.000 – 16.000 нити по квадратном метру) одређује максимални притисак који плоча може да издржи. Већа густина = већи капацитет притиска = већа крутост.</p>
 
-  <h2>Construction Process</h2>
+  <h2>Произвόν процес</h2>
   <ol>
-    <li><strong>Weaving:</strong> Polyester threads are woven simultaneously into two separate layers of base fabric (typically 1,100 DTEX or 1,680 DTEX PVC-coated polyester). The threads are loop-woven between the layers at a 90&deg; angle.</li>
-    <li><strong>Coating:</strong> The woven base fabric is coated with PVC (or occasionally TPU) using a knife-coating or calendar-coating process. This seals the threads and creates the air-tight membrane.</li>
-    <li><strong>Layer bonding:</strong> The drop-stitch core is bonded to outer laminated layers (typically 0.9 mm or 1.2 mm PVC) using heat lamination or adhesive.</li>
-    <li><strong>Welding:</strong> Seam bands are welded along the edges using hot air welding, RF welding, or high-frequency welding to create the side walls of the pool.</li>
-    <li><strong>Valve installation:</strong> Boston valves or Halkey-Roberts valves are installed, typically with a pressure relief mechanism to prevent over-inflation.</li>
+    <li><strong>Ткање:</strong> Полиестерске нити тку се истовремено у два одвојена слоја основног ткива (типично 1.100 DTEX или 1.680 DTEX PVC-ом пресвучени полиестер). Нити се уплићу у петље између слојева под углом од 90&deg;.</li>
+    <li><strong>Пресвлачење:</strong> Ткано основно ткиво пресвлачи се PVC-ом (или повремено TPU-ом) помоћу процеса пресвлачења ножем или каландрирања. Тиме се заптивају нити и ствара непропустљива мембрана.</li>
+    <li><strong>Спајање слојева:</strong> Drop-stitch језгро спаја се са спољашњим ламинираним слојевима (типично 0,9 mm или 1,2 mm PVC) помоћу топлотне ламинације или лепка.</li>
+    <li><strong>Заваривање:</strong> Траке шавова заварују се дуж ивица заваривањем врелим ваздухом, RF заваривањем или заваривањем високе фреквенције, чиме настају бочни зидови базена.</li>
+    <li><strong>Уградња вентила:</strong> Уграђују се Boston вентили или Halkey-Roberts вентили, типично са механизмом за ублажавање притиска ради спречавања претераног надувавања.</li>
   </ol>
 
-  <h2>Key Quality Indicators</h2>
+  <h2>Кључни показатељи квалитета</h2>
   <table class="w-full text-sm border-collapse">
     <thead>
       <tr class="bg-gray-100">
-        <th class="p-3 text-left font-semibold text-gray-900 border">Parameter</th>
-        <th class="p-3 text-left font-semibold text-gray-900 border">Entry Level</th>
-        <th class="p-3 text-left font-semibold text-gray-900 border">Premium</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Параметар</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Улазни ниво</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Премијум</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td class="p-3 border">Thread density</td><td class="p-3 border">12,000 threads / m²</td><td class="p-3 border">16,000 threads / m²</td></tr>
-      <tr><td class="p-3 border">Base fabric</td><td class="p-3 border">1,100 DTEX</td><td class="p-3 border">1,680 DTEX</td></tr>
-      <tr><td class="p-3 border">PVC thickness</td><td class="p-3 border">0.6 – 0.9 mm</td><td class="p-3 border">1.0 – 1.2 mm</td></tr>
-      <tr><td class="p-3 border">Seam construction</td><td class="p-3 border">Folded &amp; glued</td><td class="p-3 border">Welded &amp; fusion-bonded</td></tr>
+      <tr><td class="p-3 border">Густина нити</td><td class="p-3 border">12.000 нити / m²</td><td class="p-3 border">16.000 нити / m²</td></tr>
+      <tr><td class="p-3 border">Основно ткиво</td><td class="p-3 border">1.100 DTEX</td><td class="p-3 border">1.680 DTEX</td></tr>
+      <tr><td class="p-3 border">Дебљина PVC-а</td><td class="p-3 border">0,6 – 0,9 mm</td><td class="p-3 border">1,0 – 1,2 mm</td></tr>
+      <tr><td class="p-3 border">Конструкција шавова</td><td class="p-3 border">Преклопљено и лепљено</td><td class="p-3 border">Заварено и фузионо повезано</td></tr>
     </tbody>
   </table>
 
-  <h2>Applications</h2>
+  <h2>Примене</h2>
   <ul>
-    <li><strong>Pool walls &amp; floors:</strong> 15 – 20 cm thickness, 5 – 6 PSI operating pressure, 12,000 – 16,000 threads/m²</li>
-    <li><strong>Hot tub shells:</strong> Lower-pressure drop stitch for comfortable seating walls with flat faces</li>
+    <li><strong>Зидови и подови базена:</strong> Дебљина 15 – 20 cm, радни притисак 5 – 6 PSI, 12.000 – 16.000 нити/m²</li>
+    <li><strong>Љуске џакузија:</strong> Drop stitch нижег притиска за удобне седеће зидове са равним површинама</li>
   </ul>
 
-  <h2>Drop Stitch vs. Rigid-Frame Pools</h2>
-  <p>Steel-frame and hard-sided pools use rigid walls with foam or steel reinforcement. They are stiff and permanent — but they cannot be moved or stored. Drop stitch trades some of that permanence for full portability. For most families, modern drop-stitch pools at 5 – 6 PSI are comparably rigid for swimming and play, with none of the installation burden.</p>
+  <h2>Drop stitch наспрам базена са крутим оквиром</h2>
+  <p>Базени са челичним оквиром и крутим зидовима користе круте зидове са пенастом или челичном арматуром. Крути су и трајни — али се не могу премештати нити складиштити. Drop stitch жртвује део те трајности у замену за потпуну преносивост. За већину породица модерни drop-stitch базени при 5 – 6 PSI упоредиво су крути за пливање и игру, без икаквог терета уградње.</p>
 
-  <h2>How OLagoon Uses Drop Stitch</h2>
-  <p>OLagoon uses a 1,680 DTEX drop-stitch core across its pool lineup, with 16,000 threads per square metre and a reinforced PVC outer laminate. Pools operate at a 5–6 PSI working pressure with pressure relief valves that vent automatically at 6–9 PSI, and undergo a 24–48 hour pressure hold test before shipment. Seams are hot-air welded with triple-layer fusion, and pressure relief valves are standard across all models.</p>
+  <h2>Како OLagoon користи drop stitch</h2>
+  <p>OLagoon користи drop-stitch језгро од 1.680 DTEX кроз своју линију базена, са 16.000 нити по квадратном метру и ојачаним спољашњим PVC ламинатом. Базени раде при радном притиску од 5–6 PSI са вентилима за ублажавање притиска који аутоматски испуштају ваздух при 6–9 PSI, а пре отпреме пролазе испитивање држања притиска од 24–48 сати. Шавови су заварени врелим ваздухом са троструким фузионим спајањем, а вентили за ублажавање притиска стандард су на свим моделима.</p>
 
 cta:
-  title: 'Want to learn more about drop stitch?'
-  subtitle: 'Contact us for technical specifications and OEM inquiries.'
-  button_text: 'Contact sales'
+  title: 'Желите да сазнате више о drop stitch-у?'
+  subtitle: 'Контактирајте нас за техничке спецификације и OEM упите.'
+  button_text: 'Контактирајте продају'
   button_link: /contact/

@@ -1,26 +1,26 @@
 meta:
-  title: 'pool Guides — Buy, Choose, Practice | {SITE}'
-  description: 'OLagoon pool guides: how to buy, choose, and set up inflatable pools. Sizing, materials, and expert tips for beginners and pros.'
+  title: 'Водичи за базене — куповина, избор, пракса | {SITE}'
+  description: 'Водичи OLagoon: како купити, одабрати и поставити базене на надувавање. Димензије, материјали и стручни савети за почетнике и професионалце.'
   keywords:
-    - 'pool buying guide'
-    - 'how to choose pool'
-    - 'pool sizing guide'
-    - 'inflatable pool tips'
+    - 'водич за куповину базена'
+    - 'како одабрати базен'
+    - 'водич за величину базена'
+    - 'савети за базене на надувавање'
 hero:
-  tagline: Guides
-  title: New to pool?
-  subtitle: Practical guides to help you choose, use, and enjoy inflatable pools.
+  tagline: Водичи
+  title: 'Нови сте у свету базена?'
+  subtitle: Практични водичи који вам помажу да одаберете, користите и уживате у базенима на надувавање.
 
 size_guide:
-  tagline: Size & Specs
-  title: Find the Right Size for Your Needs
-  desc: Compare pool dimensions, water capacity, and recommended uses. Whether you need a compact plunge, a family pool, or a grand swim lounge — our size guide helps you choose the right fit.
-  link_label: 'Full size guide with product specs →'
+  tagline: Величина и спецификације
+  title: Пронађите праву величину за своје потребе
+  desc: Упоредите димензије базена, капацитет воде и препоручене намене. Ако вам треба компактан базен за уроњавање, породични базен или велики базен за пливање и одмор — наш водич за величину помаже вам да одаберете право решење.
+  link_label: 'Потпуни водич за величину са спецификацијама производа →'
   link: /size-guide/
   cards:
-    - title: pools
-      desc: Choose size based on your household and intended use. Larger pools (3 m+) fit the whole family. Compact models (2 m) fit patios and small gardens.
-    - title: Large Family Pools
-      desc: Grand Lagoon (5 m × 2.5 m) for real lap swimming and full-family use. Always check your available space and water capacity.
-    - title: All-Around pools
-      desc: Choose size by household and use. Family Oasis (3 m × 2 m) balances play space and backyard footprint. Versatile for recreation and fitness.
+    - title: Базени
+      desc: Величину одаберите према свом домаћинству и намери коришћења. Већи базени (3 m+) приме целу породицу. Компактни модели (2 m) одговарају терасама и малим баштама.
+    - title: Велики породични базени
+      desc: Grand Lagoon (5 m × 2,5 m) за право пливање дужина и употребу целе породице. Увек проверите доступан простор и капацитет воде.
+    - title: Свестрани базени
+      desc: Величину одаберите према домаћинству и намени. Family Oasis (3 m × 2 m) балансира простор за игру и заузеће у дворишту. Свестран за рекреацију и фитнес.

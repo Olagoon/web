@@ -1,115 +1,115 @@
 meta:
-  title: 'Private Label Pool Manufacturing & Custom Brand Launch | {SITE}'
-  description: 'Private label pool manufacturer for new inflatable pool brands. Launch your own pool brand with OLagoon — full OEM/ODM service including design, prototyping, custom branding, production, and global logistics.'
+  title: 'Производња базена приватне марке и лансирање сопствене марке | {SITE}'
+  description: 'Произвођач базена приватне марке за нове марке базена на надувавање. Лансирајте сопствену марку базена са OLagoon-ом — комплетна OEM/ODM услуга укључујући дизајн, израду прототипова, брендирање по мери, производњу и глобалну логистику.'
 
 hero:
-  tagline: Build Your Own Brand
-  title: 'Launch Your Own<br />Pool Brand'
-  subtitle: "You have the vision. We have the factory, the expertise, and the supply chain. Private label pool manufacturing and custom pool brand development — together, we'll build a brand that stands out."
+  tagline: Изградите сопствену марку
+  title: 'Лансирајте сопствену<br />марку базена'
+  subtitle: 'Ви имате визију. Ми имамо фабрику, стручност и ланац снабдевања. Производња базена приватне марке и развој сопствене марке базена — заједно ћемо изградити марку која се истиче.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: Custom branded OLagoon pools ready for a new brand launch
+    alt: Базени OLagoon са брендирањем по мери спремни за лансирање нове марке
 
 process:
-  title: Your Brand Journey
-  subtitle: 'From idea to market in 5 phases.'
+  title: Пут ваше марке
+  subtitle: 'Од идеје до тржишта у 5 фаза.'
   steps:
-    - phase: 'Phase 1'
-      title: 'Idea'
-      period: 'Week 1-2'
+    - phase: 'Фаза 1'
+      title: 'Идеја'
+      period: 'Недеља 1–2'
       items:
-        - 'Market research & competitor analysis'
-        - 'Target customer definition'
-        - 'Brand positioning workshop'
-        - 'Product line strategy'
-    - phase: 'Phase 2'
-      title: 'Design'
-      period: 'Week 3-6'
+        - 'Истраживање тржишта и анализа конкуренције'
+        - 'Дефинисање циљног купца'
+        - 'Радионица позиционирања марке'
+        - 'Стратегија линије производа'
+    - phase: 'Фаза 2'
+      title: 'Дизајн'
+      period: 'Недеља 3–6'
       items:
-        - 'Pool shape & graphic design'
-        - 'Color matching & material selection'
-        - 'Accessory specification'
-        - 'Packaging & label design'
-    - phase: 'Phase 3'
-      title: 'Prototype'
-      period: 'Week 7-10'
+        - 'Облик базена и графички дизајн'
+        - 'Усклађивање боја и одабир материјала'
+        - 'Спецификација опреме'
+        - 'Дизајн паковања и налепница'
+    - phase: 'Фаза 3'
+      title: 'Прототип'
+      period: 'Недеља 7–10'
       items:
-        - 'Sample production'
-        - 'Quality testing (pressure, seams, UV)'
-        - 'Design adjustments'
-        - 'Final approval'
-    - phase: 'Phase 4'
-      title: 'Production'
-      period: 'Week 11-14'
+        - 'Израда узорака'
+        - 'Испитивање квалитета (притисак, шавови, UV)'
+        - 'Прилагођавања дизајна'
+        - 'Коначно одобрење'
+    - phase: 'Фаза 4'
+      title: 'Производња'
+      period: 'Недеља 11–14'
       items:
-        - 'Bulk manufacturing'
-        - 'QC inspection (per unit)'
-        - 'Sea freight / air freight'
-        - 'Customs clearance documents'
-    - phase: 'Phase 5'
-      title: 'Launch'
-      period: 'Week 15-16'
+        - 'Серијска производња'
+        - 'Контрола квалитета (по комаду)'
+        - 'Поморски / ваздушни превоз'
+        - 'Документа за царинење'
+    - phase: 'Фаза 5'
+      title: 'Лансирање'
+      period: 'Недеља 15–16'
       items:
-        - 'Product photography'
-        - 'Website product feed'
-        - 'Marketing materials'
-        - 'Launch support'
+        - 'Фотографисање производа'
+        - 'Фид производа за веб'
+        - 'Маркетиншки материјали'
+        - 'Подршка при лансирању'
 
 packages:
-  title: Startup Packages
-  subtitle: 'Packages designed for every stage of brand growth.'
+  title: Стартни пакети
+  subtitle: 'Пакети дизајнирани за сваку фазу раста марке.'
   items:
-    - name: Starter Brand
-      tagline: 'From 100 units · 2 pool models'
+    - name: Почетна марка
+      tagline: 'Од 100 комада · 2 модела базена'
       features:
-        - 'Basic logo printing'
-        - 'Standard packaging'
-        - 'Email support'
-    - name: Growing Brand
-      tagline: '300-1,000 units · 3-5 pool models'
+        - 'Основни штамп логотипа'
+        - 'Стандардно паковање'
+        - 'Подршка е-поштом'
+    - name: Растућа марка
+      tagline: '300–1.000 комада · 3–5 модела базена'
       features:
-        - 'Custom color + logo'
-        - 'Custom packaging'
-        - 'Product photos'
-        - 'Dedicated manager'
-    - name: Established Brand
-      tagline: '1,000+ units · Full product line'
+        - 'Боја по мери + логотип'
+        - 'Паковање по мери'
+        - 'Фотографије производа'
+        - 'Посвећени менаџер'
+    - name: Утврђена марка
+      tagline: '1.000+ комада · Комплетна линија производа'
       features:
-        - 'Full customization'
-        - 'Premium packaging'
-        - 'Marketing collateral'
-        - 'Priority production'
+        - 'Потпуно прилагођавање'
+        - 'Премијум паковање'
+        - 'Маркетиншки материјали'
+        - 'Приоритетна производња'
 
 features:
-  title: Why Brands Choose OLagoon
-  subtitle: '10+ years of OEM experience, full certification, and flexible startup MOQs.'
+  title: Зашто марке бирају OLagoon
+  subtitle: 'Више од 10 година OEM искуства, комплетна сертификација и флексибилни стартни MOQ.'
   items:
-    - title: '10+ Years OEM Experience'
-      description: 'Pools delivered to brands in 50+ countries since 2012.'
+    - title: '10+ година OEM искуства'
+      description: 'Базени испоручени маркама у више од 50 земаља од 2012.'
       icon: 'tabler:clock'
-    - title: 'Full Certification'
-      description: 'CE / ISO / UKCA / BSCI / REACH — all certified.'
+    - title: 'Комплетна сертификација'
+      description: 'CE / ISO / UKCA / BSCI / REACH — све сертификовано.'
       icon: 'tabler:certificate'
-    - title: 'Tiered Lead Times'
-      description: 'Samples in 15–20 days; production in 8–16 weeks by volume.'
+    - title: 'Раслојени рокови испоруке'
+      description: 'Узорци за 15–20 дана; производња 8–16 недеља према обиму.'
       icon: 'tabler:truck-delivery'
-    - title: 'Low MOQ'
-      description: 'From 100 units — flexible startup volumes.'
+    - title: 'Низак MOQ'
+      description: 'Од 100 комада — флексибилни стартни обими.'
       icon: 'tabler:package'
-    - title: 'In-House Design'
-      description: 'Full design support from concept to final artwork.'
+    - title: 'Дизајн у кући'
+      description: 'Комплетна дизајнерска подршка од концепта до финалне графике.'
       icon: 'tabler:palette'
-    - title: 'Global Logistics'
-      description: 'Sea freight, air freight, and customs clearance support.'
+    - title: 'Глобална логистика'
+      description: 'Поморски превоз, ваздушни превоз и подршка при царинењу.'
       icon: 'tabler:world'
 
 cta:
-  title: 'Ready to launch your brand?'
-  subtitle: 'Start your brand journey or download our OEM guide.'
+  title: 'Спремни за лансирање своје марке?'
+  subtitle: 'Започните пут своје марке или преузмите наш OEM водич.'
   actions:
-    - text: 'Start Your Brand Journey'
+    - text: 'Започните пут своје марке'
       href: '/contact/?package=oem'
       variant: 'primary'
-    - text: 'Download OEM Guide'
+    - text: 'Преузмите OEM водич'
       href: '/resources/download-catalog/'
       variant: 'secondary'

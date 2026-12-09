@@ -1,102 +1,102 @@
 meta:
-  title: 'PVC Fabric Lab — Material Testing for inflatable pools | {SITE}'
-  description: 'Scientific material testing from fibre to finished pool. Tensile strength, UV weathering, low-temperature flexibility, and abrasion resistance for PVC fabrics. Contact our lab team for a custom fabric specification.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Лабораторија за PVC ткива — испитивање материјала за базене на надувавање | {SITE}'
+  description: 'Научно испитивање материјала од влакна до готовог базена. Затезна чврстоћа, UV старење, савитљивост на ниским температурама и отпорност на хабање за PVC ткива. Контактирајте наш лабораторијски тим за спецификацију ткива по мери.'
+back_text: 'Назад на R&D центар'
+home_label: 'Почетна'
 
 hero:
   tagline: 'Lab 01'
-  title: 'PVC Fabric Lab'
-  subtitle: 'Scientific material testing — from fibre to finished pool'
+  title: 'Лабораторија за PVC ткива'
+  subtitle: 'Научно испитивање материјала — од влакна до готовог базена'
   image: 'https://assets.olagoon.com/images/olagoon/randd/olagoon-pvc-material-lab.webp'
-  image_alt: 'OLagoon PVC fabric material testing laboratory'
+  image_alt: 'Лабораторија OLagoon за испитивање материјала PVC ткива'
 
-intro: 'The wall and floor fabric is the single most critical material in an inflatable pool. It must withstand constant UV exposure, repeated inflation cycles, abrasion against docks and debris, and extreme temperature swings — all while maintaining its structural integrity for years. At OLagoon, our PVC Fabric Lab is dedicated exclusively to the characterisation, validation, and continuous improvement of the fabrics we use in every pool we build.'
+intro: 'Ткиво зидова и подова најкритичнији је материјал базена на надувавање. Мора да издржи сталну изложеност UV зрачењу, поновљене циклусе надувавања, хабање о гатове и остатке и екстремне температурне промене — а све то уз очување структурног интегритета годинама. У OLagoon-у је наша лабораторија за PVC ткива посвећена искључиво карактеризацији, валидацији и континуираном усавршавању ткива која користимо у сваком базену који градимо.'
 
 content_html: |
-  <h2>The foundation of every inflatable pools</h2>
-  <p>We do not rely solely on supplier data sheets. Every batch of PVC fabric that enters our workshop is independently tested in-house. This guarantees that the material specification we publish is the material performance you receive — lot after lot, year after year.</p>
+  <h2>Темељ сваког базена на надувавање</h2>
+  <p>Не ослањамо се само на техничке листове добављача. Свака шаржа PVC ткива која уђе у нашу радионицу независно се испитује интерно. Тиме се гарантује да је спецификација материјала коју објављујемо истоветна перформанси материјала коју примате — шаржа за шаржом, годину за годином.</p>
 
-  <h2>Standardised testing equipment</h2>
-  <p>Our fabric lab is equipped with industrial-grade instruments that conform to ISO, ASTM, and EN test methods:</p>
+  <h2>Стандардизована испитна опрема</h2>
+  <p>Наша лабораторија за ткива опремљена је индустријским инструментима који одговарају испитним методама ISO, ASTM и EN:</p>
   <table>
-    <thead><tr><th>Equipment</th><th>Parameters Measured</th><th>Standard</th></tr></thead>
+    <thead><tr><th>Опрема</th><th>Мерени параметри</th><th>Стандард</th></tr></thead>
     <tbody>
-      <tr><td>Universal tensile tester (50 kN)</td><td>Breaking force, elongation at break, tear propagation</td><td>ISO 1421 / ASTM D751</td></tr>
-      <tr><td>Xenon-arc weathering chamber</td><td>UV resistance (colour change, strength retention after 2000 h)</td><td>ISO 4892 / ASTM G155</td></tr>
-      <tr><td>Low-temperature flex tester</td><td>Crack point at -30 °C to -50 °C</td><td>ISO 4675 / ASTM D2136</td></tr>
-      <tr><td>Taber abrasion tester</td><td>Weight loss after 1000 cycles (CS-10 wheel)</td><td>ASTM D3389 / ISO 5470-1</td></tr>
-      <tr><td>Thickness gauge (digital, 0.001 mm resolution)</td><td>Uniformity across roll width</td><td>ISO 2286-3</td></tr>
-      <tr><td>Hydrostatic head tester</td><td>Water penetration resistance</td><td>ISO 811</td></tr>
+      <tr><td>Универзални затезни испитивач (50 kN)</td><td>Сила кидавања, издужење при кидавању, ширење суза</td><td>ISO 1421 / ASTM D751</td></tr>
+      <tr><td>Комора за старење са ксенонском сијалицом</td><td>UV отпорност (промена боје, задржавање чврстоће након 2.000 h)</td><td>ISO 4892 / ASTM G155</td></tr>
+      <tr><td>Испитивач савијања на ниским температурама</td><td>Тачка пуцања при -30 °C до -50 °C</td><td>ISO 4675 / ASTM D2136</td></tr>
+      <tr><td>Taber испитивач хабања</td><td>Губитак масе након 1.000 циклуса (точак CS-10)</td><td>ASTM D3389 / ISO 5470-1</td></tr>
+      <tr><td>Мерач дебљине (дигитални, резолуција 0,001 mm)</td><td>Уједначеност по ширини ролне</td><td>ISO 2286-3</td></tr>
+      <tr><td>Испитивач хидростатичког притиска</td><td>Отпорност на продирање воде</td><td>ISO 811</td></tr>
     </tbody>
   </table>
-  <p class="text-sm text-gray-500">* All equipment is calibrated annually by third-party accredited laboratories.</p>
+  <p class="text-sm text-gray-500">* Сва опрема се годишње калибрише у акредитованим лабораторијама трећих страна.</p>
 
-  <h2>From data to decision: a typical test workflow</h2>
-  <p>When a new fabric candidate arrives, it follows a standardised seven-step qualification process:</p>
+  <h2>Од података до одлуке: типичан ток испитивања</h2>
+  <p>Када стигне нови кандидат ткива, следи стандардизовани седмостепени процес квалификације:</p>
   <ol>
-    <li><strong>Receipt inspection</strong> — visual check for surface defects, pinholes, and dimensional compliance.</li>
-    <li><strong>Thickness mapping</strong> — 20-point measurement across the roll; CV &lt; 3% is required for acceptance.</li>
-    <li><strong>Tensile testing</strong> — 5 specimens in warp and weft directions. Minimum 3500 N/50 mm for 1100 dtex PVC.</li>
-    <li><strong>UV conditioning</strong> — 1000 h exposure in xenon-arc chamber; minimum 80 % strength retention required.</li>
-    <li><strong>Cold crack</strong> — 4 h at -35 °C, then 180° bend over a 25 mm mandrel. No visible cracking.</li>
-    <li><strong>Abrasion resistance</strong> — 1000 cycles, weight loss ≤ 0.05 g.</li>
-    <li><strong>Approval sign-off</strong> — only after all seven gates are passed is the fabric released for production.</li>
+    <li><strong>Преглед пријема</strong> — визуелна провера површинских грешака, убодних рупа и усаглашености димензија.</li>
+    <li><strong>Мапирање дебљине</strong> — мерење на 20 тачака по ширини ролне; за прихват је потребан CV &lt; 3 %.</li>
+    <li><strong>Затезно испитивање</strong> — 5 узорака у основном и потком правцу. Најмање 3.500 N/50 mm за PVC 1100 dtex.</li>
+    <li><strong>UV кондиционирање</strong> — 1.000 h изложености у комори са ксенонском сијалицом; потребно најмање 80 % задржавања чврстоће.</li>
+    <li><strong>Пуцање на хладноћи</strong> — 4 h при -35 °C, затим савијање од 180° преко трна пречника 25 mm. Без видљивих пукотина.</li>
+    <li><strong>Отпорност на хабање</strong> — 1.000 циклуса, губитак масе ≤ 0,05 g.</li>
+    <li><strong>Потпис одобрења</strong> — ткиво се пушта у производњу тек након проласка свих седам провера.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Typical PVC 1100 dtex — Tensile Retention After UV Exposure</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Типични PVC 1100 dtex — задржавање затезне чврстоће након UV изложености</p>
     <div class="flex items-end gap-3 h-40">
       <div class="flex-1 flex flex-col items-center">
         <div class="w-full bg-blue-600 rounded-t" style="height:100%"></div>
-        <span class="text-xs mt-1">0 h<br />100%</span>
+        <span class="text-xs mt-1">0 h<br />100 %</span>
       </div>
       <div class="flex-1 flex flex-col items-center">
         <div class="w-full bg-blue-500 rounded-t" style="height:95%"></div>
-        <span class="text-xs mt-1">500 h<br />95%</span>
+        <span class="text-xs mt-1">500 h<br />95 %</span>
       </div>
       <div class="flex-1 flex flex-col items-center">
         <div class="w-full bg-blue-400 rounded-t" style="height:88%"></div>
-        <span class="text-xs mt-1">1000 h<br />88%</span>
+        <span class="text-xs mt-1">1.000 h<br />88 %</span>
       </div>
       <div class="flex-1 flex flex-col items-center">
         <div class="w-full bg-blue-300 rounded-t" style="height:82%"></div>
-        <span class="text-xs mt-1">2000 h<br />82%</span>
+        <span class="text-xs mt-1">2.000 h<br />82 %</span>
       </div>
       <div class="flex-1 flex flex-col items-center">
         <div class="w-full bg-gray-300 rounded-t" style="height:65%"></div>
-        <span class="text-xs mt-1">Competitor<br />~65%</span>
+        <span class="text-xs mt-1">Конкуренција<br />~65 %</span>
       </div>
     </div>
-    <p class="text-xs text-gray-400 mt-2">Our PVC 1100 dtex fabric retains &gt; 80 % tensile strength after 2000 h xenon-arc exposure, compared to typical industry grades that drop below 70 %.</p>
+    <p class="text-xs text-gray-400 mt-2">Наше ткиво PVC 1100 dtex задржава &gt; 80 % затезне чврстоће након 2.000 h изложености у комори са ксенонском сијалицом, у поређењу са типичним индустријским разредима који падају испод 70 %.</p>
   </div>
 
-  <h2>Our professional team</h2>
-  <p>The lab is staffed by two full-time material engineers, each holding a degree in polymer science or textile engineering with a minimum of six years of industry experience. They are supported by three technicians who perform day-to-day testing and data logging. The team regularly participates in inter-laboratory round-robin trials organised by the International Organization for Standardization (ISO) to validate the accuracy of our test methods.</p>
+  <h2>Наш професионални тим</h2>
+  <p>У лабораторији ради два инжењера материјала са пуним радним временом, од којих сваки има диплому из полимерне науке или текстилног инжењерства и најмање шест година индустријског искуства. Подржавају их три техничара који обављају свакодневна испитивања и бележење података. Тим редовно учествује у међулабораторијским round-robin испитивањима која организује Међународна организација за стандардизацију (ISO) ради валидације тачности наших испитних метода.</p>
 
-  <h2>Solving your toughest material challenges</h2>
-  <p>Every climate is different. A pool operating under tropical sun faces vastly different UV and temperature loads than a seasonal pool in northern latitudes. Our Fabric Lab helps you select — or develop — a fabric specification that is optimised for your operating profile.</p>
-  <p>Recent custom solutions include:</p>
+  <h2>Решавамо ваше најтеже изазове са материјалима</h2>
+  <p>Свака клима је другачија. Базен који ради под тропским сунцем суочава се са потпуно другачијим UV и температурним оптерећењима него сезонски базен на северним географским ширинама. Наша лабораторија за ткива помаже вам да одаберете — или развијете — спецификацију ткива оптимизовану за ваш оперативни профил.</p>
+  <p>Скорашња решења по мери укључују:</p>
   <ul>
-    <li>A high-abrasion PVC blend for a rental operator whose pools are set up daily on rough ground and decking (+40 % abrasion life).</li>
-    <li>A low-temperature PVC formulation for an Arctic expedition, tested to -50 °C without embrittlement.</li>
-    <li>A colour-stabilised teal fabric for a resort pool fleet, maintaining its fresh look after 3 years of tropical sun exposure.</li>
+    <li>PVC мешавина високе отпорности на хабање за оператера изнајмљивања чији се базени свакодневно постављају на груб терен и терасе (+40 % века трајања против хабања).</li>
+    <li>Нискотемпературна PVC формулација за арктичку експедицију, испитана до -50 °C без кртости.</li>
+    <li>Ткиво тиркезне боје стабилизовано на боју за флоту базена одмаралишта, које задржава свеж изглед након 3 године изложености тропском сунцу.</li>
   </ul>
-  <p>We do not sell "off-the-shelf" fabrics and hope they work. We test, validate, and recommend — or create — a tailored solution for your specific mission profile. That is the OLagoon difference.</p>
+  <p>Не продајемо „готова“ ткива надајући се да ће радити. Испитујемо, валидирамо и препоручујемо — или стварамо — решење прилагођено вашем специфичном оперативном профилу. То је разлика OLagoon-а.</p>
 
-  <h2>How we serve you</h2>
-  <p>When you bring a material challenge to us, here is what you can expect:</p>
+  <h2>Како вам служимо</h2>
+  <p>Када нам донесете изазов са материјалом, ево шта можете да очекујете:</p>
   <ol>
-    <li><strong>Consultation</strong> — we discuss your operating environment, performance targets, and budget.</li>
-    <li><strong>Proposal</strong> — a test plan is drafted with clear pass/fail criteria and a timeline.</li>
-    <li><strong>Execution</strong> — our lab runs the tests and produces a detailed report with raw data and comparative analysis.</li>
-    <li><strong>Recommendation</strong> — we present a fabric specification, including alternative options if multiple materials meet your requirements.</li>
-    <li><strong>Follow-up</strong> — after delivery, we remain available to support any in-service material questions.</li>
+    <li><strong>Консултација</strong> — разговарамо о вашем радном окружењу, циљевима перформанси и буџету.</li>
+    <li><strong>Предлог</strong> — саставља се план испитивања са јасним критеријумима проласка/непроласка и временсским оквиром.</li>
+    <li><strong>Извршење</strong> — наша лабораторија спроводи испитивања и израђује детаљан извештај са сировим подацима и упоредном анализом.</li>
+    <li><strong>Препорука</strong> — представљамо спецификацију ткива, укључујући алтернативне опције ако више материјала испуњава ваше захтеве.</li>
+    <li><strong>Даља подршка</strong> — након испоруке остајемо доступни за сва питања о материјалима током употребе.</li>
   </ol>
-  <p>Our goal is not simply to sell you a pool. It is to ensure that the pool you receive performs reliably in the conditions you use it in — and that starts with the fabric.</p>
+  <p>Наш циљ није једноставно да вам продамо базен. Циљ нам је да обезбедимо да базен који примите поуздано ради у условима у којима га користите — а то почиње ткивом.</p>
 
 cta:
-  title: 'Need a custom fabric specification?'
-  subtitle: 'Contact our material engineering team to discuss your requirements.'
-  button_text: 'Contact our lab team'
+  title: 'Треба вам спецификација ткива по мери?'
+  subtitle: 'Контактирајте наш тим инжењера материјала како бисте разговарали о својим захтевима.'
+  button_text: 'Контактирајте наш лабораторијски тим'
   button_link: /contact/
