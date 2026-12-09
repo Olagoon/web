@@ -1,58 +1,58 @@
 meta:
-  title: 'OEM & Private Label Manufacturing | {SITE}'
-  description: 'From concept to container: customize every detail of your inflatable pools line. Full OEM/ODM service for private label inflatable pool brands.'
+  title: 'OEM proizvodnja in private label | {SITE}'
+  description: 'Od koncepta do kontejnerja: prilagodite vsako podrobnost svoje linije napihljivih bazenov. Celovite OEM/ODM storitve za znamke napihljivih bazenov private label.'
   keywords:
-    - 'oem pool manufacturing'
-    - 'private label inflatable pool'
-    - 'oem inflatable pools'
-    - 'custom pool factory'
+    - 'oem proizvodnja bazenov'
+    - 'private label napihljivi bazen'
+    - 'oem napihljivi bazeni'
+    - 'tovarna bazenov po meri'
 hero:
-  tagline: OEM/ODM Manufacturing
-  title: OEM & Private Label Manufacturing
-  subtitle: From concept to container — customize every detail of your inflatable pools line
+  tagline: OEM/ODM proizvodnja
+  title: OEM proizvodnja in private label
+  subtitle: Od koncepta do kontejnerja — prilagodite vsako podrobnost svoje linije napihljivih bazenov
 
-intro: OLagoon offers comprehensive OEM and ODM services for brands, distributors, and government agencies worldwide. With 10+ years of export experience and a 12,000 m² ISO 9001 & BSCI certified factory, we handle everything from product design and mold development to full-scale production, packaging, and logistics.
+intro: OLagoon ponuja celovite OEM in ODM storitve za znamke, distributerje in vladne ustanove po vsem svetu. Z več kot 10 leti izvoznih izkušenj in tovarno s 12.000 m² s certifikatoma ISO 9001 in BSCI vodimo vse od oblikovanja izdelkov in razvoja kalupov do velikoserijske proizvodnje, pakiranja in logistike.
 
 highlight:
   - value: 10+
-    label: Years OEM experience
-    detail: Since 2012
+    label: Let OEM izkušenj
+    detail: Od leta 2012
   - value: 50+
-    label: Export countries
-    detail: Global reach
+    label: Izvoznih držav
+    detail: Globalni doseg
   - value: 200+
-    label: Custom projects delivered
-    detail: Across all product lines
+    label: Dokončanih projektov po meri
+    detail: Po vseh linijah izdelkov
   - value: 12–16
-    label: Standard lead time (weeks)
-    detail: 50–100 units, from PO to FOB
+    label: Standardni rok dostave (tedni)
+    detail: 50–100 enot, od naročila do FOB
 
 services:
-  - title: Product Design & Engineering
-    description: Our in-house R&D team works with your concept or spec to develop CAD drawings, 3D models, and prototypes. We offer mold design, pool shape optimization, and material selection guidance.
-  - title: Custom Branding & Graphics
-    description: Full-color digital printing, screen printing, embossing, and label options. We develop brand-specific wall graphics, chamber branding, and retail-ready packaging.
-  - title: Material & Specification Customization
-    description: Choose from PVC (standard, eco-friendly, fire-retardant), drop-stitch, and hybrid constructions. Custom wall colors, fabric weights, and reinforcement options.
-  - title: Packaging & Logistics
-    description: Custom retail packaging, private-label boxes, vacuum packing, palletizing, and container loading. FOB Qingdao, CIF, or DDP shipping terms available.
+  - title: Oblikovanje in inženiring izdelkov
+    description: Naša interna ekipa R&D sodeluje z vašim konceptom ali specifikacijo pri razvoju CAD načrtov, 3D modelov in prototipov. Ponujamo oblikovanje kalupov, optimizacijo oblike bazenov in svetovanje pri izbiri materialov.
+  - title: Prilagojena znamka in grafika
+    description: Večbarvni digitalni tisk, sitotisk, reliefno vtiskovanje in možnosti etiket. Razvijamo za znamko specifično grafiko sten, znamčenje komor in maloprodajno pakiranje.
+  - title: Prilagoditev materialov in specifikacij
+    description: Izberite med PVC-jem (standardni, ekološki, samougašalni), drop-stitchem in hibridnimi konstrukcijami. Prilagojene barve sten, gramature tkanin in možnosti ojačitve.
+  - title: Pakiranje in logistika
+    description: Prilagojeno maloprodajno pakiranje, škatle private label, vakuumsko pakiranje, paletizacija in nalaganje kontejnerjev. Pogoji odpošiljanja FOB Qingdao, CIF ali DDP.
 
 moq_table:
-  - product: inflatable pools
-    standard_moq: 50 units (samples 5–10)
-    custom_moq: 200+ units
-    lead_time: 12–16 weeks
-  - product: Pool Accessories
-    standard_moq: 100–200 units
-    custom_moq: 1,000+ units
-    lead_time: 20–30 days
+  - product: Napihljivi bazeni
+    standard_moq: 50 enot (vzorci 5–10)
+    custom_moq: 200+ enot
+    lead_time: 12–16 tednov
+  - product: Oprema za bazene
+    standard_moq: 100–200 enot
+    custom_moq: 1.000+ enot
+    lead_time: 20–30 dni
 
 why_us:
-  - title: Vertical Integration
-    description: We own our factory, molds, and supply chain — no middlemen, no subcontractors. This gives us control over quality, cost, and delivery.
-  - title: Dual Certification
-    description: ISO 9001 quality management and BSCI social compliance certification. Factory audit reports available upon request.
-  - title: CE Compliance
-    description: All standard models carry CE certification to EN 16582-1 and EN 16582-3. Custom models can be CE certified through our established process.
-  - title: Low MOQ
-    description: Start with samples from 5–10 units; standard production runs from 50 units. We help emerging brands launch without overcommitting inventory.
+  - title: Vertikalna integracija
+    description: Lastniki smo svoje tovarne, kalupov in dobavne verige — brez posrednikov, brez podizvajalcev. To nam daje nadzor nad kakovostjo, stroški in dostavo.
+  - title: Dvojna certifikacija
+    description: Upravljanje kakovosti ISO 9001 in certifikat BSCI socialne skladnosti. Poročila o reviziji tovarne so na voljo na zahtevo.
+  - title: Skladnost CE
+    description: Vsi standardni modeli nosijo certifikat CE po EN 16582-1 in EN 16582-3. Prilagojeni modeli lahko pridobijo certifikat CE prek našega uveljavljenega postopka.
+  - title: Nizek MOQ
+    description: Začnite z vzorci od 5–10 enot; standardna proizvodnja se začne pri 50 enotah. Pomagamo novim znamkam vstopiti na trg brez prevelikih zalog.

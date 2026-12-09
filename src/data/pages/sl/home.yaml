@@ -1,168 +1,169 @@
 meta:
-  title: OLagoon Drop-Stitch Inflatable Pools | Your Backyard Lagoon, Engineered Like a Yacht
+  title: OLagoon drop-stitch napihljivi bazeni | Vaša vrtna laguna, zgrajena kot jahta
   description: >-
-    OLagoon drop-stitch inflatable pools bring yacht-grade engineering to your backyard — rigid
-    20 cm walls at 5–6 PSI, integrated sand filtration, and 15-minute inflation. Three sizes from
-    2 m to 5 m, shipped free in the contiguous US.
+    OLagoon drop-stitch napihljivi bazeni prinašajo jahtni inženiring na vaš vrt — toge 20 cm
+    stene pri 5–6 PSI, integrirano peščeno filtracijo in napihovanje v 15 minutah. Tri velikosti
+    od 2 m do 5 m, brezplačna dostava v sosedskem območju ZDA.
   keywords:
-    - drop-stitch inflatable pool
-    - inflatable pool
-    - backyard inflatable pool
-    - plunge pool
-    - family pool
-    - portable swimming pool
-    - rigid inflatable pool
+    - drop-stitch napihljivi bazen
+    - napihljivi bazen
+    - vrtni napihljivi bazen
+    - potopitveni bazen
+    - družinski bazen
+    - prenosni bazen
+    - tog napihljivi bazen
 hero:
-  tagline: Drop-Stitch Inflatable Pools
-  title: Your Backyard Lagoon, Engineered Like a Yacht.
-  slogan: Rigid at 5–6 PSI. Ready in an afternoon.
+  tagline: Drop-stitch napihljivi bazeni
+  title: Vaša vrtna laguna, zgrajena kot jahta.
+  slogan: Tog pri 5–6 PSI. Pripravljen v enem popoldnevu.
   subtitle: >-
-    OLagoon pools inflate to yacht-tender pressure with 20 cm sit-on walls, integrated sand
-    filtration, and none of the digging, permits, or five-figure budgets of a built-in pool.
+    Bazeni OLagoon se napihnejo na tlak jahtnih čolnov — s 20 cm stenami za sedenje, integrirano
+    peščeno filtracijo in brez kopanja, dovoljenj ali petmestnih proračunov vgrajenega bazena.
   bullets:
-    - 5–6 PSI drop-stitch walls
-    - 20 cm sit-on rigid walls
-    - 15-minute inflation
-    - 2-year structural warranty
+    - drop-stitch stene na 5–6 PSI
+    - 20 cm toge stene za sedenje
+    - napihovanje v 15 minutah
+    - 2-letna konstrukcijska garancija
   actions:
     - variant: primary
-      text: Explore the Pools
+      text: Raziščite bazene
       href: /products/
-    - text: Find Your Size
+    - text: Poiščite svojo velikost
       href: /size-guide/
-    - text: Why OLagoon
+    - text: Zakaj OLagoon
       href: /about/
   image:
     src: /images/olagoon/hero/pool-lagoon-hero.webp
-    alt: An OLagoon drop-stitch inflatable pool set up on a sunny backyard lawn
+    alt: OLagoon drop-stitch napihljivi bazen, postavljen na sončni vrtni trati
 collection:
-  tagline: The Pool Collection
-  title: Three Lagoons. Pick Your Size.
+  tagline: Kolekcija bazenov
+  title: Tri lagune. Izberite svojo velikost.
   subtitle: >-
-    From a two-person plunge to a 5-metre party lagoon — the same drop-stitch engineering and
-    rigid walls, in three footprints.
+    Od dvosedežnega potopitvenega bazena do petmetrske lagune za zabavo — isti drop-stitch
+    inženiring in toge stene v treh tlorisih.
   cta:
-    text: Compare All Models
+    text: Primerjajte vse modele
     href: /products/compare/
 who_we_serve:
-  tagline: Which Lagoon Fits?
-  title: Find the Pool That Fits Your Backyard
-  subtitle: Start with your space and who is swimming — every OLagoon pool shares the same yacht-grade core.
+  tagline: Katera laguna vam ustreza?
+  title: Poiščite bazen, ki ustreza vašemu vrtu
+  subtitle: Začnite s prostorom in tistimi, ki bodo plavali — vsak bazen OLagoon ima isto jahtno jedro.
   items:
-    - title: Small Patios & Cold Plunges
-      keywords: plunge pool, compact inflatable pool, cold plunge
+    - title: Majhne terase in hladne kopeli
+      keywords: potopitveni bazen, kompakten napihljivi bazen, hladna kopel
       description: >-
-        A 2 m × 1.5 m plunge pool with sit-on walls — big enough for two, small enough for a
-        patio, deck, or garden corner.
+        Potopitveni bazen 2 m × 1,5 m s stenami za sedenje — dovolj velik za dva, dovolj majhen
+        za teraso, ploščad ali kot vrta.
       icon: tabler:ripple
-      cta: View the Compact Plunge
+      cta: Oglejte si Compact Plunge
       link: /products/compact-plunge/
-    - title: Family Backyards
-      keywords: family pool, kids pool, backyard swimming
+    - title: Družinski vrtovi
+      keywords: družinski bazen, otroški bazen, plavanje na vrtu
       description: >-
-        The best-selling 3 m × 2 m family pool — real swimming for 4–6 people, filtered water,
-        and walls the adults can sit on.
+        Najbolje prodajani družinski bazen 3 m × 2 m — pravo plavanje za 4–6 oseb, filtrirana voda
+        in stene, na katere se lahko usedejo odrasli.
       icon: tabler:users
-      cta: View the Family Oasis
+      cta: Oglejte si Family Oasis
       link: /products/family-oasis/
-    - title: Full-Size Entertaining
-      keywords: party pool, large inflatable pool, 5m pool
+    - title: Zabava v polni velikosti
+      keywords: bazen za zabavo, velik napihljivi bazen, bazen 5 m
       description: >-
-        A flagship 5 m × 2.5 m lagoon for pool parties and entertaining — space for 8–10
-        swimmers and the whole summer crew.
+        Vodilna laguna 5 m × 2,5 m za bazenske zabave in sprejemanje gostov — prostor za 8–10
+        plavalcev in celotno poletno ekipo.
       icon: tabler:beach
-      cta: View the Grand Lagoon
+      cta: Oglejte si Grand Lagoon
       link: /products/grand-lagoon/
 business_solutions:
-  tagline: Engineered Like a Yacht
-  title: Yacht-Grade Construction, Backyard-Sized
+  tagline: Inženiring kot pri jahtah
+  title: Jahtna konstrukcija, vrtna velikost
   subtitle: >-
-    The same drop-stitch technology that keeps yacht tenders rigid at sea keeps OLagoon walls
-    ruler-straight in your garden.
+    Ista drop-stitch tehnologija, ki jahtne čolne drži toge na morju, drži stene OLagoona
+    ravne kot ravnilo na vašem vrtu.
   items:
-    - title: High-Density Drop-Stitch Core
+    - title: Drop-stitch jedro velike gostote
       description: >-
-        Thousands of polyester threads lock the top and bottom PVC layers together, so the pool
-        runs hard at 5–6 PSI without bulging.
+        Tisoče poliestrskih niti povezuje zgornjo in spodnjo PVC plast, tako da bazen deluje trdo
+        pri 5–6 PSI brez izbočenja.
       icon: tabler:grid-dots
-    - title: 20 cm Sit-On Walls
+    - title: 20 cm stene za sedenje
       description: >-
-        Rigid, flat-topped walls rated for seated adults — benches built into the pool, not
-        sagging vinyl rings.
+        Toge stene z ravnim zgornjim robom, dimenzionirane za sedeče odrasle — klopi vgrajene v
+        bazen, ne ohlapni vinilni obroči.
       icon: tabler:layout-navbar
-    - title: Integrated Filtration
+    - title: Integrirana filtracija
       description: >-
-        Matched plumbing ports accept the OLagoon sand-filter pump, keeping thousands of litres
-        clear all season without cartridge refills.
+        Usklajeni priključki sprejmejo peščeno filtirno črpalko OLagoon in držijo tisoče litrov
+        čiste vode celo sezono brez zamenjav filtrov.
       icon: tabler:filter
-    - title: Tested Before It Ships
+    - title: Preizkušeno pred odpošiljanjem
       description: >-
-        Every pool is pressure-tested and inspected before packing, and backed by a 2-year
-        structural warranty.
+        Vsak bazen pred pakiranjem opravi preizkus tlaka in pregled, pokrit pa je z 2-letno
+        konstrukcijsko garancijo.
       icon: tabler:shield-check
 proof_points:
-  title: Numbers That Hold Water
-  subtitle: Engineering and quality you can verify — on the label and in the backyard.
+  title: Številke, ki držijo vodo
+  subtitle: Inženiring in kakovost, ki ju lahko preverite — na etiketi in na vrtu.
   items:
     - metric: 5–6 PSI
-      label: Operating Pressure
-      detail: Yacht-tender pressure class
+      label: Delovni tlak
+      detail: Razred tlaka jahtnih čolnov
     - metric: 20 cm
-      label: Rigid Wall Thickness
-      detail: Straight, sit-on strong
+      label: Debelina toge stene
+      detail: Ravna, dovolj trdna za sedenje
     - metric: 15 min
-      label: Setup Time
-      detail: Unroll, inflate, fill
-    - metric: 2-year
-      label: Structural Warranty
-      detail: On every pool
+      label: Čas postavitve
+      detail: Razgrnite, napihnite, napolnite
+    - metric: 2-letna
+      label: Konstrukcijska garancija
+      detail: Za vsak bazen
 accessories:
-  tagline: Pool Essentials
-  title: Everything Your Lagoon Needs
+  tagline: Osnove za bazen
+  title: Vse, kar vaša laguna potrebuje
   subtitle: >-
-    Filtration, heat retention, base protection, and safe entry — designed to pair with every
-    OLagoon pool.
+    Filtracija, zadrževanje toplote, zaščita podlage in varen vstop — zasnovano za parjenje z
+    vsakim bazenom OLagoon.
 faqs:
-  title: Backyard Pool FAQs
-  subtitle: Common questions from OLagoon owners about setup, care, and storage.
+  title: Pogosta vprašanja o vrtnem bazenu
+  subtitle: Pogosta vprašanja lastnikov OLagoona o postavitvi, negi in shranjevanju.
   items:
-    - q: How long does setup take?
+    - q: Kako dolgo traja postavitev?
       a: >-
-        About 15 minutes to inflate with the electric pump, then 1–3 hours to fill depending on
-        your water pressure. No tools, no professional installation — unroll, inflate, connect
-        the filter, and fill with a garden hose.
-    - q: How rigid are the walls really?
+        Napihovanje z električno črpalko traja približno 15 minut, nato 1–3 ure polnjenja,
+        odvisno od tlaka vode. Brez orodja, brez profesionalne vgradnje — razgrnite, napihnite,
+        priključite filter in napolnite z vrtno cevjo.
+    - q: Kako toge so stene dejansko?
       a: >-
-        OLagoon pools run at 5–6 PSI — the same pressure class as inflatable yacht tenders.
-        Thousands of drop-stitch threads lock the wall layers together, so the 20 cm walls stay
-        ruler-straight and adults can sit on the edge.
-    - q: What does maintenance involve?
+        Bazeni OLagoon delujejo pri 5–6 PSI — istem razredu tlaka kot napihljivi jahtni čolni.
+        Tisoče drop-stitch niti povezuje plasti sten, tako da 20 cm stene ostanejo ravne kot
+        ravnilo in se odrasli lahko usedejo na rob.
+    - q: Kaj vključuje vzdrževanje?
       a: >-
-        The sand-filter pump circulates and cleans the water; backwash it about once a week with
-        the 6-way valve. Keep the thermal cover on between swims to keep debris out. The filter
-        sand lasts about 5 seasons — no cartridge refills.
-    - q: Can I leave it up all summer?
+        Peščena filtirna črpalka kroži in čisti vodo; približno enkrat na teden opravite povratno
+        pranje s 6-smernim ventilom. Med kopanji držite toplotno pokrivalo, da umazanija ostane
+        stran od vode. Filtirni pesek zdrži približno 5 sezon — brez zamenjav filtrov.
+    - q: Ali lahko stoji celo poletje?
       a: >-
-        Yes. The UV-resistant PVC fabric is rated for full-season exposure. Use the included
-        ground mat on any surface, keep filtration running, and cover the pool overnight to
-        retain warmth and keep it clean.
-    - q: What surface can it go on?
+        Da. UV-odporna PVC tkanina je dimenzionirana za izpostavljenost skozi celo sezono. Na
+        kateri koli podlagi uporabite vključeno podlago, pustite filtracijo delovati in bazen
+        čez noč pokrijte, da obdrži toploto in čistočo.
+    - q: Na katero podlago ga lahko postavim?
       a: >-
-        Any firm, level surface — lawn, pavers, or a concrete pad. Remove stones and sharp
-        objects first and lay the protective ground mat underneath. Filled pools are heavy, so
-        confirm decks are rated for a similar water volume.
-    - q: What happens in winter?
+        Na katero koli trdno in ravno podlago — travo, tlakovce ali betonsko ploščad. Najprej
+        odstranite kamenje in ostre predmete in položite zaščitno podlago. Napolnjen bazen je
+        težak, zato preverite, ali so lesene terase dimenzionirane za podobno količino vode.
+    - q: Kaj se zgodi pozimi?
       a: >-
-        Drain, deflate, and fold the pool into its storage bag for indoor storage. That is the
-        point of drop-stitch: a full-size pool that packs into a box and comes back next summer.
+        Izpustite vodo, izpihnite bazen in ga zložite v torbo za shranjevanje v notranjosti. V
+        tem je smisel drop-stitcha: bazen polne velikosti, ki gre v škatlo in se vrne naslednje
+        poletje.
 cta:
-  title: Ready to Build Your Backyard Lagoon?
+  title: Pripravljeni zgraditi svojo vrtno laguno?
   subtitle: >-
-    Pick your size, add filtration, and be swimming this weekend — free shipping in the
-    contiguous US.
+    Izberite velikost, dodajte filtracijo in plavajte že ta vikend — brezplačna dostava v
+    sosedskem območju ZDA.
   actions:
     - variant: primary
-      text: Become a Dealer
+      text: Postanite diler
       href: /oem-odm-manufacturer/
-    - text: Contact Us
+    - text: Stopite v stik
       href: /contact/

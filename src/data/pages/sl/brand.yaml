@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'Znamka OLagoon — bazenski inženiring in partnerstvo | {SITE}'
+  description: 'OLagoon: znamka napihljivih bazenov, ki sodeluje z znamkami za prosti čas, distributerji, plavalnimi klubi in podjetji prek co-branded kolekcij, private labela in programov distribucije po državah.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'znamka OLagoon'
+    - 'znamka napihljivih bazenov'
+    - 'kitajski proizvajalec bazenov'
 hero:
-  tagline: Brand
+  tagline: Znamka
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Oceanska zmogljivost za vsakega surferja
+  cta: Odkrijte opremo →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Odkrijte bazene
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Pozicija
+  subtitle: Oceanska zmogljivost za vsakega surferja
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Izdelki
+  cta: Vsi izdelki →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: Globalno
+  title: Na voljo v {count} regijah
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: Družbeno
+  title: Kaj berejo surferji
+  read_guide: Preberite vodnik →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Začnite svoje oceansko potovanje
+  subtitle: Vsak izdelek je CE certificiran. Z garancijo. Inženirsko zasnovano za prave vrtove.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: O znamki {BRAND}
