@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'Marca OLagoon — Inginerie a piscinelor și parteneriat | {SITE}'
+  description: 'OLagoon: o marcă de piscine gonflabile care încheie parteneriate cu mărci de agrement, distribuitori, cluburi de înot și întreprinderi prin colecții co-brand, marcă privată și programe de distribuție pe țări.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'marca OLagoon'
+    - 'marcă de piscine gonflabile'
+    - 'producător de piscine din China'
 hero:
-  tagline: Brand
+  tagline: Marcă
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Performanță oceanică pentru fiecare surfer
+  cta: Explorează echipamentul →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Explorează piscinele
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Poziționare
+  subtitle: Performanță oceanică pentru fiecare surfer
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Produse
+  cta: Toate produsele →
   cta_link: /products/
 
 global_section:
   tagline: Global
-  title: Available in {count} Regions
+  title: Disponibil în {count} regiuni
 
 social_section:
   tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  title: Ce citesc surferii
+  read_guide: Citește ghidul →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Începe-ți călătoria spre ocean
+  subtitle: Fiecare produs certificat CE. Acoperit de garanție. Proiectat pentru grădini reale.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: Despre {BRAND}

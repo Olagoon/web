@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'Matrice de soluții B2B pentru clienți | {SITE}'
+  description: 'Matricea completă a soluțiilor OLagoon B2B, acoperind 12 tipuri de clienți — de la fondatorii de startup-uri de outdoor la operatorii de tabere de vară.'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: Soluții B2B pentru clienți
+  title: '12 soluții B2B<br />adaptate afacerii tale'
+  subtitle: 'De la fondatorii de startup-uri la distribuitori globali — găsește soluția OLagoon exactă concepută pentru modelul tău de afaceri, industrie și obiective.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: Fabrica și unitatea de producție OLagoon
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: Matricea soluțiilor pentru clienți
+  subtitle: 'Fiecare tip de client, nevoia sa principală și pagina de soluție OLagoon concepută pentru el.'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: Fondator de startup de outdoor
+      need: Crearea unei mărci
+      solutionPage: Construiește-ți marca de piscine
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: Manager de marcă de outdoor existentă
+      need: Extinderea mărcii de outdoor
+      solutionPage: Extinde un portofoliu de mărci de outdoor
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: Antreprenor de e-commerce
+      need: Creștere în e-commerce
+      solutionPage: Dezvoltarea unei mărci de piscine pentru e-commerce
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: Operator de wellness și spa
+      need: Programe de wellness
+      solutionPage: Program de piscine pentru wellness și spa
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: Operator de închirieri și evenimente
+      need: Operațiuni de închiriere
+      solutionPage: Flotă de închiriere de piscine rezistente
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: Operator de resort și hotel
+      need: Facilități pentru oaspeți
+      solutionPage: Pachet de piscină pentru resort
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: Școală de înot și program acvatic
+      need: Instruire și educație
+      solutionPage: Program de piscine pentru școlile de înot
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: Operator de vile de lux și închirieri de vacanță
+      need: Experiență premium pentru oaspeți
+      solutionPage: Pachet de piscină pentru vile de lux
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: Cumpărător pentru lanțuri de retail
+      need: Canal de retail
+      solutionPage: Program de marcă privată pentru retail
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: Distribuitor regional și partener de lanț de aprovizionare
+      need: Distribuție regională
+      solutionPage: Partener OEM regional și de lanț de aprovizionare
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: Agenție de evenimente corporative și activări
+      need: Evenimente corporative
+      solutionPage: Pachet de piscină pentru evenimente corporative
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: Operator de tabere de vară și programe pentru tineret
+      need: Programe pentru tineret
+      solutionPage: Pachet de piscină pentru tabere de vară
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: 'Nu ești sigur ce soluție se potrivește afacerii tale?'
+  subtitle: 'Descrie proiectul tău echipei noastre B2B și îți vom recomanda configurația și prețurile potrivite.'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: Vorbește cu echipa noastră B2B
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: Descarcă catalogul
       href: /resources/download-catalog/

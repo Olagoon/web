@@ -1,91 +1,91 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'Contact — Parteneriate și solicitări de produse | {SITE}'
+  description: 'Contactează OLagoon pentru solicitări de parteneriat, co-brand și marcă privată, sau pentru flote profesionale. Marcă de piscine gonflabile, răspundem în 2 zile lucrătoare.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'ofertă distribuitor piscine'
+    - 'furnizor profesionist de piscine'
+    - 'contact producător de piscine'
 hero_text:
   tagline: Contact
-  title: GET IN TOUCH
+  title: IA LEGĂTURA CU NOI
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: Trimite-ne un mesaj
+  subtitle: Pentru oferte, întrebări tehnice sau solicitări de parteneriat, scrie-ne. Răspundem în termen de o zi lucrătoare.
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: Trimite solicitarea → Obține o ofertă
+  success_message: Mulțumim! Mesajul tău a ajuns în inboxul nostru. Vom răspunde în termen de o zi lucrătoare.
+  error_message: Ceva a mers prost la trimiterea mesajului tău. Te rugăm să încerci din nou sau să ne scrii direct pe e-mail.
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'Anti-spam: te rugăm să rezolvi următoarea'
   fields:
     - name: country
-      label: Country
+      label: Țară
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: Volum estimat de comandă
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: Selectează volumul estimat...
         - value: sample
-          label: Samples / Prototypes only
+          label: Doar mostre / prototipuri
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 unități (mostre / probă)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 unități
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 unități
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ unități (prețuri de volum)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: Ai nevoie de personalizare?
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: Selectează tipul de personalizare...
         - value: none
-          label: Standard product (no customization)
+          label: Produs standard (fără personalizare)
         - value: logo
-          label: Custom Logo / Branding only
+          label: Doar logo / branding personalizat
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: Co-brand complet (dimensiune, culoare, grafică, ambalaj)
         - value: consultation
-          label: Not sure — need consultation
+          label: Nu sunt sigur — am nevoie de consultanță
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: Categorii de produse de interes
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: Selectează categoria de produse...
         - value: all
-          label: All products / Full catalog
+          label: Toate produsele / catalog complet
         - value: pool
-          label: pools / inflatable pool
+          label: piscine / piscină gonflabilă
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: Accesorii și piese de schimb pentru piscine
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: Accesorii (pompe, vâsle, genți)
       step: 1
     - name: firstName
-      label: First Name
+      label: Prenume
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: Nume
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: Denumirea companiei
       row: 2
       step: 2
     - name: email
@@ -100,47 +100,47 @@ contact_form:
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: Adresă
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: Cod poștal
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: Subiect
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: Mesaj
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: Alte moduri de a ne contacta
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: Solicitări comerciale
+      description: Oferte, configurații, cereri de dealer și comenzi în volum.
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: Asistență tehnică
+      description: Garanție, reparații, piese de schimb și întrebări de utilizare.
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: Presă și parteneriate
+      description: Materiale de presă, sponsorizări și colaborări în industrie.
       icon: tabler:news
-    - title: Phone
+    - title: Telefon
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: E-mail
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
-      description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
+    - title: Sediu
+      description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, SUA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
-  address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
+  title: Locația noastră
+  subtitle: Vizitează-ne la sediul nostru
+  address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, SUA
   zoom: 15

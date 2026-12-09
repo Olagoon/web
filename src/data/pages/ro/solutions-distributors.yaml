@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'Program de parteneri pentru distribuția en-gros a piscinelor | {SITE}'
+  description: 'Alătură-te rețelei globale de distribuție en-gros a piscinelor OLagoon. Teritorii exclusive, portofoliu complet de piscine gonflabile, prețuri competitive en-gros și gestionare dedicată a conturilor în peste 50 de țări.'
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: Distribuitori
+  title: 'Alătură-te rețelei noastre<br />globale de distribuție'
+  subtitle: 'Program de parteneri pentru distribuția en-gros a piscinelor, cu teritorii exclusive, portofoliu complet de piscine gonflabile și suport de clasă mondială. OLagoon livrează în peste 50 de țări — căutăm distribuitori consacrați de produse pentru exterior și leisure.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: Ședința echipei de design și inginerie a piscinelor OLagoon
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: Ce primesc distribuitorii
+  subtitle: 'Tot ce ai nevoie pentru a avea succes pe piața ta.'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'Drepturi de teritoriu exclusiv'
+    - 'Catalog complet de produse (piscine, accesorii, piese)'
+    - 'Prețuri competitive en-gros'
+    - 'Materiale de marketing și vânzări (traduse)'
+    - 'Program de formare (produs, vânzări, întreținere)'
+    - 'Suport pentru târguri comerciale'
+    - 'Program de mostre'
+    - 'Capacitate de drop-ship'
+    - 'Manager de cont dedicat distribuitorului'
+    - 'Termene de plată de 45–60 de zile'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: Acoperirea actuală
+  subtitle: 'OLagoon deserveste în prezent direct aceste piețe.'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
+    - name: Europa
+      countries: 'Franța, Germania, Regatul Unit, Spania, Italia, Țările de Jos, Suedia, Norvegia, Polonia, Grecia'
     - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
+      countries: 'Japonia, Coreea de Sud, China, Thailanda, Singapore'
+    - name: Orientul Mijlociu
+      countries: 'EAU, Arabia Saudită'
+    - name: Americile
+      countries: 'SUA, Canada, Brazilia, Mexic'
     - name: Oceania
-      countries: 'Australia, New Zealand'
+      countries: 'Australia, Noua Zeelandă'
     - name: Africa
-      countries: 'South Africa, Morocco'
+      countries: 'Africa de Sud, Maroc'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'Gata să devii distribuitor?'
+  subtitle: 'Aplică la programul nostru de distribuitori sau descarcă dosarul nostru informativ pentru distribuitori.'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'Aplică la programul de distribuitori'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'Descarcă dosarul distribuitorului'
       href: '/resources/download-catalog/'
       variant: 'secondary'

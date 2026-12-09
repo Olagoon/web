@@ -1,103 +1,103 @@
 meta:
-  title: 'Pool Wholesale & Retail Partner Program | {SITE}'
-  description: 'Pool wholesale partner program for retailers and garden centres. Full product line, dropshipping options, competitive wholesale margins from 20–35%, and low MOQ to start.'
+  title: 'Vânzare en-gros de piscine și program de parteneri pentru detailiști | {SITE}'
+  description: 'Program de parteneri de vânzare en-gros de piscine pentru detailiști și centre de grădină. Linie completă de produse, opțiuni de dropshipping, marje competitive en-gros de 20–35% și MOQ scăzut pentru început.'
 
 hero:
-  tagline: Retail Partners
-  title: 'Sell Premium Inflatable Pools<br />With Margins That Work'
-  subtitle: 'Become an OLagoon retail partner — carry the fastest-growing inflatable pool brand in your market with full wholesale pricing, dropshipping, professional marketing materials, and dedicated support.'
+  tagline: Parteneri de vânzare cu amănuntul
+  title: 'Vinde piscine gonflabile premium<br />cu marje care funcționează'
+  subtitle: 'Devino partener de vânzare cu amănuntul OLagoon — comercializează marca de piscine gonflabile cu cea mai rapidă creștere de pe piața ta, cu prețuri complete en-gros, dropshipping, materiale de marketing profesionale și suport dedicat.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools displayed in a retail store
+    alt: Piscine OLagoon expuse într-un magazin
 
 margin_section:
-  title: 'Retail Margins & MOQ'
-  subtitle: 'Wholesale pricing tiers designed for retail profitability.'
+  title: 'Marje de vânzare cu amănuntul și MOQ'
+  subtitle: 'Niveluri de prețuri en-gros create pentru profitabilitatea vânzării cu amănuntul.'
   items:
-    - tier: 'Basic Partner'
+    - tier: 'Partener Basic'
       discount: '20%'
-      moq: '500 units/yr'
-      margin_note: '~$200–350 profit per pool'
+      moq: '500 unități/an'
+      margin_note: '~200 $–350 $ profit pe piscină'
       features:
-        - 'Access to full product line'
-        - 'Marketing materials package'
-        - 'Email support'
-        - 'Product catalog access'
-    - tier: 'Premium Partner'
+        - 'Acces la linia completă de produse'
+        - 'Pachet de materiale de marketing'
+        - 'Suport prin e-mail'
+        - 'Acces la catalogul de produse'
+    - tier: 'Partener Premium'
       discount: '30%'
-      moq: '2,000+ units/yr'
-      margin_note: '~$350–650 profit per pool'
+      moq: '2.000+ unități/an'
+      margin_note: '~350 $–650 $ profit pe piscină'
       features:
-        - 'Dedicated account manager'
-        - 'Exclusive territory protection'
-        - 'Custom marketing support'
-        - 'First access to new products'
-        - 'Staff training sessions'
-    - tier: 'Flagship Partner'
+        - 'Manager de cont dedicat'
+        - 'Protecție de teritoriu exclusiv'
+        - 'Suport de marketing personalizat'
+        - 'Primul acces la produsele noi'
+        - 'Sesiuni de formare a personalului'
+    - tier: 'Partener Flagship'
       discount: '35%+'
-      moq: '5,000+ units/yr'
-      margin_note: '~$650–1,200+ profit per pool'
+      moq: '5.000+ unități/an'
+      margin_note: '~650 $–1.200 $+ profit pe piscină'
       features:
-        - 'Co-branded marketing campaigns'
-        - 'In-store display support'
-        - 'On-site staff training'
-        - 'Joint social media promotions'
-        - 'Priority production allocation'
+        - 'Campanii de marketing co-brand'
+        - 'Suport pentru expunerea în magazin'
+        - 'Formare a personalului la fața locului'
+        - 'Promovări comune pe rețelele sociale'
+        - 'Alocare prioritară a producției'
 
 product_line:
-  title: Complete Product Line
-  subtitle: 'A pool for every customer who walks through your door.'
+  title: Linia completă de produse
+  subtitle: 'O piscină pentru fiecare client care îți trece pragul.'
   items:
     - name: The Compact Plunge
-      description: 'Entry price point — small patios and couples'
+      description: 'Preț de intrare — terase mici și cupluri'
     - name: The Family Oasis
-      description: 'Best seller — the volume driver for most stores'
+      description: 'Cel mai bine vândut — motorul de volum pentru majoritatea magazinelor'
     - name: The Grand Lagoon
-      description: 'Premium statement piece — higher margin'
-    - name: Sand-Filter Pumps
-      description: 'Essential attachment — bundles with every pool'
-    - name: Covers & Ground Mats
-      description: 'Care add-ons with high attach rates'
-    - name: Entry Steps
-      description: 'Family safety upsell with strong margins'
+      description: 'Piesă premium de impact — marjă mai mare'
+    - name: Pompe cu filtru de nisip
+      description: 'Accesoriu esențial — se vinde în pachet cu fiecare piscină'
+    - name: Capace și covorașe de sol
+      description: 'Suplimente de îngrijire cu rate de atașare mari'
+    - name: Trepte de intrare
+      description: 'Vânzare suplimentară de siguranță familială, cu marje puternice'
 
 catalog:
-  title: Retail Partner Resources
-  subtitle: 'Download our comprehensive retail partner kit.'
+  title: Resurse pentru partenerii de vânzare cu amănuntul
+  subtitle: 'Descarcă kitul nostru cuprinzător pentru partenerii de vânzare cu amănuntul.'
   items:
-    - name: '2026 Product Catalog'
-      desc: 'Full lineup with specs, pricing, and ordering information'
+    - name: 'Catalog de produse 2026'
+      desc: 'Gama completă cu specificații, prețuri și informații de comandare'
       icon: 'tabler:file-text'
       link: '/resources/download-catalog/'
-    - name: 'Retail Partner Guide'
-      desc: 'Margin calculator, merchandising tips, and best practices'
+    - name: 'Ghidul partenerului de vânzare cu amănuntul'
+      desc: 'Calculator de marje, sfaturi de merchandising și bune practici'
       icon: 'tabler:book'
       link: '/resources/download-catalog/'
-    - name: 'Marketing Asset Pack'
-      desc: 'Hi-res product photos, lifestyle images, and POS materials'
+    - name: 'Pachet de resurse de marketing'
+      desc: 'Fotografii de produs în înaltă rezoluție, imagini de lifestyle și materiale POS'
       icon: 'tabler:photo'
       link: '/media/'
 
 support:
-  title: Retail Partner Support
-  subtitle: 'Everything you need to sell confidently.'
+  title: Suport pentru partenerii de vânzare cu amănuntul
+  subtitle: 'Tot ce ai nevoie pentru a vinde cu încredere.'
   items:
-    - 'High-res product images (professional photography)'
-    - 'Lifestyle photos for social media, website, and catalog'
-    - 'Marketing materials — posters, shelf talkers, banners'
-    - 'Product training videos for staff education'
-    - 'Social media content pack (weekly posts)'
-    - 'SEO-optimized product descriptions'
-    - 'Dropshipping option available — no inventory risk'
-    - 'Net 30 payment terms'
+    - 'Imagini de produs în înaltă rezoluție (fotografie profesională)'
+    - 'Fotografii de lifestyle pentru rețele sociale, site și catalog'
+    - 'Materiale de marketing — afișe, shelf talkers, bannere'
+    - 'Videoclipuri de formare privind produsele, pentru educația personalului'
+    - 'Pachet de conținut pentru rețele sociale (postări săptămânale)'
+    - 'Descrieri de produs optimizate SEO'
+    - 'Opțiune de dropshipping disponibilă — fără riscul stocurilor'
+    - 'Termene de plată Net 30'
 
 cta:
-  title: 'Ready to become an OLagoon retail partner?'
-  subtitle: 'Apply for partnership or download our retail catalog to get started.'
+  title: 'Gata să devii partener de vânzare cu amănuntul OLagoon?'
+  subtitle: 'Aplică pentru parteneriat sau descarcă catalogul nostru de vânzare cu amănuntul pentru a începe.'
   actions:
-    - text: 'Apply for Partnership'
+    - text: 'Aplică pentru parteneriat'
       href: '/contact/?partner=retail'
       variant: 'primary'
-    - text: 'Download Retail Catalog'
+    - text: 'Descarcă catalogul de vânzare cu amănuntul'
       href: '/resources/download-catalog/'
       variant: 'secondary'

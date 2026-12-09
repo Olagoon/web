@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Centru media — Presă și resurse OLagoon | {SITE}'
+  description: 'Centrul media OLagoon: comunicate de presă, resurse de marcă și materiale de la compania noastră de producție de piscine gonflabile.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'presă OLagoon'
+    - 'media producător de piscine'
+    - 'kit de presă piscine gonflabile'
+    - 'știri companie de piscine'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: Resurse
+  title: Centru media
+  subtitle: Descarcă resurse de marcă, imagini de produse, cataloage și videoclipuri
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: Imagini de produse
+    desc: Fotografii de produse în înaltă rezoluție pentru utilizare web, print și retail.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - Galeria piscinelor
+      - Galeria piscinelor drop-stitch
+      - Galeria piscinelor gonflabile
+      - Accesorii și echipament de siguranță
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: Logo și kit de marcă
+    desc: Fișiere oficiale ale logo-ului OLagoon, paleta de culori, tipografie și ghiduri de marcă.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - Logo principal (PNG/SVG/EPS)
+      - Simbolul iconiță
+      - Paleta de culori
+      - Specificații tipografice
+      - Ghiduri de marcă în PDF
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: Cataloage PDF
+    desc: Cataloage de produse, fișe tehnice și documentație tehnică pentru descărcare.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - Catalogul de produse 2026
+      - Prezentarea capacităților OEM/ODM
+      - Broșura seriei de piscine
+      - Specificații tehnice
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: Videoclipuri
+    desc: Demonstrații de produse, tururi ale fabricii, filme de marcă și mărturii ale clienților.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - Demonstrații de produse
+      - Turul fabricii
+      - Filmul mărcii
+      - Poveștile clienților
+      - Ghiduri de utilizare
 
-request_access: Request access →
+request_access: Solicită acces →
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: Ai nevoie de ajutor pentru a găsi resurse?
+  desc: Contactează echipa noastră de marcă pentru solicitări de resurse personalizate, parteneriate media sau solicitări de presă.
   links:
-    - label: Visit our factory
+    - label: Vizitează fabrica noastră
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: Vezi unitatea noastră de producție de 12.000 m²
+    - label: Ghiduri de marcă
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: Află mai multe despre marca OLagoon
+    - label: Fii partenerul nostru
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: Solicitări OEM, ODM și distribuție

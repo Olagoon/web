@@ -1,116 +1,116 @@
 meta:
-  title: 'Resort & Hotel Pool Supplier | Resort Pool Programs | {SITE}'
-  description: 'Resort pool supplier for hotels and resorts worldwide. Commercial-grade drop-stitch pool packages, custom branding, staff training, and guest-ready installation in a single day.'
+  title: 'Furnizor de piscine pentru stațiuni și hoteluri | Programe de piscine pentru stațiuni | {SITE}'
+  description: 'Furnizor de piscine pentru hoteluri și stațiuni din întreaga lume. Pachete comerciale de piscine drop-stitch, branding personalizat, formarea personalului și instalare gata de oaspeți într-o singură zi.'
 
 hero:
-  tagline: Resorts & Hotels
-  title: 'Turn Your Lawn Into a Guest Magnet<br />With Premium Pool Programs'
-  subtitle: 'OLagoon equips resorts worldwide with commercial-grade drop-stitch pools — from 2-pool boutique packages to 6+ pool flagship programs. Custom branding, staff training, and replacement parts included.'
+  tagline: Stațiuni și hoteluri
+  title: 'Transformă-ți gazonul într-un magnet pentru oaspeți<br />cu programe premium de piscine'
+  subtitle: 'OLagoon echipează stațiuni din întreaga lume cu piscine drop-stitch de grad comercial — de la pachete boutique cu 2 piscine la programe flagship cu 6+ piscine. Branding personalizat, formarea personalului și piese de înlocuire incluse.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Resort guests enjoying a drop-stitch pool on the lawn
+    alt: Oaspeții unei stațiuni se bucură de o piscină drop-stitch pe gazon
 
 roi_section:
-  title: 'The Resort Pool Amenity Model'
-  subtitle: 'How resorts add guest-ready pool experiences in a single season — without permanent construction.'
+  title: 'Modelul de facilități cu piscine pentru stațiuni'
+  subtitle: 'Cum adaugă stațiunile experiențe cu piscine gata de oaspeți într-un singur sezon — fără construcții permanente.'
   metrics:
-    - metric: '1 Day'
-      label: Installation Time
-      detail: A complete pool zone set up in a day — no construction; permits vary by jurisdiction
-    - metric: '90% Less'
-      label: vs In-Ground Construction
-      detail: Typical investment compared with a permanent pool build
+    - metric: '1 Zi'
+      label: Timp de instalare
+      detail: O zonă completă de piscină montată într-o zi — fără construcții; autorizațiile variază în funcție de jurisdicție
+    - metric: '90% Mai Puțin'
+      label: vs. construcție îngropată
+      detail: Investiția tipică comparată cu construirea unei piscine permanente
     - metric: '20 cm'
-      label: Sit-On Walls
-      detail: Shallow, supervision-friendly water depth for families
+      label: Pereți pentru șezut
+      detail: Adâncime mică a apei, ușor de supravegheat, pentru familii
     - metric: '48h'
-      label: Parts Dispatch
-      detail: Replacement parts shipped worldwide within 48 hours
+      label: Expedierea pieselor
+      detail: Piese de înlocuire livrate în întreaga lume în 48 de ore
 
 packages:
-  title: Resort Package System
-  subtitle: 'Choose the package that fits your guest capacity and season length. All packages include a 2-year warranty and CE certification.'
+  title: Sistemul de pachete pentru stațiuni
+  subtitle: 'Alege pachetul potrivit pentru capacitatea ta de oaspeți și durata sezonului. Toate pachetele includ garanție de 2 ani și certificare CE.'
   items:
-    - name: Starter Package
-      tagline: 'For boutique resorts and cabin parks'
+    - name: Pachet de start
+      tagline: 'Pentru stațiuni boutique și parcuri de cabane'
       features:
-        - '2 pools (Family Oasis 3 m × 2 m)'
-        - '2 sand-filter pump systems'
-        - 'Thermal covers + ground mats'
-        - 'Entry steps for easy access'
-        - 'Custom logo print on every pool'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $30K–$45K per season'
-      cta_text: 'Get Starter Package'
-    - name: Premium Package
-      tagline: 'For family resorts, 50-100 guests/day'
+        - '2 piscine (Family Oasis 3 m × 2 m)'
+        - '2 sisteme de pompă cu filtru de nisip'
+        - 'Capace termice + covorașe de sol'
+        - 'Trepte de intrare pentru acces ușor'
+        - 'Logo personalizat imprimat pe fiecare piscină'
+        - 'Garanție 2 ani + certificare CE'
+      revenue: 'Program complet de la 30.000 $–45.000 $ pe sezon'
+      cta_text: 'Obține pachetul de start'
+    - name: Pachet Premium
+      tagline: 'Pentru stațiuni familiale, 50–100 de oaspeți/zi'
       features:
-        - '4 pools (Family Oasis + Grand Lagoon flagship)'
-        - '4 sand-filter pump systems'
-        - 'Complete accessory sets (covers, mats, steps)'
-        - 'Full custom branding on every pool'
-        - 'Staff training session (online)'
-        - '48-hour replacement parts dispatch'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $45K–$70K per season'
+        - '4 piscine (Family Oasis + flagship Grand Lagoon)'
+        - '4 sisteme de pompă cu filtru de nisip'
+        - 'Seturi complete de accesorii (capace, covorașe, trepte)'
+        - 'Branding personalizat complet pe fiecare piscină'
+        - 'Sesiune de formare a personalului (online)'
+        - 'Expedierea pieselor de înlocuire în 48 de ore'
+        - 'Garanție 2 ani + certificare CE'
+      revenue: 'Program complet de la 45.000 $–70.000 $ pe sezon'
       popular: true
-      cta_text: 'Get Premium Package'
-    - name: Flagship Package
-      tagline: 'For large resorts & resort groups'
+      cta_text: 'Obține pachetul Premium'
+    - name: Pachet Flagship
+      tagline: 'Pentru stațiuni mari și grupuri de stațiuni'
       features:
-        - '6+ pools including the Grand Lagoon flagship'
-        - 'Complete accessory sets (pumps, covers, mats, steps)'
-        - 'On-site staff training (2 days)'
-        - 'Dedicated account manager'
-        - 'Priority replacement parts (24h dispatch)'
-        - 'Full custom branding across the fleet'
-        - 'Marketing photo & video package'
-        - '2-year warranty + CE certified'
-      revenue: 'Custom programs from $70K per season'
-      cta_text: 'Get Flagship Package'
+        - '6+ piscine, inclusiv flagship Grand Lagoon'
+        - 'Seturi complete de accesorii (pompe, capace, covorașe, trepte)'
+        - 'Formare a personalului la fața locului (2 zile)'
+        - 'Manager de cont dedicat'
+        - 'Piese de înlocuire prioritare (expediere în 24h)'
+        - 'Branding personalizat complet pe toată flota'
+        - 'Pachet de foto și video pentru marketing'
+        - 'Garanție 2 ani + certificare CE'
+      revenue: 'Programe personalizate de la 70.000 $ pe sezon'
+      cta_text: 'Obține pachetul Flagship'
 
 case_study:
-  quote: 'Two pools, one morning of setup, zero construction permits. By the first weekend our lawn had become the most photographed spot at the resort.'
-  author: 'General Manager'
-  location: 'Lakeside family resort, Minnesota, USA'
+  quote: 'Două piscine, o dimineață de montaj, zero autorizații de construcție. Încă din primul week-end, gazonul nostru devenise cel mai fotografiat loc din stațiune.'
+  author: 'Director General'
+  location: 'Stațiune familială pe malul lacului, Minnesota, SUA'
   results:
-    - label: 'Setup Time'
-      value: '1 Morning'
-    - label: 'Investment vs In-Ground'
+    - label: 'Timp de montaj'
+      value: '1 Dimineață'
+    - label: 'Investiție vs. îngropată'
       value: '-90%'
-    - label: 'Warranty'
-      value: '2 Years'
+    - label: 'Garanție'
+      value: '2 Ani'
 
 features:
-  title: Why Resorts Choose OLagoon
-  subtitle: 'Commercial-grade durability, global logistics, and a partner who understands hospitality.'
+  title: De ce aleg stațiunile OLagoon
+  subtitle: 'Durabilitate de grad comercial, logistică globală și un partener care înțelege ospitalitatea.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Every pool is cycle-tested to survive season after season of daily guest use.'
+    - title: 'Peste 500 de cicluri de închiriere'
+      description: 'Fiecare piscină este testată în ciclu pentru a rezista sezon după sezon de utilizare zilnică de către oaspeți.'
       icon: 'tabler:shield-check'
-    - title: '48h Parts Dispatch'
-      description: 'Replacement parts shipped within 48 hours — your guest experience never waits.'
+    - title: 'Expedierea pieselor în 48h'
+      description: 'Piese de înlocuire expediate în 48 de ore — experiența oaspeților tăi nu așteaptă niciodată.'
       icon: 'tabler:truck-delivery'
-    - title: 'Custom Branding'
-      description: 'Match your resort identity with custom colors and logo on every pool.'
+    - title: 'Branding personalizat'
+      description: 'Potrivește identitatea stațiunii tale cu culori și logo personalizate pe fiecare piscină.'
       icon: 'tabler:palette'
-    - title: 'Staff Training'
-      description: 'Online and on-site training on setup, water care, and supervision for your activities team.'
+    - title: 'Formarea personalului'
+      description: 'Formare online și la fața locului privind montajul, îngrijirea apei și supravegherea, pentru echipa ta de activități.'
       icon: 'tabler:school'
-    - title: 'Global Logistics'
-      description: 'Shipping to 50+ countries with consolidated freight options.'
+    - title: 'Logistică globală'
+      description: 'Livrare în peste 50 de țări, cu opțiuni de transport consolidat.'
       icon: 'tabler:world'
-    - title: 'CE Certified'
-      description: 'Every pool CE-marked, REACH-compliant, and built in an ISO 9001:2015 factory.'
+    - title: 'Certificare CE'
+      description: 'Fiecare piscină cu marcaj CE, conformitate REACH și produsă într-o fabrică ISO 9001:2015.'
       icon: 'tabler:certificate'
 
 cta:
-  title: 'Ready to turn your lawn into a guest magnet?'
-  subtitle: 'Get your resort package quote or download our complete resort catalog.'
+  title: 'Gata să îți transformi gazonul într-un magnet pentru oaspeți?'
+  subtitle: 'Obține oferta pentru pachetul tău de stațiune sau descarcă catalogul nostru complet pentru stațiuni.'
   actions:
-    - text: 'Get Resort Package'
+    - text: 'Obține pachetul pentru stațiune'
       href: '/contact/?package=resort'
       variant: 'primary'
-    - text: 'Download Resort Catalog'
+    - text: 'Descarcă catalogul pentru stațiuni'
       href: '/resources/download-catalog/'
       variant: 'secondary'

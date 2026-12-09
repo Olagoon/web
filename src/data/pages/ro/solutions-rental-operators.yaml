@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'Furnizor de echipamente de închiriere piscine și soluții de flotă | {SITE}'
+  description: 'Furnizor de echipamente de închiriere piscine pentru operatori de închirieri pentru petreceri și evenimente. Piscine comerciale drop-stitch cu rotație mare, proiectate pentru închirieri repetate — PVC rezistent la UV, cusături întărite, suprafețe cu uscare rapidă. Dezvoltă-ți afacerea de închirieri cu OLagoon.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: Operatori de închirieri
+  title: 'Dezvoltă-ți afacerea de închirieri<br />cu încredere'
+  subtitle: 'Furnizor de echipamente de închiriere piscine pentru operatori de închirieri pentru petreceri și evenimente. Piscine cu rotație mare, proiectate pentru închirieri week-end după week-end, pe tot parcursul sezonului. Calendarul tău nu stă niciodată neocupat.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: Flota de închiriere a piscinelor OLagoon, gata pentru rezervările de week-end
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: Construite pentru ritmul intens al închirierilor
+  subtitle: 'Fiecare piscină este proiectată pentru peste 500 de cicluri de închiriere, cu întreținere minimă.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: 'Peste 500 de cicluri de închiriere'
+      description: 'Valve și cusături testate în ciclu dincolo de 500 de montaje, demontări și rulări repetate.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'Țesătură rezistentă la UV'
+      description: 'Fără decolorare sau degradare după un sezon complet de utilizare în exterior.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Nucleu Drop-Stitch 2.0'
+      description: '16.000 de fire/m² — pereți rigizi la 5–6 PSI, mult mai rezistenți decât gonflabilele generice.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Suprafețe cu uscare rapidă'
+      description: 'Piscine șterse și rulate din nou pentru următoarea rezervare în mai puțin de 30 de minute.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Depozitare compactă'
+      description: 'Piscinele se pliază în saci de depozitare — o flotă completă de închiriere încape într-o dubă de marfă.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Dimensiuni codificate pe culori'
+      description: 'Personalul ia piscina potrivită instant, datorită dimensiunilor codificate pe culori.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: Indicatori operaționali
   stats:
-    - title: Pool Setup
+    - title: Montarea piscinei
       amount: '< 30 min'
-    - title: Daily Care
+    - title: Îngrijire zilnică
       amount: '~15 min'
-    - title: Parts Dispatch
+    - title: Expedierea pieselor
       amount: '48h'
-    - title: Defect Rate
-      amount: '< 0.5%'
+    - title: Rata de defecte
+      amount: '< 0,5%'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: Ghid de dimensionare a flotei
+  subtitle: 'Estimează dimensiunea flotei și potențialul de venituri al operațiunii tale de închiriere.'
   tiers:
-    - label: Starter Fleet
-      pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
-      pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
-      pools: '8-12'
-      revenue: '$90K-$150K/yr'
+    - label: Flotă de start
+      pools: '2–3'
+      revenue: '25.000 $–45.000 $/an'
+    - label: Operațiune în creștere
+      pools: '4–6'
+      revenue: '45.000 $–90.000 $/an'
+    - label: Operațiune cu mai multe echipe
+      pools: '8–12'
+      revenue: '90.000 $–150.000 $/an'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Gata să îți dezvolți afacerea de închirieri?'
+  subtitle: 'Obține prețuri de închiriere sau compară modelele de piscine pentru operațiunea ta.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Obține prețuri de închiriere'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Compară modelele de piscine'
       href: '/compare/'
       variant: 'secondary'
