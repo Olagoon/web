@@ -1,274 +1,274 @@
 meta:
-  title: 'Factory & Manufacturing — inflatable pools OEM | {SITE}'
-  description: 'Tour the OLagoon factory: 12,000 m² plant with cutting, RF welding, printing, assembly, and quality lab for inflatable pools OEM/ODM manufacturing.'
+  title: 'Фабрика и производња — OEM базена на надувавање | {SITE}'
+  description: 'Обилазак фабрике OLagoon: постројење од 12.000 m² са резањем, RF заваривањем, штампом, монтажом и лабораторијом квалитета за OEM/ODM производњу базена на надувавање.'
   keywords:
-    - 'pool factory china'
-    - 'inflatable pool factory'
-    - 'oem pool manufacturer'
-    - 'inflatable pools manufacturing'
+    - 'фабрика базена Кина'
+    - 'фабрика базена на надувавање'
+    - 'OEM произвођач базена'
+    - 'производња базена на надувавање'
 hero:
-  tagline: Factory
-  title: Factory & Manufacturing
-  subtitle: 12,000 m² of integrated manufacturing — from raw material to finished pool
+  tagline: Фабрика
+  title: Фабрика и производња
+  subtitle: 12.000 m² интегрисане производње — од сировине до готовог базена
 
 intro:
-  - As the production arm of **Olagoon LLC**, OLagoon's Qingdao Operation Team controls every stage of production — from the arrival of raw PVC and drop-stitch materials to the final pre-delivery inspection of the finished pool. Our manufacturing facility in the Qingdao Economic Development Zone spans 12,000 square metres and houses dedicated workshops for PVC cutting, chamber heat sealing, drop-stitch lamination, pool digital printing, final assembly, and quality testing.
-  - By integrating design, engineering, prototyping, manufacturing, and testing under one roof, we eliminate the inefficiencies of contract manufacturing and maintain direct control over build quality, material selection, and delivery timelines. Every pool that leaves our workshop is built by our people, on our equipment, to our standards.
+  - Као производно крило **Olagoon LLC**, ћингдаоски оперативни тим OLagoon-а контролише сваку фазу производње — од доласка сировог PVC-а и drop-stitch материјала до завршног прегледа готовог базена пре испоруке. Наше производно постројење у Ћингдаоској економској развојној зони простире се на 12.000 квадратних метара и садржи наменске радионице за резање PVC-а, топлотно заптивање комора, drop-stitch ламинацију, дигиталну штампу базена, завршну монтажу и испитивање квалитета.
+  - Интегрисањем дизајна, инжењеринга, израде прототипова, производње и испитивања под једним кровом отклањамо неефикасности уговорне производње и задржавамо директну контролу над квалитетом израде, избором материјала и роковима испоруке. Сваки базен који напушта нашу радионицу граде наши људи, на нашој опреми, према нашим стандардима.
 
 stats:
-  - value: 12,000 m²
-    label: Manufacturing floor
+  - value: 12.000 m²
+    label: Производни простор
   - value: 200+
-    label: Skilled workers
-  - value: 15,000+
-    label: pools produced annually
+    label: Вештих радника
+  - value: 15.000+
+    label: Базена произведено годишње
   - value: ISO 9001
-    label: Quality certified
+    label: Сертификат квалитета
 
-intelligence_tagline: Factory Intelligence
-intelligence_title: Explore Our Manufacturing Capabilities
+intelligence_tagline: Интелигенција фабрике
+intelligence_title: Истражите наше производне могућности
 
 intelligence_cards:
-  - title: Production Capacity
+  - title: Производни капацитет
     icon: C
     icon_bg: blue
-    desc: '12,000 m² facility producing 15,000+ pools/yr across pools and safety equipment lines. 200+ workers, 2 shifts.'
+    desc: 'Постројење од 12.000 m² које производи 15.000+ базена годишње у линијама базена и сигурносне опреме. 200+ радника, 2 смене.'
     metrics:
       - label: MOQ
-        value: 'Samples 5–10 · Bulk 50+'
-      - label: Lead Time
-        value: '12–16 weeks (bulk)'
+        value: 'Узорци 5–10 · Велике количине 50+'
+      - label: Рок испоруке
+        value: '12–16 недеља (велике количине)'
     link: /factory/capacity/
-    link_label: Full capacity details →
-  - title: Quality Lab & Testing
+    link_label: Детаљи капацитета →
+  - title: Лабораторија квалитета и испитивање
     icon: Q
     icon_bg: green
-    desc: 'Independent QC lab with 4 testing stages: raw material inspection (tensile, tear, UV), 24–48h pressure hold at full rated pressure on every pool, load/balance verification, and seam peel strength testing by batch sampling every 50 units (ASTM D751).'
+    desc: 'Независна QC лабораторија са 4 фазе испитивања: контрола сировина (затезање, кидање, UV), испитивање притиском 24–48 h при пуном називном притиску за сваки базен, провера оптерећења и равнотеже те испитивање чврстоће шавова на љуштење узорковањем сваких 50 јединица (ASTM D751).'
     metrics:
-      - label: Lab Equipment
-        value: 'Tensile tester, temp chamber, leak tank'
-      - label: Standards
+      - label: Опрема лабораторије
+        value: 'Уређај за испитивање затезања, климатска комора, резервоар за непропустљивост'
+      - label: Стандарди
         value: 'ISO 9001, CE, AS 1799'
     link: /factory/quality-lab/
-    link_label: 'Lab procedures & equipment →'
-  - title: OEM/ODM Capability
+    link_label: 'Поступци и опрема лабораторије →'
+  - title: OEM/ODM могућности
     icon: O
     icon_bg: purple
-    desc: 'End-to-end OEM/ODM services: custom mould design, private-label packaging, custom pool colors, wall graphics (digital & screen printing), and drop-ship logistics.'
+    desc: 'Комплетне OEM/ODM услуге: дизајн прилагођених калупа, паковање приватне марке, прилагођене боје базена, графика зидова (дигитална штампа и ситоштампа) и drop-ship логистика.'
     metrics:
-      - label: Certifications
+      - label: Сертификати
         value: 'ISO 9001, BSCI, CE, REACH'
-      - label: Shipping
-        value: 'FOB, CIF, DDP to 50+ countries'
+      - label: Отпрема
+        value: 'FOB, CIF, DDP у 50+ земаља'
     link: /factory/oem-capability/
-    link_label: 'Full OEM services →'
+    link_label: 'Комплетне OEM услуге →'
 
 workshops_section:
-  tagline: Workshops
-  title: Manufacturing Workshops
+  tagline: Радионице
+  title: Производне радионице
   workshops:
-    - title: PVC Cutting & Material Preparation
-      description: Automatic CNC cutting machines process PVC and drop-stitch fabrics with sub-millimetre precision. Computer-optimised nesting minimises material waste and ensures every panel meets its dimensional specification before welding.
+    - title: Резање PVC-а и припрема материјала
+      description: Аутоматске CNC машине за резање обрађују PVC и drop-stitch тканине с прецизношћу испод милиметра. Рачунарски оптимизован распоред смањује отпад материјала и осигурава да сваки панел испуњава димензионалну спецификацију пре заваривања.
       image: https://assets.olagoon.com/images/olagoon/hero/production-dept.webp
-    - title: Chamber Welding & Heat Sealing
-      description: Dedicated welding workshop with heat sealing machines and RF dielectric presses. Hot-air heat sealers bond and fuse PVC wall chambers, while RF welds produce high-strength airtight seams that exceed EN 16582-1 requirements.
+    - title: Заваривање комора и топлотно заптивање
+      description: Наменско заваривачко одељење с машинама за топлотно заптивање и RF диелектричним пресама. Заптивачи на врући ваздух спајају и стапају PVC коморе зидова, док RF завари стварају непропустљиве шавове високе чврстоће који превазилазе захтеве EN 16582-1.
       image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-    - title: Drop-Stitch Core Lamination
-      description: Drop-stitch panels are laminated with outer PVC layers on heat-lamination presses. Controlled roller pressure and temperature ensure a consistent bond, and every panel is inspected before it moves to welding.
+    - title: Ламинација drop-stitch језгра
+      description: Drop-stitch панели ламинирају се са спољашњим PVC слојевима на пресама за топлотну ламинацију. Контролисани притисак и температура ваљака осигуравају уједначено приањање, а сваки се панел прегледа пре преласка у заваривање.
       image: https://assets.olagoon.com/images/olagoon/products/family-oasis.webp
-    - title: Pool Printing & Decoration
-      description: Pools are decorated using digital printing for full-colour graphics and screen printing for logos and repeating patterns. Digital printers produce photo-quality wall designs, while screen printing delivers durable, vivid brand marks.
+    - title: Штампа и украшавање базена
+      description: Базени се украшавају дигиталном штампом за вишебојну графику и ситоштампом за логотипе и понављајуће узорке. Дигитални штампачи стварају дизајне зидова у фото квалитету, док ситоштампа даје трајне и живописне знаке марке.
       image: https://assets.olagoon.com/images/olagoon/products/family-oasis.webp
-    - title: Final Assembly & Fitting
-      description: Assembly line where drop-stitch cores are finished with welded seam bands, wall surfaces are applied, and valves, fittings, and accessories are installed. Each pool follows a 100-point assembly checklist signed off by the team lead.
+    - title: Завршна монтажа и уградња
+      description: Монтажна линија на којој се drop-stitch језгра довршавају завареним тракама шавова, наносе површине зидова и уграђују вентили, прикључци и опрема. Сваки базен прати контролни списак монтаже од 100 тачака који потписује вођа тима.
       image: https://assets.olagoon.com/images/olagoon/hero/factory-gate.webp
-    - title: Quality Testing & Inspection
-      description: Every completed pool undergoes mandatory air-retention testing and a full systems check before shipping, with seam peel strength verified by batch sampling every 50 units. Our quality lab operates independently from production and reports directly to management.
+    - title: Испитивање и контрола квалитета
+      description: Сваки довршени базен пре отпреме пролази обавезно испитивање задржавања ваздуха и комплетну проверу система, при чему се чврстоћа шавова на љуштење проверава узорковањем сваких 50 јединица. Наша лабораторија квалитета ради независно од производње и извештава директно управи.
       image: https://assets.olagoon.com/images/olagoon/factory/olagoon-pressure-testing.webp
 
 equipment_section:
-  tagline: Equipment
-  title: Key Manufacturing Equipment
-  view_full: View full equipment list →
+  tagline: Опрема
+  title: Кључна производна опрема
+  view_full: Погледајте комплетан списак опреме →
   view_full_link: /factory/equipment/
   items:
-    - name: Automatic PVC Cutting Machine
-      spec: CNC-controlled, 0.1 mm accuracy
-    - name: Heat Sealing Machine
-      spec: Hot-air, 200–300 °C, for chamber bonding
-    - name: RF Dielectric Welding Press
-      spec: 15 kW, airtight seam welding
-    - name: Drop-Stitch Lamination Moulds
-      spec: Pool moulds up to 14 ft
-    - name: Digital Printer
-      spec: Full-colour pool wall graphics
-    - name: Screen Printing Machine
-      spec: Multi-colour logo printing
+    - name: Аутоматска машина за резање PVC-а
+      spec: CNC управљање, тачност 0,1 mm
+    - name: Машина за топлотно заптивање
+      spec: Врући ваздух, 200–300 °C, за спајање комора
+    - name: RF диелектрична преса за заваривање
+      spec: 15 kW, непропустљиво заваривање шавова
+    - name: Калупи за drop-stitch ламинацију
+      spec: Калупи базена до 14 стопа
+    - name: Дигитални штампач
+      spec: Вишебојна графика зидова базена
+    - name: Машина за ситоштампу
+      spec: Вишебојна штампа логотипа
 
 qc_section:
-  tagline: Quality Control
-  title: Testing & Quality Assurance Process
-  subtitle: Every pool undergoes mandatory testing before shipping. Our quality lab operates independently from production and reports directly to management.
+  tagline: Контрола квалитета
+  title: Процес испитивања и обезбеђења квалитета
+  subtitle: Сваки базен пре отпреме пролази обавезно испитивање. Наша лабораторија квалитета ради независно од производње и извештава директно управи.
   steps:
     - step: '1'
-      title: Raw Material Inspection
-      desc: PVC and drop-stitch fabrics undergo tensile testing (ASTM D751), tear propagation, and UV resistance verification before any batch enters production.
+      title: Контрола сировина
+      desc: PVC и drop-stitch тканине пре уласка било које серије у производњу пролазе испитивање затезања (ASTM D751), испитивање ширења кидања и проверу UV отпорности.
     - step: '2'
-      title: 24–48 Hour Air Retention Test
-      desc: Every wall chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure drop exceeding 5% triggers automatic rejection and seam re-inspection.
+      title: Испитивање задржавања ваздуха 24–48 сати
+      desc: Свака комора зида надувава се на пун називни притисак и држи 24–48 сати. Пад притиска већи од 5 % покреће аутоматско одбацивање и поновни преглед шавова.
     - step: '3'
-      title: Load & Balance Testing
-      desc: Completed pools are loaded to maximum rated capacity and tested for stability and rigidity. Each pool is water-tested before final inspection.
+      title: Испитивање оптерећења и равнотеже
+      desc: Довршени базени оптерећују се на максимални називни капацитет и испитују на стабилност и крутост. Сваки базен пре завршног прегледа пролази испитивање с водом.
 
 oem_section:
-  tagline: OEM Projects
-  title: Brand & OEM Partnership Case Studies
-  subtitle: From concept to container — how we help global brands launch and scale their inflatable pools lines.
+  tagline: OEM пројекти
+  title: Студије случаја марки и OEM партнерстава
+  subtitle: Од концепта до контејнера — како помажемо глобалним маркама да лансирају и повећавају њихове линије базена на надувавање.
   cases:
-    - challenge: European outdoor retailer needed a private-label pool line with unique wall graphics, eco-friendly PVC, and retail-ready packaging — all delivered in 60 days.
-      solution: Developed custom digital print files, sourced REACH-compliant PVC, and compressed sampling from 3 rounds to 1 by co-locating the design team at our Qingdao factory.
-      result: 55 days from signed PO to FOB. 2,400 units across 4 SKUs. Repeat order placed before first container arrived.
-    - challenge: US watersports startup needed a high-performance drop-stitch pool with custom shape, co-branded packaging, and BSCI certification for retail placement.
-      solution: Adapted existing pool mould with modified outline, developed co-branded packaging artwork, and provided full BSCI audit documentation.
-      result: Successfully listed in 3 major US outdoor chains. 5,000+ units in first year with 98% sell-through rate.
-    - challenge: Australian distributor required a CE-certified pool range with custom colours and compliance with Australian standards.
-      solution: Produced pre-production samples with 4 colour variants and coordinated third-party compliance testing.
-      result: 3-model pool range launched in AU/NZ market. Followed by government tender win for 12 patrol pools.
+    - challenge: Европски аутдор трговац требао је линију базена приватне марке с јединственом графиком зидова, еколошким PVC-ом и малопродајним паковањем — све испоручено у 60 дана.
+      solution: Развили смо прилагођене датотеке дигиталне штампе, набавили PVC у складу с REACH прописима и скратили узорковање са 3 круга на 1 смештањем дизајнерског тима директно у нашој фабрици у Ћингдаоу.
+      result: 55 дана од потписане поруџбине до FOB. 2.400 јединица у 4 SKU. Поновљена поруџбина запримљена пре доласка првог контејнера.
+    - challenge: Амерички стартап за водене спортове требао је високоефикасан drop-stitch базен са прилагођеним обликом, ко-брендирано паковање и BSCI сертификацију за пласман у малопродаји.
+      solution: Прилагодили смо постојећи калуп базена измењеним обрисом, развили ко-брендирану графику паковања и доставили комплетну BSCI ревизијску документацију.
+      result: Успешно уврштено у 3 велика америчка аутдор ланца. 5.000+ јединица у првој години уз стопу продаје од 98 %.
+    - challenge: Аустралијски дистрибутер тражио је линију базена са CE сертификацијом, прилагођеним бојама и усаглашеношћу с аустралијским стандардима.
+      solution: Произвели смо предпроизводне узорке у 4 варијанте боја и координисали испитивање усаглашености од стране треће стране.
+      result: Линија од 3 модела базена лансирана на тржиште АУ/НЗ. Након тога победа на владином тендеру за 12 патролних базена.
 
 faq_section:
-  tagline: FAQ
-  title: B2B & OEM Frequently Asked Questions
+  tagline: Често постављена питања
+  title: Често постављена питања B2B и OEM
   questions:
-    - q: What is the minimum order quantity (MOQ) for OEM inflatable pools?
-      a: Samples and trial orders start at 5–10 units. Standard production MOQ is 50 units. Custom moulds and private-label projects require a minimum of 200 units depending on complexity.
-    - q: Does OLagoon hold BSCI certification?
-      a: Yes. Our factory maintains valid BSCI social compliance certification (audit report available on request). We also hold ISO 9001 for quality management and all products carry CE certification. REACH and RoHS compliance documentation provided with every OEM shipment.
-    - q: What is the typical lead time for an OEM order?
-      a: Production runs take 12–16 weeks for 50–100 units, 10–14 weeks for 300–1,000 units, and 8–12 weeks above 1,000 units, from confirmed PO and deposit to FOB Qingdao. Custom mould development adds 15–20 days for tooling. Expedited production is available for urgent orders and seasonal rushes. Prototype samples typically ship within 15–20 days.
-    - q: Can you ship FOB Qingdao or CIF to our port?
-      a: Yes. We ship FOB Qingdao, CIF major global ports, and DDP for qualified partners. Our logistics team manages container booking, export documentation, and customs clearance. We ship to 50+ countries across EU, US, AU, and Asia markets.
+    - q: Која је минимална количина поруџбине (MOQ) за OEM базене на надувавање?
+      a: Узорци и пробне поруџбине почињу од 5–10 јединица. Стандардни производни MOQ је 50 јединица. Прилагођени калупи и пројекти приватне марке захтевају најмање 200 јединица у зависности од сложености.
+    - q: Поседује ли OLagoon BSCI сертификацију?
+      a: Да. Наша фабрика одржава важећу BSCI сертификацију социјалне усаглашености (ревизијски извештај доступан на захтев). Такође поседујемо ISO 9001 за управљање квалитетом, а сви производи носе CE сертификацију. REACH и RoHS документација о усаглашености доставља се уз сваку OEM пошиљку.
+    - q: Колики је типичан рок испоруке за OEM поруџбину?
+      a: Производне серије трају 12–16 недеља за 50–100 јединица, 10–14 недеља за 300–1.000 јединица и 8–12 недеља изнад 1.000 јединица — од потврђене поруџбине и аванса до FOB Ћингдао. Развој прилагођених калупа додаје 15–20 дана израде алата. Убрзана производња доступна је за хитне поруџбине и сезонске врхунце. Узорци прототипова обично се отпремају у року од 15–20 дана.
+    - q: Можете ли отпремити FOB Ћингдао или CIF у нашу луку?
+      a: Да. Отпремамо FOB Ћингдао, CIF у велике светске луке и DDP за квалификоване партнере. Наш логистички тим води резервацију контејнера, извозну документацију и царинење. Отпремамо у 50+ земаља широм тржишта ЕУ, САД, Аустралије и Азије.
 
-b2b_moq: 'Samples from 5–10 units. Standard production MOQ: 50 units per model.'
+b2b_moq: 'Узорци од 5–10 јединица. Стандардни производни MOQ: 50 јединица по моделу.'
 
 production_flow:
-  tagline: Production Flow
-  title: From Material to Finished Pool
-  subtitle: Every pool passes through 6 production stages with QC checkpoints at every step. No shortcuts, no skipped inspections.
+  tagline: Производни ток
+  title: Од материјала до готовог базена
+  subtitle: Сваки базен пролази кроз 6 производних фаза са QC контролним тачкама у сваком кораку. Без пречица, без прескочених прегледа.
   stages:
     - stage: '01'
-      title: Material Receiving & Incoming QC
-      description: 'All incoming materials are logged by batch/lot number in our ERP system. PVC fabric rolls, drop-stitch cores, valves, adhesives, and hardware are quarantined until QC sign-off.'
-      qc_check: 'Tensile strength (ASTM D751), tear resistance (ISO 4674), thickness gauge, adhesive viscosity, visual defect scan'
-      qc_threshold: '100% of batches tested. Reject if tensile < 90% of spec, tear < spec min, or any visual defect'
-      responsibility: Incoming QC team (3 inspectors)
+      title: Пријем материјала и улазни QC
+      description: 'Сав пристигли материјал евидентира се по броју серије у нашем ERP систему. Ролови PVC тканине, drop-stitch језгра, вентили, лепила и оков налазе се у карантину до QC одобрења.'
+      qc_check: 'Чврстоћа на затезање (ASTM D751), отпорност на кидање (ISO 4674), мерење дебљине, вискозност лепила, визуелно скенирање грешака'
+      qc_threshold: 'Испитано 100 % серија. Одбаци ако је затезање < 90 % спецификације, кидање < минималне спецификације или било која визуелна грешка'
+      responsibility: Улазни QC тим (3 инспектора)
     - stage: '02'
-      title: CNC Cutting & Material Prep
-      description: 'Computer-optimized nesting lays out panels on PVC stock to minimize waste. Automatic CNC cutting machines maintain 0.1 mm positional accuracy.'
-      qc_check: 'Dimensional check against CAD DXF files, edge quality inspection, panel count verification'
-      qc_threshold: 'Every 20th panel measured. Tolerance ±0.5 mm. Reject batch if >2% out of tolerance'
-      responsibility: Cutting workshop lead
+      title: CNC резање и припрема материјала
+      description: 'Рачунарски оптимизован распоред поставља панеле на PVC залиху како би се смањио отпад. Аутоматске CNC машине за резање одржавају позициону тачност од 0,1 mm.'
+      qc_check: 'Димензионална провера према CAD DXF датотекама, преглед квалитета ивица, провера броја панела'
+      qc_threshold: 'Мерен сваки 20. панел. Толеранција ±0,5 mm. Одбаци серију ако је >2 % изван толеранције'
+      responsibility: Вођа радионице за резање
     - stage: '03'
-      title: Welding & Drop-Stitch Bonding
-      description: 'Drop-stitch cores are bonded to outer PVC laminates using heat lamination. Wall chambers are RF-welded or hot-air welded. Seam bands are triple-layer fusion bonded.'
-      qc_check: 'Peel test every 50 units (ASTM D751), weld width measurement, hot-air temperature log review, visual seam inspection under backlight'
-      qc_threshold: 'Peel strength min 8 N/cm. Weld width tolerance ±1 mm. Any visible channeling = reject'
-      responsibility: Welding QC (2 inspectors per shift)
+      title: Заваривање и спајање drop-stitch материјала
+      description: 'Drop-stitch језгра спајају се са спољашњим PVC ламинатима топлотном ламинацијом. Коморе зидова заварују се RF техником или врућим ваздухом. Траке шавова спајају се трослојним стапањем.'
+      qc_check: 'Испитивање љуштења сваких 50 јединица (ASTM D751), мерење ширине завара, преглед температурног записа врућег ваздуха, визуелни преглед шавова под светлошћу'
+      qc_threshold: 'Чврстоћа на љуштење мин 8 N/cm. Толеранција ширине завара ±1 mm. Било који видљиви канал = одбацивање'
+      responsibility: QC заваривања (2 инспектора по смени)
     - stage: '04'
-      title: Assembly & Fitting
-      description: 'Pools move to final assembly where all components are mated: seam bands glued and welded, valves installed, D-rings, handles, drain ports, and carry bag fitting. Each unit follows a 100-point assembly checklist.'
-      qc_check: '100-point checklist sign-off per unit, valve function test (10 open/close cycles), hardware torque verification, visual inspection'
-      qc_threshold: 'Zero-defect policy on safety-critical items (valves, D-rings, handles). Minor cosmetic: AQL 2.5 (ISO 2859)'
-      responsibility: Assembly team lead + line QC
+      title: Монтажа и уградња
+      description: 'Базени прелазе у завршну монтажу где се спајају све компоненте: траке шавова лепе и заварују, уграђују се вентили, D-прстенови, ручке, одводи и торбе за ношење. Свака јединица прати контролни списак монтаже од 100 тачака.'
+      qc_check: 'Потпис контролног списка од 100 тачака по јединици, испитивање функције вентила (10 циклуса отварања/затварања), провера момента притезања, визуелни преглед'
+      qc_threshold: 'Политика нула грешака за сигурносно критичне ставке (вентили, D-прстенови, ручке). Мање козметичке грешке: AQL 2,5 (ISO 2859)'
+      responsibility: Вођа монтаже + QC линије
     - stage: '05'
-      title: Pressure Testing & Quality Hold
-      description: 'Every chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure sensors log continuously. Chambers exceeding 5% pressure drop are rejected and sent for seam re-inspection.'
-      qc_check: '24–48h pressure hold log, sensor calibration verified daily, temperature-compensated pressure reading, seam re-test after repair'
-      qc_threshold: 'Max 5% pressure drop over 24–48h at stable temp. Any chamber exceeding this = 100% re-test of entire production batch'
-      responsibility: Quality lab (independent of production, reports to management)
+      title: Испитивање притиском и задршка квалитета
+      description: 'Свака комора надувава се на пун називни притисак и држи 24–48 сати. Сензори притиска непрестано записују. Коморе с падом притиска већим од 5 % одбацивају се и шаљу на поновни преглед шавова.'
+      qc_check: 'Запис испитивања притиском 24–48 h, калибрација сензора проверава се свакодневно, очитавање притиска компензовано температуром, поновно испитивање шава после поправке'
+      qc_threshold: 'Макс. 5 % пада притиска у 24–48 h при стабилној температури. Свака комора изнад те вредности = 100 % поновно испитивање целе производне серије'
+      responsibility: Лабораторија квалитета (независна од производње, извештава управи)
     - stage: '06'
-      title: Final Inspection & Packing
-      description: 'Final visual and functional inspection. Surface defects, color consistency, label/BIN verification, packaging integrity, and accessory completeness. Units are vacuum-packed, boxed, and palletized for container loading.'
-      qc_check: 'Full visual inspection, accessory checklist per SKU, packaging drop test (1 m, random sample), label/bar code scan verification'
-      qc_threshold: 'AQL 2.5 for major defects, AQL 4.0 for minor. Zero tolerance on safety defects. 100% of units visually inspected'
-      responsibility: Final QC team (4 inspectors) + Packing team lead
+      title: Завршни преглед и паковање
+      description: 'Завршни визуелни и функционални преглед. Површинске грешке, уједначеност боје, провера ознака/BIN, интегритет паковања и потпуност опреме. Јединице се вакумирају, пакују у кутије и на палете за утовар у контејнер.'
+      qc_check: 'Комплетан визуелни преглед, контролни списак опреме по SKU, испитивање пада паковања (1 m, случајни узорак), провера скенирања ознака/баркода'
+      qc_threshold: 'AQL 2,5 за главне грешке, AQL 4,0 за мање. Нула толеранције за сигурносне грешке. Визуелно прегледано 100 % јединица'
+      responsibility: Завршни QC тим (4 инспектора) + вођа паковања
 
 workforce:
-  tagline: Our People
-  title: Workforce & Expertise
+  tagline: Наши људи
+  title: Радна снага и стручност
   engineers: 25+
-  engineers_detail: 'Engineers across R&D, mold design, materials lab, and production engineering. Average 7+ years in inflatable manufacturing.'
-  shift_pattern: '2 shifts/day (07:00–15:30, 15:30–00:00). Optional night shift for urgent orders.'
-  training: 'Monthly QC training, quarterly safety drills, annual skills assessment. New hires complete 40-hour induction before working on production line.'
+  engineers_detail: 'Инжењери у развоју, дизајну калупа, лабораторији материјала и производном инжењерингу. Просечно 7+ година у производњи производа на надувавање.'
+  shift_pattern: '2 смене дневно (07:00–15:30, 15:30–00:00). Опциона ноћна смена за хитне поруџбине.'
+  training: 'Месечне QC обуке, кварталне сигурносне вежбе, годишња процена вештина. Нови запослени завршавају 40-часовни увод пре рада на производној линији.'
   departments:
-    - name: R&D & Engineering
+    - name: Развој и инжењеринг
       count: 25+
-      role: Product design, mold engineering, materials lab
-    - name: Cutting & Material Prep
+      role: Дизајн производа, инжењеринг калупа, лабораторија материјала
+    - name: Резање и припрема материјала
       count: 15
-      role: CNC cutting, panel preparation, material handling
-    - name: Welding & Lamination
+      role: CNC резање, припрема панела, руковање материјалом
+    - name: Заваривање и ламинација
       count: 40
-      role: RF welding, hot-air welding, drop-stitch bonding
-    - name: Pool Core Bonding
+      role: RF заваривање, заваривање врућим ваздухом, спајање drop-stitch материјала
+    - name: Спајање језгра базена
       count: 30
-      role: Drop-stitch lamination, heat bonding, seam band fusion
-    - name: Assembly & Fitting
+      role: Ламинација drop-stitch материјала, топлотно спајање, стапање трака шавова
+    - name: Монтажа и уградња
       count: 35
-      role: Final assembly, hardware installation, systems check
-    - name: Quality Control
+      role: Завршна монтажа, уградња окова, провера система
+    - name: Контрола квалитета
       count: 12
-      role: Incoming QC, in-process QC, final inspection, lab testing
-    - name: Logistics & Packing
+      role: Улазни QC, QC у процесу, завршни преглед, лабораторијско испитивање
+    - name: Логистика и паковање
       count: 20
-      role: Packaging, container loading, export documentation
-    - name: Management & Admin
+      role: Паковање, утовар контејнера, извозна документација
+    - name: Управа и администрација
       count: 15
-      role: Sales, procurement, HR, finance, compliance
+      role: Продажа, набавка, људски ресурси, финансије, усаглашеност
 
 material_traceability:
-  tagline: Traceability
-  title: Material Tracking & Batch Control
-  description: Every batch of raw material is assigned a unique lot number in our ERP system. From arrival through production to the finished product, each pool's bill of materials links back to the original supplier batch. This enables full upstream traceability for any quality or compliance inquiry.
-  system: Custom ERP (Qingdao Vatrad Group internal system) + physical batch tags on each work order
-  coverage: 100% of production materials — PVC, drop-stitch fabric, adhesives, valves, hardware, packaging
-  records_retained: 10 years (per certification requirements)
+  tagline: Следивост
+  title: Праћење материјала и контрола серија
+  description: Свака серија сировине добија јединствени број серије у нашем ERP систему. Од доласка кроз производњу до готовог производа, саставница материјала сваког базена везује се за изворну серију добављача. То омогућава потпуну узводну следивост за сваки упит о квалитету или усаглашености.
+  system: Прилагођени ERP (интерни систем Qingdao Vatrad Group) + физичке ознаке серија на сваком производном налогу
+  coverage: 100 % производних материјала — PVC, drop-stitch тканина, лепила, вентили, оков, паковање
+  records_retained: 10 година (према сертификатским захтевима)
   suppliers:
-    - material: Marine-grade PVC
-      source: Chinese and Korean suppliers
+    - material: PVC морске класе
+      source: Кинески и корејски добављачи
       certified: ISO 9001, REACH, RoHS
-    - material: Drop-stitch fabric
-      source: In-house weaving + external partner
-      certified: Internal QC + supplier ISO 9001
-    - material: Valves & Hardware
-      source: Chinese OEM suppliers
-      certified: ISO 9001, material certs per batch
+    - material: Drop-stitch тканина
+      source: Власито ткање + спољни партнер
+      certified: Интерни QC + ISO 9001 добављача
+    - material: Вентили и оков
+      source: Кинески OEM добављачи
+      certified: ISO 9001, сертификати материјала по серијама
 
 qc_dashboard:
-  tagline: QC by the Numbers
-  title: Quality Control Metrics
-  subtitle: Real pass/fail data from our production line. Our quality lab operates independently from production and reports directly to management.
+  tagline: QC у бројкама
+  title: Показатељи контроле квалитета
+  subtitle: Стварни подаци о пролазу/паду са наше производне линије. Наша лабораторија квалитета ради независно од производње и извештава директно управи.
   stats:
-    - value: 100%
-      label: Units pressure-tested
-      detail: Every pool, every chamber, every batch
-    - value: '<5%'
-      label: Max allowable pressure drop
-      detail: Over 24–48h at full rated pressure
-    - value: AQL 2.5
-      label: Major defect threshold
-      detail: Per ISO 2859 sampling standard
-    - value: 24–48h
-      label: Pressure hold duration
-      detail: Depending on product category
+    - value: 100 %
+      label: Јединица испитано под притиском
+      detail: Сваки базен, свака комора, свака серија
+    - value: '<5 %'
+      label: Макс. дозвољени пад притиска
+      detail: Током 24–48 h при пуном називном притиску
+    - value: AQL 2,5
+      label: Праг главних грешака
+      detail: Према стандарду узорковања ISO 2859
+    - value: 24–48 h
+      label: Трајање испитивања притиском
+      detail: У зависности од категорије производа
     - value: 5–6 PSI
-      label: Rated operating pressure
-      detail: Relief valves vent above 6 PSI
-    - value: 0%
-      label: Tolerance on safety defects
-      detail: Valves, D-rings, seams, buoyancy
+      label: Називни радни притисак
+      detail: Сигурносни вентили се отварају изнад 6 PSI
+    - value: 0 %
+      label: Толеранција за сигурносне грешке
+      detail: Вентили, D-прстенови, шавови, пловност
 
 process_cta:
-  title: See our manufacturing process
-  desc: Follow a pool through every stage of production — from raw material to backyard-ready pool.
-  label: View production process →
+  title: Погледајте наш производни процес
+  desc: Пратите базен кроз сваку фазу производње — од сировине до базена спремног за двориште.
+  label: Погледајте производни процес →
   link: /factory/process/

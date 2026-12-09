@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'Партнерски програм велепродајне дистрибуције базена | {SITE}'
+  description: 'Придружите се OLagoon-овој глобалној мрежи велепродајне дистрибуције базена. Ексклузивне територије, комплетан портфељ производа базена на надувавање, конкурентне велепродајне цене и посвећено вођење рачуна у више од 50 земаља.'
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: Дистрибутери
+  title: 'Придружите се нашој глобалној<br />дистрибуционој мрежи'
+  subtitle: 'Партнерски програм велепродајне дистрибуције базена са ексклузивним територијама, комплетним портфељом производа базена на надувавање и врхунском подршком. OLagoon испоручује у више од 50 земаља — тражимо утврђене дистрибутере опреме за аутдор и слободно време.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: Састанак OLagoon-овог тима за дизајн и инжењеринг базена
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: Шта дистрибутери добијају
+  subtitle: 'Све што вам треба за успех на вашем тржишту.'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'Права на ексклузивну територију'
+    - 'Комплетан каталог производа (базени, опрема, резервни делови)'
+    - 'Конкурентне велепродајне цене'
+    - 'Маркетиншки и продајни материјали (преведени)'
+    - 'Програм обуке (производ, продаја, одржавање)'
+    - 'Подршка на сајмовима'
+    - 'Програм узорака'
+    - 'Могућност drop-ship-а'
+    - 'Посвећени менаџер дистрибутерског рачуна'
+    - 'Платни рокови 45–60 дана'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: Тренутна дистрибуција
+  subtitle: 'OLagoon тренутно директно опслужује ова тржишта.'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
-    - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
-    - name: Oceania
-      countries: 'Australia, New Zealand'
-    - name: Africa
-      countries: 'South Africa, Morocco'
+    - name: Европа
+      countries: 'Француска, Немачка, Велика Британија, Шпанија, Италија, Холандија, Шведска, Норвешка, Пољска, Грчка'
+    - name: Азија
+      countries: 'Јапан, Јужна Кореја, Кина, Тајланд, Сингапур'
+    - name: Блиски исток
+      countries: 'УАЕ, Саудијска Арабија'
+    - name: Америка
+      countries: 'САД, Канада, Бразил, Мексико'
+    - name: Океанија
+      countries: 'Аустралија, Нови Зеланд'
+    - name: Африка
+      countries: 'Јужноафричка Република, Мароко'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'Спремни да постанете дистрибутер?'
+  subtitle: 'Пријавите се у наш дистрибутерски програм или преузмите наш информациони пакет за дистрибутере.'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'Пријавите се у дистрибутерски програм'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'Преузмите пакет за дистрибутере'
       href: '/resources/download-catalog/'
       variant: 'secondary'

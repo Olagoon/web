@@ -1,117 +1,123 @@
 meta:
-  title: 'Country Partners — One Country, One Official OLagoon Distributor | {SITE}'
-  description: 'Apply to become the official OLagoon distributor for your country. One authorized partner per market, territory protection, direct-factory margins, annual rebates, and a 10-module country partner support program for global pool distributors.'
+  title: 'Партнери по земљама — једна земља, један званични дистрибутер OLagoon-а | {SITE}'
+  description: 'Пријавите се и постаните званични дистрибутер OLagoon-а за своју земљу. Један овлашћени партнер по тржишту, заштита територије, марже директно из фабрике, годишњи бонуси и програм подршке партнерима од 10 модула за глобалне дистрибутере базена.'
   keywords:
-    - 'country partnership program'
-    - 'become a distributor'
-    - 'pool distributorship'
-    - 'one country one distributor'
-    - 'inflatable pool distributor'
-    - 'pool distribution'
-    - 'country partnership application'
+    - 'програм партнерства по земљама'
+    - 'постаните дистрибутер'
+    - 'дистрибутерство базена'
+    - 'једна земља један дистрибутер'
+    - 'дистрибутер базена на напухавање'
+    - 'дистрибуција базена'
+    - 'пријава за партнерство у земљи'
 hero:
-  tagline: 'Country Partnership'
-  title: 'One Country.<br />One Official OLagoon Distributor.'
-  subtitle: 'OLagoon appoints a single authorized country distributor for each approved market. Exclusive territory, dealer pricing with annual rebates, and a full distributor support program — in exchange for a signed agreement and a real commitment to build the market.'
+  tagline: 'Партнерство по земљама'
+  title: 'Једна земља.<br />Један званични дистрибутер OLagoon-а.'
+  subtitle: 'OLagoon именује јединог овлашћеног дистрибутера за свако одобрено тржиште. Ексклузивна територија, дилер цене с годишњим бонусима и комплетан програм подршке дистрибутерима — у замену за потписани споразум и стварну посвећеност изградњи тржишта.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Пријавите се за партнерство у својој земљи'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Find Your Local Distributor'
+    - text: 'Пронађите свог локалног дистрибутера'
       href: /distributor-program/
       variant: secondary
-    - text: 'Request Dealer Price List'
+    - text: 'Затражите ценовник за дилере'
       href: /contact/?subject=Dealer Price List
       variant: secondary
 stats:
   - value: '1'
-    label: 'Official distributor per country or region'
+    label: 'Званични дистрибутер по земљи или регији'
   - value: '100–300'
-    label: 'Minimum first order (Country / Regional)'
+    label: 'Минимална прва поруџбина (земља / регија)'
   - value: '50+'
-    label: 'Countries served globally'
+    label: 'Земаља опслужено глобално'
   - value: '12–16'
-    label: 'Weeks standard lead time (FOB Qingdao)'
+    label: 'Недеља стандардног рока испоруке (FOB Ћингдао)'
 features:
-  title: 'Why Partner With OLagoon'
-  subtitle: 'A one-country-one-distributor model with the support structure to make the territory pay. Exclusivity is earned and maintained — not a permanent right.'
+  title: 'Зашто постати партнер OLagoon-а'
+  subtitle: 'Модел једна земља – један дистрибутер са структуром подршке која територију чини исплативом. Ексклузивност се заслужује и одржава — није трајно право.'
   columns: 3
   items:
-    - title: 'Territory Exclusivity'
-      description: 'One authorized distributor per country or region. No parallel imports, no internal competition. Your investment builds your own moat.'
+    - title: 'Ексклузивност територије'
+      description: 'Један овлашћени дистрибутер по земљи или регији. Без паралелних увоза, без унутрашњег такмичења. Ваше улагање гради вашу сопствену предност.'
       icon: 'tabler:shield-check'
-    - title: 'Channel Conflict Protection'
-      description: 'Direct orders from your region are routed through you, and pricing protects your margin. OLagoon does not sell around its country partners.'
+    - title: 'Заштита од сукоба канала'
+      description: 'Директне поруџбине из ваше регије усмеравају се кроз вас, а цене штите вашу маржу. OLagoon не продаје иза леђа својим партнерима по земљама.'
       icon: 'tabler:users'
-    - title: 'Direct-Factory Margins & Rebates'
-      description: 'Dealer price list with rebates on committed volumes. No middlemen. FOB Qingdao shipping with full export documentation.'
+    - title: 'Марже из фабрике и бонуси'
+      description: 'Ценовник за дилере с бонусима на договорене обиме. Без посредника. Отпрема FOB Ћингдао с комплетном извозном документацијом.'
       icon: 'tabler:coins'
-    - title: '10-Module Partner Support Program'
-      description: 'Onboarding, go-to-market, training, marketing and joint market funding, spare parts and after-sales, warranty, ordering tools, and a partner portal — covered in your Distribution Agreement.'
+    - title: 'Програм подршке партнерима од 10 модула'
+      description: 'Увођење, излазак на тржиште, обуке, маркетинг и заједнички тржишни фондови, резервни делови и подршка након продаје, гаранција, алати за наручивање и портал за партнере — све покривено вашим Дистрибутивним споразумом.'
       icon: 'tabler:rocket'
-    - title: 'Marketing & Joint Market Funds'
-      description: 'Localized campaign assets, dealer POS materials, event kits, digital content in multiple languages, and co-marketing support for launch seasons.'
+    - title: 'Маркетинг и заједнички тржишни фондови'
+      description: 'Локализовани кампањски материјали, POS материјали за дилере, комплети за догађаје, дигитални садржај на више језика и подршка заједничког маркетинга током сезона изласка на тржиште.'
       icon: 'tabler:mood-smile'
-    - title: 'Product, Sales & Technical Training'
-      description: 'Structured onboarding sessions on product, sales, and technical knowledge, with updated materials as the range evolves.'
+    - title: 'Обуке о производима, продаји и техници'
+      description: 'Структурисане уводне сесије о производу, продаји и техничком знању, с ажурираним материјалима како се асортиман развија.'
       icon: 'tabler:presentation'
-    - title: 'Spare Parts & After-Sales Support'
-      description: 'Spare parts supply, warranty registration and claims handling, and product datasheets and manuals for your local service team.'
+    - title: 'Резервни делови и подршка након продаје'
+      description: 'Набавка резервних делова, регистрација гаранције и обрада захтева и технички листови производа и приручници за ваш локални сервисни тим.'
       icon: 'tabler:settings'
-    - title: 'Dedicated Account Manager & Partner Portal'
-      description: 'A personal distributor manager plus access to price lists, order status, and marketing resources through the OLagoon partner portal.'
+    - title: 'Наменски менаџер налога и портал за партнере'
+      description: 'Лични менаџер дистрибуције плус приступ ценовницима, статусу поруџбина и маркетиншким ресурсима путем партнер портала OLagoon-а.'
       icon: 'tabler:user-check'
 table:
-  title: 'Partnership Tiers, MOQ & Order Terms'
-  subtitle: 'Choose the tier that matches your market potential. All prices in USD, FOB Qingdao.'
-  caption: 'Sample and trial orders (5–30 units) carry no territorial protection. Country exclusivity applies only to signed Country / Regional Distributor agreements — it is maintained by first-order completion, annual purchase targets, local stock, after-sales capability, and continued market investment, and is not a permanent or perpetual right.'
+  title: 'Нивои партнерства, MOQ и услови поруџбине'
+  subtitle: 'Одаберите ниво који одговара потенцијалу вашег тржишта. Све цене у америчким доларима, FOB Ћингдао.'
+  caption: 'Поруџбине узорака и пробне поруџбине (5–30 јединица) немају заштиту територије. Ексклузивност за земљу важи само за потписане споразуме Дистрибутер земље / регије — одржава се довршетком прве поруџбине, годишњим циљевима набавке, локалним залихама, способношћу подршке након продаје и наставком улагања у тржиште те није трајно ни вечито право.'
   head:
-    - Program Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Ниво програма
+    - Минимална поруџбина (јединице)
+    - Рок испоруке
+    - Плаћање
   rows:
-    - [Sample / Product Evaluation, 5–10, 15–20 working days, 100% prepaid]
-    - [Trial Order, 10–30, 15–20 working days, 100% prepaid]
-    - [Authorized Dealer, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Country / Regional Distributor, 100–300, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [Custom & Private Label (standard), 50+, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Deep Custom (new molds, packaging), 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
-    - [Full Product Line Rights, '300–1,000', 10–14 weeks, 30% deposit / 70% before shipment]
+    - [Узорак / процена производа, 5–10, 15–20 радних дана, 100 % унапред]
+    - [Пробна поруџбина, 10–30, 15–20 радних дана, 100 % унапред]
+    - [Овлашћени дилер, 30–50, 12–16 недеља, 30 % аванс / 70 % пре отпреме]
+    - [Дистрибутер земље / регије, 100–300, 10–14 недеља, 30 % аванс / 70 % пре отпреме]
+    - [По мери и приватна марка (стандардно), 50+, 12–16 недеља, 30 % аванс / 70 % пре отпреме]
+    - [
+        Дубока прилагођавања (нови калупи,
+        паковање),
+        200+,
+        12–16 недеља + 15–20 дана израде алата,
+        30 % аванс / 70 % пре отпреме,
+      ]
+    - [Права на целу линију производа, '300–1.000', 10–14 недеља, 30 % аванс / 70 % пре отпреме]
 faqs:
-  title: 'Country Partnership — FAQ'
-  subtitle: 'The questions serious country partners ask before applying.'
+  title: 'Партнерство у земљи — често постављена питања'
+  subtitle: 'Питања која озбиљни партнери по земљама постављају пре пријаве.'
   items:
-    - title: 'What does one-country-one-distributor really mean?'
-      description: 'OLagoon appoints a single authorized distributor with exclusive rights for a defined territory. We do not sell from our global or regional channels into a protected country. Your territory ownership holds for as long as the Distribution Agreement is met.'
-    - title: 'Is the territory exclusive forever?'
-      description: 'No. Exclusivity is conditional, not perpetual. It is maintained through a signed Distribution Agreement, completion of your first order, annual purchase targets, local stock, after-sales capability, and continued market investment. If these are not met, the territory can be renegotiated or reassigned.'
-    - title: 'What is the minimum first order?'
-      description: 'Country and regional distributors start at 100–300 units; authorized dealers at 30–50 units; trial orders from 10–30 units let you validate the market first (trial and sample orders carry no territory protection). Custom and private-label programs follow separate MOQs listed in the tiers above.'
-    - title: 'What support is included in the 10-module support program?'
-      description: 'Tiers and qualification, territory protection, MOQ / pricing / annual rebates, inventory and order execution, marketing assets and joint market funds, product / sales / technical training, spare parts and after-sales, warranty registration, the partner portal, and product datasheets, marketing asset library, annual rebate schedule, and shipping and packing lists.'
-    - title: 'How does OLagoon protect me from channel conflict?'
-      description: 'Each territory has exactly one authorized distributor. Inquiries and direct orders from your region are routed through you, website forms are forwarded toward the local partner where one exists, and the global team only escalates when a partner does not respond.'
-    - title: 'What are the shipping and payment terms?'
-      description: 'Orders ship FOB Qingdao with full export documentation. Production orders are 30% deposit with 70% before shipment; trial and sample orders are prepaid. Production runs take 12–16 weeks at 50–100 units, 10–14 weeks at 300–1,000 units, and 8–12 weeks above 1,000 units; sample runs ship in 15–20 working days.'
-    - title: 'How do I apply?'
-      description: 'Send your application via the contact form with market details. We review market fit, retail presence, and logistics capability, then respond within 3 business days with next steps and a sample Distribution Agreement.'
+    - title: 'Шта модел једна земља – један дистрибутер заправо значи?'
+      description: 'OLagoon именује јединог овлашћеног дистрибутера с ексклузивним правима за одређену територију. Не продајемо из наших глобалних или регионалних канала у заштићену земљу. Власништво над територијом важи све док се испуњавају услови Дистрибутивног споразума.'
+    - title: 'Да ли је територија ексклузивна заувек?'
+      description: 'Не. Ексклузивност је условна, не вечна. Одржава се потписаним Дистрибутивним споразумом, довршетком ваше прве поруџбине, годишњим циљевима набавке, локалним залихама, способношћу подршке након продаје и наставком улагања у тржиште. Ако се ти услови не испуњавају, територија се може поново преговарати или доделити другоме.'
+    - title: 'Која је минимална прва поруџбина?'
+      description: 'Дистрибутери за земље и регије почињу од 100–300 јединица; овлашћени дилери од 30–50 јединица; пробне поруџбине од 10–30 јединица омогућавају вам да прво проверите тржиште (пробне поруџбине и поруџбине узорака немају заштиту територије). Програми по мери и приватне марке прате посебне MOQ наведене у нивоима горе.'
+    - title: 'Шта је укључено у програм подршке од 10 модула?'
+      description: 'Нивои и квалификација, заштита територије, MOQ / цене / годишњи бонуси, залихе и извршавање поруџбина, маркетиншки материјали и заједнички тржишни фондови, обуке о производима / продаји / техници, резервни делови и подршка након продаје, регистрација гаранције, портал за партнере те технички листови производа, библиотека маркетиншких материјала, распоред годишњих бонуса и отпремни и пакерски листови.'
+    - title: 'Како ме OLagoon штити од сукоба канала?'
+      description: 'Свака територија има тачно једног овлашћеног дистрибутера. Упити и директне поруџбине из ваше регије усмеравају се кроз вас, обрасци са веб-сајта прослеђују се локалном партнеру где он постоји, а глобални тим ескалира само када партнер не одговара.'
+    - title: 'Који су услови отпреме и плаћања?'
+      description: 'Поруџбине се отпремају FOB Ћингдао с комплетном извозном документацијом. Производне поруџбине: 30 % аванс и 70 % пре отпреме; пробне поруџбине и поруџбине узорака плаћају се унапред. Производне серије трају 12–16 недеља при 50–100 јединица, 10–14 недеља при 300–1.000 јединица и 8–12 недеља изнад 1.000 јединица; серије узорака отпремају се у 15–20 радних дана.'
+    - title: 'Како се пријавити?'
+      description: 'Пошаљите пријаву путем контакт обрасца с подацима о тржишту. Проценићемо подобност тржишта, малопродајну присутност и логистичке способности, а затим одговорити у року од 3 радна дана са следећим корацима и узорком Дистрибутивног споразума.'
 cta:
-  title: 'Own your market.'
-  subtitle: 'Apply for the OLagoon Country Partnership and get a response within 3 business days.'
+  title: 'Поседујте своје тржиште.'
+  subtitle: 'Пријавите се за партнерство OLagoon-а у својој земљи и добићете одговор у року од 3 радна дана.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Пријавите се за партнерство у својој земљи'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Download the Program Overview'
+    - text: 'Преузмите преглед програма'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Partner With'
-  sentence: 'OLagoon partners with established outdoor, garden, and leisure distributors who serve retail chains, rental operators, swim schools, resorts, and residential buyers with premium drop-stitch inflatable pools — and who commit to building the OLagoon brand in their country.'
+  tagline: 'С ким склапамо партнерства'
+  sentence: 'OLagoon склапа партнерства с етаблираним дистрибутерима аутдор, вртног и асортимана за слободно време који опслужују малопродајне ланце, оператере изнајмљивања, пливачке школе, ресорте и породичне купце премиум drop-stitch базенима на напухавање — и који се обавезују да граде марку OLagoon у својој земљи.'
   audiences:
-    - 'Pool & Outdoor Leisure Distributors'
-    - 'Outdoor & Sports Retail'
-    - 'Rental & Resort Operators'
-    - 'Swim & Aquatic Schools'
-    - 'Backyard Leisure Communities'
+    - 'Дистрибутери базена и аутдор опреме'
+    - 'Аутдор и спортска малопродаја'
+    - 'Оператери изнајмљивања и ресорта'
+    - 'Пливачке и водене школе'
+    - 'Заједнице дворишног одмора'

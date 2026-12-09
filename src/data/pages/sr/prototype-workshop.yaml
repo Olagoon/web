@@ -1,95 +1,95 @@
 meta:
-  title: 'Prototype Workshop — Full-Scale Pool Prototyping & Water Testing | {SITE}'
-  description: 'From CAD to backyard-ready pool in 8-12 weeks. Our Prototype Workshop builds, fits, and water-tests custom inflatable pools. Start your prototype project today.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Радионица за прототипове — израда прототипова базена у пуној размери и испитивање на води | {SITE}'
+  description: 'Од CAD-а до базена спремног за двориште за 8–12 недеља. Наша радионица за прототипове гради, опрема и испитује на води базене на надувавање по мери. Започните свој пројекат прототипа данас.'
+back_text: 'Назад на R&D центар'
+home_label: 'Почетна'
 
 hero:
   tagline: 'Lab 05'
-  title: 'Prototype Workshop'
-  subtitle: 'From CAD model to water-ready pool — built, fitted, and proven'
+  title: 'Радионица за прототипове'
+  subtitle: 'Од CAD модела до базена спремног за воду — изграђен, опремљен и доказан'
   image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-  image_alt: 'OLagoon prototype workshop pool fabrication'
+  image_alt: 'Израда базена у радионици за прототипове OLagoon'
 
-intro: 'A CAD model, no matter how detailed, cannot reveal how a pool will actually perform until it meets the water. That is why our Prototype Workshop is designed to translate engineering data into a physical, water-ready pool as quickly and accurately as possible. Every new OLagoon model — and every significant custom build — passes through this workshop before the production tooling is committed.'
+intro: 'CAD модел, ма колико био детаљан, не може открити како ће се базен стварно понашати док не сретне воду. Зато је наша радионица за прототипове дизајнирана да инжењерске податке преведе у физички базен спреман за воду што брже и прецизније. Сваки нови модел OLagoon — и свака значајна израда по мери — пролази кроз ову радионицу пре него што се пређе на производне калупе.'
 
 content_html: |
-  <h2>Where design becomes reality</h2>
-  <p>The workshop is fully equipped for simultaneous fabrication of walls, floor, and fittings. This parallel-workflow approach cuts prototype lead time to 8-12 weeks from engineering release, compared to the industry norm of 16-20 weeks. When your application demands a specialised solution, we can move from concept to full-water validation in under three months.</p>
+  <h2>Где дизајн постаје стварност</h2>
+  <p>Радионица је у потпуности опремљена за истовремену израду зидова, подова и опреме. Овај приступ паралелног тока рада скраћује рок израде прототипа на 8–12 недеља од инжењерског одобрења, у поређењу са индустријским стандардом од 16–20 недеља. Када ваша примена захтева специјализовано решење, од концепта до пуне провере на води можемо стићи за мање од три месеца.</p>
 
-  <h2>Workshop capabilities</h2>
+  <h2>Могућности радионице</h2>
   <table>
-    <thead><tr><th>Workstation</th><th>Equipment</th><th>Purpose</th></tr></thead>
+    <thead><tr><th>Радна станица</th><th>Опрема</th><th>Намена</th></tr></thead>
     <tbody>
-      <tr><td>Wall &amp; floor fabrication</td><td>CNC fabric cutter, heat-lamination press, drop-stitch core preparation station</td><td>Full-scale wall and floor production in all three construction types</td></tr>
-      <tr><td>Seam band &amp; chamber assembly</td><td>RF welding press, hot-air tacking station, inflation test jig</td><td>Fabrication of full-size seam band and chamber assemblies with all baffles and valves</td></tr>
-      <tr><td>Fitting &amp; assembly</td><td>Handle and D-ring welding fixtures, valve installation jigs, accessory bonding station</td><td>Complete outfitting: handles, D-rings, valves, drain fittings, accessories</td></tr>
-      <tr><td>Instrumentation bay</td><td>GPS speed sensor, pressure transducers, accelerometers, thermocouple array, data-logger</td><td>Water-test instrumentation installation and calibration</td></tr>
+      <tr><td>Израда зидова и подова</td><td>CNC машина за сечење ткане материје, топла ламинациона преса, станица за припрему drop-stitch језгара</td><td>Производња зидова и подова у пуној размери у све три врсте конструкције</td></tr>
+      <tr><td>Монтажа трака шавова и комора</td><td>RF преса за заваривање, станица за причвршћивање топлим ваздухом, испитни уређај за надувавање</td><td>Израда трака шавова и склапова комора у пуној величини са свим преградама и вентилима</td></tr>
+      <tr><td>Опремање и монтажа</td><td>Уређаји за заваривање ручки и D-прстенова, алати за уградњу вентила, станица за лепљење опреме</td><td>Комплетно опремање: ручке, D-прстенови, вентили, дренажни прикључци, опрема</td></tr>
+      <tr><td>Инструментацијски залив</td><td>GPS сензор брзине, притисни претварачи, акцелерометри, низ термопарова, бележник података</td><td>Инсталација и калибрација инструментације за испитивање на води</td></tr>
     </tbody>
   </table>
 
-  <h2>The prototype journey — step by step</h2>
+  <h2>Пут прототипа — корак по корак</h2>
   <ol>
-    <li><strong>Engineering handover</strong> — The design package (3D model, FEA report, bill of materials, layup schedule) is formally reviewed by the workshop lead and the project engineer. Any manufacturing concerns are flagged and resolved before cutting begins.</li>
-    <li><strong>Wall &amp; floor production</strong> — The walls and floor are built according to the engineering specification. For single-layer construction: the drop-stitch core is laminated with the specified PVC skin. For double-layer construction: the additional skin is applied over the base laminate before the pattern is cut. For fused construction: the lamination parameters are loaded from the approved process sheet and verified on a first-off coupon.</li>
-    <li><strong>Seam band fabrication</strong> — Fabric is cut using CNC-pattern templates, then RF-welded into full-size seam bands and chambers. Each chamber is inflated to test pressure and left for 24 h for initial stabilisation.</li>
-    <li><strong>Assembly &amp; fitting</strong> — Walls and floor are mated. Handles and D-rings are fitted, drain fittings and carry handles are installed, the inflation valve is torqued in, and the seam bands are aligned.</li>
-    <li><strong>Static tests</strong> — Before the pool is filled, it undergoes: structural check (full water load + 30 % reserve), chamber pressure-hold test, valve leak-down test, handle and mount pull-test.</li>
-    <li><strong>Water trial programme</strong> — 20 hours of in-water testing, detailed below.</li>
-    <li><strong>Prototype review</strong> — A formal sign-off meeting is held with engineering, production, and quality teams. Any required design changes are documented and incorporated into the production release.</li>
+    <li><strong>Инжењерска предаја</strong> — Дизајнерски пакет (3D модел, FEA извештај, списак материјала, распоред слојева) формално прегледавају вођа радионице и пројектни инжењер. Све производне недоумице обележавају се и решавају пре почетка сечења.</li>
+    <li><strong>Производња зидова и подова</strong> — Зидови и подови граде се према инжењерској спецификацији. За једнослојну конструкцију: drop-stitch језгро ламинира се спецификованим PVC слојем. За двослојну конструкцију: додатни слој наноси се на основни ламинат пре сечења облика. За фузијску конструкцију: параметри ламинације учитавају се из одобреног технолошког листа и проверавају на првом узорку.</li>
+    <li><strong>Израда трака шавова</strong> — Тканина се сеце помоћу CNC предложака образаца, затим RF заварује у траке шавова и коморе у пуној величини. Свака комора надувава се на испитни притисак и оставља 24 h за почетну стабилизацију.</li>
+    <li><strong>Монтажа и опремање</strong> — Зидови и подови спајају се. Ручке и D-прстенови се уграђују, дренажни прикључци и ручке за ношење инсталирају, вентил за надувавање притегне, а траке шавова поравнају.</li>
+    <li><strong>Статичка испитивања</strong> — Пре пуњења базена спроводе се: структурна провера (пуно оптерећење водом + 30 % резерва), испитивање држања притиска комора, испитивање цурења вентила, испитивање извлачења ручки и носача.</li>
+    <li><strong>Програм испитивања на води</strong> — 20 сати испитивања у води, детаљно ниже.</li>
+    <li><strong>Преглед прототипа</strong> — Одржава се формални састанак одобрења са инжењерским, производним тимовима и тимовима за квалитет. Све потребне измене дизајна документују се и уграђују у производно одобрење.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-Hour Water Trial Programme — Test Schedule</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-часовни програм испитивања на води — распоред тестирања</p>
     <div class="space-y-2 text-sm">
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">First fill — inflation check, wall alignment, and top-edge rigidity check</span>
+        <span class="flex-1">Прво пуњење — провера надувавања, поравнање зидова и провера крутости горње ивице</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">4 h</span>
-        <span class="flex-1">Pressure trial — full-pressure hold, top-edge firmness, and sustained rigidity at 3 checkpoints</span>
+        <span class="flex-1">Испитивање притиском — држање пуног притиска, чврстоћа горње ивице и трајна крутост у 3 контролне тачке</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Stability test — wall rigidity, floor firmness, and seating comfort under full load</span>
+        <span class="flex-1">Тест стабилности — крутост зидова, чврстоћа подова и удобност седења при пуном оптерећењу</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Edge-load test — seated load at four points along the top edge; deflection measured at the wall</span>
+        <span class="flex-1">Тест оптерећења ивице — оптерећење седењем у четири тачке дуж горње ивице; прогиб мери се на зиду</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Uneven-load test — offset load with 4 occupants of varying weight at the wall edge</span>
+        <span class="flex-1">Тест неуједначеног оптерећења — померено оптерећење са 4 корисника различите тежине на ивици зида</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Endurance run — 3 h continuous filtration cycle; monitoring of chamber pressure, wall temperature, and seam condition</span>
+        <span class="flex-1">Испитивање издржљивости — 3 h непрекидног циклуса филтрације; праћење притиска комора, температуре зидова и стања шавова</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">Final inspection — post-trial inspection of all components, tighten/check all fasteners, document findings</span>
+        <span class="flex-1">Завршни преглед — преглед свих компоненти након испитивања, притезање/провера свих причвршћивача, документовање налаза</span>
       </div>
     </div>
   </div>
 
-  <h2>Custom prototyping for unique applications</h2>
-  <p>The Prototype Workshop is where we solve the problems that standard production pools cannot address. Recent examples include:</p>
+  <h2>Израда прототипова по мери за јединствене примене</h2>
+  <p>Радионица за прототипове место је где решавамо проблеме које стандардни производни базени не могу да реше. Скорашњи примери:</p>
   <ul>
-    <li>A rapid-deploy training pool for a fire-and-rescue academy, requiring integrated grab handles, reinforced entry points, and a heavy-duty floor for daily training drills — all prototyped, fitted, and tested at our facility.</li>
-    <li>A mobile therapy pool for a sports rehabilitation clinic, with a chiller-compatible circulation system, sealed equipment ports, and an insulated double-layer wall designed to hold temperature.</li>
-    <li>A compact family pool for a resort chain, where the prototype was used to validate stability, seating comfort, and durability under daily guest use before the client committed to a fleet of twelve.</li>
+    <li>Базен за брзу примену у обуци за академију ватрогасно-спасилачке службе, са интегрисаним ручкама за хватање, ојачаним тачкама улаза и подом за свакодневне вежбе обуке — све израђено, опремљено и тестирано у нашем објекту.</li>
+    <li>Мобилни терапијски базен за спортску рехабилитациону клинику, са циркулационим системом компатибилним са расхладним уређајем, запечаћеним прикључцима за опрему и изолованим двослојним зидом дизајнираним да задржи температуру.</li>
+    <li>Компактни породични базен за ланац одмаралишта, где је прототип коришћен за проверу стабилности, удобности седења и трајности при свакодневној употреби гостију пре него што се клијент обавезао на флоту од дванаест комада.</li>
   </ul>
 
-  <h2>Our prototyping team</h2>
-  <p>The workshop is staffed by eight multi-skilled fabrication technicians, each cross-trained in at least two of the three core disciplines (walls, chambers, fittings). The team lead is a master fabricator with 16 years of experience spanning custom one-off builds to production series. Every prototype is assigned a dedicated project engineer who serves as the single point of contact for the client throughout the build and trial process.</p>
+  <h2>Наш тим за прототипове</h2>
+  <p>У радионици ради осам вишеструко квалификованих техничара израде, од којих је сваки додатно обучен у најмање две од три основне дисциплине (зидови, коморе, опрема). Вођа тима мајстор је израде са 16 година искуства — од једнократних израда по мери до производних серија. Сваки прототип добија посвећеног пројектног инжењера који је једина контакт тачка за клијента током целе израде и испитивања.</p>
 
-  <h2>Client involvement</h2>
-  <p>We actively encourage our clients to attend key milestones during the prototype build — particularly the initial fit-out review and the water trial. Your operational feedback during these stages is invaluable in fine-tuning the pool before it enters production. We do not build in a vacuum; we build in partnership with you.</p>
-  <p>The 20-hour water trial is also an opportunity for your team to familiarise themselves with the pool's operation, layout, and maintenance requirements, ensuring a smooth transition to service when the production pools are delivered.</p>
+  <h2>Укљученост клијента</h2>
+  <p>Активно подстичемо наше клијенте да присуствују кључним фазама током израде прототипа — посебно почетном прегледу опремања и испитивању на води. Ваше оперативне повратне информације у тим фазама непроцењиве су за фино подешавање базена пре уласка у производњу. Не градимо у вакууму; градимо у партнерству са вама.</p>
+  <p>20-часовно испитивање на води такође је прилика да се ваш тим упозна са радом, распоредом и захтевима одржавања базена, чиме се обезбеђује глатак прелазак у употребу када стигну производни базени.</p>
 
 cta:
-  title: 'Start your prototype project'
-  subtitle: 'Tell us about the pool you need and we will propose a prototype development plan.'
-  button_text: 'Contact our prototyping team'
+  title: 'Започните свој пројекат прототипа'
+  subtitle: 'Реците нам који базен вам треба и предложићемо план развоја прототипа.'
+  button_text: 'Контактирајте наш тим за прототипове'
   button_link: /contact/

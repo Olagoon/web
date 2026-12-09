@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'Матрица B2B решења за клијенте | {SITE}'
+  description: 'Комплетна OLagoon матрица B2B решења за клијенте која обухвата 12 врста купаца — од оснивача аутдор стартапа до оператера летњих кампова.'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: B2B решења за клијенте
+  title: '12 B2B решења<br />усаглашених са вашим пословањем'
+  subtitle: 'Од оснивача стартапа до глобалних дистрибутера — пронађите управо оно OLagoon решење дизајнирано за ваш пословни модел, индустрију и циљеве.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: Фабрика и производни погон OLagoon
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: Матрица решења за клијенте
+  subtitle: 'Свака врста купца, његова основна потреба и страница OLagoon решења дизајнирана управо за њу.'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: Оснивач аутдор стартапа
+      need: Изградња бренда
+      solutionPage: Изградите свој бренд базена
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: Менаџер постојећег аутдор бренда
+      need: Ширење аутдор бренда
+      solutionPage: Проширите портфељ аутдор бренда
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: Предузетник у е-трговини
+      need: Раст у е-трговини
+      solutionPage: Развој бренда базена за е-трговину
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: Оператер велнес и спа центра
+      need: Велнес програми
+      solutionPage: Велнес и спа базенски програм
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: Оператер изнајмљивања и догађаја
+      need: Пословање изнајмљивања
+      solutionPage: Трајна флота базена за изнајмљивање
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: Оператер ресорта и хотела
+      need: Садржаји за госте
+      solutionPage: Ресорт пакет базена
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: Пливачка школа и акватички програм
+      need: Тренинг и едукација
+      solutionPage: Базенски програм за пливачке школе
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: Оператер луксузних вила и изнајмљивања за одмор
+      need: Премијум доживљај гостију
+      solutionPage: Луксузни пакет базена за виле
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: Купац малопродајног ланца
+      need: Малопродајни канал
+      solutionPage: Малопродајни програм приватне марке
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: Регионални дистрибутер и партнер у ланцу снабдевања
+      need: Регионална дистрибуција
+      solutionPage: Регионални OEM партнер у ланцу снабдевања
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: Агенција за корпоративне догађаје и активације
+      need: Корпоративни догађаји
+      solutionPage: Пакет базена за корпоративне догађаје
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: Оператер летњих кампова и програма за младе
+      need: Програми за младе
+      solutionPage: Пакет базена за летње кампове
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: 'Нисте сигурни које решење одговара вашем пословању?'
+  subtitle: 'Опишите свој пројекат нашем B2B тиму и препоручићемо праву конфигурацију и цене.'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: Разговарајте са нашим B2B тимом
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: Преузмите каталог
       href: /resources/download-catalog/
