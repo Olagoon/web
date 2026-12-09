@@ -1,68 +1,68 @@
 meta:
-  title: 'Quality Lab — Testing & Quality Assurance | {SITE}'
-  description: 'Independent quality lab with ISO 9001 processes at OLagoon: every unit tested before shipment to guarantee inflatable pools quality.'
+  title: 'Laboratorij kakovosti — preizkušanje in zagotavljanje kakovosti | {SITE}'
+  description: 'Neodvisen laboratorij kakovosti s procesi ISO 9001 pri OLagoonu: vsaka enota preizkušena pred odpošiljanjem za zagotavljanje kakovosti napihljivih bazenov.'
   keywords:
-    - 'pool quality control'
-    - 'inflatable pool testing lab'
-    - 'iso 9001 pool factory'
-    - 'inflatable pools quality'
+    - 'kontrola kakovosti bazenov'
+    - 'preizkuševalni laboratorij napihljivih bazenov'
+    - 'iso 9001 tovarna bazenov'
+    - 'kakovost napihljivih bazenov'
 hero:
-  tagline: Quality Control Laboratory
-  title: Testing Laboratory & Quality Assurance
-  subtitle: Independent quality lab with ISO 9001 processes — every unit tested before shipment
+  tagline: Laboratorij kontrole kakovosti
+  title: Preizkuševalni laboratorij in zagotavljanje kakovosti
+  subtitle: Neodvisen laboratorij kakovosti s procesi ISO 9001 — vsaka enota preizkušena pred odpošiljanjem
 
-intro: OLagoon operates a dedicated quality control laboratory that operates independently from production. Every batch of raw material and every finished pool passes through documented inspection protocols before release. Our QC team reports directly to management, ensuring impartial quality decisions.
+intro: OLagoon upravlja namenski laboratorij kontrole kakovosti, ki deluje neodvisno od proizvodnje. Vsaka serija surovine in vsak dokončan bazen pred sprostitvijo preide skozi dokumentirane protokole pregledov. Naša QC ekipa poroča neposredno vodstvu, kar zagotavlja nepristrane odločitve o kakovosti.
 
 highlights:
-  - value: 100%
-    label: Units pressure-tested
-    detail: Every chamber, every pool
+  - value: 100 %
+    label: Enot preizkušenih pod tlakom
+    detail: Vsaka komora, vsak bazen
   - value: 24–48 h
-    label: Air retention test duration
-    detail: At full rated pressure
-  - value: '&lt;5%'
-    label: Max allowed pressure drop
-    detail: Over the 24–48 hour hold period
-  - value: AQL 2.5
-    label: Major defect threshold
-    detail: Per ISO 2859 sampling
+    label: Trajanje preizkusa zadrževanja zraka
+    detail: Pri polnem nazivnem tlaku
+  - value: '&lt;5 %'
+    label: Največji dovoljeni padec tlaka
+    detail: V 24–48-urnem obdobju držanja
+  - value: AQL 2,5
+    label: Prag glavnih napak
+    detail: Po vzorčenju ISO 2859
 
 test_procedures:
-  - title: Raw Material Inspection
-    description: Every incoming batch of PVC, drop-stitch fabric, and hardware is tested before acceptance. Tensile strength (ASTM D751), tear resistance (ISO 4674), and UV resistance are verified. Non-conforming materials are quarantined and returned.
+  - title: Kontrola surovin
+    description: Vsaka prispela serija PVC, drop-stitch tkanine in okovja se pred sprejemom preizkusi. Preverijo se natezna trdnost (ASTM D751), odpornost na trganje (ISO 4674) in UV odpornost. Neustrezni materiali gredo v karanteno in se vrnejo.
     standards:
-      - ASTM D751 (tensile)
-      - ISO 4674 (tear)
+      - ASTM D751 (natezno)
+      - ISO 4674 (trganje)
       - ISO 4892 (UV)
-  - title: In-Process QC Checkpoints
-    description: Production operators perform self-inspection at each stage. QC auditors conduct random sampling throughout the shift. Weld peel tests are performed every 50 units. Dimensional checks happen every 20th panel.
+  - title: QC kontrolne točke v procesu
+    description: Proizvodni operaterji v vsaki fazi izvajajo samokontrolo. QC revizorji med izmeno izvajajo naključno vzorčenje. Preizkusi lupljenja varov se izvajajo vsakih 50 enot. Dimenzijske preverbe se opravijo na vsakem 20. panelu.
     standards:
-      - ASTM D751 (peel)
-      - Internal 100-point checklist
-      - ISO 2859 sampling
-  - title: 24–48 Hour Air Retention Test
-    description: Every wall chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure sensors log continuously with temperature compensation. Any chamber exceeding 5% pressure drop triggers automatic batch re-inspection.
+      - ASTM D751 (lupljenje)
+      - Interni kontrolni seznam s 100 točkami
+      - Vzorčenje ISO 2859
+  - title: Preizkus zadrževanja zraka 24–48 ur
+    description: Vsaka komora stene se napihne na poln nazivni tlak in se drži 24–48 ur. Senzorji tlaka neprestano zapisujejo s kompenzacijo temperature. Vsaka komora s padcem tlaka večjim od 5 % sproži samodejni ponovni pregled celotne serije.
     standards:
       - EN 16582-1
       - EN 16582-3
-  - title: Load & Balance Testing
-    description: Completed pools are tested at maximum rated capacity for stability and rigidity. Each pool undergoes water testing before final inspection approval.
+  - title: Preizkušanje obremenitve in ravnovesja
+    description: Dokončani bazeni se preizkusijo pri največji nazivni zmogljivosti na stabilnost in togost. Vsak bazen pred odobritvijo končnega pregleda opravi preizkus z vodo.
     standards:
       - EN 16582-3
       - ASTM F2666-26
 
 equipment:
-  - name: Universal Testing Machine (tensile)
-    spec: 5 kN, ASTM D751 compliant
-  - name: Pressure Decay Tester
-    spec: Multi-channel, 0–50 psi, datalogging
-  - name: UV Weathering Chamber
-    spec: ISO 4892, 1,000 h cycles
-  - name: Thickness Gauge (digital)
-    spec: 0.01 mm resolution
-  - name: Peel Tester (weld)
-    spec: Motorized, 50 N capacity
-  - name: Temperature Chamber
-    spec: -40 °C to +100 °C
-  - name: Leak Detection Tank
-    spec: 6 m × 2 m, illuminated
+  - name: Univerzalni preizkuševalni stroj (natezni)
+    spec: 5 kN, v skladu z ASTM D751
+  - name: Naprava za preizkus padca tlaka
+    spec: Večkanalna, 0–50 psi, beleženje podatkov
+  - name: UV vremenska komora
+    spec: ISO 4892, cikli 1.000 h
+  - name: Merilnik debeline (digitalni)
+    spec: Ločljivost 0,01 mm
+  - name: Preizkuševalnik lupljenja (vari)
+    spec: Motoriziran, zmogljivost 50 N
+  - name: Temperaturna komora
+    spec: -40 °C do +100 °C
+  - name: Zbiralnik za odkrivanje napak
+    spec: 6 m × 2 m, osvetljen

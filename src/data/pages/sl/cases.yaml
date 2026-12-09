@@ -1,96 +1,96 @@
 meta:
-  title: 'Case Studies — Pool Partnership & OEM Projects | {SITE}'
-  description: 'Real projects, real results: resort pool programs, private label lines, dealer distribution, and community pools. See how OLagoon supports its partners.'
+  title: 'Študije primerov — partnerstva in projekti OEM na področju bazenov | {SITE}'
+  description: 'Resnični projekti, resnični rezultati: resort bazenski programi, private-label linije, distribucija prek trgovcev in bazeni za skupnost. Poglejte, kako OLagoon podpira svoje partnerje.'
   keywords:
-    - 'pool case studies'
-    - 'inflatable pool partnership projects'
-    - 'drop stitch pool brand references'
-    - 'OEM pool project examples'
+    - 'študije primerov bazenov'
+    - 'partnerski projekti napihljivih bazenov'
+    - 'reference znamk drop-stitch bazenov'
+    - 'primeri OEM projektov bazenov'
 hero:
-  tagline: Case Studies
-  title: 'Real Projects, Real Results<br />— OLagoon in Action'
-  subtitle: 'See how OLagoon partners with dealers, brands, and operators worldwide to deliver drop-stitch pool solutions for every application.'
+  tagline: Študije primerov
+  title: 'Resnični projekti, resnični rezultati<br />— OLagoon v akciji'
+  subtitle: 'Poglejte, kako OLagoon sodeluje s trgovci, znamkami in upravniki po vsem svetu in dostavlja drop-stitch rešitve bazenov za vsako uporabo.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon case studies — custom pool manufacturing projects
+    alt: Študije primerov OLagoon — projekti proizvodnje bazenov po meri
 features3_cases:
-  tagline: Featured Cases
-  title: 'Custom Solutions<br />For Real Challenges'
+  tagline: Izpostavljeni primeri
+  title: 'Rešitve po meri<br />za resnične izzive'
   isBeforeContent: false
   columns: 3
   items:
-    - title: Caribbean Resort Pool Program
+    - title: Resort bazenski program na Karibih
       customer: Paradise Island Resorts Ltd
-      country: Bahamas
-      industry: Hospitality & Resort Operations
-      challenge: 'Luxury resort wanted to add guest swimming capacity without a construction project. Needed 12 pools across three properties, custom resort branding, matched filtration, and delivery before peak season — all within 60 days.'
-      solution: 'Produced 12 Family Oasis pools with custom resort graphics, 8 sand filter pumps, thermal covers, and entry steps. Each pool was pressure-tested and branded with the customer livery. All units shipped from Qingdao within 55 days.'
-      product: Family Oasis Resort Package
-      results: 'All 12 pools delivered on time for peak season. Pools have been in daily operation for 18+ months with zero material failures. The resort ordered 6 additional units in year two.'
+      country: Bahami
+      industry: Gostinstvo in poslovanje resortov
+      challenge: 'Luksuzni resort je želel povečati kapaciteto kopanja za goste brez gradbenega projekta. Potreboval je 12 bazenov v treh objektih, resort označevanje po meri, usklajeno filtracijo in dostavo pred vrhuncem sezone — vse v 60 dneh.'
+      solution: 'Izdelali smo 12 bazenov Family Oasis z resort grafiko po meri, 8 peščenimi filtrnimi črpalkami, toplotnimi pokrivali in vhodnimi stopnicami. Vsak bazen je bil preizkušen pod tlakom in označen z grafiko stranke. Vse enote so bile iz Qingdaoa odposlane v 55 dneh.'
+      product: Resort paket Family Oasis
+      results: 'Vseh 12 bazenov je bilo dostavljenih pravočasno za vrhunec sezone. Bazeni so v vsakodnevni uporabi 18+ mesecev brez ene same okvare materiala. Resort je v drugem letu naročil 6 dodatnih enot.'
       image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-      quote: 'The Family Oasis pools became our most requested guest amenity. Setup took minutes, water care is simple, and the resort branding looks fantastic.'
+      quote: 'Bazeni Family Oasis so postali naša najbolj iskana ponudba za goste. Postavitev je trajala nekaj minut, nega vode je preprosta, resort označevanje pa izgleda fantastično.'
       icon: tabler:beach
-    - title: Australian Distributor Private-Label Program
+    - title: Private-label program avstralskega distributerja
       customer: Pacific Leisure Pty Ltd
-      country: Australia
-      industry: Private Label & Distribution
-      challenge: 'Australian distributor needed a private-label pool range at competitive pricing to compete with direct-to-consumer imports. Required models covering plunge, family, and lounge segments, with custom graphics, retail packaging, and drop-ship fulfillment.'
-      solution: 'Developed a 3-model private-label line (2 m plunge, 3 m family, 5 m lounge) with exclusive Australian graphics package. Custom retail packaging with QR codes linking to setup videos. Drop-ship logistics configured from Qingdao direct to Australian retail stores.'
-      product: Custom Pool Line (3 models)
-      results: 'Concept to first shipment in 90 days. Retail sell-through rate of 85% in first season. Distributor expanded the partnership with accessory SKUs in year two.'
+      country: Avstralija
+      industry: Private label in distribucija
+      challenge: 'Avstralski distributer je potreboval private-label linijo bazenov po konkurenčnih cenah za spopad z neposrednim uvozom. Zahteval je modele, ki pokrivajo segmente potopitvenih, družinskih in ležalniških bazenov, z grafiko po meri, maloprodajnim pakiranjem in drop-ship dostavo.'
+      solution: 'Razvili smo private-label linijo treh modelov (2 m potopitveni, 3 m družinski, 5 m ležalniški) z ekskluzivnim avstralskim grafičnim paketom. Maloprodajno pakiranje po meri s QR-kodami, ki vodijo do videoposnetkov za postavitev. Drop-ship logistika nastavljena iz Qingdaoa neposredno v avstralske trgovine.'
+      product: Linija bazenov po meri (3 modeli)
+      results: 'Od koncepta do prve pošiljke v 90 dneh. Maloprodajna prodaja 85 % v prvi sezoni. Distributer je v drugem letu razširil partnerstvo z SKU dodatkov.'
       image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-      quote: 'OLagoon delivered a complete pool line in 90 days — from initial design to retail floor. The quality matches brands selling at twice the price point.'
+      quote: 'OLagoon je v 90 dneh dostavil celotno linijo bazenov — od prvega oblikovanja do maloprodajne police. Kakovost ustreza znamkam, ki se prodajajo po dvakrat višji ceni.'
       icon: tabler:currency-dollar
-    - title: US Community Pool Program
+    - title: Program bazenov za skupnost v ZDA
       customer: Riverside Parks & Recreation
-      country: United States
-      industry: Municipal & Community Programs
-      challenge: 'City parks department needed seasonal swimming capacity for three neighborhood parks without permanent pool construction budgets. Required durable pools, easy staff setup, and ADA-considerate entry options for public programs.'
-      solution: 'Supplied 6 Grand Lagoon pools with sand filter pumps, ground mats, entry steps, and thermal covers. High-visibility safety graphics, reinforced construction, and staff training materials were included with each unit.'
-      product: Grand Lagoon Community Package
-      results: 'Pools deployed across 3 parks for two seasons. Operating in sustained heat and heavy public use with no degradation. Summer program attendance doubled.'
+      country: Združene države
+      industry: Občinski in skupnostni programi
+      challenge: 'Mestni oddelek za parke je potreboval sezonsko kapaciteto kopanja za tri mestne parke brez proračuna za gradnjo trajnih bazenov. Potrebovali so vzdržljive bazene, enostavno postavitev s strani osebja in vhode, ki upoštevajo dostopnost za javne programe.'
+      solution: 'Dobavili smo 6 bazenov Grand Lagoon s peščenimi filtrnimi črpalkami, podlogami, vhodnimi stopnicami in toplotnimi pokrivali. Uz vsako enoto je bila vključena izrazito vidna varnostna grafika, ojačana konstrukcija in materiali za usposabljanje osebja.'
+      product: Paket Grand Lagoon za skupnost
+      results: 'Bazeni postavljeni v 3 parkih dve sezoni. V uporabi pri stalni vročini in intenzivni javni uporabi brez propadanja. Obisk poletnega programa se je podvojil.'
       image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-      quote: 'The Grand Lagoon pools survived two summers of daily public use with only routine water care. Our staff can set one up in under 30 minutes.'
+      quote: 'Bazeni Grand Lagoon so preživeli dve poleti vsakodnevne javne uporabe z le redno nego vode. Naše osebje enega postavi v manj kot 30 minutah.'
       icon: tabler:building-community
-    - title: European White-Label Partnership
+    - title: Evropsko white-label partnerstvo
       customer: NordPool Equipment BV
-      country: Netherlands
-      industry: White Label & Brand Licensing
-      challenge: 'Established European outdoor brand wanted to enter the backyard pool market without investing in manufacturing. Needed a white-label partner capable of producing a 3-model pool line with private branding, CE documentation, and exclusive EU distribution rights.'
-      solution: 'Established white-label manufacturing agreement for a 3-model line. Each model branded with customer logos and color scheme. CE certification documentation prepared per model. Exclusive EU distribution rights granted with minimum order commitments.'
-      product: Custom Pool Line (3 models)
-      results: 'Multi-year agreement signed. First production run of 50 units shipped within 75 days. Brand launched at a major trade show with positive dealer reception.'
+      country: Nizozemska
+      industry: White label in licenciranje znamke
+      challenge: 'Uveljavljena evropska outdoor znamka je želela vstopiti na trg bazenov za vrtove brez naložb v proizvodnjo. Potrebovala je white-label partnerja, sposobnega izdelati linijo treh modelov bazenov z zasebnim označevanjem, dokumentacijo CE in ekskluzivnimi pravicami distribucije za EU.'
+      solution: 'Sklenili smo white-label proizvodni sporazum za linijo treh modelov. Vsak model je označen z logotipi in barvno shemo stranke. Certifikacijska dokumentacija CE pripravljena za vsak model. Ekskluzivne pravice distribucije za EU podeljene z obveznostmi minimalnih naročil.'
+      product: Linija bazenov po meri (3 modeli)
+      results: 'Podpisan večletni sporazum. Prva proizvodna serija 50 enot dostavljena v 75 dneh. Znamka predstavljena na velikem sejmu s pozitivnim sprejemom pri trgovcih.'
       image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-      quote: 'Working with OLagoon allowed us to enter the pool market without building a factory — they delivered a complete turnkey solution with CE documentation and dealer support.'
+      quote: 'Sodelovanje z OLagoonom nam je omogočilo vstop na trg bazenov brez gradnje tovarne — dostavili so celovito rešitev ključ v roke z dokumentacijo CE in podporo trgovcem.'
       icon: tabler:building
-    - title: Holiday Park Rental Fleet
+    - title: Najemna flota bazenov v počitniškem parku
       customer: SunnyFields Holiday Parks
-      country: France
-      industry: Tourism & Rental Operations
-      challenge: 'Chain of 5 holiday parks wanted to offer pool rentals to guests at campsites without permanent infrastructure. Needed a durable fleet with fast turnover, simple water care, and compact off-season storage.'
-      solution: 'Produced a 15-pool fleet of Compact Plunge and Family Oasis models with matched filtration, quick-drain valve configurations, and shared spare-parts kits. Staff training covered setup, water care, and turnover procedures.'
-      product: Rental Fleet (15 units)
-      results: 'Fleet launched across 5 parks in spring. Rental utilization reached 70% in the first season. Pools stack in a storage room over winter with zero winterization cost.'
+      country: Francija
+      industry: Turizem in najemne dejavnosti
+      challenge: 'Veriga 5 počitniških parkov je želela gostom ponuditi najem bazenov v kampih brez trajne infrastrukture. Potrebovala je vzdržljivo floto s hitrim menjavanjem, enostavno nego vode in kompaktnim shranjevanjem izven sezone.'
+      solution: 'Izdelali smo floto 15 bazenov iz modelov Compact Plunge in Family Oasis z usklajeno filtracijo, konfiguracijo ventilov za hitro praznjenje in skupnimi kompleti rezervnih delov. Usposabljanje osebja je zajemalo postavitev, nego vode in postopke menjavanja.'
+      product: Najemna flota (15 enot)
+      results: 'Flota zagnana v 5 parkih spomladi. Izkoristek najema je v prvi sezoni dosegel 70 %. Bazeni se pozimi zložijo v skladiščnem prostoru brez stroškov zimskoga konzerviranja.'
       image: 'https://assets.olagoon.com/images/olagoon/products/compact-plunge.webp'
-      quote: 'The complete package approach meant we received everything we needed in one shipment — pools, filters, and spares, all branded and ready for guests.'
+      quote: 'Pristop celovitega paketa je pomenil, da smo v eni pošiljki prejeli vse, kar smo potrebovali — bazene, filtre in rezervne dele, vse z znamko in pripravljeno za goste.'
       icon: tabler:sun
-    - title: US Retail Chain Rollout
+    - title: Predstavitev v maloprodajni verigi v ZDA
       customer: GreatOutdoors Retail Co.
-      country: United States
-      industry: Retail & Distribution
-      challenge: 'National outdoor retailer wanted a premium inflatable pool program for the spring season across 40 stores. Required reliable supply of 800 units, retail-ready packaging, in-store display materials, and a warranty support process.'
-      solution: 'Built a 3-SKU retail program (Compact Plunge, Family Oasis, sand filter pump) with shelf-ready packaging, planogram displays, and a dedicated warranty line. Production scheduled across two runs with QA sampling at each stage. 800 units delivered to regional DCs in phases.'
-      product: Retail Pool Program (800 units)
-      results: 'Program sold through 92% by mid-summer. Warranty claims below 0.5%. Retailer renewed the program for the following season with expanded accessory SKUs.'
+      country: Združene države
+      industry: Maloprodaja in distribucija
+      challenge: 'Nacionalni outdoor trgovec je želel premium program napihljivih bazenov za pomladansko sezono v 40 trgovinah. Zahteval je zanesljivo dobavo 800 enot, maloprodajno pakiranje, materiale za predstavitev v trgovini in proces garancijske podpore.'
+      solution: 'Zgradili smo maloprodajni program treh SKU (Compact Plunge, Family Oasis, peščena filtrna črpalka) s pakiranjem za police, planogramskimi predstavitvami in namensko garancijsko linijo. Proizvodnja načrtovana v dveh serijah z QA vzorčenjem v vsaki fazi. 800 enot dostavljenih regionalnim distribucijskim centrom po fazah.'
+      product: Maloprodajni program bazenov (800 enot)
+      results: 'Program prodan 92 % do srede poletja. Garancijski zahtevki pod 0,5 %. Trgovec je program obnovil za naslednjo sezono z razširjenimi SKU dodatkov.'
       image: 'https://assets.olagoon.com/images/olagoon/products/sand-filter-pump.webp'
-      quote: 'OLagoon gave us a turnkey seasonal program — the pools sold through fast, and their warranty handling kept our customer service team out of trouble.'
+      quote: 'OLagoon nam je dal sezonski program ključ v roke — bazeni so se hitro prodajali, njihovo reševanje garancij pa je našo službo za stranke obvarovalo težav.'
       icon: tabler:shield
 cta:
-  title: 'Have a project you want to discuss?'
-  subtitle: 'Every OLagoon partnership starts with a conversation. Tell us about your requirements and we will develop a solution.'
+  title: 'Imate projekt, o katerem bi se radi pogovorili?'
+  subtitle: 'Vsako partnerstvo z OLagoonom se začne s pogovorom. Povejte nam svoje zahteve in razvili bomo rešitev.'
   actions:
     - variant: primary
-      text: Start your project
+      text: Začnite svoj projekt
       href: /contact/
-    - text: View our capabilities
+    - text: Oglejte si naše zmožnosti
       href: /factory/

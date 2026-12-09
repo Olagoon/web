@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Medijski center — tisk in viri OLagoon | {SITE}'
+  description: 'Medijski center OLagoon: sporočila za javnost, gradiva znamke in viri iz našega podjetja za proizvodnjo napihljivih bazenov.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'OLagoon tisk'
+    - 'mediji proizvajalca bazenov'
+    - 'medijski komplet napihljivi bazen'
+    - 'novice podjetja'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: Viri
+  title: Medijski center
+  subtitle: Prenesite gradiva znamke, fotografije izdelkov, kataloge in video vsebine
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: Fotografije izdelkov
+    desc: Fotografije izdelkov v visoki ločljivosti za splet, tisk in maloprodajo.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - Galerija bazenov
+      - Galerija drop-stitch bazenov
+      - Galerija napihljivih bazenov
+      - Oprema in varnostna oprema
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: Logotip in komplet znamke
+    desc: Uradne datoteke logotipa OLagoon, barvna paleta, tipografija in smernice znamke.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - Primarni logotip (PNG/SVG/EPS)
+      - Ikona znamke
+      - Barvna paleta
+      - Specifikacije tipografije
+      - Smernice znamke PDF
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: PDF katalogi
+    desc: Katalogi izdelkov, tehnični listi in tehnična dokumentacija za prenos.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - Katalog izdelkov 2026
+      - Predstavitev OEM/ODM zmožnosti
+      - Brošura serije bazenov
+      - Tehnične specifikacije
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: Video vsebine
+    desc: Predstavitve izdelkov, ogledi tovarne, filmi o znamki in priporočila strank.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - Predstavitve izdelkov
+      - Ogled tovarne
+      - Film o znamki
+      - Zgodbe strank
+      - Praktični vodniki
 
-request_access: Request access →
+request_access: Zahtevajte dostop →
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: Potrebujete pomoč pri iskanju gradiv?
+  desc: Stopite v stik z našo ekipo znamke za posebne zahteve, medijska partnerstva ali novinarska povpraševanja.
   links:
-    - label: Visit our factory
+    - label: Obiščite našo tovarno
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: Oglejte si naš proizvodni obrat s 12.000 m²
+    - label: Smernice znamke
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: Izvedite več o znamki OLagoon
+    - label: Postanite naš partner
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: OEM, ODM in distribucijska povpraševanja

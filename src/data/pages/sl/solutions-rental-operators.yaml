@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'Dobavitelj opreme za najem bazenov in rešitve za floto | {SITE}'
+  description: 'Dobavitelj najemne opreme za bazene za ponudnike najema zabav in prireditev. Komerčni drop-stitch bazeni za visoko rotacijo, konstruirani za večkratni najem — UV-odporni PVC, ojačani šivi, površine, ki se hitro sušijo. Povečajte svoje najemno podjetje z OLagoonom.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: Ponudniki najema
+  title: 'Povečajte svoje najemno podjetje<br />s samozavestjo'
+  subtitle: 'Dobavitelj najemne opreme za bazene za ponudnike najema zabav in prireditev. Bazeni za visoko rotacijo, konstruirani za najem vikend za vikendom, vso sezono. Vaš koledar nikoli ne miruje.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: Najemna flota bazenov OLagoon, pripravljena na vikendske rezervacije
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: Zgrajeni za najemni ritem
+  subtitle: 'Vsak bazen je konstruiran za 500+ najemnih ciklov z minimalnim vzdrževanjem.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: '500+ najemnih ciklov'
+      description: 'Ventili in šivi preskušeni na več kot 500 postavitvah, razstavitvah in ponovnih zvitkih.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'UV-odporna tkanina'
+      description: 'Brez bledenja ali razgradnje po celi sezoni zunanje uporabe.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Drop-stitch 2.0 jedro'
+      description: '16.000 niti/m² — togi steni pri 5–6 PSI, precej bolj odporno kot generični napihljivi izdelki.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Površine, ki se hitro sušijo'
+      description: 'Bazeni se obrišejo in znova zvijejo za naslednjo rezervacijo v manj kot 30 minutah.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Kompaktno shranjevanje'
+      description: 'Bazeni se zložijo v vreče za shranjevanje — celotna najemna flota se spravi v en kombi.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Velikosti v barvah'
+      description: 'Osebje takoj zagrabi pravi bazen zahvaljujoč velikostim, označenim z barvami.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: Operativni kazalniki
   stats:
-    - title: Pool Setup
+    - title: Postavitev bazena
       amount: '< 30 min'
-    - title: Daily Care
+    - title: Dnevno vzdrževanje
       amount: '~15 min'
-    - title: Parts Dispatch
+    - title: Pošiljanje delov
       amount: '48h'
-    - title: Defect Rate
-      amount: '< 0.5%'
+    - title: 'Stopnja napak'
+      amount: '< 0,5 %'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: Vodnik za velikost flote
+  subtitle: 'Ocenite velikost flote in prihodkovni potencial svoje najemne dejavnosti.'
   tiers:
-    - label: Starter Fleet
-      pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
-      pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
-      pools: '8-12'
-      revenue: '$90K-$150K/yr'
+    - label: Začetna flota
+      pools: '2–3'
+      revenue: '25.000–45.000 $/leto'
+    - label: Rastoča dejavnost
+      pools: '4–6'
+      revenue: '45.000–90.000 $/leto'
+    - label: Dejavnost z več ekipami
+      pools: '8–12'
+      revenue: '90.000–150.000 $/leto'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Pripravljeni povečati svoje najemno podjetje?'
+  subtitle: 'Pridobite najemne cene ali primerjajte modele bazenov za svojo dejavnost.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Pridobite najemne cene'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Primerjajte modele bazenov'
       href: '/compare/'
       variant: 'secondary'

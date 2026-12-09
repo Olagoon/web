@@ -1,103 +1,103 @@
 meta:
-  title: 'Pool Wholesale & Retail Partner Program | {SITE}'
-  description: 'Pool wholesale partner program for retailers and garden centres. Full product line, dropshipping options, competitive wholesale margins from 20–35%, and low MOQ to start.'
+  title: 'Veleprodaja bazenov in partnerski program za maloprodajo | {SITE}'
+  description: 'Partnerski program veleprodaje bazenov za maloprodajne lance in vrtni centre. Celotna linija izdelkov, možnosti dropshippinga, konkurenčne veleprodajne marže od 20–35 % in nizek MOQ za začetek.'
 
 hero:
-  tagline: Retail Partners
-  title: 'Sell Premium Inflatable Pools<br />With Margins That Work'
-  subtitle: 'Become an OLagoon retail partner — carry the fastest-growing inflatable pool brand in your market with full wholesale pricing, dropshipping, professional marketing materials, and dedicated support.'
+  tagline: Maloprodajni partnerji
+  title: 'Prodajajte premium napihljive bazene<br />z maržami, ki delujejo'
+  subtitle: 'Postanite OLagoon maloprodajni partner — ponujajte najhitreje rastočo znamko napihljivih bazenov na svojem tržišču s celotnimi veleprodajnimi cenami, dropshippingom, profesionalnimi tržnimi gradivi in namensko podporo.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools displayed in a retail store
+    alt: Bazeni OLagoon na ogled v maloprodaji
 
 margin_section:
-  title: 'Retail Margins & MOQ'
-  subtitle: 'Wholesale pricing tiers designed for retail profitability.'
+  title: 'Maloprodajne marže in MOQ'
+  subtitle: 'Veleprodajni cenovni razredi, zasnovani za maloprodajno donosnost.'
   items:
-    - tier: 'Basic Partner'
-      discount: '20%'
-      moq: '500 units/yr'
-      margin_note: '~$200–350 profit per pool'
+    - tier: 'Osnovni partner'
+      discount: '20 %'
+      moq: '500 enot/leto'
+      margin_note: '~200–350 $ dobička na bazen'
       features:
-        - 'Access to full product line'
-        - 'Marketing materials package'
-        - 'Email support'
-        - 'Product catalog access'
-    - tier: 'Premium Partner'
-      discount: '30%'
-      moq: '2,000+ units/yr'
-      margin_note: '~$350–650 profit per pool'
+        - 'Dostop do celotne linije izdelkov'
+        - 'Paket tržnih gradiv'
+        - 'Podpora po e-pošti'
+        - 'Dostop do kataloga izdelkov'
+    - tier: 'Premium partner'
+      discount: '30 %'
+      moq: '2.000+ enot/leto'
+      margin_note: '~350–650 $ dobička na bazen'
       features:
-        - 'Dedicated account manager'
-        - 'Exclusive territory protection'
-        - 'Custom marketing support'
-        - 'First access to new products'
-        - 'Staff training sessions'
-    - tier: 'Flagship Partner'
-      discount: '35%+'
-      moq: '5,000+ units/yr'
-      margin_note: '~$650–1,200+ profit per pool'
+        - 'Namenski vodja računa'
+        - 'Zaščita ekskluzivnega območja'
+        - 'Tržna podpora po meri'
+        - 'Prvi dostop do novih izdelkov'
+        - 'Usposabljanja za osebje'
+    - tier: 'Flagship partner'
+      discount: '35 %+'
+      moq: '5.000+ enot/leto'
+      margin_note: '~650–1.200+ $ dobička na bazen'
       features:
-        - 'Co-branded marketing campaigns'
-        - 'In-store display support'
-        - 'On-site staff training'
-        - 'Joint social media promotions'
-        - 'Priority production allocation'
+        - 'Skupne tržne kampanje s co-brandingom'
+        - 'Podpora za izlaganje v trgovini'
+        - 'Usposabljanje osebja na lokaciji'
+        - 'Skupne promocije na družbenih omrežjih'
+        - 'Prioritetna alokacija proizvodnje'
 
 product_line:
-  title: Complete Product Line
-  subtitle: 'A pool for every customer who walks through your door.'
+  title: Celotna linija izdelkov
+  subtitle: 'Bazen za vsako stranko, ki vstopi skozi vaša vrata.'
   items:
-    - name: The Compact Plunge
-      description: 'Entry price point — small patios and couples'
-    - name: The Family Oasis
-      description: 'Best seller — the volume driver for most stores'
-    - name: The Grand Lagoon
-      description: 'Premium statement piece — higher margin'
-    - name: Sand-Filter Pumps
-      description: 'Essential attachment — bundles with every pool'
-    - name: Covers & Ground Mats
-      description: 'Care add-ons with high attach rates'
-    - name: Entry Steps
-      description: 'Family safety upsell with strong margins'
+    - name: Compact Plunge
+      description: 'Vhodna cenovna raven — majhne terase in pari'
+    - name: Family Oasis
+      description: 'Najbolje prodajan — gonilo prodajnega obsega za večino trgovin'
+    - name: Grand Lagoon
+      description: 'Premium izdelek z izjavo — višja marža'
+    - name: 'Črpalke s peščeno filtracijo'
+      description: 'Nujen dodatek — povezuje se z vsakim bazenom'
+    - name: 'Pokrovi in podloge'
+      description: 'Dopolnila za nego z visoko stopnjo dodatne prodaje'
+    - name: 'Vstopne stopnice'
+      description: 'Družinska varnostna dodatna prodaja z močnimi maržami'
 
 catalog:
-  title: Retail Partner Resources
-  subtitle: 'Download our comprehensive retail partner kit.'
+  title: Viri za maloprodajne partnerje
+  subtitle: 'Prenesite naš obsežen paket za maloprodajne partnerje.'
   items:
-    - name: '2026 Product Catalog'
-      desc: 'Full lineup with specs, pricing, and ordering information'
+    - name: 'Katalog izdelkov 2026'
+      desc: 'Celotna ponudba s specifikacijami, cenami in informacijami za naročanje'
       icon: 'tabler:file-text'
       link: '/resources/download-catalog/'
-    - name: 'Retail Partner Guide'
-      desc: 'Margin calculator, merchandising tips, and best practices'
+    - name: 'Vodnik za maloprodajne partnerje'
+      desc: 'Kalkulator marž, nasveti za izlaganje in najboljše prakse'
       icon: 'tabler:book'
       link: '/resources/download-catalog/'
-    - name: 'Marketing Asset Pack'
-      desc: 'Hi-res product photos, lifestyle images, and POS materials'
+    - name: 'Paket tržnih gradiv'
+      desc: 'Fotografije izdelkov v visoki ločljivosti, lifestyle slike in POS materiali'
       icon: 'tabler:photo'
       link: '/media/'
 
 support:
-  title: Retail Partner Support
-  subtitle: 'Everything you need to sell confidently.'
+  title: Podpora za maloprodajne partnerje
+  subtitle: 'Vse, kar potrebujete za samozavestno prodajo.'
   items:
-    - 'High-res product images (professional photography)'
-    - 'Lifestyle photos for social media, website, and catalog'
-    - 'Marketing materials — posters, shelf talkers, banners'
-    - 'Product training videos for staff education'
-    - 'Social media content pack (weekly posts)'
-    - 'SEO-optimized product descriptions'
-    - 'Dropshipping option available — no inventory risk'
-    - 'Net 30 payment terms'
+    - 'Slike izdelkov v visoki ločljivosti (profesionalno fotografiranje)'
+    - 'Lifestyle fotografije za družbena omrežja, splet in katalog'
+    - 'Tržna gradiva — plakati, shelf talkerji, banerji'
+    - 'Izobraževalni videi o izdelkih za usposabljanje osebja'
+    - 'Paket vsebin za družbena omrežja (tedenske objave)'
+    - 'SEO optimizirani opisi izdelkov'
+    - 'Možnost dropshippinga — brez tveganja zaloge'
+    - 'Plačilni roki 30 dni'
 
 cta:
-  title: 'Ready to become an OLagoon retail partner?'
-  subtitle: 'Apply for partnership or download our retail catalog to get started.'
+  title: 'Pripravljeni postati OLagoon maloprodajni partner?'
+  subtitle: 'Prijavite se v partnerstvo ali prenesite naš maloprodajni katalog za začetek.'
   actions:
-    - text: 'Apply for Partnership'
+    - text: 'Prijavite se v partnerstvo'
       href: '/contact/?partner=retail'
       variant: 'primary'
-    - text: 'Download Retail Catalog'
+    - text: 'Prenesite maloprodajni katalog'
       href: '/resources/download-catalog/'
       variant: 'secondary'

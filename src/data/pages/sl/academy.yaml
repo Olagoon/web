@@ -1,175 +1,175 @@
 meta:
-  title: 'Academy — Pool Care Guides & Learning Center | {SITE}'
-  description: 'OLagoon Academy: drop-stitch pool guides, setup tutorials, water care, safety essentials, and materials knowledge for pool owners and professionals.'
+  title: 'Akademija — vodniki za nego bazenov in center za učenje | {SITE}'
+  description: 'Akademija OLagoon: vodniki za drop-stitch bazene, navodila za postavitev, nega vode, osnove varnosti in znanje o materialih za lastnike bazenov in strokovnjake.'
   keywords:
-    - 'drop stitch pool guide'
-    - 'inflatable pool setup'
-    - 'pool water care'
-    - 'pool safety essentials'
-    - 'pool maintenance'
+    - 'vodnik za drop-stitch bazen'
+    - 'postavitev napihljivega bazena'
+    - 'nega vode v bazenu'
+    - 'osnove varnosti pri bazenu'
+    - 'vzdrževanje bazena'
 hero:
-  tagline: OLagoon Academy
-  title: Learning Center
-  subtitle: Guides and tutorials for every pool owner — from first setup to water care, safety, and seasonal maintenance
+  tagline: Akademija OLagoon
+  title: Center za učenje
+  subtitle: Vodniki in vadnice za vsakega lastnika bazena — od prve postavitve do nege vode, varnosti in sezonskega vzdrževanja
 
 categories:
-  - level: Getting Started
+  - level: Prvi koraci
     color: from-green-500 to-emerald-600
     badge: bg-green-100 text-green-700
     guides:
-      - title: Choosing Your Pool
-        desc: Size, capacity, and placement — how to pick the right drop-stitch pool for your backyard and family.
+      - title: Izbira vašega bazena
+        desc: Velikost, zmogljivost in postavitev — kako izbrati pravi drop-stitch bazen za vaš vrt in družino.
         slug: choosing-a-drop-stitch-pool
-      - title: First Setup
-        desc: Unbox, inflate, fill, and swim — a complete walkthrough of your first pool setup in under 30 minutes.
+      - title: Prva postavitev
+        desc: Odpakirajte, napihnite, napolnite in plavajte — celovit pregled prve postavitve bazena v manj kot 30 minutah.
         slug: pool-setup-guide
-      - title: Pool Safety Essentials
-        desc: Supervision rules, entry and exit practice, barrier placement, and everyday water safety habits.
+      - title: Osnove varnosti pri bazenu
+        desc: Pravila nadzora, vaja vstopa in izstopa, postavitev ovir in vsakodnevne navade varnosti na vodi.
         slug: pool-safety-essentials
-  - level: Water Care
+  - level: Nega vode
     color: from-blue-500 to-indigo-600
     badge: bg-blue-100 text-blue-700
     guides:
-      - title: Water Care Basics
-        desc: Filtration schedules, sanitizer levels, and testing routines for clear, healthy pool water all season.
+      - title: Osnove nege vode
+        desc: Urniki filtriranja, ravni dezinfekcijskih sredstev in rutine testiranja za bistro in zdravo vodo v bazenu vso sezono.
         slug: pool-water-care
-      - title: Filtration & Circulation
-        desc: How your sand filter pump works, when to backwash, and how to keep water circulating efficiently.
+      - title: Filtriranje in kroženje
+        desc: Kako deluje vaša peščena filtrna črpalka, kdaj izvesti povratno izpiranje in kako ohranjati učinkovito kroženje vode.
         slug: pool-water-care
-      - title: Preventing Algae & Cloudiness
-        desc: Troubleshooting green or cloudy water — causes, quick fixes, and prevention routines.
+      - title: Preprečevanje alg in motnosti
+        desc: Reševanje zelene ali motne vode — vzroki, hitri popravki in preventivne rutine.
         slug: pool-water-care
-  - level: Technology
+  - level: Tehnologija
     color: from-purple-500 to-violet-600
     badge: bg-purple-100 text-purple-700
     guides:
-      - title: Drop-Stitch Engineering
-        desc: How thousands of internal threads turn flexible PVC into a rigid, high-pressure pool structure.
+      - title: Drop-stitch inženiring
+        desc: Kako na tisoče notranjih niti spremeni prožen PVC v togo konstrukcijo bazena pod visokim tlakom.
         slug: drop-stitch-pool-engineering
-      - title: Inflatable vs Rigid Pools
-        desc: Cost, setup, storage, durability, and feel — a complete comparison for backyard buyers.
+      - title: Napihljivi bazeni proti togim bazenom
+        desc: Cena, postavitev, shranjevanje, trajnost in občutek — celovita primerjava za kupce bazenov za vrt.
         slug: inflatable-pool-vs-rigid-pool
-      - title: Materials Deep Dive
-        desc: PVC layers, UV stabilizers, and reinforced seam bands — what makes a drop-stitch pool last a decade.
+      - title: Podroben pregled materialov
+        desc: Plasti PVC, UV stabilizatorji in ojačani pasovi šivov — zakaj drop-stitch bazen traja desetletje.
         slug: drop-stitch-pool-engineering
-  - level: Maintenance
+  - level: Vzdrževanje
     color: from-amber-500 to-orange-600
     badge: bg-amber-100 text-amber-700
     guides:
-      - title: Cleaning & Care
-        desc: Surface cleaning, UV protection, seam inspection, and proper drying before every storage.
+      - title: Čiščenje in nega
+        desc: Čiščenje površin, UV zaščita, pregled šivov in pravilno sušenje pred vsakim shranjevanjem.
         slug: pool-setup-guide
-      - title: Winter Storage
-        desc: Drain, clean, dry, fold — best practices for storing your pool through the off-season.
+      - title: Zimsko shranjevanje
+        desc: Izpustite, očistite, posušite, zložite — najboljše prakse shranjevanja bazena izven sezone.
         slug: pool-winter-storage
-      - title: Repairs & Patches
-        desc: Fix small punctures and seam issues with the included PVC repair kit — step by step.
+      - title: Popravila in obliži
+        desc: Popravite majhne prebode in težave s šivi s priloženim PVC kompletom za popravilo — korak za korakom.
         slug: pool-setup-guide
 
-knowledge_center_tagline: 'Knowledge Center'
-knowledge_center_title: 'Pool Ownership & Industry Guides'
-knowledge_center_subtitle: 'Expert knowledge and buying guides for pool owners, facilities operators, and retail partners.'
+knowledge_center_tagline: 'Center znanja'
+knowledge_center_title: 'Vodniki za lastnike bazenov in industrijo'
+knowledge_center_subtitle: 'Strokovno znanje in nakupovalni vodniki za lastnike bazenov, upravnike objektov in maloprodajne partnerje.'
 
 knowledge_sections:
-  - title: 'Buying Knowledge'
-    tagline: 'Drop-Stitch Pool Guides'
-    desc: 'Everything about drop-stitch pools — sizing, materials, construction, and buying advice for families and commercial buyers.'
+  - title: 'Nakupovalno znanje'
+    tagline: 'Vodniki za drop-stitch bazene'
+    desc: 'Vse o drop-stitch bazenih — velikosti, materiali, konstrukcija in nasveti za nakup za družine in komercialne kupce.'
     guides:
-      - title: 'How to Choose the Right Pool'
-        desc: 'Complete guide to selecting a drop-stitch pool — size, capacity, material, and intended use.'
+      - title: 'Kako izbrati pravi bazen'
+        desc: 'Celovit vodnik za izbiro drop-stitch bazena — velikost, zmogljivost, material in predvidena uporaba.'
         href: '/v2/choosing-a-drop-stitch-pool/'
-      - title: 'Inflatable vs Rigid Pool'
-        desc: 'Inflatable vs rigid pools — cost, setup, storage, durability, and value compared.'
+      - title: 'Napihljivi bazen proti togemu bazenu'
+        desc: 'Napihljivi bazeni proti togim bazenom — primerjava cene, postavitve, shranjevanja, trajnosti in vrednosti.'
         href: '/v2/inflatable-pool-vs-rigid-pool/'
-      - title: 'Compact Plunge vs Family vs Grand Lagoon'
-        desc: 'The three OLagoon pool sizes compared — footprint, capacity, and ideal backyard.'
+      - title: 'Compact Plunge proti Family proti Grand Lagoon'
+        desc: 'Primerjava treh velikosti bazenov OLagoon — površina, zmogljivost in idealen vrt.'
         href: '/products/'
-      - title: 'Drop-Stitch vs Traditional Construction'
-        desc: 'Why drop-stitch cores beat vinyl-tube and frame-pool construction in rigidity and lifespan.'
+      - title: 'Drop-stitch proti tradicionalni konstrukciji'
+        desc: 'Zakaj drop-stitch jedra prekašajo konstrukcije iz vinilnih cevi in okvirjev v togosti in življenjski dobi.'
         href: '/v2/drop-stitch-pool-engineering/'
-  - title: 'Setup & Care Guide'
-    tagline: 'Pool Ownership Knowledge'
-    desc: 'Comprehensive guides on inflatable pool setup, water care, filtration, and maintenance best practices.'
+  - title: 'Vodnik za postavitev in nego'
+    tagline: 'Znanje za lastnike bazenov'
+    desc: 'Obsežni vodniki o postavitvi napihljivih bazenov, negi vode, filtriranju in najboljših praksah vzdrževanja.'
     guides:
-      - title: 'PVC Material Guide'
-        desc: 'The PVC materials used in OLagoon pool construction — layers, coatings, and UV resistance.'
+      - title: 'Vodnik po PVC materialih'
+        desc: 'PVC materiali, uporabljeni pri izdelavi bazenov OLagoon — plasti, prevleke in UV odpornost.'
         href: '/learn/materials/'
-      - title: 'How Pools Are Made'
-        desc: 'Manufacturing process — material cutting, drop-stitch bonding, seam welding, pressure testing, and quality control.'
+      - title: 'Kako nastajajo bazeni'
+        desc: 'Proizvodni proces — rezanje materialov, spajanje drop-stitch struktur, varjenje šivov, preizkušanje tlaka in nadzor kakovosti.'
         href: '/learn/inflatable-technology/'
-      - title: 'Water Safety Guide'
-        desc: 'Safety standards, capacity limits, supervision rules, and emergency procedures.'
+      - title: 'Vodnik za varnost na vodi'
+        desc: 'Varnostni standardi, omejitve zmogljivosti, pravila nadzora in postopki ob nesrečah.'
         href: '/learn/water-safety/'
-      - title: 'Seasonal Maintenance'
-        desc: 'Cleaning, water care, and protection routines for a season-long clear pool.'
+      - title: 'Sezonsko vzdrževanje'
+        desc: 'Rutine čiščenja, nege vode in zaščite za bistro vodo v bazenu vso sezono.'
         href: '/v2/pool-water-care/'
-  - title: 'Engineering Knowledge'
-    tagline: 'Technology Hub'
-    desc: 'Technical guides covering pool construction, materials, pressure ratings, and structural testing.'
+  - title: 'Inženirsko znanje'
+    tagline: 'Tehnološko središče'
+    desc: 'Tehnični vodniki, ki pokrivajo konstrukcijo bazenov, materiale, ocene tlakov in preizkušanje konstrukcije.'
     guides:
-      - title: 'Pool Types Explained'
-        desc: 'Plunge pools, family pools, swim lounges, and custom shapes — learn the differences.'
+      - title: 'Vrste bazenov razložene'
+        desc: 'Plunge bazeni, družinski bazeni, swim loungi in oblike po meri — spoznajte razlike.'
         href: '/products/'
-      - title: 'Drop-Stitch Technology'
-        desc: 'How thousands of internal threads create rigid, high-pressure inflatable structures.'
+      - title: 'Drop-stitch tehnologija'
+        desc: 'Kako na tisoče notranjih niti ustvarja toge napihljive strukture pod visokim tlakom.'
         href: '/learn/drop-stitch-core/'
-      - title: 'Materials Reference'
-        desc: 'PVC denier ratings, fabric weights, UV resistance, and marine-grade materials explained.'
+      - title: 'Referenca materialov'
+        desc: 'Denier vrednosti PVC, teže tkanin, UV odpornost in materiali morskega razreda razloženi.'
         href: '/learn/materials/'
-      - title: 'Pressure & Rigidity'
-        desc: 'Why 5–6 PSI operating pressure keeps 20 cm walls rock-solid under full load.'
+      - title: 'Tlak in togost'
+        desc: 'Zakaj delovni tlak 5–6 PSI drži stene iz 20 cm trdne kot kamen pri polni obremenitvi.'
         href: '/learn/inflatable-technology/'
-  - title: 'Safety Knowledge'
-    tagline: 'Water Safety Guides'
-    desc: 'Everything about pool safety — supervision, barriers, first aid, and safe play for all ages.'
+  - title: 'Varnostno znanje'
+    tagline: 'Vodniki za varnost na vodi'
+    desc: 'Vse o varnosti pri bazenu — nadzor, pregrade, prva pomoč in varna igra za vse starosti.'
     guides:
-      - title: 'Inflatable vs Rigid Pool Safety'
-        desc: 'Safety trade-offs between inflatable and rigid pools — surfaces, edges, and depth.'
+      - title: 'Varnost napihljivih bazenov proti togim'
+        desc: 'Varnostni kompromisi med napihljivimi in togimi bazeni — površine, robovi in globina.'
         href: '/v2/inflatable-pool-vs-rigid-pool/'
-      - title: 'Dimensions & Capacity Guide'
-        desc: 'How length, width, and wall height affect capacity, stability, and safe occupancy.'
+      - title: 'Vodnik za dimenzije in zmogljivost'
+        desc: 'Kako dolžina, širina in višina stene vplivajo na zmogljivost, stabilnost in varno število uporabnikov.'
         href: '/products/'
-      - title: 'Safe Setup & Placement'
-        desc: 'Ground preparation, drainage, and placement rules for a safe pool area.'
+      - title: 'Varna postavitev in namestitev'
+        desc: 'Priprava tal, drenaža in pravila namestitve za varen prostor okoli bazena.'
         href: '/v2/pool-setup-guide/'
-      - title: 'Choosing Your First Pool'
-        desc: "Beginner's guide to selecting the right drop-stitch pool for your space, budget, and family."
+      - title: 'Izbira vašega prvega bazena'
+        desc: 'Vodnik za začetnike — kako izbrati pravi drop-stitch bazen glede na prostor, proračun in družino.'
         href: '/v2/choosing-a-drop-stitch-pool/'
-  - title: 'Rental & Programs Guide'
-    tagline: 'Fleet Management for Rental Businesses'
-    desc: 'Guides on running pool rental and community pool programs for holiday parks, camps, and activity centers.'
+  - title: 'Vodnik za najem in programe'
+    tagline: 'Upravljanje flote za najem'
+    desc: 'Vodniki o upravljanju najema bazenov in programih skupnostnih bazenov za počitniške parke, tabore in centre dejavnosti.'
     guides:
-      - title: 'Building Your Rental Fleet'
-        desc: 'How to choose pools for a rental operation — durability, sizing, and ROI considerations.'
+      - title: 'Izgradnja flote za najem'
+        desc: 'Kako izbrati bazene za najemno dejavnost — trajnost, velikosti in razmislek o donosnosti naložbe.'
         href: '/solutions/rental-operators/'
-      - title: 'Fleet Maintenance Guide'
-        desc: 'Essential maintenance practices to maximize pool lifespan and minimize downtime across a fleet.'
+      - title: 'Vodnik za vzdrževanje flote'
+        desc: 'Ključne prakse vzdrževanja za maksimiranje življenjske dobe bazenov in zmanjšanje izpadov v celi floti.'
         href: '/solutions/rental-operators/'
-  - title: 'Resort & Hospitality Guide'
-    tagline: 'Pools for Hospitality'
-    desc: 'Guides on adding drop-stitch pool programs for resorts, hotels, and vacation properties.'
+  - title: 'Vodnik za resorte in gostinstvo'
+    tagline: 'Bazeni za gostinstvo'
+    desc: 'Vodniki o dodajanju programov drop-stitch bazenov za resorte, hotele in počitniške objekte.'
     guides:
-      - title: 'Starting a Resort Pool Program'
-        desc: 'Factors to consider when adding guest pools — sizing, placement, staffing, and revenue modeling.'
+      - title: 'Zagon programa bazenov v resortu'
+        desc: 'Kaj upoštevati pri dodajanju bazenov za goste — velikosti, namestitev, osebje in modeliranje prihodkov.'
         href: '/solutions/resorts-hotels/'
-      - title: 'Pools vs Built-In Facilities'
-        desc: 'How drop-stitch pools complement built-in facilities for guest experience and flexibility.'
+      - title: 'Bazeni proti vgrajenim objektom'
+        desc: 'Kako drop-stitch bazeni dopolnjujejo vgrajene objekte glede na izkušnjo gostov in prilagodljivost.'
         href: '/learn/safety-in-water-sports/'
-  - title: 'Retail & Distribution Guide'
-    tagline: 'Pool Business Partnerships'
-    desc: 'Guides on becoming an OLagoon retail partner or distributor — inventory planning, market positioning, and growth strategies.'
+  - title: 'Vodnik za maloprodajo in distribucijo'
+    tagline: 'Poslovna partnerstva v bazenski industriji'
+    desc: 'Vodniki o tem, kako postati OLagoon maloprodajni partner ali distributer — načrtovanje zalog, tržno pozicioniranje in strategije rasti.'
     guides:
-      - title: 'Becoming a Pool Retailer'
-        desc: 'How to choose product lines, manage inventory, and market pools in your retail store.'
+      - title: 'Postanite maloprodajalec bazenov'
+        desc: 'Kako izbrati linije izdelkov, upravljati zaloge in tržiti bazene v vaši trgovini.'
         href: '/solutions/retail-partners/'
-      - title: 'Pools for Commercial Operations'
-        desc: 'Why drop-stitch pools are a versatile product for camps, community centers, and professional operators.'
+      - title: 'Bazeni za komercialne dejavnosti'
+        desc: 'Zakaj so drop-stitch bazeni vsestranski izdelek za tabore, skupnostne centre in profesionalne upravnike.'
         href: '/solutions/rental-operators/'
 
-read_guide: Read guide →
+read_guide: Preberite vodnik →
 
 cta:
-  title: Not sure where to start?
-  desc: Contact our team and we will help you pick the right pool and accessories for your backyard.
-  label: Contact us →
+  title: Niste prepričani, kje začeti?
+  desc: Stopite v stik z našo ekipo in pomagali vam bomo izbrati pravi bazen in dodatno opremo za vaš vrt.
+  label: Stopite v stik →
   link: /contact/
