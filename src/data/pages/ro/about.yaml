@@ -1,122 +1,122 @@
 meta:
-  title: 'About OLagoon — Inflatable Pool Brand & Manufacturer | {SITE}'
-  description: 'OLagoon is a global inflatable pool brand, operated by Olagoon LLC and built by our Qingdao Operation Team. Discover our story, engineering, certified quality, and country partner programs.'
+  title: 'Despre OLagoon — Marcă și producător de piscine gonflabile | {SITE}'
+  description: 'OLagoon este o marcă globală de piscine gonflabile, operată de Olagoon LLC și construită de echipa noastră de operațiuni din Qingdao. Descoperiți povestea noastră, ingineria, calitatea certificată și programele de parteneriat pe țări.'
   keywords:
-    - 'inflatable pools brand'
-    - 'inflatable pool brand'
-    - 'country pool distributor'
-    - 'co-branded pool collections'
+    - 'marcă de piscine gonflabile'
+    - 'marcă de piscină gonflabilă'
+    - 'distribuitor de piscine pe țări'
+    - 'colecții de piscine co-brand'
 hero:
-  tagline: About us
+  tagline: Despre noi
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/round-drop-stitch-wall-rings.webp
-    alt: OLagoon round drop-stitch pool wall rings
+    alt: Inele de perete drop-stitch rotunde pentru piscină OLagoon
   title: |
-    Pool engineering, <br />
-    built the <span class="text-accent dark:text-white">OLagoon</span> way
-  subtitle: 'We started in a Qingdao workshop with one pool and a stubborn belief: backyard products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every pool still passes through the same hands that started the company.'
+    Ingineria piscinelor, <br />
+    construită în stil <span class="text-accent dark:text-white">OLagoon</span>
+  subtitle: 'Am început într-un atelier din Qingdao cu o piscină și o convingere încăpățânată: produsele pentru grădină trebuie proiectate de parcă ar conta, pentru că contează. Astăzi livrăm în peste 50 de țări, dar fiecare piscină trece în continuare prin aceleași mâini care au fondat compania.'
 
 stats:
-  title: By the numbers
+  title: În cifre
   columns: 4
   stats:
-    - title: Pools delivered
-      amount: '2,400+'
-    - title: Countries shipped
+    - title: Piscine livrate
+      amount: '2.400+'
+    - title: Țări cu livrare
       amount: '40'
-    - title: Years of combined experience
+    - title: Ani de experiență cumulată
       amount: '60'
-    - title: Average warranty response (hours)
+    - title: Timp mediu de răspuns la garanție (ore)
       amount: '24'
 
 features3_what_we_build:
-  title: What we build
-  subtitle: 'We started in a Qingdao workshop with one pool and a stubborn belief: backyard products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every pool still passes through the same hands that started the company.'
+  title: Ce construim
+  subtitle: 'Am început într-un atelier din Qingdao cu o piscină și o convingere încăpățânată: produsele pentru grădină trebuie proiectate de parcă ar conta, pentru că contează. Astăzi livrăm în peste 50 de țări, dar fiecare piscină trece în continuare prin aceleași mâini care au fondat compania.'
   columns: 3
   isBeforeContent: true
   items:
-    - title: Inflatable Pools
-      description: Family inflatable pools from 9 ft to 12 ft with rigid drop-stitch walls for full-size backyard swimming.
+    - title: Piscine gonflabile
+      description: Piscine gonflabile de familie de la 9 ft la 12 ft cu pereți rigizi drop-stitch pentru înot deplin în grădină.
       icon: tabler:pool
-    - title: Portable Hot Tubs
-      description: Portable hot tubs that heat, filter, and inflate in minutes — spa comfort without plumbing or wiring.
+    - title: Hot tuburi portabile
+      description: Hot tuburi portabile care încălzesc, filtrează și se umflă în câteva minute — confort de spa fără instalații sanitare sau cablaje.
       icon: tabler:ripple
-    - title: Premium Pool Packages
-      description: Complete pool packages with covers, filtration, and entry steps — everything a backyard needs, in one delivery.
+    - title: Pachete premium de piscină
+      description: Pachete complete de piscină cu copertine, filtrare și trepte de intrare — tot ce îi trebuie unei grădini, într-o singură livrare.
       icon: tabler:crown
 
 features3_more:
   columns: 3
   isAfterContent: true
   items:
-    - title: Accessories
-      description: Filters, pumps, covers, and accessories. All matched to our pools.
+    - title: Accesorii
+      description: Filtre, pompe, copertine și accesorii. Toate potrivite pentru piscinele noastre.
       icon: tabler:package
-    - title: Repair & service
-      description: In-house pool repair, liner replacement and accessory upgrades.
+    - title: Reparații și service
+      description: Reparații de piscine în atelierul propriu, înlocuirea căptușelilor și modernizarea accesoriilor.
       icon: tabler:tool
-    - title: Custom builds
-      description: Project-by-project design for commercial, resort, and institutional customers.
+    - title: Construcții personalizate
+      description: Proiectare individuală pentru clienți comerciali, resorturi și instituționali.
       icon: tabler:hammer
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-    alt: Pool design and engineering discussion
+    alt: Discuție de design și inginerie a piscinelor
 
 steps2_values:
-  title: Our values
-  subtitle: Three principles that have shaped every product since day one.
+  title: Valorile noastre
+  subtitle: Trei principii care au modelat fiecare produs încă din prima zi.
   items:
-    - title: Build like it carries your family
-      description: Every pool, weld and fastener is treated as if our own families will use it.
+    - title: Construiește de parcă ar purta propria ta familie
+      description: Fiecare piscină, sudură și element de fixare este tratată de parcă familiile noastre ar folosi-o.
       icon: tabler:heart
-    - title: Engineer before we sell
-      description: Every design is prototyped, pressure-tested, and certified before a single unit goes on sale.
+    - title: Proiectează înainte de a vinde
+      description: Fiecare design este prototipat, testat la presiune și certificat înainte ca o singură unitate să ajungă în vânzare.
       icon: tabler:settings
-    - title: Support that outlasts the warranty
-      description: Twenty-year-old pools still call us for spare parts, and we still pick up.
+    - title: Asistență care depășește garanția
+      description: Piscinele de douăzeci de ani ne sună în continuare pentru piese de schimb — și noi tot răspundem.
       icon: tabler:headset
 
 steps2_milestones:
-  title: Milestones
-  subtitle: A short version of the OLagoon story.
+  title: Repere
+  subtitle: O versiune scurtă a poveștii OLagoon.
   isReversed: true
   items:
-    - title: Founded in a coastal workshop
-      description: Started by two marine engineers with a CNC mill and a stubborn idea.
+    - title: Fondată într-un atelier de pe coastă
+      description: Începută de doi ingineri navali cu o freză CNC și o idee încăpățânată.
       icon: tabler:building-factory
-    - title: First 1,000 pools delivered
-      description: Reached in our seventh year, mostly through word of mouth and repeat customers.
+    - title: Primele 1.000 de piscine livrate
+      description: Repere atins în al șaptelea an al nostru, mai ales prin recomandări și clienți care revin.
       icon: tabler:circle-check
-    - title: International export programme
-      description: Now shipping to 40+ countries with localised support partners on five continents.
+    - title: Program de export internațional
+      description: Astăzi livrăm în peste 40 de țări cu parteneri de asistență locali pe cinci continente.
       icon: tabler:world
 
 features2_locations:
-  title: Our locations
-  tagline: Find us
+  title: Locațiile noastre
+  tagline: Găsiți-ne
   columns: 3
   items:
-    - title: Headquarters & workshop
-      description: Qingdao, China — our design studio, factory, and main workshop under one roof.
-    - title: EU service centre
-      description: European warehouse and service centre handling spares, warranty claims, and fast local delivery.
-    - title: APAC partner network
-      description: Authorised service partners in Australia, Japan, Singapore and Hong Kong.
+    - title: Sediu și atelier
+      description: Qingdao, China — studioul nostru de design, fabrica și atelierul principal sub același acoperiș.
+    - title: Centru de service UE
+      description: Depozit european și centru de service care se ocupă de piese de schimb, cererile de garanție și livrările locale rapide.
+    - title: Rețea de parteneri APAC
+      description: Parteneri de service autorizați în Australia, Japonia, Singapore și Hong Kong.
 
-brand_hub_tagline: Brand
-brand_hub_title: Explore Our Brand
-brand_hub_subtitle: Dive deeper into our pool engineering expertise, global presence, and the principles that drive us.
+brand_hub_tagline: Marcă
+brand_hub_title: Explorați marca noastră
+brand_hub_subtitle: Scufundați-vă mai adânc în expertiza noastră de inginerie a piscinelor, prezența globală și principiile care ne motivează.
 
 brand_hub_cards:
-  - title: Engineering Expertise
-    desc: Decades of material science, precision manufacturing, and real-world testing — from PVC fabrication to drop-stitch technology.
+  - title: Expertiză inginerească
+    desc: Decenii de știința materialelor, fabricație de precizie și testare în condiții reale — de la fabricarea PVC la tehnologia drop-stitch.
     link: /brand-marine-expertise/
-    link_label: 'Learn more →'
-  - title: Global Presence
-    desc: Shipping to 50+ countries from our Qingdao facility with authorized service partners across Europe, Asia-Pacific, and the Americas.
+    link_label: 'Aflați mai multe →'
+  - title: Prezență globală
+    desc: Livrări în peste 50 de țări din unitatea noastră din Qingdao, cu parteneri de service autorizați în toată Europa, Asia-Pacific și Americile.
     link: /brand-global-presence/
-    link_label: 'Learn more →'
-  - title: Why OLagoon
-    desc: A brand built on verified quality — dual certification (ISO 9001 + BSCI), CE compliance, and exclusive country partnerships with limited co-branded collections for pool and leisure businesses.
+    link_label: 'Aflați mai multe →'
+  - title: De ce OLagoon
+    desc: O marcă construită pe calitate verificată — dublă certificare (ISO 9001 + BSCI), conformitate CE și parteneriate exclusive pe țări cu colecții co-brand limitate pentru afaceri de piscine și agrement.
     link: /brand-why-olagoon/
-    link_label: 'Learn more →'
+    link_label: 'Aflați mai multe →'

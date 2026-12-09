@@ -1,95 +1,95 @@
 meta:
-  title: 'Prototype Workshop — Full-Scale Pool Prototyping & Water Testing | {SITE}'
-  description: 'From CAD to backyard-ready pool in 8-12 weeks. Our Prototype Workshop builds, fits, and water-tests custom inflatable pools. Start your prototype project today.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Atelierul de prototipuri — Prototipare la scară reală și testare cu apă | {SITE}'
+  description: 'De la CAD la piscina gata de grădină în 8–12 săptămâni. Atelierul nostru de prototipuri construiește, echipază și testează cu apă piscine gonflabile personalizate. Începe astăzi proiectul tău de prototip.'
+back_text: 'Înapoi la centrul de C&D'
+home_label: 'Acasă'
 
 hero:
   tagline: 'Lab 05'
-  title: 'Prototype Workshop'
-  subtitle: 'From CAD model to water-ready pool — built, fitted, and proven'
+  title: 'Atelierul de prototipuri'
+  subtitle: 'De la modelul CAD la piscina gata de apă — construită, echipată și dovedită'
   image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-  image_alt: 'OLagoon prototype workshop pool fabrication'
+  image_alt: 'Fabricarea piscinelor în atelierul de prototipuri OLagoon'
 
-intro: 'A CAD model, no matter how detailed, cannot reveal how a pool will actually perform until it meets the water. That is why our Prototype Workshop is designed to translate engineering data into a physical, water-ready pool as quickly and accurately as possible. Every new OLagoon model — and every significant custom build — passes through this workshop before the production tooling is committed.'
+intro: 'Un model CAD, oricât de detaliat ar fi, nu poate dezvălui cum va performa de fapt o piscină până când nu întâlnește apa. De aceea, atelierul nostru de prototipuri este conceput să traducă datele de inginerie într-o piscină fizică, gata de apă, cât mai rapid și mai precis posibil. Fiecare model nou OLagoon — și fiecare construcție personalizată semnificativă — trece prin acest atelier înainte ca sculele de producție să fie angajate.'
 
 content_html: |
-  <h2>Where design becomes reality</h2>
-  <p>The workshop is fully equipped for simultaneous fabrication of walls, floor, and fittings. This parallel-workflow approach cuts prototype lead time to 8-12 weeks from engineering release, compared to the industry norm of 16-20 weeks. When your application demands a specialised solution, we can move from concept to full-water validation in under three months.</p>
+  <h2>Unde designul devine realitate</h2>
+  <p>Atelierul este complet echipat pentru fabricarea simultană a pereților, fundului și accesoriilor. Această abordare cu flux paralel reduce termenul de livrare a prototipului la 8–12 săptămâni de la lansarea în execuție, comparativ cu norma industriei de 16–20 de săptămâni. Când aplicația ta cere o soluție specializată, putem trece de la concept la validarea completă în apă în mai puțin de trei luni.</p>
 
-  <h2>Workshop capabilities</h2>
+  <h2>Capacitățile atelierului</h2>
   <table>
-    <thead><tr><th>Workstation</th><th>Equipment</th><th>Purpose</th></tr></thead>
+    <thead><tr><th>Stație de lucru</th><th>Echipament</th><th>Scop</th></tr></thead>
     <tbody>
-      <tr><td>Wall &amp; floor fabrication</td><td>CNC fabric cutter, heat-lamination press, drop-stitch core preparation station</td><td>Full-scale wall and floor production in all three construction types</td></tr>
-      <tr><td>Seam band &amp; chamber assembly</td><td>RF welding press, hot-air tacking station, inflation test jig</td><td>Fabrication of full-size seam band and chamber assemblies with all baffles and valves</td></tr>
-      <tr><td>Fitting &amp; assembly</td><td>Handle and D-ring welding fixtures, valve installation jigs, accessory bonding station</td><td>Complete outfitting: handles, D-rings, valves, drain fittings, accessories</td></tr>
-      <tr><td>Instrumentation bay</td><td>GPS speed sensor, pressure transducers, accelerometers, thermocouple array, data-logger</td><td>Water-test instrumentation installation and calibration</td></tr>
+      <tr><td>Fabricarea pereților și a fundului</td><td>Tăietor CNC de țesătură, presă de laminare termică, stație de pregătire a nucleelor drop-stitch</td><td>Producție la scară reală de pereți și fund în toate cele trei tipuri de construcție</td></tr>
+      <tr><td>Asamblarea benzilor de cusătură și a camerelor</td><td>Presă de sudare RF, stație de fixare cu aer cald, dispozitiv de testare a umflării</td><td>Fabricarea benzilor de cusătură și a ansamblurilor de camere la dimensiune reală, cu toate diafragmele și valvele</td></tr>
+      <tr><td>Echipare și asamblare</td><td>Dispozitive de sudare a mânierelor și inelelor în D, gabarite de montaj a valvelor, stație de lipire a accesoriilor</td><td>Echipare completă: mânere, inele în D, valve, racorduri de golire, accesorii</td></tr>
+      <tr><td>Zona de instrumentație</td><td>Senzor de viteză GPS, traductoare de presiune, accelerometre, matrice de termocuple, înregistrator de date</td><td>Instalarea și calibrarea instrumentației de testare în apă</td></tr>
     </tbody>
   </table>
 
-  <h2>The prototype journey — step by step</h2>
+  <h2>Drumul prototipului — pas cu pas</h2>
   <ol>
-    <li><strong>Engineering handover</strong> — The design package (3D model, FEA report, bill of materials, layup schedule) is formally reviewed by the workshop lead and the project engineer. Any manufacturing concerns are flagged and resolved before cutting begins.</li>
-    <li><strong>Wall &amp; floor production</strong> — The walls and floor are built according to the engineering specification. For single-layer construction: the drop-stitch core is laminated with the specified PVC skin. For double-layer construction: the additional skin is applied over the base laminate before the pattern is cut. For fused construction: the lamination parameters are loaded from the approved process sheet and verified on a first-off coupon.</li>
-    <li><strong>Seam band fabrication</strong> — Fabric is cut using CNC-pattern templates, then RF-welded into full-size seam bands and chambers. Each chamber is inflated to test pressure and left for 24 h for initial stabilisation.</li>
-    <li><strong>Assembly &amp; fitting</strong> — Walls and floor are mated. Handles and D-rings are fitted, drain fittings and carry handles are installed, the inflation valve is torqued in, and the seam bands are aligned.</li>
-    <li><strong>Static tests</strong> — Before the pool is filled, it undergoes: structural check (full water load + 30 % reserve), chamber pressure-hold test, valve leak-down test, handle and mount pull-test.</li>
-    <li><strong>Water trial programme</strong> — 20 hours of in-water testing, detailed below.</li>
-    <li><strong>Prototype review</strong> — A formal sign-off meeting is held with engineering, production, and quality teams. Any required design changes are documented and incorporated into the production release.</li>
+    <li><strong>Predarea din inginerie</strong> — Pachetul de design (model 3D, raport FEA, listă de materiale, planul de așezare a straturilor) este revizuit formal de șeful atelierului și de inginerul de proiect. Orice probleme de producție sunt semnalate și rezolvate înainte de începerea tăierii.</li>
+    <li><strong>Producția pereților și a fundului</strong> — Pereții și fundul sunt construite conform specificației de inginerie. Pentru construcția cu un singur strat: nucleul drop-stitch este laminat cu învelișul PVC specificat. Pentru construcția cu două straturi: învelișul suplimentar este aplicat peste laminatul de bază înainte de tăierea tiparului. Pentru construcția fuzionată: parametrii de laminare sunt încărcați din fișa de proces aprobată și verificați pe o mostră de primă piesă.</li>
+    <li><strong>Fabricarea benzilor de cusătură</strong> — Țesătura este tăiată cu șabloane CNC, apoi sudată RF în benzi de cusătură și camere la dimensiune reală. Fiecare cameră este umflată la presiunea de test și lăsată 24 h pentru stabilizarea inițială.</li>
+    <li><strong>Asamblare și echipare</strong> — Pereții și fundul sunt uniți. Mânerele și inelele în D sunt montate, racordurile de golire și mânerele de transport sunt instalate, valva de umflare este strânsă la cuplu, iar benzile de cusătură sunt aliniate.</li>
+    <li><strong>Teste statice</strong> — Înainte ca piscina să fie umplută, aceasta trece prin: verificare structurală (sarcină completă de apă + 30% rezervă), testul de menținere a presiunii camerelor, testul de scurgere a valvelor, testul de tracțiune al mânierelor și suporturilor.</li>
+    <li><strong>Programul de probe în apă</strong> — 20 de ore de testare în apă, detaliate mai jos.</li>
+    <li><strong>Revizuirea prototipului</strong> — Are loc o ședință formală de aprobare cu echipele de inginerie, producție și calitate. Orice modificări de design necesare sunt documentate și încorporate în lansarea în producție.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-Hour Water Trial Programme — Test Schedule</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Programul de probe în apă de 20 de ore — Programul testelor</p>
     <div class="space-y-2 text-sm">
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">First fill — inflation check, wall alignment, and top-edge rigidity check</span>
+        <span class="flex-1">Prima umplere — verificarea umflării, alinierea pereților și verificarea rigidității marginii superioare</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">4 h</span>
-        <span class="flex-1">Pressure trial — full-pressure hold, top-edge firmness, and sustained rigidity at 3 checkpoints</span>
+        <span class="flex-1">Proba de presiune — menținere la presiune completă, fermitatea marginii superioare și rigiditate susținută în 3 puncte de control</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Stability test — wall rigidity, floor firmness, and seating comfort under full load</span>
+        <span class="flex-1">Testul de stabilitate — rigiditatea pereților, fermitatea fundului și confortul șezutului la sarcină completă</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Edge-load test — seated load at four points along the top edge; deflection measured at the wall</span>
+        <span class="flex-1">Testul de sarcină pe margine — sarcină șezând în patru puncte de-a lungul marginii superioare; deflexia măsurată pe perete</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Uneven-load test — offset load with 4 occupants of varying weight at the wall edge</span>
+        <span class="flex-1">Testul de sarcină neuniformă — sarcină dezechilibrată cu 4 ocupanți de greutăți diferite pe marginea peretelui</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Endurance run — 3 h continuous filtration cycle; monitoring of chamber pressure, wall temperature, and seam condition</span>
+        <span class="flex-1">Proba de anduranță — 3 h de ciclu continuu de filtrare; monitorizarea presiunii camerelor, a temperaturii pereților și a stării cusăturilor</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">Final inspection — post-trial inspection of all components, tighten/check all fasteners, document findings</span>
+        <span class="flex-1">Inspecția finală — inspecția post-probă a tuturor componentelor, strângerea/verificarea tuturor elementelor de fixare, documentarea constatărilor</span>
       </div>
     </div>
   </div>
 
-  <h2>Custom prototyping for unique applications</h2>
-  <p>The Prototype Workshop is where we solve the problems that standard production pools cannot address. Recent examples include:</p>
+  <h2>Prototipare personalizată pentru aplicații unice</h2>
+  <p>Atelierul de prototipuri este locul unde rezolvăm problemele pe care piscinele de producție standard nu le pot rezolva. Exemple recente includ:</p>
   <ul>
-    <li>A rapid-deploy training pool for a fire-and-rescue academy, requiring integrated grab handles, reinforced entry points, and a heavy-duty floor for daily training drills — all prototyped, fitted, and tested at our facility.</li>
-    <li>A mobile therapy pool for a sports rehabilitation clinic, with a chiller-compatible circulation system, sealed equipment ports, and an insulated double-layer wall designed to hold temperature.</li>
-    <li>A compact family pool for a resort chain, where the prototype was used to validate stability, seating comfort, and durability under daily guest use before the client committed to a fleet of twelve.</li>
+    <li>O piscină de antrenament cu desfășurare rapidă pentru o academie de pompieri și salvare, care cerea mânere de prindere integrate, puncte de intrare întărite și un fund rezistent pentru exerciții zilnice de antrenament — toate prototipate, echipate și testate în unitatea noastră.</li>
+    <li>O piscină de terapie mobilă pentru o clinică de reabilitare sportivă, cu un sistem de circulație compatibil cu chillere, porturi de echipamente etanșe și un perete izolat cu două straturi conceput să mențină temperatura.</li>
+    <li>O piscină familială compactă pentru un lanț de stațiuni, unde prototipul a fost folosit pentru a valida stabilitatea, confortul șezutului și durabilitatea la utilizarea zilnică de către oaspeți, înainte ca clientul să se angajeze la o flotă de douăsprezece bucăți.</li>
   </ul>
 
-  <h2>Our prototyping team</h2>
-  <p>The workshop is staffed by eight multi-skilled fabrication technicians, each cross-trained in at least two of the three core disciplines (walls, chambers, fittings). The team lead is a master fabricator with 16 years of experience spanning custom one-off builds to production series. Every prototype is assigned a dedicated project engineer who serves as the single point of contact for the client throughout the build and trial process.</p>
+  <h2>Echipa noastră de prototipare</h2>
+  <p>Atelierul are opt tehnicieni polivalenți de fabricație, fiecare cu pregătire încrucișată în cel puțin două dintre cele trei discipline de bază (pereți, camere, accesorii). Șeful echipei este un mastru fabricant cu 16 ani de experiență, de la construcții unicat personalizate până la serii de producție. Fiecare prototip primește un inginer de proiect dedicat, care servește ca punct unic de contact pentru client pe parcursul procesului de construcție și probă.</p>
 
-  <h2>Client involvement</h2>
-  <p>We actively encourage our clients to attend key milestones during the prototype build — particularly the initial fit-out review and the water trial. Your operational feedback during these stages is invaluable in fine-tuning the pool before it enters production. We do not build in a vacuum; we build in partnership with you.</p>
-  <p>The 20-hour water trial is also an opportunity for your team to familiarise themselves with the pool's operation, layout, and maintenance requirements, ensuring a smooth transition to service when the production pools are delivered.</p>
+  <h2>Implicarea clientului</h2>
+  <p>Încurajăm activ clienții noștri să participe la momentele-cheie din timpul construcției prototipului — în special la revizuirea inițială a echipării și la proba în apă. Feedbackul tău operațional în aceste etape este neprețuit pentru ajustarea fină a piscinei înainte de intrarea în producție. Nu construim în vid; construim în parteneriat cu tine.</p>
+  <p>Proba în apă de 20 de ore este, de asemenea, o oportunitate pentru echipa ta de a se familiariza cu operarea, aranjamentul și cerințele de întreținere ale piscinei, asigurând o tranziție lină către serviciu când piscinele de producție vor fi livrate.</p>
 
 cta:
-  title: 'Start your prototype project'
-  subtitle: 'Tell us about the pool you need and we will propose a prototype development plan.'
-  button_text: 'Contact our prototyping team'
+  title: 'Începe-ți proiectul de prototip'
+  subtitle: 'Spune-ne ce piscină ai nevoie și îți vom propune un plan de dezvoltare a prototipului.'
+  button_text: 'Contactează echipa noastră de prototipare'
   button_link: /contact/

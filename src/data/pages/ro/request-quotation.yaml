@@ -1,98 +1,98 @@
 meta:
-  title: 'Request a Quotation — OEM pool Manufacturing | {SITE}'
-  description: 'Request a detailed quotation for your inflatable pools project. OEM/ODM manufacturing, private label, or custom fleets — we respond within 2 business days.'
+  title: 'Solicită o ofertă — Producție OEM de piscine | {SITE}'
+  description: 'Solicită o ofertă detaliată pentru proiectul tău de piscine gonflabile. Producție OEM/ODM, marcă privată sau flote personalizate — răspundem în termen de 2 zile lucrătoare.'
   keywords:
-    - 'request pool quote'
-    - 'oem inflatable pool quote'
-    - 'pool factory quotation'
-    - 'inflatable pools price'
+    - 'solicită ofertă piscină'
+    - 'ofertă OEM piscină gonflabilă'
+    - 'cotație fabrică de piscine'
+    - 'preț piscine gonflabile'
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Project'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Obține o ofertă
+  title: 'Solicită o ofertă<br />pentru proiectul tău'
+  subtitle: 'Spune-ne cerințele tale, iar echipa noastră va răspunde cu o ofertă detaliată în termen de 2 zile lucrătoare.'
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Cum funcționează
+  subtitle: 'Patru pași simpli de la solicitare la ofertă.'
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your product type, quantity, and specifications. The more detail you provide, the more accurate your quotation.'
+    - title: 'Pasul 1: Trimite cerințele tale'
+      description: 'Completează formularul de mai jos cu tipul de produs, cantitatea și specificațiile. Cu cât oferi mai multe detalii, cu atât oferta ta va fi mai precisă.'
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our engineering team reviews your requirements and may contact you for clarification. We provide recommendations on product configuration and options.'
+    - title: 'Pasul 2: Analizăm și sfătuim'
+      description: 'Echipa noastră de inginerie îți analizează cerințele și te poate contacta pentru clarificări. Oferim recomandări privind configurația și opțiunile produsului.'
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, MOQ, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'Pasul 3: Primești oferta'
+      description: 'Primești o ofertă detaliată, incluzând prețul unitar, MOQ, termenul de livrare, condițiile de plată și opțiunile de expediere. De obicei în termen de 48 de ore.'
       icon: tabler:currency-dollar
-    - title: 'Step 4: Sample & Production'
-      description: 'After quote acceptance, we proceed to sample production (if applicable) or directly to mass production. Regular updates throughout the process.'
+    - title: 'Pasul 4: Mostre și producție'
+      description: 'După acceptarea ofertei, trecem la producția de mostre (dacă este cazul) sau direct la producția de masă. Actualizări regulate pe tot parcursul procesului.'
       icon: tabler:building-factory
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us About Your Project'
-  subtitle: 'All fields with * are required.'
+  tagline: Formular de ofertă
+  title: 'Spune-ne despre proiectul tău'
+  subtitle: 'Toate câmpurile cu * sunt obligatorii.'
   contact_fields:
-    firstName: First Name
-    lastName: Last Name
-    companyName: Company Name
+    firstName: Prenume
+    lastName: Nume
+    companyName: Numele companiei
     email: E-mail
   fields:
-    - name: Product Category
+    - name: Categoria de produs
       type: select
       options:
-        - Inflatable Pools
-        - Portable Hot Tubs
-        - Thermal Cover
-        - Pool Accessory
-        - Custom OEM/ODM
-    - name: Application
+        - Piscine gonflabile
+        - Cazi portabile
+        - Capac termic
+        - Accesoriu de piscină
+        - OEM/ODM personalizat
+    - name: Aplicație
       type: select
       options:
-        - Backyard / Family
-        - Resort & Hospitality
-        - Therapy & Rehabilitation
-        - Fire & Rescue Training
-        - Municipal / Institutional
-        - OEM / Private Label
-        - Personal / Recreational
-        - Other
-    - name: Quantity
+        - Grădină / Familie
+        - Stațiuni și hoteluri
+        - Terapie și reabilitare
+        - Antrenament pompieri și salvare
+        - Municipal / Instituțional
+        - OEM / Marcă privată
+        - Personal / Recreativ
+        - Altceva
+    - name: Cantitate
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: 'ex.: 50 de unități'
+    - name: Piața țintă
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: 'ex.: Europa, America de Nord, Orientul Mijlociu'
+    - name: Țara de livrare
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Material Preference
+      placeholder: 'ex.: Italia, EAU, SUA, Australia'
+    - name: Preferință de material
       type: select
       options:
-        - No Preference
-        - Marine-Grade PVC (1100 dtex)
-        - Drop-Stitch Core
-        - EVA Foam Padding
-    - name: Filtration & Pump Requirement
+        - Fără preferință
+        - PVC de clasă marină (1100 dtex)
+        - Nucleu drop-stitch
+        - Captușeală din spumă EVA
+    - name: Cerințe de filtrare și pompă
       type: text
-      placeholder: e.g. standard filtration package, electric pump, custom colors
-    - name: Customization Required
+      placeholder: 'ex.: pachet standard de filtrare, pompă electrică, culori personalizate'
+    - name: Personalizare necesară
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: 'ex.: culori personalizate, branding/logo, ambalare, accesorii speciale'
+    - name: Termen
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: 'ex.: livrare în termen de 90 de zile'
+    - name: Cerințe suplimentare
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements — include reference drawings, specifications, or links if available
-    - name: Upload Specification
+      placeholder: 'Descrie aplicația ta, specificațiile tehnice sau orice cerințe speciale — include desene de referință, specificații sau linkuri, dacă sunt disponibile'
+    - name: Încarcă specificația
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, DWG, DXF)
-    - name: Upload Logo / Artwork
+      placeholder: 'Încarcă fișa de specificații, desenul sau documentul de referință (PDF, DWG, DXF)'
+    - name: Încarcă logo / artwork
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
+      placeholder: 'Încarcă logo-ul sau artwork-ul pentru branding personalizat (AI, EPS, PNG)'
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our sales team and we will respond within 24 hours.'
+  title: 'Preferi să discuți pe e-mail?'
+  subtitle: 'Trimite solicitarea direct echipei noastre de vânzări și vom răspunde în termen de 24 de ore.'
   actions:
     - variant: primary
-      text: Email us directly
+      text: Scrie-ne un e-mail
       href: /contact/

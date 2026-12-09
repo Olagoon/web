@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'Echipamentele fabricii — Tăiere, sudare RF și tipărire | {SITE}'
+  description: 'Echipamente industriale OLagoon: tăiere PVC, sudare RF, tipărire digitală, asamblare și testare pentru piscine gonflabile.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'echipamente de producție piscine'
+    - 'fabrică de piscine gonflabile'
+    - 'sudare rf pvc'
+    - 'producția piscinelor gonflabile'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: Echipamente
+  title: Echipamente și utilaje de producție
+  subtitle: Echipamente de clasă industrială pentru tăiere, sudare, tipărire și asamblare
+  back_label: Înapoi la fabrică
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: Tăiere și pregătirea materialelor
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+      - name: Mașină automată de tăiere PVC
+        spec: Controlată CNC, 6,5 m × 2,5 m, precizie de 0,1 mm
+        desc: Mașină automată de tăiere controlată de calculator pentru țesături PVC și drop-stitch. Software-ul de așezare optimizează utilizarea materialului sub un procent de deșeuri de 5%.
+      - name: Mașină de întindere a țesăturii
+        spec: Lățime maximă 3 m, alimentare cu tensiune controlată
+        desc: Așază țesătura într-un singur strat sau în straturi multiple cu tensiune controlată, pentru a preveni deformarea înainte de tăiere.
 
-  - title: Chamber Welding & Bonding
+  - title: Sudarea și unirea camerelor
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+      - name: Mașină de etanșare termică
+        spec: Sudare cu aer cald, 200–600 °C variabil, 0,5–5 m/min
+        desc: Mașină de etanșare termică cu aer cald pentru lipirea și sudarea PVC și a îmbinărilor benzilor de cusătură. Folosită pentru fixare temporară, etanșare și fuzionarea camerelor pereților și a îmbinărilor fundului.
+      - name: Presă dielectrică RF
+        spec: 15 kW, platan 2000 × 600 mm
+        desc: Presă de sudare prin radiofrecvență pentru cusăturile longitudinale principale, benzile de cusătură și fabricarea camerelor mari.
+      - name: Aparat de sudură RF controlat CNC
+        spec: 8 kW, masă XY 2500 × 1200 mm
+        desc: Sudare programabilă a cusăturilor curbe pentru geometrii complexe, embosarea logo-urilor și petice de precizie.
 
-  - title: pools Manufacturing
+  - title: Producția piscinelor
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+      - name: Presă de laminare a nucleelor drop-stitch
+        spec: Presă de format mare pentru nuclee drop-stitch de până la 5 m lungime
+        desc: Laminare de precizie a nucleelor drop-stitch pe laminatele exterioare de PVC. Fiecare strat este lipit sub presiune pentru o calitate și rezistență constante.
+      - name: Freză CNC (5 axe)
+        spec: Spațiu de lucru 3 m × 2 m × 1 m, ax răcit cu apă
+        desc: Prelucrarea orificiilor valvelor, decupajelor mânierelor și componentelor personalizate de piscină.
 
-  - title: Pool Printing & Decoration
+  - title: Tipărirea și decorarea piscinelor
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+      - name: Imprimantă digitală
+        spec: Jet de cerneală de înaltă rezoluție, lățime de tipărire de până la 2 m
+        desc: Tipărire digitală direct pe țesătură pentru grafica color completă a pereților piscinei. Tipărește modele personalizate, degradeuri și imagini de calitate fotografică cu cerneli pe bază de apă rezistente la UV.
+      - name: Mașină de serigrafie
+        spec: Manuală și semiautomată, înregistrare multicoloră
+        desc: Serigrafie pentru logo-uri, mărci și modele repetate pe piscine. Oferă tipăriri durabile și opace cu saturație vibrantă a culorilor.
 
-  - title: Assembly & Fitting
+  - title: Asamblare și montare accesorii
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+      - name: Stație de asamblare piscină
+        spec: Modulară și reglabilă, layout cu mai multe stații
+        desc: Asamblarea mânierelor, inelelor în D, valvelor, racordurilor de golire și accesoriilor pe corpul piscinelor.
+      - name: Presă de montare a valvelor
+        spec: Pneumatică, presiune reglabilă
+        desc: Montarea și etanșarea de precizie a valvelor Halkey-Roberts și Leafield.
+      - name: Presă de lipire a accesoriilor
+        spec: 3 m × 1,5 m, temperatură controlată
+        desc: Sudare termică a mânierelor, inelelor în D și a petelor de fixare pe pereții piscinei, cu rezistență constantă la decoezi.
 
-  - title: Testing & Quality Control
+  - title: Testare și control al calității
     items:
-      - name: Universal Tensile Tester
+      - name: Aparat universal de testare la tracțiune
         spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+        desc: Testarea forței de rupere, a alungirii la rupere și a propagării ruperii pentru loturile de țesătură.
+      - name: Stand de testare a retenției de aer
+        spec: Programabil, menținere a presiunii 30 min
+        desc: Test automatizat de menținere a presiunii pentru fiecare cameră a pereților înainte de asamblare.
+      - name: Aparat de testare a decoezi cusăturilor
+        spec: Decoezi motorizată la 180° cu 100 mm/min
+        desc: Testarea rezistenței la decoezi a cusăturilor sudate și lipite conform ASTM D751.
+      - name: Cameră de îmbătrânire cu arc de xenon
+        spec: Expunere de 2.000 h
+        desc: Testare a rezistenței UV pentru schimbarea culorii și menținerea rezistenței.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: Te interesează un tur al fabricii?
+  desc: Primim cu bucurie vizitatori la unitatea noastră din Qingdao. Vezi echipamentele și procesele noastre în persoană.
+  label: Programează o vizită →
   link: /contact/
