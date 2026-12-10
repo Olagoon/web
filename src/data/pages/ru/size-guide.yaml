@@ -1,60 +1,60 @@
 meta:
-  title: Size & Specs Guide — Drop-Stitch Inflatable Pools | {SITE}
-  description: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory. Find the right inflatable pool size for your backyard.
+  title: Руководство по размерам и характеристикам — drop-stitch надувные бассейны | {SITE}
+  description: Габариты, вместимость и рекомендуемое применение каждого бассейна и аксессуара OLagoon. Подберите правильный размер надувного бассейна для вашего участка.
   keywords:
-    - inflatable pool size guide
-    - drop-stitch pool dimensions
-    - inflatable pool specs
-    - pool size chart
+    - руководство по размерам надувных бассейнов
+    - габариты drop-stitch бассейна
+    - характеристики надувных бассейнов
+    - таблица размеров бассейнов
 hero:
-  title: Size & Specs Guide
-  subtitle: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory.
+  title: Руководство по размерам и характеристикам
+  subtitle: Габариты, вместимость и рекомендуемое применение каждого бассейна и аксессуара OLagoon.
 categories:
-  pool: Drop-stitch inflatable pools with rigid 20 cm sit-on walls. Choose by backyard size, household, and how many people will swim.
-  accessory: Accessories and maintenance equipment to complement your OLagoon pool. Universal fit across all three pool models.
+  pool: Drop-stitch надувные бассейны с жёсткими 20-см стенками для посадки на бортик. Выбирайте по размеру участка, составу семьи и количеству купающихся.
+  accessory: Аксессуары и оборудование для ухода, дополняющие ваш бассейн OLagoon. Универсальная совместимость со всеми тремя моделями бассейнов.
 table:
   headers:
-    product: Product
-    length: Length
-    width: Width
-    weight: Weight
-    max_load: Capacity
-    best_for: Best For
+    product: Продукт
+    length: Длина
+    width: Ширина
+    weight: Вес
+    max_load: Вместимость
+    best_for: Лучше всего для
 how_to_choose:
-  title: How to Choose the Right Size
+  title: Как выбрать правильный размер
   cards:
-    - title: Measure Your Space
-      description: Allow at least 60 cm of clear walkway around the pool. The Compact Plunge fits most patios and decks; the Family Oasis needs a small lawn; the Grand Lagoon suits a large backyard.
-    - title: Count Your Swimmers
-      description: Two adults? The Compact Plunge. A family of four to six? The Family Oasis. Regular pool parties of eight or more? The Grand Lagoon.
-    - title: Check Your Ground
-      description: Any firm, level surface works — lawn, pavers, or a concrete pad. Lay the protective ground mat first and confirm decks are rated for a filled pool.
+    - title: Измерьте ваше пространство
+      description: Оставьте не менее 60 см свободной проходной зоны вокруг бассейна. Compact Plunge помещается на большинстве патио и террас; Family Oasis требует небольшого газона; Grand Lagoon подходит для большого участка.
+    - title: Посчитайте купающихся
+      description: Двое взрослых? Compact Plunge. Семья из четырёх-шести человек? Family Oasis. Регулярные вечеринки у бассейна на восемь человек и больше? Grand Lagoon.
+    - title: Проверьте ваше покрытие
+      description: Подойдёт любая твёрдая ровная поверхность — газон, плитка или бетонная площадка. Сначала постелите защитный коврик и убедитесь, что терраса рассчитана на наполненный бассейн.
 finder:
-  title: Find Your Pool
-  subtitle: Answer three quick questions and we will match you with the right pool.
-  q_experience: Who will use it?
-  exp_beginner: Adults only
-  exp_beginner_hint: Plunge, soak, and recovery
-  exp_intermediate: Family with kids
-  exp_intermediate_hint: Play and swim together
-  exp_advanced: Entertaining crowds
-  exp_advanced_hint: Parties and gatherings
-  q_use: How will you use your pool?
-  use_allaround: Cold plunge & recovery
-  use_touring: Family fun & kids play
-  use_yoga: Soaking & relaxation
-  use_fishing: Pool parties
-  use_performance: Fitness & exercise
-  use_family: Family & multi-person
-  use_kids: Kids & teens
-  q_weight: Backyard size
-  w_lt140: Small patio or deck
-  w_140_180: Small to mid lawn
-  w_180_230: Mid to large lawn
-  w_gt230: Large backyard
-  results_title: Your matches
-  results_hint: Select your swimmers, planned use, and backyard size to see your pool matches.
-  badge_best: Best Match
-  view_details: View details
-  start_over: Start over
-  compare_all: Compare all pools
+  title: Найдите свой бассейн
+  subtitle: Ответьте на три быстрых вопроса, и мы подберём вам подходящий бассейн.
+  q_experience: Кто будет пользоваться?
+  exp_beginner: Только взрослые
+  exp_beginner_hint: Погружения, расслабление и восстановление
+  exp_intermediate: Семья с детьми
+  exp_intermediate_hint: Играйте и плавайте вместе
+  exp_advanced: Приём гостей
+  exp_advanced_hint: Вечеринки и встречи
+  q_use: Как вы будете использовать бассейн?
+  use_allaround: Холодные погружения и восстановление
+  use_touring: Семейные развлечения и игры детей
+  use_yoga: Принятие ванн и расслабление
+  use_fishing: Вечеринки у бассейна
+  use_performance: Фитнес и упражнения
+  use_family: Семейное и многоместное
+  use_kids: Дети и подростки
+  q_weight: Размер участка
+  w_lt140: Небольшое патио или терраса
+  w_140_180: Небольшой или средний газон
+  w_180_230: Средний или большой газон
+  w_gt230: Большой участок
+  results_title: Ваши совпадения
+  results_hint: Выберите купающихся, планируемое использование и размер участка, чтобы увидеть подходящие бассейны.
+  badge_best: Лучшее совпадение
+  view_details: Подробности
+  start_over: Начать заново
+  compare_all: Сравнить все бассейны

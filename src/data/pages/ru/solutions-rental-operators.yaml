@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'Поставщик оборудования для проката бассейнов и решения для прокатного парка | {SITE}'
+  description: 'Поставщик оборудования для проката бассейнов для операторов проката вечеринок и мероприятий. Коммерческие drop-stitch бассейны высокой ротации, спроектированные для многократной сдачи в прокат — УФ-стойкий ПВХ, усиленные швы, быстросохнущие поверхности. Масштабируйте свой прокатный бизнес с OLagoon.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: Операторы проката
+  title: 'Масштабируйте свой прокатный бизнес<br />с уверенностью'
+  subtitle: 'Поставщик оборудования для проката бассейнов для операторов проката вечеринок и мероприятий. Бассейны высокой ротации, спроектированные для проката из выходных в выходные весь сезон напролёт. Ваш календарь никогда не простаивает.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: Прокатный парк бассейнов OLagoon, готовый к бронированиям на выходные
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: Созданы для прокатных нагрузок
+  subtitle: 'Каждый бассейн спроектирован на 500+ прокатных циклов при минимальном обслуживании.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: '500+ прокатных циклов'
+      description: 'Клапаны и швы испытаны циклами на более чем 500 установок, разборок и повторных упаковок.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'УФ-стойкая ткань'
+      description: 'Без выцветания и деградации после целого сезона использования на открытом воздухе.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Drop-stitch ядро 2.0'
+      description: '16 000 нитей/м² — жёсткие стенки при 5-6 PSI, значительно прочнее обычных надувных изделий.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Быстросохнущие поверхности'
+      description: 'Бассейны протираются и скатываются для следующего бронирования менее чем за 30 минут.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Компактное хранение'
+      description: 'Бассейны складываются в чехлы для хранения — целый прокатный парк помещается в один фургон.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Размеры с цветовой маркировкой'
+      description: 'Персонал мгновенно берёт нужный бассейн благодаря цветовой маркировке размеров.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: Операционные показатели
   stats:
-    - title: Pool Setup
-      amount: '< 30 min'
-    - title: Daily Care
-      amount: '~15 min'
-    - title: Parts Dispatch
-      amount: '48h'
-    - title: Defect Rate
-      amount: '< 0.5%'
+    - title: Установка бассейна
+      amount: '< 30 мин'
+    - title: Ежедневный уход
+      amount: '~15 мин'
+    - title: Отправка запчастей
+      amount: '48 ч'
+    - title: Доля брака
+      amount: '< 0,5%'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: Руководство по размеру парка
+  subtitle: 'Оцените размер парка и потенциал выручки вашего прокатного бизнеса.'
   tiers:
-    - label: Starter Fleet
+    - label: Стартовый парк
       pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
+      revenue: '$25K–$45K/год'
+    - label: Растущий бизнес
       pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
+      revenue: '$45K–$90K/год'
+    - label: Бизнес с несколькими бригадами
       pools: '8-12'
-      revenue: '$90K-$150K/yr'
+      revenue: '$90K–$150K/год'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Готовы масштабировать свой прокатный бизнес?'
+  subtitle: 'Получите цены для проката или сравните модели бассейнов для вашего бизнеса.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Получить цены для проката'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Сравнить модели бассейнов'
       href: '/compare/'
       variant: 'secondary'

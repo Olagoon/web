@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'Оборудование фабрики — раскрой, ВЧ-сварка и печать | {SITE}'
+  description: 'Промышленное оборудование производства OLagoon: раскрой ПВХ, ВЧ-сварка, цифровая печать, сборка и испытания надувных бассейнов.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'оборудование для производства бассейнов'
+    - 'фабрика надувных бассейнов'
+    - 'вч-сварка пвх'
+    - 'производство надувных бассейнов'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: Оборудование
+  title: Производственное оборудование и станки
+  subtitle: 'Промышленное оборудование для раскроя, сварки, печати и сборки'
+  back_label: Вернуться к фабрике
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: Раскрой и подготовка материалов
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+      - name: Автоматическая раскройная машина для ПВХ
+        spec: 'Управление ЧПУ, 6,5 м × 2,5 м, точность 0,1 мм'
+        desc: 'Компьютеризированная автоматическая раскройная машина для тканей ПВХ и drop-stitch. Программа оптимизации раскладки снижает отходы материала менее чем до 5%.'
+      - name: Машина для раскладки ткани
+        spec: 'Максимальная ширина 3 м, подача с контролем натяжения'
+        desc: 'Раскладывает ткань в один или несколько слоёв с контролируемым натяжением, предотвращая деформацию перед раскроем.'
 
-  - title: Chamber Welding & Bonding
+  - title: Сварка и соединение камер
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+      - name: Термосварочная машина
+        spec: 'Сварка горячим воздухом, регулировка 200–600 °C, 0,5–5 м/мин'
+        desc: 'Термосварочная машина горячего воздуха для соединения и сварки ПВХ и шовных лент. Используется для прихватки, герметизации и сплавления камер стенок и швов дна.'
+      - name: ВЧ-диэлектрический пресс
+        spec: '15 кВт, плита 2000 × 600 мм'
+        desc: 'Сварочный пресс высокой частоты для главных продольных швов, шовных лент и изготовления крупных камер.'
+      - name: ВЧ-сварочная машина с ЧПУ
+        spec: '8 кВт, XY-стол 2500 × 1200 мм'
+        desc: 'Программируемая сварка криволинейных швов сложных геометрий, тиснение логотипов и точная работа с накладками.'
 
-  - title: pools Manufacturing
+  - title: Производство бассейнов
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+      - name: Пресс для ламинации ядер drop-stitch
+        spec: 'Крупноформатный пресс для ядер drop-stitch длиной до 5 м'
+        desc: 'Точная ламинация ядер drop-stitch с внешними ламинатами ПВХ. Каждый слой соединяется под давлением для стабильного качества и прочности.'
+      - name: 'Фрезерный станок с ЧПУ (5 осей)'
+        spec: 'Рабочая зона 3 м × 2 м × 1 м, шпиндель с водяным охлаждением'
+        desc: 'Обработка портов клапанов, вырезов под ручки и индивидуальных компонентов бассейнов.'
 
-  - title: Pool Printing & Decoration
+  - title: Печать и декорирование бассейнов
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+      - name: Цифровой принтер
+        spec: 'Струйная печать высокого разрешения, ширина печати до 2 м'
+        desc: 'Прямая цифровая печать на ткани для полноцветной графики стенок бассейна. Печатает индивидуальные узоры, градиенты и фотореалистичные изображения УФ-стойкими чернилами на водной основе.'
+      - name: Машина шелкографии
+        spec: 'Ручная и полуавтоматическая, совмещение в несколько цветов'
+        desc: 'Шелкография для логотипов, брендовых знаков и повторяющихся узоров. Даёт стойкие, плотные отпечатки с насыщенным цветом.'
 
-  - title: Assembly & Fitting
+  - title: Сборка и комплектация
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+      - name: Сборочный пост бассейнов
+        spec: 'Модульная регулируемая компоновка с несколькими постами'
+        desc: 'Сборка ручек, D-колец, клапанов, дренажных фитингов и аксессуаров на корпусах бассейнов.'
+      - name: Пресс для установки клапанов
+        spec: 'Пневматический, регулируемое давление'
+        desc: 'Точная установка и герметизация клапанов Halkey-Roberts и Leafield.'
+      - name: Пресс для крепления аксессуаров
+        spec: '3 м × 1,5 м, с контролем температуры'
+        desc: 'Термосварка ручек, D-колец и монтажных накладок к стенкам бассейна со стабильной прочностью на отслаивание.'
 
-  - title: Testing & Quality Control
+  - title: Испытания и контроль качества
     items:
-      - name: Universal Tensile Tester
-        spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+      - name: Универсальная разрывная машина
+        spec: '50 кН, ASTM D751'
+        desc: 'Испытания партий ткани на разрывную силу, удлинение при разрыве и распространение разрыва.'
+      - name: Стенд испытания на удержание воздуха
+        spec: 'Программируемый, 30-минутное удержание давления'
+        desc: 'Автоматизированный тест удержания давления для каждой камеры стенки перед сборкой.'
+      - name: Тестер прочности швов на отслаивание
+        spec: 'Механизированное отслаивание под 180° при 100 мм/мин'
+        desc: 'Испытание прочности сварных и клеёных швов на отслаивание по ASTM D751.'
+      - name: Ксеноновая камера погодного старения
+        spec: 'Экспозиция 2000 ч'
+        desc: 'Испытания на УФ-стойкость по изменению цвета и сохранению прочности.'
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: 'Заинтересованы в посещении фабрики?'
+  desc: 'Мы рады гостям на нашем предприятии в Циндао. Посмотрите наше оборудование и процессы лично.'
+  label: 'Договориться о визите →'
   link: /contact/

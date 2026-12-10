@@ -1,116 +1,116 @@
 meta:
-  title: 'Resort & Hotel Pool Supplier | Resort Pool Programs | {SITE}'
-  description: 'Resort pool supplier for hotels and resorts worldwide. Commercial-grade drop-stitch pool packages, custom branding, staff training, and guest-ready installation in a single day.'
+  title: 'Поставщик бассейнов для курортов и отелей | Программы курортных бассейнов | {SITE}'
+  description: 'Поставщик бассейнов для курортов для отелей и курортов по всему миру. Комплекты коммерческих drop-stitch бассейнов, кастомный брендинг, обучение персонала и готовая для гостей установка за один день.'
 
 hero:
-  tagline: Resorts & Hotels
-  title: 'Turn Your Lawn Into a Guest Magnet<br />With Premium Pool Programs'
-  subtitle: 'OLagoon equips resorts worldwide with commercial-grade drop-stitch pools — from 2-pool boutique packages to 6+ pool flagship programs. Custom branding, staff training, and replacement parts included.'
+  tagline: Курорты и отели
+  title: 'Превратите свой газон в магнит для гостей<br />с премиальными программами бассейнов'
+  subtitle: 'OLagoon оснащает курорты по всему миру коммерческими drop-stitch бассейнами — от бутиковых комплектов из 2 бассейнов до флагманских программ из 6+ бассейнов. Кастомный брендинг, обучение персонала и запасные части включены.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Resort guests enjoying a drop-stitch pool on the lawn
+    alt: Гости курорта наслаждаются drop-stitch бассейном на газоне
 
 roi_section:
-  title: 'The Resort Pool Amenity Model'
-  subtitle: 'How resorts add guest-ready pool experiences in a single season — without permanent construction.'
+  title: 'Модель курортного бассейна как удобства для гостей'
+  subtitle: 'Как курорты добавляют готовые для гостей бассейновые впечатления за один сезон — без капитального строительства.'
   metrics:
-    - metric: '1 Day'
-      label: Installation Time
-      detail: A complete pool zone set up in a day — no construction; permits vary by jurisdiction
-    - metric: '90% Less'
-      label: vs In-Ground Construction
-      detail: Typical investment compared with a permanent pool build
-    - metric: '20 cm'
-      label: Sit-On Walls
-      detail: Shallow, supervision-friendly water depth for families
-    - metric: '48h'
-      label: Parts Dispatch
-      detail: Replacement parts shipped worldwide within 48 hours
+    - metric: '1 день'
+      label: Время установки
+      detail: Полная бассейновая зона разворачивается за день — без строительства; разрешения зависят от юрисдикции
+    - metric: 'На 90% меньше'
+      label: По сравнению с капитальным бассейном
+      detail: Типичные инвестиции по сравнению со строительством капитального бассейна
+    - metric: '20 см'
+      label: Стенки для посадки на бортик
+      detail: Неглубокая, удобная для присмотра глубина воды для семей
+    - metric: '48 ч'
+      label: Отправка запчастей
+      detail: Запасные части отправляются по всему миру в течение 48 часов
 
 packages:
-  title: Resort Package System
-  subtitle: 'Choose the package that fits your guest capacity and season length. All packages include a 2-year warranty and CE certification.'
+  title: Система курортных комплектов
+  subtitle: 'Выберите комплект, соответствующий вашей вместимости гостей и продолжительности сезона. Все комплекты включают 2-летнюю гарантию и CE-сертификацию.'
   items:
-    - name: Starter Package
-      tagline: 'For boutique resorts and cabin parks'
+    - name: Стартовый комплект
+      tagline: 'Для бутиковых курортов и коттеджных парков'
       features:
-        - '2 pools (Family Oasis 3 m × 2 m)'
-        - '2 sand-filter pump systems'
-        - 'Thermal covers + ground mats'
-        - 'Entry steps for easy access'
-        - 'Custom logo print on every pool'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $30K–$45K per season'
-      cta_text: 'Get Starter Package'
-    - name: Premium Package
-      tagline: 'For family resorts, 50-100 guests/day'
+        - '2 бассейна (Family Oasis 3 м × 2 м)'
+        - '2 насосные системы с песочным фильтром'
+        - 'Термические покрытия + подкладочные коврики'
+        - 'Входные ступени для лёгкого доступа'
+        - 'Печать кастомного логотипа на каждом бассейне'
+        - '2-летняя гарантия + CE-сертификация'
+      revenue: 'Полная программа от $30K–$45K за сезон'
+      cta_text: 'Получить стартовый комплект'
+    - name: Премиальный комплект
+      tagline: 'Для семейных курортов, 50-100 гостей/день'
       features:
-        - '4 pools (Family Oasis + Grand Lagoon flagship)'
-        - '4 sand-filter pump systems'
-        - 'Complete accessory sets (covers, mats, steps)'
-        - 'Full custom branding on every pool'
-        - 'Staff training session (online)'
-        - '48-hour replacement parts dispatch'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $45K–$70K per season'
+        - '4 бассейна (Family Oasis + флагман Grand Lagoon)'
+        - '4 насосные системы с песочным фильтром'
+        - 'Полные комплекты аксессуаров (покрытия, коврики, ступени)'
+        - 'Полный кастомный брендинг на каждом бассейне'
+        - 'Сессия обучения персонала (онлайн)'
+        - 'Отправка запасных частей в течение 48 часов'
+        - '2-летняя гарантия + CE-сертификация'
+      revenue: 'Полная программа от $45K–$70K за сезон'
       popular: true
-      cta_text: 'Get Premium Package'
-    - name: Flagship Package
-      tagline: 'For large resorts & resort groups'
+      cta_text: 'Получить премиальный комплект'
+    - name: Флагманский комплект
+      tagline: 'Для крупных курортов и курортных групп'
       features:
-        - '6+ pools including the Grand Lagoon flagship'
-        - 'Complete accessory sets (pumps, covers, mats, steps)'
-        - 'On-site staff training (2 days)'
-        - 'Dedicated account manager'
-        - 'Priority replacement parts (24h dispatch)'
-        - 'Full custom branding across the fleet'
-        - 'Marketing photo & video package'
-        - '2-year warranty + CE certified'
-      revenue: 'Custom programs from $70K per season'
-      cta_text: 'Get Flagship Package'
+        - '6+ бассейнов, включая флагман Grand Lagoon'
+        - 'Полные комплекты аксессуаров (насосы, покрытия, коврики, ступени)'
+        - 'Обучение персонала на месте (2 дня)'
+        - 'Персональный менеджер аккаунта'
+        - 'Приоритетные запасные части (отправка за 24 ч)'
+        - 'Полный кастомный брендинг всего парка'
+        - 'Маркетинговый пакет фото и видео'
+        - '2-летняя гарантия + CE-сертификация'
+      revenue: 'Кастомные программы от $70K за сезон'
+      cta_text: 'Получить флагманский комплект'
 
 case_study:
-  quote: 'Two pools, one morning of setup, zero construction permits. By the first weekend our lawn had become the most photographed spot at the resort.'
-  author: 'General Manager'
-  location: 'Lakeside family resort, Minnesota, USA'
+  quote: 'Два бассейна, одно утро на установку, ноль строительных разрешений. К первому уикенду наш газон стал самым фотографируемым местом курорта.'
+  author: 'Генеральный менеджер'
+  location: 'Семейный курорт у озера, Миннесота, США'
   results:
-    - label: 'Setup Time'
-      value: '1 Morning'
-    - label: 'Investment vs In-Ground'
+    - label: 'Время установки'
+      value: 'Одно утро'
+    - label: 'Инвестиции против капитального бассейна'
       value: '-90%'
-    - label: 'Warranty'
-      value: '2 Years'
+    - label: 'Гарантия'
+      value: '2 года'
 
 features:
-  title: Why Resorts Choose OLagoon
-  subtitle: 'Commercial-grade durability, global logistics, and a partner who understands hospitality.'
+  title: Почему курорты выбирают OLagoon
+  subtitle: 'Коммерческая прочность, глобальная логистика и партнёр, понимающий гостеприимство.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Every pool is cycle-tested to survive season after season of daily guest use.'
+    - title: '500+ прокатных циклов'
+      description: 'Каждый бассейн испытан циклами, чтобы выдерживать сезон за сезоном ежедневного использования гостями.'
       icon: 'tabler:shield-check'
-    - title: '48h Parts Dispatch'
-      description: 'Replacement parts shipped within 48 hours — your guest experience never waits.'
+    - title: 'Отправка запчастей за 48 ч'
+      description: 'Запасные части отправляются в течение 48 часов — впечатления ваших гостей никогда не ждут.'
       icon: 'tabler:truck-delivery'
-    - title: 'Custom Branding'
-      description: 'Match your resort identity with custom colors and logo on every pool.'
+    - title: 'Кастомный брендинг'
+      description: 'Соответствуйте идентичности вашего курорта с кастомными цветами и логотипом на каждом бассейне.'
       icon: 'tabler:palette'
-    - title: 'Staff Training'
-      description: 'Online and on-site training on setup, water care, and supervision for your activities team.'
+    - title: 'Обучение персонала'
+      description: 'Онлайн- и очное обучение по установке, уходу за водой и присмотру для вашей команды по активностям.'
       icon: 'tabler:school'
-    - title: 'Global Logistics'
-      description: 'Shipping to 50+ countries with consolidated freight options.'
+    - title: 'Глобальная логистика'
+      description: 'Доставка в 50+ стран с опциями консолидированных грузоперевозок.'
       icon: 'tabler:world'
-    - title: 'CE Certified'
-      description: 'Every pool CE-marked, REACH-compliant, and built in an ISO 9001:2015 factory.'
+    - title: 'CE-сертифицировано'
+      description: 'Каждый бассейн с CE-маркировкой, соответствует REACH и произведён на фабрике ISO 9001:2015.'
       icon: 'tabler:certificate'
 
 cta:
-  title: 'Ready to turn your lawn into a guest magnet?'
-  subtitle: 'Get your resort package quote or download our complete resort catalog.'
+  title: 'Готовы превратить свой газон в магнит для гостей?'
+  subtitle: 'Получите расчёт вашего курортного комплекта или скачайте наш полный курортный каталог.'
   actions:
-    - text: 'Get Resort Package'
+    - text: 'Получить курортный комплект'
       href: '/contact/?package=resort'
       variant: 'primary'
-    - text: 'Download Resort Catalog'
+    - text: 'Скачать курортный каталог'
       href: '/resources/download-catalog/'
       variant: 'secondary'

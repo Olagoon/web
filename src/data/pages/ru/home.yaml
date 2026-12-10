@@ -1,168 +1,171 @@
 meta:
-  title: OLagoon Drop-Stitch Inflatable Pools | Your Backyard Lagoon, Engineered Like a Yacht
+  title: 'Надувные бассейны OLagoon drop-stitch | Ваш лагун на заднем дворе, спроектированный как яхта'
   description: >-
-    OLagoon drop-stitch inflatable pools bring yacht-grade engineering to your backyard — rigid
-    20 cm walls at 5–6 PSI, integrated sand filtration, and 15-minute inflation. Three sizes from
-    2 m to 5 m, shipped free in the contiguous US.
+    Надувные бассейны OLagoon drop-stitch приносят инженерию яхтенного уровня на ваш задний двор — жёсткие
+    стенки 20 см при 5–6 PSI, встроенная песочная фильтрация и накачивание за 15 минут. Три размера
+    от 2 м до 5 м с бесплатной доставкой по континентальной части США.
   keywords:
-    - drop-stitch inflatable pool
-    - inflatable pool
-    - backyard inflatable pool
-    - plunge pool
-    - family pool
-    - portable swimming pool
-    - rigid inflatable pool
+    - 'надувной бассейн drop-stitch'
+    - 'надувной бассейн'
+    - 'надувной бассейн на задний двор'
+    - 'погружной бассейн'
+    - 'семейный бассейн'
+    - 'переносной плавательный бассейн'
+    - 'жёсткий надувной бассейн'
 hero:
-  tagline: Drop-Stitch Inflatable Pools
-  title: Your Backyard Lagoon, Engineered Like a Yacht.
-  slogan: Rigid at 5–6 PSI. Ready in an afternoon.
+  tagline: Надувные бассейны drop-stitch
+  title: 'Ваш лагун на заднем дворе, спроектированный как яхта.'
+  slogan: 'Жёсткость при 5–6 PSI. Готов за полдня.'
   subtitle: >-
-    OLagoon pools inflate to yacht-tender pressure with 20 cm sit-on walls, integrated sand
-    filtration, and none of the digging, permits, or five-figure budgets of a built-in pool.
+    Бассейны OLagoon накачиваются до давления яхтенных тендеров со стенками 20 см, на которых можно
+    сидеть, со встроенной песочной фильтрацией — и без земляных работ, разрешений и пятизначных
+    бюджетов стационарного бассейна.
   bullets:
-    - 5–6 PSI drop-stitch walls
-    - 20 cm sit-on rigid walls
-    - 15-minute inflation
-    - 2-year structural warranty
+    - 'Стенки drop-stitch под давлением 5–6 PSI'
+    - 'Жёсткие стенки 20 см, на которых можно сидеть'
+    - 'Накачивание за 15 минут'
+    - '2-летняя структурная гарантия'
   actions:
     - variant: primary
-      text: Explore the Pools
+      text: Посмотреть бассейны
       href: /products/
-    - text: Find Your Size
+    - text: Найти свой размер
       href: /size-guide/
-    - text: Why OLagoon
+    - text: Почему OLagoon
       href: /about/
   image:
     src: /images/olagoon/hero/pool-lagoon-hero.webp
-    alt: An OLagoon drop-stitch inflatable pool set up on a sunny backyard lawn
+    alt: 'Надувной бассейн OLagoon drop-stitch, установленный на солнечном газоне заднего двора'
 collection:
-  tagline: The Pool Collection
-  title: Three Lagoons. Pick Your Size.
+  tagline: Коллекция бассейнов
+  title: 'Три лагуна. Выберите свой размер.'
   subtitle: >-
-    From a two-person plunge to a 5-metre party lagoon — the same drop-stitch engineering and
-    rigid walls, in three footprints.
+    От двухместного погружного до 5-метрового лагуна для вечеринок — та же инженерия drop-stitch
+    и жёсткие стенки в трёх форматах.
   cta:
-    text: Compare All Models
+    text: Сравнить все модели
     href: /products/compare/
 who_we_serve:
-  tagline: Which Lagoon Fits?
-  title: Find the Pool That Fits Your Backyard
-  subtitle: Start with your space and who is swimming — every OLagoon pool shares the same yacht-grade core.
+  tagline: Какой лагун вам подойдёт?
+  title: Найдите бассейн, который впишется в ваш задний двор
+  subtitle: 'Начните с вашего пространства и того, кто будет плавать — каждый бассейн OLagoon имеет то же ядро яхтенного уровня.'
   items:
-    - title: Small Patios & Cold Plunges
-      keywords: plunge pool, compact inflatable pool, cold plunge
+    - title: Небольшие патио и холодные погружения
+      keywords: 'погружной бассейн, компактный надувной бассейн, холодное погружение'
       description: >-
-        A 2 m × 1.5 m plunge pool with sit-on walls — big enough for two, small enough for a
-        patio, deck, or garden corner.
+        Погружной бассейн 2 м × 1,5 м со стенками, на которых можно сидеть, — достаточно большой для
+        двоих и достаточно компактный для патио, террасы или уголка сада.
       icon: tabler:ripple
-      cta: View the Compact Plunge
+      cta: Посмотреть Compact Plunge
       link: /products/compact-plunge/
-    - title: Family Backyards
-      keywords: family pool, kids pool, backyard swimming
+    - title: Семейные задние дворы
+      keywords: 'семейный бассейн, детский бассейн, плавание на заднем дворе'
       description: >-
-        The best-selling 3 m × 2 m family pool — real swimming for 4–6 people, filtered water,
-        and walls the adults can sit on.
+        Самый продаваемый семейный бассейн 3 м × 2 м — настоящее плавание для 4–6 человек,
+        фильтруемая вода и стенки, на которых могут сидеть взрослые.
       icon: tabler:users
-      cta: View the Family Oasis
+      cta: Посмотреть Family Oasis
       link: /products/family-oasis/
-    - title: Full-Size Entertaining
-      keywords: party pool, large inflatable pool, 5m pool
+    - title: Полноразмерный приём гостей
+      keywords: 'бассейн для вечеринок, большой надувной бассейн, бассейн 5 м'
       description: >-
-        A flagship 5 m × 2.5 m lagoon for pool parties and entertaining — space for 8–10
-        swimmers and the whole summer crew.
+        Флагманский лагун 5 м × 2,5 м для вечеринок у бассейна и приёмов — место для 8–10
+        пловцов и всей летней компании.
       icon: tabler:beach
-      cta: View the Grand Lagoon
+      cta: Посмотреть Grand Lagoon
       link: /products/grand-lagoon/
 business_solutions:
-  tagline: Engineered Like a Yacht
-  title: Yacht-Grade Construction, Backyard-Sized
+  tagline: Спроектировано как яхта
+  title: 'Яхтенная конструкция в размере заднего двора'
   subtitle: >-
-    The same drop-stitch technology that keeps yacht tenders rigid at sea keeps OLagoon walls
-    ruler-straight in your garden.
+    Та же технология drop-stitch, которая держит яхтенные тендеры жёсткими в море, держит стенки
+    OLagoon идеально ровными в вашем саду.
   items:
-    - title: High-Density Drop-Stitch Core
+    - title: Высокоплотное ядро drop-stitch
       description: >-
-        Thousands of polyester threads lock the top and bottom PVC layers together, so the pool
-        runs hard at 5–6 PSI without bulging.
+        Тысячи полиэстеровых нитей связывают верхний и нижний слои ПВХ, поэтому бассейн
+        работает жёстко при 5–6 PSI без вздутий.
       icon: tabler:grid-dots
-    - title: 20 cm Sit-On Walls
+    - title: 'Стенки 20 см, на которых можно сидеть'
       description: >-
-        Rigid, flat-topped walls rated for seated adults — benches built into the pool, not
-        sagging vinyl rings.
+        Жёсткие стенки с плоским верхом, рассчитанные на сидящих взрослых, — скамейки, встроенные
+        в бассейн, а не провисающие виниловые кольца.
       icon: tabler:layout-navbar
-    - title: Integrated Filtration
+    - title: Встроенная фильтрация
       description: >-
-        Matched plumbing ports accept the OLagoon sand-filter pump, keeping thousands of litres
-        clear all season without cartridge refills.
+        Согласованные сантехнические порты принимают песочный фильтр-насос OLagoon, сохраняя тысячи
+        литров воды прозрачными весь сезон без замены картриджей.
       icon: tabler:filter
-    - title: Tested Before It Ships
+    - title: Испытано до отгрузки
       description: >-
-        Every pool is pressure-tested and inspected before packing, and backed by a 2-year
-        structural warranty.
+        Каждый бассейн испытывается давлением и проверяется перед упаковкой и подкрепляется
+        2-летней структурной гарантией.
       icon: tabler:shield-check
 proof_points:
-  title: Numbers That Hold Water
-  subtitle: Engineering and quality you can verify — on the label and in the backyard.
+  title: 'Цифры, которые выдерживают проверку'
+  subtitle: 'Инженерия и качество, которые можно проверить — на этикетке и на заднем дворе.'
   items:
     - metric: 5–6 PSI
-      label: Operating Pressure
-      detail: Yacht-tender pressure class
-    - metric: 20 cm
-      label: Rigid Wall Thickness
-      detail: Straight, sit-on strong
-    - metric: 15 min
-      label: Setup Time
-      detail: Unroll, inflate, fill
-    - metric: 2-year
-      label: Structural Warranty
-      detail: On every pool
+      label: Рабочее давление
+      detail: Класс давления яхтенных тендеров
+    - metric: 20 см
+      label: Толщина жёсткой стенки
+      detail: 'Ровные, прочные — можно сидеть'
+    - metric: 15 мин
+      label: Время установки
+      detail: 'Раскатать, накачать, наполнить'
+    - metric: 2 года
+      label: Структурная гарантия
+      detail: На каждый бассейн
 accessories:
-  tagline: Pool Essentials
-  title: Everything Your Lagoon Needs
+  tagline: Необходимое для бассейна
+  title: 'Всё, что нужно вашему лагуну'
   subtitle: >-
-    Filtration, heat retention, base protection, and safe entry — designed to pair with every
-    OLagoon pool.
+    Фильтрация, удержание тепла, защита основания и безопасный вход — создано для сочетания
+    с каждым бассейном OLagoon.
 faqs:
-  title: Backyard Pool FAQs
-  subtitle: Common questions from OLagoon owners about setup, care, and storage.
+  title: 'Часто задаваемые вопросы о бассейнах на заднем дворе'
+  subtitle: 'Типичные вопросы владельцев OLagoon об установке, уходе и хранении.'
   items:
-    - q: How long does setup take?
+    - q: Сколько времени занимает установка?
       a: >-
-        About 15 minutes to inflate with the electric pump, then 1–3 hours to fill depending on
-        your water pressure. No tools, no professional installation — unroll, inflate, connect
-        the filter, and fill with a garden hose.
-    - q: How rigid are the walls really?
+        Около 15 минут на накачивание электрическим насосом, затем 1–3 часа на наполнение в зависимости
+        от давления воды. Без инструментов и профессионального монтажа — раскатайте, накачайте,
+        подключите фильтр и наполните садовым шлангом.
+    - q: Насколько жёсткие стенки на самом деле?
       a: >-
-        OLagoon pools run at 5–6 PSI — the same pressure class as inflatable yacht tenders.
-        Thousands of drop-stitch threads lock the wall layers together, so the 20 cm walls stay
-        ruler-straight and adults can sit on the edge.
-    - q: What does maintenance involve?
+        Бассейны OLagoon работают при 5–6 PSI — том же классе давления, что и надувные яхтенные
+        тендеры. Тысячи нитей drop-stitch связывают слои стенок, поэтому стенки высотой 20 см остаются
+        идеально ровными, и взрослые могут сидеть на бортике.
+    - q: Что включает обслуживание?
       a: >-
-        The sand-filter pump circulates and cleans the water; backwash it about once a week with
-        the 6-way valve. Keep the thermal cover on between swims to keep debris out. The filter
-        sand lasts about 5 seasons — no cartridge refills.
-    - q: Can I leave it up all summer?
+        Песочный фильтр-насос циркулирует и очищает воду; делайте обратную промывку примерно раз
+        в неделю с помощью 6-позиционного клапана. Держите термочехол надетым между заплывами,
+        чтобы мусор не попадал в воду. Фильтрующий песок служит около 5 сезонов — без замены
+        картриджей.
+    - q: Можно ли оставлять бассейн на всё лето?
       a: >-
-        Yes. The UV-resistant PVC fabric is rated for full-season exposure. Use the included
-        ground mat on any surface, keep filtration running, and cover the pool overnight to
-        retain warmth and keep it clean.
-    - q: What surface can it go on?
+        Да. УФ-стойкая ткань ПВХ рассчитана на экспозицию в течение всего сезона. Используйте входящую
+        в комплект подложку на любой поверхности, держите фильтрацию включённой и накрывайте бассейн
+        на ночь, чтобы сохранять тепло и чистоту.
+    - q: На какую поверхность его можно устанавливать?
       a: >-
-        Any firm, level surface — lawn, pavers, or a concrete pad. Remove stones and sharp
-        objects first and lay the protective ground mat underneath. Filled pools are heavy, so
-        confirm decks are rated for a similar water volume.
-    - q: What happens in winter?
+        На любую твёрдую ровную поверхность — газон, плитку или бетонную площадку. Сначала уберите
+        камни и острые предметы и постелите защитную подложку. Наполненные бассейны тяжёлые, поэтому
+        убедитесь, что настил рассчитан на сопоставимый объём воды.
+    - q: Что происходит с бассейном зимой?
       a: >-
-        Drain, deflate, and fold the pool into its storage bag for indoor storage. That is the
-        point of drop-stitch: a full-size pool that packs into a box and comes back next summer.
+        Слейте воду, сдуйте бассейн и сложите его в сумку для хранения в помещении. В этом смысл
+        drop-stitch: полноразмерный бассейн, который помещается в коробку и возвращается следующим
+        летом.
 cta:
-  title: Ready to Build Your Backyard Lagoon?
+  title: 'Готовы построить свой лагун на заднем дворе?'
   subtitle: >-
-    Pick your size, add filtration, and be swimming this weekend — free shipping in the
-    contiguous US.
+    Выберите размер, добавьте фильтрацию и плавайте уже в эти выходные — бесплатная доставка
+    по континентальной части США.
   actions:
     - variant: primary
-      text: Become a Dealer
+      text: Стать дилером
       href: /oem-odm-manufacturer/
-    - text: Contact Us
+    - text: Связаться с нами
       href: /contact/

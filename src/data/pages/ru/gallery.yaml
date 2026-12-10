@@ -1,25 +1,25 @@
 meta:
-  title: 'Gallery — inflatable pools | {SITE}'
-  description: 'Browse the OLagoon gallery: inflatable pools, factory, and production photos from our professional inflatable pool factory.'
+  title: 'Галерея — надувные бассейны | {SITE}'
+  description: 'Просмотрите галерею OLagoon: надувные бассейны, фабрика и производственные фотографии с нашей профессиональной фабрики надувных бассейнов.'
   keywords:
-    - 'pool photos'
-    - 'inflatable pools gallery'
-    - 'inflatable pool pictures'
-    - 'inflatable pools photos'
+    - 'фотографии бассейнов'
+    - 'галерея надувных бассейнов'
+    - 'фото надувных бассейнов'
+    - 'снимки надувных бассейнов'
 hero:
-  tagline: Gallery
-  title: Gallery
-  subtitle: Product shots, factory floor, and adventures on the water
+  tagline: Галерея
+  title: Галерея
+  subtitle: 'Продуктовые снимки, фабрика и приключения на воде'
 
 albums:
-  - title: pools
-    desc: Drop-stitch inflatable pools for families, swim training, and backyard fun.
+  - title: Бассейны
+    desc: 'Надувные бассейны drop-stitch для семей, тренировок по плаванию и отдыха на заднем дворе.'
     images:
       - https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
       - https://assets.olagoon.com/images/olagoon/hero/tech-meeting-small.webp
       - https://assets.olagoon.com/images/olagoon/hero/olagoon-hero-design-concept.webp
-  - title: Factory & Workshop
-    desc: Our 12,000 m² manufacturing facility in Qingdao, China.
+  - title: Фабрика и цеха
+    desc: 'Наше производственное предприятие площадью 12 000 м² в Циндао, Китай.'
     images:
       - https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
       - https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
@@ -27,7 +27,7 @@ albums:
       - https://assets.olagoon.com/images/olagoon/factory/olagoon-pressure-testing.webp
 
 cta:
-  title: Want to see more?
-  desc: Follow us on social media for the latest product releases, factory updates, and customer adventures.
+  title: 'Хотите увидеть больше?'
+  desc: 'Подписывайтесь на нас в соцсетях, чтобы следить за новыми продуктами, новостями фабрики и приключениями клиентов.'
   instagram: Instagram
   youtube: YouTube

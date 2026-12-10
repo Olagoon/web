@@ -1,130 +1,130 @@
 meta:
-  title: 'R&D Center | {SITE}'
-  description: 'Research & Development — PVC fabric testing, drop-stitch engineering, RF welding, pressure and load testing, and quality control. Custom R&D services available.'
+  title: 'Центр R&D | {SITE}'
+  description: 'Исследования и разработки — испытания ПВХ-тканей, drop-stitch инженерия, ВЧ-сварка, испытания давлением и нагрузкой, контроль качества. Доступны услуги R&D на заказ.'
 
 hero:
-  tagline: R&D Center
-  title: R & D Center
-  subtitle: Focused on Progress
+  tagline: Центр R&D
+  title: Центр R&D
+  subtitle: Сфокусированы на прогрессе
 
 intro:
-  - OLagoon's Research and Development (R&D) Center is the driving force behind our mission to revolutionize backyard pools. We empower families globally with safer, more comfortable, and more enjoyable products through relentless innovation in inflatable drop-stitch pools. Our dedicated team of engineers, designers, and passionate product experts are shaping the future of the industry, consistently raising the bar for quality, performance, and sustainability.
-  - Our R&D facility brings together material scientists, design engineers, and production engineers under one roof. From fabric formulation and structural simulation to welding process development and full-scale water testing, every stage of product development is driven by data and validated by testing.
+  - Центр исследований и разработок (R&D) OLagoon — движущая сила нашей миссии по преобразованию дворовых бассейнов. Мы помогаем семьям во всём мире получать более безопасные, удобные и приятные продукты благодаря неустанному инновационному развитию в надувных бассейнах drop-stitch. Наша преданная команда инженеров, дизайнеров и увлечённых экспертов по продуктам формирует будущее отрасли, постоянно поднимая планку качества, производительности и устойчивости.
+  - Наша R&D-площадка объединяет под одной крышей учёных-материаловедов, инженеров-конструкторов и производственных инженеров. От рецептуры тканей и структурного моделирования до разработки сварочных процессов и полноразмерных испытаний на воде — каждый этап разработки продукта опирается на данные и подтверждается испытаниями.
 
 mission:
-  tagline: Our Mission
-  title: Innovating the Future of Inflatable Pools
+  tagline: Наша миссия
+  title: Инновации в будущем надувных бассейнов
   pillars:
     - icon: lightning
-      title: Technological Advancement
-      desc: Pioneering new materials, designs, and manufacturing for superior product performance and longevity.
+      title: Технологический прогресс
+      desc: Первопроходцы в новых материалах, конструкциях и производстве ради превосходных характеристик и долговечности продукции.
     - icon: design
-      title: User-Centric Design
-      desc: Deeply understanding and exceeding user needs through ergonomic and intuitive product design.
+      title: Дизайн с фокусом на пользователе
+      desc: Глубокое понимание и превышение потребностей пользователей благодаря эргономичному и интуитивному дизайну продуктов.
     - icon: globe
-      title: Sustainable Practices
-      desc: Minimizing our environmental footprint by utilizing eco-friendly materials and processes.
+      title: Устойчивые практики
+      desc: Минимизация нашего экологического следа за счёт эко-материалов и процессов.
     - icon: shield
-      title: Uncompromising Safety
-      desc: Ensuring the highest safety standards through rigorous testing and certification.
+      title: Бескомпромиссная безопасность
+      desc: Обеспечение высочайших стандартов безопасности через строгие испытания и сертификацию.
 
 pillars:
-  - title: Technological Advancement
-    desc: Pioneering new materials, designs, and manufacturing processes to deliver superior product performance and longevity.
+  - title: Технологический прогресс
+    desc: Новаторство в новых материалах, конструкциях и производственных процессах ради превосходных характеристик и долговечности продукции.
     icon: tech
-  - title: Advanced Materials
-    desc: Investigating cutting-edge PVC, composites, and sustainable alternatives for enhanced product characteristics.
+  - title: Передовые материалы
+    desc: Исследование передовых ПВХ, композитов и устойчивых альтернатив для улучшенных характеристик продукции.
     icon: materials
-  - title: Sustainability
-    desc: 'A Core Commitment: We are dedicated to environmental stewardship through sustainable manufacturing and recyclable materials.'
+  - title: Устойчивое развитие
+    desc: 'Ключевое обязательство: мы привержены заботе об окружающей среде через устойчивое производство и перерабатываемые материалы.'
     icon: sustainability
 
 capabilities:
-  tagline: Capabilities
-  title: R&D Capabilities
-  subtitle: Four core disciplines that give us end-to-end control over product development — from raw material research to final certification.
+  tagline: Возможности
+  title: Возможности R&D
+  subtitle: Четыре ключевых направления, дающих нам сквозной контроль над разработкой продукта — от исследования сырья до финальной сертификации.
   groups:
-    - title: Material Science & Fabric Technology
+    - title: Материаловедение и технология тканей
       items:
-        - PVC formulation analysis and optimisation
-        - UV stabilisation, flame retardancy, and anti-microbial additive development
-        - Multi-layer fabric lamination and adhesion engineering
-        - Accelerated ageing testing (UV, thermal, humidity, salt spray)
-    - title: Structural Engineering & Performance
+        - Анализ и оптимизация рецептур ПВХ
+        - Разработка УФ-стабилизаторов, огнезащитных и антимикробных добавок
+        - Многослойная ламинация тканей и инженерия адгезии
+        - Испытания ускоренного старения (УФ, термо, влажность, солевой туман)
+    - title: Конструкционная инженерия и производительность
       items:
-        - Parametric 3D pool design and FEA-driven shape optimisation
-        - Finite element analysis for structural and impact loads
-        - Scale-model prototyping and performance validation
-        - Custom pool development for special applications
-    - title: Welding & Joining Technology
+        - Параметрическое 3D-проектирование бассейнов и FEA-оптимизация формы
+        - Анализ методом конечных элементов для структурных и ударных нагрузок
+        - Прототипирование масштабных моделей и валидация характеристик
+        - Разработка бассейнов под специальные задачи
+    - title: Технология сварки и соединения
       items:
-        - RF dielectric welding process development and optimisation
-        - Hot-air, hot-wedge, and ultrasonic welding methods
-        - Adhesive bonding and seam tape qualification
-        - Weld strength modelling and lifetime prediction
-    - title: Testing, Certification & Compliance
+        - Разработка и оптимизация процесса ВЧ-диэлектрической сварки
+        - Методы горячевоздушной, горячеклиновой и ультразвуковой сварки
+        - Клеевое соединение и квалификация шовных лент
+        - Моделирование прочности швов и прогнозирование ресурса
+    - title: Испытания, сертификация и соответствие
       items:
-        - Quality management and CE compliance testing
-        - Independent third-party testing and certification support
-        - Custom test protocol development for procurement qualification
-        - In-service failure analysis and root-cause investigation
+        - Менеджмент качества и испытания на соответствие CE
+        - Независимые сторонние испытания и поддержка сертификации
+        - Разработка индивидуальных протоколов испытаний для квалификации закупок
+        - Анализ отказов в эксплуатации и исследование первопричин
 
 rd_numbers:
-  tagline: Innovation
-  title: R&D by the Numbers
+  tagline: Инновации
+  title: R&D в цифрах
   stats:
     - value: '14'
-      label: R&D engineers & scientists
+      label: Инженеры и учёные R&D
     - value: '8'
-      label: Active patents & filings
+      label: Действующие патенты и заявки
     - value: '6'
-      label: Specialised labs
-    - value: 12 yr
-      label: Average team experience
+      label: Специализированные лаборатории
+    - value: 12 лет
+      label: Средний опыт команды
 
 rd_services:
-  tagline: Custom R&D
-  title: R&D Services for Partners
+  tagline: R&D на заказ
+  title: Услуги R&D для партнёров
   services:
-    - title: Custom Material Development
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: OEM / ODM Product Engineering
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: Third-Party Testing & Certification
-      desc: Use our ISO-compliant test facilities for independent material testing, product validation, and certification support.
-  cta: Discuss your R&D requirements →
+    - title: Разработка материалов на заказ
+      desc: Мы разрабатываем индивидуальные рецептуры тканей, ламинатные пакеты и клеевые системы под вашу среду эксплуатации и целевые характеристики.
+    - title: Инженерия продукции OEM / ODM
+      desc: Мы разрабатываем индивидуальные рецептуры тканей, ламинатные пакеты и клеевые системы под вашу среду эксплуатации и целевые характеристики.
+    - title: Сторонние испытания и сертификация
+      desc: Используйте наши испытательные мощности, соответствующие ISO, для независимых испытаний материалов, валидации продукции и поддержки сертификации.
+  cta: Обсудить ваши задачи R&D →
   cta_link: /contact/
 
 vision:
-  tagline: Our Vision
-  title: Shaping the Future of Backyard Swimming
-  body: OLagoon strives to lead the inflatable pool industry through continuous innovation, unwavering quality, and a steadfast commitment to safety and sustainability — ultimately enriching backyard summers for families worldwide. The OLagoon R&D Center is where passion meets innovation, setting new standards for the backyard pool industry.
+  tagline: Наше видение
+  title: Формируем будущее плавания во дворе
+  body: OLagoon стремится возглавлять отрасль надувных бассейнов через непрерывные инновации, неизменное качество и твёрдую приверженность безопасности и устойчивости — делая дворовое лето ярче для семей по всему миру. Центр R&D OLagoon — это место, где страсть встречается с инновациями, задавая новые стандарты отрасли дворовых бассейнов.
 
 labs_section:
-  tagline: Labs
-  title: Our Laboratories
+  tagline: Лаборатории
+  title: Наши лаборатории
   labs:
     - image: https://assets.olagoon.com/images/olagoon/randd/olagoon-pvc-material-lab.webp
-      title: PVC Fabric Lab
-      description: Continuous research and testing of PVC fabrics for tensile strength, UV resistance, abrasion, and low-temperature flexibility to ensure long-term reliability in marine environments.
+      title: Лаборатория ПВХ-тканей
+      description: Непрерывные исследования и испытания ПВХ-тканей на прочность на разрыв, УФ-стойкость, истирание и гибкость при низких температурах для долгосрочной надёжности в морских условиях.
       href: /randdcenter/pvc-fabric-lab/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-      title: Design & Engineering Studio
-      description: CAD-driven design and finite element analysis of drop-stitch structures and PVC laminates. Every pool is digitally simulated for stress distribution and impact resistance before the first prototype is built.
+      title: Студия дизайна и инженерии
+      description: Проектирование на базе CAD и анализ методом конечных элементов drop-stitch конструкций и ПВХ-ламинатов. Каждый бассейн проходит цифровое моделирование напряжений и ударостойкости до создания первого прототипа.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-      title: RF Welding Center
-      description: Dedicated radio-frequency welding facility with precision temperature and pressure control, producing high-strength, airtight seams that meet international standards for inflatable pools.
+      title: Центр ВЧ-сварки
+      description: Специализированный участок радиочастотной сварки с точным контролем температуры и давления, производящий высокопрочные герметичные швы, соответствующие международным стандартам для надувных бассейнов.
       href: /randdcenter/rf-welding/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-original.webp
-      title: Water Test Tank
-      description: Scale-model and full-size testing in our in-house water tank to verify wall rigidity, seam strength, stability, and load safety margins across a range of conditions.
+      title: Испытательный бассейн
+      description: Испытания масштабных моделей и полноразмерных изделий в собственном бассейне для проверки жёсткости стенок, прочности швов, устойчивости и запасов прочности по нагрузке в различных условиях.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-      title: Prototype Workshop
-      description: Full-scale prototyping and fitting facility where new models are built, fitted, and water-tested. Every prototype undergoes a minimum 20-hour in-water test programme before production approval.
+      title: Мастерская прототипов
+      description: Площадка полноразмерного прототипирования и оснащения, где новые модели собираются, оснащаются и испытываются на воде. Каждый прототип проходит минимум 20-часовую программу испытаний в воде до одобрения производства.
       href: /randdcenter/prototype-workshop/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-      title: Quality & Inspection Lab
-      description: Dedicated quality assurance lab performing tensile testing, air-retention cycling, seam peel tests, and material certification to ensure every pool leaving the workshop meets our published specifications.
+      title: Лаборатория качества и инспекции
+      description: 'Специализированная лаборатория обеспечения качества: испытания на разрыв, циклирование на удержание воздуха, тесты швов на отслаивание и сертификация материалов, чтобы каждый бассейн, покидающий мастерскую, соответствовал опубликованным спецификациям.'
       href: /randdcenter/quality-inspection-lab/
