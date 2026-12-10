@@ -1,146 +1,146 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'Контакт — запитвания за партньорство и продукти | {SITE}'
+  description: 'Свържете се с OLagoon за партньорства, ко-бранд и запитвания за частна марка, или професионални паркове. Марка надуваеми басейни, отговаряме в рамките на 2 работни дни.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'оферта за дистрибутор на басейни'
+    - 'професионален доставчик на басейни'
+    - 'контакт с производител на басейни'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: Контакт
+  title: СВЪРЖЕТЕ СЕ С НАС
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: Изпратете ни съобщение
+  subtitle: 'За оферти, технически въпроси или запитвания за партньорство, пишете ни. Отговаряме в рамките на един работен ден.'
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: Изпратете запитване → Заявете оферта
+  success_message: Благодарим! Вашето съобщение пристигна в пощенската ни кутия. Ще отговорим в рамките на един работен ден.
+  error_message: 'Нещо се обърка при изпращането на вашето съобщение. Моля, опитайте отново или ни пишете директно.'
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'Анти-спам: моля, решете следното'
   fields:
     - name: country
-      label: Country
+      label: Държава
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: Очакван обем на поръчката
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: Изберете очаквания обем...
         - value: sample
-          label: Samples / Prototypes only
+          label: Само мостри / прототипи
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 бройки (мостри / проба)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 бройки
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 бройки
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ бройки (цени за обем)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: Нужна ли е персонализация?
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: Изберете тип персонализация...
         - value: none
-          label: Standard product (no customization)
+          label: Стандартен продукт (без персонализация)
         - value: logo
-          label: Custom Logo / Branding only
+          label: Само поръчково лого / брандиране
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: Пълен ко-бранд (размер, цвят, графика, опаковка)
         - value: consultation
-          label: Not sure — need consultation
+          label: Не съм сигурен — необходима е консултация
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: Продуктови категории от интерес
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: Изберете продуктова категория...
         - value: all
-          label: All products / Full catalog
+          label: Всички продукти / Пълен каталог
         - value: pool
-          label: pools / inflatable pool
+          label: басейни / надуваем басейн
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: Аксесоари за басейни и резервни части
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: Аксесоари (помпи, гребла, чанти)
       step: 1
     - name: firstName
-      label: First Name
+      label: Име
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: Фамилия
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: Име на компанията
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: Е-поща
       row: 3
       type: email
       step: 2
     - name: tel
-      label: TEL
+      label: Телефон
       row: 3
       type: tel
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: Адрес
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: Пощенски код
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: Тема
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: Съобщение
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: Други начини да се свържете с нас
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: Продажбени запитвания
+      description: 'Оферти, конфигурации, кандидатстване на дилъри и големи поръчки.'
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: Техническа поддръжка
+      description: 'Гаранция, ремонти, резервни части и въпроси за експлоатацията.'
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: Преса и партньорства
+      description: 'Медиин пакети, спонсорство и индустриално сътрудничество.'
       icon: tabler:news
-    - title: Phone
+    - title: Телефон
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: Е-поща
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
+    - title: Седалище
       description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
+  title: Нашето местоположение
+  subtitle: Посетете ни в нашето седалище
   address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
   zoom: 15

@@ -1,72 +1,72 @@
 meta:
-  title: 'Engineering Expertise — Built into Every Pool | {SITE}'
-  description: 'Decades of marine engineering applied to every pool. OLagoon masters drop stitch, marine-grade PVC, and professional inflatable pool design.'
+  title: 'Инженерна експертиза — вградена във всеки басейн | {SITE}'
+  description: 'Десетилетия морски инженеринг, приложени във всеки басейн. OLagoon владее до съвършенство drop-stitch технологията, морския PVC и професионалния дизайн на надуваеми басейни.'
   keywords:
-    - 'pool engineering'
-    - 'inflatable pools manufacturer'
-    - 'inflatable pool manufacturing'
+    - 'инженеринг на басейни'
+    - 'производител на надуваеми басейни'
+    - 'производство на надуваеми басейни'
 hero:
-  tagline: Engineering Expertise
-  title: 'Decades of Pool Engineering<br />in Every Pool'
-  subtitle: 'OLagoon combines deep material science, precision manufacturing, and real-world testing to produce pools that perform when it matters.'
+  tagline: Инженерна експертиза
+  title: 'Десетилетия инженеринг на басейни<br />във всеки басейн'
+  subtitle: 'OLagoon съчетава дълбоко материалознание, прецизно производство и изпитвания в реални условия, за да произвежда басейни, които работят, когато има значение.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-    alt: OLagoon pool engineering and R&D team at work
+    alt: 'Инженерен и R&D екип за басейни OLagoon в действие'
 expertise_materials:
-  tagline: Material Science
-  title: 'Choosing the Right Material<br />for Every Application'
-  subtitle: 'We work with two core materials — each selected for specific use cases and performance requirements.'
+  tagline: Материалознание
+  title: 'Изборът на правилния материал<br />за всяко приложение'
+  subtitle: 'Работим с два основни материала — всеки избран за конкретни случаи на употреба и изисквания за производителност.'
   columns: 3
   items:
-    - title: Marine-Grade PVC
-      description: '1100 denier PVC fabric — our most versatile material. UV-stabilized, abrasion-resistant, and REACH compliant. Ideal for pools where weight and cost efficiency matter.'
+    - title: PVC с морски клас
+      description: 'Тъкан от PVC с 1100 денер — нашият най-универсален материал. UV-стабилизиран, устойчив на абразия и съответстващ на REACH. Идеален за басейни, при които теглото и ефективността на разходите имат значение.'
       icon: tabler:droplet
-    - title: Drop-Stitch Fabric
-      description: 'High-density drop-stitch fabric with thousands of internal polyester threads — inflates to a rigid core at 5-6 PSI for walls and floors that stay straight all season.'
+    - title: Drop-stitch тъкан
+      description: 'Drop-stitch тъкан с висока плътност и хиляди вътрешни полиестерни нишки — надува се до твърдо ядро при 5–6 PSI за стени и подове, които остават прави през целия сезон.'
       icon: tabler:building-arch
 expertise_manufacturing:
-  tagline: Manufacturing Capabilities
-  title: 'Precision Manufacturing<br />at Every Step'
-  subtitle: 'Our 12,000 m² facility is equipped with specialized machinery for every stage of production.'
+  tagline: Производствени възможности
+  title: 'Прецизно производство<br />на всяка стъпка'
+  subtitle: 'Нашата база от 12.000 m² е оборудвана със специализирани машини за всеки етап от производството.'
   columns: 2
   items:
-    - title: CNC Cutting
-      description: 'Computer-controlled cutting ensures precise, repeatable fabric panels with minimal waste. Every piece fits exactly as designed.'
+    - title: CNC рязане
+      description: 'Компютърно управляваното рязане осигурява прецизни, повтаряеми панели от тъкан с минимални отпадъци. Всяка част пасва точно така, както е проектирана.'
       icon: tabler:cpu
-    - title: High-Frequency Welding
-      description: 'Industrial HF welding creates seams stronger than the base material. Consistent temperature and pressure control ensures air-tight seals across every production run.'
+    - title: Заваряване с високочестотен ток
+      description: 'Индустриалното заваряване с високочестотен ток създава шевове, по-здрави от основния материал. Постоянният контрол на температурата и налягането осигурява херметични уплътнения във всяка производствена партида.'
       icon: tabler:bolt
-    - title: Drop Stitch Core Assembly
-      description: 'Thousands of polyester threads connect top and bottom fabric layers, allowing high-pressure inflation at 5-6 PSI operating pressure for rigid, stable pools.'
+    - title: Монтиране на drop-stitch ядрото
+      description: 'Хиляди полиестерни нишки свързват горния и долния пласт тъкан, позволявайки надуване с високо налягане при работно налягане от 5–6 PSI за твърди и стабилни басейни.'
       icon: tabler:building-arch
-    - title: Pressure Testing
-      description: 'Every inflatable product is pressure-tested before shipping. Pools are tested at full rated pressure — if it holds there, it will perform all season.'
+    - title: Изпитване на налягане
+      description: 'Всеки надуваем продукт е изпитан на налягане преди изпращане. Басейните се тестват при пълното номинално налягане — ако издържи там, ще работи през целия сезон.'
       icon: tabler:wind
-    - title: Seam Strength Testing
-      description: 'Random samples from each production batch undergo destructive seam strength testing. Results are logged and traceable to specific production runs.'
+    - title: Изпитване на якостта на шевовете
+      description: 'Случайни мостри от всяка производствена партида минават през разрушително изпитване на якостта на шевовете. Резултатите се записват и проследяват до конкретни производствени партии.'
       icon: tabler:files
-    - title: Water Testing
-      description: 'Every model undergoes full-water testing before certification. Real-world fill cycles validate performance, stability, and watertightness.'
+    - title: Изпитване с вода
+      description: 'Всеки модел преминава пълно изпитване с вода преди сертификация. Реалните цикли на пълнене потвърждават производителността, стабилността и водонепропускливостта.'
       icon: tabler:droplet
 expertise_design:
-  tagline: Design & Engineering
-  title: 'Engineered for Real Conditions'
-  subtitle: 'Our design philosophy starts with how the pool will be used — then builds the engineering around that use case.'
+  tagline: Дизайн и инженеринг
+  title: 'Проектиран за реални условия'
+  subtitle: 'Нашата дизайн философия започва от това как ще се използва басейнът — след това изгражда инженеринга около този случай на употреба.'
   items:
-    - title: Performance Pool Design
-      description: 'Each pool is tuned for its use case — compact footprints for plunge soaking, family-sized layouts for play, and generous swim areas for daily laps.'
-    - title: Drop-Stitch Safety
-      description: 'Every pool features a rigid drop-stitch core with reinforced walls. If a section is damaged, the high-tensile drop-stitch structure keeps the pool operational.'
-    - title: Ergonomic Pool Layout
-      description: 'Wall seating, entry points, and internal layout are designed around real comfort — whether playing, exercising, or lounging on a summer afternoon.'
-    - title: Custom Configuration
-      description: 'Wall colors, liner patterns, accessory mounts, and equipment packages — each model can be customized to match specific requirements.'
+    - title: Дизайн за производителност
+      description: 'Всеки басейн е настроен за своя случай на употреба — компактни размери за потапяне, семейни оформления за игра и просторни зони за ежедневно плуване.'
+    - title: Drop-stitch безопасност
+      description: 'Всеки басейн разполага с твърдо drop-stitch ядро с подсилени стени. Ако някоя секция е повредена, структурата от drop-stitch нишки с висока якост на опън поддържа басейна в работно състояние.'
+    - title: Ергономично оформление на басейна
+      description: 'Седалки по стените, входни точки и вътрешно оформление, проектирани около реален комфорт — независимо дали играете, спортувате или се наслаждавате на летен следобед.'
+    - title: Поръчкова конфигурация
+      description: 'Цветове на стените, шарки на вътрешното покритие, крепежи за аксесоари и пакети оборудване — всеки модел може да се персонализира според конкретни изисквания.'
 cta:
-  title: 'Have a specific application in mind?'
-  subtitle: 'Our engineering team can advise on material selection, design, and manufacturing for your project.'
+  title: 'Имате конкретно приложение предвид?'
+  subtitle: 'Нашият инженерен екип може да ви посъветва за избора на материали, дизайна и производството за вашия проект.'
   actions:
     - variant: primary
-      text: Ask our engineers
+      text: Попитайте нашите инженери
       href: /contact/
-    - text: View product range
+    - text: Вижте продуктовия диапазон
       href: /products/

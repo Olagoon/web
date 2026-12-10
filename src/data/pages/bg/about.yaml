@@ -1,122 +1,122 @@
 meta:
-  title: 'About OLagoon — Inflatable Pool Brand & Manufacturer | {SITE}'
-  description: 'OLagoon is a global inflatable pool brand, operated by Olagoon LLC and built by our Qingdao Operation Team. Discover our story, engineering, certified quality, and country partner programs.'
+  title: 'За OLagoon — марка надуваеми басейни и производител | {SITE}'
+  description: 'OLagoon е глобална марка надуваеми басейни, управлявана от Olagoon LLC и изградена от нашия оперативен екип в Циндао. Открийте нашата история, инженеринга, сертифицираното качество и програмите за партньори по страни.'
   keywords:
-    - 'inflatable pools brand'
-    - 'inflatable pool brand'
-    - 'country pool distributor'
-    - 'co-branded pool collections'
+    - 'марка надуваеми басейни'
+    - 'марка надуваем басейн'
+    - 'дистрибутор на басейни по страни'
+    - 'ко-брандирани колекции басейни'
 hero:
-  tagline: About us
+  tagline: За нас
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/round-drop-stitch-wall-rings.webp
-    alt: OLagoon round drop-stitch pool wall rings
+    alt: 'Кръгли drop-stitch пръстени на стените на басейн OLagoon'
   title: |
-    Pool engineering, <br />
-    built the <span class="text-accent dark:text-white">OLagoon</span> way
-  subtitle: 'We started in a Qingdao workshop with one pool and a stubborn belief: backyard products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every pool still passes through the same hands that started the company.'
+    Инженеринг на басейни, <br />
+    изграден по начина на <span class="text-accent dark:text-white">OLagoon</span>
+  subtitle: 'Започнахме в работилница в Циндао с един басейн и упорито убеждение: продуктите за двора трябва да се проектират така, сякаш има значение — защото имат. Днес доставяме в над 50 държави, но всеки басейн все още минава през същите ръце, които основаха компанията.'
 
 stats:
-  title: By the numbers
+  title: По цифрите
   columns: 4
   stats:
-    - title: Pools delivered
-      amount: '2,400+'
-    - title: Countries shipped
+    - title: Доставени басейни
+      amount: '2.400+'
+    - title: Държави с доставки
       amount: '40'
-    - title: Years of combined experience
+    - title: Години общ опит
       amount: '60'
-    - title: Average warranty response (hours)
+    - title: Среден гаранционен отговор (часове)
       amount: '24'
 
 features3_what_we_build:
-  title: What we build
-  subtitle: 'We started in a Qingdao workshop with one pool and a stubborn belief: backyard products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every pool still passes through the same hands that started the company.'
+  title: Какво създаваме
+  subtitle: 'Започнахме в работилница в Циндао с един басейн и упорито убеждение: продуктите за двора трябва да се проектират така, сякаш има значение — защото имат. Днес доставяме в над 50 държави, но всеки басейн все още минава през същите ръце, които основаха компанията.'
   columns: 3
   isBeforeContent: true
   items:
-    - title: Inflatable Pools
-      description: Family inflatable pools from 9 ft to 12 ft with rigid drop-stitch walls for full-size backyard swimming.
+    - title: Надуваеми басейни
+      description: 'Семейни надуваеми басейни от 9 до 12 фута с твърди drop-stitch стени за пълноценно плуване в двора.'
       icon: tabler:pool
-    - title: Portable Hot Tubs
-      description: Portable hot tubs that heat, filter, and inflate in minutes — spa comfort without plumbing or wiring.
+    - title: Преносими спа басейни
+      description: 'Преносими спа басейни, които се нагряват, филтрират и надуват за минути — спа комфорт без водопроводни и електрически инсталации.'
       icon: tabler:ripple
-    - title: Premium Pool Packages
-      description: Complete pool packages with covers, filtration, and entry steps — everything a backyard needs, in one delivery.
+    - title: Премиум комплекти басейни
+      description: 'Пълни комплекти басейни с покривала, филтрация и входни стълби — всичко, което трябва на един двор, в една доставка.'
       icon: tabler:crown
 
 features3_more:
   columns: 3
   isAfterContent: true
   items:
-    - title: Accessories
-      description: Filters, pumps, covers, and accessories. All matched to our pools.
+    - title: Аксесоари
+      description: 'Филтри, помпи, покривала и аксесоари. Всички съобразени с нашите басейни.'
       icon: tabler:package
-    - title: Repair & service
-      description: In-house pool repair, liner replacement and accessory upgrades.
+    - title: Ремонт и обслужване
+      description: 'Ремонт на басейни в собствен сервиз, подмяна на вътрешното покритие и надграждане на аксесоари.'
       icon: tabler:tool
-    - title: Custom builds
-      description: Project-by-project design for commercial, resort, and institutional customers.
+    - title: Поръчкови проекти
+      description: 'Проектиране за всеки проект поотделно за търговски, курортни и институционални клиенти.'
       icon: tabler:hammer
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-    alt: Pool design and engineering discussion
+    alt: Дискусия за дизайн и инженеринг на басейн
 
 steps2_values:
-  title: Our values
-  subtitle: Three principles that have shaped every product since day one.
+  title: Нашите ценности
+  subtitle: Три принципа, оформили всеки продукт от първия ден.
   items:
-    - title: Build like it carries your family
-      description: Every pool, weld and fastener is treated as if our own families will use it.
+    - title: Създавайте така, сякаш носи вашето семейство
+      description: 'Всеки басейн, заварка и крепеж се третира така, сякаш нашите собствени семейства ще ги използват.'
       icon: tabler:heart
-    - title: Engineer before we sell
-      description: Every design is prototyped, pressure-tested, and certified before a single unit goes on sale.
+    - title: Проектирайте, преди да продавате
+      description: 'Всеки дизайн е прототипиран, изпитан на налягане и сертифициран, преди да излезе за продажба дори един брой.'
       icon: tabler:settings
-    - title: Support that outlasts the warranty
-      description: Twenty-year-old pools still call us for spare parts, and we still pick up.
+    - title: Поддръжка, която надживява гаранцията
+      description: 'От двайсетгодишни басейни все още ни търсят за резервни части — и ние все още отговаряме.'
       icon: tabler:headset
 
 steps2_milestones:
-  title: Milestones
-  subtitle: A short version of the OLagoon story.
+  title: Ключови моменти
+  subtitle: Кратка версия на историята на OLagoon.
   isReversed: true
   items:
-    - title: Founded in a coastal workshop
-      description: Started by two marine engineers with a CNC mill and a stubborn idea.
+    - title: Основана в крайбрежна работилница
+      description: 'Стартирана от двама морски инженери с CNC фреза и упорита идея.'
       icon: tabler:building-factory
-    - title: First 1,000 pools delivered
-      description: Reached in our seventh year, mostly through word of mouth and repeat customers.
+    - title: Първите 1.000 басейна доставени
+      description: 'Постигнато в седмата ни година, главно чрез устно предаване и клиенти, които се връщат.'
       icon: tabler:circle-check
-    - title: International export programme
-      description: Now shipping to 40+ countries with localised support partners on five continents.
+    - title: Международна програма за износ
+      description: 'Днес доставяме в над 40 държави с локални партньори за поддръжка на пет континента.'
       icon: tabler:world
 
 features2_locations:
-  title: Our locations
-  tagline: Find us
+  title: Нашите локации
+  tagline: Намерете ни
   columns: 3
   items:
-    - title: Headquarters & workshop
-      description: Qingdao, China — our design studio, factory, and main workshop under one roof.
-    - title: EU service centre
-      description: European warehouse and service centre handling spares, warranty claims, and fast local delivery.
-    - title: APAC partner network
-      description: Authorised service partners in Australia, Japan, Singapore and Hong Kong.
+    - title: Седалище и работилница
+      description: 'Циндао, Китай — нашето дизайнерско студио, фабрика и главна работилница под един покрив.'
+    - title: Обслужващ център в ЕС
+      description: 'Европейски склад и обслужващ център за резервни части, гаранционни претенции и бързи местни доставки.'
+    - title: Партньорска мрежа в Азиатско-тихоокеанския регион
+      description: 'Оторизирани сервизни партньори в Австралия, Япония, Сингапур и Хонконг.'
 
-brand_hub_tagline: Brand
-brand_hub_title: Explore Our Brand
-brand_hub_subtitle: Dive deeper into our pool engineering expertise, global presence, and the principles that drive us.
+brand_hub_tagline: Марка
+brand_hub_title: Разгледайте нашата марка
+brand_hub_subtitle: 'Потопете се по-дълбоко в нашата експертиза в басейновия инженеринг, глобалното ни присъствие и принципите, които ни движат.'
 
 brand_hub_cards:
-  - title: Engineering Expertise
-    desc: Decades of material science, precision manufacturing, and real-world testing — from PVC fabrication to drop-stitch technology.
+  - title: Инженерна експертиза
+    desc: 'Десетилетия материалознание, прецизно производство и изпитвания в реални условия — от PVC обработка до drop-stitch технология.'
     link: /brand-marine-expertise/
-    link_label: 'Learn more →'
-  - title: Global Presence
-    desc: Shipping to 50+ countries from our Qingdao facility with authorized service partners across Europe, Asia-Pacific, and the Americas.
+    link_label: 'Научете повече →'
+  - title: Глобално присъствие
+    desc: 'Доставки в над 50 държави от нашата база в Циндао с оторизирани сервизни партньори в Европа, Азиатско-тихоокеанския регион и Америките.'
     link: /brand-global-presence/
-    link_label: 'Learn more →'
-  - title: Why OLagoon
-    desc: A brand built on verified quality — dual certification (ISO 9001 + BSCI), CE compliance, and exclusive country partnerships with limited co-branded collections for pool and leisure businesses.
+    link_label: 'Научете повече →'
+  - title: Защо OLagoon
+    desc: 'Марка, изградена върху проверено качество — двойна сертификация (ISO 9001 + BSCI), CE съответствие и изключителни партньорства по страни с ограничени ко-брандирани колекции за басейнов и развлекателен бизнес.'
     link: /brand-why-olagoon/
-    link_label: 'Learn more →'
+    link_label: 'Научете повече →'

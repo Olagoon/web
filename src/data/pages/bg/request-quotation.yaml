@@ -1,98 +1,98 @@
 meta:
-  title: 'Request a Quotation — OEM pool Manufacturing | {SITE}'
-  description: 'Request a detailed quotation for your inflatable pools project. OEM/ODM manufacturing, private label, or custom fleets — we respond within 2 business days.'
+  title: 'Заявете оферта — OEM производство на басейни | {SITE}'
+  description: 'Заявете подробна оферта за вашия проект с надуваеми басейни. OEM/ODM производство, частна марка или поръчкови флоти — отговаряме в рамките на 2 работни дни.'
   keywords:
-    - 'request pool quote'
-    - 'oem inflatable pool quote'
-    - 'pool factory quotation'
-    - 'inflatable pools price'
+    - 'заявете оферта за басейн'
+    - 'оферта за OEM надуваем басейн'
+    - 'оферта от басейнова фабрика'
+    - 'цена на надуваеми басейни'
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Project'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Заявете оферта
+  title: 'Заявете оферта<br />за вашия проект'
+  subtitle: 'Разкажете ни за вашите изисквания и нашият екип ще отговори с подробна оферта в рамките на 2 работни дни.'
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Как работи
+  subtitle: 'Четири прости стъпки от запитването до офертата.'
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your product type, quantity, and specifications. The more detail you provide, the more accurate your quotation.'
+    - title: 'Стъпка 1: Подайте вашите изисквания'
+      description: 'Попълнете формата по-долу с типа продукт, количество и спецификации. Колкото повече детайли предоставите, толкова по-точна ще бъде вашата оферта.'
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our engineering team reviews your requirements and may contact you for clarification. We provide recommendations on product configuration and options.'
+    - title: 'Стъпка 2: Ние преглеждаме и съветваме'
+      description: 'Нашият инженерен екип преглежда вашите изисквания и може да се свърже с вас за уточняване. Даваме препоръки за конфигурацията на продукта и опциите.'
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, MOQ, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'Стъпка 3: Получете вашата оферта'
+      description: 'Получавате подробна оферта, включваща единични цени, MOQ, срок за доставка, платежни условия и опции за транспортиране. Обикновено в рамките на 48 часа.'
       icon: tabler:currency-dollar
-    - title: 'Step 4: Sample & Production'
-      description: 'After quote acceptance, we proceed to sample production (if applicable) or directly to mass production. Regular updates throughout the process.'
+    - title: 'Стъпка 4: Мостра и производство'
+      description: 'След приемане на офертата преминаваме към производството на мостра (ако е приложимо) или директно към серийно производство. Редовни актуализации през целия процес.'
       icon: tabler:building-factory
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us About Your Project'
-  subtitle: 'All fields with * are required.'
+  tagline: Форма за оферта
+  title: 'Разкажете ни за вашия проект'
+  subtitle: 'Всички полета с * са задължителни.'
   contact_fields:
-    firstName: First Name
-    lastName: Last Name
-    companyName: Company Name
-    email: E-mail
+    firstName: Собствено име
+    lastName: Фамилно име
+    companyName: Име на компанията
+    email: Имейл
   fields:
-    - name: Product Category
+    - name: Продуктова категория
       type: select
       options:
-        - Inflatable Pools
-        - Portable Hot Tubs
-        - Thermal Cover
-        - Pool Accessory
-        - Custom OEM/ODM
-    - name: Application
+        - Надуваеми басейни
+        - Преносими джакузита
+        - Топлоизолационно покривало
+        - Аксесоар за басейн
+        - Поръчков OEM/ODM
+    - name: Приложение
       type: select
       options:
-        - Backyard / Family
-        - Resort & Hospitality
-        - Therapy & Rehabilitation
-        - Fire & Rescue Training
-        - Municipal / Institutional
-        - OEM / Private Label
-        - Personal / Recreational
-        - Other
-    - name: Quantity
+        - Двор / Семейство
+        - Курорти и хотелиерство
+        - Терапия и рехабилитация
+        - Пожарно-спасително обучение
+        - Общински / Институционален
+        - OEM / Частна марка
+        - Лични / Рекреативни
+        - Друго
+    - name: Количество
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: 'напр. 50 бройки'
+    - name: Целеви пазар
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: 'напр. Европа, Северна Америка, Близкия изток'
+    - name: Държава за доставка
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Material Preference
+      placeholder: 'напр. Италия, ОАЕ, САЩ, Австралия'
+    - name: Предпочитание за материал
       type: select
       options:
-        - No Preference
-        - Marine-Grade PVC (1100 dtex)
-        - Drop-Stitch Core
-        - EVA Foam Padding
-    - name: Filtration & Pump Requirement
+        - Без предпочитание
+        - Морски клас PVC (1100 dtex)
+        - Drop-stitch ядро
+        - EVA подложка от пяна
+    - name: Изискване за филтрация и помпа
       type: text
-      placeholder: e.g. standard filtration package, electric pump, custom colors
-    - name: Customization Required
+      placeholder: 'напр. стандартен филтрационен пакет, електрическа помпа, поръчкови цветове'
+    - name: Необходима персонализация
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: 'напр. поръчкови цветове, брандиране/лого, опаковка, специални фитинги'
+    - name: Срок
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: 'напр. доставка в рамките на 90 дни'
+    - name: Допълнителни изисквания
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements — include reference drawings, specifications, or links if available
-    - name: Upload Specification
+      placeholder: Опишете вашето приложение, техническите спецификации или всякакви специални изисквания — приложете референтни чертежи, спецификации или линкове, ако са налични
+    - name: Качете спецификация
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, DWG, DXF)
-    - name: Upload Logo / Artwork
+      placeholder: 'Качете вашия технически лист, чертеж или референтен документ (PDF, DWG, DXF)'
+    - name: Качете лого / графика
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
+      placeholder: 'Качете вашето лого или графика за поръчково брандиране (AI, EPS, PNG)'
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our sales team and we will respond within 24 hours.'
+  title: 'Предпочитате да обсъдите по имейл?'
+  subtitle: 'Изпратете вашето запитване директно на нашия търговски екип и ще отговорим в рамките на 24 часа.'
   actions:
     - variant: primary
-      text: Email us directly
+      text: Пишете ни директно
       href: /contact/

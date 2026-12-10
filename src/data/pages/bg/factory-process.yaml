@@ -1,52 +1,52 @@
 meta:
-  title: 'Manufacturing Process — From Raw Material to Pool | {SITE}'
-  description: 'From raw material to backyard-ready pool: every step of the OLagoon manufacturing process under our control, from cutting and welding to testing.'
+  title: 'Производствен процес — от суровината до басейна | {SITE}'
+  description: 'От суровината до басейн, готов за двора: всяка стъпка от производствения процес на OLagoon под наш контрол — от рязането и заваряването до изпитванията.'
   keywords:
-    - 'pool manufacturing process'
-    - 'inflatable pools factory'
-    - 'inflatable pool production steps'
-    - 'pvc welding pool'
+    - 'производствен процес за басейни'
+    - 'фабрика за надуваеми басейни'
+    - 'стъпки в производството на надуваеми басейн'
+    - 'заваряване на PVC за басейни'
 hero:
-  tagline: Process
-  title: Manufacturing Process
-  subtitle: From raw material to backyard-ready pool — every step under our control
-  back_label: Back to Factory
+  tagline: Процес
+  title: Производствен процес
+  subtitle: От суровината до басейн, готов за двора — всяка стъпка под наш контрол
+  back_label: Обратно към фабриката
   back_link: /factory/
 
-intro: Unlike brands that outsource production to third-party factories, OLagoon owns and operates its entire manufacturing chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom requirements, and deliver consistent product quality batch after batch. Here is how a pool is built in our facility.
+intro: 'За разлика от марките, които възлагат производството на чужди фабрики, OLagoon притежава и управлява цялата си производствена верига. Тази вертикална интеграция ни позволява да поддържаме строг контрол на качеството на всеки етап, да реагираме бързо на поръчкови изисквания и да гарантираме постоянно качество на продукта партида след партида. Ето как се изгражда един басейн в нашето предприятие.'
 
 steps:
   - step: '01'
-    title: Material Receipt & Inspection
-    description: Every incoming batch of PVC fabric, drop-stitch material, EVA foam, and hardware is inspected against specification. Fabric samples are tested for tensile strength, thickness uniformity, and UV resistance before release to production. Non-conforming materials are quarantined and returned.
-    duration: 1–2 days
+    title: Приемане и проверка на материалите
+    description: 'Всяка входяща партида PVC тъкан, drop-stitch материал, EVA пяна и крепежни елементи се проверява спрямо спецификацията. Мострите тъкан се изпитват за якост на опън, равномерност на дебелината и UV устойчивост, преди да бъдат пуснати в производството. Материалите, които не отговарят на изискванията, се карантинират и връщат.'
+    duration: 1–2 дни
   - step: '02'
-    title: Automatic PVC Cutting
-    description: Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by pool model and chamber, then bundled for transfer to the welding workshop.
-    duration: 2–4 hours per pool kit
+    title: Автоматично рязане на PVC
+    description: 'Одобрените тъкани се поставят на автоматичната CNC машина за рязане и се разрязват с точност под милиметъра. Компютърно оптимизираното вложение подрежда панелите, за да сведе отпадъка до минимум — обикновено под 5 %. Изрязаните панели се етикират по модел басейн и камера и се групират за прехвърляне към заваръчния цех.'
+    duration: 2–4 часа на комплект басейн
   - step: '03'
-    title: Chamber Heat Sealing & Welding
-    description: Panels are tacked and bonded using heat sealing machines with hot-air welding at controlled temperatures of 200–300 °C. Main seams are reinforced with RF dielectric welding for airtight, high-strength joints. Completed chambers are inflated to 1.5× working pressure for 30-minute air-retention validation.
-    duration: 1–2 days per pool
+    title: Топлинно запечатване и заваряване на камерите
+    description: 'Панелите се фиксират и свързват с машини за топлинно запечатване чрез заваряване с горещ въздух при контролирани температури 200–300 °C. Основните шевове се укрепват с RF диелектрично заваряване за херметични високояки съединения. Готовите камери се надуват до 1,5× работното налягане за 30-минутна проверка на задържането на въздуха.'
+    duration: 1–2 дни на басейн
   - step: '04'
-    title: Pool Printing & Decoration
-    description: Pool wall graphics are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and sealed for UV and abrasion resistance.
-    duration: 1–2 days
+    title: Печат и декорация на басейна
+    description: 'Графиките по стените на басейна се нанасят с дигитален печат за пълноцветни дизайни с фото качество и със ситопечат за трайни лога и повтарящи се шарки. Отпечатъците се фиксират и запечатват за устойчивост на UV и износване.'
+    duration: 1–2 дни
   - step: '05'
-    title: Final Assembly & Fitting
-    description: Pools are fitted on the assembly line with valves, fittings, and accessories. Each unit follows a 100-point assembly checklist with mandatory sign-off at each stage.
-    duration: 2–4 days
+    title: Финално сглобяване и монтиране
+    description: 'Басейните се обзавеждат на монтажната линия с вентили, фитинги и аксесоари. Всяка единица следва 100-точков монтажен списък със задължително потвърждение с подпис на всеки етап.'
+    duration: 2–4 дни
   - step: '06'
-    title: Quality Testing & Inspection
-    description: 'Every completed pool undergoes mandatory quality gate: chamber air-retention test, hardware function check, fastener torque verification, and cosmetic inspection. Custom and prototype builds also receive full-water trials covering stability and structural integrity.'
-    duration: 1–2 days
+    title: Изпитване и контроль на качеството
+    description: 'Всеки завършен басейн преминава задължителен контролен пункт за качество: изпитване на задържането на въздуха в камерите, проверка на функциите на крепежните елементи, проверка на затягания момент и козметичен контроль. Поръчковите и прототипните изделия преминават също пълни изпитвания с вода за стабилност и конструктивна цялост.'
+    duration: 1–2 дни
   - step: '07'
-    title: Packing & Shipping
-    description: Pools are deflated, folded per procedure, packed in heavy-duty woven bags or plywood crates, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.
-    duration: 1 day
+    title: Пакетиране и изпращане
+    description: 'Басейните се спускат, сгъват по процедурата, опаковат се в издръжливи плетени чували или каси от шперплат и се товарят за изпращане. Всеки пакет се етикетира с модел, сериен номер и дестинация. Координираме с товарителите за контейнерни пратки FCL и LCL по целия свят.'
+    duration: 1 ден
 
 cta:
-  title: See our equipment and machinery
-  desc: Explore the industrial-grade equipment behind every OLagoon pool.
-  label: View equipment →
+  title: Вижте нашето оборудване и машини
+  desc: Разгледайте индустриалното оборудване, стоящо зад всеки басейн OLagoon.
+  label: Разгледайте оборудването →
   link: /factory/equipment/
