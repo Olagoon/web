@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'مورّد معدات تأجير المسابح وحلول الأساطيل | {SITE}'
+  description: 'مورّد معدات تأجير المسابح لمشغلي تأجير الحفلات والفعاليات. مسابح drop-stitch تجارية عالية الدوران مصممة للتأجير المتكرر — PVC مقاوم للأشعة فوق البنفسجية ودرزات معززة وأسطح سريعة الجفاف. وسّع عمل التأجير لديك مع OLagoon.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: مشغلو التأجير
+  title: 'وسّع عمل التأجير لديك<br />بثقة'
+  subtitle: 'مورّد معدات تأجير المسابح لمشغلي تأجير الحفلات والفعاليات. مسابح عالية الدوران مصممة لتأجير عطلة نهاية الأسبوع تلو الأخرى، طوال الموسم. تقويمك لن يبقى خاليًا أبدًا.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: أسطول تأجير من مسابح OLagoon جاهز لحجوزات نهاية الأسبوع
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: مصممة لضغط عمل التأجير
+  subtitle: 'كل مسبح مصمم لتحمل أكثر من 500 دورة تأجير بأقل صيانة ممكنة.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: 'أكثر من 500 دورة تأجير'
+      description: 'صمامات ودرزات مختبرة دوريًا بما يتجاوز 500 عملية تركيب وفك وإعادة لف.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'قماش مقاوم للأشعة فوق البنفسجية'
+      description: 'لا بهتان ولا تدهور بعد موسم كامل من الاستخدام في الهواء الطلق.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'قلب drop-stitch 2.0'
+      description: '16,000 خيط/م² — جدران صلبة عند 5-6 PSI، أصلب بكثير من المنتجات القابلة للنفخ العادية.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'أسطح سريعة الجفاف'
+      description: 'مسابح تُمسح وتعاد لفها للحجز التالي في أقل من 30 دقيقة.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'تخزين مدمج'
+      description: 'تُطوى المسابح في أكياس تخزين — أسطول تأجير كامل يتسع داخل شاحنة نقل واحدة.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'أحجام مرمزة بالألوان'
+      description: 'يمسك الموظفون المسبح المناسب فورًا بفضل الترميز اللوني للمقاسات.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: مؤشرات التشغيل
   stats:
-    - title: Pool Setup
-      amount: '< 30 min'
-    - title: Daily Care
-      amount: '~15 min'
-    - title: Parts Dispatch
-      amount: '48h'
-    - title: Defect Rate
+    - title: تركيب المسبح
+      amount: '< 30 دقيقة'
+    - title: العناية اليومية
+      amount: '~15 دقيقة'
+    - title: إرسال القطع
+      amount: '48 ساعة'
+    - title: معدل العيوب
       amount: '< 0.5%'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: دليل تحديد حجم الأسطول
+  subtitle: 'قدّر حجم الأسطول وإمكانات الإيرادات لعملية التأجير لديك.'
   tiers:
-    - label: Starter Fleet
+    - label: أسطول انطلاق
       pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
+      revenue: '25,000-45,000 دولار/سنة'
+    - label: عملية متنامية
       pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
+      revenue: '45,000-90,000 دولار/سنة'
+    - label: عملية متعددة الطواقم
       pools: '8-12'
-      revenue: '$90K-$150K/yr'
+      revenue: '90,000-150,000 دولار/سنة'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'جاهز لتوسيع عمل التأجير لديك؟'
+  subtitle: 'احصل على أسعار التأجير أو قارن موديلات المسابح لعمليتك.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'احصل على أسعار التأجير'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'قارن موديلات المسابح'
       href: '/compare/'
       variant: 'secondary'

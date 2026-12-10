@@ -1,116 +1,116 @@
 meta:
-  title: 'Resort & Hotel Pool Supplier | Resort Pool Programs | {SITE}'
-  description: 'Resort pool supplier for hotels and resorts worldwide. Commercial-grade drop-stitch pool packages, custom branding, staff training, and guest-ready installation in a single day.'
+  title: 'مورّد مسابح المنتجعات والفنادق | برامج مسابح المنتجعات | {SITE}'
+  description: 'مورّد مسابح للفنادق والمنتجعات حول العالم. باقات مسابح drop-stitch بجودة تجارية وعلامات مخصصة وتدريب للموظفين وتركيب جاهز للضيوف في يوم واحد.'
 
 hero:
-  tagline: Resorts & Hotels
-  title: 'Turn Your Lawn Into a Guest Magnet<br />With Premium Pool Programs'
-  subtitle: 'OLagoon equips resorts worldwide with commercial-grade drop-stitch pools — from 2-pool boutique packages to 6+ pool flagship programs. Custom branding, staff training, and replacement parts included.'
+  tagline: المنتجعات والفنادق
+  title: 'حوّل عشبك إلى جاذب للضيوف<br />ببرامج مسابح فاخرة'
+  subtitle: 'تجهز OLagoon المنتجعات حول العالم بمسابح drop-stitch بجودة تجارية — من باقات بوتيك بمسبحين إلى برامج رئيسية بأكثر من 6 مسابح. مع علامات مخصصة وتدريب للموظفين وقطع غيار.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Resort guests enjoying a drop-stitch pool on the lawn
+    alt: ضيوف منتجع يستمتعون بمسبح drop-stitch على العشب
 
 roi_section:
-  title: 'The Resort Pool Amenity Model'
-  subtitle: 'How resorts add guest-ready pool experiences in a single season — without permanent construction.'
+  title: 'نموذج مرافق المسابح للمنتجعات'
+  subtitle: 'كيف تضيف المنتجعات تجارب مسابح جاهزة للضيوف في موسم واحد — دون بناء دائم.'
   metrics:
-    - metric: '1 Day'
-      label: Installation Time
-      detail: A complete pool zone set up in a day — no construction; permits vary by jurisdiction
-    - metric: '90% Less'
-      label: vs In-Ground Construction
-      detail: Typical investment compared with a permanent pool build
-    - metric: '20 cm'
-      label: Sit-On Walls
-      detail: Shallow, supervision-friendly water depth for families
-    - metric: '48h'
-      label: Parts Dispatch
-      detail: Replacement parts shipped worldwide within 48 hours
+    - metric: 'يوم واحد'
+      label: زمن التركيب
+      detail: منطقة مسابح كاملة تُنصب في يوم واحد — دون بناء؛ التصاريح تختلف حسب الولاية القضائية
+    - metric: 'أقل بـ 90%'
+      label: مقارنة بالبناء تحت الأرض
+      detail: الاستثمار النموذجي مقارنة ببناء مسبح دائم
+    - metric: '20 سم'
+      label: جدران للجلوس عليها
+      detail: عمق مياه ضحل وملائم للإشراف يناسب العائلات
+    - metric: '48 ساعة'
+      label: إرسال القطع
+      detail: قطع الغيار تُشحن إلى أي مكان في العالم خلال 48 ساعة
 
 packages:
-  title: Resort Package System
-  subtitle: 'Choose the package that fits your guest capacity and season length. All packages include a 2-year warranty and CE certification.'
+  title: نظام باقات المنتجعات
+  subtitle: 'اختر الباقة المناسبة لطاقة الضيوف لديك وطول موسمك. تشمل جميع الباقات ضمانًا لمدة عامين واعتماد CE.'
   items:
-    - name: Starter Package
-      tagline: 'For boutique resorts and cabin parks'
+    - name: باقة الانطلاق
+      tagline: 'للمنتجعات البوتيك وحدائق الكبائن'
       features:
-        - '2 pools (Family Oasis 3 m × 2 m)'
-        - '2 sand-filter pump systems'
-        - 'Thermal covers + ground mats'
-        - 'Entry steps for easy access'
-        - 'Custom logo print on every pool'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $30K–$45K per season'
-      cta_text: 'Get Starter Package'
-    - name: Premium Package
-      tagline: 'For family resorts, 50-100 guests/day'
+        - 'مسبحان (Family Oasis بمقاس 3 م × 2 م)'
+        - 'نظاما ضخ بفلتر رملي'
+        - 'أغطية حرارية + حصائر أرضية'
+        - 'درجات دخول لسهولة الوصول'
+        - 'طباعة شعار مخصص على كل مسبح'
+        - 'ضمان لمدة عامين + معتمد CE'
+      revenue: 'برنامج كامل ابتداءً من 30,000-45,000 دولار للموسم'
+      cta_text: 'احصل على باقة الانطلاق'
+    - name: الباقة الفاخرة
+      tagline: 'للمنتجعات العائلية، 50-100 ضيف/يوم'
       features:
-        - '4 pools (Family Oasis + Grand Lagoon flagship)'
-        - '4 sand-filter pump systems'
-        - 'Complete accessory sets (covers, mats, steps)'
-        - 'Full custom branding on every pool'
-        - 'Staff training session (online)'
-        - '48-hour replacement parts dispatch'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $45K–$70K per season'
+        - '4 مسابح (Family Oasis + Grand Lagoon الرئيسي)'
+        - '4 أنظمة ضخ بفلتر رملي'
+        - 'أطقم ملحقات كاملة (أغطية وحصائر ودرجات)'
+        - 'علامة مخصصة كاملة على كل مسبح'
+        - 'جلسة تدريب للموظفين (عبر الإنترنت)'
+        - 'إرسال قطع الغيار خلال 48 ساعة'
+        - 'ضمان لمدة عامين + معتمد CE'
+      revenue: 'برنامج كامل ابتداءً من 45,000-70,000 دولار للموسم'
       popular: true
-      cta_text: 'Get Premium Package'
-    - name: Flagship Package
-      tagline: 'For large resorts & resort groups'
+      cta_text: 'احصل على الباقة الفاخرة'
+    - name: الباقة الرئيسية
+      tagline: 'للمنتجعات الكبيرة ومجموعات المنتجعات'
       features:
-        - '6+ pools including the Grand Lagoon flagship'
-        - 'Complete accessory sets (pumps, covers, mats, steps)'
-        - 'On-site staff training (2 days)'
-        - 'Dedicated account manager'
-        - 'Priority replacement parts (24h dispatch)'
-        - 'Full custom branding across the fleet'
-        - 'Marketing photo & video package'
-        - '2-year warranty + CE certified'
-      revenue: 'Custom programs from $70K per season'
-      cta_text: 'Get Flagship Package'
+        - 'أكثر من 6 مسابح بما فيها Grand Lagoon الرئيسي'
+        - 'أطقم ملحقات كاملة (مضخات وأغطية وحصائر ودرجات)'
+        - 'تدريب للموظفين في الموقع (يومان)'
+        - 'مدير حساب مخصص'
+        - 'أولوية قطع الغيار (إرسال خلال 24 ساعة)'
+        - 'علامة مخصصة كاملة عبر الأسطول'
+        - 'حزمة صور وفيديو تسويقية'
+        - 'ضمان لمدة عامين + معتمد CE'
+      revenue: 'برامج مخصصة ابتداءً من 70,000 دولار للموسم'
+      cta_text: 'احصل على الباقة الرئيسية'
 
 case_study:
-  quote: 'Two pools, one morning of setup, zero construction permits. By the first weekend our lawn had become the most photographed spot at the resort.'
-  author: 'General Manager'
-  location: 'Lakeside family resort, Minnesota, USA'
+  quote: 'مسبحان، صباح واحد للتركيب، صفر تصاريح بناء. بحلول أول عطلة نهاية أسبوع أصبح عشبنا أكثر بقعة يُلتقط لها الصور في المنتجع.'
+  author: 'المدير العام'
+  location: 'منتجع عائلي على ضفة بحيرة، مينيسوتا، الولايات المتحدة'
   results:
-    - label: 'Setup Time'
-      value: '1 Morning'
-    - label: 'Investment vs In-Ground'
+    - label: 'زمن التركيب'
+      value: 'صباح واحد'
+    - label: 'الاستثمار مقارنة بالبناء تحت الأرض'
       value: '-90%'
-    - label: 'Warranty'
-      value: '2 Years'
+    - label: 'الضمان'
+      value: 'عامان'
 
 features:
-  title: Why Resorts Choose OLagoon
-  subtitle: 'Commercial-grade durability, global logistics, and a partner who understands hospitality.'
+  title: لماذا تختار المنتجعات OLagoon
+  subtitle: 'متانة بجودة تجارية ولوجستيات عالمية وشريك يفهم الضيافة.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Every pool is cycle-tested to survive season after season of daily guest use.'
+    - title: 'أكثر من 500 دورة تأجير'
+      description: 'كل مسبح مختبر دوريًا لينجو موسمًا بعد موسم من الاستخدام اليومي للضيوف.'
       icon: 'tabler:shield-check'
-    - title: '48h Parts Dispatch'
-      description: 'Replacement parts shipped within 48 hours — your guest experience never waits.'
+    - title: 'إرسال القطع خلال 48 ساعة'
+      description: 'قطع الغيار تُشحن خلال 48 ساعة — تجربة ضيوفك لا تنتظر أبدًا.'
       icon: 'tabler:truck-delivery'
-    - title: 'Custom Branding'
-      description: 'Match your resort identity with custom colors and logo on every pool.'
+    - title: 'علامة مخصصة'
+      description: 'طابق هوية منتجعك بألوان وشعار مخصصين على كل مسبح.'
       icon: 'tabler:palette'
-    - title: 'Staff Training'
-      description: 'Online and on-site training on setup, water care, and supervision for your activities team.'
+    - title: 'تدريب الموظفين'
+      description: 'تدريب عبر الإنترنت وفي الموقع على التركيب والعناية بالمياه والإشراف لفريق أنشطتك.'
       icon: 'tabler:school'
-    - title: 'Global Logistics'
-      description: 'Shipping to 50+ countries with consolidated freight options.'
+    - title: 'لوجستيات عالمية'
+      description: 'شحن إلى أكثر من 50 دولة مع خيارات شحن مجمع.'
       icon: 'tabler:world'
-    - title: 'CE Certified'
-      description: 'Every pool CE-marked, REACH-compliant, and built in an ISO 9001:2015 factory.'
+    - title: 'معتمد CE'
+      description: 'كل مسبح يحمل علامة CE ومتوافق مع REACH ومصنوع في مصنع معتمد ISO 9001:2015.'
       icon: 'tabler:certificate'
 
 cta:
-  title: 'Ready to turn your lawn into a guest magnet?'
-  subtitle: 'Get your resort package quote or download our complete resort catalog.'
+  title: 'جاهز لتحويل عشبك إلى جاذب للضيوف؟'
+  subtitle: 'احصل على عرض سعر باقة المنتجع لديك أو نزّل كتالوج المنتجعات الكامل.'
   actions:
-    - text: 'Get Resort Package'
+    - text: 'احصل على باقة المنتجع'
       href: '/contact/?package=resort'
       variant: 'primary'
-    - text: 'Download Resort Catalog'
+    - text: 'نزّل كتالوج المنتجعات'
       href: '/resources/download-catalog/'
       variant: 'secondary'

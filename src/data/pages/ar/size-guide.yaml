@@ -1,60 +1,60 @@
 meta:
-  title: Size & Specs Guide — Drop-Stitch Inflatable Pools | {SITE}
-  description: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory. Find the right inflatable pool size for your backyard.
+  title: 'دليل الأحجام والمواصفات — المسابح القابلة للنفخ بتقنية drop-stitch | {SITE}'
+  description: 'الأبعاد والسعات والاستخدامات الموصى بها لكل مسبح وملحقات OLagoon. اعثر على حجم المسبح القابل للنفخ المناسب لحديقتك المنزلية.'
   keywords:
-    - inflatable pool size guide
-    - drop-stitch pool dimensions
-    - inflatable pool specs
-    - pool size chart
+    - 'دليل أحجام المسابح القابلة للنفخ'
+    - 'أبعاد مسابح drop-stitch'
+    - 'مواصفات المسابح القابلة للنفخ'
+    - 'جدول أحجام المسابح'
 hero:
-  title: Size & Specs Guide
-  subtitle: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory.
+  title: دليل الأحجام والمواصفات
+  subtitle: الأبعاد والسعات والاستخدامات الموصى بها لكل مسبح وملحقات OLagoon.
 categories:
-  pool: Drop-stitch inflatable pools with rigid 20 cm sit-on walls. Choose by backyard size, household, and how many people will swim.
-  accessory: Accessories and maintenance equipment to complement your OLagoon pool. Universal fit across all three pool models.
+  pool: مسابح قابلة للنفخ بتقنية drop-stitch بجدران صلبة بارتفاع 20 سم للجلوس عليها. اختر وفق مساحة الحديقة وحجم الأسرة وعدد السباحين.
+  accessory: ملحقات ومعدات صيانة لتكمل مسبح OLagoon لديك. مقاس موحد يناسب موديلات المسابح الثلاثة.
 table:
   headers:
-    product: Product
-    length: Length
-    width: Width
-    weight: Weight
-    max_load: Capacity
-    best_for: Best For
+    product: المنتج
+    length: الطول
+    width: العرض
+    weight: الوزن
+    max_load: السعة
+    best_for: الأنسب لـ
 how_to_choose:
-  title: How to Choose the Right Size
+  title: كيفية اختيار الحجم المناسب
   cards:
-    - title: Measure Your Space
-      description: Allow at least 60 cm of clear walkway around the pool. The Compact Plunge fits most patios and decks; the Family Oasis needs a small lawn; the Grand Lagoon suits a large backyard.
-    - title: Count Your Swimmers
-      description: Two adults? The Compact Plunge. A family of four to six? The Family Oasis. Regular pool parties of eight or more? The Grand Lagoon.
-    - title: Check Your Ground
-      description: Any firm, level surface works — lawn, pavers, or a concrete pad. Lay the protective ground mat first and confirm decks are rated for a filled pool.
+    - title: قِس مساحتك
+      description: اترك ممرًا مشيًا خاليًا من العوائق بعرض 60 سم على الأقل حول المسبح. يناسب Compact Plunge معظم الباحات والأسطح الخشبية؛ ويحتاج Family Oasis عشبًا صغيرًا؛ بينما يناسب Grand Lagoon حديقة منزلية واسعة.
+    - title: عُدّ سباحيك
+      description: شخصان بالغان؟ Compact Plunge. أسرة من أربعة إلى ستة أفراد؟ Family Oasis. حفلات مسابح منتظمة بثمانية أشخاص أو أكثر؟ Grand Lagoon.
+    - title: تحقق من أرضيتك
+      description: أي سطح صلب ومستوٍ يفي بالغرض — عشب أو أرضيات مرصوفة أو وسادة خرسانية. افرش الحصيرة الأرضية الواقية أولًا وتأكد من أن الأسطح الخشبية مصممة لتحمل مسبح ممتلئ.
 finder:
-  title: Find Your Pool
-  subtitle: Answer three quick questions and we will match you with the right pool.
-  q_experience: Who will use it?
-  exp_beginner: Adults only
-  exp_beginner_hint: Plunge, soak, and recovery
-  exp_intermediate: Family with kids
-  exp_intermediate_hint: Play and swim together
-  exp_advanced: Entertaining crowds
-  exp_advanced_hint: Parties and gatherings
-  q_use: How will you use your pool?
-  use_allaround: Cold plunge & recovery
-  use_touring: Family fun & kids play
-  use_yoga: Soaking & relaxation
-  use_fishing: Pool parties
-  use_performance: Fitness & exercise
-  use_family: Family & multi-person
-  use_kids: Kids & teens
-  q_weight: Backyard size
-  w_lt140: Small patio or deck
-  w_140_180: Small to mid lawn
-  w_180_230: Mid to large lawn
-  w_gt230: Large backyard
-  results_title: Your matches
-  results_hint: Select your swimmers, planned use, and backyard size to see your pool matches.
-  badge_best: Best Match
-  view_details: View details
-  start_over: Start over
-  compare_all: Compare all pools
+  title: اعثر على مسبحك
+  subtitle: أجب عن ثلاثة أسئلة سريعة وسنرشح لك المسبح المناسب.
+  q_experience: من سيستخدمه؟
+  exp_beginner: البالغون فقط
+  exp_beginner_hint: غطس ونقع واستشفاء
+  exp_intermediate: أسرة مع أطفال
+  exp_intermediate_hint: لعب وسباحة معًا
+  exp_advanced: استضافة الحشود
+  exp_advanced_hint: حفلات وتجمعات
+  q_use: كيف ستستخدم مسبحك؟
+  use_allaround: غطس بارد واستشفاء
+  use_touring: متعة عائلية ولعب الأطفال
+  use_yoga: نقع واسترخاء
+  use_fishing: حفلات المسابح
+  use_performance: لياقة وتمارين
+  use_family: عائلي ومتعدد الأفراد
+  use_kids: أطفال ومراهقون
+  q_weight: حجم الحديقة المنزلية
+  w_lt140: باحة أو سطح خشبي صغير
+  w_140_180: عشب صغير إلى متوسط
+  w_180_230: عشب متوسط إلى كبير
+  w_gt230: حديقة منزلية كبيرة
+  results_title: نتائج مطابقتك
+  results_hint: حدد سباحيك واستخدامك المخطط وحجم حديقتك المنزلية لعرض المسابح المطابقة.
+  badge_best: أفضل تطابق
+  view_details: عرض التفاصيل
+  start_over: ابدأ من جديد
+  compare_all: قارن جميع المسابح

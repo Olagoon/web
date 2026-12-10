@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'مصفوفة حلول عملاء الأعمال B2B | {SITE}'
+  description: 'مصفوفة حلول OLagoon الكاملة لعملاء الأعمال تغطي 12 نوعًا من العملاء — من مؤسسي الشركات الناشئة في مجال الأنشطة الخارجية إلى مشغلي المخيمات الصيفية.'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: حلول عملاء الأعمال B2B
+  title: '12 حلًا للأعمال<br />مطابقًا لنشاطك التجاري'
+  subtitle: 'من مؤسسي الشركات الناشئة إلى الموزعين العالميين — اعثر على حل OLagoon المصمم بدقة لنموذج عملك وقطاعك وأهدافك.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: مصنع OLagoon ومنشأة التصنيع
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: مصفوفة حلول العملاء
+  subtitle: 'كل نوع من العملاء، وحاجته الأساسية، وصفحة حل OLagoon المصممة له.'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: مؤسس شركة ناشئة في الأنشطة الخارجية
+      need: إنشاء علامة تجارية
+      solutionPage: ابنِ علامة مسابحك الخاصة
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: مدير علامة أنشطة خارجية قائمة
+      need: توسيع علامة الأنشطة الخارجية
+      solutionPage: توسيع محفظة علامة أنشطة خارجية
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: رائد أعمال التجارة الإلكترونية
+      need: نمو التجارة الإلكترونية
+      solutionPage: تطوير علامة مسابح للتجارة الإلكترونية
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: مشغل مرافق العافية والسبا
+      need: برامج العافية
+      solutionPage: برنامج مسابح للعافية والسبا
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: مشغل التأجير والفعاليات
+      need: عمليات التأجير
+      solutionPage: أسطول مسابح متين للتأجير
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: مشغل المنتجعات والفنادق
+      need: مرافق الضيوف
+      solutionPage: باقة مسابح للمنتجعات
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: مدرسة سباحة وبرنامج مائي
+      need: التدريب والتعليم
+      solutionPage: برنامج مسابح لمدارس السباحة
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: مشغل الفلل الفاخرة والإيجارات العقارية
+      need: تجربة ضيوف فاخرة
+      solutionPage: باقة مسابح للفلل الفاخرة
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: مشتري سلاسل التجزئة
+      need: قناة التجزئة
+      solutionPage: برنامج العلامة الخاصة للتجزئة
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: موزع إقليمي وشريك سلسلة التوريد
+      need: التوزيع الإقليمي
+      solutionPage: شريك OEM وسلسلة توريد إقليمي
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: وكالة فعاليات الشركات والتفعيل
+      need: فعاليات الشركات
+      solutionPage: باقة مسابح لفعاليات الشركات
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: مشغل المخيمات الصيفية وبرامج الشباب
+      need: برامج الشباب
+      solutionPage: باقة مسابح للمخيمات الصيفية
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: 'غير متأكد من الحل المناسب لنشاطك؟'
+  subtitle: 'صف مشروعك لفريق الأعمال لدينا وسنوصي بالتجهيزة والأسعار المناسبة.'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: تحدث مع فريق الأعمال لدينا
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: حمّل الكتالوج
       href: /resources/download-catalog/

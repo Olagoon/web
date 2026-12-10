@@ -1,89 +1,89 @@
 meta:
-  title: 'RF Welding Center — Dielectric Bonding for Airtight Seams | {SITE}'
-  description: 'Radio-frequency welding technology delivering compliant airtight seams. Peel testing, air-retention validation, and custom seam specifications.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'مركز اللحام بالموجات الراديوية — ترابط كهربائي للدرزات المحكمة | {SITE}'
+  description: 'تقنية اللحام بالموجات الراديوية لإنتاج درزات محكمة مطابقة للمعايير. اختبار النزع والتحقق من الاحتفاظ بالهواء ومواصفات درزات مخصصة.'
+back_text: 'العودة إلى مركز البحث والتطوير'
+home_label: 'الرئيسية'
 
 hero:
-  tagline: 'Lab 03'
-  title: 'RF Welding Center'
-  subtitle: 'Dielectric bonding technology for welds that hold under pressure'
+  tagline: 'المختبر 03'
+  title: 'مركز اللحام بالموجات الراديوية'
+  subtitle: 'تقنية ترابط كهربائي للحامات تصمد تحت الضغط'
   image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-  image_alt: 'OLagoon RF welding dielectric bonding process'
+  image_alt: 'عملية اللحام والترابط الكهربائي بالموجات الراديوية لدى OLagoon'
 
-intro: 'An inflatable pool is only as reliable as its seams. A single weak weld can compromise an entire chamber — and in a filled pool, a chamber failure is not an inconvenience; it is a safety hazard. At OLagoon, we have invested in a dedicated Radio-Frequency (RF) Welding Center that combines industrial-grade dielectric welding presses with rigorous process control and post-weld testing. Every seam we produce is documented, traceable, and certified to meet or exceed the requirements of EN 16582-1 and EN 16582-3 — the European standards for domestic above-ground swimming pools.'
+intro: 'المسبح القابل للنفخ لا يعدو موثوقية درزاته. فلحمة واحدة ضعيفة قد تُفسد غرفة كاملة — وفي مسبح ممتلئ، ليس فشل الغرفة مجرد إزعاج؛ بل خطر على السلامة. لدى OLagoon استثمرنا في مركز مخصص للّحام بالموجات الراديوية (RF) يجمع بين مكابس لحام كهربائية صناعية الطراز وتحكم صارم في العمليات واختبارات ما بعد اللحام. كل درز ننتجه موثق وقابل للتتبع ومعتمد ليحقق متطلبات EN 16582-1 وEN 16582-3 أو يتجاوزها — المعيارين الأوروبيين لمسابح السباحة المنزلية فوق الأرض.'
 
 content_html: |
-  <h2>The science behind the seam</h2>
-  <p>RF welding uses high-frequency electromagnetic energy (typically 27.12 MHz) to excite the polar molecules within PVC-coated fabric, generating heat precisely at the material interface. Unlike hot-air or hot-wedge welding, RF welding creates a true molecular bond — the two fabric layers fuse into a single homogeneous material at the weld zone, producing a joint that is as strong as the parent material itself.</p>
+  <h2>العلم الكامن خلف الدرز</h2>
+  <p>يستخدم اللحام بالموجات الراديوية طاقة كهرومغناطيسية عالية التردد (عادة 27.12 ميغاهرتز) لإثارة الجزيئات القطبية داخل القماش المطلي بـ PVC، مولدًا حرارة بدقة عند سطح التلامس بين المادتين. وعلى عكس اللحام بالهواء الساخن أو الإسفين الساخن، يخلق اللحام بالموجات الراديوية رابطة جزيئية حقيقية — إذ تنصهر طبقتا القماش في مادة متجانسة واحدة عند منطقة اللحام، منتجًا وصلة بقوة المادة الأصل نفسها.</p>
 
-  <h2>Welding equipment and process control</h2>
-  <p>Our welding centre is equipped with:</p>
+  <h2>معدات اللحام والتحكم في العملية</h2>
+  <p>مركز اللحام لدينا مزود بـ:</p>
   <table>
-    <thead><tr><th>Machine</th><th>Power / Capacity</th><th>Application</th></tr></thead>
+    <thead><tr><th>الماكينة</th><th>القدرة / السعة</th><th>التطبيق</th></tr></thead>
     <tbody>
-      <tr><td>Dielectric RF press 1</td><td>15 kW, platen 2000 × 600 mm</td><td>Main longitudinal seams, seam-band-to-wall joints</td></tr>
-      <tr><td>Dielectric RF press 2</td><td>10 kW, platen 1500 × 500 mm</td><td>Baffle welds, seam-band closure joints, valve patches</td></tr>
-      <tr><td>CNC controlled RF welder</td><td>8 kW, XY table 2500 × 1200 mm</td><td>Curved seams, logo/panel embossing, precision patchwork</td></tr>
-      <tr><td>Hot-wedge automatic welder</td><td>Variable temperature, 1.2 m/min max</td><td>Backup method for thick PVC seam-band fabric and repair work</td></tr>
+      <tr><td>مكبس كهربائي بالموجات الراديوية 1</td><td>15 كيلوواط، لوح 2000 × 600 مم</td><td>الدرزات الطولية الرئيسية، وصلات شريط اللحام بالجدار</td></tr>
+      <tr><td>مكبس كهربائي بالموجات الراديوية 2</td><td>10 كيلوواط، لوح 1500 × 500 مم</td><td>لحامات الحواجز، وصلات إغلاق أشرطة اللحام، رقع الصمامات</td></tr>
+      <tr><td>ماكينة لحام بالموجات الراديوية بتحكم CNC</td><td>8 كيلوواط، طاولة XY بمقاس 2500 × 1200 مم</td><td>الدرزات المنحنية، نقش الشعارات/الألواح، الترقيع الدقيق</td></tr>
+      <tr><td>ماكينة لحام أوتوماتيكية بالإسفين الساخن</td><td>حرارة متغيرة، 1.2 م/دقيقة كحد أقصى</td><td>أسلوب احتياطي لأقمشة أشرطة لحام PVC السميكة وأعمال الإصلاح</td></tr>
     </tbody>
   </table>
-  <p>Every RF press is equipped with closed-loop temperature and pressure monitoring. Weld parameters — power, press time, cooling time, electrode pressure — are programmed per material type and recorded in our Manufacturing Execution System (MES) for full traceability.</p>
+  <p>كل مكبس موجات راديوية مزود بمراقبة مغلقة الحلقة للحرارة والضغط. وتُبرمج معايير اللحام — القدرة، وزمن الكبس، وزمن التبريد، وضغط الإلكترود — لكل نوع مادة وتُسجل في نظام تنفيذ التصنيع (MES) لدينا لتتبع كامل.</p>
 
-  <h2>Weld quality tests — every seam, every pool</h2>
-  <p>Weld integrity is verified through a mandatory four-test protocol:</p>
+  <h2>اختبارات جودة اللحام — كل درز، وكل مسبح</h2>
+  <p>يُتحقق من سلامة اللحامات عبر بروتوكول إلزامي من أربعة اختبارات:</p>
   <ol>
-    <li><strong>Visual inspection</strong> — 100 % of seams are visually inspected for burn-through, misalignment, contamination, or incomplete fusion. Reject rate threshold: 0.5 % of linear metres.</li>
-    <li><strong>Peel test</strong> — A 25 mm wide strip is cut from a test coupon welded with each production batch. Minimum peel force: 120 N/25 mm for PVC 1100 dtex.</li>
-    <li><strong>Air-retention test</strong> — Every completed chamber is pressurised to 1.5 × working pressure and held for 30 minutes. Pressure drop must not exceed 2 %.</li>
-    <li><strong>Thermal cycling test</strong> — Sample coupons are cycled from -20 °C to +60 °C for 50 cycles, then peel-tested again. Acceptable strength loss: &lt; 10 %.</li>
+    <li><strong>الفحص البصري</strong> — يُفحص بصريًا 100 % من الدرزات بحثًا عن الاحتراق النافذ وسوء المحاذاة والتلوث أو الانصهار الناقص. عتبة معدل الرفض: 0.5 % من الأمتار الطولية.</li>
+    <li><strong>اختبار النزع</strong> — يُقص شريط بعرض 25 مم من عينة اختبار ملحومة مع كل دفعة إنتاج. قوة النزع الدنيا: 120 نيوتن/25 مم لـ PVC بدنير 1100.</li>
+    <li><strong>اختبار الاحتفاظ بالهواء</strong> — تُضغط كل غرفة مكتملة إلى 1.5 ضعف ضغط التشغيل وتُحفظ 30 دقيقة. ويجب ألا يتجاوز هبوط الضغط 2 %.</li>
+    <li><strong>اختبار الدورات الحرارية</strong> — تُدوّر عينات اختبار من -20 °C إلى +60 °C لخمسين دورة، ثم يعاد اختبار نزعها. فقدان القوة المقبول: &lt; 10 %.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Peel Strength Comparison — RF vs Hot-Air Welding (PVC 1100 dtex)</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">مقارنة قوة النزع — اللحام بالموجات الراديوية مقابل الهواء الساخن (PVC بدنير 1100)</p>
     <div class="space-y-3">
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">RF Weld</span>
+        <span class="w-24 text-xs font-medium">لحام RF</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
         </div>
-        <span class="text-xs font-bold w-12 text-right">184 N</span>
+        <span class="text-xs font-bold w-12 text-right">184 نيوتن</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Hot-Air</span>
+        <span class="w-24 text-xs font-medium">هواء ساخن</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
         </div>
-        <span class="text-xs font-bold w-12 text-right">130 N</span>
+        <span class="text-xs font-bold w-12 text-right">130 نيوتن</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Min</span>
+        <span class="w-24 text-xs font-medium">الحد الأدنى</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-green-500 rounded" style="width:48%"></div>
         </div>
-        <span class="text-xs font-bold w-12 text-right">96 N</span>
+        <span class="text-xs font-bold w-12 text-right">96 نيوتن</span>
       </div>
     </div>
-    <p class="text-xs text-gray-400 mt-2">RF welding consistently achieves 90-95 % of parent-material strength, well above the minimum.</p>
+    <p class="text-xs text-gray-400 mt-2">يحقق اللحام بالموجات الراديوية باستمرار 90-95 % من قوة المادة الأصل، أي أعلى بكثير من الحد الأدنى.</p>
   </div>
 
-  <h2>Professional expertise</h2>
-  <p>Our welding team is led by a senior process engineer with 11 years of experience in dielectric welding of coated textiles. Each operator completes a 6-month in-house certification programme before being allowed to work on production seams. Recertification is required annually, including a practical weld test evaluated against our internal Grade-A standard (peel strength ≥ 160 N/25 mm).</p>
+  <h2>خبرة مهنية</h2>
+  <p>يقود فريق اللحام لدينا مهندس عمليات أول بخبرة 11 عامًا في اللحام الكهربائي للمنسوجات المطلية. ويكمل كل مشغل برنامج اعتماد داخليًا مدته 6 أشهر قبل السماح له بالعمل على درزات الإنتاج. ويُشترط إعادة الاعتماد سنويًا، شاملة اختبار لحام عملي يُقيّم وفق معيارنا الداخلي من الفئة A (قوة نزع ≥ 160 نيوتن/25 مم).</p>
 
-  <h2>Custom welding solutions for unique requirements</h2>
-  <p>We understand that one welding specification does not fit every application. Our RF Welding Center routinely develops custom seam configurations for clients with special requirements:</p>
+  <h2>حلول لحام مخصصة لمتطلبات فريدة</h2>
+  <p>ندرك أن مواصفة لحام واحدة لا تناسب كل تطبيق. يطور مركز اللحام بالموجات الراديوية لدينا روتينيًا تهيئات درزات مخصصة للعملاء ذوي المتطلبات الخاصة:</p>
   <ul>
-    <li><strong>Multi-layer reinforcement patches</strong> — for high-wear areas such as the wall corners and entry points, we develop multi-pass RF welds that integrate a wear-resistant outer layer without compromising flexibility.</li>
-    <li><strong>Conductive or RF-opaque seams</strong> — for specialty applications requiring electromagnetic shielding, we weld in conductive mesh layers within the seam stack-up.</li>
-    <li><strong>Colour-change panel welding</strong> — dual-colour fabric panels (e.g. orange wall + grey floor) welded with a concealed overlap to maintain brand aesthetics without a visible join line.</li>
+    <li><strong>رقع تقوية متعددة الطبقات</strong> — للمناطق عالية البلى كزوايا الجدران ونقاط الدخول، نطور لحامات بالموجات الراديوية متعددة المسارات تدمج طبقة خارجية مقاومة للبلى دون المساس بالمرونة.</li>
+    <li><strong>درزات موصلة أو عاتمة للموجات الراديوية</strong> — للتطبيقات الخاصة المتطلبة حجبًا كهرومغناطيسيًا، نلحم طبقات شبكية موصلة داخل تراص الدرز.</li>
+    <li><strong>لحام ألواح بتغير لوني</strong> — ألواح قماش ثنائية اللون (مثل جدار برتقالي + أرضية رمادية) تُلحم بتراكب مخفي للحفاظ على جماليات العلامة دون خط وصلة مرئي.</li>
   </ul>
 
-  <h2>Our commitment to you</h2>
-  <p>Every pool we deliver carries our weld-quality guarantee: if any seam fails in normal service within the warranty period, we repair or replace the affected chamber at no cost, and a root-cause investigation is performed to prevent recurrence. This is not simply a warranty — it is a commitment to continuous improvement driven by real-world operational data.</p>
-  <p>When you choose OLagoon, you are choosing seams that are engineered, tested, and documented — not just welded. That is the difference between a pool that holds water and a pool that holds up season after season.</p>
+  <h2>التزامنا تجاهك</h2>
+  <p>كل مسبح نسلمه يحمل ضمان جودة اللحام لدينا: إذا فشل أي درز في الخدمة العادية خلال فترة الضمان، نصلح الغرفة المتأثرة أو نستبدلها دون تكلفة، ويُجرى تحقيق في السبب الجذري لمنع التكرار. هذا ليس مجرد ضمان — بل التزام بالتحسين المستمر تدفعه بيانات تشغيلية واقعية.</p>
+  <p>عندما تختار OLagoon، فأنت تختار درزات مهندسة ومختبرة وموثقة — لا مجرد ملحومة. هذا هو الفرق بين مسبح يحتفظ بالماء ومسبح يصمد موسمًا بعد موسم.</p>
 
 cta:
-  title: 'Discuss your welding requirements'
-  subtitle: 'Custom seam specifications, material compatibility, or process validation.'
-  button_text: 'Contact our welding team'
+  title: 'ناقش متطلبات اللحام لديك'
+  subtitle: 'مواصفات درزات مخصصة، أو توافق مواد، أو تحقق من العمليات.'
+  button_text: 'تواصل مع فريق اللحام لدينا'
   button_link: /contact/

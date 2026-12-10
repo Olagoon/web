@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'برنامج شراكة توزيع المسابح بالجملة | {SITE}'
+  description: 'انضم إلى شبكة توزيع المسابح بالجملة العالمية من OLagoon. مناطق حصرية ومحفظة كاملة لمنتجات المسابح القابلة للنفخ وأسعار جملة تنافسية وإدارة حسابات مخصصة في أكثر من 50 دولة.'
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: الموزعون
+  title: 'انضم إلى شبكتنا<br />العالمية للتوزيع'
+  subtitle: 'برنامج شراكة توزيع المسابح بالجملة مع مناطق حصرية ومحفظة كاملة لمنتجات المسابح القابلة للنفخ ودعم عالمي المستوى. تشحن OLagoon إلى أكثر من 50 دولة — نبحث عن موزعين راسخين في قطاع الهواء الطلق والترفيه.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: اجتماع فريق تصميم وهندسة مسابح OLagoon
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: ما يحصل عليه الموزعون
+  subtitle: 'كل ما تحتاجه للنجاح في سوقك.'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'حقوق إقليمية حصرية'
+    - 'كتالوج منتجات كامل (مسابح وملحقات وقطع)'
+    - 'أسعار جملة تنافسية'
+    - 'مواد تسويق ومبيعات (مترجمة)'
+    - 'برنامج تدريبي (المنتج، المبيعات، الصيانة)'
+    - 'دعم المعارض التجارية'
+    - 'برنامج العينات'
+    - 'قدرة الشحن المباشر'
+    - 'مدير حساب موزعين مخصص'
+    - 'شروط سداد 45-60 يومًا'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: التوزيع الحالي
+  subtitle: 'تخدم OLagoon حاليًا هذه الأسواق مباشرة.'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
-    - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
-    - name: Oceania
-      countries: 'Australia, New Zealand'
-    - name: Africa
-      countries: 'South Africa, Morocco'
+    - name: أوروبا
+      countries: 'فرنسا، ألمانيا، المملكة المتحدة، إسبانيا، إيطاليا، هولندا، السويد، النرويج، بولندا، اليونان'
+    - name: آسيا
+      countries: 'اليابان، كوريا الجنوبية، الصين، تايلاند، سنغافورة'
+    - name: الشرق الأوسط
+      countries: 'الإمارات، السعودية'
+    - name: الأمريكتان
+      countries: 'الولايات المتحدة، كندا، البرازيل، المكسيك'
+    - name: أوقيانوسيا
+      countries: 'أستراليا، نيوزيلندا'
+    - name: أفريقيا
+      countries: 'جنوب أفريقيا، المغرب'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'جاهز لأن تصبح موزعًا؟'
+  subtitle: 'قدّم طلبًا لبرنامج الموزعين لدينا أو نزّل حزمة معلومات الموزعين.'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'قدّم طلبك لبرنامج الموزعين'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'نزّل حزمة الموزعين'
       href: '/resources/download-catalog/'
       variant: 'secondary'
