@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Медиа-центр — пресса и ресурсы OLagoon | {SITE}'
+  description: 'Медиа-центр OLagoon: пресс-релизы, брендовые материалы и ресурсы нашей компании — производителя надувных бассейнов.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'пресса OLagoon'
+    - 'медиа производителя бассейнов'
+    - 'пресс-кит надувного бассейна'
+    - 'новости компании о бассейнах'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: Ресурсы
+  title: Медиа-центр
+  subtitle: Скачайте брендовые материалы, изображения продукции, каталоги и видео
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: Изображения продукции
+    desc: Фотографии продукции высокого разрешения для веба, печати и розницы.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - Галерея бассейнов
+      - Галерея бассейнов drop-stitch
+      - Галерея надувных бассейнов
+      - Аксессуары и снаряжение для безопасности
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: Логотип и брендовый комплект
+    desc: Официальные файлы логотипа OLagoon, цветовая палитра, типографика и брендовые рекомендации.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - Основной логотип (PNG/SVG/EPS)
+      - Знак-иконка
+      - Цветовая палитра
+      - Типографические спецификации
+      - Брендовые рекомендации PDF
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: Каталоги в PDF
+    desc: Каталоги продукции, технические листы и техническая документация для скачивания.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - Каталог продукции 2026
+      - Презентация возможностей OEM/ODM
+      - Брошюра серии бассейнов
+      - Технические спецификации
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: Видео
+    desc: Демонстрации продукции, экскурсии по фабрике, брендовые фильмы и отзывы клиентов.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - Демонстрации продукции
+      - Экскурсия по фабрике
+      - Брендовый фильм
+      - Истории клиентов
+      - Руководства «как сделать»
 
-request_access: Request access →
+request_access: Запросить доступ →
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: Нужна помощь с поиском материалов?
+  desc: Свяжитесь с нашей бренд-командой по вопросам индивидуальных запросов материалов, медиапартнёрств или прессы.
   links:
-    - label: Visit our factory
+    - label: Посетите нашу фабрику
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: Посмотрите наше производство площадью 12 000 м²
+    - label: Брендовые рекомендации
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: Узнайте больше о бренде OLagoon
+    - label: Станьте нашим партнёром
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: Запросы по OEM, ODM и дистрибуции

@@ -1,146 +1,146 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'Контакты — партнёрство и продуктовые запросы | {SITE}'
+  description: 'Свяжитесь с OLagoon по вопросам партнёрства, ко-брендинга и частной марки, а также по профессиональным флотам. Бренд надувных бассейнов — отвечаем в течение 2 рабочих дней.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'запрос котировки дистрибьютору бассейнов'
+    - 'профессиональный поставщик бассейнов'
+    - 'связаться с производителем бассейнов'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: Контакты
+  title: СВЯЖИТЕСЬ С НАМИ
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: Отправьте нам сообщение
+  subtitle: Расчёты, технические вопросы или партнёрские запросы — напишите нам. Отвечаем в течение одного рабочего дня.
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: 'Отправить запрос → Получить расчёт'
+  success_message: Спасибо! Ваше сообщение доставлено в наш почтовый ящик. Ответим в течение одного рабочего дня.
+  error_message: 'При отправке сообщения что-то пошло не так. Попробуйте ещё раз или напишите нам напрямую.'
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'Антиспам: решите, пожалуйста, следующее'
   fields:
     - name: country
-      label: Country
+      label: Страна
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: Ожидаемый объём заказа
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: Выберите ожидаемый объём...
         - value: sample
-          label: Samples / Prototypes only
+          label: Только образцы / прототипы
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 шт. (образцы / пробная партия)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 шт.
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 шт.
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ шт. (цены для объёмных заказов)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: Нужна индивидуализация?
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: Выберите тип индивидуализации...
         - value: none
-          label: Standard product (no customization)
+          label: Стандартный продукт (без индивидуализации)
         - value: logo
-          label: Custom Logo / Branding only
+          label: Только индивидуальный логотип / брендинг
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: Полный ко-бренд (размер, цвет, графика, упаковка)
         - value: consultation
-          label: Not sure — need consultation
+          label: Не уверен — нужна консультация
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: Интересующие категории продукции
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: Выберите категорию продукции...
         - value: all
-          label: All products / Full catalog
+          label: Все продукты / полный каталог
         - value: pool
-          label: pools / inflatable pool
+          label: Бассейны / надувной бассейн
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: Аксессуары для бассейнов и запчасти
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: Аксессуары (насосы, вёсла, сумки)
       step: 1
     - name: firstName
-      label: First Name
+      label: Имя
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: Фамилия
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: Название компании
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: Электронная почта
       row: 3
       type: email
       step: 2
     - name: tel
-      label: TEL
+      label: Телефон
       row: 3
       type: tel
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: Адрес
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: Индекс
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: Тема
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: Сообщение
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: Другие способы связаться с нами
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: Продажи
+      description: 'Расчёты, конфигурации, заявки дилеров и оптовые заказы.'
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: Техническая поддержка
+      description: 'Гарантия, ремонт, запчасти и вопросы эксплуатации.'
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: Пресса и партнёрства
+      description: 'Медиа-киты, спонсорство и отраслевое сотрудничество.'
       icon: tabler:news
-    - title: Phone
+    - title: Телефон
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: Электронная почта
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
+    - title: Штаб-квартира
       description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
+  title: Наше местоположение
+  subtitle: Посетите нашу штаб-квартиру
   address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
   zoom: 15

@@ -1,89 +1,89 @@
 meta:
-  title: 'RF Welding Center — Dielectric Bonding for Airtight Seams | {SITE}'
-  description: 'Radio-frequency welding technology delivering compliant airtight seams. Peel testing, air-retention validation, and custom seam specifications.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Центр RF-сварки — диэлектрическое соединение для герметичных швов | {SITE}'
+  description: 'Технология радиочастотной сварки для соответствующих нормативам герметичных швов. Испытания на отслаивание, валидация удержания воздуха и кастомные спецификации швов.'
+back_text: 'Назад в Центр R&D'
+home_label: 'Главная'
 
 hero:
   tagline: 'Lab 03'
-  title: 'RF Welding Center'
-  subtitle: 'Dielectric bonding technology for welds that hold under pressure'
+  title: 'Центр RF-сварки'
+  subtitle: 'Технология диэлектрического соединения для швов, выдерживающих давление'
   image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-  image_alt: 'OLagoon RF welding dielectric bonding process'
+  image_alt: 'Процесс диэлектрического соединения RF-сваркой на OLagoon'
 
-intro: 'An inflatable pool is only as reliable as its seams. A single weak weld can compromise an entire chamber — and in a filled pool, a chamber failure is not an inconvenience; it is a safety hazard. At OLagoon, we have invested in a dedicated Radio-Frequency (RF) Welding Center that combines industrial-grade dielectric welding presses with rigorous process control and post-weld testing. Every seam we produce is documented, traceable, and certified to meet or exceed the requirements of EN 16582-1 and EN 16582-3 — the European standards for domestic above-ground swimming pools.'
+intro: 'Надувной бассейн надёжен ровно настолько, насколько надёжны его швы. Один слабый сварной шов может скомпрометировать целую камеру — а в наполненном бассейне отказ камеры это не просто неудобство; это угроза безопасности. В OLagoon мы вложились в специализированный Центр радиочастотной (RF) сварки, объединяющий промышленные диэлектрические сварочные прессы со строгим управлением процессами и послесварочными испытаниями. Каждый производимый нами шов задокументирован, прослеживается и сертифицирован на соответствие или превышение требований EN 16582-1 и EN 16582-3 — европейских стандартов для домашних надземных плавательных бассейнов.'
 
 content_html: |
-  <h2>The science behind the seam</h2>
-  <p>RF welding uses high-frequency electromagnetic energy (typically 27.12 MHz) to excite the polar molecules within PVC-coated fabric, generating heat precisely at the material interface. Unlike hot-air or hot-wedge welding, RF welding creates a true molecular bond — the two fabric layers fuse into a single homogeneous material at the weld zone, producing a joint that is as strong as the parent material itself.</p>
+  <h2>Наука шва</h2>
+  <p>RF-сварка использует высокочастотную электромагнитную энергию (обычно 27,12 МГц) для возбуждения полярных молекул внутри ПВХ-покрытой ткани, генерируя тепло точно на границе материалов. В отличие от сварки горячим воздухом или горячим клином, RF-сварка создаёт истинную молекулярную связь — два слоя ткани сплавляются в единый однородный материал в зоне шва, образуя соединение, прочное как сам исходный материал.</p>
 
-  <h2>Welding equipment and process control</h2>
-  <p>Our welding centre is equipped with:</p>
+  <h2>Сварочное оборудование и управление процессом</h2>
+  <p>Наш сварочный центр оснащён:</p>
   <table>
-    <thead><tr><th>Machine</th><th>Power / Capacity</th><th>Application</th></tr></thead>
+    <thead><tr><th>Оборудование</th><th>Мощность / производительность</th><th>Применение</th></tr></thead>
     <tbody>
-      <tr><td>Dielectric RF press 1</td><td>15 kW, platen 2000 × 600 mm</td><td>Main longitudinal seams, seam-band-to-wall joints</td></tr>
-      <tr><td>Dielectric RF press 2</td><td>10 kW, platen 1500 × 500 mm</td><td>Baffle welds, seam-band closure joints, valve patches</td></tr>
-      <tr><td>CNC controlled RF welder</td><td>8 kW, XY table 2500 × 1200 mm</td><td>Curved seams, logo/panel embossing, precision patchwork</td></tr>
-      <tr><td>Hot-wedge automatic welder</td><td>Variable temperature, 1.2 m/min max</td><td>Backup method for thick PVC seam-band fabric and repair work</td></tr>
+      <tr><td>Диэлектрический RF-пресс 1</td><td>15 кВт, плита 2000 × 600 мм</td><td>Основные продольные швы, соединения шовной ленты со стенками</td></tr>
+      <tr><td>Диэлектрический RF-пресс 2</td><td>10 кВт, плита 1500 × 500 мм</td><td>Швы перегородок, замыкающие соединения шовной ленты, накладки клапанов</td></tr>
+      <tr><td>RF-сварочный аппарат с CNC-управлением</td><td>8 кВт, XY-стол 2500 × 1200 мм</td><td>Изогнутые швы, тиснение логотипов/панелей, прецизионные накладки</td></tr>
+      <tr><td>Автоматический сварочный аппарат с горячим клином</td><td>Переменная температура, максимум 1,2 м/мин</td><td>Резервный метод для толстой ПВХ-ткани шовной ленты и ремонтных работ</td></tr>
     </tbody>
   </table>
-  <p>Every RF press is equipped with closed-loop temperature and pressure monitoring. Weld parameters — power, press time, cooling time, electrode pressure — are programmed per material type and recorded in our Manufacturing Execution System (MES) for full traceability.</p>
+  <p>Каждый RF-пресс оснащён мониторингом температуры и давления по замкнутому контуру. Параметры сварки — мощность, время прессования, время охлаждения, давление электрода — программируются под каждый тип материала и записываются в нашу систему выполнения производства (MES) для полной прослеживаемости.</p>
 
-  <h2>Weld quality tests — every seam, every pool</h2>
-  <p>Weld integrity is verified through a mandatory four-test protocol:</p>
+  <h2>Испытания качества швов — каждый шов, каждый бассейн</h2>
+  <p>Целостность швов проверяется обязательным протоколом из четырёх испытаний:</p>
   <ol>
-    <li><strong>Visual inspection</strong> — 100 % of seams are visually inspected for burn-through, misalignment, contamination, or incomplete fusion. Reject rate threshold: 0.5 % of linear metres.</li>
-    <li><strong>Peel test</strong> — A 25 mm wide strip is cut from a test coupon welded with each production batch. Minimum peel force: 120 N/25 mm for PVC 1100 dtex.</li>
-    <li><strong>Air-retention test</strong> — Every completed chamber is pressurised to 1.5 × working pressure and held for 30 minutes. Pressure drop must not exceed 2 %.</li>
-    <li><strong>Thermal cycling test</strong> — Sample coupons are cycled from -20 °C to +60 °C for 50 cycles, then peel-tested again. Acceptable strength loss: &lt; 10 %.</li>
+    <li><strong>Визуальный осмотр</strong> — 100 % швов проверяются визуально на прожоги, смещения, загрязнения или неполное сплавление. Порог доли брака: 0,5 % погонных метров.</li>
+    <li><strong>Испытание на отслаивание</strong> — Из контрольного образца, сваренного с каждой производственной партией, вырезается полоса шириной 25 мм. Минимальное усилие отслаивания: 120 Н/25 мм для ПВХ 1100 dtex.</li>
+    <li><strong>Испытание на удержание воздуха</strong> — Каждая готовая камера накачивается до давления в 1,5 × рабочего и выдерживается 30 минут. Падение давления не должно превышать 2 %.</li>
+    <li><strong>Испытание термоциклированием</strong> — Контрольные образцы проходят 50 циклов от -20 °C до +60 °C, затем снова испытываются на отслаивание. Допустимая потеря прочности: &lt; 10 %.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Peel Strength Comparison — RF vs Hot-Air Welding (PVC 1100 dtex)</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Сравнение прочности на отслаивание — RF-сварка против сварки горячим воздухом (ПВХ 1100 dtex)</p>
     <div class="space-y-3">
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">RF Weld</span>
+        <span class="w-24 text-xs font-medium">RF-шов</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
         </div>
-        <span class="text-xs font-bold w-12 text-right">184 N</span>
+        <span class="text-xs font-bold w-12 text-right">184 Н</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Hot-Air</span>
+        <span class="w-24 text-xs font-medium">Горячий воздух</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
         </div>
-        <span class="text-xs font-bold w-12 text-right">130 N</span>
+        <span class="text-xs font-bold w-12 text-right">130 Н</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Min</span>
+        <span class="w-24 text-xs font-medium">Минимум</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-green-500 rounded" style="width:48%"></div>
         </div>
-        <span class="text-xs font-bold w-12 text-right">96 N</span>
+        <span class="text-xs font-bold w-12 text-right">96 Н</span>
       </div>
     </div>
-    <p class="text-xs text-gray-400 mt-2">RF welding consistently achieves 90-95 % of parent-material strength, well above the minimum.</p>
+    <p class="text-xs text-gray-400 mt-2">RF-сварка стабильно достигает 90–95 % прочности исходного материала — значительно выше минимума.</p>
   </div>
 
-  <h2>Professional expertise</h2>
-  <p>Our welding team is led by a senior process engineer with 11 years of experience in dielectric welding of coated textiles. Each operator completes a 6-month in-house certification programme before being allowed to work on production seams. Recertification is required annually, including a practical weld test evaluated against our internal Grade-A standard (peel strength ≥ 160 N/25 mm).</p>
+  <h2>Профессиональная экспертиза</h2>
+  <p>Нашу сварочную команду возглавляет старший инженер-технолог с 11-летним опытом диэлектрической сварки покрытых текстильных материалов. Каждый оператор проходит 6-месячную внутреннюю сертификацию, прежде чем приступить к работе над производственными швами. Ежегодная пересертификация обязательна, включая практический сварочный тест, оцениваемый по нашему внутреннему стандарту категории A (прочность на отслаивание ≥ 160 Н/25 мм).</p>
 
-  <h2>Custom welding solutions for unique requirements</h2>
-  <p>We understand that one welding specification does not fit every application. Our RF Welding Center routinely develops custom seam configurations for clients with special requirements:</p>
+  <h2>Кастомные сварочные решения для особых требований</h2>
+  <p>Мы понимаем, что одна сварочная спецификация не подходит для всех применений. Наш Центр RF-сварки регулярно разрабатывает кастомные конфигурации швов для клиентов с особыми требованиями:</p>
   <ul>
-    <li><strong>Multi-layer reinforcement patches</strong> — for high-wear areas such as the wall corners and entry points, we develop multi-pass RF welds that integrate a wear-resistant outer layer without compromising flexibility.</li>
-    <li><strong>Conductive or RF-opaque seams</strong> — for specialty applications requiring electromagnetic shielding, we weld in conductive mesh layers within the seam stack-up.</li>
-    <li><strong>Colour-change panel welding</strong> — dual-colour fabric panels (e.g. orange wall + grey floor) welded with a concealed overlap to maintain brand aesthetics without a visible join line.</li>
+    <li><strong>Многослойные усилительные накладки</strong> — для зон повышенного износа, таких как углы стенок и точки входа, мы разрабатываем многопроходные RF-швы, интегрирующие износостойкий внешний слой без ущерба для гибкости.</li>
+    <li><strong>Токопроводящие или RF-непрозрачные швы</strong> — для специальных применений, требующих электромагнитного экранирования, мы ввариваем токопроводящие сетчатые слои в пакет шва.</li>
+    <li><strong>Сварка панелей со сменой цвета</strong> — двухцветные тканевые панели (например, оранжевая стенка + серый пол), сваренные со скрытым нахлёстом для сохранения фирменной эстетики без видимой линии соединения.</li>
   </ul>
 
-  <h2>Our commitment to you</h2>
-  <p>Every pool we deliver carries our weld-quality guarantee: if any seam fails in normal service within the warranty period, we repair or replace the affected chamber at no cost, and a root-cause investigation is performed to prevent recurrence. This is not simply a warranty — it is a commitment to continuous improvement driven by real-world operational data.</p>
-  <p>When you choose OLagoon, you are choosing seams that are engineered, tested, and documented — not just welded. That is the difference between a pool that holds water and a pool that holds up season after season.</p>
+  <h2>Наше обязательство перед вами</h2>
+  <p>Каждый поставляемый нами бассейн несёт нашу гарантию качества швов: если какой-либо шов выйдет из строя при нормальной эксплуатации в течение гарантийного срока, мы отремонтируем или заменим затронутую камеру бесплатно, а для предотвращения повторения будет проведено расследование первопричины. Это не просто гарантия — это обязательство постоянного совершенствования, основанного на реальных эксплуатационных данных.</p>
+  <p>Выбирая OLagoon, вы выбираете швы, которые спроектированы, испытаны и задокументированы — а не просто сварены. В этом разница между бассейном, который держит воду, и бассейном, который держится сезон за сезоном.</p>
 
 cta:
-  title: 'Discuss your welding requirements'
-  subtitle: 'Custom seam specifications, material compatibility, or process validation.'
-  button_text: 'Contact our welding team'
+  title: 'Обсудите ваши требования к сварке'
+  subtitle: 'Кастомные спецификации швов, совместимость материалов или валидация процесса.'
+  button_text: 'Связаться с нашей сварочной командой'
   button_link: /contact/
