@@ -1,72 +1,72 @@
 meta:
-  title: 'Partners — Distribution & Wholesale | {SITE}'
-  description: 'Become an OLagoon partner: distribution networks, wholesale pricing, OEM/private label programs, and support for inflatable pool businesses worldwide.'
+  title: 'الشركاء — التوزيع والجملة | {SITE}'
+  description: 'كن شريكًا لـ OLagoon: شبكات التوزيع وأسعار الجملة وبرامج OEM/العلامة الخاصة ودعم أعمال المسابح القابلة للنفخ حول العالم.'
   keywords:
-    - 'pool distribution partner'
-    - 'inflatable pool wholesale'
-    - 'inflatable pools distributor'
-    - 'pool partnership'
+    - 'شريك توزيع المسابح'
+    - 'جملة المسابح القابلة للنفخ'
+    - 'موزع المسابح القابلة للنفخ'
+    - 'شراكة المسابح'
 hero:
-  tagline: Partners & Distribution
-  title: 'Become an OLagoon Partner<br />— Global Distribution Network'
-  subtitle: "Join OLagoon's global partner network. We work with pool and outdoor distributors, specialty retailers, equipment dealers, and brand partners in 50+ countries."
+  tagline: الشركاء والتوزيع
+  title: 'كن شريكًا لـ OLagoon<br />— شبكة توزيع عالمية'
+  subtitle: 'انضم إلى شبكة شركاء OLagoon العالمية. نتعاون مع موزعي المسابح والمعدات الخارجية وتجار التجزئة المتخصصين وبائعي المعدات وشركاء العلامات في أكثر من 50 دولة.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global partner and distributor network
+    alt: شبكة شركاء وموزعي OLagoon العالمية
 content_programs:
-  tagline: Partner Programs
-  title: 'Partner Programs<br />Built for Growth'
-  subtitle: 'Whether you are a distributor, dealer, or brand partner, OLagoon offers programs designed to support your business.'
+  tagline: برامج الشركاء
+  title: 'برامج شركاء<br />مبنية للنمو'
+  subtitle: 'سواء كنت موزعًا أو تاجرًا أو شريك علامة تجارية، تقدم OLagoon برامج مصممة لدعم عملك.'
   columns: 3
   items:
-    - title: 'Distributor Program'
-      description: 'Exclusive territory distribution with volume pricing, marketing support, and direct factory access. Minimum commitment required based on territory size.'
+    - title: 'برنامج الموزعين'
+      description: 'توزيع حصري بإقليم مع أسعار حسب الحجم ودعم تسويقي ووصول مباشر إلى المصنع. مطلوب التزام أدنى حسب حجم الإقليم.'
       icon: tabler:world
-    - title: 'Dealer Program'
-      description: 'Direct dealer pricing, product training, marketing materials, and warranty support for retail locations and online stores.'
+    - title: 'برنامج التجار'
+      description: 'أسعار تجارية مباشرة وتدريب على المنتجات ومواد تسويقية ودعم ضمان لمواقع التجزئة والمتاجر الإلكترونية.'
       icon: tabler:building-store
-    - title: 'OEM/ODM Partnership'
-      description: 'Full-service OEM and ODM manufacturing with custom branding, packaging, and product specifications. From concept to container.'
+    - title: 'شراكة OEM/ODM'
+      description: 'تصنيع OEM وODM كامل الخدمات بعلامة تجارية وتغليف ومواصفات منتجات مخصصة. من الفكرة إلى الحاوية.'
       icon: tabler:certificate
-    - title: 'Brand Partnership'
-      description: 'Co-branding, private label, and exclusive model programs for established brands in the pool and outdoor recreation space.'
+    - title: 'شراكة العلامات التجارية'
+      description: 'برامج العلامة المشتركة والعلامة الخاصة والطرازات الحصرية للعلامات الراسخة في مجال المسابح والترفيه الخارجي.'
       icon: tabler:stars
-    - title: 'Government & Institutional'
-      description: 'Preferred supplier programs for government agencies, municipalities, and humanitarian organizations. Tender-ready documentation.'
+    - title: 'الحكومي والمؤسسي'
+      description: 'برامج مورّد مفضل للجهات الحكومية والبلديات والمنظمات الإنسانية. وثائق جاهزة للمناقصات.'
       icon: tabler:building-community
-    - title: 'Resort & Rental Partner'
-      description: 'Fleet pricing, consistent quality, and custom branding for resorts, hotels, and rental operations worldwide.'
+    - title: 'شريك المنتجعات والإيجار'
+      description: 'أسعار أساطيل وجودة متسقة وعلامة تجارية مخصصة للمنتجعات والفنادق وعمليات الإيجار حول العالم.'
       icon: tabler:sun
 content_benefits:
-  tagline: Why Partner With Us
-  title: 'Why Partners Choose OLagoon'
-  subtitle: 'Our partners benefit from real manufacturing capability, consistent quality, and responsive support.'
+  tagline: لماذا تشاركنا الشراكة
+  title: 'لماذا يختار الشركاء OLagoon'
+  subtitle: 'يستفيد شركاؤنا من قدرة تصنيعية حقيقية وجودة متسقة ودعم سريع الاستجابة.'
   list:
-    - 'Direct Factory Access: Work directly with our manufacturing team — no middlemen. Get faster responses, better pricing, and full visibility into production.'
-    - 'Customization Ready: Brand your products with custom colors, logos, packaging, and specifications. Minimum order quantities tailored to your market.'
-    - 'Quality Guaranteed: ISO 9001 certified production with CE, UKCA, and BSCI compliance. Every product tested before shipping.'
-    - 'Global Logistics: Shipping from Qingdao, China with FOB, CIF, and DDP options. US warehouse in Montclair, CA for North American distribution.'
-    - 'Marketing Support: Product catalogs, photography, technical documentation, and digital assets to support your sales efforts.'
-    - 'Training & Support: Product training for your sales team, technical support for your customers, and warranty service coordination.'
+    - 'وصول مباشر إلى المصنع: اعمل مباشرة مع فريقنا التصنيعي — بلا وسطاء. احصل على استجابات أسرع وأسعار أفضل ورؤية كاملة للإنتاج.'
+    - 'جاهزية التخصيص: ضع علامتك على منتجاتك بألوان وشعارات وتغليف ومواصفات مخصصة. كميات طلب أدنى مفصلة وفق سوقك.'
+    - 'جودة مضمونة: إنتاج معتمد بشهادة ISO 9001 مع امتثال CE وUKCA وBSCI. كل منتج مختبر قبل الشحن.'
+    - 'وجستيات عالمية: شحن من تشينغداو بالصين بخيارات FOB وCIF وDDP. ومستودع أمريكي في مونتكلير بولاية كاليفورنيا للتوزيع في أمريكا الشمالية.'
+    - 'دعم تسويقي: كتالوجات منتجات وتصوير فني ووثائق فنية وأصول رقمية لدعم مبيعاتك.'
+    - 'تدريب ودعم: تدريب على المنتجات لفريق مبيعاتك، ودعم فني لعملائك، وتنسيق خدمة الضمان.'
 content_process:
-  tagline: How to Become a Partner
-  title: 'Simple Partnership Process'
-  subtitle: 'Our partnership process is straightforward — designed to get you selling OLagoon products quickly.'
+  tagline: كيف تصبح شريكًا
+  title: 'عملية شراكة بسيطة'
+  subtitle: 'عملية الشراكة لدينا مباشرة — صُممت لتبدأ بيع منتجات OLagoon بسرعة.'
   items:
-    - title: 'Step 1: Submit Application'
-      description: 'Complete our partner application form with your company profile, target market, and product interests.'
-    - title: 'Step 2: Qualification Review'
-      description: 'Our partnership team reviews your application and contacts you within 3 business days to discuss opportunities.'
-    - title: 'Step 3: Agreement & Setup'
-      description: 'Sign a partnership agreement, set up your account, and receive partner pricing, marketing materials, and product samples.'
-    - title: 'Step 4: Training & Launch'
-      description: 'Product training, sales support, and marketing collateral provided. You are ready to start selling.'
+    - title: 'الخطوة 1: قدّم طلبك'
+      description: 'أكمل نموذج طلب الشراكة بملف شركتك وسوقك المستهدف واهتماماتك بالمنتجات.'
+    - title: 'الخطوة 2: مراجعة التأهيل'
+      description: 'يراجع فريق الشراكات لدينا طلبك ويتواصل معك خلال 3 أيام عمل لمناقشة الفرص.'
+    - title: 'الخطوة 3: الاتفاق والإعداد'
+      description: 'وقع اتفاقية شراكة، وأعد حسابك، واستلم أسعار الشركاء والمواد التسويقية وعينات المنتجات.'
+    - title: 'الخطوة 4: التدريب والإطلاق'
+      description: 'تدريب على المنتجات ودعم مبيعات ومواد تسويقية. أنت جاهز لبدء البيع.'
 cta:
-  title: 'Ready to become an OLagoon partner?'
-  subtitle: 'Apply for partnership and our team will respond within 3 business days.'
+  title: 'هل أنت مستعد لتصبح شريكًا لـ OLagoon؟'
+  subtitle: 'تقدم بطلب شراكة وسيرد فريقنا خلال 3 أيام عمل.'
   actions:
     - variant: primary
-      text: Apply for partnership
+      text: تقدم بطلب شراكة
       href: /contact/
-    - text: View our products
+    - text: شاهد منتجاتنا
       href: /products/

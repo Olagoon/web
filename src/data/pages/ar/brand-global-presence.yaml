@@ -1,86 +1,86 @@
 meta:
-  title: 'Global Presence — pool Manufacturer Serving 50+ Countries | {SITE}'
-  description: 'OLagoon exports inflatable pools to 50+ countries across every continent. Professional manufacturer and supplier for brands, distributors, and fleets.'
+  title: 'الحضور العالمي — مصنّع مسابح يخدم أكثر من 50 دولة | {SITE}'
+  description: 'تصدّر OLagoon المسابح القابلة للنفخ إلى أكثر من 50 دولة في كل قارة. مصنّع ومورّد محترف للعلامات التجارية والموزعين والأساطيل.'
   keywords:
-    - 'global pool manufacturer'
-    - 'inflatable pool exporter'
-    - 'pool factory china'
-    - 'professional pool supplier'
+    - 'مصنّع مسابح عالمي'
+    - 'مصدّر مسابح قابلة للنفخ'
+    - 'مصنع مسابح في الصين'
+    - 'مورّد مسابح محترف'
 hero:
-  tagline: Global Presence
-  title: 'Serving 50+ Countries<br />Across Every Continent'
-  subtitle: 'From European resort operators to Australian outdoor retailers to Middle East hospitality groups — OLagoon pools are in backyards worldwide.'
+  tagline: الحضور العالمي
+  title: 'نخدم أكثر من 50 دولة<br />في كل قارة'
+  subtitle: 'من مشغلي المنتجعات الأوروبية إلى متاجر التجزئة الأسترالية إلى مجموعات الضيافة في الشرق الأوسط — مسابح OLagoon موجودة في الحدائق حول العالم.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global pool manufacturing and distribution
+    alt: تصنيع وتوزيع مسابح OLagoon حول العالم
 stats:
-  title: Global Reach
+  title: الانتشار العالمي
   stats:
-    - title: Countries
+    - title: الدول
       amount: '50+'
-    - title: Export Markets
-      amount: Europe, Americas, Asia, Middle East, Oceania
-    - title: Production
-      amount: Qingdao, China
-    - title: US Warehouse
-      amount: Montclair, CA
+    - title: أسواق التصدير
+      amount: أوروبا، الأمريكيتان، آسيا، الشرق الأوسط، أوقيانوسيا
+    - title: الإنتاج
+      amount: تشينغداو، الصين
+    - title: المستودع الأمريكي
+      amount: مونتكلير، كاليفورنيا
 features3_markets:
-  tagline: Key Markets
-  title: 'Regional Expertise<br />for Local Requirements'
-  subtitle: 'We understand that different markets have different regulatory requirements, preferences, and use cases.'
+  tagline: الأسواق الرئيسية
+  title: 'خبرة إقليمية<br />لمتطلبات محلية'
+  subtitle: 'ندرك أن للأسواق المختلفة متطلبات تنظيمية وتفضيلات وحالات استخدام مختلفة.'
   isBeforeContent: false
   columns: 4
   items:
-    - title: Europe & UK
-      description: 'CE-certified products. Strong demand for pools across EU markets. UK distributors appreciate our quick turnaround.'
+    - title: أوروبا والمملكة المتحدة
+      description: 'منتجات معتمدة من CE. طلب قوي على المسابح في أسواق الاتحاد الأوروبي. يقدّر موزعو المملكة المتحدة سرعة إنجاز طلباتنا.'
       icon: tabler:map-pin
-    - title: North America
-      description: 'ASTM F2666 compliant manufacturing. US warehouse in Montclair, CA for fast West Coast delivery. Growing demand for family, resort, and recreational pools.'
+    - title: أمريكا الشمالية
+      description: 'تصنيع مطابق لمعيار ASTM F2666. مستودع أمريكي في مونتكلير، كاليفورنيا لتوصيل سريع إلى الساحل الغربي. طلب متنامٍ على المسابح العائلية والترفيهية والمنتجعات.'
       icon: tabler:map-pin
-    - title: Australia & Oceania
-      description: 'Strong market for pools and pool accessories. Australian distributors value our UV-resistant PVC construction in harsh sun conditions. Quick shipping from our Asia facility.'
+    - title: أستراليا وأوقيانوسيا
+      description: 'سوق قوي للمسابح وملحقاتها. يقدّر الموزعون الأستراليون بناء PVC المقاوم للأشعة فوق البنفسجية لدينا تحت شمس قاسية. شحن سريع من منشأتنا الآسيوية.'
       icon: tabler:map-pin
-    - title: Middle East
-      description: 'Growing demand for premium backyard pools. Our commercial-grade pools are popular with resorts, schools, and rental centers. Custom configurations for high-temperature environments.'
+    - title: الشرق الأوسط
+      description: 'طلب متنامٍ على مسابح الحدائق الفاخرة. مسابحنا التجارية المتينة تحظى بشعبية لدى المنتجعات والمدارس ومراكز التأجير. تجهيزات مخصصة للبيئات عالية الحرارة.'
       icon: tabler:map-pin
 features3_distribution:
-  tagline: Distribution Network
-  title: 'Partnering with Distributors<br />Worldwide'
-  subtitle: 'We work with established pool equipment distributors, leisure brands, and institutional procurement agencies.'
+  tagline: شبكة التوزيع
+  title: 'شراكات مع موزعين<br />حول العالم'
+  subtitle: 'نعمل مع موزعي معدات مسابح راسخين وعلامات ترفيه وجهات شراء مؤسسية.'
   isBeforeContent: false
   columns: 3
   items:
-    - title: Co-Brand Programs
-      description: 'Private label manufacturing for global leisure brands. We handle everything from design to production to drop-shipping.'
+    - title: برامج العلامة المشتركة
+      description: 'تصنيع بعلامة خاصة للعلامات الترفيهية العالمية. نتولى كل شيء من التصميم إلى الإنتاج إلى الشحن المباشر.'
       icon: tabler:building
-    - title: Distributor Network
-      description: 'Authorized distributors in 20+ countries carry stock and provide local support. New distributor inquiries welcome.'
+    - title: شبكة الموزعين
+      description: 'موزعون معتمدون في أكثر من 20 دولة يحتفظون بالمخزون ويقدمون الدعم المحلي. نرحب باستفسارات الموزعين الجدد.'
       icon: tabler:users
-    - title: Government & Institutional
-      description: 'Direct supply to resorts, training academies, and institutional procurement programs. Compliance with institutional procurement requirements.'
+    - title: الجهات الحكومية والمؤسسية
+      description: 'توريد مباشر للمنتجعات وأكاديميات التدريب وبرامج الشراء المؤسسية. التزام بمتطلبات الشراء المؤسسي.'
       icon: tabler:building-community
 steps2_logistics:
-  title: 'Global Logistics & Support'
-  subtitle: 'From factory to destination — we manage the entire supply chain.'
+  title: 'اللوجستيات والدعم العالميان'
+  subtitle: 'من المصنع إلى الوجهة — ندير سلسلة التوريد بأكملها.'
   items:
-    - title: Shipping Options
-      description: 'Sea freight (FOB Qingdao), air freight for urgent orders, and express courier for samples and spare parts.'
+    - title: خيارات الشحن
+      description: 'شحن بحري (FOB تشينغداو)، وشحن جوي للطلبات العاجلة، وبريد سريع للعينات وقطع الغيار.'
       icon: tabler:truck-delivery
-    - title: US Warehouse
-      description: 'Stock held in Montclair, CA for fast delivery across North America. West Coast: 2-3 days, Central: 3-4 days, East Coast: 4-5 days.'
+    - title: المستودع الأمريكي
+      description: 'مخزون محفوظ في مونتكلير، كاليفورنيا لتوصيل سريع عبر أمريكا الشمالية. الساحل الغربي: 2-3 أيام، الوسط: 3-4 أيام، الساحل الشرقي: 4-5 أيام.'
       icon: tabler:building-warehouse
-    - title: Spare Parts
-      description: 'Genuine OLagoon spare parts and consumables stocked year-round. Common parts ship within 24 hours.'
+    - title: قطع الغيار
+      description: 'قطع غيار OLagoon الأصلية والمستهلكات متوفرة على مدار العام. القطع الشائعة تُشحن خلال 24 ساعة.'
       icon: tabler:package
-    - title: Technical Support
-      description: 'Direct line to our engineering team for technical questions, repair advice, and replacement-part support. We support every pool generation we have built.'
+    - title: الدعم الفني
+      description: 'خط مباشر إلى فريقنا الهندسي للأسئلة التقنية ونصائح الإصلاح ودعم قطع الغيار البديلة. ندعم كل أجيال المسابح التي بنيناها.'
       icon: tabler:headset
 cta:
-  title: 'Want to become a distributor?'
-  subtitle: 'We are actively expanding our distribution network. Contact our export team to discuss partnership opportunities.'
+  title: 'هل ترغب في أن تصبح موزعًا؟'
+  subtitle: 'نوسّع شبكة التوزيع لدينا باستمرار. تواصل مع فريق التصدير لدينا لمناقشة فرص الشراكة.'
   actions:
     - variant: primary
-      text: Partnership inquiry
+      text: استفسار عن الشراكة
       href: /contact/
-    - text: View our product range
+    - text: شاهد تشكيلة منتجاتنا
       href: /products/

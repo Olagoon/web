@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'المركز الإعلامي — الصحافة وموارد OLagoon | {SITE}'
+  description: 'المركز الإعلامي لـ OLagoon: بيانات صحفية وأصول العلامة التجارية وموارد من شركتنا لتصنيع المسابح القابلة للنفخ.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'صحافة OLagoon'
+    - 'إعلام مصنعي المسابح'
+    - 'حزمة صحفية للمسابح القابلة للنفخ'
+    - 'أخبار شركة المسابح'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: الموارد
+  title: المركز الإعلامي
+  subtitle: نزّل أصول العلامة التجارية وصور المنتجات والكتالوجات والفيديوهات
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: صور المنتجات
+    desc: صور منتجات عالية الدقة للاستخدام على الويب وفي الطباعة والتجزئة.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - معرض المسابح
+      - معرض مسابح drop-stitch
+      - معرض المسابح القابلة للنفخ
+      - الملحقات ومعدات السلامة
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: الشعار وحزمة العلامة التجارية
+    desc: ملفات شعار OLagoon الرسمي ولوحة الألوان والخطوط وإرشادات العلامة التجارية.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - الشعار الأساسي (PNG/SVG/EPS)
+      - رمز الأيقونة
+      - لوحة الألوان
+      - مواصفات الخطوط
+      - دليل العلامة التجارية PDF
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: كتالوجات PDF
+    desc: كتالوجات المنتجات وأوراق المواصفات والوثائق الفنية للتنزيل.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - كتالوج منتجات 2026
+      - عرض قدرات OEM/ODM
+      - كتيب سلسلة المسابح
+      - المواصفات الفنية
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: الفيديوهات
+    desc: عروض توضيحية للمنتجات وجولات في المصنع وأفلام العلامة وشهادات العملاء.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - عروض المنتجات
+      - جولة في المصنع
+      - فيلم العلامة التجارية
+      - قصص العملاء
+      - أدلة إرشادية
 
-request_access: Request access →
+request_access: اطلب الوصول →
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: تحتاج مساعدة في العثور على الأصول؟
+  desc: تواصل مع فريق العلامة التجارية لدينا لطلبات الأصول المخصصة أو شراكات الإعلام أو الاستفسارات الصحفية.
   links:
-    - label: Visit our factory
+    - label: زُر مصنعنا
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: شاهد منشأتنا التصنيعية بمساحة 12,000 متر مربع
+    - label: إرشادات العلامة التجارية
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: تعرف على علامة OLagoon
+    - label: كن شريكًا لنا
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: استفسارات OEM وODM والتوزيع

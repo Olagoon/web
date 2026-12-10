@@ -1,50 +1,50 @@
 meta:
-  title: 'Production Capacity — 12,000 m² Factory | {SITE}'
-  description: 'OLagoon factory capacity: 12,000 m² facility producing 15,000+ pools per year with room to scale. Large-scale OEM/ODM inflatable pools manufacturing.'
+  title: 'الطاقة الإنتاجية — مصنع بمساحة 12,000 م² | {SITE}'
+  description: 'طاقة مصنع OLagoon: منشأة بمساحة 12,000 م² تنتج أكثر من 15,000 مسبح سنويًا مع مساحة للتوسع. تصنيع مسابح قابلة للنفخ OEM/ODM على نطاق واسع.'
   keywords:
-    - 'pool production capacity'
-    - 'inflatable pools factory'
-    - 'inflatable pool production'
-    - 'pool factory china'
+    - 'الطاقة الإنتاجية للمسابح'
+    - 'مصنع مسابح قابلة للنفخ'
+    - 'إنتاج المسابح القابلة للنفخ'
+    - 'مصنع مسابح في الصين'
 hero:
-  tagline: Production Capacity
-  title: Manufacturing Capacity & Annual Output
-  subtitle: 12,000 m² facility producing 15,000+ pools per year with room to scale
+  tagline: الطاقة الإنتاجية
+  title: الطاقة التصنيعية والإنتاج السنوي
+  subtitle: منشأة بمساحة 12,000 م² تنتج أكثر من 15,000 مسبح سنويًا مع مساحة للتوسع
 
-intro: OLagoon operates one of the largest dedicated inflatable pools manufacturing facilities in Qingdao, China. Our 12,000 m² factory is organized into six specialized workshops operating in parallel, giving us the capacity to produce over 15,000 pools annually across pools and safety equipment lines.
+intro: تدير OLagoon واحدة من أكبر منشآت تصنيع المسابح القابلة للنفخ المتخصصة في تشينغداو بالصين. مصنعنا البالغ 12,000 م² مقسم إلى ست ورش متخصصة تعمل بالتوازي، ما يمنحنا طاقة لإنتاج أكثر من 15,000 مسبح سنويًا عبر خطوط المسابح ومعدات السلامة.
 
 highlights:
-  - value: 12,000 m²
-    label: Total manufacturing floor
-    detail: Across 6 specialized workshops
+  - value: 12,000 م²
+    label: إجمالي أرضية التصنيع
+    detail: عبر 6 ورش متخصصة
   - value: 15,000+
-    label: pools produced annually
-    detail: pools, filters, accessories
+    label: مسبح يُنتج سنويًا
+    detail: مسابح وفلاتر وملحقات
   - value: 200+
-    label: Skilled workforce
-    detail: 25+ engineers, 2 shifts/day
+    label: قوة عاملة ماهرة
+    detail: أكثر من 25 مهندسًا، وورديتان يوميًا
   - value: 50+
-    label: Export countries
-    detail: EU, US, AU, Middle East, Asia
+    label: دول التصدير
+    detail: الاتحاد الأوروبي والولايات المتحدة وأستراليا والشرق الأوسط وآسيا
   - value: 12–16
-    label: Standard lead time (weeks)
-    detail: 50–100 units, from PO confirmation to FOB
+    label: مدة التسليم القياسية (أسابيع)
+    detail: 50–100 وحدة، من تأكيد أمر الشراء حتى التسليم FOB
   - value: 10+
-    label: Years of export experience
-    detail: Since 2012
+    label: سنوات خبرة في التصدير
+    detail: منذ 2012
 
 workshops:
-  - title: pools Production
-    description: '4 parallel assembly lines for inflatable pools. Each line can produce 50–80 pools per shift. Digital printing and screen printing stations run concurrently. Annual pool capacity: 15,000+ pools.'
-    output: '10,000+ pools/year'
-  - title: 'pools Lines'
-    description: 'Multi-purpose production lines for inflatable pools. Hot-air welding stations, RF dielectric presses, and assembly workstations are reconfigured based on order mix. Annual capacity: 5,000+ units.'
-    output: '5,000+ units/year'
-  - title: Safety Equipment
-    description: 'Separate clean-room production area for filtration assemblies and pump equipment. Dedicated assembly, calibration, and testing stations. Annual accessory capacity: 50,000+ units.'
-    output: '50,000+ accessories/year'
+  - title: إنتاج المسابح
+    description: '4 خطوط تجميع متوازية للمسابح القابلة للنفخ. ينتج كل خط 50–80 مسبحًا لكل وردية. وتعمل محطات الطباعة الرقمية والطباعة الشبكية بشكل متزامن. الطاقة السنوية للمسابح: أكثر من 15,000 مسبح.'
+    output: 'أكثر من 10,000 مسبح سنويًا'
+  - title: 'خطوط المسابح'
+    description: 'خطوط إنتاج متعددة الأغراض للمسابح القابلة للنفخ. يُعاد تهيئة محطات اللحام بالهواء الساخن ومكابس العزل الكهربائي بالموجات الراديوية ومحطات التجميع حسب مزيج الطلبات. الطاقة السنوية: أكثر من 5,000 وحدة.'
+    output: 'أكثر من 5,000 وحدة سنويًا'
+  - title: معدات السلامة
+    description: 'منطقة إنتاج منفصلة بغرفة نظيفة لمجموعات الترشيح ومعدات المضخات. محطات مخصصة للتجميع والمعايرة والاختبار. الطاقة السنوية للملحقات: أكثر من 50,000 وحدة.'
+    output: 'أكثر من 50,000 ملحق سنويًا'
 
 oem_capacity:
-  moq: 'pool: 50 units (samples from 5–10) | Custom mould: 200+ units'
-  lead_time: 'Production 12–16 weeks (50–100 units), 8–12 weeks above 1,000 units. Samples 15–20 days. Rush available.'
-  payment: 'T/T 30% deposit + 70% before shipment. L/C, Western Union accepted.'
+  moq: 'المسبح: 50 وحدة (عينات من 5–10) | القالب المخصص: 200+ وحدة'
+  lead_time: 'الإنتاج 12–16 أسبوعًا (50–100 وحدة)، و8–12 أسبوعًا لأكثر من 1,000 وحدة. العينات 15–20 يومًا. ويتوفر إنتاج مستعجل.'
+  payment: 'تحويل بنكي T/T بدفعة مقدمة 30% + 70% قبل الشحن. ويُقبل الاعتماد المستندي وWestern Union.'

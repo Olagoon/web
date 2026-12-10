@@ -1,105 +1,105 @@
 meta:
-  title: 'Co-Brand With OLagoon — Limited Co-Branded Pool Collections | {SITE}'
-  description: 'OLagoon creates limited co-branded inflatable pool collections with qualified clubs, resorts, events, communities, and country partners. Co-branded products remain OLagoon products — designed, engineered, and backed by the OLagoon brand.'
+  title: 'علامة مشتركة مع OLagoon — تشكيلات مسابح محدودة بعلامة مشتركة | {SITE}'
+  description: 'تنشئ OLagoon تشكيلات مسابح قابلة للنفخ محدودة بعلامة مشتركة مع الأندية والمنتجعات والفعاليات والمجتمعات وشركاء الدول المؤهلين. تظل المنتجات ذات العلامة المشتركة منتجات OLagoon — مصممة ومهندسة ومدعومة بعلامة OLagoon.'
   keywords:
-    - 'co-brand inflatable pools'
-    - 'pool co-branded collection'
-    - 'inflatable pool partnership'
-    - 'pool for clubs and resorts'
-    - 'pool brand collaboration'
-    - 'OLagoon co-branding'
+    - 'علامة مشتركة لمسابح قابلة للنفخ'
+    - 'تشكيلة مسابح بعلامة مشتركة'
+    - 'شراكة مسابح قابلة للنفخ'
+    - 'مسابح للأندية والمنتجعات'
+    - 'تعاون علامات المسابح'
+    - 'العلامة المشتركة مع OLagoon'
 hero:
-  tagline: 'Co-Brand With OLagoon'
-  title: 'Create a<br />Co-Branded Collection'
-  subtitle: 'OLagoon is a global inflatable pool brand building exclusive country partnerships and limited co-branded collections with qualified pool and leisure businesses. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand.'
+  tagline: 'علامة مشتركة مع OLagoon'
+  title: 'أنشئ<br />تشكيلة بعلامة مشتركة'
+  subtitle: 'OLagoon علامة عالمية للمسابح القابلة للنفخ تبني شراكات حصرية مع الدول وتشكيلات محدودة بعلامة مشتركة مع شركات المسابح والترفيه المؤهلة. تظل المنتجات ذات العلامة المشتركة منتجات OLagoon — مصممة ومهندسة ومفحوصة الجودة ومدعومة بعلامة OLagoon.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'ابدأ مشروع علامة مشتركة'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Request the Co-Brand Pack'
+    - text: 'اطلب حزمة العلامة المشتركة'
       href: /contact/?subject=Co-Brand Pack
       variant: secondary
-    - text: 'Explore the Country Partnership'
+    - text: 'استكشف شراكة الدول'
       href: /distributor-program/
       variant: secondary
 stats:
   - value: '1'
-    label: 'Country call / market for each distributor'
+    label: 'موزع واحد حصري لكل دولة وسوق'
   - value: '50+'
-    label: 'Countries served with partners'
+    label: 'دولة تُخدم مع شركاء'
   - value: '12–15'
-    label: 'PSI drop-stitch rigidity, collection standard'
+    label: 'صلابة drop-stitch بالـPSI، معيار التشكيلات'
   - value: '100%'
-    label: 'Pressure-tested unit by unit before shipping'
+    label: 'اختبار ضغط وحدة بوحدة قبل الشحن'
 features:
-  title: 'What Co-Branding Means at OLagoon'
-  subtitle: 'Co-branding is our design-partnership program — built around the OLagoon brand, territory protection, and limited collections, not unbranded production.'
+  title: 'ماذا تعني العلامة المشتركة في OLagoon'
+  subtitle: 'العلامة المشتركة هي برنامج شراكة تصميم لدينا — مبني حول علامة OLagoon وحماية الأقاليم والتشكيلات المحدودة، لا حول الإنتاج غير الموسوم.'
   columns: 3
   items:
-    - title: 'OLagoon Products Stay OLagoon Products'
-      description: 'A co-branded collection is a limited edition of OLagoon pools with your identity woven in. It is never unbranded, never a third-party brand, and never an open private-label program.'
+    - title: 'منتجات OLagoon تبقى منتجات OLagoon'
+      description: 'التشكيلة ذات العلامة المشتركة إصدار محدود من مسابح OLagoon بهويتك منسوجة فيها. ليست أبدًا بلا علامة، وليست بعلامة طرف ثالث، وليست برنامج علامة خاصة مفتوحًا.'
       icon: 'tabler:trademark'
-    - title: 'Designed With You'
-      description: 'Your colors, naming, and story shape the collection. Our design and engineering team handles layouts, graphics, packaging, and documentation from brief to delivery.'
+    - title: 'مصممة معك'
+      description: 'ألوانك وتسمياتك وقصتك تشكل التشكيلة. فريق التصميم والهندسة لدينا يتولى التخطيطات والرسومات والتغليف والتوثيق من الموجز حتى التسليم.'
       icon: 'tabler:pencil'
-    - title: 'For Clubs, Resorts, Events & Communities'
-      description: 'Fleet collections for swim schools and resorts, event editions for festivals and community series — all carrying the OLagoon quality and warranty.'
+    - title: 'للأندية والمنتجعات والفعاليات والمجتمعات'
+      description: 'تشكيلات أسطول لمدارس السباحة والمنتجعات، وإصدارات فعاليات للمهرجانات والسلاسل المجتمعية — كلها تحمل جودة OLagoon وضمانها.'
       icon: 'tabler:users'
-    - title: 'Protects Country Partners'
-      description: 'Co-branding runs alongside our one-country-one-distributor model. National partners keep their territory; co-brand collections do not open the door to parallel brands in their market.'
+    - title: 'تحمي شركاء الدول'
+      description: 'تعمل العلامة المشتركة جنبًا إلى جنب مع نموذج دولة واحدة وموزع واحد. يحتفظ الشركاء الوطنيون بأقاليمهم؛ ولا تفتح تشكيلات العلامة المشتركة الباب لعلامات موازية في أسواقهم.'
       icon: 'tabler:shield-check'
-    - title: 'Engineering & Quality Standards'
-      description: 'Every collection ships from our certified supply chain with CE and ISO 9001 documentation, pressure-testing, and the same QC checkpoints as our core range.'
+    - title: 'معايير الهندسة والجودة'
+      description: 'تُشحن كل تشكيلة من سلسلة التوريد المعتمدة لدينا مع وثائق CE وISO 9001، واختبار ضغط، ونقاط تفتيش الجودة نفسها المطبقة على تشكيلتنا الأساسية.'
       icon: 'tabler:certificate'
-    - title: 'Becomes a Brand Asset'
-      description: 'A limited co-branded collection builds your own story — sell-through margin, media content, and a reason for members to come back season after season.'
+    - title: 'تتحول إلى أصل للعلامة'
+      description: 'التشكيلة المحدودة بعلامة مشتركة تبني قصتك الخاصة — هامش بيع وإنتاج محتوى إعلامي وسبب يدفع الأعضاء للعودة موسمًا بعد موسم.'
       icon: 'tabler:star'
 table:
-  title: 'Co-Brand Collection Tiers'
-  subtitle: 'Typical co-brand collection terms. Prices in USD, FOB Qingdao. Custom print designs add 15–20 working days for development; new molds are quoted per project.'
-  caption: 'All co-branded products remain OLagoon products and carry the OLagoon brand identity. Project scope, exclusivity window, and final terms are agreed in the Co-Brand Project Agreement.'
+  title: 'فئات تشكيلات العلامة المشتركة'
+  subtitle: 'شروط نموذجية لتشكيلات العلامة المشتركة. الأسعار بالدولار الأمريكي، FOB تشينغداو. تصاميم الطباعة المخصصة تضيف 15–20 يوم عمل للتطوير؛ القوالب الجديدة تُسعَّر لكل مشروع.'
+  caption: 'جميع المنتجات ذات العلامة المشتركة تظل منتجات OLagoon وتحمل هوية علامة OLagoon. يُتفاقد على نطاق المشروع ونافذة الحصرية والشروط النهائية في اتفاقية مشروع العلامة المشتركة.'
   head:
-    - Co-Brand Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - فئة العلامة المشتركة
+    - الحد الأدنى للطلب (وحدات)
+    - مدة التسليم
+    - الدفع
   rows:
-    - [Pilot Collection, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Standard Co-Branded Collection, 50–100, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Large / Multi-Region Collection, 100+, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [New Mold or Deep Localization, 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
+    - [تشكيلة تجريبية, 30–50, 12–16 أسبوعًا, دفعة 30% / 70% قبل الشحن]
+    - [تشكيلة قياسية بعلامة مشتركة, 50–100, 12–16 أسبوعًا, دفعة 30% / 70% قبل الشحن]
+    - [تشكيلة كبيرة / متعددة الأقاليم, 100+, 10–14 أسبوعًا, دفعة 30% / 70% قبل الشحن]
+    - [قالب جديد أو توطين معمق, 200+, 12–16 أسبوعًا + 15–20 يومًا للقوالب, دفعة 30% / 70% قبل الشحن]
 faqs:
-  title: 'Co-Brand — FAQ'
-  subtitle: 'How OLagoon co-branding works, and how it differs from OEM and private label.'
+  title: 'العلامة المشتركة — الأسئلة الشائعة'
+  subtitle: 'كيف تعمل العلامة المشتركة مع OLagoon، وكيف تختلف عن OEM والعلامة الخاصة.'
   items:
-    - title: 'Is co-branding the same as OEM or private label?'
-      description: 'No. OLagoon no longer runs an open OEM/private-label program. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand. Your identity appears as a co-brand, not as an unbranded third-party product.'
-    - title: 'Who can start a co-brand project?'
-      description: 'Qualified pool and leisure businesses: existing country partners, swim schools, resorts and hotels, event organizers, and communities. Send us a project brief and we confirm applicability before design work begins.'
-    - title: 'Will co-branding conflict with my country distributor?'
-      description: 'No. The one-country-one-distributor model takes priority. Co-brand collections are coordinated with the local country partner where one exists, so no parallel or competing brand appears inside a protected territory.'
-    - title: 'What is the minimum order for a co-brand collection?'
-      description: 'Pilot collections start at 30–50 units. Standard collections are 50–100 units; large or multi-region editions are 100+ units. Custom development timelines are agreed per project.'
-    - title: 'What amounts to OLagoon quality versus partner input?'
-      description: 'OLagoon owns product design, engineering, materials, construction, QC, and warranty. Partners contribute collection concept, naming, colors, graphics input, and go-to-market. This keeps one quality standard across every collection.'
-    - title: 'How do I apply?'
-      description: 'Complete the co-brand inquiry form with your business, market, and collection idea. We review fit, then respond within 3 business days with a proposal and the Co-Brand Project Agreement.'
+    - title: 'هل العلامة المشتركة هي نفسها OEM أو العلامة الخاصة؟'
+      description: 'لا. لم تعد OLagoon تدير برنامج OEM أو علامة خاصة مفتوحًا. تظل المنتجات ذات العلامة المشتركة منتجات OLagoon — مصممة ومهندسة ومفحوصة الجودة ومدعومة بعلامة OLagoon. تظهر هويتك كعلامة مشتركة، لا كمنتج طرف ثالث بلا علامة.'
+    - title: 'من يمكنه بدء مشروع علامة مشتركة؟'
+      description: 'شركات المسابح والترفيه المؤهلة: شركاء الدول الحاليون، ومدارس السباحة، والمنتجعات والفنادق، ومنظمو الفعاليات، والمجتمعات. أرسل لنا موجز مشروع وسنؤكد الأهلية قبل بدء العمل التصميمي.'
+    - title: 'هل ستتعارض العلامة المشتركة مع موزع بلدي؟'
+      description: 'لا. نموذج دولة واحدة وموزع واحد له الأولوية. تُنسق تشكيلات العلامة المشتركة مع شريك الدولة المحلي حيثما وجد، فلا تظهر أي علامة موازية أو منافسة داخل إقليم محمي.'
+    - title: 'ما الحد الأدنى للطلب لتشكيلة علامة مشتركة؟'
+      description: 'تبدأ التشكيلات التجريبية من 30–50 وحدة. التشكيلات القياسية 50–100 وحدة؛ والإصدارات الكبيرة أو متعددة الأقاليم 100+ وحدة. تُتفاقد الجداول الزمنية للتطوير المخصص لكل مشروع.'
+    - title: 'ما الذي يمثل جودة OLagoon مقابل مساهمة الشريك؟'
+      description: 'تملك OLagoon تصميم المنتج والهندسة والمواد والبناء ومراقبة الجودة والضمان. يساهم الشركاء بمفهوم التشكيلة والتسمية والألوان والمدخلات الرسومية وإطلاق السوق. هذا يحافظ على معيار جودة واحد عبر كل تشكيلة.'
+    - title: 'كيف أتقدم بطلب؟'
+      description: 'أكمل نموذج استفسار العلامة المشتركة مع بيانات نشاطك وسوقك وفكرة التشكيلة. نراجع الملاءمة ثم نرد خلال 3 أيام عمل بعرض واتفاقية مشروع العلامة المشتركة.'
 cta:
-  title: 'Build a limited collection your members will remember.'
-  subtitle: 'Start a co-brand project with OLagoon and turn your club, resort, or community into a season-long attraction — backed by OLagoon engineering and warranty.'
+  title: 'ابنِ تشكيلة محدودة سيتذكرها أعضاؤك.'
+  subtitle: 'ابدأ مشروع علامة مشتركة مع OLagoon وحوّل ناديك أو منتجعك أو مجتمعك إلى جاذبة تدوم موسمًا كاملًا — مدعومة بهندسة OLagoon وضمانها.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'ابدأ مشروع علامة مشتركة'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Explore Country Partnership'
+    - text: 'استكشف شراكة الدول'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Co-Brand With'
-  sentence: 'OLagoon co-brands with established pool and leisure businesses — country partners, swim schools, resorts and hotels, event organizers, and community programs — that want a distinctive, limited collection built on a reliable global brand.'
+  tagline: 'مع من ننشئ العلامة المشتركة'
+  sentence: 'تنشئ OLagoon علامات مشتركة مع شركات مسابح وترفيه راسخة — شركاء الدول ومدارس السباحة والمنتجعات والفنادق ومنظمو الفعاليات والبرامج المجتمعية — تريد تشكيلة مميزة محدودة مبنية على علامة عالمية موثوقة.'
   audiences:
-    - 'Country Distributors'
-    - 'Swim & Aquatic Clubs'
-    - 'Resorts & Hotels'
-    - 'Event & Festival Organizers'
-    - 'Community Programs'
+    - 'موزعو الدول'
+    - 'أندية السباحة والرياضات المائية'
+    - 'المنتجعات والفنادق'
+    - 'منظمو الفعاليات والمهرجانات'
+    - 'البرامج المجتمعية'

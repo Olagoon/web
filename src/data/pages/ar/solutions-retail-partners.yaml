@@ -1,103 +1,103 @@
 meta:
-  title: 'Pool Wholesale & Retail Partner Program | {SITE}'
-  description: 'Pool wholesale partner program for retailers and garden centres. Full product line, dropshipping options, competitive wholesale margins from 20–35%, and low MOQ to start.'
+  title: 'برنامج شركاء الجملة والتجزئة للمسابح | {SITE}'
+  description: 'برنامج شركاء الجملة للمسابح لمتاجر التجزئة ومراكز الحدائق. تشكيلة منتجات كاملة وخيارات شحن مباشر وهوامش جملة تنافسية من 20-35% وحد أدنى منخفض للطلب للبدء.'
 
 hero:
-  tagline: Retail Partners
-  title: 'Sell Premium Inflatable Pools<br />With Margins That Work'
-  subtitle: 'Become an OLagoon retail partner — carry the fastest-growing inflatable pool brand in your market with full wholesale pricing, dropshipping, professional marketing materials, and dedicated support.'
+  tagline: شركاء التجزئة
+  title: 'بِع مسابح قابلة للنفخ فاخرة<br />بهوامش مجدية'
+  subtitle: 'كن شريك تجزئة لـ OLagoon — احمل أسرع علامة مسابح قابلة للنفخ نموًا في سوقك مع أسعار جملة كاملة وشحن مباشر ومواد تسويق احترافية ودعم مخصص.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools displayed in a retail store
+    alt: مسابح OLagoon معروضة في متجر تجزئة
 
 margin_section:
-  title: 'Retail Margins & MOQ'
-  subtitle: 'Wholesale pricing tiers designed for retail profitability.'
+  title: 'هوامش التجزئة والحد الأدنى للطلب'
+  subtitle: 'فئات أسعار جملة مصممة لربحية التجزئة.'
   items:
-    - tier: 'Basic Partner'
+    - tier: 'شريك أساسي'
       discount: '20%'
-      moq: '500 units/yr'
-      margin_note: '~$200–350 profit per pool'
+      moq: '500 وحدة/سنة'
+      margin_note: 'ربح يقارب 200-350 دولار لكل مسبح'
       features:
-        - 'Access to full product line'
-        - 'Marketing materials package'
-        - 'Email support'
-        - 'Product catalog access'
-    - tier: 'Premium Partner'
+        - 'وصول إلى تشكيلة المنتجات الكاملة'
+        - 'حزمة مواد تسويقية'
+        - 'دعم عبر البريد الإلكتروني'
+        - 'وصول إلى كتالوج المنتجات'
+    - tier: 'شريك فاخر'
       discount: '30%'
-      moq: '2,000+ units/yr'
-      margin_note: '~$350–650 profit per pool'
+      moq: '2,000+ وحدة/سنة'
+      margin_note: 'ربح يقارب 350-650 دولار لكل مسبح'
       features:
-        - 'Dedicated account manager'
-        - 'Exclusive territory protection'
-        - 'Custom marketing support'
-        - 'First access to new products'
-        - 'Staff training sessions'
-    - tier: 'Flagship Partner'
+        - 'مدير حساب مخصص'
+        - 'حماية إقليمية حصرية'
+        - 'دعم تسويقي مخصص'
+        - 'أولوية الوصول إلى المنتجات الجديدة'
+        - 'جلسات تدريب للموظفين'
+    - tier: 'شريك رئيسي'
       discount: '35%+'
-      moq: '5,000+ units/yr'
-      margin_note: '~$650–1,200+ profit per pool'
+      moq: '5,000+ وحدة/سنة'
+      margin_note: 'ربح يقارب 650-1,200+ دولار لكل مسبح'
       features:
-        - 'Co-branded marketing campaigns'
-        - 'In-store display support'
-        - 'On-site staff training'
-        - 'Joint social media promotions'
-        - 'Priority production allocation'
+        - 'حملات تسويقية بعلامة مشتركة'
+        - 'دعم العرض داخل المتجر'
+        - 'تدريب الموظفين في الموقع'
+        - 'عروض ترويجية مشتركة على وسائل التواصل'
+        - 'أولوية تخصيص الإنتاج'
 
 product_line:
-  title: Complete Product Line
-  subtitle: 'A pool for every customer who walks through your door.'
+  title: تشكيلة المنتجات الكاملة
+  subtitle: 'مسبح لكل عميل يدخل من بابك.'
   items:
     - name: The Compact Plunge
-      description: 'Entry price point — small patios and couples'
+      description: 'نقطة سعر دخول — الباحات الصغيرة والأزواج'
     - name: The Family Oasis
-      description: 'Best seller — the volume driver for most stores'
+      description: 'الأكثر مبيعًا — محرك الحجم لمعظم المتاجر'
     - name: The Grand Lagoon
-      description: 'Premium statement piece — higher margin'
-    - name: Sand-Filter Pumps
-      description: 'Essential attachment — bundles with every pool'
-    - name: Covers & Ground Mats
-      description: 'Care add-ons with high attach rates'
-    - name: Entry Steps
-      description: 'Family safety upsell with strong margins'
+      description: 'قطعة فاخرة لافتة — هامش أعلى'
+    - name: مضخات الفلتر الرملي
+      description: 'ملحق أساسي — يُباع حزمة مع كل مسبح'
+    - name: الأغطية والحصائر الأرضية
+      description: 'إضافات عناية بمعدلات إرفاق عالية'
+    - name: درجات الدخول
+      description: 'بيع إضافي لسلامة العائلة بهوامش قوية'
 
 catalog:
-  title: Retail Partner Resources
-  subtitle: 'Download our comprehensive retail partner kit.'
+  title: موارد شريك التجزئة
+  subtitle: 'نزّل حزمة شريك التجزئة الشاملة لدينا.'
   items:
-    - name: '2026 Product Catalog'
-      desc: 'Full lineup with specs, pricing, and ordering information'
+    - name: 'كتالوج منتجات 2026'
+      desc: 'التشكيلة الكاملة بالمواصفات والأسعار ومعلومات الطلب'
       icon: 'tabler:file-text'
       link: '/resources/download-catalog/'
-    - name: 'Retail Partner Guide'
-      desc: 'Margin calculator, merchandising tips, and best practices'
+    - name: 'دليل شريك التجزئة'
+      desc: 'حاسبة الهوامش ونصائح العرض وأفضل الممارسات'
       icon: 'tabler:book'
       link: '/resources/download-catalog/'
-    - name: 'Marketing Asset Pack'
-      desc: 'Hi-res product photos, lifestyle images, and POS materials'
+    - name: 'حزمة الأصول التسويقية'
+      desc: 'صور منتجات عالية الدقة وصور نمط حياة ومواد نقاط البيع'
       icon: 'tabler:photo'
       link: '/media/'
 
 support:
-  title: Retail Partner Support
-  subtitle: 'Everything you need to sell confidently.'
+  title: دعم شريك التجزئة
+  subtitle: 'كل ما تحتاجه لبيع بثقة.'
   items:
-    - 'High-res product images (professional photography)'
-    - 'Lifestyle photos for social media, website, and catalog'
-    - 'Marketing materials — posters, shelf talkers, banners'
-    - 'Product training videos for staff education'
-    - 'Social media content pack (weekly posts)'
-    - 'SEO-optimized product descriptions'
-    - 'Dropshipping option available — no inventory risk'
-    - 'Net 30 payment terms'
+    - 'صور منتجات عالية الدقة (تصوير احترافي)'
+    - 'صور نمط حياة لوسائل التواصل والموقع الإلكتروني والكتالوج'
+    - 'مواد تسويقية — ملصقات وبطاقات رف وميارات'
+    - 'فيديوهات تدريب على المنتجات لتعليم الموظفين'
+    - 'حزمة محتوى لوسائل التواصل (منشورات أسبوعية)'
+    - 'أوصاف منتجات محسّنة لمحركات البحث'
+    - 'خيار الشحن المباشر متاح — دون مخاطر مخزون'
+    - 'شروط سداد خلال 30 يومًا'
 
 cta:
-  title: 'Ready to become an OLagoon retail partner?'
-  subtitle: 'Apply for partnership or download our retail catalog to get started.'
+  title: 'جاهز لتصبح شريك تجزئة لـ OLagoon؟'
+  subtitle: 'قدّم طلب شراكة أو نزّل كتالوج التجزئة للبدء.'
   actions:
-    - text: 'Apply for Partnership'
+    - text: 'قدّم طلب شراكة'
       href: '/contact/?partner=retail'
       variant: 'primary'
-    - text: 'Download Retail Catalog'
+    - text: 'نزّل كتالوج التجزئة'
       href: '/resources/download-catalog/'
       variant: 'secondary'

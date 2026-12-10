@@ -1,95 +1,95 @@
 meta:
-  title: 'Prototype Workshop — Full-Scale Pool Prototyping & Water Testing | {SITE}'
-  description: 'From CAD to backyard-ready pool in 8-12 weeks. Our Prototype Workshop builds, fits, and water-tests custom inflatable pools. Start your prototype project today.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'ورشة النماذج الأولية — نمذجة مسابح كاملة الحجم واختبار مائي | {SITE}'
+  description: 'من CAD إلى مسبح جاهز للحديقة المنزلية في 8-12 أسبوعًا. تبني ورشة النماذج الأولية لدينا المسابح القابلة للنفخ المخصصة وتجهزها وتختبرها في الماء. ابدأ مشروع نموذجك الأولي اليوم.'
+back_text: 'العودة إلى مركز البحث والتطوير'
+home_label: 'الرئيسية'
 
 hero:
-  tagline: 'Lab 05'
-  title: 'Prototype Workshop'
-  subtitle: 'From CAD model to water-ready pool — built, fitted, and proven'
+  tagline: 'المختبر 05'
+  title: 'ورشة النماذج الأولية'
+  subtitle: 'من نموذج CAD إلى مسبح جاهز للماء — مبني ومجهز ومثبت'
   image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-  image_alt: 'OLagoon prototype workshop pool fabrication'
+  image_alt: 'تصنيع المسابح في ورشة النماذج الأولية لدى OLagoon'
 
-intro: 'A CAD model, no matter how detailed, cannot reveal how a pool will actually perform until it meets the water. That is why our Prototype Workshop is designed to translate engineering data into a physical, water-ready pool as quickly and accurately as possible. Every new OLagoon model — and every significant custom build — passes through this workshop before the production tooling is committed.'
+intro: 'نموذج CAD، مهما بلغ تفصيله، لا يمكنه كشف أداء المسبح الفعلي حتى يلتقي بالماء. لهذا صُممت ورشة النماذج الأولية لدينا لترجمة البيانات الهندسية إلى مسبح مادي جاهز للماء بأسرع وأدق ما يمكن. كل طراز جديد من OLagoon — وكل بناء مخصص مهم — يمر عبر هذه الورشة قبل الالتزام بعدد الإنتاج.'
 
 content_html: |
-  <h2>Where design becomes reality</h2>
-  <p>The workshop is fully equipped for simultaneous fabrication of walls, floor, and fittings. This parallel-workflow approach cuts prototype lead time to 8-12 weeks from engineering release, compared to the industry norm of 16-20 weeks. When your application demands a specialised solution, we can move from concept to full-water validation in under three months.</p>
+  <h2>حيث يصبح التصميم واقعًا</h2>
+  <p>الورشة مجهزة بالكامل للتصنيع المتزامن للجدران والأرضية والتجهيزات. يقص هذا الأسلوب بترابط سير العمل مدة تنفيذ النموذج الأولي إلى 8-12 أسبوعًا من الإفراج الهندسي، مقارنة بمعيار الصناعة البالغ 16-20 أسبوعًا. وعندما يتطلب تطبيقك حلًا متخصصًا، يمكننا الانتقال من الفكرة إلى التحقق الكامل في الماء في أقل من ثلاثة أشهر.</p>
 
-  <h2>Workshop capabilities</h2>
+  <h2>قدرات الورشة</h2>
   <table>
-    <thead><tr><th>Workstation</th><th>Equipment</th><th>Purpose</th></tr></thead>
+    <thead><tr><th>محطة العمل</th><th>المعدات</th><th>الغرض</th></tr></thead>
     <tbody>
-      <tr><td>Wall &amp; floor fabrication</td><td>CNC fabric cutter, heat-lamination press, drop-stitch core preparation station</td><td>Full-scale wall and floor production in all three construction types</td></tr>
-      <tr><td>Seam band &amp; chamber assembly</td><td>RF welding press, hot-air tacking station, inflation test jig</td><td>Fabrication of full-size seam band and chamber assemblies with all baffles and valves</td></tr>
-      <tr><td>Fitting &amp; assembly</td><td>Handle and D-ring welding fixtures, valve installation jigs, accessory bonding station</td><td>Complete outfitting: handles, D-rings, valves, drain fittings, accessories</td></tr>
-      <tr><td>Instrumentation bay</td><td>GPS speed sensor, pressure transducers, accelerometers, thermocouple array, data-logger</td><td>Water-test instrumentation installation and calibration</td></tr>
+      <tr><td>تصنيع الجدران &amp; الأرضية</td><td>ماكينة قص أقمشة CNC، مكبس تصفيح حراري، محطة تجهيز نواة drop-stitch</td><td>إنتاج كامل الحجم للجدران والأرضية بأنواع البناء الثلاثة</td></tr>
+      <tr><td>تجميع أشرطة اللحام &amp; الغرف</td><td>مكبس لحام بالموجات الراديوية، محطة تثبيت بالهواء الساخن، منصة اختبار نفخ</td><td>تصنيع أشرطة لحام وتجميعات غرف كاملة الحجم بجميع الحواجز والصمامات</td></tr>
+      <tr><td>التجهيز &amp; التجميع</td><td>تثبيتات لحام المقابض وحلقات D، قوالب تركيب الصمامات، محطة ترابط الملحقات</td><td>تجهيز كامل: مقابض، حلقات D، صمامات، توصيلات تصريف، ملحقات</td></tr>
+      <tr><td>خليج الأجهزة</td><td>مستشعر سرعة GPS، محولات ضغط، مقياسات تسارع، مصفوفة موازين حرارية، مسجل بيانات</td><td>تركيب ومعايرة أجهزة الاختبار المائي</td></tr>
     </tbody>
   </table>
 
-  <h2>The prototype journey — step by step</h2>
+  <h2>رحلة النموذج الأولي — خطوة بخطوة</h2>
   <ol>
-    <li><strong>Engineering handover</strong> — The design package (3D model, FEA report, bill of materials, layup schedule) is formally reviewed by the workshop lead and the project engineer. Any manufacturing concerns are flagged and resolved before cutting begins.</li>
-    <li><strong>Wall &amp; floor production</strong> — The walls and floor are built according to the engineering specification. For single-layer construction: the drop-stitch core is laminated with the specified PVC skin. For double-layer construction: the additional skin is applied over the base laminate before the pattern is cut. For fused construction: the lamination parameters are loaded from the approved process sheet and verified on a first-off coupon.</li>
-    <li><strong>Seam band fabrication</strong> — Fabric is cut using CNC-pattern templates, then RF-welded into full-size seam bands and chambers. Each chamber is inflated to test pressure and left for 24 h for initial stabilisation.</li>
-    <li><strong>Assembly &amp; fitting</strong> — Walls and floor are mated. Handles and D-rings are fitted, drain fittings and carry handles are installed, the inflation valve is torqued in, and the seam bands are aligned.</li>
-    <li><strong>Static tests</strong> — Before the pool is filled, it undergoes: structural check (full water load + 30 % reserve), chamber pressure-hold test, valve leak-down test, handle and mount pull-test.</li>
-    <li><strong>Water trial programme</strong> — 20 hours of in-water testing, detailed below.</li>
-    <li><strong>Prototype review</strong> — A formal sign-off meeting is held with engineering, production, and quality teams. Any required design changes are documented and incorporated into the production release.</li>
+    <li><strong>التسليم الهندسي</strong> — تُراجع رسميًا حزمة التصميم (نموذج ثلاثي الأبعاد، تقرير FEA، قائمة المواد، جدول الطبقات) من قبل رئيس الورشة ومهندس المشروع. وتُعلَّم أي مخاوف تصنيعية وتُحل قبل بدء القص.</li>
+    <li><strong>إنتاج الجدران &amp; الأرضية</strong> — تُبنى الجدران والأرضية وفق المواصفة الهندسية. للبناء أحادي الطبقة: تُصفّح نواة drop-stitch بغلاف PVC المحدد. للبناء ثنائي الطبقة: يُطبق الغلاف الإضافي فوق التصفيح الأساسي قبل قص النمط. للبناء المصهور: تُحمّل معايير التصفيح من ورقة العملية المعتمدة ويُتحقق منها على عينة أولى.</li>
+    <li><strong>تصنيع أشرطة اللحام</strong> — يُقص القماش بقوالب أنماط CNC، ثم يُلحم بالموجات الراديوية إلى أشرطة لحام وغرف كاملة الحجم. وتُنفخ كل غرفة إلى ضغط الاختبار وتُترك 24 ساعة للاستقرار الأولي.</li>
+    <li><strong>التجميع &amp; التجهيز</strong> — تُطابق الجدران والأرضية. وتُركب المقابض وحلقات D، وتُثبت توصيلات التصريف ومقابض الحمل، ويُشد صمام النفخ، وتُضبط أشرطة اللحام.</li>
+    <li><strong>الاختبارات الساكنة</strong> — قبل ملء المسبح، يخضع لـ: فحص هيكلي (حمل ماء كامل + احتياطي 30 %)، واختبار احتفاظ بالضغط للغرف، واختبار تسرب الصمام، واختبار شد للمقبض والتثبيت.</li>
+    <li><strong>برنامج التجربة المائية</strong> — 20 ساعة من الاختبار في الماء، مفصلة أدناه.</li>
+    <li><strong>مراجعة النموذج الأولي</strong> — تُعقد جلسة اعتماد رسمية مع فرق الهندسة والإنتاج والجودة. وتُوثق أي تغييرات تصميمية مطلوبة وتُدمج في الإفراج الإنتاجي.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-Hour Water Trial Programme — Test Schedule</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">برنامج التجربة المائية 20 ساعة — جدول الاختبار</p>
     <div class="space-y-2 text-sm">
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">First fill — inflation check, wall alignment, and top-edge rigidity check</span>
+        <span class="w-12 text-xs font-bold text-blue-600">2 س</span>
+        <span class="flex-1">الملء الأول — فحص النفخ، ومحاذاة الجدران، وفحص صلابة الحافة العلوية</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">4 h</span>
-        <span class="flex-1">Pressure trial — full-pressure hold, top-edge firmness, and sustained rigidity at 3 checkpoints</span>
+        <span class="w-12 text-xs font-bold text-blue-600">4 س</span>
+        <span class="flex-1">تجربة الضغط — احتفاظ بالضغط الكامل، وثبات الحافة العلوية، وصلابة مستمرة عند 3 نقاط فحص</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Stability test — wall rigidity, floor firmness, and seating comfort under full load</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 س</span>
+        <span class="flex-1">اختبار الثبات — صلابة الجدران، وثبات الأرضية، وراحة الجلوس تحت حمل كامل</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Edge-load test — seated load at four points along the top edge; deflection measured at the wall</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 س</span>
+        <span class="flex-1">اختبار حمل الحافة — حمل جالس عند أربع نقاط على طول الحافة العلوية؛ يُقاس الانحراف عند الجدار</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Uneven-load test — offset load with 4 occupants of varying weight at the wall edge</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 س</span>
+        <span class="flex-1">اختبار الحمل غير المتوازن — حمل إزاحة بأربعة شاغلين بأوزان متفاوتة عند حافة الجدار</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Endurance run — 3 h continuous filtration cycle; monitoring of chamber pressure, wall temperature, and seam condition</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 س</span>
+        <span class="flex-1">جولة التحمل — 3 ساعات دورة ترشيح مستمرة؛ مع مراقبة ضغط الغرف وحرارة الجدران وحالة اللحامات</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">Final inspection — post-trial inspection of all components, tighten/check all fasteners, document findings</span>
+        <span class="w-12 text-xs font-bold text-blue-600">2 س</span>
+        <span class="flex-1">الفحص النهائي — فحص ما بعد التجربة لجميع المكونات، وشد/فحص جميع المثبتات، وتوثيق النتائج</span>
       </div>
     </div>
   </div>
 
-  <h2>Custom prototyping for unique applications</h2>
-  <p>The Prototype Workshop is where we solve the problems that standard production pools cannot address. Recent examples include:</p>
+  <h2>نمذجة أولية مخصصة لتطبيقات فريدة</h2>
+  <p>ورشة النماذج الأولية هي حيث نحل المشكلات التي تعجز مسابح الإنتاج القياسية عن معالجتها. تشمل الأمثلة الحديثة:</p>
   <ul>
-    <li>A rapid-deploy training pool for a fire-and-rescue academy, requiring integrated grab handles, reinforced entry points, and a heavy-duty floor for daily training drills — all prototyped, fitted, and tested at our facility.</li>
-    <li>A mobile therapy pool for a sports rehabilitation clinic, with a chiller-compatible circulation system, sealed equipment ports, and an insulated double-layer wall designed to hold temperature.</li>
-    <li>A compact family pool for a resort chain, where the prototype was used to validate stability, seating comfort, and durability under daily guest use before the client committed to a fleet of twelve.</li>
+    <li>مسبح تدريب سريع النشر لأكاديمية الإطفاء والإنقاذ، بمقابض إمساك مدمجة ونقاط دخول معززة وأرضية متينة للتدريبات اليومية — كلها نُمذج أوليًا وجُهزت واختُبرت في منشأتنا.</li>
+    <li>مسبح علاجي متنقل لعيادة تأهيل رياضي، بنظام دوران متوافق مع وحدة تبريد ومنافذ معدات محكمة وجدار ثنائي الطبقة معزول مصمم للاحتفاظ بالحرارة.</li>
+    <li>مسبح عائلي مدمج لسلسلة منتجعات، استُخدم نموذجه الأولي للتحقق من الثبات وراحة الجلوس والمتانة تحت الاستخدام اليومي للنزلاء قبل أن تلتزم الجهة العميلة بأسطول من اثني عشر مسبحًا.</li>
   </ul>
 
-  <h2>Our prototyping team</h2>
-  <p>The workshop is staffed by eight multi-skilled fabrication technicians, each cross-trained in at least two of the three core disciplines (walls, chambers, fittings). The team lead is a master fabricator with 16 years of experience spanning custom one-off builds to production series. Every prototype is assigned a dedicated project engineer who serves as the single point of contact for the client throughout the build and trial process.</p>
+  <h2>فريق النمذجة الأولية لدينا</h2>
+  <p>يضم فريق الورشة ثمانية فنيي تصنيع متعددي المهارات، كل منهم مدرَّب تبادليًا في تخصصين على الأقل من التخصصات الأساسية الثلاثة (الجدران، الغرف، التجهيزات). ورئيس الفريق صانع رئيسي بخبرة 16 عامًا تمتد من البناءات الفريدة المخصصة إلى سلاسل الإنتاج. ويُخصص لكل نموذج أولي مهندس مشروع مخصص يمثل نقطة الاتصال الوحيدة للعميل طوال عملية البناء والتجربة.</p>
 
-  <h2>Client involvement</h2>
-  <p>We actively encourage our clients to attend key milestones during the prototype build — particularly the initial fit-out review and the water trial. Your operational feedback during these stages is invaluable in fine-tuning the pool before it enters production. We do not build in a vacuum; we build in partnership with you.</p>
-  <p>The 20-hour water trial is also an opportunity for your team to familiarise themselves with the pool's operation, layout, and maintenance requirements, ensuring a smooth transition to service when the production pools are delivered.</p>
+  <h2>مشاركة العميل</h2>
+  <p>نشجع عملاءنا بنشاط على حضور المحطات الرئيسية أثناء بناء النموذج الأولي — خصوصًا مراجعة التجهيز الأولية والتجربة المائية. ملاحظاتك التشغيلية خلال هذه المراحل لا تقدر بثمن في ضبط المسبح قبل دخوله الإنتاج. نحن لا نبني في فراغ؛ نبني بالشراكة معك.</p>
+  <p>والتجربة المائية ذات 20 ساعة فرصة أيضًا ليتعرف فريقك على تشغيل المسبح وتخطيطه ومتطلبات صيانته، ما يضمن انتقالًا سلسًا إلى الخدمة عند تسليم مسابح الإنتاج.</p>
 
 cta:
-  title: 'Start your prototype project'
-  subtitle: 'Tell us about the pool you need and we will propose a prototype development plan.'
-  button_text: 'Contact our prototyping team'
+  title: 'ابدأ مشروع نموذجك الأولي'
+  subtitle: 'أخبرنا عن المسبح الذي تحتاجه وسنقترح خطة تطوير للنموذج الأولي.'
+  button_text: 'تواصل مع فريق النمذجة الأولية لدينا'
   button_link: /contact/

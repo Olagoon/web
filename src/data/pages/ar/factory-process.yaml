@@ -1,52 +1,52 @@
 meta:
-  title: 'Manufacturing Process — From Raw Material to Pool | {SITE}'
-  description: 'From raw material to backyard-ready pool: every step of the OLagoon manufacturing process under our control, from cutting and welding to testing.'
+  title: 'عملية التصنيع — من المادة الخام إلى المسبح | {SITE}'
+  description: 'من المادة الخام إلى مسبح جاهز للحديقة المنزلية: كل خطوة من عملية تصنيع OLagoon تحت سيطرتنا، من القص واللحام إلى الاختبار.'
   keywords:
-    - 'pool manufacturing process'
-    - 'inflatable pools factory'
-    - 'inflatable pool production steps'
-    - 'pvc welding pool'
+    - 'عملية تصنيع المسابح'
+    - 'مصنع مسابح قابلة للنفخ'
+    - 'خطوات إنتاج المسابح القابلة للنفخ'
+    - 'لحام pvc للمسابح'
 hero:
-  tagline: Process
-  title: Manufacturing Process
-  subtitle: From raw material to backyard-ready pool — every step under our control
-  back_label: Back to Factory
+  tagline: العملية
+  title: عملية التصنيع
+  subtitle: من المادة الخام إلى مسبح جاهز للحديقة المنزلية — كل خطوة تحت سيطرتنا
+  back_label: العودة إلى المصنع
   back_link: /factory/
 
-intro: Unlike brands that outsource production to third-party factories, OLagoon owns and operates its entire manufacturing chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom requirements, and deliver consistent product quality batch after batch. Here is how a pool is built in our facility.
+intro: على عكس العلامات التي تتعاقد على الإنتاج مع مصانع خارجية، تملك OLagoon سلسلة التصنيع الخاصة بها وتديرها بالكامل. يتيح لنا هذا التكامل الرأسي الحفاظ على تحكم صارم في الجودة عند كل مرحلة، والاستجابة السريعة للمتطلبات المخصصة، وتقديم جودة منتج متسقة دفعة بعد دفعة. إليك كيف يُبنى المسبح في منشأتنا.
 
 steps:
   - step: '01'
-    title: Material Receipt & Inspection
-    description: Every incoming batch of PVC fabric, drop-stitch material, EVA foam, and hardware is inspected against specification. Fabric samples are tested for tensile strength, thickness uniformity, and UV resistance before release to production. Non-conforming materials are quarantined and returned.
-    duration: 1–2 days
+    title: استلام المواد وفحصها
+    description: تُفحص كل دفعة واردة من قماش PVC ومادة drop-stitch ورغوة EVA والمكونات المعدنية مقابل المواصفات. وتُختبر عينات القماش لقوة الشد وتجانس السماكة ومقاومة الأشعة فوق البنفسجية قبل الإفراج عنها للإنتاج. وتُعزل المواد غير المطابقة وتُعاد.
+    duration: 1–2 يوم
   - step: '02'
-    title: Automatic PVC Cutting
-    description: Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by pool model and chamber, then bundled for transfer to the welding workshop.
-    duration: 2–4 hours per pool kit
+    title: القص الأوتوماتيكي لـ PVC
+    description: تُفرش الأقمشة المعتمدة على ماكينة القص الأوتوماتيكية بتقنية CNC وتُقص بدقة تقل عن المليمتر. ويرتب التداخل المحسوب حاسوبيًا الألواح لتقليل الهدر — عادة أقل من 5%. وتوسم الألواح المقصوصة بطراز المسبح والغرفة، ثم تُحزم للنقل إلى ورشة اللحام.
+    duration: 2–4 ساعات لكل طقم مسبح
   - step: '03'
-    title: Chamber Heat Sealing & Welding
-    description: Panels are tacked and bonded using heat sealing machines with hot-air welding at controlled temperatures of 200–300 °C. Main seams are reinforced with RF dielectric welding for airtight, high-strength joints. Completed chambers are inflated to 1.5× working pressure for 30-minute air-retention validation.
-    duration: 1–2 days per pool
+    title: اللحام الحراري للغرف ولحمها
+    description: تُثبت الألواح وتُربط باستخدام ماكينات اللحام الحراري بالهواء الساخن عند درجات حرارة متحكم فيها بين 200–300 °C. وتُعزز الدرزات الرئيسية باللحام الكهربائي بالموجات الراديوية لوصلات محكمة عالية المتانة. وتُنفخ الغرف المكتملة إلى 1.5 ضعف ضغط التشغيل للتحقق من الاحتفاظ بالهواء لمدة 30 دقيقة.
+    duration: 1–2 يوم لكل مسبح
   - step: '04'
-    title: Pool Printing & Decoration
-    description: Pool wall graphics are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and sealed for UV and abrasion resistance.
-    duration: 1–2 days
+    title: طباعة المسابح وتزيينها
+    description: تُطبق رسومات جدران المسابح بالطباعة الرقمية لتصاميم كاملة الألوان بجودة فوتوغرافية، وبالطباعة الشبكية للشعارات المتينة والأنماط المتكررة. وتُثبت الطباعات وتُحكم لمقاومة الأشعة فوق البنفسجية والاحتكاك.
+    duration: 1–2 يوم
   - step: '05'
-    title: Final Assembly & Fitting
-    description: Pools are fitted on the assembly line with valves, fittings, and accessories. Each unit follows a 100-point assembly checklist with mandatory sign-off at each stage.
-    duration: 2–4 days
+    title: التجميع النهائي والتركيب
+    description: تُجهز المسابح على خط التجميع بالصمامات والتوصيلات والملحقات. ويتبع كل مسبح قائمة فحص تجميع من 100 نقطة مع اعتماد إلزامي عند كل مرحلة.
+    duration: 2–4 أيام
   - step: '06'
-    title: Quality Testing & Inspection
-    description: 'Every completed pool undergoes mandatory quality gate: chamber air-retention test, hardware function check, fastener torque verification, and cosmetic inspection. Custom and prototype builds also receive full-water trials covering stability and structural integrity.'
-    duration: 1–2 days
+    title: اختبارات الجودة والتفتيش
+    description: 'يخضع كل مسبح مكتمل لبوابة جودة إلزامية: اختبار الاحتفاظ بالهواء للغرف، وفحص وظيفة المكونات المعدنية، والتحقق من عزم ربط المثبتات، والفحص التجميلي. وتخضع البناءات المخصصة والنماذج الأولية أيضًا لتجارب ماء كاملة تشمل الثبات والسلامة الهيكلية.'
+    duration: 1–2 يوم
   - step: '07'
-    title: Packing & Shipping
-    description: Pools are deflated, folded per procedure, packed in heavy-duty woven bags or plywood crates, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.
-    duration: 1 day
+    title: التعبئة والشحن
+    description: تُفرغ المسابح من الهواء وتُطوى وفق الإجراء، وتُعبأ في أكياس منسوجة متينة أو صناديق خشبية رقائقية، وتُحمل للشحن. ويوسم كل طرد بالطراز والرقم التسلسلي والوجهة. ونتناسق مع وكلاء الشحن لشحنات الحاويات الكاملة FCL والمجمعة LCL حول العالم.
+    duration: يوم واحد
 
 cta:
-  title: See our equipment and machinery
-  desc: Explore the industrial-grade equipment behind every OLagoon pool.
-  label: View equipment →
+  title: اطلع على معداتنا وآلاتنا
+  desc: استكشف المعدات ذات الطراز الصناعي التي تصنع كل مسبح OLagoon.
+  label: عرض المعدات →
   link: /factory/equipment/

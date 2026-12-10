@@ -1,68 +1,68 @@
 meta:
-  title: 'How Drop Stitch Works — The Engineering Behind Inflatable Rigid Cores | {SITE}'
-  description: 'Deep dive into drop stitch technology: how thousands of internal threads turn flexible PVC into a rigid, high-pressure core. Construction methods, materials, quality indicators, and applications across the OLagoon pool lineup.'
-back_text: 'Back to Research'
+  title: 'كيف تعمل تقنية drop-stitch — الهندسة الكامنة خلف الأنوية الصلبة القابلة للنفخ | {SITE}'
+  description: 'تعريف معمق بتقنية drop-stitch: كيف تحول آلاف الخيوط الداخلية PVC المرن إلى نواة صلبة عالية الضغط. أساليب البناء والمواد ومؤشرات الجودة والتطبيقات عبر تشكيلة مسابح OLagoon.'
+back_text: 'العودة إلى البحث'
 
 hero:
-  tagline: 'Technology'
-  title: 'How Drop Stitch Works — The Engineering Behind Inflatable Rigid Cores'
-  subtitle: '8 min read'
+  tagline: 'التقنية'
+  title: 'كيف تعمل تقنية drop-stitch — الهندسة الكامنة خلف الأنوية الصلبة القابلة للنفخ'
+  subtitle: '8 دقائق قراءة'
 
 content_html: |
-  <h2>What Is Drop Stitch?</h2>
-  <p>Drop stitch (also called "drop-stitch fabric" or "drop-stitch core") is a construction method in which thousands of individual polyester threads connect the top and bottom layers of a fabric shell. When the shell is inflated, these threads act as internal tension members — they prevent the top and bottom panels from bulging outward into a round shape, forcing the panel to remain flat and rigid.</p>
-  <p>The result is a lightweight, portable structure that can withstand 5 – 6 PSI of internal pressure — comparable to the rigidity of a hard-walled pool but fully deflatable for storage and transport.</p>
+  <h2>ما هي تقنية drop-stitch؟</h2>
+  <p>تقنية drop-stitch (وتسمى أيضًا "قماش drop-stitch" أو "نواة drop-stitch") أسلوب بناء تربط فيه آلاف الخيوط البوليسترية المنفردة بين الطبقتين العلوية والسفلية لغلاف قماشي. وعند نفخ الغلاف، تعمل هذه الخيوط كعناصر شد داخلية — تمنع اللوحين العلوي والسفلي من الانتفاخ نحو الخارج إلى شكل دائري، وتفرض على اللوح البقاء مسطحًا وصلبًا.</p>
+  <p>النتيجة هيكل خفيف الوزن قابل للحمل يتحمل ضغطًا داخليًا قدره 5 – 6 PSI — يضاهي صلابة مسبح ذي جدران صلبة لكنه قابل للتفريغ الكامل للتخزين والنقل.</p>
 
-  <h2>How It Works: The Physics</h2>
-  <p>In a conventional inflatable structure (like a balloon or an air mattress), the internal air pressure pushes equally in all directions. Without internal restraint, the structure becomes cylindrical or spherical. Drop stitch solves this by introducing tensile reinforcement:</p>
+  <h2>كيف تعمل: الفيزياء</h2>
+  <p>في الهياكل القابلة للنفخ التقليدية (كالبالون أو المرتبة الهوائية)، يدفع ضغط الهواء الداخلي بالتساوي في جميع الاتجاهات. وبدون تقييد داخلي، يصبح الهيكل أسطوانيًا أو كرويًا. تحل تقنية drop-stitch ذلك بإدخال تقوية شدّية:</p>
   <ul>
-    <li>Thousands of threads connect the top and bottom fabric layers</li>
-    <li>When inflated, the air pressure tries to push the top and bottom apart</li>
-    <li>The threads resist this separation, transferring the load into tension along the thread axis</li>
-    <li>The result is a flat, rigid panel that resists bending</li>
+    <li>آلاف الخيوط تربط طبقتي القماش العلوية والسفلية</li>
+    <li>عند النفخ، يحاول ضغط الهواء دفع العلوي والسفلي بعيدًا</li>
+    <li>تقاوم الخيوط هذا الانفصال، ناقلة الحمل إلى شد على طول محور الخيط</li>
+    <li>النتيجة لوح مسطح صلب يقاوم الانحناء</li>
   </ul>
-  <p>The thread density (typically 12,000 – 16,000 threads per square metre) determines the maximum pressure the panel can withstand. Higher density = higher pressure capacity = greater rigidity.</p>
+  <p>كثافة الخيوط (عادة 12,000 – 16,000 خيط لكل متر مربع) تحدد أقصى ضغط يتحمله اللوح. كثافة أعلى = سعة ضغط أعلى = صلابة أكبر.</p>
 
-  <h2>Construction Process</h2>
+  <h2>عملية البناء</h2>
   <ol>
-    <li><strong>Weaving:</strong> Polyester threads are woven simultaneously into two separate layers of base fabric (typically 1,100 DTEX or 1,680 DTEX PVC-coated polyester). The threads are loop-woven between the layers at a 90&deg; angle.</li>
-    <li><strong>Coating:</strong> The woven base fabric is coated with PVC (or occasionally TPU) using a knife-coating or calendar-coating process. This seals the threads and creates the air-tight membrane.</li>
-    <li><strong>Layer bonding:</strong> The drop-stitch core is bonded to outer laminated layers (typically 0.9 mm or 1.2 mm PVC) using heat lamination or adhesive.</li>
-    <li><strong>Welding:</strong> Seam bands are welded along the edges using hot air welding, RF welding, or high-frequency welding to create the side walls of the pool.</li>
-    <li><strong>Valve installation:</strong> Boston valves or Halkey-Roberts valves are installed, typically with a pressure relief mechanism to prevent over-inflation.</li>
+    <li><strong>النسيج:</strong> تُنسج خيوط البوليستر بشكل متزامن في طبقتين منفصلتين من القماش الأساسي (عادة بوليستر مطلي بـ PVC بكثافة 1,100 DTEX أو 1,680 DTEX). وتُنسج الخيوط حلقيًا بين الطبقتين بزاوية 90&deg;.</li>
+    <li><strong>الطلاء:</strong> يُطلى القماش الأساسي المنسوج بـ PVC (أو أحيانًا TPU) بعملية طلاء بالسكين أو طلاء بالتقويم. وهذا يحكم الخيوط ويخلق الغشاء المحكم للهواء.</li>
+    <li><strong>ترابط الطبقات:</strong> تُربط نواة drop-stitch بالطبقات المصفحة الخارجية (عادة PVC بسماكة 0.9 مم أو 1.2 مم) بالتصفيح الحراري أو باللواصق.</li>
+    <li><strong>اللحام:</strong> تُلحم أشرطة اللحام على الحواف بلحام الهواء الساخن أو اللحام بالموجات الراديوية أو اللحام عالي التردد لإنشاء الجدران الجانبية للمسبح.</li>
+    <li><strong>تركيب الصمامات:</strong> تُركب صمامات بوسطن أو صمامات Halkey-Roberts، عادة مع آلية تنفيس للضغط لمنع النفخ الزائد.</li>
   </ol>
 
-  <h2>Key Quality Indicators</h2>
+  <h2>مؤشرات الجودة الرئيسية</h2>
   <table class="w-full text-sm border-collapse">
     <thead>
       <tr class="bg-gray-100">
-        <th class="p-3 text-left font-semibold text-gray-900 border">Parameter</th>
-        <th class="p-3 text-left font-semibold text-gray-900 border">Entry Level</th>
-        <th class="p-3 text-left font-semibold text-gray-900 border">Premium</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">المعامل</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">مستوى الدخول</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">فاخر</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td class="p-3 border">Thread density</td><td class="p-3 border">12,000 threads / m²</td><td class="p-3 border">16,000 threads / m²</td></tr>
-      <tr><td class="p-3 border">Base fabric</td><td class="p-3 border">1,100 DTEX</td><td class="p-3 border">1,680 DTEX</td></tr>
-      <tr><td class="p-3 border">PVC thickness</td><td class="p-3 border">0.6 – 0.9 mm</td><td class="p-3 border">1.0 – 1.2 mm</td></tr>
-      <tr><td class="p-3 border">Seam construction</td><td class="p-3 border">Folded &amp; glued</td><td class="p-3 border">Welded &amp; fusion-bonded</td></tr>
+      <tr><td class="p-3 border">كثافة الخيوط</td><td class="p-3 border">12,000 خيط / م²</td><td class="p-3 border">16,000 خيط / م²</td></tr>
+      <tr><td class="p-3 border">القماش الأساسي</td><td class="p-3 border">1,100 DTEX</td><td class="p-3 border">1,680 DTEX</td></tr>
+      <tr><td class="p-3 border">سماكة PVC</td><td class="p-3 border">0.6 – 0.9 مم</td><td class="p-3 border">1.0 – 1.2 مم</td></tr>
+      <tr><td class="p-3 border">بناء اللحامات</td><td class="p-3 border">مطوي &amp; ملصق</td><td class="p-3 border">ملحوم &amp; مدمج بالصهر</td></tr>
     </tbody>
   </table>
 
-  <h2>Applications</h2>
+  <h2>التطبيقات</h2>
   <ul>
-    <li><strong>Pool walls &amp; floors:</strong> 15 – 20 cm thickness, 5 – 6 PSI operating pressure, 12,000 – 16,000 threads/m²</li>
-    <li><strong>Hot tub shells:</strong> Lower-pressure drop stitch for comfortable seating walls with flat faces</li>
+    <li><strong>جدران وأرضيات المسابح:</strong> سماكة 15 – 20 سم، ضغط تشغيل 5 – 6 PSI، 12,000 – 16,000 خيط/م²</li>
+    <li><strong>أصداف أحاضرة الاستحمام الساخن:</strong> drop-stitch بضغط أدنى لجدران جلوس مريحة بأوجه مسطحة</li>
   </ul>
 
-  <h2>Drop Stitch vs. Rigid-Frame Pools</h2>
-  <p>Steel-frame and hard-sided pools use rigid walls with foam or steel reinforcement. They are stiff and permanent — but they cannot be moved or stored. Drop stitch trades some of that permanence for full portability. For most families, modern drop-stitch pools at 5 – 6 PSI are comparably rigid for swimming and play, with none of the installation burden.</p>
+  <h2>drop-stitch مقابل المسابح ذات الهياكل الصلبة</h2>
+  <p>تستخدم مسابح الهيكل الفولاذي والجدران الصلبة جدرانًا صلبة بتقوية رغوية أو فولاذية. إنها متينة ودائمة — لكنها لا يمكن نقلها ولا تخزينها. تقايض drop-stitch بعض تلك الديمومة مقابل قابلية حمل كاملة. ولأغلب العائلات، مسابح drop-stitch الحديثة بضغط 5 – 6 PSI صلبة بالقدر نفسه عمليًا للسباحة واللعب، بلا أي عبء تركيب.</p>
 
-  <h2>How OLagoon Uses Drop Stitch</h2>
-  <p>OLagoon uses a 1,680 DTEX drop-stitch core across its pool lineup, with 16,000 threads per square metre and a reinforced PVC outer laminate. Pools operate at a 5–6 PSI working pressure with pressure relief valves that vent automatically at 6–9 PSI, and undergo a 24–48 hour pressure hold test before shipment. Seams are hot-air welded with triple-layer fusion, and pressure relief valves are standard across all models.</p>
+  <h2>كيف تستخدم OLagoon تقنية drop-stitch</h2>
+  <p>تستخدم OLagoon نواة drop-stitch بكثافة 1,680 DTEX عبر تشكيلة مسابحها، بـ 16,000 خيط لكل متر مربع وتصفيح PVC خارجي معزز. تعمل المسابح عند ضغط تشغيل 5–6 PSI مع صمامات تنفيس تتنفس تلقائيًا عند 6–9 PSI، وتخضع لاختبار احتفاظ بالضغط 24–48 ساعة قبل الشحن. وتُلحم اللحامات بالهواء الساخن بدمج ثلاثي الطبقات، وصمامات تنفيس الضغط قياسية عبر جميع الطرازات.</p>
 
 cta:
-  title: 'Want to learn more about drop stitch?'
-  subtitle: 'Contact us for technical specifications and OEM inquiries.'
-  button_text: 'Contact sales'
+  title: 'هل تريد معرفة المزيد عن drop-stitch؟'
+  subtitle: 'تواصل معنا للحصول على المواصفات الفنية واستفسارات OEM.'
+  button_text: 'تواصل مع المبيعات'
   button_link: /contact/

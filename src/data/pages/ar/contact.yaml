@@ -1,146 +1,146 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'اتصل بنا — استفسارات الشراكة والمنتجات | {SITE}'
+  description: 'تواصل مع OLagoon لاستفسارات الشراكة والعلامة المشتركة والعلامة الخاصة، أو للأساطيل الاحترافية. علامة مسابح قابلة للنفخ، نرد خلال يومي عمل.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'عرض سعر موزع مسابح'
+    - 'مورّد مسابح محترف'
+    - 'التواصل مع مصنّع مسابح'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: اتصل بنا
+  title: تواصل معنا
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: أرسل لنا رسالة
+  subtitle: لعروض الأسعار أو الأسئلة التقنية أو استفسارات الشراكة، راسلنا. نرد خلال يوم عمل واحد.
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: أرسل الاستفسار → اطلب عرض سعر
+  success_message: شكرًا! وصلت رسالتك إلى بريدنا. سنرد خلال يوم عمل واحد.
+  error_message: حدث خطأ أثناء إرسال رسالتك. يرجى المحاولة مرة أخرى أو مراسلتنا مباشرة بالبريد الإلكتروني.
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'مضاد للرسائل المزعجة: يرجى حل ما يلي'
   fields:
     - name: country
-      label: Country
+      label: الدولة
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: حجم الطلب المتوقع
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: اختر حجمك المتوقع...
         - value: sample
-          label: Samples / Prototypes only
+          label: عينات / نماذج أولية فقط
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 وحدات (عينات / تجربة)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 وحدة
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 وحدة
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ وحدة (أسعار الكميات)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: هل تحتاج إلى تخصيص؟
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: اختر نوع التخصيص...
         - value: none
-          label: Standard product (no customization)
+          label: منتج قياسي (دون تخصيص)
         - value: logo
-          label: Custom Logo / Branding only
+          label: شعار مخصص / علامة تجارية فقط
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: علامة مشتركة كاملة (الحجم، اللون، الرسومات، التغليف)
         - value: consultation
-          label: Not sure — need consultation
+          label: غير متأكد — أحتاج استشارة
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: فئات المنتجات المهمة لك
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: اختر فئة المنتج...
         - value: all
-          label: All products / Full catalog
+          label: جميع المنتجات / الكتالوج الكامل
         - value: pool
-          label: pools / inflatable pool
+          label: مسابح / مسبح قابل للنفخ
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: ملحقات المسابح وقطع الغيار
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: ملحقات (مضخات، مجاديف، حقائب)
       step: 1
     - name: firstName
-      label: First Name
+      label: الاسم الأول
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: اسم العائلة
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: اسم الشركة
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: البريد الإلكتروني
       row: 3
       type: email
       step: 2
     - name: tel
-      label: TEL
+      label: الهاتف
       row: 3
       type: tel
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: العنوان
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: الرمز البريدي
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: الموضوع
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: الرسالة
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: طرق أخرى للتواصل معنا
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: استفسارات المبيعات
+      description: عروض أسعار وتجهيزات وطلبات وكلاء وطلبات بالجملة.
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: الدعم الفني
+      description: الضمان والإصلاحات وقطع الغيار وأسئلة التشغيل.
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: الإعلام والشراكات
+      description: حزم إعلامية ورعاية وتعاون قطاعي.
       icon: tabler:news
-    - title: Phone
+    - title: الهاتف
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: البريد الإلكتروني
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
+    - title: المقر الرئيسي
       description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
+  title: موقعنا
+  subtitle: زرنا في مقرنا الرئيسي
   address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
   zoom: 15

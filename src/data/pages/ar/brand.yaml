@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'علامة OLagoon — هندسة المسابح والشراكة | {SITE}'
+  description: 'OLagoon: علامة مسابح قابلة للنفخ تتعاون مع علامات الترفيه والموزعين وأندية السباحة والشركات من خلال تشكيلات العلامة المشتركة والعلامة الخاصة وبرامج التوزيع حسب الدول.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'علامة OLagoon'
+    - 'علامة مسابح قابلة للنفخ'
+    - 'مصنّع مسابح في الصين'
 hero:
-  tagline: Brand
+  tagline: العلامة
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: أداء محيطي لكل راكب أمواج
+  cta: استكشف المعدات →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: استكشف المسابح
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: الموقع
+  subtitle: أداء محيطي لكل راكب أمواج
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: المنتجات
+  cta: جميع المنتجات →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: عالميًا
+  title: متاح في {count} مناطق
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: اجتماعي
+  title: ما يقرأه راكبو الأمواج
+  read_guide: اقرأ الدليل →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: ابدأ رحلتك المحيطية
+  subtitle: كل منتج معتمد من CE. مدعوم بضمان. مُهندَس لحدائق حقيقية.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: عن {BRAND}

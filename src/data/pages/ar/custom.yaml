@@ -1,89 +1,89 @@
 meta:
-  title: 'Custom Lab — Custom Inflatable Pool | {SITE}'
-  description: 'Custom inflatable pool: bespoke design, logo, custom mold, and production. Private-label pool partner, MOQ 50 units, CE certified.'
+  title: 'مختبر التخصيص — مسبح قابل للنفخ مخصص | {SITE}'
+  description: 'مسبح قابل للنفخ مخصص: تصميم حسب الطلب، وشعار، وقالب مخصص، وإنتاج. شريك مسابح بعلامة خاصة، بحد أدنى 50 وحدة، ومعتمد CE.'
   keywords:
-    - 'custom inflatable pool manufacturer'
-    - 'custom inflatable pools'
-    - 'inflatable pool with logo'
-    - 'private label inflatable pools'
-    - 'inflatable pool manufacturing'
+    - 'مصنّع مسابح قابلة للنفخ مخصصة'
+    - 'مسابح قابلة للنفخ مخصصة'
+    - 'مسبح قابل للنفخ بشعار'
+    - 'مسابح قابلة للنفخ بعلامة خاصة'
+    - 'تصنيع المسابح القابلة للنفخ'
 hero:
-  tagline: OLagoon Custom Lab
-  title: Design Your Own<br />pools
-  subtitle: Custom pool partner offering co-brand, private label, and bespoke inflatable pool production for businesses worldwide. From a single prototype to full production runs.
-  cta: Start your project
+  tagline: مختبر تخصيص OLagoon
+  title: صمم مسابحك<br />الخاصة
+  subtitle: شريك مسابح مخصصة يقدم إنتاج العلامة المشتركة والعلامة الخاصة والمسابح القابلة للنفخ المصممة حسب الطلب للشركات حول العالم. من نموذج أولي واحد إلى دفعات إنتاج كاملة.
+  cta: ابدأ مشروعك
   footer_link: /contact/
 
 steps_section:
-  tagline: How it works
-  title: From concept to production
-  subtitle: Four steps from your idea to a finished, sea-ready product.
+  tagline: كيف يعمل
+  title: من الفكرة إلى الإنتاج
+  subtitle: أربع خطوات من فكرتك إلى منتج جاهز للبحر.
   steps:
     - num: '01'
-      title: Choose Your Pool
-      desc: Select from our core pool models — family, plunge, lounge, or kids. Pick size, material, and colour.
+      title: اختر مسبحك
+      desc: اختر من طرازات المسابح الأساسية لدينا — عائلي أو غطس أو استرخائي أو أطفال. حدد الحجم والمادة واللون.
     - num: '02'
-      title: Upload Your Design
-      desc: Send us your logo, artwork, or brand guidelines. Our design team prepares a digital proof.
+      title: ارفع تصميمك
+      desc: أرسل لنا شعارك أو أعمالك الفنية أو دليل علامتك. يجهز فريق التصميم لدينا نموذجًا رقميًا.
     - num: '03'
-      title: AI Mockup Review
-      desc: View a photorealistic AI-generated mockup of your custom pool before production begins.
+      title: مراجعة نموذج بالذكاء الاصطناعي
+      desc: شاهد نموذجًا واقعيًا مولدًا بالذكاء الاصطناعي لمسبحك المخصص قبل بدء الإنتاج.
     - num: '04'
-      title: Production & Delivery
-      desc: Once approved, your order enters our production line. Lead times from 30 days.
+      title: الإنتاج والتسليم
+      desc: بعد الموافقة، يدخل طلبك خط الإنتاج لدينا. مدة التسليم من 30 يومًا.
 
 services_section:
-  tagline: Services
-  title: Manufacturing services for global brands
-  subtitle: Flexible engagement models — from contract manufacturing to full-service brand building.
+  tagline: الخدمات
+  title: خدمات تصنيع للعلامات العالمية
+  subtitle: نماذج تعاون مرنة — من التصنيع التعاقدي إلى بناء العلامة الكامل الخدمة.
   items:
-    - title: Co-Brand Production
-      desc: We produce your designs to spec — your IP, your drawings, your quality standards. Full NDA protection.
+    - title: إنتاج العلامة المشتركة
+      desc: ننتج تصاميمك وفق المواصفات — ملكيتك الفكرية ورسوماتك ومعايير جودتك. حماية NDA كاملة.
       icon: ⚙️
-    - title: Design Solutions
-      desc: Choose from 50+ proven platforms and customise size, colour, graphics, and packaging.
+    - title: حلول التصميم
+      desc: اختر من أكثر من 50 منصة مجربة وخصص الحجم واللون والرسومات والتغليف.
       icon: '🎨'
-    - title: Private Label
-      desc: Your brand on our products — logo, packaging, hang tags, manuals. Retail-ready out of the box.
+    - title: العلامة الخاصة
+      desc: علامتك على منتجاتنا — شعار وتغليف وبطاقات تعليق وأدلة استخدام. جاهز للتجزئة فورًا.
       icon: '🎨'
-    - title: Custom Branding
-      desc: Liner printing, wall graphics, seam-band colours, and custom labels — full brand integration.
+    - title: علامة تجارية مخصصة
+      desc: طباعة البطانات ورسومات الجدران وألوان أشرطة الدرزات وبطاقات مخصصة — دمج كامل للعلامة.
       icon: ⚙️
 
 capabilities_section:
-  tagline: Capabilities
-  title: Production & customisation capabilities
-  subtitle: Everything you need to know before placing your order.
+  tagline: القدرات
+  title: قدرات الإنتاج والتخصيص
+  subtitle: كل ما تحتاج معرفته قبل تقديم طلبك.
   capabilities:
-    - label: Order volume
-      value: MOQ 50 units (pool)
-    - label: Lead time
-      value: 12–16 weeks standard (50–100 units); 15–20 days for prototypes
-    - label: Customisation
-      value: Size, shape, colour, graphics, packaging, hardware
-    - label: Materials
-      value: PVC, drop-stitch, EVA, aluminium
-    - label: Printing
-      value: Digital (CMYK), screen printing, heat transfer, sublimation
-    - label: Certification
-      value: CE, UKCA, FCC (support for global compliance)
+    - label: حجم الطلب
+      value: حد أدنى 50 وحدة (مسبح)
+    - label: مدة التسليم
+      value: 12–16 أسبوعًا قياسيًا (50–100 وحدة)؛ 15–20 يومًا للنماذج الأولية
+    - label: التخصيص
+      value: الحجم والشكل واللون والرسومات والتغليف والعتاد المعدني
+    - label: المواد
+      value: PVC، drop-stitch، EVA، ألمنيوم
+    - label: الطباعة
+      value: رقمية (CMYK)، طباعة شاشية، نقل حراري، طباعة تصعيدية
+    - label: الاعتماد
+      value: CE، UKCA، FCC (دعم المطابقة العالمية)
 
 why_section:
-  tagline: Why OLagoon
-  title: One factory. One standard. Zero compromises.
+  tagline: لماذا OLagoon
+  title: مصنع واحد. معيار واحد. بلا تنازلات.
   points:
-    - text: 12,000 m² integrated manufacturing facility
-      highlight: 12,000 m²
-    - text: 200+ skilled workers and engineers
+    - text: منشأة تصنيع متكاملة بمساحة 12,000 م²
+      highlight: 12,000 م²
+    - text: أكثر من 200 عامل ومهندس مهرة
       highlight: 200+
-    - text: 15,000+ pools produced annually
+    - text: أكثر من 15,000 مسبح تنتج سنويًا
       highlight: 15,000+
-    - text: ISO 9001-certified quality management
+    - text: إدارة جودة معتمدة ISO 9001
       highlight: ISO 9001
-    - text: CE certified products for EU market
+    - text: منتجات معتمدة CE للسوق الأوروبية
       highlight: CE
-  cta: View factory details
+  cta: شاهد تفاصيل المصنع
   cta_link: /factory/
   contact:
-    title: Ready to discuss your project?
-    desc: Our team responds within 24 hours with a preliminary quote.
+    title: مستعد لمناقشة مشروعك؟
+    desc: يرد فريقنا خلال 24 ساعة بعرض سعر مبدئي.

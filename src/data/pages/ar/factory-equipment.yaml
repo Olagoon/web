@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'معدات المصنع — القص واللحام بالموجات الراديوية والطباعة | {SITE}'
+  description: 'معدات OLagoon التصنيعية ذات الطراز الصناعي: قص PVC واللحام بالموجات الراديوية والطباعة الرقمية والتجميع والاختبار للمسابح القابلة للنفخ.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'معدات تصنيع المسابح'
+    - 'مصنع مسابح قابلة للنفخ'
+    - 'لحام pvc بالموجات الراديوية'
+    - 'إنتاج المسابح القابلة للنفخ'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: المعدات
+  title: المعدات والآلات التصنيعية
+  subtitle: معدات ذات طراز صناعي عبر القص واللحام والطباعة والتجميع
+  back_label: العودة إلى المصنع
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: القص وتجهيز المواد
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+      - name: ماكينة قص PVC أوتوماتيكية
+        spec: تحكم بتقنية CNC، 6.5 م × 2.5 م، دقة 0.1 مم
+        desc: ماكينة قص أوتوماتيكية محكومة حاسوبيًا لأقمشة PVC وقماش drop-stitch. يحسّن برنامج التداخل استخدام المواد ليقلل الهدر عن 5%.
+      - name: فارد القماش
+        spec: عرض أقصى 3 م، تغذية بتحكم في الشد
+        desc: يفرش القماش بطبقة واحدة أو طبقات متعددة بشد متحكم فيه لمنع التشوه قبل القص.
 
-  - title: Chamber Welding & Bonding
+  - title: لحام الغرف والترابط
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+      - name: ماكينة لحام حراري
+        spec: لحام بالهواء الساخن، متغير 200–600 °C، 0.5–5 م/دقيقة
+        desc: ماكينة لحام حراري بالهواء الساخن لربط ولحام وصلات PVC وأشرطة اللحام. تُستخدم للتثبيت الأولي والإحكام والصهر لغرف الجدران ووصلات الأرضية.
+      - name: مكبس عزل كهربائي بالموجات الراديوية
+        spec: 15 كيلوواط، لوح 2000 × 600 مم
+        desc: مكبس لحام بالموجات الراديوية للدرزات الطولية الرئيسية وأشرطة اللحام وتصنيع الغرف الكبيرة.
+      - name: ماكينة لحام بالموجات الراديوية بتحكم CNC
+        spec: 8 كيلوواط، طاولة XY بمقاس 2500 × 1200 مم
+        desc: لحام درزات منحنية قابل للبرمجة للأشكال الهندسية المعقدة، ونقش الشعارات البارز، وترقيع الدقة.
 
-  - title: pools Manufacturing
+  - title: تصنيع المسابح
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+      - name: مكبس تصفيح أنوية drop-stitch
+        spec: مكبس بمقاس كبير لأنوية drop-stitch حتى طول 5 م
+        desc: تصفيح دقيق لأنوية drop-stitch على طبقات PVC الخارجية. تُربط كل طبقة بالضغط لجودة ومتانة متسقتين.
+      - name: ماكينة تفريز CNC (5 محاور)
+        spec: حيز 3 م × 2 م × 1 م، محور مبرد بالماء
+        desc: تشغيل فتحات الصمامات وفتحات المقابض ومكونات المسابح المخصصة.
 
-  - title: Pool Printing & Decoration
+  - title: طباعة المسابح وتزيينها
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+      - name: طابعة رقمية
+        spec: طباعة نافثة للحبر عالية الدقة، بعرض طباعة حتى 2 م
+        desc: طباعة رقمية مباشرة على القماش لرسومات جدارية كاملة الألوان للمسابح. تطبع أنماطًا مخصصة وتدرجات وصورًا بجودة فوتوغرافية بأحبار مائية مقاومة للأشعة فوق البنفسجية.
+      - name: ماكينة طباعة شبكية
+        spec: يدوية ونصف أوتوماتيكية، تسجيل متعدد الألوان
+        desc: طباعة شبكية لشعارات المسابح والعلامات التجارية والأنماط المتكررة. توفر طباعات متينة ومعتمة بتشبع لوني نابض.
 
-  - title: Assembly & Fitting
+  - title: التجميع والتركيب
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+      - name: محطة تجميع المسابح
+        spec: معيارية قابلة للتعديل، تخطيط متعدد المحطات
+        desc: تجميع المقابض وحلقات D والصمامات وتوصيلات التصريف والملحقات على هياكل المسابح.
+      - name: مكبس تركيب الصمامات
+        spec: هوائي، بضغط قابل للتعديل
+        desc: تركيب وإحكام دقيق لصمامات Halkey-Roberts وLeafield.
+      - name: مكبس ترابط الملحقات
+        spec: 3 م × 1.5 م، بتحكم في درجة الحرارة
+        desc: لحام حراري للمقابض وحلقات D ورقع التثبيت على جدران المسابح بقوة نزع متسقة.
 
-  - title: Testing & Quality Control
+  - title: الاختبار ومراقبة الجودة
     items:
-      - name: Universal Tensile Tester
-        spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+      - name: جهاز اختبار شد عام
+        spec: 50 كيلونيوتن، ASTM D751
+        desc: اختبار قوة الكسر والاستطالة عند الكسر وانتشار التمزق لدفعات الأقمشة.
+      - name: منصة اختبار الاحتفاظ بالهواء
+        spec: قابل للبرمجة، احتفاظ بالضغط 30 دقيقة
+        desc: اختبار احتفاظ بالضغط آلي لكل غرفة جدارية قبل التجميع.
+      - name: جهاز اختبار نزع اللحامات
+        spec: نزع 180° بمحرك بسرعة 100 مم/دقيقة
+        desc: اختبار قوة نزع اللحامات الملحومة والملصقة وفق ASTM D751.
+      - name: غرفة تعريض بقوس زينون
+        spec: تعريض 2000 ساعة
+        desc: اختبار مقاومة الأشعة فوق البنفسجية لقياس تغير اللون والاحتفاظ بالمتانة.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: مهتم بجولة في المصنع؟
+  desc: نرحب بالزوار في منشأتنا بتشينغداو. شاهد معداتنا وعملياتنا بنفسك.
+  label: حدد موعد زيارة →
   link: /contact/
