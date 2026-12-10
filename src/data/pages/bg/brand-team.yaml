@@ -1,85 +1,85 @@
 meta:
-  title: 'Our Team — Engineers & Builders | {SITE}'
-  description: 'Founded in 2012 in Qingdao, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts. Meet the team behind the factory.'
+  title: 'Нашият екип — инженери и създатели | {SITE}'
+  description: 'Основана през 2012 г. в Циндао, OLagoon е изградена от морски инженери, материалознатели и ентусиасти във водните спортове. Запознайте се с екипа зад фабриката.'
   keywords:
-    - 'OLagoon team'
-    - 'OLagoon engineers'
-    - 'inflatable pools manufacturer'
-    - 'pool factory team'
+    - 'екип OLagoon'
+    - 'инженери OLagoon'
+    - 'производител на надуваеми басейни'
+    - 'екип на басейновата фабрика'
 hero:
-  tagline: Our Team
-  title: 'The People Behind OLagoon<br />— Engineering Freedom on Water'
-  subtitle: 'Founded in 2012 in Qingdao, China, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts who believed in making professional-grade inflatable watercraft accessible worldwide.'
+  tagline: Нашият екип
+  title: 'Хората зад OLagoon<br />— инженерна свобода на водата'
+  subtitle: 'Основана през 2012 г. в Циндао, Китай, OLagoon е изградена от морски инженери, материалознатели и ентусиасти във водните спортове, които вярваха, че професионалните надуваеми плавателни съоръжения трябва да са достъпни по целия свят.'
   image:
     src: /images/team-all.webp
-    alt: OLagoon full team photo — engineering, production, and leadership
+    alt: 'Обща снимка на целия екип OLagoon — инженеринг, производство и ръководство'
 founding:
-  tagline: Our Founding
-  title: 'From a Coastal Workshop<br />to a 12,000 m² Facility'
-  subtitle: 'OLagoon was founded by a team of marine engineers with decades of combined experience in inflatable pools design, PVC fabrication, and global marine equipment manufacturing.'
+  tagline: Нашето основаване
+  title: 'От крайбрежна работилница<br />до база от 12.000 m²'
+  subtitle: 'OLagoon е основана от екип морски инженери с десетилетия общ опит в дизайна на надуваеми басейни, PVC обработката и глобалното производство на морско оборудване.'
   items:
-    - title: 'Founded: 2012'
-      description: 'Established in Qingdao, China — a major maritime hub with deep shipbuilding heritage.'
+    - title: 'Основаване: 2012 г.'
+      description: 'Учредена в Циндао, Китай — голям морски център с дълбоки корабостроителни традиции.'
       icon: tabler:calendar
-    - title: '200+ Employees'
-      description: 'Including 50+ R&D engineers, quality control specialists, and production technicians.'
+    - title: 'Над 200 служители'
+      description: 'Включително над 50 R&D инженери, специалисти по контрол на качеството и производствени техници.'
       icon: tabler:users
-    - title: '12,000 m² Facility'
-      description: 'Dedicated manufacturing plant with 6 production lines for inflatable pools.'
+    - title: 'База от 12.000 m²'
+      description: 'Производствено предприятие с 6 производствени линии за надуваеми басейни.'
       icon: tabler:building-factory
-    - title: '50+ Countries Served'
-      description: 'Exporting to Europe, Americas, Middle East, Asia-Pacific, and Africa.'
+    - title: 'Над 50 обслужени държави'
+      description: 'Износ за Европа, Америките, Близкия изток, Азиатско-тихоокеанския регион и Африка.'
       icon: tabler:globe
 leadership:
-  tagline: Leadership
-  title: 'Management & Engineering Leadership'
-  subtitle: 'Our leadership team brings together deep expertise in inflatable pool engineering, international trade, and quality management.'
+  tagline: Ръководство
+  title: 'Управление и инженерно ръководство'
+  subtitle: 'Нашият ръководен екип съчетава дълбока експертиза в инженеринга на надуваеми басейни, международната търговия и управлението на качеството.'
   columns: 3
   items:
-    - title: 'Founder & CEO'
+    - title: 'Основател и изпълнителен директор'
       name: 'Toby Liu'
-      description: '15+ years in marine manufacturing. Previously led R&D at a major Chinese inflatable products manufacturer. Holds multiple patents in inflatable pools design.'
+      description: 'Над 15 години в морското производство. Преди това ръководеше R&D в голям китайски производител на надуваеми изделия. Притежава множество патенти в дизайна на надуваеми басейни.'
       icon: tabler:crown
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-toby-liu-team.webp
-    - title: 'Chief Engineer'
+    - title: 'Главен инженер'
       name: 'Zhang Wei'
-      description: '20+ years in PVC fabrication and drop-stitch design. Former technical director at a European inflatable products brand.'
+      description: 'Над 20 години в PVC обработката и drop-stitch дизайна. Бивш технически директор в европейска марка за надуваеми изделия.'
       icon: tabler:engine
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Head of R&D'
+    - title: 'Ръководител R&D'
       name: 'Chen Ming'
-      description: 'PhD in Materials Science. Specializes in drop-stitch technology and high-frequency welding processes. 10+ years in textile composites.'
+      description: 'Доктор по материалознание. Специализира в drop-stitch технологията и процесите на заваряване с високочестотен ток. Над 10 години в текстилните композити.'
       icon: tabler:flask
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Production Director'
+    - title: 'Производствен директор'
       name: 'Liu Qiang'
-      description: '18+ years in lean manufacturing and production line optimization. Six Sigma Black Belt. Implemented ISO 9001 quality systems.'
+      description: 'Над 18 години в лийн производството и оптимизацията на производствените линии. Черен колан Six Sigma. Въвел ISO 9001 системи за качество.'
       icon: tabler:settings
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Quality Manager'
+    - title: 'Мениджър качество'
       name: 'Wang Fang'
-      description: '12+ years in marine quality control. Certified CE and ISO auditor. Oversees testing for every production batch.'
+      description: 'Над 12 години в морския контрол на качеството. Сертифициран одитор по CE и ISO. Надзирава изпитванията на всяка производствена партида.'
       icon: tabler:shield-check
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Sales & Operations Director'
+    - title: 'Директор продажби и операции'
       name: 'Helen Lee'
-      description: '15+ years in international B2B trade. Managed co-brand and distribution partnerships across 30+ countries. Fluent in 4 languages.'
+      description: 'Над 15 години в международната B2B търговия. Управлявала ко-бранд и дистрибуторски партньорства в над 30 държави. Говори свободно 4 езика.'
       icon: tabler:briefcase
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-helen-contact-sales.webp
 philosophy:
-  tagline: Design Philosophy
-  title: 'Engineering-Led Design<br />— Every Detail Matters'
-  subtitle: 'Our engineering philosophy centers on three principles that guide every product we build.'
+  tagline: Дизайн философия
+  title: 'Дизайн, воден от инженеринга<br />— всеки детайл има значение'
+  subtitle: 'Нашата инженерна философия се основава на три принципа, които насочват всеки наш продукт.'
   list:
-    - 'Reliability First: Every OLagoon product is tested to withstand real-world conditions — from cold-climate installations to tropical resort rentals. We over-engineer where it matters most.'
-    - 'Manufacturing Precision: Our facilities use CNC cutting, high-frequency welding, and automated pressure testing. Every seam, every valve, every fitting meets documented specifications.'
-    - 'Continuous Innovation: Our R&D team evaluates new materials, production methods, and design improvements continuously. We do not wait for problems — we anticipate them.'
+    - 'Надеждността на първо място: Всеки продукт OLagoon е тестван да издържа на реални условия — от инсталации в студен климат до наеми в тропически курорти. Подсилваме конструкцията там, където има най-голямо значение.'
+    - 'Производствена прецизност: Нашите бази използват CNC рязане, заваряване с високочестотен ток и автоматизирано изпитване на налягане. Всеки шев, всяка клапа и всяко съединение отговаря на документирани спецификации.'
+    - 'Непрекъснато новаторство: Нашият R&D екип непрекъснато оценява нови материали, производствени методи и подобрения в дизайна. Не чакаме проблемите — предвиждаме ги.'
 cta:
-  title: 'Want to discuss a project with our team?'
-  subtitle: 'Our engineers are ready to advise on product selection, customization, and co-branded collections.'
+  title: 'Искате да обсъдите проект с нашия екип?'
+  subtitle: 'Нашите инженери са готови да посъветват за избор на продукти, персонализация и ко-брандирани колекции.'
   actions:
     - variant: primary
-      text: Contact our team
+      text: Свържете се с екипа ни
       href: /contact/
-    - text: View our products
+    - text: Вижте нашите продукти
       href: /products/

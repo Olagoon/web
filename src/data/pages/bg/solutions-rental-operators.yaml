@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'Доставчик на басейни за отдаване под наем и флотилни решения | {SITE}'
+  description: 'Доставчик на басейново оборудване за отдаване под наем за оператори, даващи под наем оборудване за партита и събития. Комерсиални drop-stitch басейни с висока ротация, инженерирани за многократно отдаване под наем — PVC, устойчив на UV, подсилени шевове, бързосъхнещи повърхности. Разраствайте вашия бизнес с наемане с OLagoon.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: Оператори за отдаване под наем
+  title: 'Разраствайте вашия бизнес с наемане<br />уверено'
+  subtitle: 'Доставчик на басейново оборудване за отдаване под наем за оператори, даващи под наем оборудване за партита и събития. Басейни с висока ротация, инженерирани за наемане уикенд след уикенд, през целия сезон. Вашият календар никога не стои празен.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: 'Флот от басейни на OLagoon за отдаване под наем, готови за уикендни резервации'
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: Проектирани за натоварвания режим на наемане
+  subtitle: 'Всеки басейн е инженерен за 500+ цикъла на наемане с минимална поддръжка.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: '500+ цикъла на наемане'
+      description: 'Клапаните и шевовете са циклично изпитани при над 500 разгръщания, прибирания и навивания.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'Тъкан, устойчива на UV'
+      description: 'Без избеляване или деградация след цял сезон употреба на открито.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Drop-stitch 2.0 ядро'
+      description: '16.000 нишки/m² — твърди стени при 5-6 PSI, далеч по-издръжливи от генеричните надуваеми продукти.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Бързосъхнещи повърхности'
+      description: 'Басейните се избърсват и навиват за следващата резервация за по-малко от 30 минути.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Компактно съхранение'
+      description: 'Басейните се сгъват в торби за съхранение — цял флот за наемане се побира в един бус.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Цветово кодирани размери'
+      description: 'Персоналът грабва правилния басейн мигновено с цветово кодираните размери.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: Оперативни показатели
   stats:
-    - title: Pool Setup
-      amount: '< 30 min'
-    - title: Daily Care
-      amount: '~15 min'
-    - title: Parts Dispatch
-      amount: '48h'
-    - title: Defect Rate
+    - title: Разгръщане на басейна
+      amount: '< 30 мин'
+    - title: Ежедневна грижа
+      amount: '~15 мин'
+    - title: Изпращане на части
+      amount: '48 ч'
+    - title: Процент дефекти
       amount: '< 0.5%'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: Наръчник за оразмеряване на флота
+  subtitle: 'Оценете размера на флота и потенциала за приходи за вашата операция по отдаване под наем.'
   tiers:
-    - label: Starter Fleet
+    - label: Стартов флот
       pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
+      revenue: '25.000–45.000 $/год.'
+    - label: Развиваща се дейност
       pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
+      revenue: '45.000–90.000 $/год.'
+    - label: Дейност с няколко екипа
       pools: '8-12'
-      revenue: '$90K-$150K/yr'
+      revenue: '90.000–150.000 $/год.'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Готови ли сте да разрастнете вашия бизнес с наемане?'
+  subtitle: 'Получете цени за наемане или сравнете моделите басейни за вашата операция.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Получете цени за наемане'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Сравнете моделите басейни'
       href: '/compare/'
       variant: 'secondary'

@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'Марката OLagoon — инженеринг на басейни и партньорство | {SITE}'
+  description: 'OLagoon: марка надуваеми басейни, която партнира на развлекателни марки, дистрибутори, плувни клубове и предприятия чрез ко-брандирани колекции, програми с частна марка и дистрибуция по страни.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'марка OLagoon'
+    - 'марка надуваеми басейни'
+    - 'производител на басейни в Китай'
 hero:
-  tagline: Brand
+  tagline: Марка
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Океанска производителност за всеки сърфист
+  cta: 'Разгледайте оборудването →'
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Разгледайте басейните
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Позиция
+  subtitle: Океанска производителност за всеки сърфист
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Продукти
+  cta: 'Всички продукти →'
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: Глобално
+  title: 'Налично в {count} региона'
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: Социални мрежи
+  title: Какво четат сърфистите
+  read_guide: 'Прочетете ръководството →'
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Започнете вашето океанско пътуване
+  subtitle: 'Всеки продукт с CE сертификация. С гаранция. Проектиран за истински дворове.'
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: 'За {BRAND}'
