@@ -1,116 +1,116 @@
 meta:
-  title: 'Resort & Hotel Pool Supplier | Resort Pool Programs | {SITE}'
-  description: 'Resort pool supplier for hotels and resorts worldwide. Commercial-grade drop-stitch pool packages, custom branding, staff training, and guest-ready installation in a single day.'
+  title: 'Lomakeskusten ja hotellien allastoimittaja | lomakeskusallasohjelmat | {SITE}'
+  description: 'Lomakeskusten allastoimittaja hotelleille ja lomakeskuksille ympäri maailmaa. Kaupallisen tason drop stitch -allaspaketit, räätälöity brändäys, henkilökunnan koulutus ja vieraille valmis asennus yhdessä päivässä.'
 
 hero:
-  tagline: Resorts & Hotels
-  title: 'Turn Your Lawn Into a Guest Magnet<br />With Premium Pool Programs'
-  subtitle: 'OLagoon equips resorts worldwide with commercial-grade drop-stitch pools — from 2-pool boutique packages to 6+ pool flagship programs. Custom branding, staff training, and replacement parts included.'
+  tagline: Lomakeskukset ja hotellit
+  title: 'Muuta nurmesi vieraiden vetonaulaksi<br />premium-allasohjelmilla'
+  subtitle: 'OLagoon varustaa lomakeskuksia ympäri maailmaa kaupallisen tason drop stitch -altailla — 2 allasta sisältävistä boutique-paketeista 6+ allasta käsittäviin lippulaivaohjelmiin. Räätälöity brändäys, henkilökunnan koulutus ja varaosat sisältyvät.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Resort guests enjoying a drop-stitch pool on the lawn
+    alt: Lomakeskuksen vieraat nauttimassa drop stitch -altaasta nurmella
 
 roi_section:
-  title: 'The Resort Pool Amenity Model'
-  subtitle: 'How resorts add guest-ready pool experiences in a single season — without permanent construction.'
+  title: 'Lomakeskuksen allaspalvelumalli'
+  subtitle: 'Miten lomakeskukset lisäävät vieraille valmiita allaskokemuksia yhdessä kaudessa — ilman pysyvää rakentamista.'
   metrics:
-    - metric: '1 Day'
-      label: Installation Time
-      detail: A complete pool zone set up in a day — no construction; permits vary by jurisdiction
-    - metric: '90% Less'
-      label: vs In-Ground Construction
-      detail: Typical investment compared with a permanent pool build
+    - metric: '1 päivä'
+      label: Asennusaika
+      detail: Täydellinen allasalue pystytetään päivässä — ilman rakentamista; luvat vaihtelevat lainkäyttöalueittain
+    - metric: '90% vähemmän'
+      label: vs maahan rakennettu allas
+      detail: Tyypillinen investointi pysyvän altaan rakentamiseen verrattuna
     - metric: '20 cm'
-      label: Sit-On Walls
-      detail: Shallow, supervision-friendly water depth for families
+      label: Istuttavat seinät
+      detail: Matala, valvontaystävällinen vesisyvyys perheille
     - metric: '48h'
-      label: Parts Dispatch
-      detail: Replacement parts shipped worldwide within 48 hours
+      label: Osausten lähetys
+      detail: Varaosat lähetetään ympäri maailmaa 48 tunnin kuluessa
 
 packages:
-  title: Resort Package System
-  subtitle: 'Choose the package that fits your guest capacity and season length. All packages include a 2-year warranty and CE certification.'
+  title: Lomakeskuspakettijärjestelmä
+  subtitle: 'Valitse vieraskapasiteettisi ja kauden pituutesi mukainen paketti. Kaikki paketit sisältävät 2 vuoden takuun ja CE-sertifioinnin.'
   items:
-    - name: Starter Package
-      tagline: 'For boutique resorts and cabin parks'
+    - name: Aloituspaketti
+      tagline: 'Boutique-lomakeskuksille ja mökkipuistoille'
       features:
-        - '2 pools (Family Oasis 3 m × 2 m)'
-        - '2 sand-filter pump systems'
-        - 'Thermal covers + ground mats'
-        - 'Entry steps for easy access'
-        - 'Custom logo print on every pool'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $30K–$45K per season'
-      cta_text: 'Get Starter Package'
-    - name: Premium Package
-      tagline: 'For family resorts, 50-100 guests/day'
+        - '2 allasta (Family Oasis 3 m × 2 m)'
+        - '2 hiekkasuodatinpumpun järjestelmää'
+        - 'Lämpökatteet + suojamatot'
+        - 'Astuimet helppoa pääsyä varten'
+        - 'Räätälöity logopainatus jokaisessa altaassa'
+        - '2 vuoden takuu + CE-sertifioitu'
+      revenue: 'Täydellinen ohjelma 30 000 – 45 000 $ kaudelta'
+      cta_text: 'Hanki aloituspaketti'
+    - name: Premium-paketti
+      tagline: 'Perhelomakeskuksille, 50–100 vierasta/päivä'
       features:
-        - '4 pools (Family Oasis + Grand Lagoon flagship)'
-        - '4 sand-filter pump systems'
-        - 'Complete accessory sets (covers, mats, steps)'
-        - 'Full custom branding on every pool'
-        - 'Staff training session (online)'
-        - '48-hour replacement parts dispatch'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $45K–$70K per season'
+        - '4 allasta (Family Oasis + Grand Lagoon -lippulaiva)'
+        - '4 hiekkasuodatinpumpun järjestelmää'
+        - 'Täydelliset tarvikkeet (katteet, matot, astuimet)'
+        - 'Täysi räätälöity brändäys jokaisessa altaassa'
+        - 'Henkilökunnan koulutusistunto (verkkossa)'
+        - 'Varaosien lähetys 48 tunnin kuluessa'
+        - '2 vuoden takuu + CE-sertifioitu'
+      revenue: 'Täydellinen ohjelma 45 000 – 70 000 $ kaudelta'
       popular: true
-      cta_text: 'Get Premium Package'
-    - name: Flagship Package
-      tagline: 'For large resorts & resort groups'
+      cta_text: 'Hanki premium-paketti'
+    - name: Lippulaivapaketti
+      tagline: 'Suurille lomakeskuksille ja lomakeskusryhmille'
       features:
-        - '6+ pools including the Grand Lagoon flagship'
-        - 'Complete accessory sets (pumps, covers, mats, steps)'
-        - 'On-site staff training (2 days)'
-        - 'Dedicated account manager'
-        - 'Priority replacement parts (24h dispatch)'
-        - 'Full custom branding across the fleet'
-        - 'Marketing photo & video package'
-        - '2-year warranty + CE certified'
-      revenue: 'Custom programs from $70K per season'
-      cta_text: 'Get Flagship Package'
+        - '6+ allasta mukaan lukien Grand Lagoon -lippulaiva'
+        - 'Täydelliset tarvikkeet (pumput, katteet, matot, astuimet)'
+        - 'Henkilökunnan koulutus paikan päällä (2 päivää)'
+        - 'Oma asiakkuuspäällikkö'
+        - 'Etusijaiset varaosat (lähetys 24h kuluessa)'
+        - 'Täysi räätälöity brändäys koko kalustossa'
+        - 'Markkinoinnin kuva- ja videopaketti'
+        - '2 vuoden takuu + CE-sertifioitu'
+      revenue: 'Räätälöidyt ohjelmat 70 000 $ kaudelta alkaen'
+      cta_text: 'Hanki lippulaivapaketti'
 
 case_study:
-  quote: 'Two pools, one morning of setup, zero construction permits. By the first weekend our lawn had become the most photographed spot at the resort.'
-  author: 'General Manager'
-  location: 'Lakeside family resort, Minnesota, USA'
+  quote: 'Kaksi allasta, yksi aamu asennusta, nolla rakennuslupaa. Ensimmäiseen viikonloppuun mennessä nurmestamme oli tullut lomakeskuksen kuvatuin paikka.'
+  author: 'Toimitusjohtaja'
+  location: 'Järvenrannan perhelomakeskus, Minnesota, Yhdysvallat'
   results:
-    - label: 'Setup Time'
-      value: '1 Morning'
-    - label: 'Investment vs In-Ground'
+    - label: 'Asennusaika'
+      value: '1 aamu'
+    - label: 'Investointi vs maahan rakennettu'
       value: '-90%'
-    - label: 'Warranty'
-      value: '2 Years'
+    - label: 'Takuu'
+      value: '2 vuotta'
 
 features:
-  title: Why Resorts Choose OLagoon
-  subtitle: 'Commercial-grade durability, global logistics, and a partner who understands hospitality.'
+  title: Miksi lomakeskukset valitsevat OLagoonin
+  subtitle: 'Kaupallisen tason kestävyys, globaali logistiikka ja kumppani, joka ymmärtää vieraanvaraisuutta.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Every pool is cycle-tested to survive season after season of daily guest use.'
+    - title: 'Yli 500 vuokrauskiertoa'
+      description: 'Jokainen allas on kierrätystestattu kestämään kausi kerrallaan päivittäistä vieraskäyttöä.'
       icon: 'tabler:shield-check'
-    - title: '48h Parts Dispatch'
-      description: 'Replacement parts shipped within 48 hours — your guest experience never waits.'
+    - title: 'Osausten lähetys 48h'
+      description: 'Varaosat lähetetään 48 tunnin kuluessa — vieraskokemuksesi ei jää koskaan odottamaan.'
       icon: 'tabler:truck-delivery'
-    - title: 'Custom Branding'
-      description: 'Match your resort identity with custom colors and logo on every pool.'
+    - title: 'Räätälöity brändäys'
+      description: 'Sovita lomakeskuksesi identiteettiin räätälöidyillä väreillä ja logolla jokaisessa altaassa.'
       icon: 'tabler:palette'
-    - title: 'Staff Training'
-      description: 'Online and on-site training on setup, water care, and supervision for your activities team.'
+    - title: 'Henkilökunnan koulutus'
+      description: 'Verkko- ja lähipäiväkoulutus asennuksesta, vedenhoidosta ja valvonnasta aktiviteettitiimillesi.'
       icon: 'tabler:school'
-    - title: 'Global Logistics'
-      description: 'Shipping to 50+ countries with consolidated freight options.'
+    - title: 'Globaali logistiikka'
+      description: 'Toimitukset yli 50 maahan konsolidoidun rahtivaihtoehdoilla.'
       icon: 'tabler:world'
-    - title: 'CE Certified'
-      description: 'Every pool CE-marked, REACH-compliant, and built in an ISO 9001:2015 factory.'
+    - title: 'CE-sertifioitu'
+      description: 'Jokainen allas CE-merkitty, REACH-vaatimustenmukainen ja valmistettu ISO 9001:2015-tehtaassa.'
       icon: 'tabler:certificate'
 
 cta:
-  title: 'Ready to turn your lawn into a guest magnet?'
-  subtitle: 'Get your resort package quote or download our complete resort catalog.'
+  title: 'Valmiina muuttamaan nurmesi vieraiden vetonaulaksi?'
+  subtitle: 'Saa lomakeskuspakettisi tarjous tai lataa täydellinen lomakeskuskatalogimme.'
   actions:
-    - text: 'Get Resort Package'
+    - text: 'Hanki lomakeskuspaketti'
       href: '/contact/?package=resort'
       variant: 'primary'
-    - text: 'Download Resort Catalog'
+    - text: 'Lataa lomakeskuskatalogi'
       href: '/resources/download-catalog/'
       variant: 'secondary'

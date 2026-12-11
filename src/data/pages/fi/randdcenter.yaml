@@ -1,130 +1,130 @@
 meta:
-  title: 'R&D Center | {SITE}'
-  description: 'Research & Development — PVC fabric testing, drop-stitch engineering, RF welding, pressure and load testing, and quality control. Custom R&D services available.'
+  title: 'T&K-keskus | {SITE}'
+  description: 'Tutkimus ja kehitys — PVC-kankaiden testaus, drop stitch -suunnittelu, RF-hitsaus, paine- ja kuormitustestaus sekä laadunvalvonta. Räätälöityjä T&K-palveluja saatavilla.'
 
 hero:
-  tagline: R&D Center
-  title: R & D Center
-  subtitle: Focused on Progress
+  tagline: T&K-keskus
+  title: T&K-keskus
+  subtitle: Edistykseen keskittynyt
 
 intro:
-  - OLagoon's Research and Development (R&D) Center is the driving force behind our mission to revolutionize backyard pools. We empower families globally with safer, more comfortable, and more enjoyable products through relentless innovation in inflatable drop-stitch pools. Our dedicated team of engineers, designers, and passionate product experts are shaping the future of the industry, consistently raising the bar for quality, performance, and sustainability.
-  - Our R&D facility brings together material scientists, design engineers, and production engineers under one roof. From fabric formulation and structural simulation to welding process development and full-scale water testing, every stage of product development is driven by data and validated by testing.
+  - OLagoonin tutkimus- ja kehityskeskus (T&K) on ajavana voimana takapiha-altaiden mullistamista koskevan tehtävämme takana. Mahdollistamme perheille ympäri maailmaa turvallisemmat, mukavammat ja nautinnollisemmat tuotteet hellittömän innovoinnin kautta ilmatäytteisten drop stitch -altaiden parissa. Insinöörien, suunnittelijoiden ja intohimoisten tuoteasiantuntijoiden omistautunut tiimimme muokkaa alan tulevaisuutta ja nostaa jatkuvasti laatua, suorituskykyä ja kestävää kehitystä koskevaa rimaa.
+  - T&K-laitoksemme kokoaa yhden katon alle materiaalitieteilijät, suunnittelainsinöörit ja tuotantoinsinöörit. Kangaskoostumuksista ja rakennesimulaatioista hitsausprosessien kehitykseen ja täysimittaiseen vesitestaukseen jokainen tuotekehityksen vaihe pohjautuu dataan ja varmennetaan testauksella.
 
 mission:
-  tagline: Our Mission
-  title: Innovating the Future of Inflatable Pools
+  tagline: Tehtävämme
+  title: Ilmatäytteisten uima-altaiden tulevaisuuden innovointi
   pillars:
     - icon: lightning
-      title: Technological Advancement
-      desc: Pioneering new materials, designs, and manufacturing for superior product performance and longevity.
+      title: Teknologinen edistys
+      desc: Uusien materiaalien, rakenteiden ja valmistuksen edelläkävijyys paremman tuotesuorituskyvyn ja käyttöiän saavuttamiseksi.
     - icon: design
-      title: User-Centric Design
-      desc: Deeply understanding and exceeding user needs through ergonomic and intuitive product design.
+      title: Käyttäjäkeskeinen suunnittelu
+      desc: Käyttäjien tarpeiden syvällinen ymmärtäminen ja ylittäminen ergonomisella ja intuitiivisella tuotesuunnittelulla.
     - icon: globe
-      title: Sustainable Practices
-      desc: Minimizing our environmental footprint by utilizing eco-friendly materials and processes.
+      title: Kestävät käytännöt
+      desc: Ympäristöjalanjälkemme minimoiminen ympäristöystävällisiä materiaaleja ja prosesseja käyttäen.
     - icon: shield
-      title: Uncompromising Safety
-      desc: Ensuring the highest safety standards through rigorous testing and certification.
+      title: Tinkimätön turvallisuus
+      desc: Korkeimpien turvallisuusstandardien varmistaminen tiukalla testauksella ja sertifioinnilla.
 
 pillars:
-  - title: Technological Advancement
-    desc: Pioneering new materials, designs, and manufacturing processes to deliver superior product performance and longevity.
+  - title: Teknologinen edistys
+    desc: Uusien materiaalien, rakenteiden ja valmistusprosessien edelläkävijyys ylivoimaisen tuotesuorituskyvyn ja käyttöiän saavuttamiseksi.
     icon: tech
-  - title: Advanced Materials
-    desc: Investigating cutting-edge PVC, composites, and sustainable alternatives for enhanced product characteristics.
+  - title: Edistyneet materiaalit
+    desc: Huippuluokan PVC:n, komposiittien ja kestävien vaihtoehtojen tutkiminen parannettujen tuoteominaisuuksien saamiseksi.
     icon: materials
-  - title: Sustainability
-    desc: 'A Core Commitment: We are dedicated to environmental stewardship through sustainable manufacturing and recyclable materials.'
+  - title: Kestävä kehitys
+    desc: 'Perussitoumus: Olemme omistautuneet ympäristön hoitamiselle kestävän valmistuksen ja kierrätettävien materiaalien kautta.'
     icon: sustainability
 
 capabilities:
-  tagline: Capabilities
-  title: R&D Capabilities
-  subtitle: Four core disciplines that give us end-to-end control over product development — from raw material research to final certification.
+  tagline: Kyvykkyydet
+  title: T&K-kyvykkyydet
+  subtitle: Neljä ydinlajia, jotka antavat meille päästä päähän -hallinnan tuotekehitykseen — raaka-ainetutkimuksesta lopulliseen sertifiointiin.
   groups:
-    - title: Material Science & Fabric Technology
+    - title: Materiaalitiede ja kangasteknologia
       items:
-        - PVC formulation analysis and optimisation
-        - UV stabilisation, flame retardancy, and anti-microbial additive development
-        - Multi-layer fabric lamination and adhesion engineering
-        - Accelerated ageing testing (UV, thermal, humidity, salt spray)
-    - title: Structural Engineering & Performance
+        - PVC-koostumusten analyysi ja optimointi
+        - UV-vakautuksen, liekinpidätyksen ja mikrobienkestävien lisäaineiden kehitys
+        - Monikerroskankaiden laminointi ja adheesiotekniikka
+        - Kiihdytetty vanhenemistestaus (UV, lämpö, kosteus, suolasumu)
+    - title: Rakenne- ja suorituskykytekniikka
       items:
-        - Parametric 3D pool design and FEA-driven shape optimisation
-        - Finite element analysis for structural and impact loads
-        - Scale-model prototyping and performance validation
-        - Custom pool development for special applications
-    - title: Welding & Joining Technology
+        - Parametrinen 3D-allassuunnittelu ja FEA-pohjainen muoto-optimointi
+        - Elementtimenetelmäanalyysejä rakenne- ja iskukuormille
+        - Pienoismallien prototypointi ja suorituskyvyn validointi
+        - Räätälöityjen altaiden kehitys erikoissovelluksiin
+    - title: Hitsaus- ja liitosteknologia
       items:
-        - RF dielectric welding process development and optimisation
-        - Hot-air, hot-wedge, and ultrasonic welding methods
-        - Adhesive bonding and seam tape qualification
-        - Weld strength modelling and lifetime prediction
-    - title: Testing, Certification & Compliance
+        - RF-dielektrisen hitsauksen prosessien kehitys ja optimointi
+        - Kuuma ilma-, kuuma kiila- ja ultrahitsausmenetelmät
+        - Liimausliitokset ja saumateippien hyväksyntä
+        - Hitsauslujuuden mallinnus ja käyttöiän ennuste
+    - title: Testaus, sertifiointi ja vaatimustenmukaisuus
       items:
-        - Quality management and CE compliance testing
-        - Independent third-party testing and certification support
-        - Custom test protocol development for procurement qualification
-        - In-service failure analysis and root-cause investigation
+        - Laadunhallinta ja CE-vaatimustenmukaisuustestaus
+        - Itsenäinen kolmannen osapuolen testaus ja sertifiointituki
+        - Räätälöityjen testausprotokollien kehitys hankkijan pätevöintiin
+        - Käyttöaikaisten vikojen analyysi ja perimmäisten syiden tutkinta
 
 rd_numbers:
-  tagline: Innovation
-  title: R&D by the Numbers
+  tagline: Innovaatio
+  title: T&K lukuina
   stats:
     - value: '14'
-      label: R&D engineers & scientists
+      label: T&K-insinöörit ja -tieteilijät
     - value: '8'
-      label: Active patents & filings
+      label: Voimassa olevat patentit ja hakemukset
     - value: '6'
-      label: Specialised labs
-    - value: 12 yr
-      label: Average team experience
+      label: Erikoistuneita laboratorioita
+    - value: 12 v
+      label: Tiimin keskimääräinen kokemus
 
 rd_services:
-  tagline: Custom R&D
-  title: R&D Services for Partners
+  tagline: Räätälöity T&K
+  title: T&K-palvelut kumppaneille
   services:
-    - title: Custom Material Development
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: OEM / ODM Product Engineering
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: Third-Party Testing & Certification
-      desc: Use our ISO-compliant test facilities for independent material testing, product validation, and certification support.
-  cta: Discuss your R&D requirements →
+    - title: Räätälöity materiaalikehitys
+      desc: Kehitämme räätälöityjä kangaskoostumuksia, laminaattirakenteita ja liimajärjestelmiä käyttöympäristöösi ja suorituskykytavoitteisiisi sopiviksi.
+    - title: OEM-/ODM-tuotteen suunnittelu
+      desc: Kehitämme räätälöityjä kangaskoostumuksia, laminaattirakenteita ja liimajärjestelmiä käyttöympäristöösi ja suorituskykytavoitteisiisi sopiviksi.
+    - title: Kolmannen osapuolen testaus ja sertifiointi
+      desc: Käytä ISO-vaatimustenmukaisia testilaitoksiamme itsenäiseen materiaalitesteihin, tuotevalidointiin ja sertifiointitukeen.
+  cta: Keskustele T&K-vaatimuksistasi →
   cta_link: /contact/
 
 vision:
-  tagline: Our Vision
-  title: Shaping the Future of Backyard Swimming
-  body: OLagoon strives to lead the inflatable pool industry through continuous innovation, unwavering quality, and a steadfast commitment to safety and sustainability — ultimately enriching backyard summers for families worldwide. The OLagoon R&D Center is where passion meets innovation, setting new standards for the backyard pool industry.
+  tagline: Visionemme
+  title: Takapihan uinnin tulevaisuuden muokkaaminen
+  body: OLagoon pyrkii johtamaan ilmatäytteisten uima-altaiden toimialaa jatkuvan innovoinnin, horjumattoman laadun sekä turvallisuuteen ja kestävään kehitykseen sitoutumisen kautta — rikastuttaen lopulta takapihan kesiä perheille ympäri maailmaa. OLagoonin T&K-keskus on paikka, jossa intohimo kohtaa innovoinnin, ja se asettaa uusia standardeja takapiha-altaiden toimialalle.
 
 labs_section:
-  tagline: Labs
-  title: Our Laboratories
+  tagline: Laboratoriot
+  title: Laboratiomme
   labs:
     - image: https://assets.olagoon.com/images/olagoon/randd/olagoon-pvc-material-lab.webp
-      title: PVC Fabric Lab
-      description: Continuous research and testing of PVC fabrics for tensile strength, UV resistance, abrasion, and low-temperature flexibility to ensure long-term reliability in marine environments.
+      title: PVC-kankaan laboratorio
+      description: PVC-kankaiden jatkuva tutkimus ja testaus vetolujuuden, UV-kestävyyden, kulumisen ja matalan lämpötilan joustavuuden osalta pitkäaikaisen luotettavuuden varmistamiseksi meriympäristöissä.
       href: /randdcenter/pvc-fabric-lab/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-      title: Design & Engineering Studio
-      description: CAD-driven design and finite element analysis of drop-stitch structures and PVC laminates. Every pool is digitally simulated for stress distribution and impact resistance before the first prototype is built.
+      title: Suunnittelu- ja insinööristudio
+      description: CAD-pohjainen suunnittelu ja elementtimenetelmäanalyysi drop stitch -rakenteille ja PVC-laminaateille. Jokainen allas simuloidaan digitaalisesti jännitysjakauman ja iskukestävyyden varalta ennen ensimmäisen prototyypin rakentamista.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-      title: RF Welding Center
-      description: Dedicated radio-frequency welding facility with precision temperature and pressure control, producing high-strength, airtight seams that meet international standards for inflatable pools.
+      title: RF-hitsauskeskus
+      description: Erillinen radiotaajuushitsauslaitos tarkalla lämpötila- ja paineenhallinnalla, tuottaen korkealujuuksisia, ilmatiiviitä saumoja, jotka täyttävät ilmatäytteisten uima-altaiden kansainväliset standardit.
       href: /randdcenter/rf-welding/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-original.webp
-      title: Water Test Tank
-      description: Scale-model and full-size testing in our in-house water tank to verify wall rigidity, seam strength, stability, and load safety margins across a range of conditions.
+      title: Vesitestiallas
+      description: Pienois- ja täysikokoisten mallien testaus oman vesialtaamme varrella seinien jäykkyyden, saumalujuuden, vakauden ja kuormitusturvamarginaalien varmistamiseksi eri olosuhteissa.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-      title: Prototype Workshop
-      description: Full-scale prototyping and fitting facility where new models are built, fitted, and water-tested. Every prototype undergoes a minimum 20-hour in-water test programme before production approval.
+      title: Prototyyppiverstas
+      description: Täysimittaisen prototypoinnin ja varustelun laitos, jossa uudet mallit rakennetaan, varustellaan ja vesitestataan. Jokainen prototyyppi läpäisee vähintään 20 tunnin vesiohjelman ennen tuotantohyväksyntää.
       href: /randdcenter/prototype-workshop/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-      title: Quality & Inspection Lab
-      description: Dedicated quality assurance lab performing tensile testing, air-retention cycling, seam peel tests, and material certification to ensure every pool leaving the workshop meets our published specifications.
+      title: Laadun ja tarkastuksen laboratorio
+      description: Erillinen laadunvarmennuslaboratorio, joka suorittaa vetotestausta, ilmapidon syklitestejä, saumojen kuorintatestejä ja materiaalisen sertifiointia varmistaakseen, että jokainen tehtaalta lähtevä allas täyttää julkaisemamme spesifikaatiot.
       href: /randdcenter/quality-inspection-lab/

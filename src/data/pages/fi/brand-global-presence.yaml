@@ -1,86 +1,86 @@
 meta:
-  title: 'Global Presence — pool Manufacturer Serving 50+ Countries | {SITE}'
-  description: 'OLagoon exports inflatable pools to 50+ countries across every continent. Professional manufacturer and supplier for brands, distributors, and fleets.'
+  title: 'Maailmanlaajuinen läsnäolo — altaiden valmistaja, joka palvelee yli 50 maassa | {SITE}'
+  description: 'OLagoon vie ilmatäytteisiä uima-altaita yli 50 maahan kaikilla mantereilla. Ammattimainen valmistaja ja toimittaja brändeille, jakelijoille ja kalusto-operaattoreille.'
   keywords:
-    - 'global pool manufacturer'
-    - 'inflatable pool exporter'
-    - 'pool factory china'
-    - 'professional pool supplier'
+    - 'maailmanlaajuinen altaiden valmistaja'
+    - 'ilmatäytteisten uima-altaiden viejä'
+    - 'allastehdas kiinassa'
+    - 'ammattimainen altaita toimittava yritys'
 hero:
-  tagline: Global Presence
-  title: 'Serving 50+ Countries<br />Across Every Continent'
-  subtitle: 'From European resort operators to Australian outdoor retailers to Middle East hospitality groups — OLagoon pools are in backyards worldwide.'
+  tagline: Maailmanlaajuinen läsnäolo
+  title: 'Palvelemme yli 50 maassa<br />kaikilla mantereilla'
+  subtitle: 'Euroopan lomakeskusyrittäjistä Australian ulkoiluvähittäismyyjiin ja Lähi-idän hotellikonserneihin — OLagoonin altaat ovat pihoilla ympäri maailmaa.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global pool manufacturing and distribution
+    alt: OLagoonin maailmanlaajuinen altaiden valmistus ja jakelu
 stats:
-  title: Global Reach
+  title: Maailmanlaajuinen kattavuus
   stats:
-    - title: Countries
+    - title: Maita
       amount: '50+'
-    - title: Export Markets
-      amount: Europe, Americas, Asia, Middle East, Oceania
-    - title: Production
-      amount: Qingdao, China
-    - title: US Warehouse
+    - title: Vientimarkkinat
+      amount: Eurooppa, Amerikka, Aasia, Lähi-itä, Oseania
+    - title: Tuotanto
+      amount: Qingdao, Kiina
+    - title: USA:n varasto
       amount: Montclair, CA
 features3_markets:
-  tagline: Key Markets
-  title: 'Regional Expertise<br />for Local Requirements'
-  subtitle: 'We understand that different markets have different regulatory requirements, preferences, and use cases.'
+  tagline: Avainmarkkinat
+  title: 'Alueellinen asiantuntemus<br />paikallisiin vaatimuksiin'
+  subtitle: 'Ymmärrämme, että eri markkinoilla on erilaiset sääntelyvaatimukset, mieltymykset ja käyttötarkoitukset.'
   isBeforeContent: false
   columns: 4
   items:
-    - title: Europe & UK
-      description: 'CE-certified products. Strong demand for pools across EU markets. UK distributors appreciate our quick turnaround.'
+    - title: Eurooppa ja Iso-Britannia
+      description: 'CE-sertifiot tuotteet. Vahva allaskysyntä koko EU:n markkinoilla. Iso-Britannian jakelijat arvostavat nopeaa toimitusvalmiuttamme.'
       icon: tabler:map-pin
-    - title: North America
-      description: 'ASTM F2666 compliant manufacturing. US warehouse in Montclair, CA for fast West Coast delivery. Growing demand for family, resort, and recreational pools.'
+    - title: Pohjois-Amerikka
+      description: 'ASTM F2666 -vaatimustenmukainen valmistus. USA:n varasto Montclairissa, CA:ssa nopeisiin länsirannikon toimituksiin. Kasvava kysyntä perhe-, lomakeskus- ja virkistysaltaista.'
       icon: tabler:map-pin
-    - title: Australia & Oceania
-      description: 'Strong market for pools and pool accessories. Australian distributors value our UV-resistant PVC construction in harsh sun conditions. Quick shipping from our Asia facility.'
+    - title: Australia ja Oseania
+      description: 'Vahva markkina altaille ja allastarvikkeille. Australian jakelijat arvostavat UV-kestävää PVC-rakennettamme ankarien aurinko-olosuhteiden vallitessa. Nopea toimitus Aasian tehtaaltamme.'
       icon: tabler:map-pin
-    - title: Middle East
-      description: 'Growing demand for premium backyard pools. Our commercial-grade pools are popular with resorts, schools, and rental centers. Custom configurations for high-temperature environments.'
+    - title: Lähi-itä
+      description: 'Kasvava kysyntä premium-pihaaltaista. Kaupallisen luokan altaamme ovat suosittuja lomakeskuksissa, kouluissa ja vuokrauskeskuksissa. Räätälöidyt kokoonpanot korkean lämpötilan ympäristöihin.'
       icon: tabler:map-pin
 features3_distribution:
-  tagline: Distribution Network
-  title: 'Partnering with Distributors<br />Worldwide'
-  subtitle: 'We work with established pool equipment distributors, leisure brands, and institutional procurement agencies.'
+  tagline: Jakeluverkosto
+  title: 'Yhteistyössä jakelijoiden kanssa<br />ympäri maailmaa'
+  subtitle: 'Teemme yhteistyötä vakiintuneiden allasvarustejakelijoiden, vapaa-ajan brändien ja julkishankintaorganisaatioiden kanssa.'
   isBeforeContent: false
   columns: 3
   items:
-    - title: Co-Brand Programs
-      description: 'Private label manufacturing for global leisure brands. We handle everything from design to production to drop-shipping.'
+    - title: Yhteisbrändäys-ohjelmat
+      description: 'Private label -valmistus globaaleille vapaa-ajan brändeille. Hoidamme kaiken suunnittelusta valmistukseen ja suoratoimituksiin.'
       icon: tabler:building
-    - title: Distributor Network
-      description: 'Authorized distributors in 20+ countries carry stock and provide local support. New distributor inquiries welcome.'
+    - title: Jakelijaverkosto
+      description: 'Valtuutetut jakelijat yli 20 maassa pitävät varastoa ja tarjoavat paikallista tukea. Uudet jakelijakyselyt ovat tervetulleita.'
       icon: tabler:users
-    - title: Government & Institutional
-      description: 'Direct supply to resorts, training academies, and institutional procurement programs. Compliance with institutional procurement requirements.'
+    - title: Julkishallinto ja institutiot
+      description: 'Suoratoimitukset lomakeskuksille, koulutusakatemioille ja julkisen hallinnon hankintaohjelmille. Vaatimustenmukaisuus instituutioiden hankintavaatimusten kanssa.'
       icon: tabler:building-community
 steps2_logistics:
-  title: 'Global Logistics & Support'
-  subtitle: 'From factory to destination — we manage the entire supply chain.'
+  title: 'Maailmanlaajuinen logistiikka ja tuki'
+  subtitle: 'Tehaalta määränpäähän — hallitsemme koko toimitusketjun.'
   items:
-    - title: Shipping Options
-      description: 'Sea freight (FOB Qingdao), air freight for urgent orders, and express courier for samples and spare parts.'
+    - title: Toimitusvaihtoehdot
+      description: 'Merirahti (FOB Qingdao), ilma-rahti kiireellisiin tilauksiin ja ekspress-kuljetus näytteille ja varaosille.'
       icon: tabler:truck-delivery
-    - title: US Warehouse
-      description: 'Stock held in Montclair, CA for fast delivery across North America. West Coast: 2-3 days, Central: 3-4 days, East Coast: 4-5 days.'
+    - title: USA:n varasto
+      description: 'Varasto Montclairissa, CA:ssa nopeisiin toimituksiin koko Pohjois-Amerikkaan. Länsirannikko: 2-3 päivää, keskialueet: 3-4 päivää, itärannikko: 4-5 päivää.'
       icon: tabler:building-warehouse
-    - title: Spare Parts
-      description: 'Genuine OLagoon spare parts and consumables stocked year-round. Common parts ship within 24 hours.'
+    - title: Varaosat
+      description: 'Aitoja OLagoon-varaosia ja kulutustarvikkeita varastossa ympäri vuoden. Yleisimmät osat toimitetaan 24 tunnin kuluessa.'
       icon: tabler:package
-    - title: Technical Support
-      description: 'Direct line to our engineering team for technical questions, repair advice, and replacement-part support. We support every pool generation we have built.'
+    - title: Tekninen tuki
+      description: 'Suora linja insinööritiimiimme teknisiin kysymyksiin, korjausneuvontaan ja varaosatukeen. Tuemme jokaista allassukupolvea, jonka olemme rakentaneet.'
       icon: tabler:headset
 cta:
-  title: 'Want to become a distributor?'
-  subtitle: 'We are actively expanding our distribution network. Contact our export team to discuss partnership opportunities.'
+  title: 'Haluatko ryhtyä jakelijaksi?'
+  subtitle: 'Laajennamme jakeluverkostoamme aktiivisesti. Ota yhteyttä vientitiimiimme keskustellaksesi kumppanuusmahdollisuuksista.'
   actions:
     - variant: primary
-      text: Partnership inquiry
+      text: Kumppanuus tiedustelu
       href: /contact/
-    - text: View our product range
+    - text: Tutustu tuotevalikoimaamme
       href: /products/

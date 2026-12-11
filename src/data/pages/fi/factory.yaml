@@ -1,274 +1,274 @@
 meta:
-  title: 'Factory & Manufacturing — inflatable pools OEM | {SITE}'
-  description: 'Tour the OLagoon factory: 12,000 m² plant with cutting, RF welding, printing, assembly, and quality lab for inflatable pools OEM/ODM manufacturing.'
+  title: 'Tehdas ja valmistus — ilmatäytteiset uima-altaat OEM | {SITE}'
+  description: 'Tutustu OLagoonin tehtaaseen: 12 000 m²:n laitos, jossa leikkaus, RF-hitsaus, tulostus, kokoonpano ja laatulaboritoiminta ilmatäytteisten uima-altaiden OEM/ODM-valmistukseen.'
   keywords:
-    - 'pool factory china'
-    - 'inflatable pool factory'
-    - 'oem pool manufacturer'
-    - 'inflatable pools manufacturing'
+    - 'allastehdas kiinassa'
+    - 'ilmatäytteisten uima-altaiden tehdas'
+    - 'oem-altaiden valmistaja'
+    - 'ilmatäytteisten uima-altaiden valmistus'
 hero:
-  tagline: Factory
-  title: Factory & Manufacturing
-  subtitle: 12,000 m² of integrated manufacturing — from raw material to finished pool
+  tagline: Tehdas
+  title: Tehdas ja valmistus
+  subtitle: 12 000 m² integroitua valmistusta — raakamateriaalista valmiiseen altaaseen
 
 intro:
-  - As the production arm of **Olagoon LLC**, OLagoon's Qingdao Operation Team controls every stage of production — from the arrival of raw PVC and drop-stitch materials to the final pre-delivery inspection of the finished pool. Our manufacturing facility in the Qingdao Economic Development Zone spans 12,000 square metres and houses dedicated workshops for PVC cutting, chamber heat sealing, drop-stitch lamination, pool digital printing, final assembly, and quality testing.
-  - By integrating design, engineering, prototyping, manufacturing, and testing under one roof, we eliminate the inefficiencies of contract manufacturing and maintain direct control over build quality, material selection, and delivery timelines. Every pool that leaves our workshop is built by our people, on our equipment, to our standards.
+  - OLagoonin Qingdaon tiimi, **Olagoon LLC** -yhtiön tuotantoyksikkö, hallitsee jokaista tuotannon vaihetta — raaka-PVC:n ja drop stitch -materiaalien saapumisesta valmiin altaan viimeiseen toimitusta edeltävään tarkastukseen. Tuotantolaitoksemme Qingdaon talouskehitysvyöhykkeellä kattaa 12 000 neliömetriä ja sisältää omistetut työsalit PVC-leikkaukselle, kammion lämpösintraukselle, drop stitch -laminoinnille, altaiden digitaaliselle tulostukselle, loppukokoonpanolle ja laadun testaukselle.
+  - Yhdistämällä suunnittelu, insinöörityö, prototyyppaus, valmistus ja testaus yhden katon alle poistamme sopimusvalmistuksen tehottomuudet ja pidämme suoran hallinnan rakennuslaatuun, materiaalivalintaan ja toimitusaikatauluihin. Jokainen työsalistamme lähtevä allas on rakennettu meidän ihmistemme toimesta, meidän laitteillamme, meidän standardiemme mukaan.
 
 stats:
-  - value: 12,000 m²
-    label: Manufacturing floor
+  - value: 12 000 m²
+    label: Tuotantopinta-ala
   - value: 200+
-    label: Skilled workers
-  - value: 15,000+
-    label: pools produced annually
+    label: Osaavaa työntekijää
+  - value: 15 000+
+    label: valmistettua allasta vuodessa
   - value: ISO 9001
-    label: Quality certified
+    label: Laatusertifikaatti
 
-intelligence_tagline: Factory Intelligence
-intelligence_title: Explore Our Manufacturing Capabilities
+intelligence_tagline: Tehtaan tiedot
+intelligence_title: Tutustu valmistusvalmiuksiimme
 
 intelligence_cards:
-  - title: Production Capacity
+  - title: Tuotantokapasiteetti
     icon: C
     icon_bg: blue
-    desc: '12,000 m² facility producing 15,000+ pools/yr across pools and safety equipment lines. 200+ workers, 2 shifts.'
+    desc: '12 000 m²:n laitos valmistaa 15 000+ allasta vuodessa allas- ja turvallisuusvarustelinjoilla. 200+ työntekijää, 2 vuoroa.'
     metrics:
       - label: MOQ
-        value: 'Samples 5–10 · Bulk 50+'
-      - label: Lead Time
-        value: '12–16 weeks (bulk)'
+        value: 'Näytteet 5–10 · Erät 50+'
+      - label: Toimitusaika
+        value: '12–16 viikkoa (erät)'
     link: /factory/capacity/
-    link_label: Full capacity details →
-  - title: Quality Lab & Testing
+    link_label: 'Täydelliset kapasiteettitiedot →'
+  - title: Laatulabor ja testaus
     icon: Q
     icon_bg: green
-    desc: 'Independent QC lab with 4 testing stages: raw material inspection (tensile, tear, UV), 24–48h pressure hold at full rated pressure on every pool, load/balance verification, and seam peel strength testing by batch sampling every 50 units (ASTM D751).'
+    desc: 'Riippumaton laadunvalvontalabor 4 testausvaiheella: raakamateriaalin tarkastus (vetolujuus, repeämä, UV), 24–48 h paineenpito täydellä nimellispaineella jokaisessa altaassa, kuormitus/tasapainon varmennus ja sauman kuorintalujuuden testaus eränäytteistöllä 50 yksikön välein (ASTM D751).'
     metrics:
-      - label: Lab Equipment
-        value: 'Tensile tester, temp chamber, leak tank'
-      - label: Standards
+      - label: Laborin laitteet
+        value: 'Vetolujuustesteri, lämpökammio, vuotopainekeitin'
+      - label: Standardit
         value: 'ISO 9001, CE, AS 1799'
     link: /factory/quality-lab/
-    link_label: 'Lab procedures & equipment →'
-  - title: OEM/ODM Capability
+    link_label: 'Laborin menettelyt ja laitteet →'
+  - title: OEM/ODM-valmiudet
     icon: O
     icon_bg: purple
-    desc: 'End-to-end OEM/ODM services: custom mould design, private-label packaging, custom pool colors, wall graphics (digital & screen printing), and drop-ship logistics.'
+    desc: 'Läpikotaisin OEM/ODM-palvelut: räätälöity muottisuunnittelu, private label -pakkaukset, räätälöidyt allasvärit, seinägrafiikka (digitaali- ja silkkipaino) sekä drop-ship-logistiikka.'
     metrics:
-      - label: Certifications
+      - label: Sertifikaatit
         value: 'ISO 9001, BSCI, CE, REACH'
-      - label: Shipping
-        value: 'FOB, CIF, DDP to 50+ countries'
+      - label: Toimitukset
+        value: 'FOB, CIF, DDP yli 50 maahan'
     link: /factory/oem-capability/
-    link_label: 'Full OEM services →'
+    link_label: 'Täydet OEM-palvelut →'
 
 workshops_section:
-  tagline: Workshops
-  title: Manufacturing Workshops
+  tagline: Työsalit
+  title: Valmistuksen työsalit
   workshops:
-    - title: PVC Cutting & Material Preparation
-      description: Automatic CNC cutting machines process PVC and drop-stitch fabrics with sub-millimetre precision. Computer-optimised nesting minimises material waste and ensures every panel meets its dimensional specification before welding.
+    - title: PVC-leikkaus ja materiaalin valmistelu
+      description: Automaattiset CNC-leikkurit käsittelevät PVC- ja drop stitch -kankaita millimetrin alaisella tarkkuudella. Tietokoneoptimointi minimoi materiaalihukkaan ja varmistaa, että jokainen paneeli täyttää mitoitusspesifikaationsa ennen hitsausta.
       image: https://assets.olagoon.com/images/olagoon/hero/production-dept.webp
-    - title: Chamber Welding & Heat Sealing
-      description: Dedicated welding workshop with heat sealing machines and RF dielectric presses. Hot-air heat sealers bond and fuse PVC wall chambers, while RF welds produce high-strength airtight seams that exceed EN 16582-1 requirements.
+    - title: Kammion hitsaus ja lämpösintraus
+      description: Erillinen hitsausverstas lämpösintrauskoneilla ja RF-dielektrisillä presseillä. Kuumailmasintterit sitovat ja liittävät PVC-seinäkammioita, kun taas RF-hitsaukset tuottavat suurlujuuksisia ilmantiiviitä saumoja, jotka ylittävät EN 16582-1 -vaatimukset.
       image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-    - title: Drop-Stitch Core Lamination
-      description: Drop-stitch panels are laminated with outer PVC layers on heat-lamination presses. Controlled roller pressure and temperature ensure a consistent bond, and every panel is inspected before it moves to welding.
+    - title: Drop stitch -ytimen laminointi
+      description: Drop stitch -paneelit laminoidaan ulkoisten PVC-kerrosten kanssa lämpölaminointipresseissä. Hallittu rullapaine ja lämpötila varmistavat tasaisen liitoksen, ja jokainen paneeli tarkastetaan ennen hitsaukseen siirtymistä.
       image: https://assets.olagoon.com/images/olagoon/products/family-oasis.webp
-    - title: Pool Printing & Decoration
-      description: Pools are decorated using digital printing for full-colour graphics and screen printing for logos and repeating patterns. Digital printers produce photo-quality wall designs, while screen printing delivers durable, vivid brand marks.
+    - title: Altaiden tulostus ja koristelu
+      description: Altaita koristellaan digitaalitulostuksella täysvärisiä grafiikoita varten ja silkkipainolla logoja ja toistuvia kuvioita varten. Digitaalitulostimet tuottavat fotolaatuisia seinäsuunnitelmia, kun taas silkkipaino antaa kestäviä, eloisia brändimerkkejä.
       image: https://assets.olagoon.com/images/olagoon/products/family-oasis.webp
-    - title: Final Assembly & Fitting
-      description: Assembly line where drop-stitch cores are finished with welded seam bands, wall surfaces are applied, and valves, fittings, and accessories are installed. Each pool follows a 100-point assembly checklist signed off by the team lead.
+    - title: Loppukokoonpano ja asennus
+      description: Kokoonpanolinja, jossa drop stitch -ytimet viimeistellään hitsatuilla saumavöillä, seinäpinnat levitetään sekä venttiilit, liitokset ja tarvikkeet asennetaan. Jokainen allas noudattaa 100 kohdan kokoonpanotarkistuslistaa, jonka vahvistaa tiimin esihenkilö.
       image: https://assets.olagoon.com/images/olagoon/hero/factory-gate.webp
-    - title: Quality Testing & Inspection
-      description: Every completed pool undergoes mandatory air-retention testing and a full systems check before shipping, with seam peel strength verified by batch sampling every 50 units. Our quality lab operates independently from production and reports directly to management.
+    - title: Laadun testaus ja tarkastus
+      description: Jokainen valmis allas läpäisee pakollisen ilmanpidon testauksen ja täydellisen järjestelmätarkastuksen ennen lähetystä, ja sauman kuorintalujuus varmistetaan eränäytteistöllä 50 yksikön välein. Laatulaboriomme toimii tuotannosta riippumatta ja raportoi suoraan johdolle.
       image: https://assets.olagoon.com/images/olagoon/factory/olagoon-pressure-testing.webp
 
 equipment_section:
-  tagline: Equipment
-  title: Key Manufacturing Equipment
-  view_full: View full equipment list →
+  tagline: Laitteet
+  title: Keskeiset valmistuslaitteet
+  view_full: 'Katso täydellinen laiteluettelo →'
   view_full_link: /factory/equipment/
   items:
-    - name: Automatic PVC Cutting Machine
-      spec: CNC-controlled, 0.1 mm accuracy
-    - name: Heat Sealing Machine
-      spec: Hot-air, 200–300 °C, for chamber bonding
-    - name: RF Dielectric Welding Press
-      spec: 15 kW, airtight seam welding
-    - name: Drop-Stitch Lamination Moulds
-      spec: Pool moulds up to 14 ft
-    - name: Digital Printer
-      spec: Full-colour pool wall graphics
-    - name: Screen Printing Machine
-      spec: Multi-colour logo printing
+    - name: Automaattinen PVC-leikkurikone
+      spec: 'CNC-ohjattu, 0,1 mm tarkkuus'
+    - name: Lämpösintrauskone
+      spec: 'Kuuma ilma, 200–300 °C, kammion liittämiseen'
+    - name: RF-dielektrinen hitsauspresse
+      spec: '15 kW, ilmatiivis saumahitsaus'
+    - name: Drop stitch -laminointimuotit
+      spec: 'Allasmuotit jopa 14 ft'
+    - name: Digitaalitulostin
+      spec: Täysvärinen allasseinägrafiikka
+    - name: Silkkipainokone
+      spec: Monivärinen logotulostus
 
 qc_section:
-  tagline: Quality Control
-  title: Testing & Quality Assurance Process
-  subtitle: Every pool undergoes mandatory testing before shipping. Our quality lab operates independently from production and reports directly to management.
+  tagline: Laadunvalvonta
+  title: Testaus- ja laadunvarmistusprosessi
+  subtitle: Jokainen allas läpäisee pakollisen testauksen ennen lähetystä. Laatulaboriomme toimii tuotannosta riippumatta ja raportoi suoraan johdolle.
   steps:
     - step: '1'
-      title: Raw Material Inspection
-      desc: PVC and drop-stitch fabrics undergo tensile testing (ASTM D751), tear propagation, and UV resistance verification before any batch enters production.
+      title: Raakamateriaalin tarkastus
+      desc: PVC- ja drop stitch -kankaat läpäisevät vetolujuustestauksen (ASTM D751), repeämisen etenemisen ja UV-kestävyyden varmennuksen ennen kuin erä pääsee tuotantoon.
     - step: '2'
-      title: 24–48 Hour Air Retention Test
-      desc: Every wall chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure drop exceeding 5% triggers automatic rejection and seam re-inspection.
+      title: 24–48 tunnin ilmanpito-testi
+      desc: Jokainen seinäkammio täytetään täydellä nimellispaineella ja pidetään 24–48 tuntia. Yli 5%:n paineenlasku käynnistää automaattisen hylkäämisen ja sauman uudelleentarkastuksen.
     - step: '3'
-      title: Load & Balance Testing
-      desc: Completed pools are loaded to maximum rated capacity and tested for stability and rigidity. Each pool is water-tested before final inspection.
+      title: Kuormitus- ja tasapainotestaus
+      desc: Valmiit altaat kuormitetaan enimmäisnimelliskapasiteettiin ja testataan vakauden ja jäkkyyden osalta. Jokainen allas vesitestataan ennen lopputarkastusta.
 
 oem_section:
-  tagline: OEM Projects
-  title: Brand & OEM Partnership Case Studies
-  subtitle: From concept to container — how we help global brands launch and scale their inflatable pools lines.
+  tagline: OEM-projektit
+  title: Brändi- ja OEM-kumppanuuden asiakastapaukset
+  subtitle: 'Konseptista konttiin — miten autamme globaaleja brändejä lanseeraamaan ja skaalaamaan ilmatäytteisten uima-altaidensa sarjoja.'
   cases:
-    - challenge: European outdoor retailer needed a private-label pool line with unique wall graphics, eco-friendly PVC, and retail-ready packaging — all delivered in 60 days.
-      solution: Developed custom digital print files, sourced REACH-compliant PVC, and compressed sampling from 3 rounds to 1 by co-locating the design team at our Qingdao factory.
-      result: 55 days from signed PO to FOB. 2,400 units across 4 SKUs. Repeat order placed before first container arrived.
-    - challenge: US watersports startup needed a high-performance drop-stitch pool with custom shape, co-branded packaging, and BSCI certification for retail placement.
-      solution: Adapted existing pool mould with modified outline, developed co-branded packaging artwork, and provided full BSCI audit documentation.
-      result: Successfully listed in 3 major US outdoor chains. 5,000+ units in first year with 98% sell-through rate.
-    - challenge: Australian distributor required a CE-certified pool range with custom colours and compliance with Australian standards.
-      solution: Produced pre-production samples with 4 colour variants and coordinated third-party compliance testing.
-      result: 3-model pool range launched in AU/NZ market. Followed by government tender win for 12 patrol pools.
+    - challenge: Eurooppalainen ulkoiluvähittäismyyjä tarvitsi private label -allassarjan ainutlaatuisella seinägrafiikalla, ympäristöystävällisellä PVC:llä ja myymälävalmiilla pakkauksilla — kaikki toimitettuna 60 päivässä.
+      solution: Kehitimme räätälöidyt digitaalitulostustiedostot, hankimme REACH-vaatimustenmukaisen PVC:n ja tiivistimme näytteenoton 3 kierroksesta 1:een sijoittamalla suunnittelutiimin Qingdaon tehtaallemme.
+      result: 55 päivää allekirjoitetusta tilausvahvistuksesta FOB-toimitukseen. 2 400 yksikköä 4 SKU:issa. Uusintatilaus tehtiin ennen ensimmäisen konttorin saapumista.
+    - challenge: Yhdysvaltalainen vesiurheilustartup tarvitsi korkean suorituskyvyn drop stitch -altaan räätälöidyllä muodolla, yhteisbrändätyillä pakkauksilla ja BSCI-sertifiointimahdollisuudella myymäläsijoittelua varten.
+      solution: Sovitimme olemassa olevaa allasmuottia muokatulla ääriviivalla, kehitimme yhteisbrändätyn pakkausgrafiikan ja toimitimme täydellisen BSCI-auditointidokumentaation.
+      result: Onnistuneesti listattu 3 suuressa yhdysvaltalaisessa ulkoiluketjussa. 5 000+ yksikköä ensimmäisenä vuonna 98% läpimyyntiasteella.
+    - challenge: Australialainen jakelija vaati CE-sertifioitua allassarjaa räätälöidyillä väreillä ja Australian standardien mukaisuutta.
+      solution: Valmistimme esituotantonäytteet 4 värivariantilla ja koordinoimme kolmannen osapuolen vaatimustenmukaisuustestauksen.
+      result: 3-mallinen allassarja lanseerattiin AU/NZ-markkinoilla. Sitä seurasi valtion tarjousvoitto 12 partioallasalta.
 
 faq_section:
-  tagline: FAQ
-  title: B2B & OEM Frequently Asked Questions
+  tagline: UKK
+  title: B2B- ja OEM- usein kysytyt kysymykset
   questions:
-    - q: What is the minimum order quantity (MOQ) for OEM inflatable pools?
-      a: Samples and trial orders start at 5–10 units. Standard production MOQ is 50 units. Custom moulds and private-label projects require a minimum of 200 units depending on complexity.
-    - q: Does OLagoon hold BSCI certification?
-      a: Yes. Our factory maintains valid BSCI social compliance certification (audit report available on request). We also hold ISO 9001 for quality management and all products carry CE certification. REACH and RoHS compliance documentation provided with every OEM shipment.
-    - q: What is the typical lead time for an OEM order?
-      a: Production runs take 12–16 weeks for 50–100 units, 10–14 weeks for 300–1,000 units, and 8–12 weeks above 1,000 units, from confirmed PO and deposit to FOB Qingdao. Custom mould development adds 15–20 days for tooling. Expedited production is available for urgent orders and seasonal rushes. Prototype samples typically ship within 15–20 days.
-    - q: Can you ship FOB Qingdao or CIF to our port?
-      a: Yes. We ship FOB Qingdao, CIF major global ports, and DDP for qualified partners. Our logistics team manages container booking, export documentation, and customs clearance. We ship to 50+ countries across EU, US, AU, and Asia markets.
+    - q: Mikä on OEM-ilmatäytteisten uima-altaiden vähimmäistilausmäärä (MOQ)?
+      a: 'Näyte- ja kokeilutilaukset alkavat 5–10 yksiköstä. Vakiotuotannon MOQ on 50 yksikköä. Räätälöidyt muotit ja private label -projektit vaativat monimutkaisuudesta riippuen vähintään 200 yksikköä.'
+    - q: Onko OLagoonilla BSCI-sertifiointi?
+      a: On. Tehtaamme ylläpitää voimassa olevaa BSCI-sosiaalisen vastuun sertifiointia (auditointiraportti saatavilla pyynnöstä). Meillä on myös ISO 9001 -laadunhallintarsertifiointi, ja kaikki tuotteet kantavat CE-sertifiointia. REACH- ja RoHS-vaatimustenmukaisuusdokumentaatio toimitetaan jokaisen OEM-lähetyksen mukana.
+    - q: Mikä on OEM-tilauksen tyypillinen toimitusaika?
+      a: 'Tuotantoerät kestävät 12–16 viikkoa 50–100 yksikön määrillä, 10–14 viikkoa 300–1 000 yksikön määrillä ja 8–12 viikkoa yli 1 000 yksikön määrillä, laskettuna vahvistetusta tilausvahvistuksesta ja ennakosta FOB Qingdaoon. Räätälöityjen muottien kehitys lisää 15–20 päivää työkalujen valmistukseen. Kiirehditty tuotanto on saatavilla kiireellisiin tilauksiin ja kausipaineisiin. Prototyyppinäytteet toimitetaan tyypillisesti 15–20 päivässä.'
+    - q: Voitteko toimittaa FOB Qingdao tai CIF satamaamme?
+      a: Voimme. Toimitamme FOB Qingdao, CIF suuriin globaaleihin satamiin ja DDP kelpuutetuille kumppaneille. Logistiikkatiimimme hallitsee konttien varaukset, vientidokumentaation ja tulliselvitykset. Toimitamme yli 50 maahan EU:n, Yhdysvaltain, Australian ja Aasian markkinoille.
 
-b2b_moq: 'Samples from 5–10 units. Standard production MOQ: 50 units per model.'
+b2b_moq: 'Näytteet 5–10 yksiköstä. Vakiotuotannon MOQ: 50 yksikköä per malli.'
 
 production_flow:
-  tagline: Production Flow
-  title: From Material to Finished Pool
-  subtitle: Every pool passes through 6 production stages with QC checkpoints at every step. No shortcuts, no skipped inspections.
+  tagline: Tuotantovirta
+  title: Materiaalista valmiiseen altaaseen
+  subtitle: Jokainen allas kulkee 6 tuotantovaiheen läpi laadunvalvontapisteiden kera jokaisessa vaiheessa. Ei oikoteitä, ei ohitettuja tarkastuksia.
   stages:
     - stage: '01'
-      title: Material Receiving & Incoming QC
-      description: 'All incoming materials are logged by batch/lot number in our ERP system. PVC fabric rolls, drop-stitch cores, valves, adhesives, and hardware are quarantined until QC sign-off.'
-      qc_check: 'Tensile strength (ASTM D751), tear resistance (ISO 4674), thickness gauge, adhesive viscosity, visual defect scan'
-      qc_threshold: '100% of batches tested. Reject if tensile < 90% of spec, tear < spec min, or any visual defect'
-      responsibility: Incoming QC team (3 inspectors)
+      title: Materiaalin vastaanotto ja saapuva laadunvalvonta
+      description: 'Kaikki saapuvat materiaalit kirjataan erä-/eränumerolla ERP-järjestelmäämme. PVC-kangasrullat, drop stitch -ytimet, venttiilit, liimat ja metalliosat asetetaan karanteeniin laadunvalvonnan vahvistukseen asti.'
+      qc_check: 'Vetolujuus (ASTM D751), repeämänpitävyys (ISO 4674), paksuusmittaus, liiman viskositeetti, visuaalinen vikojen skannaus'
+      qc_threshold: '100% eristä testattu. Hylkää, jos vetolujuus < 90% spesifikaatiosta, repeämä < vähimmäisvaatimus tai mikä tahansa visuaalinen vika'
+      responsibility: Saapuvan materiaalin laadunvalvontatiimi (3 tarkastajaa)
     - stage: '02'
-      title: CNC Cutting & Material Prep
-      description: 'Computer-optimized nesting lays out panels on PVC stock to minimize waste. Automatic CNC cutting machines maintain 0.1 mm positional accuracy.'
-      qc_check: 'Dimensional check against CAD DXF files, edge quality inspection, panel count verification'
-      qc_threshold: 'Every 20th panel measured. Tolerance ±0.5 mm. Reject batch if >2% out of tolerance'
-      responsibility: Cutting workshop lead
+      title: CNC-leikkaus ja materiaalin valmistelu
+      description: 'Tietokoneoptimoitu sisäkkäinasettelu asettaa paneelit PVC-varastoon hukan minimoimiseksi. Automaattiset CNC-leikkurit ylläpitävät 0,1 mm paikkatarkkuutta.'
+      qc_check: 'Mitoituksen tarkistus CAD DXF -tiedostoja vasten, reunojen laadun tarkastus, paneelien määrän varmennus'
+      qc_threshold: 'Joka 20. paneeli mitataan. Toleranssi ±0,5 mm. Hylkää erä, jos >2% toleranssin ulkopuolella'
+      responsibility: Leikkausverstaan esihenkilö
     - stage: '03'
-      title: Welding & Drop-Stitch Bonding
-      description: 'Drop-stitch cores are bonded to outer PVC laminates using heat lamination. Wall chambers are RF-welded or hot-air welded. Seam bands are triple-layer fusion bonded.'
-      qc_check: 'Peel test every 50 units (ASTM D751), weld width measurement, hot-air temperature log review, visual seam inspection under backlight'
-      qc_threshold: 'Peel strength min 8 N/cm. Weld width tolerance ±1 mm. Any visible channeling = reject'
-      responsibility: Welding QC (2 inspectors per shift)
+      title: Hitsaus ja drop stitch -liitos
+      description: 'Drop stitch -ytimet liitetään ulkoisiin PVC-laminaatteihin lämpölaminoinnilla. Seinäkammiot hitsataan RF- tai kuumailmahitsauksella. Saumavyöt liitetään kolmikerroksisella fuusioinnilla.'
+      qc_check: 'Kuorintatesti 50 yksikön välein (ASTM D751), hitsausleveyden mittaus, kuumailan lämpötilalokin tarkastelu, visuaalinen saumatarkastus takavaloa vasten'
+      qc_threshold: 'Kuorintalujuus vähintään 8 N/cm. Hitsausleveyden toleranssi ±1 mm. Mikä tahansa näkyvä kanavoituminen = hylkääminen'
+      responsibility: Hitsauksen laadunvalvonta (2 tarkastajaa per vuoro)
     - stage: '04'
-      title: Assembly & Fitting
-      description: 'Pools move to final assembly where all components are mated: seam bands glued and welded, valves installed, D-rings, handles, drain ports, and carry bag fitting. Each unit follows a 100-point assembly checklist.'
-      qc_check: '100-point checklist sign-off per unit, valve function test (10 open/close cycles), hardware torque verification, visual inspection'
-      qc_threshold: 'Zero-defect policy on safety-critical items (valves, D-rings, handles). Minor cosmetic: AQL 2.5 (ISO 2859)'
-      responsibility: Assembly team lead + line QC
+      title: Kokoonpano ja asennus
+      description: 'Altaat siirtyvät loppukokoonpanoon, jossa kaikki komponentit yhdistetään: saumavyöt liimataan ja hitsataan, venttiilit asennetaan, D-renkaat, kahvat, tyhjennysaukot ja kantopussin asennus. Jokainen yksikkö noudattaa 100 kohdan kokoonpanotarkistuslistaa.'
+      qc_check: '100 kohdan listan vahvistus per yksikkö, venttiilien toimintatesti (10 avaus/sulkemissykliä), metalliosien kiristysmomentin varmennus, visuaalinen tarkastus'
+      qc_threshold: 'Nollavikapolitiikka turvallisuuskriittisissä kohteissa (venttiilit, D-renkaat, kahvat). Pienet kosmeettiset viat: AQL 2,5 (ISO 2859)'
+      responsibility: Kokoonpanon esihenkilö + linjan laadunvalvonta
     - stage: '05'
-      title: Pressure Testing & Quality Hold
-      description: 'Every chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure sensors log continuously. Chambers exceeding 5% pressure drop are rejected and sent for seam re-inspection.'
-      qc_check: '24–48h pressure hold log, sensor calibration verified daily, temperature-compensated pressure reading, seam re-test after repair'
-      qc_threshold: 'Max 5% pressure drop over 24–48h at stable temp. Any chamber exceeding this = 100% re-test of entire production batch'
-      responsibility: Quality lab (independent of production, reports to management)
+      title: Painetestaus ja laatuvarmistus
+      description: 'Jokainen kammio täytetään täydellä nimellispaineella ja pidetään 24–48 tuntia. Painoanturit kirjaavat jatkuvasti. Yli 5%:n paineenlaskun kammiot hylätään ja lähetetään saumojen uudelleentarkastukseen.'
+      qc_check: '24–48 h paineenpitoloki, anturien kalibrointi varmistetaan päivittäin, lämpötilakompensoidut painelukemat, sauman uusintatesti korjauksen jälkeen'
+      qc_threshold: 'Enintään 5% paineenlasku 24–48 h aikana vakaassa lämpötilassa. Kammiot, jotka ylittävät tämän = 100% koko tuotantoerän uusintatesti'
+      responsibility: Laatulabor (tuotannosta riippumaton, raportoi johdolle)
     - stage: '06'
-      title: Final Inspection & Packing
-      description: 'Final visual and functional inspection. Surface defects, color consistency, label/BIN verification, packaging integrity, and accessory completeness. Units are vacuum-packed, boxed, and palletized for container loading.'
-      qc_check: 'Full visual inspection, accessory checklist per SKU, packaging drop test (1 m, random sample), label/bar code scan verification'
-      qc_threshold: 'AQL 2.5 for major defects, AQL 4.0 for minor. Zero tolerance on safety defects. 100% of units visually inspected'
-      responsibility: Final QC team (4 inspectors) + Packing team lead
+      title: Lopputarkastus ja pakkaus
+      description: 'Lopullinen visuaalinen ja toiminnallinen tarkastus. Pintaviat, värin yhdenmukaisuus, etiketti/BIN-varmennus, pakkauksen eheys ja tarvikkeiden täydellisyys. Yksiköt tyhjiöpakataan, pakataan laatikoihin ja kuormalavoille konttiin lastaamista varten.'
+      qc_check: 'Täysi visuaalinen tarkastus, tarikeluettelo per SKU, pakkauksen pudotustesti (1 m, satunnaisnäyte), etiketin/viivakoodin skannausvarmennus'
+      qc_threshold: 'AQL 2,5 suurille vioille, AQL 4,0 pienille. Nollatoleranssi turvallisuusvioille. 100% yksiköistä visuaalisesti tarkastettu'
+      responsibility: Lopputarkastustiimi (4 tarkastajaa) + Pakkaustiimin esihenkilö
 
 workforce:
-  tagline: Our People
-  title: Workforce & Expertise
+  tagline: Ihmisemme
+  title: Työvoima ja asiantuntemus
   engineers: 25+
-  engineers_detail: 'Engineers across R&D, mold design, materials lab, and production engineering. Average 7+ years in inflatable manufacturing.'
-  shift_pattern: '2 shifts/day (07:00–15:30, 15:30–00:00). Optional night shift for urgent orders.'
-  training: 'Monthly QC training, quarterly safety drills, annual skills assessment. New hires complete 40-hour induction before working on production line.'
+  engineers_detail: 'Insinöörejä T&K:n, muottisuunnittelun, materiaalilaborin ja tuotantoinsinöörityön alueilta. Keskimäärin 7+ vuotta kokemusta ilmatäytteisten tuotteiden valmistuksesta.'
+  shift_pattern: '2 vuoroa/päivä (07:00–15:30, 15:30–00:00). Valinnainen yövuoro kiireellisiin tilauksiin.'
+  training: 'Kuukausittainen laadunvalvontakoulutus, neljännesvuosittaiset turvallisuusharjoitukset, vuosittainen osaamisarviointi. Uudet työntekijät suorittavat 40 tunnin perehdytyksen ennen tuotantolinjalle siirtymistä.'
   departments:
-    - name: R&D & Engineering
+    - name: T&K ja insinöörityö
       count: 25+
-      role: Product design, mold engineering, materials lab
-    - name: Cutting & Material Prep
+      role: Tuotesuunnittelu, muotti-insinöörityö, materiaalilaboratorio
+    - name: Leikkaus ja materiaalin valmistelu
       count: 15
-      role: CNC cutting, panel preparation, material handling
-    - name: Welding & Lamination
+      role: CNC-leikkaus, paneelien valmistelu, materiaalinkäsittely
+    - name: Hitsaus ja laminointi
       count: 40
-      role: RF welding, hot-air welding, drop-stitch bonding
-    - name: Pool Core Bonding
+      role: RF-hitsaus, kuumailmahitsaus, drop stitch -liitos
+    - name: Allasytimien liitos
       count: 30
-      role: Drop-stitch lamination, heat bonding, seam band fusion
-    - name: Assembly & Fitting
+      role: Drop stitch -laminointi, lämpöliitos, saumavöiden fuusiointi
+    - name: Kokoonpano ja asennus
       count: 35
-      role: Final assembly, hardware installation, systems check
-    - name: Quality Control
+      role: Loppukokoonpano, metalliosien asennus, järjestelmien tarkastus
+    - name: Laadunvalvonta
       count: 12
-      role: Incoming QC, in-process QC, final inspection, lab testing
-    - name: Logistics & Packing
+      role: Saapuvan materiaalin valvonta, prosessin valvonta, lopputarkastus, laboratoriotestaus
+    - name: Logistiikka ja pakkaus
       count: 20
-      role: Packaging, container loading, export documentation
-    - name: Management & Admin
+      role: Pakkaaminen, konttiin lastaus, vientidokumentaatio
+    - name: Johto ja hallinto
       count: 15
-      role: Sales, procurement, HR, finance, compliance
+      role: Myynti, hankinnat, HR, talous, vaatimustenmukaisuus
 
 material_traceability:
-  tagline: Traceability
-  title: Material Tracking & Batch Control
-  description: Every batch of raw material is assigned a unique lot number in our ERP system. From arrival through production to the finished product, each pool's bill of materials links back to the original supplier batch. This enables full upstream traceability for any quality or compliance inquiry.
-  system: Custom ERP (Qingdao Vatrad Group internal system) + physical batch tags on each work order
-  coverage: 100% of production materials — PVC, drop-stitch fabric, adhesives, valves, hardware, packaging
-  records_retained: 10 years (per certification requirements)
+  tagline: Jäljitettävyys
+  title: Materiaalien seuranta ja erähallinta
+  description: Jokainen raakamateriaalierä saa uniikin eränumeron ERP-järjestelmässämme. Saapumisesta tuotannon kautta valmiiseen tuotteeseen jokaisen altaan materiaaliluettelo linkittyy alkuperäiseen toimittajaerään. Näin mahdollistuu täydellinen ylöspäin suuntautuva jäljitettävyys kaikissa laatu- ja vaatimustenmukaisuuskyselyissä.
+  system: Räätälöity ERP (Qingdao Vatrad Groupin sisäinen järjestelmä) + fyysiset erämerkinnät jokaisessa työtilauksessa
+  coverage: 100% tuotantomateriaaleista — PVC, drop stitch -kangas, liimat, venttiilit, metalliosat, pakkaukset
+  records_retained: 10 vuotta (sertifiointivaatimusten mukaisesti)
   suppliers:
-    - material: Marine-grade PVC
-      source: Chinese and Korean suppliers
+    - material: Meriluokan PVC
+      source: Kiinalaiset ja korealaiset toimittajat
       certified: ISO 9001, REACH, RoHS
-    - material: Drop-stitch fabric
-      source: In-house weaving + external partner
-      certified: Internal QC + supplier ISO 9001
-    - material: Valves & Hardware
-      source: Chinese OEM suppliers
-      certified: ISO 9001, material certs per batch
+    - material: Drop stitch -kangas
+      source: Oma kudonta + ulkoinen kumppani
+      certified: Sisäinen laadunvalvonta + toimittajan ISO 9001
+    - material: Venttiilit ja metalliosat
+      source: Kiinalaiset OEM-toimittajat
+      certified: ISO 9001, materiaalitodistukset eräkohtaisesti
 
 qc_dashboard:
-  tagline: QC by the Numbers
-  title: Quality Control Metrics
-  subtitle: Real pass/fail data from our production line. Our quality lab operates independently from production and reports directly to management.
+  tagline: Laadunvalvonta luvuissa
+  title: Laadunvalvonnan mittarit
+  subtitle: Todellisia läpäisy/hylkää-dataa tuotantolinjaltamme. Laatulaboriomme toimii tuotannosta riippumatta ja raportoi suoraan johdolle.
   stats:
     - value: 100%
-      label: Units pressure-tested
-      detail: Every pool, every chamber, every batch
+      label: Painetestatut yksiköt
+      detail: Jokainen allas, jokainen kammio, jokainen erä
     - value: '<5%'
-      label: Max allowable pressure drop
-      detail: Over 24–48h at full rated pressure
-    - value: AQL 2.5
-      label: Major defect threshold
-      detail: Per ISO 2859 sampling standard
+      label: Suurin sallittu paineenlasku
+      detail: 24–48 h aikana täydellä nimellispaineella
+    - value: AQL 2,5
+      label: Suuren vian kynnysarvo
+      detail: ISO 2859 -näytteistysstandardin mukaisesti
     - value: 24–48h
-      label: Pressure hold duration
-      detail: Depending on product category
+      label: Paineenpidon kesto
+      detail: Tuotekategoriasta riippuen
     - value: 5–6 PSI
-      label: Rated operating pressure
-      detail: Relief valves vent above 6 PSI
+      label: Nimellinen työpain
+      detail: Ylipaineventtiilit aukeavat yli 6 PSI
     - value: 0%
-      label: Tolerance on safety defects
-      detail: Valves, D-rings, seams, buoyancy
+      label: Toleranssi turvallisuusvioille
+      detail: Venttiilit, D-renkaat, saumat, kelluvuus
 
 process_cta:
-  title: See our manufacturing process
-  desc: Follow a pool through every stage of production — from raw material to backyard-ready pool.
-  label: View production process →
+  title: Katso valmistusprosessimme
+  desc: 'Seuraa allasta jokaisen tuotantovaiheen läpi — raakamateriaalista pihavalmis altaaseen.'
+  label: 'Katso tuotantoprosessi →'
   link: /factory/process/

@@ -1,105 +1,110 @@
 meta:
-  title: 'Co-Brand With OLagoon — Limited Co-Branded Pool Collections | {SITE}'
-  description: 'OLagoon creates limited co-branded inflatable pool collections with qualified clubs, resorts, events, communities, and country partners. Co-branded products remain OLagoon products — designed, engineered, and backed by the OLagoon brand.'
+  title: 'Yhteisbrändäys OLagoonin kanssa — rajatut yhteisbrändätyt allaskokoelmat | {SITE}'
+  description: 'OLagoon luo rajattuja yhteisbrändättyjä ilmatäytteisten uima-altaiden kokoelmia yhdessä kelpuutettujen seurojen, lomakeskusten, tapahtumien, yhteisöjen ja maakumppanien kanssa. Yhteisbrändätyt tuotteet pysyvät OLagoon-tuotteina — OLagoonin suunnittelemina, insinöörimänä ja tukemina.'
   keywords:
-    - 'co-brand inflatable pools'
-    - 'pool co-branded collection'
-    - 'inflatable pool partnership'
-    - 'pool for clubs and resorts'
-    - 'pool brand collaboration'
-    - 'OLagoon co-branding'
+    - 'yhteisbrändätyt ilmatäytteiset uima-altaat'
+    - 'yhteisbrändätty allaskokoelma'
+    - 'ilmatäytteisten uima-altaiden kumppanuus'
+    - 'altaat seuroille ja lomakeskuksille'
+    - 'allasbrändin yhteistyö'
+    - 'OLagoonin yhteisbrändäys'
 hero:
-  tagline: 'Co-Brand With OLagoon'
-  title: 'Create a<br />Co-Branded Collection'
-  subtitle: 'OLagoon is a global inflatable pool brand building exclusive country partnerships and limited co-branded collections with qualified pool and leisure businesses. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand.'
+  tagline: 'Yhteisbrändäys OLagoonin kanssa'
+  title: 'Luo<br />yhteisbrändätty kokoelma'
+  subtitle: 'OLagoon on globaali ilmatäytteisten uima-altaiden brändi, joka rakentaa yksinomaisia maakumppanuuksia ja rajattuja yhteisbrändättyjä kokoelmia kelpuutettujen allas- ja vapaa-aikayritysten kanssa. Yhteisbrändätyt tuotteet pysyvät OLagoon-tuotteina — OLagoonin suunnittelemia, insinöörityöltään toteutettuja, laaduntarkastettuja ja OLagoon-brändin tukemia.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Aloita yhteisbrändäysprojekti'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Request the Co-Brand Pack'
+    - text: 'Pyydä yhteisbrändäyspaketti'
       href: /contact/?subject=Co-Brand Pack
       variant: secondary
-    - text: 'Explore the Country Partnership'
+    - text: 'Tutustu maakumppanuuteen'
       href: /distributor-program/
       variant: secondary
 stats:
   - value: '1'
-    label: 'Country call / market for each distributor'
+    label: 'Yksi maa / markkina kullekin jakelijalle'
   - value: '50+'
-    label: 'Countries served with partners'
+    label: 'Kumppaneiden kanssa palveltuja maita'
   - value: '12–15'
-    label: 'PSI drop-stitch rigidity, collection standard'
+    label: 'PSI drop stitch -jäykkyys, kokoelman standardi'
   - value: '100%'
-    label: 'Pressure-tested unit by unit before shipping'
+    label: 'Painetestattu yksikkö kerrallaan ennen lähetystä'
 features:
-  title: 'What Co-Branding Means at OLagoon'
-  subtitle: 'Co-branding is our design-partnership program — built around the OLagoon brand, territory protection, and limited collections, not unbranded production.'
+  title: 'Mitä yhteisbrändäys tarkoittaa OLagoonilla'
+  subtitle: 'Yhteisbrändäys on suunnittelukumppanuusohjelmamme — rakennettu OLagoon-brändin, alueiden suojan ja rajattujen kokoelmien ympärille, ei brändittömän tuotannon ympärille.'
   columns: 3
   items:
-    - title: 'OLagoon Products Stay OLagoon Products'
-      description: 'A co-branded collection is a limited edition of OLagoon pools with your identity woven in. It is never unbranded, never a third-party brand, and never an open private-label program.'
+    - title: 'OLagoon-tuotteet pysyvät OLagoon-tuotteina'
+      description: 'Yhteisbrändätty kokoelma on rajattu painos OLagoonin altaista identiteettisi kudottuna siihen. Se ei ole koskaan bränditön, ei koskaan kolmannen osapuolen brändi eikä koskaan avoin private label -ohjelma.'
       icon: 'tabler:trademark'
-    - title: 'Designed With You'
-      description: 'Your colors, naming, and story shape the collection. Our design and engineering team handles layouts, graphics, packaging, and documentation from brief to delivery.'
+    - title: 'Suunniteltu kanssasi'
+      description: 'Värisi, nimesi ja tarinasi muovaavat kokoelmaa. Suunnittelu- ja insinööritiimimme hoitaa asettelut, grafiikan, pakkaukset ja dokumentaation briefistä toimitukseen.'
       icon: 'tabler:pencil'
-    - title: 'For Clubs, Resorts, Events & Communities'
-      description: 'Fleet collections for swim schools and resorts, event editions for festivals and community series — all carrying the OLagoon quality and warranty.'
+    - title: 'Seuroille, lomakeskuksille, tapahtumille ja yhteisöille'
+      description: 'Kalustokokoelmat uintikouluille ja lomakeskuksille, tapahtumapainokset festivaaleille ja yhteisösarjoille — kaikki kantavat OLagoonin laatua ja takuuta.'
       icon: 'tabler:users'
-    - title: 'Protects Country Partners'
-      description: 'Co-branding runs alongside our one-country-one-distributor model. National partners keep their territory; co-brand collections do not open the door to parallel brands in their market.'
+    - title: 'Suojaa maakumppaneita'
+      description: 'Yhteisbrändäys toimii rinnakkain yksi maa - yksi jakelija -mallimme kanssa. Kansalliset kumppanit pitävät alueensa; yhteisbrändäkokoelmat eivät avaa ovia rinnakkaisille brändeille heidän markkinallaan.'
       icon: 'tabler:shield-check'
-    - title: 'Engineering & Quality Standards'
-      description: 'Every collection ships from our certified supply chain with CE and ISO 9001 documentation, pressure-testing, and the same QC checkpoints as our core range.'
+    - title: 'Insinööri- ja laatustandardit'
+      description: 'Jokainen kokoelma lähetetään sertifioidusta toimitusketjustamme CE- ja ISO 9001 -dokumentaation, painetestauksen ja samoilla laadunvalvontapisteillä kuin ydinvalikoimamme.'
       icon: 'tabler:certificate'
-    - title: 'Becomes a Brand Asset'
-      description: 'A limited co-branded collection builds your own story — sell-through margin, media content, and a reason for members to come back season after season.'
+    - title: 'Muuttuu brändiomaisuudeksi'
+      description: 'Rajattu yhteisbrändätty kokoelma rakentaa omaa tarinaasi — läpimyyntikate, mediasisältö ja syy, jonka vuoksi jäsenet palaavat kausi kaudelta.'
       icon: 'tabler:star'
 table:
-  title: 'Co-Brand Collection Tiers'
-  subtitle: 'Typical co-brand collection terms. Prices in USD, FOB Qingdao. Custom print designs add 15–20 working days for development; new molds are quoted per project.'
-  caption: 'All co-branded products remain OLagoon products and carry the OLagoon brand identity. Project scope, exclusivity window, and final terms are agreed in the Co-Brand Project Agreement.'
+  title: 'Yhteisbrändäkokoelman tasot'
+  subtitle: 'Tyypilliset yhteisbrändäkokoelman ehdot. Hinnat USD, FOB Qingdao. Räätälöidyt painokuosit lisäävät 15–20 työpäivää kehitykseen; uudet muotit hinnoitellaan projektiluokittain.'
+  caption: 'Kaikki yhteisbrändätyt tuotteet pysyvät OLagoon-tuotteina ja kantavat OLagoon-brändin identiteettiä. Projektin laajuus, yksinomaisuusjakso ja lopulliset ehdot sovitaan yhteisbrändäysprojektin sopimuksessa.'
   head:
-    - Co-Brand Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Yhteisbrändätaso
+    - Vähimmäistilaus (yksikköä)
+    - Toimitusaika
+    - Maksu
   rows:
-    - [Pilot Collection, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Standard Co-Branded Collection, 50–100, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Large / Multi-Region Collection, 100+, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [New Mold or Deep Localization, 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
+    - [Pilot-kokoelma, 30–50, 12–16 viikkoa, 30% ennakko / 70% ennen lähetystä]
+    - [Vakio yhteisbrändätty kokoelma, 50–100, 12–16 viikkoa, 30% ennakko / 70% ennen lähetystä]
+    - [Suuri / monialueinen kokoelma, 100+, 10–14 viikkoa, 30% ennakko / 70% ennen lähetystä]
+    - [
+        Uusi muotti tai syvä lokalisointi,
+        200+,
+        '12–16 viikkoa + 15–20 päivää työkalujen valmistusta',
+        30% ennakko / 70% ennen lähetystä,
+      ]
 faqs:
-  title: 'Co-Brand — FAQ'
-  subtitle: 'How OLagoon co-branding works, and how it differs from OEM and private label.'
+  title: 'Yhteisbrändäys — UKK'
+  subtitle: 'Miten OLagoonin yhteisbrändäys toimii ja miten se eroaa OEM:stä ja private labelista.'
   items:
-    - title: 'Is co-branding the same as OEM or private label?'
-      description: 'No. OLagoon no longer runs an open OEM/private-label program. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand. Your identity appears as a co-brand, not as an unbranded third-party product.'
-    - title: 'Who can start a co-brand project?'
-      description: 'Qualified pool and leisure businesses: existing country partners, swim schools, resorts and hotels, event organizers, and communities. Send us a project brief and we confirm applicability before design work begins.'
-    - title: 'Will co-branding conflict with my country distributor?'
-      description: 'No. The one-country-one-distributor model takes priority. Co-brand collections are coordinated with the local country partner where one exists, so no parallel or competing brand appears inside a protected territory.'
-    - title: 'What is the minimum order for a co-brand collection?'
-      description: 'Pilot collections start at 30–50 units. Standard collections are 50–100 units; large or multi-region editions are 100+ units. Custom development timelines are agreed per project.'
-    - title: 'What amounts to OLagoon quality versus partner input?'
-      description: 'OLagoon owns product design, engineering, materials, construction, QC, and warranty. Partners contribute collection concept, naming, colors, graphics input, and go-to-market. This keeps one quality standard across every collection.'
-    - title: 'How do I apply?'
-      description: 'Complete the co-brand inquiry form with your business, market, and collection idea. We review fit, then respond within 3 business days with a proposal and the Co-Brand Project Agreement.'
+    - title: 'Onko yhteisbrändäys sama kuin OEM tai private label?'
+      description: 'Ei ole. OLagoon ei enää pyöritä avointa OEM-/private label -ohjelmaa. Yhteisbrändätyt tuotteet pysyvät OLagoon-tuotteina — OLagoonin suunnittelemia, insinöörityöltään toteutettuja, laaduntarkastettuja ja OLagoon-brändin tukemia. Identiteettisi näkyy yhteisbrändinä, ei brändittömänä kolmannen osapuolen tuotteena.'
+    - title: 'Kuka voi aloittaa yhteisbrändäysprojektin?'
+      description: 'Kelpuutetut allas- ja vapaa-aikayritykset: nykyiset maakumppanit, uintikoulut, lomakeskukset ja hotellit, tapahtumajärjestäjät ja yhteisöt. Lähetä meille projektibrief, niin vahvistamme soveltuvuuden ennen suunnittelutyön aloittamista.'
+    - title: 'Meneekö yhteisbrändäys ristiin maanjakelijani kanssa?'
+      description: 'Ei mene. Yksi maa - yksi jakelija -malli on ensisijainen. Yhteisbrändäkokoelmat sovitetaan yhteen paikallisen maakumppanin kanssa silloin kun sellainen on, jolloin suojatulle alueelle ei ilmesty rinnakkaista eikä kilpailevaa brändiä.'
+    - title: 'Mikä on yhteisbrändäkokoelman vähimmäistilaus?'
+      description: 'Pilot-kokoelmat alkavat 30–50 yksiköstä. Vakiokokoelmat ovat 50–100 yksikköä; suuret tai monialueiset painokset 100+ yksikköä. Räätälöidyn kehityksen aikataulut sovitaan projektiluokittain.'
+    - title: 'Mitä kuuluu OLagoonin laatuun ja mitä kumppanin panokseen?'
+      description: 'OLagoon vastaa tuotesuunnittelusta, insinöörityöstä, materiaaleista, rakenteesta, laadunvalvonnasta ja takuusta. Kumppanit tuottavat kokoelman konseptin, nimet, värit, graafisen panoksen ja markkinoilleviennin. Näin jokaisessa kokoelmassa säilyy yksi laatustandardi.'
+    - title: 'Miten haen?'
+      description: 'Täytä yhteisbrändäyskyselylomake yrityksesi, markkinasi ja kokoelma-ideesi tiedoilla. Arvioimme sopivuuden ja vastaamme 3 arkipäivän kuluessa tarjouksella ja yhteisbrändäysprojektin sopimuksella.'
 cta:
-  title: 'Build a limited collection your members will remember.'
-  subtitle: 'Start a co-brand project with OLagoon and turn your club, resort, or community into a season-long attraction — backed by OLagoon engineering and warranty.'
+  title: 'Rakenna rajattu kokoelma, jonka jäsenesi muistavat.'
+  subtitle: 'Aloita yhteisbrändäysprojekti OLagoonin kanssa ja muuta seurasi, lomakeskuksesi tai yhteisösi kauden mittaiseksi vetonaulaksi — OLagoonin insinöörityön ja takuun tukemana.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Aloita yhteisbrändäysprojekti'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Explore Country Partnership'
+    - text: 'Tutustu maakumppanuuteen'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Co-Brand With'
-  sentence: 'OLagoon co-brands with established pool and leisure businesses — country partners, swim schools, resorts and hotels, event organizers, and community programs — that want a distinctive, limited collection built on a reliable global brand.'
+  tagline: 'Kenen kanssa yhteisbrändäämme'
+  sentence: 'OLagoon yhteisbrändää vakiintuneiden allas- ja vapaa-aikayritysten kanssa — maakumppanit, uintikoulut, lomakeskukset ja hotellit, tapahtumajärjestäjät ja yhteisöohjelmat — jotka haluavat erottuvan, rajatun kokoelman luotettavan globaalin brändin pohjalta.'
   audiences:
-    - 'Country Distributors'
-    - 'Swim & Aquatic Clubs'
-    - 'Resorts & Hotels'
-    - 'Event & Festival Organizers'
-    - 'Community Programs'
+    - 'Maanjakelijat'
+    - 'Uinti- ja vesiseurat'
+    - 'Lomakeskukset ja hotellit'
+    - 'Tapahtuma- ja festivaalijärjestäjät'
+    - 'Yhteisöohjelmat'

@@ -1,95 +1,95 @@
 meta:
-  title: 'Prototype Workshop — Full-Scale Pool Prototyping & Water Testing | {SITE}'
-  description: 'From CAD to backyard-ready pool in 8-12 weeks. Our Prototype Workshop builds, fits, and water-tests custom inflatable pools. Start your prototype project today.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Prototyyppiverstas — täysimittainen allasprototypointi ja vesitestaus | {SITE}'
+  description: 'CAD-mallista pihavalmis altaaseen 8–12 viikossa. Prototyyppiverstaamme rakentaa, varustaa ja vesitestaa räätälöityjä ilmatäytteisiä uima-altaita. Aloita prototyyppiprojektisi jo tänään.'
+back_text: 'Takaisin T&K-keskukseen'
+home_label: 'Etusivu'
 
 hero:
   tagline: 'Lab 05'
-  title: 'Prototype Workshop'
-  subtitle: 'From CAD model to water-ready pool — built, fitted, and proven'
+  title: 'Prototyyppiverstas'
+  subtitle: 'CAD-mallista vesivalmiiseen altaaseen — rakennettu, varustettu ja todennettu'
   image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-  image_alt: 'OLagoon prototype workshop pool fabrication'
+  image_alt: 'OLagoonin prototyyppiverstaan allasvalmistus'
 
-intro: 'A CAD model, no matter how detailed, cannot reveal how a pool will actually perform until it meets the water. That is why our Prototype Workshop is designed to translate engineering data into a physical, water-ready pool as quickly and accurately as possible. Every new OLagoon model — and every significant custom build — passes through this workshop before the production tooling is committed.'
+intro: 'CAD-malli, kuinka yksityiskohtainen tahansa, ei voi paljastaa, miten allas todella toimii, ennen kuin se kohtaa veden. Siksi prototyyppiverstaamme on suunniteltu kääntämään insinööritiedot fyysiseksi, vesivalmiiksi altaaksi mahdollisimman nopeasti ja tarkasti. Jokainen uusi OLagoon-malli — ja jokainen merkittävä räätälöity rakennus — läpäisee tämän verstaan ennen tuotantotyökaluihin sitoutumista.'
 
 content_html: |
-  <h2>Where design becomes reality</h2>
-  <p>The workshop is fully equipped for simultaneous fabrication of walls, floor, and fittings. This parallel-workflow approach cuts prototype lead time to 8-12 weeks from engineering release, compared to the industry norm of 16-20 weeks. When your application demands a specialised solution, we can move from concept to full-water validation in under three months.</p>
+  <h2>Missä suunnittelusta tulee todellisuutta</h2>
+  <p>Verstas on täysin varusteltu seinien, pohjan ja tarvikkeiden samanaikaiseen valmistukseen. Tämä rinnakkaisen työnkulun lähestymistapa lyhentää prototyyppien läpimenoajan 8–12 viikkoon insinöörijulkaisusta, kun alan normi on 16–20 viikkoa. Kun sovelluksesi vaatii erikoisratkaisun, voimme edetä konseptista täyteen vesivalidointiin alle kolmessa kuukaudessa.</p>
 
-  <h2>Workshop capabilities</h2>
+  <h2>Verstaan kyvykkyydet</h2>
   <table>
-    <thead><tr><th>Workstation</th><th>Equipment</th><th>Purpose</th></tr></thead>
+    <thead><tr><th>Työpiste</th><th>Kalusto</th><th>Tarkoitus</th></tr></thead>
     <tbody>
-      <tr><td>Wall &amp; floor fabrication</td><td>CNC fabric cutter, heat-lamination press, drop-stitch core preparation station</td><td>Full-scale wall and floor production in all three construction types</td></tr>
-      <tr><td>Seam band &amp; chamber assembly</td><td>RF welding press, hot-air tacking station, inflation test jig</td><td>Fabrication of full-size seam band and chamber assemblies with all baffles and valves</td></tr>
-      <tr><td>Fitting &amp; assembly</td><td>Handle and D-ring welding fixtures, valve installation jigs, accessory bonding station</td><td>Complete outfitting: handles, D-rings, valves, drain fittings, accessories</td></tr>
-      <tr><td>Instrumentation bay</td><td>GPS speed sensor, pressure transducers, accelerometers, thermocouple array, data-logger</td><td>Water-test instrumentation installation and calibration</td></tr>
+      <tr><td>Seinien ja pohjan valmistus</td><td>CNC-kankaanleikkuri, lämpölaminointipressi, drop stitch -ytimen valmistusasema</td><td>Täysimittainen seinä- ja pohjatuotanto kaikilla kolmella rakennetyypillä</td></tr>
+      <tr><td>Saumakaistan ja kammion kokoonpano</td><td>RF-hitsauspressi, kuumailmakiinnitysasema, täyttötestin jig</td><td>Täysikokoisten saumakaistojen ja kammiokokoonpanojen valmistus kaikkine väliseinineen ja venttiileineen</td></tr>
+      <tr><td>Asennus ja kokoonpano</td><td>Kahvojen ja D-renkaiden hitsauskiinnikkeet, venttiilien asennusjigit, tarvikkeiden liimausasema</td><td>Täydellinen varustelu: kahvat, D-renkaat, venttiilit, tyhjennysliittimet, tarvikkeet</td></tr>
+      <tr><td>Mittausasema</td><td>GPS-nopeusanturi, paineanturit, kiihtyvyysanturit, termoparijonot, datalogger</td><td>Vesitestien mittauslaitteiden asennus ja kalibrointi</td></tr>
     </tbody>
   </table>
 
-  <h2>The prototype journey — step by step</h2>
+  <h2>Prototyypin matka — vaihe vaiheelta</h2>
   <ol>
-    <li><strong>Engineering handover</strong> — The design package (3D model, FEA report, bill of materials, layup schedule) is formally reviewed by the workshop lead and the project engineer. Any manufacturing concerns are flagged and resolved before cutting begins.</li>
-    <li><strong>Wall &amp; floor production</strong> — The walls and floor are built according to the engineering specification. For single-layer construction: the drop-stitch core is laminated with the specified PVC skin. For double-layer construction: the additional skin is applied over the base laminate before the pattern is cut. For fused construction: the lamination parameters are loaded from the approved process sheet and verified on a first-off coupon.</li>
-    <li><strong>Seam band fabrication</strong> — Fabric is cut using CNC-pattern templates, then RF-welded into full-size seam bands and chambers. Each chamber is inflated to test pressure and left for 24 h for initial stabilisation.</li>
-    <li><strong>Assembly &amp; fitting</strong> — Walls and floor are mated. Handles and D-rings are fitted, drain fittings and carry handles are installed, the inflation valve is torqued in, and the seam bands are aligned.</li>
-    <li><strong>Static tests</strong> — Before the pool is filled, it undergoes: structural check (full water load + 30 % reserve), chamber pressure-hold test, valve leak-down test, handle and mount pull-test.</li>
-    <li><strong>Water trial programme</strong> — 20 hours of in-water testing, detailed below.</li>
-    <li><strong>Prototype review</strong> — A formal sign-off meeting is held with engineering, production, and quality teams. Any required design changes are documented and incorporated into the production release.</li>
+    <li><strong>Insinöörien luovutus</strong> — Suunnittelupaketti (3D-malli, FEA-raportti, materiaalilista, laminointiaikataulu) tarkistetaan virallisesti verstaan johtajan ja projekti-insinöörin toimesta. Kaikki valmistukseen liittyvät huolenaiheet merkitään ja ratkaistaan ennen leikkauksen aloittamista.</li>
+    <li><strong>Seinien ja pohjan tuotanto</strong> — Seinät ja pohja rakennetaan insinöörispesifikaation mukaisesti. Yksikerroksisessa rakenteessa drop stitch -ydin laminoituu määrätyllä PVC-pinnalla. Kaksikerroksisessa rakenteessa ylimääräinen pinta levitetään peruslaminaatin päälle ennen kaavan leikkaamista. Fuusiorakenteessa laminointiparametrit ladataan hyväksytystä prosessilomakkeesta ja varmennetaan ensimmäisellä koekappaleella.</li>
+    <li><strong>Saumakaistojen valmistus</strong> — Kangas leikataan CNC-kaavamalleilla ja RF-hitsataan täysikokoisiksi saumakaistoiksi ja kammioiksi. Jokainen kammio täytetään testipaineeseen ja jätetään 24 tunniksi alkuvakautukseen.</li>
+    <li><strong>Kokoonpano ja varustelu</strong> — Seinät ja pohja yhdistetään. Kahvat ja D-renkaat asennetaan, tyhjennysliittimet ja kantokahvat asennetaan, täyttöventtiili kiristetään momenttiin ja saumakaistat kohdistetaan.</li>
+    <li><strong>Staattiset testit</strong> — Ennen altaan täyttöä se läpäisee rakennetarkistuksen (täysi vesikuorma + 30 % varauksella), kammion painepitotestin, venttiilin vuototestin sekä kahva- ja kiinnikevetotestin.</li>
+    <li><strong>Vesikoeohjelma</strong> — 20 tuntia testauksia vedessä, yksityiskohtaisesti alla.</li>
+    <li><strong>Prototyypin katselmus</strong> — Pidetään virallinen hyväksyntäkokous insinööri-, tuotanto- ja laaduntiimien kanssa. Kaikki tarvittavat suunnittelumuutokset dokumentoidaan ja liitetään tuotantojulkaisuun.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-Hour Water Trial Programme — Test Schedule</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20 tunnin vesikoeohjelma — Testiaikataulu</p>
     <div class="space-y-2 text-sm">
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">First fill — inflation check, wall alignment, and top-edge rigidity check</span>
+        <span class="flex-1">Ensimmäinen täyttö — täyttötarkistus, seinien kohdistus ja yläreunan jäkkyyden tarkistus</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">4 h</span>
-        <span class="flex-1">Pressure trial — full-pressure hold, top-edge firmness, and sustained rigidity at 3 checkpoints</span>
+        <span class="flex-1">Painekoe — täysipainepito, yläreunan kovuus ja pysyvä jäkkyys 3 tarkistuspisteessä</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Stability test — wall rigidity, floor firmness, and seating comfort under full load</span>
+        <span class="flex-1">Vakautesti — seinien jäkkyys, pohjan kovuus ja istumismukavuus täyskuormalla</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Edge-load test — seated load at four points along the top edge; deflection measured at the wall</span>
+        <span class="flex-1">Reunakuormitustesti — istumakuorma neljässä pisteessä yläreunaa pitkin; taipuma mitataan seinästä</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Uneven-load test — offset load with 4 occupants of varying weight at the wall edge</span>
+        <span class="flex-1">Epätasaisen kuorman testi — siirtynyt kuorma neljällä eripainoisella istujalla reunassa</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Endurance run — 3 h continuous filtration cycle; monitoring of chamber pressure, wall temperature, and seam condition</span>
+        <span class="flex-1">Kestotesti — 3 h jatkuva suodatuskierto; kammion paineen, seinien lämpötilan ja saumojen kunnon seuranta</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">Final inspection — post-trial inspection of all components, tighten/check all fasteners, document findings</span>
+        <span class="flex-1">Lopputarkastus — kokeen jälkeinen tarkastus, kaikkien kiinnittimien kiristys ja tarkistus, havaintojen dokumentointi</span>
       </div>
     </div>
   </div>
 
-  <h2>Custom prototyping for unique applications</h2>
-  <p>The Prototype Workshop is where we solve the problems that standard production pools cannot address. Recent examples include:</p>
+  <h2>Räätälöity prototypointi ainutlaatuisiin sovelluksiin</h2>
+  <p>Prototyyppiverstas on paikka, jossa ratkaisemme ongelmat, joita vakiotuotannon altaat eivät kykene käsittelemään. Viimeaikaisia esimerkkejä:</p>
   <ul>
-    <li>A rapid-deploy training pool for a fire-and-rescue academy, requiring integrated grab handles, reinforced entry points, and a heavy-duty floor for daily training drills — all prototyped, fitted, and tested at our facility.</li>
-    <li>A mobile therapy pool for a sports rehabilitation clinic, with a chiller-compatible circulation system, sealed equipment ports, and an insulated double-layer wall designed to hold temperature.</li>
-    <li>A compact family pool for a resort chain, where the prototype was used to validate stability, seating comfort, and durability under daily guest use before the client committed to a fleet of twelve.</li>
+    <li>Nopeasti pystytettävä harjoittelualta tulipalo- ja pelastusakatemialle, joka vaati integroituja tartuntakahvoja, vahvistettuja sisääntulokohtia ja raskaaseen käyttöön soveltuvan pohjan päivittäisiä harjoituksia varten — kaikki prototyyppityönä rakennettuna, varusteltuna ja testattuna laitoksessamme.</li>
+    <li>Siirrettävä terapia-allas urheilukuntoutusklinikalle jäähdysyhteensopivalla kiertojärjestelmällä, suljetuilla laiteporteilla ja eristetyllä kaksikerroksisella seinällä, joka pitää lämpötilan yllä.</li>
+    <li>Kompakti perheallas lomaketjulle, jossa prototyyppiä käytettiin vahvistamaan vakaus, istumismukavuus ja kestävyys päivittäisessä asiakaskäytössä ennen kuin asiakas sitoutui kahteentoista altaan laivastoon.</li>
   </ul>
 
-  <h2>Our prototyping team</h2>
-  <p>The workshop is staffed by eight multi-skilled fabrication technicians, each cross-trained in at least two of the three core disciplines (walls, chambers, fittings). The team lead is a master fabricator with 16 years of experience spanning custom one-off builds to production series. Every prototype is assigned a dedicated project engineer who serves as the single point of contact for the client throughout the build and trial process.</p>
+  <h2>Prototypointitiimimme</h2>
+  <p>Verstaassa työskentelee kahdeksan monitaitoista valmistusteknikkoa, joista jokainen on ristiinkoulutettu vähintään kahteen kolmesta perusaloista (seinät, kammiot, tarvikkeet). Tiimin johtaja on mestarirakentaja, jolla on 16 vuoden kokemus räätälöidyistä kertarakennelmista tuotantosarjoihin. Jokaiselle prototyypille nimetään oma projekti-insinööri, joka on asiakkaan ainoa yhteyshenkilö koko rakennus- ja koeprosessin ajan.</p>
 
-  <h2>Client involvement</h2>
-  <p>We actively encourage our clients to attend key milestones during the prototype build — particularly the initial fit-out review and the water trial. Your operational feedback during these stages is invaluable in fine-tuning the pool before it enters production. We do not build in a vacuum; we build in partnership with you.</p>
-  <p>The 20-hour water trial is also an opportunity for your team to familiarise themselves with the pool's operation, layout, and maintenance requirements, ensuring a smooth transition to service when the production pools are delivered.</p>
+  <h2>Asiakkaan osallistuminen</h2>
+  <p>Kannustamme asiakkaitamme aktiivisesti osallistumaan prototyypin rakennuksen keskeisiin vaiheisiin — erityisesti ensimmäiseen varustelukatselmukseen ja vesikokeeseen. Toiminnallinen palautteesi näissä vaiheissa on korvaamattoman arvokasta altaan hienosäädössä ennen tuotantoon siirtymistä. Emme rakenna tyhjiössä; rakennamme yhteistyössä kanssasi.</p>
+  <p>20 tunnin vesikoe on myös tiimillesi tilaisuus tutustua altaan käyttöön, asetteluun ja huoltovaatimuksiin, mikä varmistaa sujuvan siirtymän käyttöön, kun tuotantoaltaat toimitetaan.</p>
 
 cta:
-  title: 'Start your prototype project'
-  subtitle: 'Tell us about the pool you need and we will propose a prototype development plan.'
-  button_text: 'Contact our prototyping team'
+  title: 'Aloita prototyyppiprojektisi'
+  subtitle: 'Kerro tarvitsemastasi altaasta, niin ehdotamme prototyypin kehityssuunnitelman.'
+  button_text: 'Ota yhteyttä prototypointitiimiimme'
   button_link: /contact/

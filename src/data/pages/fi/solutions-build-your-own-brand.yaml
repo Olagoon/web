@@ -1,115 +1,115 @@
 meta:
-  title: 'Private Label Pool Manufacturing & Custom Brand Launch | {SITE}'
-  description: 'Private label pool manufacturer for new inflatable pool brands. Launch your own pool brand with OLagoon — full OEM/ODM service including design, prototyping, custom branding, production, and global logistics.'
+  title: 'Oma tuotemerkin altaiden valmistus ja räätälöidyn tuotemerkin lanseeraus | {SITE}'
+  description: 'Oman tuotemerkin altaiden valmistaja uusille ilmatäytteisten uima-altaiden tuotemerkeille. Käynnistä oma allastuotemerkkisi OLagoonin kanssa — täysi OEM/ODM-palvelu sisältäen suunnittelun, prototyypit, räätälöidyn brändäyksen, tuotannon ja globaalin logistiikan.'
 
 hero:
-  tagline: Build Your Own Brand
-  title: 'Launch Your Own<br />Pool Brand'
-  subtitle: "You have the vision. We have the factory, the expertise, and the supply chain. Private label pool manufacturing and custom pool brand development — together, we'll build a brand that stands out."
+  tagline: Rakenna oma tuotemerkkisi
+  title: 'Käynnistä oma<br />allastuotemerkkisi'
+  subtitle: 'Sinulla on visio. Meillä on tehdas, osaaminen ja toimitusketju. Omaa tuotemerkkiä olevien altaiden valmistus ja räätälöidyn allastuotemerkin kehitys — yhdessä rakennamme tuotemerkin, joka erottuu.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: Custom branded OLagoon pools ready for a new brand launch
+    alt: Räätälöity brändäys OLagoonin altaissa valmiina uuden tuotemerkin lanseeraukseen
 
 process:
-  title: Your Brand Journey
-  subtitle: 'From idea to market in 5 phases.'
+  title: Tuotemerkkisi matka
+  subtitle: 'Ideasta markkinoille 5 vaiheessa.'
   steps:
-    - phase: 'Phase 1'
-      title: 'Idea'
-      period: 'Week 1-2'
+    - phase: 'Vaihe 1'
+      title: 'Ideointi'
+      period: 'Viikko 1-2'
       items:
-        - 'Market research & competitor analysis'
-        - 'Target customer definition'
-        - 'Brand positioning workshop'
-        - 'Product line strategy'
-    - phase: 'Phase 2'
-      title: 'Design'
-      period: 'Week 3-6'
+        - 'Markkinatutkimus ja kilpailija-analyysi'
+        - 'Kohdeasiakkaan määrittely'
+        - 'Tuotemerkin positioinnin työpaja'
+        - 'Tuotevalikoiman strategia'
+    - phase: 'Vaihe 2'
+      title: 'Suunnittelu'
+      period: 'Viikko 3-6'
       items:
-        - 'Pool shape & graphic design'
-        - 'Color matching & material selection'
-        - 'Accessory specification'
-        - 'Packaging & label design'
-    - phase: 'Phase 3'
-      title: 'Prototype'
-      period: 'Week 7-10'
+        - 'Altaan muoto ja graafinen suunnittelu'
+        - 'Värien sovitus ja materiaalin valinta'
+        - 'Tarvikkeiden spesifikaatio'
+        - 'Pakkauksen ja etiketin suunnittelu'
+    - phase: 'Vaihe 3'
+      title: 'Prototyyppi'
+      period: 'Viikko 7-10'
       items:
-        - 'Sample production'
-        - 'Quality testing (pressure, seams, UV)'
-        - 'Design adjustments'
-        - 'Final approval'
-    - phase: 'Phase 4'
-      title: 'Production'
-      period: 'Week 11-14'
+        - 'Näytteen valmistus'
+        - 'Laadun testaus (paine, saumat, UV)'
+        - 'Suunnittelun muutokset'
+        - 'Lopullinen hyväksyntä'
+    - phase: 'Vaihe 4'
+      title: 'Tuotanto'
+      period: 'Viikko 11-14'
       items:
-        - 'Bulk manufacturing'
-        - 'QC inspection (per unit)'
-        - 'Sea freight / air freight'
-        - 'Customs clearance documents'
-    - phase: 'Phase 5'
-      title: 'Launch'
-      period: 'Week 15-16'
+        - 'Sarjatuotanto'
+        - 'Laadunvalvonta (yksikkökohtainen)'
+        - 'Merirahti / lentorahti'
+        - 'Tulliselvitysasiakirjat'
+    - phase: 'Vaihe 5'
+      title: 'Lanseeraus'
+      period: 'Viikko 15-16'
       items:
-        - 'Product photography'
-        - 'Website product feed'
-        - 'Marketing materials'
-        - 'Launch support'
+        - 'Tuotekuvaus'
+        - 'Verkkosivuston tuotesyöte'
+        - 'Markkinointimateriaalit'
+        - 'Lanseeraustuki'
 
 packages:
-  title: Startup Packages
-  subtitle: 'Packages designed for every stage of brand growth.'
+  title: Aloituspaketit
+  subtitle: 'Paketit, jotka on suunniteltu jokaiseen tuotemerkin kasvuvaiheeseen.'
   items:
-    - name: Starter Brand
-      tagline: 'From 100 units · 2 pool models'
+    - name: Aloitteleva tuotemerkki
+      tagline: 'Alkaen 100 yksiköstä · 2 allasmallia'
       features:
-        - 'Basic logo printing'
-        - 'Standard packaging'
-        - 'Email support'
-    - name: Growing Brand
-      tagline: '300-1,000 units · 3-5 pool models'
+        - 'Peruslogopainatus'
+        - 'Vakiopakkaus'
+        - 'Sähköpostituki'
+    - name: Kasvava tuotemerkki
+      tagline: '300–1 000 yksikköä · 3–5 allasmallia'
       features:
-        - 'Custom color + logo'
-        - 'Custom packaging'
-        - 'Product photos'
-        - 'Dedicated manager'
-    - name: Established Brand
-      tagline: '1,000+ units · Full product line'
+        - 'Räätälöity väri + logo'
+        - 'Räätälöity pakkaus'
+        - 'Tuotekuvat'
+        - 'Oma vastuuhenkilö'
+    - name: Vakiintunut tuotemerkki
+      tagline: '1 000+ yksikköä · Täysi tuotevalikoima'
       features:
-        - 'Full customization'
-        - 'Premium packaging'
-        - 'Marketing collateral'
-        - 'Priority production'
+        - 'Täysi räätälöinti'
+        - 'Premium-pakkaus'
+        - 'Markkinointimateriaalit'
+        - 'Etusijainen tuotanto'
 
 features:
-  title: Why Brands Choose OLagoon
-  subtitle: '10+ years of OEM experience, full certification, and flexible startup MOQs.'
+  title: Miksi tuotemerkit valitsevat OLagoonin
+  subtitle: 'Yli 10 vuotta OEM-kokemusta, täysi sertifiointi ja joustavat aloitus-MOQ:t.'
   items:
-    - title: '10+ Years OEM Experience'
-      description: 'Pools delivered to brands in 50+ countries since 2012.'
+    - title: 'Yli 10 vuotta OEM-kokemusta'
+      description: 'Altaita toimitettu tuotemerkeille yli 50 maassa vuodesta 2012.'
       icon: 'tabler:clock'
-    - title: 'Full Certification'
-      description: 'CE / ISO / UKCA / BSCI / REACH — all certified.'
+    - title: 'Täysi sertifiointi'
+      description: 'CE / ISO / UKCA / BSCI / REACH — kaikki sertifioitu.'
       icon: 'tabler:certificate'
-    - title: 'Tiered Lead Times'
-      description: 'Samples in 15–20 days; production in 8–16 weeks by volume.'
+    - title: 'Portaittaiset toimitusajat'
+      description: 'Näytteet 15–20 päivässä; tuotanto 8–16 viikossa määrästä riippuen.'
       icon: 'tabler:truck-delivery'
-    - title: 'Low MOQ'
-      description: 'From 100 units — flexible startup volumes.'
+    - title: 'Matala MOQ'
+      description: 'Alkaen 100 yksiköstä — joustavat aloitusmäärät.'
       icon: 'tabler:package'
-    - title: 'In-House Design'
-      description: 'Full design support from concept to final artwork.'
+    - title: 'Suunnittelu omassa talossa'
+      description: 'Täysi suunnittelutuki konseptista lopulliseen grafiikkaan.'
       icon: 'tabler:palette'
-    - title: 'Global Logistics'
-      description: 'Sea freight, air freight, and customs clearance support.'
+    - title: 'Globaali logistiikka'
+      description: 'Merirahti, lentorahti ja tulliselvitystuki.'
       icon: 'tabler:world'
 
 cta:
-  title: 'Ready to launch your brand?'
-  subtitle: 'Start your brand journey or download our OEM guide.'
+  title: 'Valmiina lanseeraamaan tuotemerkkisi?'
+  subtitle: 'Aloita tuotemerkkisi matka tai lataa OEM-oppaamme.'
   actions:
-    - text: 'Start Your Brand Journey'
+    - text: 'Aloita tuotemerkkisi matka'
       href: '/contact/?package=oem'
       variant: 'primary'
-    - text: 'Download OEM Guide'
+    - text: 'Lataa OEM-opas'
       href: '/resources/download-catalog/'
       variant: 'secondary'

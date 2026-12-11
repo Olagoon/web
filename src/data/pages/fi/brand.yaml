@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'OLagoon-brändi — allasinsinööriosaaminen ja kumppanuus | {SITE}'
+  description: 'OLagoon: ilmatäytteisten uima-altaiden brändi, joka tekee yhteistyötä vapaa-ajan brändien, jakelijoiden, uintiseurojen ja yritysten kanssa yhteisbrändättyjen kokoelmien, private labelin ja maakohtaisten jakeluohjelmien kautta.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'OLagoon-brändi'
+    - 'ilmatäytteisten uima-altaiden brändi'
+    - 'kiinalainen altaiden valmistaja'
 hero:
-  tagline: Brand
+  tagline: Brändi
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Valtameren suorituskykyä jokaiselle surffaajalle
+  cta: Tutustu varusteisiin →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Tutustu altaisiin
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Positio
+  subtitle: Valtameren suorituskykyä jokaiselle surffaajalle
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Tuotteet
+  cta: Kaikki tuotteet →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: Maailmanlaajuinen
+  title: 'Saatavilla {count} alueella'
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: Sosiaalinen
+  title: Mitä surffaajat lukevat
+  read_guide: Lue opas →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Aloita valtamerimatkasi
+  subtitle: Jokainen tuote CE-sertifioitu. Takuun kattama. Suunniteltu todellisiin pihoihin.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: 'Tietoa: {BRAND}'

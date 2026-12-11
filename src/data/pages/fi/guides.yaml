@@ -1,26 +1,26 @@
 meta:
-  title: 'pool Guides — Buy, Choose, Practice | {SITE}'
-  description: 'OLagoon pool guides: how to buy, choose, and set up inflatable pools. Sizing, materials, and expert tips for beginners and pros.'
+  title: 'allasoppaat — osta, valitse, harjoittele | {SITE}'
+  description: 'OLagoonin allasoppaat: miten ostat, valitset ja pystytät ilmatäytteisiä uima-altaita. Mitat, materiaalit ja asiantuntijavinkit aloittelijoille ja ammattilaisille.'
   keywords:
-    - 'pool buying guide'
-    - 'how to choose pool'
-    - 'pool sizing guide'
-    - 'inflatable pool tips'
+    - 'uima-altaan ostajan opas'
+    - 'miten valitset uima-altaan'
+    - 'uima-altaan mitoitusopas'
+    - 'ilmatäytteisen uima-altaan vinkit'
 hero:
-  tagline: Guides
-  title: New to pool?
-  subtitle: Practical guides to help you choose, use, and enjoy inflatable pools.
+  tagline: Oppaat
+  title: Ensimmäinen allas?
+  subtitle: Käytännön oppaat, jotka auttavat sinua valitsemaan, käyttämään ja nauttimaan ilmatäytteisistä uima-altaista.
 
 size_guide:
-  tagline: Size & Specs
-  title: Find the Right Size for Your Needs
-  desc: Compare pool dimensions, water capacity, and recommended uses. Whether you need a compact plunge, a family pool, or a grand swim lounge — our size guide helps you choose the right fit.
-  link_label: 'Full size guide with product specs →'
+  tagline: Mitat ja tekniset tiedot
+  title: Löydä tarpeisiisi sopiva koko
+  desc: Vertaile uima-altaiden mittoja, vesitilavuutta ja suositeltuja käyttötarkoituksia. Tarvitsetpa kompaktin plunge-altaan, perhealtaan tai suuren uimaloungen — koko-opaamme auttaa valitsemaan sopivan.
+  link_label: 'Täydellinen koko-opas tuotetiedot mukaan lukien →'
   link: /size-guide/
   cards:
-    - title: pools
-      desc: Choose size based on your household and intended use. Larger pools (3 m+) fit the whole family. Compact models (2 m) fit patios and small gardens.
-    - title: Large Family Pools
-      desc: Grand Lagoon (5 m × 2.5 m) for real lap swimming and full-family use. Always check your available space and water capacity.
-    - title: All-Around pools
-      desc: Choose size by household and use. Family Oasis (3 m × 2 m) balances play space and backyard footprint. Versatile for recreation and fitness.
+    - title: uima-altaat
+      desc: Valitse koko kotitaloutesi ja käyttötarkoituksesi mukaan. Suuremmat altaat (3 m+) mahtuvat koko perheelle. Kompaktimallit (2 m) sopivat terasseille ja pieneen pihaan.
+    - title: Suuret perhealtaat
+      desc: Grand Lagoon (5 m × 2,5 m) oikeaan uintiin ja koko perheen käyttöön. Tarkista aina käytettävissä oleva tila ja vesitilavuus.
+    - title: Monikäyttöiset altaat
+      desc: Valitse koko kotitalouden ja käytön mukaan. Family Oasis (3 m × 2 m) tasapainottaa leikkitilan ja pihan jalanjäljen. Sopii sekä virkistykseen että kuntoiluun.

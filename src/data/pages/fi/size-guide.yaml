@@ -1,60 +1,60 @@
 meta:
-  title: Size & Specs Guide — Drop-Stitch Inflatable Pools | {SITE}
-  description: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory. Find the right inflatable pool size for your backyard.
+  title: Koko- ja teknisten tietojen opas — drop stitch -ilmatäytteiset uima-altaat | {SITE}
+  description: Mitat, kapasiteetit ja suositellut käyttötarkoitukset jokaiselle OLagoonin altaalle ja tarvikkeelle. Löydä takapihallesi sopiva ilmatäytteisen altaan koko.
   keywords:
-    - inflatable pool size guide
-    - drop-stitch pool dimensions
-    - inflatable pool specs
-    - pool size chart
+    - ilmatäytteisen altaan kokojen opas
+    - drop stitch -altaan mitat
+    - ilmatäytteisen altaan tekniset tiedot
+    - altaan kokotaulukko
 hero:
-  title: Size & Specs Guide
-  subtitle: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory.
+  title: Koko- ja teknisten tietojen opas
+  subtitle: Mitat, kapasiteetit ja suositellut käyttötarkoitukset jokaiselle OLagoonin altaalle ja tarvikkeelle.
 categories:
-  pool: Drop-stitch inflatable pools with rigid 20 cm sit-on walls. Choose by backyard size, household, and how many people will swim.
-  accessory: Accessories and maintenance equipment to complement your OLagoon pool. Universal fit across all three pool models.
+  pool: Drop stitch -ilmatäytteiset altaat jäykillä 20 cm istuinseinillä. Valitse takapihan koon, talouden koon ja uimarien määrän mukaan.
+  accessory: Tarvikkeet ja hoitolaitteet OLagoon-altaasi täydentämiseen. Sopivat kaikkiin kolmeen allasmalliin.
 table:
   headers:
-    product: Product
-    length: Length
-    width: Width
-    weight: Weight
-    max_load: Capacity
-    best_for: Best For
+    product: Tuote
+    length: Pituus
+    width: Leveys
+    weight: Paino
+    max_load: Kapasiteetti
+    best_for: Paras käyttöön
 how_to_choose:
-  title: How to Choose the Right Size
+  title: Miten valita oikea koko
   cards:
-    - title: Measure Your Space
-      description: Allow at least 60 cm of clear walkway around the pool. The Compact Plunge fits most patios and decks; the Family Oasis needs a small lawn; the Grand Lagoon suits a large backyard.
-    - title: Count Your Swimmers
-      description: Two adults? The Compact Plunge. A family of four to six? The Family Oasis. Regular pool parties of eight or more? The Grand Lagoon.
-    - title: Check Your Ground
-      description: Any firm, level surface works — lawn, pavers, or a concrete pad. Lay the protective ground mat first and confirm decks are rated for a filled pool.
+    - title: Mittaa tilasi
+      description: Jätä altaan ympärille vähintään 60 cm vapaata käytävää. Compact Plunge sopii useimmille terasseille ja kansille; Family Oasis tarvitsee pienen nurmikon; Grand Lagoon sopii suurelle takapihalle.
+    - title: Laske uimarisi
+      description: Kaksi aikuista? Compact Plunge. Neljästä kuuteen hengen perhe? Family Oasis. Säännölliset allasjuhlat kahdeksalle tai useammalle? Grand Lagoon.
+    - title: Tarkista pohjasi
+      description: Sopii mikä tahansa luja, tasainen pinta — nurmikko, laatoitus tai betonialusta. Levitä suojamatto ensin ja varmista, että kannet on mitoitettu täytetyn altaan kuormalle.
 finder:
-  title: Find Your Pool
-  subtitle: Answer three quick questions and we will match you with the right pool.
-  q_experience: Who will use it?
-  exp_beginner: Adults only
-  exp_beginner_hint: Plunge, soak, and recovery
-  exp_intermediate: Family with kids
-  exp_intermediate_hint: Play and swim together
-  exp_advanced: Entertaining crowds
-  exp_advanced_hint: Parties and gatherings
-  q_use: How will you use your pool?
-  use_allaround: Cold plunge & recovery
-  use_touring: Family fun & kids play
-  use_yoga: Soaking & relaxation
-  use_fishing: Pool parties
-  use_performance: Fitness & exercise
-  use_family: Family & multi-person
-  use_kids: Kids & teens
-  q_weight: Backyard size
-  w_lt140: Small patio or deck
-  w_140_180: Small to mid lawn
-  w_180_230: Mid to large lawn
-  w_gt230: Large backyard
-  results_title: Your matches
-  results_hint: Select your swimmers, planned use, and backyard size to see your pool matches.
-  badge_best: Best Match
-  view_details: View details
-  start_over: Start over
-  compare_all: Compare all pools
+  title: Etsi altaasi
+  subtitle: Vastaa kolmeen nopeaan kysymykseen ja yhdistämme sinut oikeaan altaaseen.
+  q_experience: Kuka sitä käyttää?
+  exp_beginner: Vain aikuiset
+  exp_beginner_hint: Kylmäkylpy, kastuminen ja palautuminen
+  exp_intermediate: Perhe lapsineen
+  exp_intermediate_hint: Leikki ja uinti yhdessä
+  exp_advanced: Seurueiden viihdyttäminen
+  exp_advanced_hint: Juhlat ja tilaisuudet
+  q_use: Miten käytät allastasi?
+  use_allaround: Kylmäkylpy ja palautuminen
+  use_touring: Perheilo ja lasten leikit
+  use_yoga: Kylpeminen ja rentoutuminen
+  use_fishing: Allasjuhlat
+  use_performance: Kuntoilu ja liikunta
+  use_family: Perhe ja monikäyttö
+  use_kids: Lapset ja nuoret
+  q_weight: Takapihan koko
+  w_lt140: Pieni terassi tai kansi
+  w_140_180: Pieni tai keskikokoinen nurmikko
+  w_180_230: Keskikokoinen tai suuri nurmikko
+  w_gt230: Suuri takapiha
+  results_title: Sopivasi
+  results_hint: Valitse uimarisi, suunniteltu käyttö ja takapihan koko nähdäksesi sopivat altaat.
+  badge_best: Paras sopivuus
+  view_details: Näytä tiedot
+  start_over: Aloita alusta
+  compare_all: Vertaa kaikkia altaita
