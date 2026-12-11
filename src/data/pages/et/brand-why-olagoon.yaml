@@ -1,72 +1,72 @@
 meta:
-  title: 'Why OLagoon — 7 Reasons Global Brands Choose Us | {SITE}'
-  description: 'Why global brands choose OLagoon: CE and ISO certifications, flexible MOQ, custom molds, and 30-day lead times from a professional inflatable pools factory.'
+  title: 'Miks OLagoon — 7 põhjust, miks üleilmsed kaubamärgid meid valivad | {SITE}'
+  description: 'Miks üleilmsed kaubamärgid valivad OLagooni: CE- ja ISO-sertifikaadid, paindlik MOQ, kohandatud vormid ning 30-päevased täitmisajad professionaalsest täispuhutavate basseinide tehases.'
   keywords:
-    - 'why choose OLagoon'
-    - 'inflatable pools manufacturer'
-    - 'pool factory china'
-    - 'inflatable pool supplier'
+    - 'miks valida OLagoon'
+    - 'täispuhutavate basseinide tootja'
+    - 'basseinitehas hiinas'
+    - 'täispuhutavate basseinide tarnija'
 hero:
-  tagline: Why OLagoon
-  title: 'Seven Reasons Why Global Brands<br />Choose OLagoon'
-  subtitle: 'Not all manufacturers are created equal. Here is what makes OLagoon the preferred partner for distributors, brands, and operators worldwide.'
+  tagline: Miks OLagoon
+  title: 'Seitse põhjust, miks üleilmsed kaubamärgid<br />valivad OLagooni'
+  subtitle: 'Kõik tootjad pole võrdsed. Siin on see, mis teeb OLagoonist eelistatud partneri levitajatele, kaubamärkidele ja operaatoritele üle kogu maailma.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-    alt: OLagoon manufacturing quality and expertise
+    alt: OLagooni tootmise kvaliteet ja ekspertiis
 stats:
-  title: Trust in Numbers
+  title: Usaldus arvudes
   stats:
-    - title: Years in Business
-      amount: Since 2012
-    - title: Pools Built
-      amount: 15,000+
-    - title: Repeat Customers
+    - title: Aastaid tegutsemist
+      amount: Alates 2012
+    - title: Basseine ehitatud
+      amount: '15 000+'
+    - title: Korduvkliendid
       amount: '85%'
-    - title: Warranty Claims
+    - title: Garantiinõuded
       amount: '<2%'
 features3_reasons:
-  tagline: Why Choose OLagoon
-  title: 'Seven Reasons to Partner With Us'
+  tagline: Miks valida OLagoon
+  title: Seitse põhjust meiega partneriks hakata
   isBeforeContent: false
   columns: 3
   items:
-    - title: '1. Real Manufacturing, Not Trading'
-      description: 'We own and operate a 12,000 m² factory. When you partner with OLagoon, you work directly with the people who design, engineer, and build your products — no middlemen.'
+    - title: '1. Tõeline tootmine, mitte vahendus'
+      description: 'Me omame ja juhime 12 000 m² tehas. Kui teed OLagooniga partnerluse, töötad otse nendega, kes sinu tooteid projekteerivad, konstrueerivad ja ehitavad — ilma vahendajateta.'
       icon: tabler:building-factory
-    - title: '2. Engineering-Led Approach'
-      description: 'Our design process starts with the use case, not the product category. We optimize wall structure, material selection, and configuration for how the pool will actually be used.'
+    - title: '2. Inseneritööl põhinev lähenemine'
+      description: 'Meie disainiprotsess algab kasutusjuhuga, mitte tootekategooriaga. Optimeerime seinakonstruktsiooni, materjalivaliku ja konfiguratsiooni selle järgi, kuidas basseini tegelikult kasutatakse.'
       icon: tabler:engine
-    - title: '3. Certified Quality'
-      description: 'CE certified, ISO quality system, BSCI compliant, REACH compliant, USCG approved. Every product meets international standards — not just claims.'
+    - title: '3. Sertifitseeritud kvaliteet'
+      description: 'CE-sertifitseeritud, ISO kvaliteedisüsteem, BSCI-vastavus, REACH-vastavus, USCG heakskiit. Iga toode vastab rahvusvahelistele standarditele — mitte ainult lubadustele.'
       icon: tabler:certificate
-    - title: '4. Flexible Co-Branding'
-      description: 'Seam-band colors, wall layout, branding, packaging — we customize to your specifications. No minimum order pressure. Start with a prototype, scale with confidence.'
+    - title: '4. Paindlik kaasbrändimine'
+      description: 'Õmblusvööde värvid, seinte paigutus, brändimine, pakend — kohandame kõik sinu spetsifikatsioonidele. Pole minimaalse tellimuse survet. Alusta prototüübist, kasva kindlusega.'
       icon: tabler:adjustments
-    - title: '5. Global Logistics'
-      description: 'US warehouse in California, direct shipping from Qingdao, air freight for urgent orders. We handle customs paperwork and documentation.'
+    - title: '5. Üleilmne logistika'
+      description: 'USA ladu Californias, otsetarned Qingdaost, õhutransport kiiretellimuste jaoks. Hoolitseme tollipaberite ja dokumentatsiooni eest.'
       icon: tabler:truck-delivery
-    - title: '6. Lifetime Support'
-      description: 'We support every pool generation we have built. Genuine spare parts, technical advice, repair guidance — our team is available when you need us.'
+    - title: '6. Eluaegne tugi'
+      description: 'Toetame iga basseinipõlve, mille oleme ehitanud. Originaal varuosad, tehniline nõu, remondijuhised — meie meeskond on saadaval, kui meid vaja on.'
       icon: tabler:lifebuoy
-    - title: '7. Honest Specifications'
-      description: 'Real load ratings, real dimensions, real weight. No marketing inflation. What we publish is what you get — verified by independent testing.'
+    - title: '7. Ausad spetsifikatsioonid'
+      description: 'Tegelikud koormushinnangud, tegelikud mõõdud, tegelik kaal. Pole turunduse paisutust. See, mida avaldame, on see, mida saad — kontrollitud sõltumatu testimisega.'
       icon: tabler:ruler-measure
 testimonials:
-  tagline: Trusted by Brands Worldwide
-  title: What Our Partners Say
+  tagline: 'Kaubamärkide usaldus üle kogu maailma'
+  title: 'Mida meie partnerid ütlevad'
   items:
-    - content: 'We have worked with several manufacturers in China, but OLagoon stands out for their engineering support and consistent quality. They treat our brand as their own.'
-      name: '— Co-Brand Partner, European Leisure Brand'
-    - content: 'Their pools have been in service with our fleet for over 5 years. Minimal maintenance, excellent UV resistance. The 5-year warranty gives us confidence.'
-      name: '— Fleet Operator, Middle East Resort Group'
-    - content: 'The OLagoon team helped us develop a custom pools design from concept to production in 90 days. The quality exceeded our expectations.'
-      name: '— Distributor, Australian Watersports'
+    - content: 'Oleme töötanud mitme tootjaga Hiinas, kuid OLagoon eristub oma inseneritoe ja järjekindla kvaliteedi poolest. Nad kohtlevad meie kaubamärki nagu omaenda.'
+      name: '— Kaasbrändipartner, Euroopa vabaajakaubamärk'
+    - content: 'Nende basseinid on olnud meie pargis kasutuses üle 5 aasta. Minimaalne hooldus, suurepärane UV-kindlus. 5-aastane garantii annab meile kindlustunde.'
+      name: '— Pargi operaator, Lähis-Ida kuurordigrupp'
+    - content: 'OLagooni meeskond aitas meil arendada kohandatud basseinidisaini kontseptsioonist tootmiseni 90 päevaga. Kvaliteet ületas meie ootusi.'
+      name: '— Levitaja, Austraalia veespordiettevõte'
 cta:
-  title: 'Ready to experience the difference?'
-  subtitle: 'Contact our team to discuss your project. No commitment required — just honest advice about manufacturing.'
+  title: 'Valmis kogema erinevust?'
+  subtitle: 'Võta ühendust meie meeskonnaga, et arutada oma projekti. Kohustust pole vaja — lihtsalt aus nõuanne tootmise kohta.'
   actions:
     - variant: primary
-      text: Talk to our team
+      text: Räägi meie meeskonnaga
       href: /contact/
-    - text: Download product catalog
+    - text: Laadi tootekataloog alla
       href: /resources/download-catalog/

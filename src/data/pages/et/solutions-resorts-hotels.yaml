@@ -1,116 +1,116 @@
 meta:
-  title: 'Resort & Hotel Pool Supplier | Resort Pool Programs | {SITE}'
-  description: 'Resort pool supplier for hotels and resorts worldwide. Commercial-grade drop-stitch pool packages, custom branding, staff training, and guest-ready installation in a single day.'
+  title: 'Kuurordite ja hotellide basseinitarnija | kuurordi basseiniprogrammid | {SITE}'
+  description: 'Kuurordite basseinitarnija hotellidele ja kuurortidele kogu maailmas. Kommertstaseme drop-stitch basseinipaketid, kohandatud brändimine, personali koolitus ja külastajatele-valmis paigaldus ühe päevaga.'
 
 hero:
-  tagline: Resorts & Hotels
-  title: 'Turn Your Lawn Into a Guest Magnet<br />With Premium Pool Programs'
-  subtitle: 'OLagoon equips resorts worldwide with commercial-grade drop-stitch pools — from 2-pool boutique packages to 6+ pool flagship programs. Custom branding, staff training, and replacement parts included.'
+  tagline: Kuurordid ja hotellid
+  title: 'Muuda oma muru külaliste magnetiks<br />tippklassi basseiniprogrammidega'
+  subtitle: 'OLagoon varustab kuurorte kogu maailmas kommertstaseme drop-stitch basseinidega — alates 2-basseinilistest butiikpaketidest kuni 6+ basseiniliste lippšifiprogrammideni. Kohandatud brändimine, personali koolitus ja varuosad kuuluvad hulka.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Resort guests enjoying a drop-stitch pool on the lawn
+    alt: Kuurordi külalised nautimas drop-stitch basseini murul
 
 roi_section:
-  title: 'The Resort Pool Amenity Model'
-  subtitle: 'How resorts add guest-ready pool experiences in a single season — without permanent construction.'
+  title: 'Kuurordi basseiniameniteedi mudel'
+  subtitle: 'Kuidas lisavad kuurordid külalistele-valmis basseinielamused ühe hooajaga — ilma püsiehituseta.'
   metrics:
-    - metric: '1 Day'
-      label: Installation Time
-      detail: A complete pool zone set up in a day — no construction; permits vary by jurisdiction
-    - metric: '90% Less'
-      label: vs In-Ground Construction
-      detail: Typical investment compared with a permanent pool build
+    - metric: '1 päev'
+      label: Paigaldusaeg
+      detail: Täielik basseinitsoon püstitatud ühe päevaga — ilma ehituseta; load sõltuvad jurisdiktsioonist
+    - metric: '90% vähem'
+      label: vs maasse ehitatud bassein
+      detail: Tüüpiline investeering võrrelduna püsi basseini ehitusega
     - metric: '20 cm'
-      label: Sit-On Walls
-      detail: Shallow, supervision-friendly water depth for families
+      label: Istumisseinad
+      detail: Madal, järelevalvet võimaldav veesügavus peredele
     - metric: '48h'
-      label: Parts Dispatch
-      detail: Replacement parts shipped worldwide within 48 hours
+      label: Varuosade saatmine
+      detail: Varuosad saadetakse kogu maailmas 48 tunni jooksul
 
 packages:
-  title: Resort Package System
-  subtitle: 'Choose the package that fits your guest capacity and season length. All packages include a 2-year warranty and CE certification.'
+  title: Kuurordi paketisüsteem
+  subtitle: 'Vali pakett, mis sobib sinu külalistearvu ja hooaja pikkusega. Kõikides pakettides on 2-aastane garantii ja CE-sertifitseerimine.'
   items:
-    - name: Starter Package
-      tagline: 'For boutique resorts and cabin parks'
+    - name: Algpakett
+      tagline: 'Butiikkuurortidele ja majakeparkidele'
       features:
-        - '2 pools (Family Oasis 3 m × 2 m)'
-        - '2 sand-filter pump systems'
-        - 'Thermal covers + ground mats'
-        - 'Entry steps for easy access'
-        - 'Custom logo print on every pool'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $30K–$45K per season'
-      cta_text: 'Get Starter Package'
-    - name: Premium Package
-      tagline: 'For family resorts, 50-100 guests/day'
+        - '2 basseini (Family Oasis 3 m × 2 m)'
+        - '2 liivafiltripumbasüsteemi'
+        - 'Soojuskaaned + kaitsemattid'
+        - 'Sisenemisastmed lihtsamaks ligipääsuks'
+        - 'Kohandatud logotrükk igal basseinil'
+        - '2-aastane garantii + CE-sertifitseeritud'
+      revenue: 'Täielik programm alates 30 000 – 45 000 $ hooaja kohta'
+      cta_text: 'Saa algpakett'
+    - name: Premium-pakett
+      tagline: 'Perekuurortidele, 50-100 külalist/päevas'
       features:
-        - '4 pools (Family Oasis + Grand Lagoon flagship)'
-        - '4 sand-filter pump systems'
-        - 'Complete accessory sets (covers, mats, steps)'
-        - 'Full custom branding on every pool'
-        - 'Staff training session (online)'
-        - '48-hour replacement parts dispatch'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $45K–$70K per season'
+        - '4 basseini (Family Oasis + Grand Lagoon lippšiff)'
+        - '4 liivafiltripumbasüsteemi'
+        - 'Täielikud tarvikukomplektid (kaaned, matid, astmed)'
+        - 'Täielik kohandatud brändimine igal basseinil'
+        - 'Personali koolitussessioon (veebis)'
+        - 'Varuosade saatmine 48 tunni jooksul'
+        - '2-aastane garantii + CE-sertifitseeritud'
+      revenue: 'Täielik programm alates 45 000 – 70 000 $ hooaja kohta'
       popular: true
-      cta_text: 'Get Premium Package'
-    - name: Flagship Package
-      tagline: 'For large resorts & resort groups'
+      cta_text: 'Saa premium-pakett'
+    - name: Lippšifipakett
+      tagline: 'Suurtele kuurortidele ja kuurordigruppidele'
       features:
-        - '6+ pools including the Grand Lagoon flagship'
-        - 'Complete accessory sets (pumps, covers, mats, steps)'
-        - 'On-site staff training (2 days)'
-        - 'Dedicated account manager'
-        - 'Priority replacement parts (24h dispatch)'
-        - 'Full custom branding across the fleet'
-        - 'Marketing photo & video package'
-        - '2-year warranty + CE certified'
-      revenue: 'Custom programs from $70K per season'
-      cta_text: 'Get Flagship Package'
+        - '6+ basseini, sealhulgas Grand Lagoon lippšiff'
+        - 'Täielikud tarvikukomplektid (pumbad, kaaned, matid, astmed)'
+        - 'Personali koolitus kohapeal (2 päeva)'
+        - 'Pühendunud kontohaldur'
+        - 'Prioriteetsed varuosad (saatmine 24h jooksul)'
+        - 'Täielik kohandatud brändimine kogu autopargis'
+        - 'Turunduse foto- ja videopakett'
+        - '2-aastane garantii + CE-sertifitseeritud'
+      revenue: 'Kohandatud programmid alates 70 000 $ hooaja kohta'
+      cta_text: 'Saa lippšifipakett'
 
 case_study:
-  quote: 'Two pools, one morning of setup, zero construction permits. By the first weekend our lawn had become the most photographed spot at the resort.'
-  author: 'General Manager'
-  location: 'Lakeside family resort, Minnesota, USA'
+  quote: 'Kaks basseini, üks hommik paigaldust, null ehitusluba. Esimeseks nädalavahenduseks oli meie muru saanud kuurordi kõige rohkem fotografeeritud kohaks.'
+  author: 'Tegevjuht'
+  location: 'Järveäärne perekuurort, Minnesota, USA'
   results:
-    - label: 'Setup Time'
-      value: '1 Morning'
-    - label: 'Investment vs In-Ground'
+    - label: 'Paigaldusaeg'
+      value: '1 hommik'
+    - label: 'Investeering vs maasse ehitatud'
       value: '-90%'
-    - label: 'Warranty'
-      value: '2 Years'
+    - label: 'Garantii'
+      value: '2 aastat'
 
 features:
-  title: Why Resorts Choose OLagoon
-  subtitle: 'Commercial-grade durability, global logistics, and a partner who understands hospitality.'
+  title: Miks kuurordid valivad OLagooni
+  subtitle: 'Kommertstaseme vastupidavus, globaalne logistika ja partner, kes mõistab külalislahkust.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Every pool is cycle-tested to survive season after season of daily guest use.'
+    - title: '500+ rentimistsüklit'
+      description: 'Iga bassein on tsüklitestitud, et vastu pidada hooajast hooajani kestvale igapäevasele külaliskasutusele.'
       icon: 'tabler:shield-check'
-    - title: '48h Parts Dispatch'
-      description: 'Replacement parts shipped within 48 hours — your guest experience never waits.'
+    - title: 'Varuosade saatmine 48h'
+      description: 'Varuosad saadetakse 48 tunni jooksul — sinu külaliskogemus ei oota kunagi.'
       icon: 'tabler:truck-delivery'
-    - title: 'Custom Branding'
-      description: 'Match your resort identity with custom colors and logo on every pool.'
+    - title: 'Kohandatud brändimine'
+      description: 'Sobita oma kuurordi identiteediga kohandatud värvid ja logo igal basseinil.'
       icon: 'tabler:palette'
-    - title: 'Staff Training'
-      description: 'Online and on-site training on setup, water care, and supervision for your activities team.'
+    - title: 'Personali koolitus'
+      description: 'Veebi- ja kohapealne koolitus paigalduse, veahoolduse ja järelevalve osas sinu tegevusmeeskonnale.'
       icon: 'tabler:school'
-    - title: 'Global Logistics'
-      description: 'Shipping to 50+ countries with consolidated freight options.'
+    - title: 'Globaalne logistika'
+      description: 'Saatmine 50+ riiki koos konsolideeritud veovalikutega.'
       icon: 'tabler:world'
-    - title: 'CE Certified'
-      description: 'Every pool CE-marked, REACH-compliant, and built in an ISO 9001:2015 factory.'
+    - title: 'CE-sertifitseeritud'
+      description: 'Iga bassein CE-märgisega, REACHi-nõuetele vastav ja toodetud ISO 9001:2015 tehases.'
       icon: 'tabler:certificate'
 
 cta:
-  title: 'Ready to turn your lawn into a guest magnet?'
-  subtitle: 'Get your resort package quote or download our complete resort catalog.'
+  title: 'Valmis muutma oma muru külaliste magnetiks?'
+  subtitle: 'Saa oma kuurordipaketi hinnapakkumine või laadi alla meie täielik kuurordikataloog.'
   actions:
-    - text: 'Get Resort Package'
+    - text: 'Saa kuurordipakett'
       href: '/contact/?package=resort'
       variant: 'primary'
-    - text: 'Download Resort Catalog'
+    - text: 'Laadi alla kuurordikataloog'
       href: '/resources/download-catalog/'
       variant: 'secondary'

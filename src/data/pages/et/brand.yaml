@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'OLagooni kaubamärk — basseinide inseneritöö ja partnerlus | {SITE}'
+  description: 'OLagoon: täispuhutavate basseinide kaubamärk, kes teeb koostööd vabaajakaubamärkide, levitajate, ujumisklubide ja ettevõtetega kaasbränditud kollektsioonide, privaatmärgi ning riikide levitamisprogrammide kaudu.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'OLagooni kaubamärk'
+    - 'täispuhutavate basseinide kaubamärk'
+    - 'hiina basseinitootja'
 hero:
-  tagline: Brand
+  tagline: Kaubamärk
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Ookeani jõudlus igale surfajale
+  cta: Avasta varustus →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Avasta basseinid
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Positsioon
+  subtitle: Ookeani jõudlus igale surfajale
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Tooted
+  cta: Kõik tooted →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: Üleilmne
+  title: Saadaval {count} piirkonnas
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: Sotsiaalne
+  title: Mida surfajad loevad
+  read_guide: Loe juhendit →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Alusta oma ookeanireisi
+  subtitle: Iga toode CE-sertifitseeritud. Garantiiga kaetud. Projekteeritud tegelike tagaaedade jaoks.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: 'Teave: {BRAND}'

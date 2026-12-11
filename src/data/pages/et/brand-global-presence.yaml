@@ -1,86 +1,86 @@
 meta:
-  title: 'Global Presence — pool Manufacturer Serving 50+ Countries | {SITE}'
-  description: 'OLagoon exports inflatable pools to 50+ countries across every continent. Professional manufacturer and supplier for brands, distributors, and fleets.'
+  title: 'Üleilmne kohalolek — basseinide tootja, kes teenindab üle 50 riigi | {SITE}'
+  description: 'OLagoon ekspordib täispuhutavaid basseine üle 50 riiki igal kontinendil. Professionaalne tootja ja tarnija kaubamärkidele, levitajatele ja parkidele.'
   keywords:
-    - 'global pool manufacturer'
-    - 'inflatable pool exporter'
-    - 'pool factory china'
-    - 'professional pool supplier'
+    - 'üleilmne basseinitootja'
+    - 'täispuhutavate basseinide eksportija'
+    - 'basseinitehas hiinas'
+    - 'professionaalne basseinitarnija'
 hero:
-  tagline: Global Presence
-  title: 'Serving 50+ Countries<br />Across Every Continent'
-  subtitle: 'From European resort operators to Australian outdoor retailers to Middle East hospitality groups — OLagoon pools are in backyards worldwide.'
+  tagline: Üleilmne kohalolek
+  title: 'Teenindame üle 50 riiki<br />igal kontinendil'
+  subtitle: 'Alates Euroopa kuurordioperaatoritest kuni Austraalia välitingimuste jaemüüjate ja Lähis-Ida hotelligruppideni — OLagooni basseinid asuvad tagaaedades üle kogu maailma.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global pool manufacturing and distribution
+    alt: OLagooni üleilmne basseinide tootmine ja levitamine
 stats:
-  title: Global Reach
+  title: Üleilmne ulatus
   stats:
-    - title: Countries
+    - title: Riike
       amount: '50+'
-    - title: Export Markets
-      amount: Europe, Americas, Asia, Middle East, Oceania
-    - title: Production
-      amount: Qingdao, China
-    - title: US Warehouse
+    - title: Eksporditurgud
+      amount: Euroopa, Ameerika, Aasia, Lähis-Ida, Okeaania
+    - title: Tootmine
+      amount: Qingdao, Hiina
+    - title: USA ladu
       amount: Montclair, CA
 features3_markets:
-  tagline: Key Markets
-  title: 'Regional Expertise<br />for Local Requirements'
-  subtitle: 'We understand that different markets have different regulatory requirements, preferences, and use cases.'
+  tagline: Peamised turgud
+  title: 'Piirkondlik ekspertiis<br />kohalike nõuete jaoks'
+  subtitle: 'Mõistame, et erinevatel turgudel on erinevad regulatoorsed nõuded, eelistused ja kasutusjuhud.'
   isBeforeContent: false
   columns: 4
   items:
-    - title: Europe & UK
-      description: 'CE-certified products. Strong demand for pools across EU markets. UK distributors appreciate our quick turnaround.'
+    - title: Euroopa ja Suurbritannia
+      description: 'CE-sertifitseeritud tooted. Tugev nõudlus basseinide järele kogu EL-i turgudel. Suurbritannia levitajad hindavad meie kiiret tellimuste täitmist.'
       icon: tabler:map-pin
-    - title: North America
-      description: 'ASTM F2666 compliant manufacturing. US warehouse in Montclair, CA for fast West Coast delivery. Growing demand for family, resort, and recreational pools.'
+    - title: Põhja-Ameerika
+      description: 'ASTM F2666 nõuetele vastav tootmine. USA ladu Montclairis, CA-s kiireks Lääneranniku tarneks. Kasvav nõudlus pere-, kuurordi- ja puhkebasseinide järele.'
       icon: tabler:map-pin
-    - title: Australia & Oceania
-      description: 'Strong market for pools and pool accessories. Australian distributors value our UV-resistant PVC construction in harsh sun conditions. Quick shipping from our Asia facility.'
+    - title: Austraalia ja Okeaania
+      description: 'Tugev turg basseinide ja basseiutarvikute jaoks. Austraalia levitajad väärtustavad meie UV-kindlat PVC-konstruktsiooni karmides päikesetingimustes. Kiire tarnimine meie Aasia tehasest.'
       icon: tabler:map-pin
-    - title: Middle East
-      description: 'Growing demand for premium backyard pools. Our commercial-grade pools are popular with resorts, schools, and rental centers. Custom configurations for high-temperature environments.'
+    - title: Lähis-Ida
+      description: 'Kasvav nõudlus preemium tagaaia basseinide järele. Meie kommertsklassi basseinid on populaarsed kuurortide, koolide ja rendikeskuste seas. Kohandatud konfiguratsioonid kõrgetemperatuurilisteks keskkondadeks.'
       icon: tabler:map-pin
 features3_distribution:
-  tagline: Distribution Network
-  title: 'Partnering with Distributors<br />Worldwide'
-  subtitle: 'We work with established pool equipment distributors, leisure brands, and institutional procurement agencies.'
+  tagline: Levitusvõrgustik
+  title: 'Koostöö levitajatega<br />kogu maailmas'
+  subtitle: 'Me teeme koostööd tuntud basseinivarustuse levitajate, vabaajakaubamärkide ja institutsiooniliste hankeasutustega.'
   isBeforeContent: false
   columns: 3
   items:
-    - title: Co-Brand Programs
-      description: 'Private label manufacturing for global leisure brands. We handle everything from design to production to drop-shipping.'
+    - title: Kaasbrändi programmid
+      description: 'Privaatmärgi tootmine üleilmsetele vabaajakaubamärkidele. Hoolitseme kõige eest — alates disainist kuni tootmise ja dropshippinguni.'
       icon: tabler:building
-    - title: Distributor Network
-      description: 'Authorized distributors in 20+ countries carry stock and provide local support. New distributor inquiries welcome.'
+    - title: Levitajate võrgustik
+      description: 'Volitatud levitajad üle 20 riigis hoiavad lattu ja pakuvad kohalikku tuge. Uued levitajate päringud on teretulnud.'
       icon: tabler:users
-    - title: Government & Institutional
-      description: 'Direct supply to resorts, training academies, and institutional procurement programs. Compliance with institutional procurement requirements.'
+    - title: Valitsus ja institutsioonid
+      description: 'Otsetarned kuurortidele, koolitusakadeemiatele ja institutsioonilistele hankeprogrammidele. Vastavus institutsioonilistele hankenõuetele.'
       icon: tabler:building-community
 steps2_logistics:
-  title: 'Global Logistics & Support'
-  subtitle: 'From factory to destination — we manage the entire supply chain.'
+  title: 'Üleilmne logistika ja tugi'
+  subtitle: 'Tehasest sihtpunkti — haldame kogu tarneahelat.'
   items:
-    - title: Shipping Options
-      description: 'Sea freight (FOB Qingdao), air freight for urgent orders, and express courier for samples and spare parts.'
+    - title: Veovalikud
+      description: 'Meretransport (FOB Qingdao), õhutransport kiiretellimuste jaoks ning ekspresskuller proovide ja varuosade jaoks.'
       icon: tabler:truck-delivery
-    - title: US Warehouse
-      description: 'Stock held in Montclair, CA for fast delivery across North America. West Coast: 2-3 days, Central: 3-4 days, East Coast: 4-5 days.'
+    - title: USA ladu
+      description: 'Ladu Montclairis, CA-s kiireks tarnimiseks kogu Põhja-Ameerikas. Läänerannik: 2-3 päeva, keskpiirkond: 3-4 päeva, idarannik: 4-5 päeva.'
       icon: tabler:building-warehouse
-    - title: Spare Parts
-      description: 'Genuine OLagoon spare parts and consumables stocked year-round. Common parts ship within 24 hours.'
+    - title: Varuosad
+      description: 'Originaal OLagooni varuosad ja tarbekaubad laos aasta läbi. Levinud osad saadetakse 24 tunni jooksul.'
       icon: tabler:package
-    - title: Technical Support
-      description: 'Direct line to our engineering team for technical questions, repair advice, and replacement-part support. We support every pool generation we have built.'
+    - title: Tehniline tugi
+      description: 'Otseliin meie inseneride tehniliste küsimuste, remondinõu ja varuosade toe jaoks. Toetame iga basseinipõlve, mille oleme ehitanud.'
       icon: tabler:headset
 cta:
-  title: 'Want to become a distributor?'
-  subtitle: 'We are actively expanding our distribution network. Contact our export team to discuss partnership opportunities.'
+  title: 'Tahad saada levitajaks?'
+  subtitle: 'Laiendame aktiivselt oma levitusvõrgustikku. Võta ühendust meie ekspordimeeskonnaga, et arutada partnerlusvõimalusi.'
   actions:
     - variant: primary
-      text: Partnership inquiry
+      text: Partnerluse päring
       href: /contact/
-    - text: View our product range
+    - text: Vaata meie tootevalikut
       href: /products/

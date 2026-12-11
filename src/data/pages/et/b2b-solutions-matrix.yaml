@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'B2B-klientide lahenduste maatriks | {SITE}'
+  description: 'Täielik OLagooni B2B-klientide lahenduste maatriks, hõlmates 12 klienditüüpi — alates välitingimuste idufirmade asutajatest kuni suvelaagrite operaatoriteni.'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: B2B-klientide lahendused
+  title: '12 B2B-lahendust,<br />sinu ettevõtte jaoks'
+  subtitle: 'Alates idufirmade asutajatest kuni üleilmsete levitajateni — leia täpne OLagooni lahendus, mis on loodud sinu ärimudeli, valdkonna ja eesmärkide jaoks.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: OLagooni tehas ja tootmisrajatis
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: Klientide lahenduste maatriks
+  subtitle: Iga klienditüüp, nende põhivajadus ja neile loodud OLagooni lahenduse lehekülg.
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: Välitingimuste idufirma asutaja
+      need: Kaubamärgi loomine
+      solutionPage: Ehita oma basseinikaubamärk
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: Olemasoleva välisbrändi juht
+      need: Välisbrändi laienemine
+      solutionPage: Laienda välisbrändi portfelli
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: E-kaubanduse ettevõtja
+      need: E-kaubanduse kasv
+      solutionPage: E-kaubanduse basseinibrändi arendus
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: Heaolu- ja spaoperaator
+      need: Heaoluprogrammid
+      solutionPage: Heaolu- ja spa basseiniprogramm
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: Rendi- ja ürituste operaator
+      need: Rendioperaatsioonid
+      solutionPage: Vastupidav basseini rendipark
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: Kuurordi ja hotelli operaator
+      need: Külaliste mugavused
+      solutionPage: Kuurordi basseinipakett
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: Ujumiskool ja veeprogramm
+      need: Koolitus ja haridus
+      solutionPage: Ujumiskooli basseiniprogramm
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: Luksusvilla ja puhkemaja rendi operaator
+      need: Preemium külaliskogemus
+      solutionPage: Luksusvilla basseinipakett
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: Jaeketi ostja
+      need: Jaemüügikanal
+      solutionPage: Jaemüügi privaatmärgi programm
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: Piirkondlik levitaja ja tarneahela partner
+      need: Piirkondlik levitamine
+      solutionPage: Piirkondlik OEM- ja tarneahela partner
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: Ettevõtte ürituste ja aktivatsioonide agentuur
+      need: Ettevõtte üritused
+      solutionPage: Ettevõtte ürituse basseinipakett
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: Suvelaagri ja noorteprogrammi operaator
+      need: Noorteprogrammid
+      solutionPage: Suvelaagri basseinipakett
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: Pole kindel, milline lahendus sobib sinu ettevõttele?
+  subtitle: Kirjelda oma projekt meie B2B-meeskonnale ja soovitame õige konfiguratsiooni ning hinnad.
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: Räägi meie B2B-meeskonnaga
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: Laadi kataloog alla
       href: /resources/download-catalog/

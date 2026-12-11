@@ -1,175 +1,175 @@
 meta:
-  title: 'Academy — Pool Care Guides & Learning Center | {SITE}'
-  description: 'OLagoon Academy: drop-stitch pool guides, setup tutorials, water care, safety essentials, and materials knowledge for pool owners and professionals.'
+  title: 'Akadeemia — basseinide hooldusjuhendid ja õppekeskus | {SITE}'
+  description: 'OLagooni Akadeemia: drop-stitch basseinide juhendid, paigaldusõpetused, veehooldus, ohutuse põhitõed ja materjaliteadmised basseiniomanikele ning professionaalidele.'
   keywords:
-    - 'drop stitch pool guide'
-    - 'inflatable pool setup'
-    - 'pool water care'
-    - 'pool safety essentials'
-    - 'pool maintenance'
+    - 'drop-stitch basseini juhend'
+    - 'täispuhutava basseini paigaldus'
+    - 'basseini veehooldus'
+    - 'basseini ohutuse alused'
+    - 'basseini hooldus'
 hero:
-  tagline: OLagoon Academy
-  title: Learning Center
-  subtitle: Guides and tutorials for every pool owner — from first setup to water care, safety, and seasonal maintenance
+  tagline: OLagooni Akadeemia
+  title: Õppekeskus
+  subtitle: Juhendid ja õpetused igale basseiniomanikule — alates esimesest paigaldusest kuni veehoolduse, ohutuse ja hooajalise hoolduseni
 
 categories:
-  - level: Getting Started
+  - level: Alustamine
     color: from-green-500 to-emerald-600
     badge: bg-green-100 text-green-700
     guides:
-      - title: Choosing Your Pool
-        desc: Size, capacity, and placement — how to pick the right drop-stitch pool for your backyard and family.
+      - title: Oma basseini valik
+        desc: 'Suurus, mahutavus ja asukoht — kuidas valida õige drop-stitch bassein oma tagaaia ja pere jaoks.'
         slug: choosing-a-drop-stitch-pool
-      - title: First Setup
-        desc: Unbox, inflate, fill, and swim — a complete walkthrough of your first pool setup in under 30 minutes.
+      - title: Esimene paigaldus
+        desc: 'Paki lahti, täida õhuga, täida veega ja uju — oma esimese basseini paigalduse täielik juhend vähem kui pooles tunnis.'
         slug: pool-setup-guide
-      - title: Pool Safety Essentials
-        desc: Supervision rules, entry and exit practice, barrier placement, and everyday water safety habits.
+      - title: Basseini ohutuse põhitõed
+        desc: Järelevalvereeglid, sisenemise ja väljumise harjutused, tõkete paigutus ning igapäevased veeturvalisuse harjumused.
         slug: pool-safety-essentials
-  - level: Water Care
+  - level: Veehooldus
     color: from-blue-500 to-indigo-600
     badge: bg-blue-100 text-blue-700
     guides:
-      - title: Water Care Basics
-        desc: Filtration schedules, sanitizer levels, and testing routines for clear, healthy pool water all season.
+      - title: Veehoolduse alused
+        desc: Filtreerimisajakavad, desinfitseerimistasemed ja testimisrutiinid selge, tervisliku basseinivee jaoks kogu hooaja vältel.
         slug: pool-water-care
-      - title: Filtration & Circulation
-        desc: How your sand filter pump works, when to backwash, and how to keep water circulating efficiently.
+      - title: Filtreerimine ja ringlus
+        desc: Kuidas töötab sinu liivafiltripump, millal teha tagasiloputust ning kuidas hoida vesi tõhusalt ringi liikumas.
         slug: pool-water-care
-      - title: Preventing Algae & Cloudiness
-        desc: Troubleshooting green or cloudy water — causes, quick fixes, and prevention routines.
+      - title: Vetikate ja hägususe ennetamine
+        desc: 'Rohelise või häguse veega seotud probleemide lahendamine — põhjused, kiired parandused ja ennetusrutiinid.'
         slug: pool-water-care
-  - level: Technology
+  - level: Tehnoloogia
     color: from-purple-500 to-violet-600
     badge: bg-purple-100 text-purple-700
     guides:
-      - title: Drop-Stitch Engineering
-        desc: How thousands of internal threads turn flexible PVC into a rigid, high-pressure pool structure.
+      - title: Drop-stitch inseneritöö
+        desc: Kuidas tuhanded sisemised niidid muudavad paindliku PVC jäigaks kõrgsurve basseinikonstruktsiooniks.
         slug: drop-stitch-pool-engineering
-      - title: Inflatable vs Rigid Pools
-        desc: Cost, setup, storage, durability, and feel — a complete comparison for backyard buyers.
+      - title: Täispuhutavad vs jäigad basseinid
+        desc: 'Hind, paigaldus, säilitamine, vastupidavus ja kasutustunne — täielik võrdlus tagaaia ostjale.'
         slug: inflatable-pool-vs-rigid-pool
-      - title: Materials Deep Dive
-        desc: PVC layers, UV stabilizers, and reinforced seam bands — what makes a drop-stitch pool last a decade.
+      - title: Materjalide süvauuring
+        desc: 'PVC kihid, UV-stabilisaatorid ja tugevdatud õmblusvööd — mis teeb drop-stitch basseinist kümnendi vastu pidava.'
         slug: drop-stitch-pool-engineering
-  - level: Maintenance
+  - level: Hooldus
     color: from-amber-500 to-orange-600
     badge: bg-amber-100 text-amber-700
     guides:
-      - title: Cleaning & Care
-        desc: Surface cleaning, UV protection, seam inspection, and proper drying before every storage.
+      - title: Puhastamine ja hooldus
+        desc: Pinna puhastamine, UV-kaitse, õmbluste kontroll ja nõuetekohane kuivatamine enne iga säilitamist.
         slug: pool-setup-guide
-      - title: Winter Storage
-        desc: Drain, clean, dry, fold — best practices for storing your pool through the off-season.
+      - title: Talvine säilitamine
+        desc: 'Tühjenda, puhasta, kuivata, voldi — parimad tavad oma basseini hooajavälisel ajal säilitamiseks.'
         slug: pool-winter-storage
-      - title: Repairs & Patches
-        desc: Fix small punctures and seam issues with the included PVC repair kit — step by step.
+      - title: Remondid ja plastrid
+        desc: 'Paranda väiksed läbistused ja õmbluseprobleemid komplektis oleva PVC-paranduskomplektiga — samm-sammult.'
         slug: pool-setup-guide
 
-knowledge_center_tagline: 'Knowledge Center'
-knowledge_center_title: 'Pool Ownership & Industry Guides'
-knowledge_center_subtitle: 'Expert knowledge and buying guides for pool owners, facilities operators, and retail partners.'
+knowledge_center_tagline: 'Teadmusbaas'
+knowledge_center_title: 'Basseiniomanduse ja valdkonna juhendid'
+knowledge_center_subtitle: 'Ekspertteadmised ja ostujuhendid basseiniomanikele, rajatiste operaatoritele ja jaepartneritele.'
 
 knowledge_sections:
-  - title: 'Buying Knowledge'
-    tagline: 'Drop-Stitch Pool Guides'
-    desc: 'Everything about drop-stitch pools — sizing, materials, construction, and buying advice for families and commercial buyers.'
+  - title: 'Ostuteadmised'
+    tagline: 'Drop-stitch basseinide juhendid'
+    desc: 'Kõik drop-stitch basseinidest — mõõtmed, materjalid, konstruktsioon ja ostunõuanded peredele ning kommertsostjatele.'
     guides:
-      - title: 'How to Choose the Right Pool'
-        desc: 'Complete guide to selecting a drop-stitch pool — size, capacity, material, and intended use.'
+      - title: 'Kuidas valida õige bassein'
+        desc: 'Täielik juhend drop-stitch basseini valimiseks — suurus, mahutavus, materjal ja kasutusotstarve.'
         href: '/v2/choosing-a-drop-stitch-pool/'
-      - title: 'Inflatable vs Rigid Pool'
-        desc: 'Inflatable vs rigid pools — cost, setup, storage, durability, and value compared.'
+      - title: 'Täispuhutav vs jäik bassein'
+        desc: 'Täispuhutavad ja jäigad basseinid — hind, paigaldus, säilitamine, vastupidavus ja väärtus võrrelduna.'
         href: '/v2/inflatable-pool-vs-rigid-pool/'
-      - title: 'Compact Plunge vs Family vs Grand Lagoon'
-        desc: 'The three OLagoon pool sizes compared — footprint, capacity, and ideal backyard.'
+      - title: 'Kolme suuruse võrdlus: Compact Plunge vs Family vs Grand Lagoon'
+        desc: 'Kolm OLagooni basseini suurust võrrelduna — jalajälg, mahutavus ja ideaalne tagaaed.'
         href: '/products/'
-      - title: 'Drop-Stitch vs Traditional Construction'
-        desc: 'Why drop-stitch cores beat vinyl-tube and frame-pool construction in rigidity and lifespan.'
+      - title: 'Drop-stitch vs traditsiooniline konstruktsioon'
+        desc: 'Miks drop-stitch tuumad ületavad vinüültoru- ja raambasseinikonstruktsioone jäikuses ja elueas.'
         href: '/v2/drop-stitch-pool-engineering/'
-  - title: 'Setup & Care Guide'
-    tagline: 'Pool Ownership Knowledge'
-    desc: 'Comprehensive guides on inflatable pool setup, water care, filtration, and maintenance best practices.'
+  - title: 'Paigalduse ja hoolduse juhend'
+    tagline: 'Basseiniomanduse teadmised'
+    desc: 'Põhjalikud juhendid täispuhutava basseini paigalduse, veehoolduse, filtreerimise ning hoolduse parimate tavade kohta.'
     guides:
-      - title: 'PVC Material Guide'
-        desc: 'The PVC materials used in OLagoon pool construction — layers, coatings, and UV resistance.'
+      - title: 'PVC materjalijuhend'
+        desc: 'OLagooni basseinikonstruktsioonis kasutatavad PVC-materjalid — kihid, katted ja UV-kindlus.'
         href: '/learn/materials/'
-      - title: 'How Pools Are Made'
-        desc: 'Manufacturing process — material cutting, drop-stitch bonding, seam welding, pressure testing, and quality control.'
+      - title: 'Kuidas basseine valmistatakse'
+        desc: 'Tootmisprotsess — materjali lõikamine, drop-stitch liitmine, õmbluste keevitamine, survetestimine ja kvaliteedikontroll.'
         href: '/learn/inflatable-technology/'
-      - title: 'Water Safety Guide'
-        desc: 'Safety standards, capacity limits, supervision rules, and emergency procedures.'
+      - title: 'Veeturvalisuse juhend'
+        desc: 'Ohutusstandardid, mahutavuspiirid, järelevalvereeglid ja erakorralised protseduurid.'
         href: '/learn/water-safety/'
-      - title: 'Seasonal Maintenance'
-        desc: 'Cleaning, water care, and protection routines for a season-long clear pool.'
+      - title: 'Hooajaline hooldus'
+        desc: 'Puhastus-, veehooldus- ja kaitserutiinid kogu hooaja selge basseinivee jaoks.'
         href: '/v2/pool-water-care/'
-  - title: 'Engineering Knowledge'
-    tagline: 'Technology Hub'
-    desc: 'Technical guides covering pool construction, materials, pressure ratings, and structural testing.'
+  - title: 'Inseneriteadmised'
+    tagline: 'Tehnoloogiakeskus'
+    desc: 'Tehnilised juhendid basseinikonstruktsiooni, materjalide, rõhuhinnangute ja konstruktsioonitestimise kohta.'
     guides:
-      - title: 'Pool Types Explained'
-        desc: 'Plunge pools, family pools, swim lounges, and custom shapes — learn the differences.'
+      - title: 'Basseinitüüpide selgitus'
+        desc: 'Plunge-basseinid, perebasseinid, ujumisluksused ja kohandatud kujud — õpi erinevusi tundma.'
         href: '/products/'
-      - title: 'Drop-Stitch Technology'
-        desc: 'How thousands of internal threads create rigid, high-pressure inflatable structures.'
+      - title: 'Drop-stitch tehnoloogia'
+        desc: 'Kuidas tuhanded sisemised niidid loovad jäigad kõrgsurve täispuhutavad konstruktsioonid.'
         href: '/learn/drop-stitch-core/'
-      - title: 'Materials Reference'
-        desc: 'PVC denier ratings, fabric weights, UV resistance, and marine-grade materials explained.'
+      - title: 'Materjalide teatmik'
+        desc: 'PVC denieri hinnangud, kangakaalud, UV-kindlus ja mereklassi materjalid selgitatult.'
         href: '/learn/materials/'
-      - title: 'Pressure & Rigidity'
-        desc: 'Why 5–6 PSI operating pressure keeps 20 cm walls rock-solid under full load.'
+      - title: 'Rõhk ja jäikus'
+        desc: 'Miks 5–6 PSI töörõhk hoiab 20 cm seinad täiskoormusel kivikõvad.'
         href: '/learn/inflatable-technology/'
-  - title: 'Safety Knowledge'
-    tagline: 'Water Safety Guides'
-    desc: 'Everything about pool safety — supervision, barriers, first aid, and safe play for all ages.'
+  - title: 'Ohutusalased teadmised'
+    tagline: 'Veeturvalisuse juhendid'
+    desc: 'Kõik basseini ohutusest — järelevalve, tõkked, esmaabi ja ohutu mäng kõigis vanustes.'
     guides:
-      - title: 'Inflatable vs Rigid Pool Safety'
-        desc: 'Safety trade-offs between inflatable and rigid pools — surfaces, edges, and depth.'
+      - title: 'Täispuhutava ja jäiga basseini ohutus'
+        desc: 'Ohutuse kompromissid täispuhutavate ja jäikade basseinide vahel — pinnad, servad ja sügavus.'
         href: '/v2/inflatable-pool-vs-rigid-pool/'
-      - title: 'Dimensions & Capacity Guide'
-        desc: 'How length, width, and wall height affect capacity, stability, and safe occupancy.'
+      - title: 'Mõõtmete ja mahutavuse juhend'
+        desc: 'Kuidas pikkus, laius ja seinakõrgus mõjutavad mahutavust, stabiilsust ja ohutut kasutajate arvu.'
         href: '/products/'
-      - title: 'Safe Setup & Placement'
-        desc: 'Ground preparation, drainage, and placement rules for a safe pool area.'
+      - title: 'Ohutu paigaldus ja asukoht'
+        desc: 'Pinnase ettevalmistus, drenaaž ja asukohareeglid ohutu basseiniala jaoks.'
         href: '/v2/pool-setup-guide/'
-      - title: 'Choosing Your First Pool'
-        desc: "Beginner's guide to selecting the right drop-stitch pool for your space, budget, and family."
+      - title: 'Oma esimese basseini valik'
+        desc: Algaja juhend õige drop-stitch basseini valimiseks sinu ruumi, eelarve ja pere jaoks.
         href: '/v2/choosing-a-drop-stitch-pool/'
-  - title: 'Rental & Programs Guide'
-    tagline: 'Fleet Management for Rental Businesses'
-    desc: 'Guides on running pool rental and community pool programs for holiday parks, camps, and activity centers.'
+  - title: 'Rendi ja programmide juhend'
+    tagline: 'Basseinipargi haldus rendiettevõtetele'
+    desc: 'Juhendid basseini rentimise ja ühiskondlike basseiniprogrammide pidamiseks puhkeparkidele, laagritele ja tegevuskeskustele.'
     guides:
-      - title: 'Building Your Rental Fleet'
-        desc: 'How to choose pools for a rental operation — durability, sizing, and ROI considerations.'
+      - title: 'Oma rendipargi ülesseadmine'
+        desc: 'Kuidas valida basseinid rendioperaatsiooni jaoks — vastupidavus, mõõtmed ja tulukuse kaalutlused.'
         href: '/solutions/rental-operators/'
-      - title: 'Fleet Maintenance Guide'
-        desc: 'Essential maintenance practices to maximize pool lifespan and minimize downtime across a fleet.'
+      - title: 'Pargi hooldusjuhend'
+        desc: 'Olulised hoolduspraktikad basseini eluea maksimeerimiseks ja seisakuaja minimeerimiseks kogu pargis.'
         href: '/solutions/rental-operators/'
-  - title: 'Resort & Hospitality Guide'
-    tagline: 'Pools for Hospitality'
-    desc: 'Guides on adding drop-stitch pool programs for resorts, hotels, and vacation properties.'
+  - title: 'Kuurordi ja hotellinduse juhend'
+    tagline: 'Basseinid hotellindusele'
+    desc: 'Juhendid drop-stitch basseiniprogrammide lisamiseks kuurortidele, hotellidele ja puhkemajadele.'
     guides:
-      - title: 'Starting a Resort Pool Program'
-        desc: 'Factors to consider when adding guest pools — sizing, placement, staffing, and revenue modeling.'
+      - title: 'Kuurordi basseiniprogrammi alustamine'
+        desc: 'Faktorid, mida kaaluda külaliste basseinide lisamisel — mõõtmed, asukoht, personal ja tulumudel.'
         href: '/solutions/resorts-hotels/'
-      - title: 'Pools vs Built-In Facilities'
-        desc: 'How drop-stitch pools complement built-in facilities for guest experience and flexibility.'
+      - title: 'Basseinid vs sisseehitatud rajatised'
+        desc: 'Kuidas drop-stitch basseinid täiendavad sisseehitatud rajatisi külaliskogemuse ja paindlikkuse jaoks.'
         href: '/learn/safety-in-water-sports/'
-  - title: 'Retail & Distribution Guide'
-    tagline: 'Pool Business Partnerships'
-    desc: 'Guides on becoming an OLagoon retail partner or distributor — inventory planning, market positioning, and growth strategies.'
+  - title: 'Jaemüügi ja levitamise juhend'
+    tagline: 'Basseiniäri partnerlused'
+    desc: 'Juhendid OLagooni jaepartneriks või levitajaks saamiseks — laovarude planeerimine, turupositsioneerimine ja kasvustrateegiad.'
     guides:
-      - title: 'Becoming a Pool Retailer'
-        desc: 'How to choose product lines, manage inventory, and market pools in your retail store.'
+      - title: 'Basseinide jaemüüjaks saamine'
+        desc: 'Kuidas valida tootesarju, hallata laosid ja turustada basseine oma jaepoes.'
         href: '/solutions/retail-partners/'
-      - title: 'Pools for Commercial Operations'
-        desc: 'Why drop-stitch pools are a versatile product for camps, community centers, and professional operators.'
+      - title: 'Basseinid kommertstegevuseks'
+        desc: 'Miks on drop-stitch basseinid mitmekülgne toode laagritele, kogukonnakeskustele ja professionaalsetele operaatoritele.'
         href: '/solutions/rental-operators/'
 
-read_guide: Read guide →
+read_guide: Loe juhendit →
 
 cta:
-  title: Not sure where to start?
-  desc: Contact our team and we will help you pick the right pool and accessories for your backyard.
-  label: Contact us →
+  title: Pole kindel, kust alustada?
+  desc: Võta ühendust meie meeskonnaga ja aitame sul valida õige basseini ning tarvikud sinu tagaaia jaoks.
+  label: 'Võta ühendust →'
   link: /contact/

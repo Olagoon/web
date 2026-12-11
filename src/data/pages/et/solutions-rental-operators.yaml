@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'Basseinide rendiseadmete tarnija ja autopargi lahendused | {SITE}'
+  description: 'Basseinide rendiseadmete tarnija peo- ja üritusrentide ettevõtetele. Kõrge pöörlemisega kommertstaseme drop-stitch basseinid, mis on loodud korduvrentideks — UV-kindel PVC, tugevdatud õmblused, kiiresti kuivavad pinnad. Kasvata oma rendiettevõtet OLagooniga.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: Rendiettevõtjad
+  title: 'Kasvata oma rendiettevõtet<br />kindlusega'
+  subtitle: 'Basseinide rendiseadmete tarnija peo- ja üritusrentide ettevõtetele. Kõrge pöörlemisega basseinid, mis on loodud korduvateks nädalavahendurentideks kogu hooaja vältel. Sinu kalender ei jää kunagi tühjaks.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: OLagooni basseinide rendiapark, valmis nädalavahenduse broneeringuteks
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: Loodud rendikoormuse jaoks
+  subtitle: 'Iga bassein on loodud 500+ rentimistsükliks minimaalse hooldusega.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: '500+ rentimistsüklit'
+      description: 'Ventiilid ja õmblused tsüklitestitud üle 500 paigalduse, lammutuse ja üleskerimise.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'UV-kindel kangas'
+      description: 'Värvustumine ega lagunemine pärast täit hooaega väliskasutust.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Drop-Stitch 2.0 tuum'
+      description: '16 000 niiti/m² — jäigad seinad 5-6 PSI juures, oluliselt vastupidavamad kui tavalised täispuhutavad tooted.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Kiiresti kuivavad pinnad'
+      description: 'Basseinid pühitakse puhtaks ja keritakse järgmise broneeringu jaoks üles vähem kui 30 minutiga.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Kompaktne ladustamine'
+      description: 'Basseinid volditakse ladustuskottidesse — kogu rendiapark mahub ühte kaubikusse.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Värvikodeeritud suurused'
+      description: 'Personaal haarab õige basseini koheselt tänu värvikodeeritud suurustele.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: Operatsiooninäitajad
   stats:
-    - title: Pool Setup
+    - title: Basseini paigaldus
       amount: '< 30 min'
-    - title: Daily Care
+    - title: Igapäevane hooldus
       amount: '~15 min'
-    - title: Parts Dispatch
+    - title: Varuosade saatmine
       amount: '48h'
-    - title: Defect Rate
-      amount: '< 0.5%'
+    - title: Rikke määr
+      amount: '< 0,5%'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: Autopargi suuruse juhend
+  subtitle: 'Hinda oma rendioperatsiooni autopargi suurust ja tulupotentsiaali.'
   tiers:
-    - label: Starter Fleet
+    - label: Alguspark
       pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
+      revenue: '25 000 – 45 000 $/a'
+    - label: Kasvav operatsioon
       pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
+      revenue: '45 000 – 90 000 $/a'
+    - label: Mitme meeskonna operatsioon
       pools: '8-12'
-      revenue: '$90K-$150K/yr'
+      revenue: '90 000 – 150 000 $/a'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Valmis oma rendiettevõtet kasvatama?'
+  subtitle: 'Saa rendihinnad või võrdle basseinimudeleid oma operatsioonile.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Saa rendihinnad'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Võrdle basseinimudeleid'
       href: '/compare/'
       variant: 'secondary'

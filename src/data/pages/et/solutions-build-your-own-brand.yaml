@@ -1,115 +1,115 @@
 meta:
-  title: 'Private Label Pool Manufacturing & Custom Brand Launch | {SITE}'
-  description: 'Private label pool manufacturer for new inflatable pool brands. Launch your own pool brand with OLagoon — full OEM/ODM service including design, prototyping, custom branding, production, and global logistics.'
+  title: 'Privaatmärgi basseinide tootmine ja kohandatud brändi käivitamine | {SITE}'
+  description: 'Privaatmärgi basseini tootja uute täispuhutavate basseinibrändide jaoks. Käivita oma basseinibränd OLagooniga — täielik OEM/ODM-teenus, sealhulgas disain, prototüübid, kohandatud brändimine, tootmine ja globaalne logistika.'
 
 hero:
-  tagline: Build Your Own Brand
-  title: 'Launch Your Own<br />Pool Brand'
-  subtitle: "You have the vision. We have the factory, the expertise, and the supply chain. Private label pool manufacturing and custom pool brand development — together, we'll build a brand that stands out."
+  tagline: Ehita oma bränd
+  title: 'Käivita oma<br />basseinibränd'
+  subtitle: 'Sinul on visioon. Meil on tehas, asjatundlikkus ja tarneahel. Privaatmärgi basseinide tootmine ja kohandatud basseinibrändi arendamine — koos ehitame brändi, mis silma paistab.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: Custom branded OLagoon pools ready for a new brand launch
+    alt: Kohandatud brändinguga OLagooni basseinid, valmis uue brändi käivitamiseks
 
 process:
-  title: Your Brand Journey
-  subtitle: 'From idea to market in 5 phases.'
+  title: Sinu bränditeekond
+  subtitle: 'Ideest turuni 5 etapis.'
   steps:
-    - phase: 'Phase 1'
-      title: 'Idea'
-      period: 'Week 1-2'
+    - phase: 'Etapp 1'
+      title: 'Idee'
+      period: 'Nädal 1-2'
       items:
-        - 'Market research & competitor analysis'
-        - 'Target customer definition'
-        - 'Brand positioning workshop'
-        - 'Product line strategy'
-    - phase: 'Phase 2'
-      title: 'Design'
-      period: 'Week 3-6'
+        - 'Turu-uuring ja konkurentide analüüs'
+        - 'Sihtkliendi määratlemine'
+        - 'Brändi positsioneerimise töötuba'
+        - 'Tootesarja strateegia'
+    - phase: 'Etapp 2'
+      title: 'Disain'
+      period: 'Nädal 3-6'
       items:
-        - 'Pool shape & graphic design'
-        - 'Color matching & material selection'
-        - 'Accessory specification'
-        - 'Packaging & label design'
-    - phase: 'Phase 3'
-      title: 'Prototype'
-      period: 'Week 7-10'
+        - 'Basseini kuju ja graafiline disain'
+        - 'Värvide sobitamine ja materjalide valik'
+        - 'Tarvikute spetsifikatsioon'
+        - 'Pakendi ja sildi disain'
+    - phase: 'Etapp 3'
+      title: 'Prototüüp'
+      period: 'Nädal 7-10'
       items:
-        - 'Sample production'
-        - 'Quality testing (pressure, seams, UV)'
-        - 'Design adjustments'
-        - 'Final approval'
-    - phase: 'Phase 4'
-      title: 'Production'
-      period: 'Week 11-14'
+        - 'Näidistootmine'
+        - 'Kvaliteeditestimine (rõhk, õmblused, UV)'
+        - 'Disaini kohandused'
+        - 'Lõplik heakskiit'
+    - phase: 'Etapp 4'
+      title: 'Tootmine'
+      period: 'Nädal 11-14'
       items:
-        - 'Bulk manufacturing'
-        - 'QC inspection (per unit)'
-        - 'Sea freight / air freight'
-        - 'Customs clearance documents'
-    - phase: 'Phase 5'
-      title: 'Launch'
-      period: 'Week 15-16'
+        - 'Masstoodang'
+        - 'Kvaliteedikontroll (üksuse kohta)'
+        - 'Merivedu / õhurvedu'
+        - 'Tollivormistuse dokumendid'
+    - phase: 'Etapp 5'
+      title: 'Käivitamine'
+      period: 'Nädal 15-16'
       items:
-        - 'Product photography'
-        - 'Website product feed'
-        - 'Marketing materials'
-        - 'Launch support'
+        - 'Tootefotograafia'
+        - 'Veebilehe tootevoog'
+        - 'Turundusmaterjalid'
+        - 'Käivitustugi'
 
 packages:
-  title: Startup Packages
-  subtitle: 'Packages designed for every stage of brand growth.'
+  title: Stardipaketid
+  subtitle: 'Paketid, mis on loodud igale brändi kasvu etapile.'
   items:
-    - name: Starter Brand
-      tagline: 'From 100 units · 2 pool models'
+    - name: Stardibränd
+      tagline: 'Alates 100 ühikust · 2 basseinimudelit'
       features:
-        - 'Basic logo printing'
-        - 'Standard packaging'
-        - 'Email support'
-    - name: Growing Brand
-      tagline: '300-1,000 units · 3-5 pool models'
+        - 'Põhiline logotrükk'
+        - 'Standardpakend'
+        - 'E-posti tugi'
+    - name: Kasvav bränd
+      tagline: '300-1 000 ühikut · 3-5 basseinimudelit'
       features:
-        - 'Custom color + logo'
-        - 'Custom packaging'
-        - 'Product photos'
-        - 'Dedicated manager'
-    - name: Established Brand
-      tagline: '1,000+ units · Full product line'
+        - 'Kohandatud värv + logo'
+        - 'Kohandatud pakend'
+        - 'Tootefotod'
+        - 'Pühendunud haldur'
+    - name: Kujunenud bränd
+      tagline: '1 000+ ühikut · Täielik tootesari'
       features:
-        - 'Full customization'
-        - 'Premium packaging'
-        - 'Marketing collateral'
-        - 'Priority production'
+        - 'Täielik kohandamine'
+        - 'Aastapakend'
+        - 'Turundusmaterjalid'
+        - 'Prioriteetne tootmine'
 
 features:
-  title: Why Brands Choose OLagoon
-  subtitle: '10+ years of OEM experience, full certification, and flexible startup MOQs.'
+  title: Miks brändid valivad OLagooni
+  subtitle: '10+ aastat OEM-kogemust, täielik sertifitseerimine ja paindlikud stardi-MOQ-d.'
   items:
-    - title: '10+ Years OEM Experience'
-      description: 'Pools delivered to brands in 50+ countries since 2012.'
+    - title: 10+ aastat OEM-kogemust
+      description: 'Basseine tarnitud brändidele 50+ riigis alates 2012. aastast.'
       icon: 'tabler:clock'
-    - title: 'Full Certification'
-      description: 'CE / ISO / UKCA / BSCI / REACH — all certified.'
+    - title: Täielik sertifitseerimine
+      description: 'CE / ISO / UKCA / BSCI / REACH — kõik sertifitseeritud.'
       icon: 'tabler:certificate'
-    - title: 'Tiered Lead Times'
-      description: 'Samples in 15–20 days; production in 8–16 weeks by volume.'
+    - title: Astmelised täitmisajad
+      description: 'Näidised 15–20 päevaga; tootmine 8–16 nädalat sõltuvalt mahust.'
       icon: 'tabler:truck-delivery'
-    - title: 'Low MOQ'
-      description: 'From 100 units — flexible startup volumes.'
+    - title: Madal MOQ
+      description: 'Alates 100 ühikust — paindlikud käivituskogused.'
       icon: 'tabler:package'
-    - title: 'In-House Design'
-      description: 'Full design support from concept to final artwork.'
+    - title: Disain omas tehases
+      description: 'Täielik disainitugi ideest lõpliku visandini.'
       icon: 'tabler:palette'
-    - title: 'Global Logistics'
-      description: 'Sea freight, air freight, and customs clearance support.'
+    - title: Globaalne logistika
+      description: 'Merivedu, õhurvedu ja tollivormistuse tugi.'
       icon: 'tabler:world'
 
 cta:
-  title: 'Ready to launch your brand?'
-  subtitle: 'Start your brand journey or download our OEM guide.'
+  title: 'Valmis oma brändi käivitama?'
+  subtitle: 'Alusta oma bränditeekonda või laadi alla meie OEM-juhend.'
   actions:
-    - text: 'Start Your Brand Journey'
+    - text: 'Alusta oma bränditeekonda'
       href: '/contact/?package=oem'
       variant: 'primary'
-    - text: 'Download OEM Guide'
+    - text: 'Laadi alla OEM-juhend'
       href: '/resources/download-catalog/'
       variant: 'secondary'

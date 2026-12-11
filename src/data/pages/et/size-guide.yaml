@@ -1,60 +1,60 @@
 meta:
-  title: Size & Specs Guide — Drop-Stitch Inflatable Pools | {SITE}
-  description: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory. Find the right inflatable pool size for your backyard.
+  title: Suuruse ja spetsifikatsioonide juhend — drop-stitch täispuhutavad basseinid | {SITE}
+  description: Mõõdud, mahutavused ja soovitatud kasutus iga OLagooni basseini ja tarviku kohta. Leia oma tagaiaele sobiv täispuhutava basseini suurus.
   keywords:
-    - inflatable pool size guide
-    - drop-stitch pool dimensions
-    - inflatable pool specs
-    - pool size chart
+    - täispuhutava basseini suuruse juhend
+    - drop-stitch basseini mõõdud
+    - täispuhutava basseini spetsifikatsioonid
+    - basseini suuruse tabel
 hero:
-  title: Size & Specs Guide
-  subtitle: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory.
+  title: Suuruse ja spetsifikatsioonide juhend
+  subtitle: Mõõdud, mahutavused ja soovitatud kasutus iga OLagooni basseini ja tarviku kohta.
 categories:
-  pool: Drop-stitch inflatable pools with rigid 20 cm sit-on walls. Choose by backyard size, household, and how many people will swim.
-  accessory: Accessories and maintenance equipment to complement your OLagoon pool. Universal fit across all three pool models.
+  pool: Drop-stitch täispuhutavad basseinid jäikade 20 cm istumisseintega. Vali tagaiaia suuruse, leibkonna ja ujujate arvu järgi.
+  accessory: Tarvikud ja hooldusseadmed sinu OLagooni basseini täiendamiseks. Üldsobivus kõigi kolme basseinimudeliga.
 table:
   headers:
-    product: Product
-    length: Length
-    width: Width
-    weight: Weight
-    max_load: Capacity
-    best_for: Best For
+    product: Toode
+    length: Pikkus
+    width: Laius
+    weight: Kaal
+    max_load: Mahutavus
+    best_for: Parim kasutus
 how_to_choose:
-  title: How to Choose the Right Size
+  title: Kuidas valida õige suurus
   cards:
-    - title: Measure Your Space
-      description: Allow at least 60 cm of clear walkway around the pool. The Compact Plunge fits most patios and decks; the Family Oasis needs a small lawn; the Grand Lagoon suits a large backyard.
-    - title: Count Your Swimmers
-      description: Two adults? The Compact Plunge. A family of four to six? The Family Oasis. Regular pool parties of eight or more? The Grand Lagoon.
-    - title: Check Your Ground
-      description: Any firm, level surface works — lawn, pavers, or a concrete pad. Lay the protective ground mat first and confirm decks are rated for a filled pool.
+    - title: Mõõda oma ruum
+      description: Jäta basseini ümber vähemalt 60 cm vaba jalgrada. Compact Plunge mahub enamikule terrassidele ja laudtekkidele; Family Oasis vajab väikest muru; Grand Lagoon sobib suurele tagaiaiale.
+    - title: Loenda ujujad kokku
+      description: Kaks täiskasvanut? Compact Plunge. Nelja- kuni kuueliikmeline pere? Family Oasis. Regulaarsed basseinipeod kaheksale ja enamale? Grand Lagoon.
+    - title: Kontrolli oma pinnast
+      description: Sobib iga kindel, tasane pind — muru, kiviplaat või betoonialus. Laota kaitsemaat enne välja ja veendu, et laudtegid on hinnatud täidetud basseini koormuseks.
 finder:
-  title: Find Your Pool
-  subtitle: Answer three quick questions and we will match you with the right pool.
-  q_experience: Who will use it?
-  exp_beginner: Adults only
-  exp_beginner_hint: Plunge, soak, and recovery
-  exp_intermediate: Family with kids
-  exp_intermediate_hint: Play and swim together
-  exp_advanced: Entertaining crowds
-  exp_advanced_hint: Parties and gatherings
-  q_use: How will you use your pool?
-  use_allaround: Cold plunge & recovery
-  use_touring: Family fun & kids play
-  use_yoga: Soaking & relaxation
-  use_fishing: Pool parties
-  use_performance: Fitness & exercise
-  use_family: Family & multi-person
-  use_kids: Kids & teens
-  q_weight: Backyard size
-  w_lt140: Small patio or deck
-  w_140_180: Small to mid lawn
-  w_180_230: Mid to large lawn
-  w_gt230: Large backyard
-  results_title: Your matches
-  results_hint: Select your swimmers, planned use, and backyard size to see your pool matches.
-  badge_best: Best Match
-  view_details: View details
-  start_over: Start over
-  compare_all: Compare all pools
+  title: Leia oma bassein
+  subtitle: Vasta kolmele kiirele küsimusele ja me sobitame sind õige basseiniga.
+  q_experience: Kes seda kasutavad?
+  exp_beginner: Ainult täiskasvanud
+  exp_beginner_hint: Kastumine, lebotamine ja taastumine
+  exp_intermediate: Pere lastega
+  exp_intermediate_hint: Mängi ja uju koos
+  exp_advanced: Seltskonna võõrustamine
+  exp_advanced_hint: Peod ja kokkutulekud
+  q_use: Kuidas sa oma basseini kasutad?
+  use_allaround: Külm kastumine ja taastumine
+  use_touring: Pererõõm ja lastemäng
+  use_yoga: Leotamine ja lõõgastus
+  use_fishing: Basseinipeod
+  use_performance: Fitness ja treening
+  use_family: Pere ja mitmikasutus
+  use_kids: Lapsed ja teismelised
+  q_weight: Tagaiaia suurus
+  w_lt140: Väike terrass või laudtekk
+  w_140_180: Väike kuni keskmine muru
+  w_180_230: Keskmine kuni suur muru
+  w_gt230: Suur tagaaed
+  results_title: Sinu sobivused
+  results_hint: Vali oma ujujad, planeeritud kasutus ja tagaiaia suurus, et näha basseinisobivusi.
+  badge_best: Parim sobivus
+  view_details: Vaata üksikasju
+  start_over: Alusta otsast peale
+  compare_all: Võrdle kõiki basseine

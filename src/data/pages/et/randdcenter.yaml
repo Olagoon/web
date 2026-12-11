@@ -1,130 +1,130 @@
 meta:
-  title: 'R&D Center | {SITE}'
-  description: 'Research & Development — PVC fabric testing, drop-stitch engineering, RF welding, pressure and load testing, and quality control. Custom R&D services available.'
+  title: 'R&D-keskus | {SITE}'
+  description: 'Uuringud ja arendus — PVC-kangaste testimine, drop-stitch inseneritöö, RF-keevitamine, rõhu- ja koormustestimine ning kvaliteedikontroll. Kohandatud R&D teenused saadaval.'
 
 hero:
-  tagline: R&D Center
-  title: R & D Center
-  subtitle: Focused on Progress
+  tagline: R&D-keskus
+  title: R&D-keskus
+  subtitle: Fokusseeritud edusammudele
 
 intro:
-  - OLagoon's Research and Development (R&D) Center is the driving force behind our mission to revolutionize backyard pools. We empower families globally with safer, more comfortable, and more enjoyable products through relentless innovation in inflatable drop-stitch pools. Our dedicated team of engineers, designers, and passionate product experts are shaping the future of the industry, consistently raising the bar for quality, performance, and sustainability.
-  - Our R&D facility brings together material scientists, design engineers, and production engineers under one roof. From fabric formulation and structural simulation to welding process development and full-scale water testing, every stage of product development is driven by data and validated by testing.
+  - OLagooni uuringute ja arenduse (R&D) keskus on ajendiks meie missioonile revolutsioneerida hoovibasseine. Me võimaldame peredel kogu maailmas ohutumate, mugavamate ja nauditavamate toodetega läbi andme innovatsiooni täispuhutavate drop-stitch basseinide valdkonnas. Meie pühendunud inseneride, disainerite ja kirglike tooteekspertide meeskond kujundab tööstuse tulevikku, tõsttes pidevalt latti kvaliteedi, jõudluse ja jätkusuutlikkuse osas.
+  - Meie R&D-rajatus koondab ühe katuse alla materjaliteadlased, disainiinsenerid ja tootmisinsenerid. Kangase formulatsioonist ja konstruktsiooni simulatsioonist keevitusprotsessi arenduseni ja täismõõduliste veetestideni juhib iga tootearenduse etappi andmed ja valideerib testimine.
 
 mission:
-  tagline: Our Mission
-  title: Innovating the Future of Inflatable Pools
+  tagline: Meie missioon
+  title: Täispuhutavate basseinide tuleviku innovatsioon
   pillars:
     - icon: lightning
-      title: Technological Advancement
-      desc: Pioneering new materials, designs, and manufacturing for superior product performance and longevity.
+      title: Tehnoloogiline areng
+      desc: Uute materjalide, disainide ja tootmise rajamine parema toote jõudluse ja pika eluea jaoks.
     - icon: design
-      title: User-Centric Design
-      desc: Deeply understanding and exceeding user needs through ergonomic and intuitive product design.
+      title: Kasutajakeskne disain
+      desc: Kasutajate vajaduste sügav mõistmine ja ületamine ergonoomilise ja intuitiivse tootedisaini kaudu.
     - icon: globe
-      title: Sustainable Practices
-      desc: Minimizing our environmental footprint by utilizing eco-friendly materials and processes.
+      title: Jätkusuutlikud praktikad
+      desc: Meie keskkonnajalje minimeerimine keskkonnasõbralike materjalide ja protsesside kasutamisega.
     - icon: shield
-      title: Uncompromising Safety
-      desc: Ensuring the highest safety standards through rigorous testing and certification.
+      title: Kompromissitu ohutus
+      desc: Kõrgeimate ohutusstandardite tagamine rangete testimiste ja sertifitseerimisega.
 
 pillars:
-  - title: Technological Advancement
-    desc: Pioneering new materials, designs, and manufacturing processes to deliver superior product performance and longevity.
+  - title: Tehnoloogiline areng
+    desc: Uute materjalide, disainide ja tootmisprotsesside rajamine parema toote jõudluse ja pika eluea tarnimiseks.
     icon: tech
-  - title: Advanced Materials
-    desc: Investigating cutting-edge PVC, composites, and sustainable alternatives for enhanced product characteristics.
+  - title: Täiustatud materjalid
+    desc: Uudsete PVC-de, komposiitide ja jätkusuutlike alternatiivide uurimine täiustatud tooteomaduste jaoks.
     icon: materials
-  - title: Sustainability
-    desc: 'A Core Commitment: We are dedicated to environmental stewardship through sustainable manufacturing and recyclable materials.'
+  - title: Jätkusuutlikkus
+    desc: 'Põhikohustus: oleme pühendunud keskkonna hoidmisele jätkusuutliku tootmise ja taaskasutatavate materjalide kaudu.'
     icon: sustainability
 
 capabilities:
-  tagline: Capabilities
-  title: R&D Capabilities
-  subtitle: Four core disciplines that give us end-to-end control over product development — from raw material research to final certification.
+  tagline: Võimekused
+  title: R&D võimekused
+  subtitle: Neli põhidistsipliini, mis annavad meile lõpuni kontrolli tootearenduse üle — toormaterjali uuringutest lõppsertifitseerimiseni.
   groups:
-    - title: Material Science & Fabric Technology
+    - title: Materjaliteadus ja kangastehnoloogia
       items:
-        - PVC formulation analysis and optimisation
-        - UV stabilisation, flame retardancy, and anti-microbial additive development
-        - Multi-layer fabric lamination and adhesion engineering
-        - Accelerated ageing testing (UV, thermal, humidity, salt spray)
-    - title: Structural Engineering & Performance
+        - PVC formulatsioonide analüüs ja optimeerimine
+        - UV-stabiliseerimise, leegiaeglustuse ja antimikroobsete lisaainete arendus
+        - Mitmekihiliste kangaste lammineerimise ja adhesiooni inseneritöö
+        - Kiirendatud vananemise testimine (UV, termiline, niiskus, soolauhus)
+    - title: Konstruktsiooniinseneritöö ja jõudlus
       items:
-        - Parametric 3D pool design and FEA-driven shape optimisation
-        - Finite element analysis for structural and impact loads
-        - Scale-model prototyping and performance validation
-        - Custom pool development for special applications
-    - title: Welding & Joining Technology
+        - Parameetriline 3D-basseini disain ja FEA-põhine kuju optimeerimine
+        - Lõplike elementide analüüs konstruktsiooni- ja löögikoormustele
+        - Väiksmahuliste mudelite prototüüpimine ja jõudluse valideerimine
+        - Kohandatud basseinide arendus erirakenduste jaoks
+    - title: Keevituse ja liitmise tehnoloogia
       items:
-        - RF dielectric welding process development and optimisation
-        - Hot-air, hot-wedge, and ultrasonic welding methods
-        - Adhesive bonding and seam tape qualification
-        - Weld strength modelling and lifetime prediction
-    - title: Testing, Certification & Compliance
+        - RF-dielektrilise keevituse protsessi arendus ja optimeerimine
+        - Kuumõhu, kuumkiilu ja ultraheli keevitusmeetodid
+        - Liimliitmine ja õmbluslintide kvalifitseerimine
+        - Keevitusjäikuse modelleerimine ja eluea prognoos
+    - title: Testimine, sertifitseerimine ja vastavus
       items:
-        - Quality management and CE compliance testing
-        - Independent third-party testing and certification support
-        - Custom test protocol development for procurement qualification
-        - In-service failure analysis and root-cause investigation
+        - Kvaliteedijuhtimine ja CE-vastavuse testimine
+        - Sõltumatu kolmanda osapoole testimine ja sertifitseerimise tugi
+        - Kohandatud testprotokollide arendus hanke kvalifitseerimiseks
+        - Kasutusaegne rikkeanalüüs ja põhjuste uurimine
 
 rd_numbers:
-  tagline: Innovation
-  title: R&D by the Numbers
+  tagline: Innovatsioon
+  title: R&D arvudes
   stats:
     - value: '14'
-      label: R&D engineers & scientists
+      label: R&D insenerid ja teadlased
     - value: '8'
-      label: Active patents & filings
+      label: Aktiivsed patendid ja taotlused
     - value: '6'
-      label: Specialised labs
-    - value: 12 yr
-      label: Average team experience
+      label: Spetsialiseeritud laborid
+    - value: 12 a
+      label: Meeskonna keskmine kogemus
 
 rd_services:
-  tagline: Custom R&D
-  title: R&D Services for Partners
+  tagline: Kohandatud R&D
+  title: R&D teenused partneritele
   services:
-    - title: Custom Material Development
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: OEM / ODM Product Engineering
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: Third-Party Testing & Certification
-      desc: Use our ISO-compliant test facilities for independent material testing, product validation, and certification support.
-  cta: Discuss your R&D requirements →
+    - title: Kohandatud materjalide arendus
+      desc: Me arendame kohandatud kangase formulatsioone, laminaadipakette ja liimisüsteeme, mis on kohandatud sinu kasutuskeskkonnale ja jõudluseesmärkidele.
+    - title: OEM / ODM tooteinseneritöö
+      desc: Me arendame kohandatud kangase formulatsioone, laminaadipakette ja liimisüsteeme, mis on kohandatud sinu kasutuskeskkonnale ja jõudluseeesmärkidele.
+    - title: Kolmanda osapoole testimine ja sertifitseerimine
+      desc: Kasuta meie ISO-vastavaid testimisrajatisi sõltumatuks materjalitestimiseks, toote valideerimiseks ja sertifitseerimise toeks.
+  cta: 'Aruta oma R&D nõudeid →'
   cta_link: /contact/
 
 vision:
-  tagline: Our Vision
-  title: Shaping the Future of Backyard Swimming
-  body: OLagoon strives to lead the inflatable pool industry through continuous innovation, unwavering quality, and a steadfast commitment to safety and sustainability — ultimately enriching backyard summers for families worldwide. The OLagoon R&D Center is where passion meets innovation, setting new standards for the backyard pool industry.
+  tagline: Meie visioon
+  title: Hooviujumise tuleviku kujundamine
+  body: OLagoon püüab juhtida täispuhutavate basseinide tööstust pideva innovatsiooni, kõikuma õiglase kvaliteedi ning ohutusele ja jätkusuutlikkusele kindla pühendumisega — rikastades lõppkokkuvõttes hoovisuid perede jaoks kogu maailmas. OLagooni R&D-keskus on koht, kus kirg kohtub innovatsiooniga, seades hoovibasseini tööstusele uusi standardeid.
 
 labs_section:
-  tagline: Labs
-  title: Our Laboratories
+  tagline: Laborid
+  title: Meie laborid
   labs:
     - image: https://assets.olagoon.com/images/olagoon/randd/olagoon-pvc-material-lab.webp
-      title: PVC Fabric Lab
-      description: Continuous research and testing of PVC fabrics for tensile strength, UV resistance, abrasion, and low-temperature flexibility to ensure long-term reliability in marine environments.
+      title: PVC-kangaste labor
+      description: Pidev PVC-kangaste uuring ja testimine tõmbetugevuse, UV-kindluse, kulumise ja madalatemperatuurilise painduvuse osas, tagamaks pikaajalise usaldusväärsuse merekeskkondades.
       href: /randdcenter/pvc-fabric-lab/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-      title: Design & Engineering Studio
-      description: CAD-driven design and finite element analysis of drop-stitch structures and PVC laminates. Every pool is digitally simulated for stress distribution and impact resistance before the first prototype is built.
+      title: Disaini ja inseneritöö stuudio
+      description: CAD-põhine disain ja lõplike elementide analüüs drop-stitch konstruktsioonidele ja PVC-laminaatidele. Iga bassein simuleeritakse digitaalselt pingejaotuse ja löögikindluse osas, enne kui esimene prototüüp ehitatakse.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-      title: RF Welding Center
-      description: Dedicated radio-frequency welding facility with precision temperature and pressure control, producing high-strength, airtight seams that meet international standards for inflatable pools.
+      title: RF-keevituskeskus
+      description: Pühendatud raadiosagedusliku keevituse rajatis täpse temperatuuri- ja rõhukontrolliga, tootes kõrge tugevusega õhutihedaid õmblusi, mis vastavad täispuhutavate basseinide rahvusvahelistele standarditele.
       href: /randdcenter/rf-welding/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-original.webp
-      title: Water Test Tank
-      description: Scale-model and full-size testing in our in-house water tank to verify wall rigidity, seam strength, stability, and load safety margins across a range of conditions.
+      title: Veetestimise paak
+      description: Väiksmahuliste ja täissuuruses mudelite testimine meie kohapealses veepaagis, et verifitseerida seinte jäikust, õmbluste tugevust, stabiilsust ja koormuse ohutusvarusid erinevates tingimustes.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-      title: Prototype Workshop
-      description: Full-scale prototyping and fitting facility where new models are built, fitted, and water-tested. Every prototype undergoes a minimum 20-hour in-water test programme before production approval.
+      title: Prototüübitöökoda
+      description: Täismõõdulise prototüüpimise ja varustuse rajatis, kus uued mudelid ehitatakse, varustatakse ja veetestitakse. Iga prototüüp läbib vähemalt 20-tunnise veetestimise programmi enne tootmise heakskiitu.
       href: /randdcenter/prototype-workshop/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-      title: Quality & Inspection Lab
-      description: Dedicated quality assurance lab performing tensile testing, air-retention cycling, seam peel tests, and material certification to ensure every pool leaving the workshop meets our published specifications.
+      title: Kvaliteedi ja ülevaatuse labor
+      description: Pühendatud kvaliteedikindluse labor, mis teostab tõmbetestimist, õhusäilituse tsükleid, õmbluste koorimisteste ja materjalide sertifitseerimist, tagamaks, et iga töökojast lahkuv bassein vastab meie avaldatud spetsifikatsioonidele.
       href: /randdcenter/quality-inspection-lab/

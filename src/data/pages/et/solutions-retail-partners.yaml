@@ -1,103 +1,103 @@
 meta:
-  title: 'Pool Wholesale & Retail Partner Program | {SITE}'
-  description: 'Pool wholesale partner program for retailers and garden centres. Full product line, dropshipping options, competitive wholesale margins from 20–35%, and low MOQ to start.'
+  title: 'Basseinide hulgimüügi ja jaemüügi partnerlusprogramm | {SITE}'
+  description: 'Basseinide hulgimüügi partnerlusprogramm jaemüüjatele ja aianduskeskustele. Täielik tootesari, otsekohaletoimetuse valikud, konkurentsivõimeline hulgimarginaal 20–35% ja madal alustus-MOQ.'
 
 hero:
-  tagline: Retail Partners
-  title: 'Sell Premium Inflatable Pools<br />With Margins That Work'
-  subtitle: 'Become an OLagoon retail partner — carry the fastest-growing inflatable pool brand in your market with full wholesale pricing, dropshipping, professional marketing materials, and dedicated support.'
+  tagline: Jaemüügipartnerid
+  title: 'Müü tippklassi täispuhutavaid basseine<br />marginaalidega, mis toimivad'
+  subtitle: 'Hakka OLagooni jaemüügipartneriks — paku oma turul kiireima kasvuga täispuhutavate basseinide brändi koos täieliku hulgihinnaga, otsekohaletoimetusega, professionaalsete turundusmaterjalide ja pühendunud toega.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools displayed in a retail store
+    alt: OLagooni basseinid jaemüügipoes väljas
 
 margin_section:
-  title: 'Retail Margins & MOQ'
-  subtitle: 'Wholesale pricing tiers designed for retail profitability.'
+  title: 'Jaemüügimarginaalid ja MOQ'
+  subtitle: 'Hulgihinnatasemed, mis on loodud jaemüügi kasumlikkuseks.'
   items:
-    - tier: 'Basic Partner'
+    - tier: 'Baaspartner'
       discount: '20%'
-      moq: '500 units/yr'
-      margin_note: '~$200–350 profit per pool'
+      moq: '500 ühikut/a'
+      margin_note: '~200–350 $ kasumit basseini kohta'
       features:
-        - 'Access to full product line'
-        - 'Marketing materials package'
-        - 'Email support'
-        - 'Product catalog access'
-    - tier: 'Premium Partner'
+        - 'Ligipääs täielikule tootesarjale'
+        - 'Turundusmaterjalide pakett'
+        - 'E-posti tugi'
+        - 'Ligipääs tootekataloogile'
+    - tier: 'Premium-partner'
       discount: '30%'
-      moq: '2,000+ units/yr'
-      margin_note: '~$350–650 profit per pool'
+      moq: '2 000+ ühikut/a'
+      margin_note: '~350–650 $ kasumit basseini kohta'
       features:
-        - 'Dedicated account manager'
-        - 'Exclusive territory protection'
-        - 'Custom marketing support'
-        - 'First access to new products'
-        - 'Staff training sessions'
-    - tier: 'Flagship Partner'
+        - 'Pühendunud kontohaldur'
+        - 'Eksklusiivne territooriumi kaitse'
+        - 'Kohandatud turundustugi'
+        - 'Esmalt ligipääs uutele toodetele'
+        - 'Personali koolitussessioonid'
+    - tier: 'Lippšifipartner'
       discount: '35%+'
-      moq: '5,000+ units/yr'
-      margin_note: '~$650–1,200+ profit per pool'
+      moq: '5 000+ ühikut/a'
+      margin_note: '~650–1 200+ $ kasumit basseini kohta'
       features:
-        - 'Co-branded marketing campaigns'
-        - 'In-store display support'
-        - 'On-site staff training'
-        - 'Joint social media promotions'
-        - 'Priority production allocation'
+        - 'Kaasbränditud turunduskampaaniad'
+        - 'Poisisinekuväljapanekute tugi'
+        - 'Personali koolitus kohapeal'
+        - 'Ühised sotsiaalmeedia kampaaniad'
+        - 'Prioriteetne tootmisjaotus'
 
 product_line:
-  title: Complete Product Line
-  subtitle: 'A pool for every customer who walks through your door.'
+  title: Täielik tootesari
+  subtitle: 'Bassein igale kliendile, kes sinu uksest sisse astub.'
   items:
-    - name: The Compact Plunge
-      description: 'Entry price point — small patios and couples'
-    - name: The Family Oasis
-      description: 'Best seller — the volume driver for most stores'
-    - name: The Grand Lagoon
-      description: 'Premium statement piece — higher margin'
-    - name: Sand-Filter Pumps
-      description: 'Essential attachment — bundles with every pool'
-    - name: Covers & Ground Mats
-      description: 'Care add-ons with high attach rates'
-    - name: Entry Steps
-      description: 'Family safety upsell with strong margins'
+    - name: Compact Plunge
+      description: 'Sisenõudluse hinnatase — väikesed terrassid ja paarid'
+    - name: Family Oasis
+      description: 'Bestseller — enim müüv toode enamikus poodides'
+    - name: Grand Lagoon
+      description: 'Premium-teostus — kõrgem marginaal'
+    - name: Liivafiltripumbad
+      description: 'Hädavajalik lisa — komplekteeritakse iga basseiniga'
+    - name: 'Kaaned ja kaitsemattid'
+      description: 'Hoolduslisad kõrge kaasamääraga'
+    - name: Sisenemisastmed
+      description: 'Pereohutuse lisamüük tugeva marginaaliga'
 
 catalog:
-  title: Retail Partner Resources
-  subtitle: 'Download our comprehensive retail partner kit.'
+  title: Jaemüügipartneri ressursid
+  subtitle: 'Laadi alla meie põhjalik jaemüügipartneri komplekt.'
   items:
-    - name: '2026 Product Catalog'
-      desc: 'Full lineup with specs, pricing, and ordering information'
+    - name: '2026. aasta tootekataloog'
+      desc: 'Täielik valik koos spetsifikatsioonide, hindade ja tellimisteabega'
       icon: 'tabler:file-text'
       link: '/resources/download-catalog/'
-    - name: 'Retail Partner Guide'
-      desc: 'Margin calculator, merchandising tips, and best practices'
+    - name: 'Jaemüügipartneri juhend'
+      desc: 'Marginaalikalkulaator, müügiesitluse näpunäited ja head tavad'
       icon: 'tabler:book'
       link: '/resources/download-catalog/'
-    - name: 'Marketing Asset Pack'
-      desc: 'Hi-res product photos, lifestyle images, and POS materials'
+    - name: 'Turundusvarade pakett'
+      desc: 'Suure eraldusvõimega tootefotod, elustiilipildid ja POS-materjalid'
       icon: 'tabler:photo'
       link: '/media/'
 
 support:
-  title: Retail Partner Support
-  subtitle: 'Everything you need to sell confidently.'
+  title: Jaemüügipartneri tugi
+  subtitle: 'Kõik, mida vajad enesekindlaks müügiks.'
   items:
-    - 'High-res product images (professional photography)'
-    - 'Lifestyle photos for social media, website, and catalog'
-    - 'Marketing materials — posters, shelf talkers, banners'
-    - 'Product training videos for staff education'
-    - 'Social media content pack (weekly posts)'
-    - 'SEO-optimized product descriptions'
-    - 'Dropshipping option available — no inventory risk'
-    - 'Net 30 payment terms'
+    - 'Suure eraldusvõimega tootepildid (professionaalne fotograafia)'
+    - 'Elustiilipildid sotsiaalmeedia, veebilehe ja kataloogi jaoks'
+    - 'Turundusmaterjalid — plakatid, riiuliteated, bännerid'
+    - 'Tootekoolituse videod personali koolitamiseks'
+    - 'Sotsiaalmeedia sisupakett (nädalased postitused)'
+    - 'SEO-optimeeritud tootekirjeldused'
+    - 'Otsekohaletoimetuse valik saadaval — varude riski pole'
+    - 'Maksetähtaeg 30 päeva (Net 30)'
 
 cta:
-  title: 'Ready to become an OLagoon retail partner?'
-  subtitle: 'Apply for partnership or download our retail catalog to get started.'
+  title: 'Valmis saama OLagooni jaemüügipartneriks?'
+  subtitle: 'Kandideeri partnerlusele või laadi alla meie jaemüügikataloog alustamiseks.'
   actions:
-    - text: 'Apply for Partnership'
+    - text: 'Kandideeri partnerlusele'
       href: '/contact/?partner=retail'
       variant: 'primary'
-    - text: 'Download Retail Catalog'
+    - text: 'Laadi alla jaemüügikataloog'
       href: '/resources/download-catalog/'
       variant: 'secondary'

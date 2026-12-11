@@ -1,117 +1,123 @@
 meta:
-  title: 'Country Partners — One Country, One Official OLagoon Distributor | {SITE}'
-  description: 'Apply to become the official OLagoon distributor for your country. One authorized partner per market, territory protection, direct-factory margins, annual rebates, and a 10-module country partner support program for global pool distributors.'
+  title: 'Riigipartnerid — üks riik, üks ametlik OLagooni levitaja | {SITE}'
+  description: 'Kandideeri oma riigi ametlikuks OLagooni levitajaks. Üks volitatud partner turule, territooriumikaitse, otsetehase hinnamarginalid, aastased tagasimaksed ja 10-mooduliline riigipartneri tugiprogramm üleilmsetele basseinilevitajatele.'
   keywords:
-    - 'country partnership program'
-    - 'become a distributor'
-    - 'pool distributorship'
-    - 'one country one distributor'
-    - 'inflatable pool distributor'
-    - 'pool distribution'
-    - 'country partnership application'
+    - 'riikide partnerlusprogramm'
+    - 'hakka levitajaks'
+    - 'basseinide levitamine'
+    - 'üks riik üks levitaja'
+    - 'täispuhutavate basseinide levitaja'
+    - 'basseinide jaotus'
+    - 'riikide partnerluse kandidatuur'
 hero:
-  tagline: 'Country Partnership'
-  title: 'One Country.<br />One Official OLagoon Distributor.'
-  subtitle: 'OLagoon appoints a single authorized country distributor for each approved market. Exclusive territory, dealer pricing with annual rebates, and a full distributor support program — in exchange for a signed agreement and a real commitment to build the market.'
+  tagline: 'Riikide partnerlus'
+  title: 'Üks riik.<br />Üks ametlik OLagooni levitaja.'
+  subtitle: 'OLagoon nimetab igale heakskiidetud turule ühe volitatud riigi levitaja. Eksklusiivne territoorium, edasimüüja hinnad aastaste tagasimaksetega ja täielik levitajate tugiprogramm — vastutasuks allkirjastatud lepingu ja tõelise pühendumuse eest turu ülesehitamiseks.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Kandideeri riigipartnerlusele'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Find Your Local Distributor'
+    - text: 'Leia oma kohalik levitaja'
       href: /distributor-program/
       variant: secondary
-    - text: 'Request Dealer Price List'
+    - text: 'Taotle edasimüüja hinnakirja'
       href: /contact/?subject=Dealer Price List
       variant: secondary
 stats:
   - value: '1'
-    label: 'Official distributor per country or region'
+    label: 'Ametlik levitaja riigi või piirkonna kohta'
   - value: '100–300'
-    label: 'Minimum first order (Country / Regional)'
+    label: 'Minimaalne esitellimus (riik / piirkond)'
   - value: '50+'
-    label: 'Countries served globally'
+    label: 'Riike teenindatud üleilmiselt'
   - value: '12–16'
-    label: 'Weeks standard lead time (FOB Qingdao)'
+    label: 'Nädalat standard täitmisaeg (FOB Qingdao)'
 features:
-  title: 'Why Partner With OLagoon'
-  subtitle: 'A one-country-one-distributor model with the support structure to make the territory pay. Exclusivity is earned and maintained — not a permanent right.'
+  title: 'Miks teha partnerlust OLagooniga'
+  subtitle: 'Üks-riik-üks-levitaja mudel koos tugistruktuuriga, mis muudab territooriumi tulusaks. Eksklusiivsus teenitakse ja säilitatakse — see pole alaline õigus.'
   columns: 3
   items:
-    - title: 'Territory Exclusivity'
-      description: 'One authorized distributor per country or region. No parallel imports, no internal competition. Your investment builds your own moat.'
+    - title: 'Territooriumi eksklusiivsus'
+      description: 'Üks volitatud levitaja riigi või piirkonna kohta. Pole paralleelseid importi, pole sisemist konkurentsi. Sinu investeering ehitab sinu enda vallikraavi.'
       icon: 'tabler:shield-check'
-    - title: 'Channel Conflict Protection'
-      description: 'Direct orders from your region are routed through you, and pricing protects your margin. OLagoon does not sell around its country partners.'
+    - title: 'Kanalkonflikti kaitse'
+      description: 'Sinu piirkonnast otse tellimused suunatakse sinu kaudu ja hinnad kaitsevad sinu marginalit. OLagoon ei müü oma riigipartneritest mööda.'
       icon: 'tabler:users'
-    - title: 'Direct-Factory Margins & Rebates'
-      description: 'Dealer price list with rebates on committed volumes. No middlemen. FOB Qingdao shipping with full export documentation.'
+    - title: 'Otsetehase marginalid ja tagasimaksed'
+      description: 'Edasimüüja hinnakiri koos tagasimaksetega kokkulepitud mahtudelt. Pole vahendajaid. FOB Qingdao tarned koos täieliku ekspordidokumentatsiooniga.'
       icon: 'tabler:coins'
-    - title: '10-Module Partner Support Program'
-      description: 'Onboarding, go-to-market, training, marketing and joint market funding, spare parts and after-sales, warranty, ordering tools, and a partner portal — covered in your Distribution Agreement.'
+    - title: '10-mooduliline partneri tugiprogramm'
+      description: 'Sisseelumine, turuleviimine, koolitus, turundus ja ühine turufinantseerimine, varuosad ja müügijärgne tugi, garantii, tellimistööriistad ja partneriportaal — kõik kaetud sinu levitamislepingus.'
       icon: 'tabler:rocket'
-    - title: 'Marketing & Joint Market Funds'
-      description: 'Localized campaign assets, dealer POS materials, event kits, digital content in multiple languages, and co-marketing support for launch seasons.'
+    - title: 'Turundus ja ühised turufondid'
+      description: 'Lokaliseeritud kampaaniaressursid, edasimüüja POS-materjalid, ürituste komplektid, digitaalne sisu mitmes keeles ja koosturunduse tugi käivitushooaegadeks.'
       icon: 'tabler:mood-smile'
-    - title: 'Product, Sales & Technical Training'
-      description: 'Structured onboarding sessions on product, sales, and technical knowledge, with updated materials as the range evolves.'
+    - title: 'Toote-, müügi- ja tehniline koolitus'
+      description: 'Struktureeritud sisseelumisseansid toote, müügi ja tehniliste teadmiste osas koos uuendatud materjalidega, kui sortiment areneb.'
       icon: 'tabler:presentation'
-    - title: 'Spare Parts & After-Sales Support'
-      description: 'Spare parts supply, warranty registration and claims handling, and product datasheets and manuals for your local service team.'
+    - title: 'Varuosad ja müügijärgne tugi'
+      description: 'Varuosade varustamine, garantiiregistreerimine ja nõuete käsitlemine ning tootelehed ja juhendid sinu kohalikule teenindusmeeskonnale.'
       icon: 'tabler:settings'
-    - title: 'Dedicated Account Manager & Partner Portal'
-      description: 'A personal distributor manager plus access to price lists, order status, and marketing resources through the OLagoon partner portal.'
+    - title: 'Pühendunud kontohaldur ja partneriportaal'
+      description: 'Isiklik levitajate haldur koos juurdepääsuga hinnakirjadele, tellimuste olekule ja turundusressurssidele OLagooni partneriportaali kaudu.'
       icon: 'tabler:user-check'
 table:
-  title: 'Partnership Tiers, MOQ & Order Terms'
-  subtitle: 'Choose the tier that matches your market potential. All prices in USD, FOB Qingdao.'
-  caption: 'Sample and trial orders (5–30 units) carry no territorial protection. Country exclusivity applies only to signed Country / Regional Distributor agreements — it is maintained by first-order completion, annual purchase targets, local stock, after-sales capability, and continued market investment, and is not a permanent or perpetual right.'
+  title: 'Partnerluse astmed, MOQ ja tellimistingimused'
+  subtitle: 'Vali aste, mis vastab sinu turu potentsiaalile. Kõik hinnad USA dollarites, FOB Qingdao.'
+  caption: 'Proovi- ja katsetellimused (5–30 ühikut) ei oma territooriumikaitset. Riigi eksklusiivsus kehtib ainult allkirjastatud riigi / piirkondliku levitaja lepingute puhul — seda säilitatakse esitellimuse täitmise, aastaste ostueesmärkide, kohaliku laoseisu, müügijärgse võimekuse ja pideva turuinvesteeringuga ning see pole alaline ega igavene õigus.'
   head:
-    - Program Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Programmi aste
+    - Minimaalne tellimus (ühikut)
+    - Täitmisaeg
+    - Makse
   rows:
-    - [Sample / Product Evaluation, 5–10, 15–20 working days, 100% prepaid]
-    - [Trial Order, 10–30, 15–20 working days, 100% prepaid]
-    - [Authorized Dealer, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Country / Regional Distributor, 100–300, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [Custom & Private Label (standard), 50+, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Deep Custom (new molds, packaging), 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
-    - [Full Product Line Rights, '300–1,000', 10–14 weeks, 30% deposit / 70% before shipment]
+    - [Proov / toote hindamine, 5–10, 15–20 tööpäeva, 100% ettemaks]
+    - [Katsetellimus, 10–30, 15–20 tööpäeva, 100% ettemaks]
+    - [Volitatud edasimüüja, 30–50, 12–16 nädalat, 30% ettemakse / 70% enne saatmist]
+    - [Riigi / piirkonna levitaja, 100–300, 10–14 nädalat, 30% ettemakse / 70% enne saatmist]
+    - [Kohandatud ja privaatmärk (standard), 50+, 12–16 nädalat, 30% ettemakse / 70% enne saatmist]
+    - [
+        Sügav kohandamine (uued vormid,
+        pakend),
+        200+,
+        '12–16 nädalat + 15–20 päeva vorme',
+        30% ettemakse / 70% enne saatmist,
+      ]
+    - ['Kogu tootesarja õigused', '300–1 000', 10–14 nädalat, 30% ettemakse / 70% enne saatmist]
 faqs:
-  title: 'Country Partnership — FAQ'
-  subtitle: 'The questions serious country partners ask before applying.'
+  title: 'Riikide partnerlus — KKK'
+  subtitle: 'Küsimused, mille tõsised riigipartnerid esitavad enne kandideerimist.'
   items:
-    - title: 'What does one-country-one-distributor really mean?'
-      description: 'OLagoon appoints a single authorized distributor with exclusive rights for a defined territory. We do not sell from our global or regional channels into a protected country. Your territory ownership holds for as long as the Distribution Agreement is met.'
-    - title: 'Is the territory exclusive forever?'
-      description: 'No. Exclusivity is conditional, not perpetual. It is maintained through a signed Distribution Agreement, completion of your first order, annual purchase targets, local stock, after-sales capability, and continued market investment. If these are not met, the territory can be renegotiated or reassigned.'
-    - title: 'What is the minimum first order?'
-      description: 'Country and regional distributors start at 100–300 units; authorized dealers at 30–50 units; trial orders from 10–30 units let you validate the market first (trial and sample orders carry no territory protection). Custom and private-label programs follow separate MOQs listed in the tiers above.'
-    - title: 'What support is included in the 10-module support program?'
-      description: 'Tiers and qualification, territory protection, MOQ / pricing / annual rebates, inventory and order execution, marketing assets and joint market funds, product / sales / technical training, spare parts and after-sales, warranty registration, the partner portal, and product datasheets, marketing asset library, annual rebate schedule, and shipping and packing lists.'
-    - title: 'How does OLagoon protect me from channel conflict?'
-      description: 'Each territory has exactly one authorized distributor. Inquiries and direct orders from your region are routed through you, website forms are forwarded toward the local partner where one exists, and the global team only escalates when a partner does not respond.'
-    - title: 'What are the shipping and payment terms?'
-      description: 'Orders ship FOB Qingdao with full export documentation. Production orders are 30% deposit with 70% before shipment; trial and sample orders are prepaid. Production runs take 12–16 weeks at 50–100 units, 10–14 weeks at 300–1,000 units, and 8–12 weeks above 1,000 units; sample runs ship in 15–20 working days.'
-    - title: 'How do I apply?'
-      description: 'Send your application via the contact form with market details. We review market fit, retail presence, and logistics capability, then respond within 3 business days with next steps and a sample Distribution Agreement.'
+    - title: 'Mida tähendab üks-riik-üks-levitaja tegelikult?'
+      description: 'OLagoon nimetab ühe volitatud levitaja koos eksklusiivsete õigustega määratletud territooriumile. Me ei müü meie globaalsetest või piirkondlikest kanalitest kaitstud riiki. Sinu territooriumi omamine kehtib seni, kuni levitamislepingut täidetakse.'
+    - title: 'Kas territoorium on eksklusiivne igaveseks?'
+      description: 'Ei. Eksklusiivsus on tingimuslik, mitte igavene. Seda säilitatakse allkirjastatud levitamislepingu, esimese tellimuse täitmise, aastaste ostueesmärkide, kohaliku laoseisu, müügijärgse võimekuse ja pideva turuinvesteeringuga. Kui neid ei täideta, saab territooriumi üle läbi rääkida või ümber määrata.'
+    - title: 'Mis on minimaalne esitellimus?'
+      description: 'Riigi ja piirkonna levitajad alustavad 100–300 ühikust; volitatud edasimüüjad 30–50 ühikust; katsetellimused alates 10–30 ühikust lasevad turul kõigepealt valideerida (katse- ja proovitellimused ei anna territooriumikaitset). Kohandatud ja privaatmärgi programmid järgivad ülaltoodud astudes loetletud eraldi MOQsid.'
+    - title: 'Mida hõlmab 10-mooduline tugiprogramm?'
+      description: 'Astmed ja kvalifikatsioon, territooriumikaitse, MOQ / hinnad / aastased tagasimaksed, laoseis ja tellimuste täitmine, turundusressursid ja ühised turufondid, toote / müügi / tehniline koolitus, varuosad ja müügijärgne tugi, garantiiregistreerimine, partneriportaal ning tootelehed, turundusressursside kogu, aastane tagasimaksete ajakava ning saatmis- ja pakendiloendid.'
+    - title: 'Kuidas OLagoon kaitseb mind kanalkonflikti eest?'
+      description: 'Igal territooriumil on täpselt üks volitatud levitaja. Sinu piirkonna päringud ja otsetellimused suunatakse sinu kaudu, veebivormid edastatakse kohalikule partnerile, kus see on olemas, ja globaalne meeskond eskaleerib ainult siis, kui partner ei vasta.'
+    - title: 'Millised on saatmis- ja maksetingimused?'
+      description: 'Tellimused saadetakse FOB Qingdao koos täieliku ekspordidokumentatsiooniga. Tootmistellimused on 30% ettemakse ja 70% enne saatmist; katse- ja proovitellimused on ettemaksuga. Tootmispartiid võtavad aega 12–16 nädalat 50–100 ühiku puhul, 10–14 nädalat 300–1 000 ühiku puhul ja 8–12 nädalat üle 1 000 ühiku puhul; proovipartiid saadetakse 15–20 tööpäevaga.'
+    - title: 'Kuidas kandideerida?'
+      description: 'Saada oma kandidatuur kontaktvormi kaudu koos turu üksikasjadega. Me hindame turu sobivust, jaemüügikohalolekut ja logistikavõimekust ning vastame 3 tööpäeva jooksul järgmiste sammude ja näidislevitamislepinguga.'
 cta:
-  title: 'Own your market.'
-  subtitle: 'Apply for the OLagoon Country Partnership and get a response within 3 business days.'
+  title: 'Oma turg sinu käes.'
+  subtitle: 'Kandideeri OLagooni riigipartnerlusele ja saa vastus 3 tööpäeva jooksul.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Kandideeri riigipartnerlusele'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Download the Program Overview'
+    - text: 'Laadi alla programmi ülevaade'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Partner With'
-  sentence: 'OLagoon partners with established outdoor, garden, and leisure distributors who serve retail chains, rental operators, swim schools, resorts, and residential buyers with premium drop-stitch inflatable pools — and who commit to building the OLagoon brand in their country.'
+  tagline: 'Kellega me partnerdame'
+  sentence: 'OLagoon partnerdab tuntud välitingimuste-, aia- ja vabaajalevitajatega, kes teenindavad jaemüügikette, rendioperaatoreid, ujumiskoole, kuurorte ja erasektori ostjaid preemium drop-stitch täispuhutavate basseinidega — ja kes kohustuvad ehitama OLagooni kaubamärki oma riigis.'
   audiences:
-    - 'Pool & Outdoor Leisure Distributors'
-    - 'Outdoor & Sports Retail'
-    - 'Rental & Resort Operators'
-    - 'Swim & Aquatic Schools'
-    - 'Backyard Leisure Communities'
+    - 'Basseini- ja välitingimuste vabaaja levitajad'
+    - 'Välis- ja spordijaemüük'
+    - 'Rendi- ja kuurordioperaatorid'
+    - 'Ujumis- ja veekoolid'
+    - 'Tagaaia vabaajakogukonnad'
