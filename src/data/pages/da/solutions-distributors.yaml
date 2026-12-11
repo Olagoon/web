@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'Engros-distributionspartnerprogram for pools | {SITE}'
+  description: 'Bliv en del af OLagoons globale distributionsnetværk for pool-engros. Eksklusive områder, komplet produktportefølje af oppustelige pools, konkurrencedygtige engrospriser og dedikeret kundepleje i 50+ lande.'
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: Distributører
+  title: 'Bliv en del af vores globale<br />distributionsnetværk'
+  subtitle: 'Partnerprogram for pool-engrosdistribution med eksklusive områder, komplet produktportefølje af oppustelige pools og førsteklasses support. OLagoon sender til 50+ lande — vi søger etablerede outdoor- og fritidsdistributører.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: OLagoons pool- og engineeringteam til designmøde
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: Det får distributører
+  subtitle: 'Alt, hvad du skal bruge for at lykkes på dit marked.'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'Eksklusive område-rettigheder'
+    - 'Komplet produktkatalog (pool, tilbehør, reservedele)'
+    - 'Konkurrencedygtige engrospriser'
+    - 'Markedsførings- og salgsmateriale (oversat)'
+    - 'Træningsprogram (produkt, salg, vedligehold)'
+    - 'Support til messer'
+    - 'Prøveprogram'
+    - 'Drop-ship-mulighed'
+    - 'Dedikeret distributør-account-manager'
+    - '45-60 dages betalingsbetingelser'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: Nuværende distribution
+  subtitle: 'OLagoon betjener i øjeblikket disse markeder direkte.'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
-    - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
-    - name: Oceania
-      countries: 'Australia, New Zealand'
-    - name: Africa
-      countries: 'South Africa, Morocco'
+    - name: Europa
+      countries: 'Frankrig, Tyskland, Storbritannien, Spanien, Italien, Holland, Sverige, Norge, Polen, Grækenland'
+    - name: Asien
+      countries: 'Japan, Sydkorea, Kina, Thailand, Singapore'
+    - name: Mellemøsten
+      countries: 'UAE, Saudi-Arabien'
+    - name: Amerika
+      countries: 'USA, Canada, Brasilien, Mexico'
+    - name: Oceanien
+      countries: 'Australien, New Zealand'
+    - name: Afrika
+      countries: 'Sydafrika, Marokko'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'Klar til at blive distributør?'
+  subtitle: 'Ansøg om vores distributørprogram, eller download vores informationspakke til distributører.'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'Ansøg om distributørprogram'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'Download distributørpakken'
       href: '/resources/download-catalog/'
       variant: 'secondary'

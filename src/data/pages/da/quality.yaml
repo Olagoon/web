@@ -1,58 +1,58 @@
 meta:
-  title: 'Quality & Testing — Manufacturing Control | {SITE}'
-  description: 'OLagoon quality system: independent testing lab, ISO 9001 processes, and every unit tested before shipment. Quality control for inflatable pools manufacturing.'
+  title: 'Kvalitet og test — produktionskontrol | {SITE}'
+  description: 'OLagoons kvalitetssystem: uafhængigt testlaboratorium, ISO 9001-processer og hver enhed testet inden forsendelse. Kvalitetskontrol af produktion af oppustelige pools.'
   keywords:
-    - 'pool quality control'
-    - 'inflatable pools testing'
-    - 'inflatable pool quality assurance'
-    - 'pool factory quality'
+    - 'pool-kvalitetskontrol'
+    - 'test af oppustelige pools'
+    - 'kvalitetssikring af oppustelige pools'
+    - 'kvalitet i poolfabrik'
 hero:
-  tagline: Quality Assurance
-  title: Performance & Quality Testing
-  subtitle: Every OLagoon inflatable pools undergoes rigorous performance and quality control testing at our R&D Center before it ships. Our comprehensive pool quality testing provides tangible proof of product excellence for OEM and wholesale buyers.
+  tagline: Kvalitetssikring
+  title: Ydeevne- og kvalitetstest
+  subtitle: Hver OLagoon-oppustelig pool gennemgår grundig test af ydeevne og kvalitetskontrol i vores R&D-center, inden den sendes. Vores omfattende pool-kvalitetstest giver OEM- og engroskøbere håndgribeligt bevis på produktets kvalitet.
 
 stats:
   - value: 100%
-    label: Units pressure-tested
+    label: Enheder tryktestet
   - value: '8'
-    label: Testing protocols
+    label: Testprotokoller
   - value: ISO 9001
-    label: Quality certified
-  - value: 2-Year
-    label: Limited warranty
+    label: Kvalitetscertificeret
+  - value: 2-årig
+    label: Begrænset garanti
 
 tests:
-  - title: Pressure Testing
-    description: Inflatable chambers are subjected to pressures exceeding their recommended operating limits for extended periods. This verifies the airtightness and structural integrity of the material and seams, ensuring the product can withstand intended use and potential over-inflation without failure or leaks.
+  - title: Tryktest
+    description: Oppustelige kamre udsættes for tryk, der overstiger de anbefalede driftsgrænser, over længere perioder. Det verificerer luftheden og materialets og sømmenes strukturelle integritet og sikrer, at produktet kan holde til den tiltænkte brug og eventuel overoppustning uden fejl eller lækager.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-pressure-testing.webp
-  - title: Impact Testing
-    description: Products are subjected to controlled impacts from various weights and angles. This assesses the material's resistance to punctures, tears, and damage from collisions with obstacles in the water, demonstrating durability and longevity.
+  - title: Stødtest
+    description: Produkterne udsættes for kontrollerede stød fra forskellige vægte og vinkler. Det vurderer materialets modstandskraft mod punkteringer, river og skader fra sammenstød med forhindringer i vandet og demonstrerer holdbarhed og lang levetid.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-  - title: UV Resistance Testing
-    description: Material samples undergo accelerated UV exposure simulating years of harsh sunlight, then are re-tested for tensile strength retention and colorfastness. This verifies the PVC compounds resist fading, chalking, and cracking, ensuring long-term durability in sunny outdoor environments.
+  - title: UV-modstandstest
+    description: Materialemønstre udsættes for accelereret UV-eksponering, der simulerer års barsk sol, og testes derefter igen for tilbageholdt trækstyrke og farveægthed. Det verificerer, at PVC-blandingerne modstår falmen, kridtning og revnedannelse, hvilket sikrer langvarig holdbarhed i solrige udendørsmiljøer.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-  - title: Abrasion Resistance Testing
-    description: Material samples are rubbed against abrasive surfaces for a specified number of cycles under controlled pressure. This measures the material's ability to withstand wear and tear from repeated use, contact with sand, rocks, or other surfaces, ensuring long-term durability.
+  - title: Slidstyrketest
+    description: Materialemønstre gnides mod slibende overflader et specificeret antal cyklusser under kontrolleret tryk. Det måler materialets evne til at modstå slid fra gentagen brug og kontakt med sand, sten eller andre overflader og sikrer langvarig holdbarhed.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-pvc-material-testing.webp
-  - title: Low-Temperature Performance Testing
-    description: Products are tested in cold environments to assess functionality and durability in various temperature conditions, preventing stiffness or cracking in colder waters. Essential for pools destined for winter storage or high-latitude use.
+  - title: Ydeevnetest ved lave temperaturer
+    description: Produkterne testes i kolde miljøer for at vurdere funktionalitet og holdbarhed under forskellige temperaturforhold, så stivhed eller revnedannelse i koldere vand undgås. Essentielt for pools, der skal opbevares om vinteren eller bruges på høje breddegrader.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-  - title: Load Capacity Testing
-    description: Products are tested with various weights to determine their maximum load-bearing capacity and ensure they safely support the intended bather load. Every model's rated capacity is verified before release.
+  - title: Test af lastkapacitet
+    description: Produkterne testes med forskellige vægte for at fastslå deres maksimale bæreevne og sikre, at de sikkert kan bære den tiltænkte belastning fra badegæster. Hver models angivne kapacitet verificeres inden frigivelse.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-stock-boat-inventory.webp
-  - title: Stability & Rigidity Testing
-    description: Pool walls and floor are tested for rigidity and shape retention at rated pressure and full water load, verifying that the pool holds its form and stays stable through real-world use. Every model's structural performance is validated before release.
+  - title: Stabilitets- og stivhedstest
+    description: Poolens vægge og gulv testes for stivhed og formfasthed ved nominelt tryk og fuld vandlast, hvilket verificerer, at poolen bevarer sin form og forbliver stabil ved reel brug. Hver models strukturelle ydeevne valideres inden frigivelse.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-  - title: Watertightness Testing
-    description: Fully assembled products are submerged or subjected to water spray to check for any leaks through seams, valves, or materials. Every pool passes a mandatory watertightness check before shipping.
+  - title: Test af vandtæthed
+    description: Helt monterede produkter neddykkes eller udsættes for vandstråler for at kontrollere for lækager gennem sømme, ventiler eller materialer. Hver pool består en obligatorisk vandtæthedskontrol inden forsendelse.
     image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department-2.webp
 
 testing_section:
-  tagline: Testing Procedures
-  title: Rigorous Testing at Every Stage
+  tagline: Testprocedurer
+  title: Grundig test på hvert trin
 
 commitment:
-  title: Our Commitment
-  body: Through these rigorous testing procedures, {SITE} provides customers with the assurance that our inflatable pools are not only high-performing but also built to last — ensuring countless enjoyable and safe adventures on the water. Our quality lab operates independently from production and reports directly to management.
-  cta: Request testing documentation
+  title: Vores løfte
+  body: Gennem disse grundige testprocedurer giver {SITE} kunderne sikkerhed for, at vores oppustelige pools ikke blot yder godt, men også er bygget til at holde — så der er sikret utallige gode og sikre oplevelser på vandet. Vores kvalitetslaboratorium opererer uafhængigt af produktionen og refererer direkte til ledelsen.
+  cta: Anmod om testdokumentation
   cta_link: /contact/
