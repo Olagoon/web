@@ -1,91 +1,91 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'Kontakt — partnerskab og produktforespørgsler | {SITE}'
+  description: 'Kontakt OLagoon vedrørende partnerskab, co-brand og private label-forespørgsler eller professionelle flåder. Mærke for oppustelige pools — vi svarer inden for 2 hverdage.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'pool-distributør tilbud'
+    - 'professionel poollleverandør'
+    - 'kontakt poolproducent'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: Kontakt
+  title: KONTAKT OS
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: Send os en besked
+  subtitle: Ved tilbud, tekniske spørgsmål eller partnerskabsforespørgsler — skriv til os. Vi svarer inden for én hverdag.
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: Send forespørgsel → Få et tilbud
+  success_message: Tak! Din besked er landet i vores indbakke. Vi svarer inden for én hverdag.
+  error_message: Noget gik galt ved afsendelsen. Prøv igen, eller skriv direkte til os.
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'Anti-spam: løs venligst følgende'
   fields:
     - name: country
-      label: Country
+      label: Land
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: Anslået ordremængde
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: Vælg din anslåede mængde...
         - value: sample
-          label: Samples / Prototypes only
+          label: Kun prøver / prototyper
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5-10 enheder (prøver / trial)
         - value: '50-100'
-          label: 50–100 units
+          label: 50-100 enheder
         - value: '100-500'
-          label: 100–500 units
+          label: 100-500 enheder
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ enheder (volumenpriser)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: Brug for tilpasning?
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: Vælg tilpasningstype...
         - value: none
-          label: Standard product (no customization)
+          label: Standardprodukt (ingen tilpasning)
         - value: logo
-          label: Custom Logo / Branding only
+          label: Kun custom-logo / branding
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: Fuld co-brand (størrelse, farve, grafik, emballage)
         - value: consultation
-          label: Not sure — need consultation
+          label: Ikke sikker — har brug for rådgivning
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: Interesserende produktkategorier
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: Vælg produktkategori...
         - value: all
-          label: All products / Full catalog
+          label: Alle produkter / hele kataloget
         - value: pool
-          label: pools / inflatable pool
+          label: Pools / oppustelig pool
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: Pooltilbehør og reservedele
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: Tilbehør (pumper, årer, tasker)
       step: 1
     - name: firstName
-      label: First Name
+      label: Fornavn
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: Efternavn
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: Virksomhedsnavn
       row: 2
       step: 2
     - name: email
@@ -100,47 +100,47 @@ contact_form:
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: Adresse
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: Postnummer
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: Emne
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: Besked
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: Andre måder at nå os på
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: Salgsforespørgsler
+      description: Tilbud, konfigurationer, dealeransøgninger og større ordrer.
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: Teknisk support
+      description: Garanti, reparationer, reservedele og spørgsmål til drift.
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: Presse og partnerskaber
+      description: Mediepakker, sponsorater og branchsamarbejder.
       icon: tabler:news
-    - title: Phone
+    - title: Telefon
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: E-mail
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
+    - title: Hovedkontor
       description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
+  title: Vores placering
+  subtitle: Besøg os i vores hovedkontor
   address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
   zoom: 15

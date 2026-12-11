@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'Mærket OLagoon — pool-ingeniørarbejde og partnerskab | {SITE}'
+  description: 'OLagoon: et mærke for oppustelige pools, der indgår partnerskab med fritidsmærker, distributører, svømmeklubber og virksomheder gennem fællesbrandede kollektioner, private label og landsdistributionsprogrammer.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'mærket OLagoon'
+    - 'mærke for oppustelige pools'
+    - 'kinesisk poolproducent'
 hero:
-  tagline: Brand
+  tagline: Mærke
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Ocean-performance for enhver surfer
+  cta: Udforsk udstyr →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Udforsk pools
   secondary_cta_link: /guides/
 
 position:
   tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  subtitle: Ocean-performance for enhver surfer
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Produkter
+  cta: Alle produkter →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: Globalt
+  title: Tilgængelig i {count} regioner
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: Sociale medier
+  title: Hvad surfere læser
+  read_guide: Læs guiden →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Begynd din rejse ud i oceanet
+  subtitle: Hvert produkt CE-certificeret. Dækket af garanti. Konstrueret til rigtige haver.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: Om {BRAND}

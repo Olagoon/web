@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'Leverandør af pooludlejningsudstyr og flådeløsninger | {SITE}'
+  description: 'Leverandør af pooludlejningsudstyr til udlejningsoperatører inden for fest og events. Kommercielle drop-stitch-pools til høj omsætning, konstrueret til gentagen udlejning — UV-bestandigt PVC, forstærkede sømme og hurtigtørrende overflader. Skaler din udlejningsforretning med OLagoon.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: Udlejningsoperatører
+  title: 'Skaler din udlejningsforretning<br />med tryghed'
+  subtitle: 'Leverandør af pooludlejningsudstyr til udlejningsoperatører inden for fest og events. Pools til høj omsætning, konstrueret til udlejning weekend efter weekend, hele sæsonen. Din kalender står aldrig stille.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: Udlejningsflåde af OLagoon-pools klar til weekendbookinger
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: Bygget til udlejningens hverdag
+  subtitle: 'Hver pool er konstrueret til 500+ udlejningscyklusser med minimal vedligehold.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: '500+ udlejningscyklusser'
+      description: 'Ventiler og sømme cyklustestet til mere end 500 opsætninger, nedtagninger og indrulninger.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'UV-bestandigt stof'
+      description: 'Ingen falmen eller nedbrydning efter en hel sæson udendørs.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Drop-stitch 2.0-kerne'
+      description: '16.000 tråde/m² — stive vægge ved 5-6 PSI, langt stærkere end generiske oppustelige produkter.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Hurtigtørrende overflader'
+      description: 'Pools aftørres og rulles sammen til næste booking på under 30 minutter.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Kompakt opbevaring'
+      description: 'Pools foldes sammen i opbevaringsposer — en hel udlejningsflåde er på én varevogn.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Farvekodede størrelser'
+      description: 'Personalet griber den rigtige pool med det samme med farvekodede størrelser.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: Driftstal
   stats:
-    - title: Pool Setup
+    - title: Poolopsætning
       amount: '< 30 min'
-    - title: Daily Care
+    - title: Daglig pleje
       amount: '~15 min'
-    - title: Parts Dispatch
-      amount: '48h'
-    - title: Defect Rate
-      amount: '< 0.5%'
+    - title: Afsendelse af reservedele
+      amount: '48 t'
+    - title: Fejlrate
+      amount: '< 0,5 %'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: Guide til flådestørrelse
+  subtitle: 'Beregn flådestørrelse og omsætningspotentiale for din udlejningsdrift.'
   tiers:
-    - label: Starter Fleet
+    - label: Startflåde
       pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
+      revenue: '25.000-45.000 $/år'
+    - label: Voksende drift
       pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
+      revenue: '45.000-90.000 $/år'
+    - label: Drift med flere hold
       pools: '8-12'
-      revenue: '$90K-$150K/yr'
+      revenue: '90.000-150.000 $/år'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Klar til at skalere din udlejningsforretning?'
+  subtitle: 'Få udlejningspriser eller sammenlign poolmodeller til din drift.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Få udlejningspriser'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Sammenlign poolmodeller'
       href: '/compare/'
       variant: 'secondary'

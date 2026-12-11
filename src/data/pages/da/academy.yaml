@@ -1,175 +1,175 @@
 meta:
-  title: 'Academy — Pool Care Guides & Learning Center | {SITE}'
-  description: 'OLagoon Academy: drop-stitch pool guides, setup tutorials, water care, safety essentials, and materials knowledge for pool owners and professionals.'
+  title: 'Academy — poolplejeguides og læringscenter | {SITE}'
+  description: 'OLagoon Academy: drop-stitch pool-guides, opsætningsvejledninger, vandpleje, sikkerhedsgrundlag og materialeviden til poolejere og fagfolk.'
   keywords:
-    - 'drop stitch pool guide'
-    - 'inflatable pool setup'
-    - 'pool water care'
-    - 'pool safety essentials'
-    - 'pool maintenance'
+    - 'drop-stitch pool-guide'
+    - 'opsætning af oppustelig pool'
+    - 'poolvandpleje'
+    - 'poolsikkerhed'
+    - 'poolvedligeholdelse'
 hero:
   tagline: OLagoon Academy
-  title: Learning Center
-  subtitle: Guides and tutorials for every pool owner — from first setup to water care, safety, and seasonal maintenance
+  title: Læringscenter
+  subtitle: Guides og vejledninger til enhver poolejer — fra første opsætning til vandpleje, sikkerhed og sæsonvedligeholdelse
 
 categories:
-  - level: Getting Started
+  - level: Kom godt i gang
     color: from-green-500 to-emerald-600
     badge: bg-green-100 text-green-700
     guides:
-      - title: Choosing Your Pool
-        desc: Size, capacity, and placement — how to pick the right drop-stitch pool for your backyard and family.
+      - title: Vælg din pool
+        desc: Størrelse, kapacitet og placering — hvordan du vælger den rigtige drop-stitch-pool til din have og familie.
         slug: choosing-a-drop-stitch-pool
-      - title: First Setup
-        desc: Unbox, inflate, fill, and swim — a complete walkthrough of your first pool setup in under 30 minutes.
+      - title: Første opsætning
+        desc: Pak ud, oppust, fyld og svøm — en komplet gennemgang af din første poolopsætning på under 30 minutter.
         slug: pool-setup-guide
-      - title: Pool Safety Essentials
-        desc: Supervision rules, entry and exit practice, barrier placement, and everyday water safety habits.
+      - title: Grundlæggende poolsikkerhed
+        desc: Opsynsregler, ind- og udgangspraksis, placering af barrierer og daglige vaner for vandsikkerhed.
         slug: pool-safety-essentials
-  - level: Water Care
+  - level: Vandpleje
     color: from-blue-500 to-indigo-600
     badge: bg-blue-100 text-blue-700
     guides:
-      - title: Water Care Basics
-        desc: Filtration schedules, sanitizer levels, and testing routines for clear, healthy pool water all season.
+      - title: Grundlæggende vandpleje
+        desc: Filtreringsskemaer, desinfektionsniveauer og testrutiner for klart, sundt poolvand hele sæsonen.
         slug: pool-water-care
-      - title: Filtration & Circulation
-        desc: How your sand filter pump works, when to backwash, and how to keep water circulating efficiently.
+      - title: Filtrering og cirkulation
+        desc: Sådan virker din sandfilterpumpe, hvornår du skal bagskylle, og hvordan du holder vandet i effektiv cirkulation.
         slug: pool-water-care
-      - title: Preventing Algae & Cloudiness
-        desc: Troubleshooting green or cloudy water — causes, quick fixes, and prevention routines.
+      - title: Forebyg alger og uklart vand
+        desc: Fejlfinding af grønt eller uklart vand — årsager, hurtige løsninger og forebyggende rutiner.
         slug: pool-water-care
-  - level: Technology
+  - level: Teknologi
     color: from-purple-500 to-violet-600
     badge: bg-purple-100 text-purple-700
     guides:
-      - title: Drop-Stitch Engineering
-        desc: How thousands of internal threads turn flexible PVC into a rigid, high-pressure pool structure.
+      - title: Drop-stitch-ingeniørarbejde
+        desc: Sådan forvandler tusindvis af interne tråde fleksibelt PVC til en stiv, højtryks-poolkonstruktion.
         slug: drop-stitch-pool-engineering
-      - title: Inflatable vs Rigid Pools
-        desc: Cost, setup, storage, durability, and feel — a complete comparison for backyard buyers.
+      - title: Oppustelige pools mod stive pools
+        desc: Pris, opsætning, opbevaring, holdbarhed og fornemmelse — en komplet sammenligning til havekøbere.
         slug: inflatable-pool-vs-rigid-pool
-      - title: Materials Deep Dive
-        desc: PVC layers, UV stabilizers, and reinforced seam bands — what makes a drop-stitch pool last a decade.
+      - title: Materialer i dybden
+        desc: PVC-lag, UV-stabilisatorer og forstærkede sømbånd — det der får en drop-stitch-pool til at holde et årti.
         slug: drop-stitch-pool-engineering
-  - level: Maintenance
+  - level: Vedligeholdelse
     color: from-amber-500 to-orange-600
     badge: bg-amber-100 text-amber-700
     guides:
-      - title: Cleaning & Care
-        desc: Surface cleaning, UV protection, seam inspection, and proper drying before every storage.
+      - title: Rengøring og pleje
+        desc: Overfladerens, UV-beskyttelse, sømkontrol og korrekt tørring før hver opbevaring.
         slug: pool-setup-guide
-      - title: Winter Storage
-        desc: Drain, clean, dry, fold — best practices for storing your pool through the off-season.
+      - title: Vinteropbevaring
+        desc: Tøm, rengør, tør, fold — bedste praksis for opbevaring af din pool gennem lavsæsonen.
         slug: pool-winter-storage
-      - title: Repairs & Patches
-        desc: Fix small punctures and seam issues with the included PVC repair kit — step by step.
+      - title: Reparationer og lapper
+        desc: Ret små punkteringer og sømproblemer med det medfølgende PVC-reparationsæt — trin for trin.
         slug: pool-setup-guide
 
-knowledge_center_tagline: 'Knowledge Center'
-knowledge_center_title: 'Pool Ownership & Industry Guides'
-knowledge_center_subtitle: 'Expert knowledge and buying guides for pool owners, facilities operators, and retail partners.'
+knowledge_center_tagline: 'Videncenter'
+knowledge_center_title: 'Guides til poolejerskab og branchen'
+knowledge_center_subtitle: 'Ekspertviden og købeguides til poolejere, driftsansvarlige for anlæg og detailpartnere.'
 
 knowledge_sections:
-  - title: 'Buying Knowledge'
-    tagline: 'Drop-Stitch Pool Guides'
-    desc: 'Everything about drop-stitch pools — sizing, materials, construction, and buying advice for families and commercial buyers.'
+  - title: 'Købsviden'
+    tagline: 'Drop-stitch pool-guides'
+    desc: 'Alt om drop-stitch-pools — størrelser, materialer, konstruktion og købsrådgivning til familier og kommercielle købere.'
     guides:
-      - title: 'How to Choose the Right Pool'
-        desc: 'Complete guide to selecting a drop-stitch pool — size, capacity, material, and intended use.'
+      - title: 'Sådan vælger du den rigtige pool'
+        desc: 'Komplet guide til valg af drop-stitch-pool — størrelse, kapacitet, materiale og tiltænkt brug.'
         href: '/v2/choosing-a-drop-stitch-pool/'
-      - title: 'Inflatable vs Rigid Pool'
-        desc: 'Inflatable vs rigid pools — cost, setup, storage, durability, and value compared.'
+      - title: 'Oppustelig pool mod stiv pool'
+        desc: 'Oppustelige pools mod stive pools — pris, opsætning, opbevaring, holdbarhed og værdi sammenlignet.'
         href: '/v2/inflatable-pool-vs-rigid-pool/'
-      - title: 'Compact Plunge vs Family vs Grand Lagoon'
-        desc: 'The three OLagoon pool sizes compared — footprint, capacity, and ideal backyard.'
+      - title: 'Compact Plunge mod Family Oasis mod Grand Lagoon'
+        desc: 'De tre OLagoon-poolstørrelser sammenlignet — fodaftryk, kapacitet og den ideelle have.'
         href: '/products/'
-      - title: 'Drop-Stitch vs Traditional Construction'
-        desc: 'Why drop-stitch cores beat vinyl-tube and frame-pool construction in rigidity and lifespan.'
+      - title: 'Drop-stitch mod traditionel konstruktion'
+        desc: 'Hvorfor drop-stitch-kerner slår vinylrørs- og stelpool-konstruktion på stivhed og levetid.'
         href: '/v2/drop-stitch-pool-engineering/'
-  - title: 'Setup & Care Guide'
-    tagline: 'Pool Ownership Knowledge'
-    desc: 'Comprehensive guides on inflatable pool setup, water care, filtration, and maintenance best practices.'
+  - title: 'Opsætnings- og plejeguide'
+    tagline: 'Viden om poolejerskab'
+    desc: 'Omfattende guides til opsætning af oppustelige pools, vandpleje, filtrering og bedste praksis for vedligeholdelse.'
     guides:
-      - title: 'PVC Material Guide'
-        desc: 'The PVC materials used in OLagoon pool construction — layers, coatings, and UV resistance.'
+      - title: 'PVC-materialeguide'
+        desc: 'De PVC-materialer, der bruges i OLagoon-poolkonstruktionen — lag, belægninger og UV-resistens.'
         href: '/learn/materials/'
-      - title: 'How Pools Are Made'
-        desc: 'Manufacturing process — material cutting, drop-stitch bonding, seam welding, pressure testing, and quality control.'
+      - title: 'Sådan fremstilles pools'
+        desc: 'Produktionsprocessen — materialeklipning, drop-stitch-samling, sømsvejsning, trykprøvning og kvalitetskontrol.'
         href: '/learn/inflatable-technology/'
-      - title: 'Water Safety Guide'
-        desc: 'Safety standards, capacity limits, supervision rules, and emergency procedures.'
+      - title: 'Vandsikkerhedsguide'
+        desc: 'Sikkerhedsstandarder, kapacitetsgrænser, opsynsregler og nødprocedurer.'
         href: '/learn/water-safety/'
-      - title: 'Seasonal Maintenance'
-        desc: 'Cleaning, water care, and protection routines for a season-long clear pool.'
+      - title: 'Sæsonvedligeholdelse'
+        desc: 'Rengørings-, vandpleje- og beskyttelsesrutiner for en klar pool hele sæsonen.'
         href: '/v2/pool-water-care/'
-  - title: 'Engineering Knowledge'
-    tagline: 'Technology Hub'
-    desc: 'Technical guides covering pool construction, materials, pressure ratings, and structural testing.'
+  - title: 'Ingeniørviden'
+    tagline: 'Teknologi-hub'
+    desc: 'Tekniske guides om poolkonstruktion, materialer, trykratings og strukturelle tests.'
     guides:
-      - title: 'Pool Types Explained'
-        desc: 'Plunge pools, family pools, swim lounges, and custom shapes — learn the differences.'
+      - title: 'Pooltyper forklaret'
+        desc: 'Plunge-pools, familypools, swim-lounges og specialformer — lær forskellene at kende.'
         href: '/products/'
-      - title: 'Drop-Stitch Technology'
-        desc: 'How thousands of internal threads create rigid, high-pressure inflatable structures.'
+      - title: 'Drop-stitch-teknologi'
+        desc: 'Sådan skaber tusindvis af interne tråde stive oppustelige konstruktioner til højt tryk.'
         href: '/learn/drop-stitch-core/'
-      - title: 'Materials Reference'
-        desc: 'PVC denier ratings, fabric weights, UV resistance, and marine-grade materials explained.'
+      - title: 'Materielreference'
+        desc: 'PVC-denier-ratings, stofvægte, UV-resistens og materialer i maritime kvaliteter forklaret.'
         href: '/learn/materials/'
-      - title: 'Pressure & Rigidity'
-        desc: 'Why 5–6 PSI operating pressure keeps 20 cm walls rock-solid under full load.'
+      - title: 'Tryk og stivhed'
+        desc: 'Hvorfor et driftstryk på 5–6 PSI holder 20 cm-vægge klippefaste under fuld belastning.'
         href: '/learn/inflatable-technology/'
-  - title: 'Safety Knowledge'
-    tagline: 'Water Safety Guides'
-    desc: 'Everything about pool safety — supervision, barriers, first aid, and safe play for all ages.'
+  - title: 'Sikkerhedsviden'
+    tagline: 'Guides til vandsikkerhed'
+    desc: 'Alt om poolsikkerhed — opsyn, barrierer, førstehjælp og leg uden risiko i alle aldre.'
     guides:
-      - title: 'Inflatable vs Rigid Pool Safety'
-        desc: 'Safety trade-offs between inflatable and rigid pools — surfaces, edges, and depth.'
+      - title: 'Sikkerhed: oppustelig mod stiv pool'
+        desc: 'Sikkerhedsmæssige afvejninger mellem oppustelige og stive pools — overflader, kanter og dybde.'
         href: '/v2/inflatable-pool-vs-rigid-pool/'
-      - title: 'Dimensions & Capacity Guide'
-        desc: 'How length, width, and wall height affect capacity, stability, and safe occupancy.'
+      - title: 'Guide til dimensioner og kapacitet'
+        desc: 'Sådan påvirker længde, bredde og væghøjde kapacitet, stabilitet og sikkert antal personer.'
         href: '/products/'
-      - title: 'Safe Setup & Placement'
-        desc: 'Ground preparation, drainage, and placement rules for a safe pool area.'
+      - title: 'Sikker opsætning og placering'
+        desc: 'Forberedelse af underlag, dræning og placeringsregler for et sikkert poolområde.'
         href: '/v2/pool-setup-guide/'
-      - title: 'Choosing Your First Pool'
-        desc: "Beginner's guide to selecting the right drop-stitch pool for your space, budget, and family."
+      - title: 'Vælg din første pool'
+        desc: 'Beginner-guide til valg af den rigtige drop-stitch-pool til din plads, dit budget og din familie.'
         href: '/v2/choosing-a-drop-stitch-pool/'
-  - title: 'Rental & Programs Guide'
-    tagline: 'Fleet Management for Rental Businesses'
-    desc: 'Guides on running pool rental and community pool programs for holiday parks, camps, and activity centers.'
+  - title: 'Guide til udlejning og programmer'
+    tagline: 'Flådestyring til udlejningsvirksomheder'
+    desc: 'Guides til at drive pooludlejning og fællespoolprogrammer til ferieparker, lejre og aktivitetscentre.'
     guides:
-      - title: 'Building Your Rental Fleet'
-        desc: 'How to choose pools for a rental operation — durability, sizing, and ROI considerations.'
+      - title: 'Opbyg din udlejningsflåde'
+        desc: 'Sådan vælger du pools til en udlejningsvirksomhed — holdbarhed, størrelsesvalg og ROI-overvejelser.'
         href: '/solutions/rental-operators/'
-      - title: 'Fleet Maintenance Guide'
-        desc: 'Essential maintenance practices to maximize pool lifespan and minimize downtime across a fleet.'
+      - title: 'Guide til flådevedligeholdelse'
+        desc: 'Væsentlige vedligeholdelsespraksisser der maksimerer poolens levetid og minimerer nedetid på tværs af en flåde.'
         href: '/solutions/rental-operators/'
-  - title: 'Resort & Hospitality Guide'
-    tagline: 'Pools for Hospitality'
-    desc: 'Guides on adding drop-stitch pool programs for resorts, hotels, and vacation properties.'
+  - title: 'Guide til resorts og hospitality'
+    tagline: 'Pools til hospitality'
+    desc: 'Guides til at tilføje drop-stitch pool-programmer til resorts, hoteller og ferieboliger.'
     guides:
-      - title: 'Starting a Resort Pool Program'
-        desc: 'Factors to consider when adding guest pools — sizing, placement, staffing, and revenue modeling.'
+      - title: 'Start et resort-poolprogram'
+        desc: 'Forhold at overveje ved tilføjelse af gæstepools — størrelse, placering, bemanding og omsætningsmodellering.'
         href: '/solutions/resorts-hotels/'
-      - title: 'Pools vs Built-In Facilities'
-        desc: 'How drop-stitch pools complement built-in facilities for guest experience and flexibility.'
+      - title: 'Pools mod indbyggede anlæg'
+        desc: 'Sådan supplerer drop-stitch-pools indbyggede anlæg for gæsteoplevelse og fleksibilitet.'
         href: '/learn/safety-in-water-sports/'
-  - title: 'Retail & Distribution Guide'
-    tagline: 'Pool Business Partnerships'
-    desc: 'Guides on becoming an OLagoon retail partner or distributor — inventory planning, market positioning, and growth strategies.'
+  - title: 'Guide til detail og distribution'
+    tagline: 'Pool-partnerskaber'
+    desc: 'Guides til at blive OLagoon-detailpartner eller distributør — lagerplanlægning, markedspositionering og vækststrategier.'
     guides:
-      - title: 'Becoming a Pool Retailer'
-        desc: 'How to choose product lines, manage inventory, and market pools in your retail store.'
+      - title: 'Bliv poolforhandler'
+        desc: 'Sådan vælger du produktlinjer, styrer lager og markedsfører pools i din forretning.'
         href: '/solutions/retail-partners/'
-      - title: 'Pools for Commercial Operations'
-        desc: 'Why drop-stitch pools are a versatile product for camps, community centers, and professional operators.'
+      - title: 'Pools til kommerciel drift'
+        desc: 'Hvorfor drop-stitch-pools er et alsidigt produkt til lejre, medborgerhuse og professionelle operatører.'
         href: '/solutions/rental-operators/'
 
-read_guide: Read guide →
+read_guide: Læs guiden →
 
 cta:
-  title: Not sure where to start?
-  desc: Contact our team and we will help you pick the right pool and accessories for your backyard.
-  label: Contact us →
+  title: I tvivl om, hvor du skal starte?
+  desc: Kontakt vores team, og vi hjælper dig med at vælge den rigtige pool og det rigtige tilbehør til din have.
+  label: Kontakt os →
   link: /contact/

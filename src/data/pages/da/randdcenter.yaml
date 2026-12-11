@@ -1,130 +1,130 @@
 meta:
-  title: 'R&D Center | {SITE}'
-  description: 'Research & Development — PVC fabric testing, drop-stitch engineering, RF welding, pressure and load testing, and quality control. Custom R&D services available.'
+  title: 'R&D-center | {SITE}'
+  description: 'Forskning og udvikling — PVC-stoftest, drop-stitch-konstruktion, RF-svejsning, tryk- og lasttest samt kvalitetskontrol. Skræddersyede R&D-ydelser tilgængelige.'
 
 hero:
-  tagline: R&D Center
-  title: R & D Center
-  subtitle: Focused on Progress
+  tagline: R&D-center
+  title: R & D-center
+  subtitle: Fokuseret på fremskridt
 
 intro:
-  - OLagoon's Research and Development (R&D) Center is the driving force behind our mission to revolutionize backyard pools. We empower families globally with safer, more comfortable, and more enjoyable products through relentless innovation in inflatable drop-stitch pools. Our dedicated team of engineers, designers, and passionate product experts are shaping the future of the industry, consistently raising the bar for quality, performance, and sustainability.
-  - Our R&D facility brings together material scientists, design engineers, and production engineers under one roof. From fabric formulation and structural simulation to welding process development and full-scale water testing, every stage of product development is driven by data and validated by testing.
+  - OLagoons forsknings- og udviklingscenter (R&D) er drivkraften bag vores mission om at revolutionere havepoolen. Vi styrker familier i hele verden med sikrere, mere komfortable og mere behagelige produkter gennem kompromisløs innovation inden for oppustelige drop-stitch-pools. Vores dedikerede team af ingeniører, designere og passionerede produkteksperter former fremtidens branche og hæver konstant barren for kvalitet, ydeevne og bæredygtighed.
+  - Vores R&D-anlæg samler materialevidenskabens forskere, designingeniører og produktionsingeniører under ét tag. Fra stofformulering og strukturel simulering til udvikling af svejseprocesser og fuldskala-vandtest drives hvert trin af produktudviklingen af data og valideres gennem test.
 
 mission:
-  tagline: Our Mission
-  title: Innovating the Future of Inflatable Pools
+  tagline: Vores mission
+  title: Innovation i fremtidens oppustelige pools
   pillars:
     - icon: lightning
-      title: Technological Advancement
-      desc: Pioneering new materials, designs, and manufacturing for superior product performance and longevity.
+      title: Teknologisk fremgang
+      desc: Pionerarbejde med nye materialer, designs og fremstilling til overlegen produktydeevne og lang levetid.
     - icon: design
-      title: User-Centric Design
-      desc: Deeply understanding and exceeding user needs through ergonomic and intuitive product design.
+      title: Brugercentreret design
+      desc: Dyb forståelse og overskridelse af brugernes behov gennem ergonomisk og intuitiv produktdesign.
     - icon: globe
-      title: Sustainable Practices
-      desc: Minimizing our environmental footprint by utilizing eco-friendly materials and processes.
+      title: Bæredygtige praksisser
+      desc: Minimering af vores miljøaftryk gennem brug af miljøvenlige materialer og processer.
     - icon: shield
-      title: Uncompromising Safety
-      desc: Ensuring the highest safety standards through rigorous testing and certification.
+      title: Kompromisløs sikkerhed
+      desc: Sikring af de højeste sikkerhedsstandarder gennem grundig test og certificering.
 
 pillars:
-  - title: Technological Advancement
-    desc: Pioneering new materials, designs, and manufacturing processes to deliver superior product performance and longevity.
+  - title: Teknologisk fremgang
+    desc: Pionerarbejde med nye materialer, designs og produktionsprocesser, der leverer overlegen produktydeevne og lang levetid.
     icon: tech
-  - title: Advanced Materials
-    desc: Investigating cutting-edge PVC, composites, and sustainable alternatives for enhanced product characteristics.
+  - title: Avancerede materialer
+    desc: Undersøgelse af banebrydende PVC, kompositter og bæredygtige alternativer for forbedrede produktegenskaber.
     icon: materials
-  - title: Sustainability
-    desc: 'A Core Commitment: We are dedicated to environmental stewardship through sustainable manufacturing and recyclable materials.'
+  - title: Bæredygtighed
+    desc: 'En kerneforpligtelse: Vi arbejder målrettet for miljøet gennem bæredygtig produktion og genanvendelige materialer.'
     icon: sustainability
 
 capabilities:
-  tagline: Capabilities
-  title: R&D Capabilities
-  subtitle: Four core disciplines that give us end-to-end control over product development — from raw material research to final certification.
+  tagline: Kapaciteter
+  title: R&D-kapaciteter
+  subtitle: Fire kernefag, der giver os ende-til-ende-kontrol over produktudviklingen — fra råvareforskning til endelig certificering.
   groups:
-    - title: Material Science & Fabric Technology
+    - title: Materialevidenskab og stofteknologi
       items:
-        - PVC formulation analysis and optimisation
-        - UV stabilisation, flame retardancy, and anti-microbial additive development
-        - Multi-layer fabric lamination and adhesion engineering
-        - Accelerated ageing testing (UV, thermal, humidity, salt spray)
-    - title: Structural Engineering & Performance
+        - Analyse og optimering af PVC-formuleringer
+        - Udvikling af UV-stabilisatorer, flammehæmmere og antimikrobielle tilsætningsstoffer
+        - Flerlags-stoflaminering og vedhæftnings-engineering
+        - Accelereret ældningstest (UV, termisk, fugt, saltsprøjt)
+    - title: Konstruktions-engineering og ydeevne
       items:
-        - Parametric 3D pool design and FEA-driven shape optimisation
-        - Finite element analysis for structural and impact loads
-        - Scale-model prototyping and performance validation
-        - Custom pool development for special applications
-    - title: Welding & Joining Technology
+        - Parametrisk 3D-pool-design og FEA-drevet formoptimering
+        - Elementanalyse til strukturelle og stødbelastninger
+        - Prototyper i skalamodel og validering af ydeevne
+        - Custom-pooludvikling til særlige anvendelser
+    - title: Svejse- og samlingsteknologi
       items:
-        - RF dielectric welding process development and optimisation
-        - Hot-air, hot-wedge, and ultrasonic welding methods
-        - Adhesive bonding and seam tape qualification
-        - Weld strength modelling and lifetime prediction
-    - title: Testing, Certification & Compliance
+        - Udvikling og optimering af RF-dielektriske svejseprocesser
+        - Varmeluft-, varmekile- og ultralydssvejsningsmetoder
+        - Limning og kvalificering af sømbånd
+        - Modellering af svejsestyrke og levetidsforudsigelse
+    - title: Test, certificering og overholdelse
       items:
-        - Quality management and CE compliance testing
-        - Independent third-party testing and certification support
-        - Custom test protocol development for procurement qualification
-        - In-service failure analysis and root-cause investigation
+        - Kvalitetsledelse og CE-overholdelsestest
+        - Uafhængig tredjepartstest og støtte til certificering
+        - Udvikling af custom-testprotokoller til indkøbskvalifikation
+        - Fejlanalyse i drift og årsagsundersøgelse
 
 rd_numbers:
   tagline: Innovation
-  title: R&D by the Numbers
+  title: R&D i tal
   stats:
     - value: '14'
-      label: R&D engineers & scientists
+      label: R&D-ingeniører og forskere
     - value: '8'
-      label: Active patents & filings
+      label: Aktive patenter og ansøgninger
     - value: '6'
-      label: Specialised labs
-    - value: 12 yr
-      label: Average team experience
+      label: Specialiserede laboratorier
+    - value: 12 år
+      label: Gennemsnitlig teamerfaring
 
 rd_services:
-  tagline: Custom R&D
-  title: R&D Services for Partners
+  tagline: Custom-R&D
+  title: R&D-ydelser til partnere
   services:
-    - title: Custom Material Development
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: OEM / ODM Product Engineering
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: Third-Party Testing & Certification
-      desc: Use our ISO-compliant test facilities for independent material testing, product validation, and certification support.
-  cta: Discuss your R&D requirements →
+    - title: Custom-materialeudvikling
+      desc: Vi udvikler skræddersyede stofformuleringer, laminatopbygninger og limsystemer tilpasset dit driftsmiljø og dine performance-mål.
+    - title: OEM-/ODM-produkt engineering
+      desc: Vi udvikler skræddersyede stofformuleringer, laminatopbygninger og limsystemer tilpasset dit driftsmiljø og dine performance-mål.
+    - title: Tredjepartstest og certificering
+      desc: Brug vores ISO-baserede testfaciliteter til uafhængig materialetest, produktvalidering og støtte til certificering.
+  cta: Drøft dine R&D-behov →
   cta_link: /contact/
 
 vision:
-  tagline: Our Vision
-  title: Shaping the Future of Backyard Swimming
-  body: OLagoon strives to lead the inflatable pool industry through continuous innovation, unwavering quality, and a steadfast commitment to safety and sustainability — ultimately enriching backyard summers for families worldwide. The OLagoon R&D Center is where passion meets innovation, setting new standards for the backyard pool industry.
+  tagline: Vores vision
+  title: Fremtidens havesvømning
+  body: OLagoon stræber efter at føre branchen for oppustelige pools gennem løbende innovation, kompromisløs kvalitet og et stærkt engagement i sikkerhed og bæredygtighed — og beriger i sidste ende havesomre for familier i hele verden. OLagoons R&D-center er der, hvor passion møder innovation, og hvor der sættes nye standarder for havepoolbranchen.
 
 labs_section:
-  tagline: Labs
-  title: Our Laboratories
+  tagline: Laboratorier
+  title: Vores laboratorier
   labs:
     - image: https://assets.olagoon.com/images/olagoon/randd/olagoon-pvc-material-lab.webp
-      title: PVC Fabric Lab
-      description: Continuous research and testing of PVC fabrics for tensile strength, UV resistance, abrasion, and low-temperature flexibility to ensure long-term reliability in marine environments.
+      title: PVC-stoflaboratorium
+      description: Løbende forskning og test af PVC-stoffers trækstyrke, UV-modstand, slidstyrke og fleksibilitet ved lave temperaturer for at sikre langsigtet pålidelighed i marine miljøer.
       href: /randdcenter/pvc-fabric-lab/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-      title: Design & Engineering Studio
-      description: CAD-driven design and finite element analysis of drop-stitch structures and PVC laminates. Every pool is digitally simulated for stress distribution and impact resistance before the first prototype is built.
+      title: Design- og engineeringstudio
+      description: CAD-drevet design og elementanalyse af drop-stitch-konstruktioner og PVC-laminater. Hver pool simuleres digitalt for spændingsfordeling og stødmodstand, inden den første prototype bygges.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-      title: RF Welding Center
-      description: Dedicated radio-frequency welding facility with precision temperature and pressure control, producing high-strength, airtight seams that meet international standards for inflatable pools.
+      title: RF-svejsecenter
+      description: Dedikeret radiofrekvens-svejseanlæg med præcis temperatur- og trykstyring, der producerer stærke, lufttætte sømme, som lever op til internationale standarder for oppustelige pools.
       href: /randdcenter/rf-welding/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-original.webp
-      title: Water Test Tank
-      description: Scale-model and full-size testing in our in-house water tank to verify wall rigidity, seam strength, stability, and load safety margins across a range of conditions.
+      title: Vandtestbassin
+      description: Test i skalamodel og fuld størrelse i vores interne vandbassin for at verificere vægstivhed, sømstyrke, stabilitet og sikkerhedsmargener ved last på tværs af forskellige forhold.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-      title: Prototype Workshop
-      description: Full-scale prototyping and fitting facility where new models are built, fitted, and water-tested. Every prototype undergoes a minimum 20-hour in-water test programme before production approval.
+      title: Prototypeværksted
+      description: Anlæg til fuldskala-prototyping og udstyring, hvor nye modeller bygges, udstyres og vandtestes. Hver prototype gennemgår mindst et 20-timers vandtestprogram, inden produktionen godkendes.
       href: /randdcenter/prototype-workshop/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-      title: Quality & Inspection Lab
-      description: Dedicated quality assurance lab performing tensile testing, air-retention cycling, seam peel tests, and material certification to ensure every pool leaving the workshop meets our published specifications.
+      title: Kvalitets- og inspektionslaboratorium
+      description: Dedikeret kvalitetssikringslaboratorium, der udfører træktest, oppustningscyklusser for luftfastholdelse, peel-test af sømme og materialecertificering for at sikre, at hver pool, der forlader værkstedet, opfylder vores offentliggjorte specifikationer.
       href: /randdcenter/quality-inspection-lab/
