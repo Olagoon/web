@@ -1,98 +1,98 @@
 meta:
-  title: 'Request a Quotation — OEM pool Manufacturing | {SITE}'
-  description: 'Request a detailed quotation for your inflatable pools project. OEM/ODM manufacturing, private label, or custom fleets — we respond within 2 business days.'
+  title: 'Pyydä tarjous — OEM-uima-altaiden valmistus | {SITE}'
+  description: 'Pyydä yksityiskohtainen tarjous ilmatäytteisten uima-altaiden projektillesi. OEM-/ODM-valmistus, oma tuotemerkki tai räätälöidyt laivastot — vastaamme 2 arkipäivän kuluessa.'
   keywords:
-    - 'request pool quote'
-    - 'oem inflatable pool quote'
-    - 'pool factory quotation'
-    - 'inflatable pools price'
+    - 'pyydä allastarjous'
+    - 'oem ilmatäytteisen altaan tarjous'
+    - 'allastehtaan tarjouspyyntö'
+    - 'ilmatäytteisten uima-altaiden hinta'
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Project'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Pyydä tarjous
+  title: 'Pyydä tarjous<br />projektillesi'
+  subtitle: 'Kerro vaatimuksistasi ja tiimimme vastaa yksityiskohtaisella tarjouksella 2 arkipäivän kuluessa.'
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Näin se toimii
+  subtitle: 'Neljä yksinkertaista vaihetta tiedustelusta tarjoukseen.'
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your product type, quantity, and specifications. The more detail you provide, the more accurate your quotation.'
+    - title: 'Vaihe 1: Lähetä vaatimuksesi'
+      description: 'Täytä alla oleva lomake tuotetyypillä, määrällä ja spesifikaatioilla. Mitä enemmän yksityiskohtia annat, sitä tarkempi tarjouksesi on.'
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our engineering team reviews your requirements and may contact you for clarification. We provide recommendations on product configuration and options.'
+    - title: 'Vaihe 2: Tarkistamme ja neuvomme'
+      description: 'Insinööritiimimme tarkistaa vaatimuksesi ja voi ottaa sinuun yhteyttä tarkennusten saamiseksi. Annamme suosituksia tuotekokoonpanosta ja vaihtoehdoista.'
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, MOQ, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'Vaihe 3: Vastaanota tarjouksesi'
+      description: 'Saat yksityiskohtaisen tarjouksen, joka sisältää yksikköhinnat, MOQ:n, toimitusajan, maksuehdot ja toimitusvaihtoehdot. Yleensä 48 tunnin kuluessa.'
       icon: tabler:currency-dollar
-    - title: 'Step 4: Sample & Production'
-      description: 'After quote acceptance, we proceed to sample production (if applicable) or directly to mass production. Regular updates throughout the process.'
+    - title: 'Vaihe 4: Näyte ja tuotanto'
+      description: 'Tarjouksen hyväksymisen jälkeen siirrymme näytteen valmistukseen (jos sovellettavissa) tai suoraan sarjatuotantoon. Säännölliset päivitykset koko prosessin ajan.'
       icon: tabler:building-factory
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us About Your Project'
-  subtitle: 'All fields with * are required.'
+  tagline: Tarjouspyyntölomake
+  title: 'Kerro meille projektistasi'
+  subtitle: 'Kaikki *-merkityt kentät ovat pakollisia.'
   contact_fields:
-    firstName: First Name
-    lastName: Last Name
-    companyName: Company Name
-    email: E-mail
+    firstName: Etunimi
+    lastName: Sukunimi
+    companyName: Yrityksen nimi
+    email: Sähköposti
   fields:
-    - name: Product Category
+    - name: Tuotekategoria
       type: select
       options:
-        - Inflatable Pools
-        - Portable Hot Tubs
-        - Thermal Cover
-        - Pool Accessory
-        - Custom OEM/ODM
-    - name: Application
+        - Ilmatäytteiset uima-altaat
+        - Kannettavat kylpytynnyrit
+        - Lämpökansi
+        - Altaan tarvike
+        - Räätälöity OEM/ODM
+    - name: Sovellus
       type: select
       options:
-        - Backyard / Family
-        - Resort & Hospitality
-        - Therapy & Rehabilitation
-        - Fire & Rescue Training
-        - Municipal / Institutional
-        - OEM / Private Label
-        - Personal / Recreational
-        - Other
-    - name: Quantity
+        - Takapiha / perhe
+        - Lomakes ja majoitus
+        - Terapia ja kuntoutus
+        - Palo- ja pelastuskoulutus
+        - Kunnallinen / instituutiollinen
+        - OEM / oma tuotemerkki
+        - Yksityinen / vapaa-aika
+        - Muu
+    - name: Määrä
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: 'esim. 50 kappaletta'
+    - name: Kohdemarkkina
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: 'esim. Eurooppa, Pohjois-Amerikka, Lähi-itä'
+    - name: Toimitusmaa
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Material Preference
+      placeholder: 'esim. Italia, UAE, USA, Australia'
+    - name: Materiaalitoive
       type: select
       options:
-        - No Preference
-        - Marine-Grade PVC (1100 dtex)
-        - Drop-Stitch Core
-        - EVA Foam Padding
-    - name: Filtration & Pump Requirement
+        - Ei toivetta
+        - Meriluokan PVC (1100 dtex)
+        - Drop stitch -ydin
+        - EVA-vaahtopäällys
+    - name: Suodatuksen ja pumpun vaatimus
       type: text
-      placeholder: e.g. standard filtration package, electric pump, custom colors
-    - name: Customization Required
+      placeholder: 'esim. vakioidut suodatuspaketti, sähköpumppu, räätälöidyt värit'
+    - name: Tarvittavat räätälöinnit
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: 'esim. räätälöidyt värit, brändäys/logo, pakkaus, erikoisliittimet'
+    - name: Aikataulu
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: 'esim. toimitus 90 päivän kuluessa'
+    - name: Lisävaatimukset
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements — include reference drawings, specifications, or links if available
-    - name: Upload Specification
+      placeholder: Kuvaile sovelluksesi, tekniset spesifikaatiosi tai erityisvaatimuksesi — liitä viitepiirustuksia, spesifikaatioita tai linkkejä, jos käytettävissä
+    - name: Lataa spesifikaatio
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, DWG, DXF)
-    - name: Upload Logo / Artwork
+      placeholder: Lataa spesifikaatiosivusi, piirustus tai viiteasiakirja (PDF, DWG, DXF)
+    - name: Lataa logo / grafiikka
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
+      placeholder: Lataa logosi tai grafiikkasi räätälöityä brändäystä varten (AI, EPS, PNG)
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our sales team and we will respond within 24 hours.'
+  title: 'Haluatko mieluummin keskustella sähköpostitse?'
+  subtitle: 'Lähetä tiedustelusi suoraan myyntitiimillemme ja vastaamme 24 tunnin kuluessa.'
   actions:
     - variant: primary
-      text: Email us directly
+      text: Lähetä meille sähköpostia
       href: /contact/

@@ -1,85 +1,85 @@
 meta:
-  title: 'Our Team — Engineers & Builders | {SITE}'
-  description: 'Founded in 2012 in Qingdao, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts. Meet the team behind the factory.'
+  title: 'Tiimimme — insinöörit ja rakentajat | {SITE}'
+  description: 'Vuonna 2012 Qingdaossa perustetun OLagoonin rakensivat meri-insinöörit, materiaalitieteilijät ja vesiurheilun harrastajat. Tutustu tehtaan taustalla olevaan tiimiin.'
   keywords:
-    - 'OLagoon team'
-    - 'OLagoon engineers'
-    - 'inflatable pools manufacturer'
-    - 'pool factory team'
+    - 'OLagoonin tiimi'
+    - 'OLagoonin insinöörit'
+    - 'ilmatäytteisten uima-altaiden valmistaja'
+    - 'allastehtaan tiimi'
 hero:
-  tagline: Our Team
-  title: 'The People Behind OLagoon<br />— Engineering Freedom on Water'
-  subtitle: 'Founded in 2012 in Qingdao, China, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts who believed in making professional-grade inflatable watercraft accessible worldwide.'
+  tagline: Tiimimme
+  title: 'Ihmiset OLagoonin takana<br />— insinööritaitoa vesivapaudelle'
+  subtitle: 'Vuonna 2012 Qingdaossa, Kiinassa perustetun OLagoonin rakensivat meri-insinöörit, materiaalitieteilijät ja vesiurheilun harrastajat, jotka uskoivat, että ammattiluokan ilmatäytteisten vesivälineiden pitää olla saatavilla kaikkialla maailmassa.'
   image:
     src: /images/team-all.webp
-    alt: OLagoon full team photo — engineering, production, and leadership
+    alt: OLagoonin koko tiimin kuva — insinöörit, tuotanto ja johto
 founding:
-  tagline: Our Founding
-  title: 'From a Coastal Workshop<br />to a 12,000 m² Facility'
-  subtitle: 'OLagoon was founded by a team of marine engineers with decades of combined experience in inflatable pools design, PVC fabrication, and global marine equipment manufacturing.'
+  tagline: Perustamisemme
+  title: 'Rannikkopajasta<br />12 000 m²:n laitokseksi'
+  subtitle: 'OLagoonin perustivat meri-insinöörit, joilla on yhteensä vuosikymmenten kokemus ilmatäytteisten uima-altaiden suunnittelusta, PVC-valmistuksesta ja meren laitteiden globaalista tuotannosta.'
   items:
-    - title: 'Founded: 2012'
-      description: 'Established in Qingdao, China — a major maritime hub with deep shipbuilding heritage.'
+    - title: 'Perustettu: 2012'
+      description: 'Perustettu Qingdaossa, Kiinassa — merkittävässä merenkulkukeskuksessa, jolla on syvä laivanrakennusperinne.'
       icon: tabler:calendar
-    - title: '200+ Employees'
-      description: 'Including 50+ R&D engineers, quality control specialists, and production technicians.'
+    - title: 'Yli 200 työntekijää'
+      description: 'Heidän joukossaan yli 50 T&K-insinööriä, laadunvalvonnan asiantuntijoita ja tuotantoteknikoita.'
       icon: tabler:users
-    - title: '12,000 m² Facility'
-      description: 'Dedicated manufacturing plant with 6 production lines for inflatable pools.'
+    - title: '12 000 m²:n laitos'
+      description: 'Omistautunut tuotantolaitos, jossa on 6 tuotantolinjaa ilmatäytteisille uima-altaille.'
       icon: tabler:building-factory
-    - title: '50+ Countries Served'
-      description: 'Exporting to Europe, Americas, Middle East, Asia-Pacific, and Africa.'
+    - title: 'Yli 50 palvelua maalle'
+      description: 'Vientiä Eurooppaan, Amerikkaan, Lähi-itään, Aasian ja Tyynenmeren alueelle sekä Afrikkaan.'
       icon: tabler:globe
 leadership:
-  tagline: Leadership
-  title: 'Management & Engineering Leadership'
-  subtitle: 'Our leadership team brings together deep expertise in inflatable pool engineering, international trade, and quality management.'
+  tagline: Johto
+  title: 'Johto ja insinöörijohto'
+  subtitle: 'Johtotiimimme yhdistää syvällisen asiantuntemuksen ilmatäytteisten uima-altaiden insinöörityöstä, kansainvälisestä kaupasta ja laadunhallinnasta.'
   columns: 3
   items:
-    - title: 'Founder & CEO'
+    - title: 'Perustaja ja toimitusjohtaja'
       name: 'Toby Liu'
-      description: '15+ years in marine manufacturing. Previously led R&D at a major Chinese inflatable products manufacturer. Holds multiple patents in inflatable pools design.'
+      description: 'Yli 15 vuoden kokemus meriteollisuuden valmistuksesta. Johti aiemmin T&K-toimintaa suuressa kiinalaisessa ilmatäytteisten tuotteiden valmistajassa. Omistaa useita patenteja ilmatäytteisten uima-altaiden suunnittelussa.'
       icon: tabler:crown
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-toby-liu-team.webp
-    - title: 'Chief Engineer'
+    - title: 'Pääinsinööri'
       name: 'Zhang Wei'
-      description: '20+ years in PVC fabrication and drop-stitch design. Former technical director at a European inflatable products brand.'
+      description: 'Yli 20 vuoden kokemus PVC-valmistuksesta ja drop stitch -suunnittelusta. Aiemmin tekninen johtaja eurooppalaisessa ilmatäytteisten tuotteiden brändissä.'
       icon: tabler:engine
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Head of R&D'
+    - title: 'T&K-johtaja'
       name: 'Chen Ming'
-      description: 'PhD in Materials Science. Specializes in drop-stitch technology and high-frequency welding processes. 10+ years in textile composites.'
+      description: 'Tohtori materiaalitieteessä. Erikoistunut drop stitch -tekniikkaan ja korkeataajuushitsausprosesseihin. Yli 10 vuoden kokemus tekstiilikomposiiteista.'
       icon: tabler:flask
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Production Director'
+    - title: 'Tuotantojohtaja'
       name: 'Liu Qiang'
-      description: '18+ years in lean manufacturing and production line optimization. Six Sigma Black Belt. Implemented ISO 9001 quality systems.'
+      description: 'Yli 18 vuoden kokemus lean-valmistuksesta ja tuotantolinjojen optimoinnista. Six Sigma Black Belt. Implementoi ISO 9001 -laatujärjestelmät.'
       icon: tabler:settings
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Quality Manager'
+    - title: 'Laatupäällikkö'
       name: 'Wang Fang'
-      description: '12+ years in marine quality control. Certified CE and ISO auditor. Oversees testing for every production batch.'
+      description: 'Yli 12 vuoden kokemus meriteollisuuden laadunvalvonnasta. Sertifioitu CE- ja ISO-auditoija. Valvoo jokaisen tuotantoerän testausta.'
       icon: tabler:shield-check
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Sales & Operations Director'
+    - title: 'Myynti- ja toimintajohtaja'
       name: 'Helen Lee'
-      description: '15+ years in international B2B trade. Managed co-brand and distribution partnerships across 30+ countries. Fluent in 4 languages.'
+      description: 'Yli 15 vuoden kokemus kansainvälisestä B2B-kaupasta. Johtanut yhteisbrändäys- ja jakelukumppanuuksia yli 30 maassa. Puhuu sujuvasti 4 kieltä.'
       icon: tabler:briefcase
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-helen-contact-sales.webp
 philosophy:
-  tagline: Design Philosophy
-  title: 'Engineering-Led Design<br />— Every Detail Matters'
-  subtitle: 'Our engineering philosophy centers on three principles that guide every product we build.'
+  tagline: Suunnittelufilosofia
+  title: 'Insinöörivetoinen suunnittelu<br />— jokainen yksityiskohta merkitsee'
+  subtitle: 'Insinöörifilosofiamme keskittyy kolmeen periaatteeseen, jotka ohjaavat kaikkia rakentamiamme tuotteita.'
   list:
-    - 'Reliability First: Every OLagoon product is tested to withstand real-world conditions — from cold-climate installations to tropical resort rentals. We over-engineer where it matters most.'
-    - 'Manufacturing Precision: Our facilities use CNC cutting, high-frequency welding, and automated pressure testing. Every seam, every valve, every fitting meets documented specifications.'
-    - 'Continuous Innovation: Our R&D team evaluates new materials, production methods, and design improvements continuously. We do not wait for problems — we anticipate them.'
+    - 'Luotettavuus ensin: jokainen OLagoon-tuote on testattu kestämään todellisia olosuhteita — kylmän ilmaston asennuksista trooppisten lomakeskusten vuokrauksiin. Ylisuunnittelemme siellä, missä se merkitsee eniten.'
+    - 'Valmistuksen tarkkuus: laitoksemme käyttävät CNC-leikkausta, korkeataajuushitsausta ja automatisoitua painetestystä. Jokainen sauma, jokainen venttiili ja jokainen liitin täyttää dokumentoidut spesifikaatiot.'
+    - 'Jatkuva innovaatio: T&K-tiimimme arvioi jatkuvasti uusia materiaaleja, tuotantomenetelmiä ja suunnitteluparannuksia. Me emme odota ongelmia — ennakamme ne.'
 cta:
-  title: 'Want to discuss a project with our team?'
-  subtitle: 'Our engineers are ready to advise on product selection, customization, and co-branded collections.'
+  title: 'Haluatko keskustella projektista tiimimme kanssa?'
+  subtitle: 'Insinöörimme ovat valmiita neuvomaan tuotevalinnassa, räätälöinnissä ja yhteisbrändätyissä kokoelmissa.'
   actions:
     - variant: primary
-      text: Contact our team
+      text: Ota yhteyttä tiimiimme
       href: /contact/
-    - text: View our products
+    - text: Tutustu tuotteisiimme
       href: /products/

@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'Ilmatäytteisten uima-altaiden tukkumyynti- ja jakelukumppanuusohjelma | {SITE}'
+  description: 'Liity OLagoonin globaaliin uima-altaiden tukkumyynnin jakeluverkostoon. Eksklusiivisia alueita, täydellinen ilmatäytteisten uima-altaiden tuotevalikoima, kilpailukykyiset tukkuhinnat ja oma asiakkuudenhallinta yli 50 maassa.'
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: Jakelijat
+  title: 'Liity globaaliin<br />jakeluverkostoomme'
+  subtitle: 'Uima-altaiden tukkumyynnin jakelukumppanuusohjelma, johon kuuluvat eksklusiiviset alueet, täydellinen ilmatäytteisten uima-altaiden tuotevalikoima ja maailmanluokan tuki. OLagoon toimittaa yli 50 maahan — etsimme vakiintuneita ulkoilu- ja vapaa-ajantuotteiden jakelijoita.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: OLagoonin allassuunnittelu- ja insinööritiimin kokous
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: Mitä jakelijat saavat
+  subtitle: 'Kaikki, mitä tarvitset menestyäkseesi markkinallasi.'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'Eksklusiiviset alueoikeudet'
+    - 'Täydellinen tuoteluettelo (allas, tarvikkeet, varaosat)'
+    - 'Kilpailukykyiset tukkuhinnat'
+    - 'Markkinointi- ja myyntimateriaalit (käännettyinä)'
+    - 'Koulutusohjelma (tuote, myynti, huolto)'
+    - 'Messutuki'
+    - 'Näyteohjelma'
+    - 'Suoratoimitusvalmius (drop-ship)'
+    - 'Jakoelijaan omistautunut asiakkuuspäällikkö'
+    - '45–60 päivän maksuehdot'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: Nykyinen jakelu
+  subtitle: 'OLagoon palvelee näitä markkinoita suoraan.'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
-    - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
-    - name: Oceania
-      countries: 'Australia, New Zealand'
-    - name: Africa
-      countries: 'South Africa, Morocco'
+    - name: Eurooppa
+      countries: 'Ranska, Saksa, Yhdistynyt kuningaskunta, Espanja, Italia, Alankomaat, Ruotsi, Norja, Puola, Kreikka'
+    - name: Aasia
+      countries: 'Japani, Etelä-Korea, Kiina, Thaimaa, Singapore'
+    - name: Lähi-itä
+      countries: 'Yhdistyneet arabiemiirikunnat, Saudi-Arabia'
+    - name: Amerikat
+      countries: 'Yhdysvallat, Kanada, Brasilia, Meksiko'
+    - name: Oseania
+      countries: 'Australia, Uusi-Seelanti'
+    - name: Afrikka
+      countries: 'Etelä-Afrikka, Marokko'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'Valmiina jakelijaksi ryhtymään?'
+  subtitle: 'Hae jakelijaohjelmaamme tai lataa jakelijatietopakettimme.'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'Hae jakelijaohjelmaan'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'Lataa jakelijapaketti'
       href: '/resources/download-catalog/'
       variant: 'secondary'

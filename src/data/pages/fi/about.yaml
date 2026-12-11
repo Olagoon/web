@@ -1,122 +1,122 @@
 meta:
-  title: 'About OLagoon — Inflatable Pool Brand & Manufacturer | {SITE}'
-  description: 'OLagoon is a global inflatable pool brand, operated by Olagoon LLC and built by our Qingdao Operation Team. Discover our story, engineering, certified quality, and country partner programs.'
+  title: 'Tietoa: OLagoon — ilmatäytteisten uima-altaiden brändi ja valmistaja | {SITE}'
+  description: 'OLagoon on maailmanlaajuinen ilmatäytteisten uima-altaiden brändi, jonka toiminnasta vastaa Olagoon LLC ja jonka rakentaa Qingdaon tiimimme. Tutustu tarinaamme, insinöörityöhömme, sertifioituun laatuun ja maakumppaniohjelmiimme.'
   keywords:
-    - 'inflatable pools brand'
-    - 'inflatable pool brand'
-    - 'country pool distributor'
-    - 'co-branded pool collections'
+    - 'ilmatäytteisten uima-altaiden brändi'
+    - 'ilmatäytteisen uima-altaan brändi'
+    - 'maakohtainen altaiden jakelija'
+    - 'yhteisbrändätyt allaskokoelmat'
 hero:
-  tagline: About us
+  tagline: Tietoa meistä
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/round-drop-stitch-wall-rings.webp
-    alt: OLagoon round drop-stitch pool wall rings
+    alt: OLagoonin pyöreiden drop-stitch-allasseinien renkaat
   title: |
-    Pool engineering, <br />
-    built the <span class="text-accent dark:text-white">OLagoon</span> way
-  subtitle: 'We started in a Qingdao workshop with one pool and a stubborn belief: backyard products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every pool still passes through the same hands that started the company.'
+    Uima-altaiden insinöörityötä, <br />
+    tehtyä <span class="text-accent dark:text-white">OLagoon</span>-tavalla
+  subtitle: 'Aloitimme Qingdaon verstaasta yhdellä altaalla ja itsepäisellä uskomuksella: pihatuotteiden pitää olla suunniteltu niin kuin ne olisivat tärkeitä — sillä ne ovat. Tänään lähetämme tuotteita yli 50 maahan, mutta jokainen allas kulkee yhä samojen käsien läpi, jotka perustivat yrityksen.'
 
 stats:
-  title: By the numbers
+  title: Lukujen valossa
   columns: 4
   stats:
-    - title: Pools delivered
-      amount: '2,400+'
-    - title: Countries shipped
+    - title: Toimitettuja altaita
+      amount: '2 400+'
+    - title: Toimitusmaita
       amount: '40'
-    - title: Years of combined experience
+    - title: Vuosia kokemusta yhteensä
       amount: '60'
-    - title: Average warranty response (hours)
+    - title: Takuuvastausten keskiaika (tuntia)
       amount: '24'
 
 features3_what_we_build:
-  title: What we build
-  subtitle: 'We started in a Qingdao workshop with one pool and a stubborn belief: backyard products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every pool still passes through the same hands that started the company.'
+  title: Mitä rakennamme
+  subtitle: 'Aloitimme Qingdaon verstaasta yhdellä altaalla ja itsepäisellä uskomuksella: pihatuotteiden pitää olla suunniteltu niin kuin ne olisivat tärkeitä — sillä ne ovat. Tänään lähetämme tuotteita yli 50 maahan, mutta jokainen allas kulkee yhä samojen käsien läpi, jotka perustivat yrityksen.'
   columns: 3
   isBeforeContent: true
   items:
-    - title: Inflatable Pools
-      description: Family inflatable pools from 9 ft to 12 ft with rigid drop-stitch walls for full-size backyard swimming.
+    - title: Ilmatäytteiset uima-altaat
+      description: Perheen ilmatäytteiset uima-altaat koosta 9 ft kokoon 12 ft jäykillä drop-stitch-seinillä täysikokoiseen pihauintiin.
       icon: tabler:pool
-    - title: Portable Hot Tubs
-      description: Portable hot tubs that heat, filter, and inflate in minutes — spa comfort without plumbing or wiring.
+    - title: Siirrettävät porealtaat
+      description: 'Siirrettävät porealtaat, jotka lämpiävät, suodattavat ja täyttyvät minuuteissa — spa-mukavuus ilman putkistoa tai sähköasennusta.'
       icon: tabler:ripple
-    - title: Premium Pool Packages
-      description: Complete pool packages with covers, filtration, and entry steps — everything a backyard needs, in one delivery.
+    - title: Premium-allaspaketit
+      description: 'Täydelliset allaspaketit peitteineen, suodatuksineen ja nousuportaineen — kaikki, mitä piha tarvitsee, yhdessä toimituksessa.'
       icon: tabler:crown
 
 features3_more:
   columns: 3
   isAfterContent: true
   items:
-    - title: Accessories
-      description: Filters, pumps, covers, and accessories. All matched to our pools.
+    - title: Tarvikkeet
+      description: Suodattimet, pumput, peitteet ja tarvikkeet. Kaikki yhteensopivia altaidemme kanssa.
       icon: tabler:package
-    - title: Repair & service
-      description: In-house pool repair, liner replacement and accessory upgrades.
+    - title: Korjaus ja huolto
+      description: Allaskorjaus, vuorausten vaihto ja tarvikkeiden päivitykset omissa käsissämme.
       icon: tabler:tool
-    - title: Custom builds
-      description: Project-by-project design for commercial, resort, and institutional customers.
+    - title: Räätälöidyt ratkaisut
+      description: Projektikohtainen suunnittelu kaupallisille, lomakeskus- ja instituatioasiakkaille.
       icon: tabler:hammer
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-    alt: Pool design and engineering discussion
+    alt: Allaiden suunnittelun ja insinöörityön keskustelu
 
 steps2_values:
-  title: Our values
-  subtitle: Three principles that have shaped every product since day one.
+  title: Arvomme
+  subtitle: Kolme periaatetta, jotka ovat muokanneet jokaista tuotetta ensimmäisestä päivästä lähtien.
   items:
-    - title: Build like it carries your family
-      description: Every pool, weld and fastener is treated as if our own families will use it.
+    - title: Rakenna niin, kuin sen varassa olisi oma perheesi
+      description: Jokainen allas, sauma ja kiinnike kohdellaan niin, kuin omat perheemme käyttäisivät niitä.
       icon: tabler:heart
-    - title: Engineer before we sell
-      description: Every design is prototyped, pressure-tested, and certified before a single unit goes on sale.
+    - title: Suunnittele ennen myyntiä
+      description: Jokainen rakenne prototyyppitestataan, painetestataan ja sertifioidaan, ennen kuin yhtään yksikköä myydään.
       icon: tabler:settings
-    - title: Support that outlasts the warranty
-      description: Twenty-year-old pools still call us for spare parts, and we still pick up.
+    - title: Tuki, joka kestää pidempään kuin takuu
+      description: Kaksikymmentävuotiaat altaat soittavat meille yhä varaosien perässä — ja me vastaamme edelleen.
       icon: tabler:headset
 
 steps2_milestones:
-  title: Milestones
-  subtitle: A short version of the OLagoon story.
+  title: Virstanpylväät
+  subtitle: Lyhyt versio OLagoonin tarinasta.
   isReversed: true
   items:
-    - title: Founded in a coastal workshop
-      description: Started by two marine engineers with a CNC mill and a stubborn idea.
+    - title: Perustettu rannikkoverstaassa
+      description: Kaksi meri-insinööriä aloitti CNC-jyrsimellä ja itsepäisellä idealla.
       icon: tabler:building-factory
-    - title: First 1,000 pools delivered
-      description: Reached in our seventh year, mostly through word of mouth and repeat customers.
+    - title: Ensimmäiset 1 000 allasta toimitettu
+      description: Saavutimme rajan seitsemäntenä toimintavuotemme, enimmäkseen suusuosituksen ja kanta-asiakkaiden ansiosta.
       icon: tabler:circle-check
-    - title: International export programme
-      description: Now shipping to 40+ countries with localised support partners on five continents.
+    - title: Kansainvälinen vientiohjelma
+      description: Nykyään toimitamme yli 40 maahan paikallisten tukikumppaneiden kanssa viidellä mantereella.
       icon: tabler:world
 
 features2_locations:
-  title: Our locations
-  tagline: Find us
+  title: Sijaintimme
+  tagline: Löydä meidät
   columns: 3
   items:
-    - title: Headquarters & workshop
-      description: Qingdao, China — our design studio, factory, and main workshop under one roof.
-    - title: EU service centre
-      description: European warehouse and service centre handling spares, warranty claims, and fast local delivery.
-    - title: APAC partner network
-      description: Authorised service partners in Australia, Japan, Singapore and Hong Kong.
+    - title: Pääkonttori ja verstas
+      description: 'Qingdao, Kiina — suunnittelustudiomme, tehtaamme ja pääverstaamme saman katon alla.'
+    - title: EU:n palvelukeskus
+      description: Eurooppalainen varasto ja palvelukeskus, joka hoitaa varaosat, takuuasiat ja nopeat paikallistoimitukset.
+    - title: APAC-kumppaniverkosto
+      description: Valtuutetut palvelukumppanimme Australiassa, Japanissa, Singaporessa ja Hongkongissa.
 
-brand_hub_tagline: Brand
-brand_hub_title: Explore Our Brand
-brand_hub_subtitle: Dive deeper into our pool engineering expertise, global presence, and the principles that drive us.
+brand_hub_tagline: Brändi
+brand_hub_title: Tutustu brändiimme
+brand_hub_subtitle: Sukella syvemmälle allasinsinöörityöhömme, maailmanlaajuiseen läsnäoloomme ja periaatteisiimme, jotka ohjaavat meitä.
 
 brand_hub_cards:
-  - title: Engineering Expertise
-    desc: Decades of material science, precision manufacturing, and real-world testing — from PVC fabrication to drop-stitch technology.
+  - title: Insinöörityön asiantuntemus
+    desc: 'Vuosikymmenten materiaalitiede, tarkkuusvalmistus ja todellinen kenttätestaus — PVC-valmistuksesta drop-stitch-tekniikkaan.'
     link: /brand-marine-expertise/
-    link_label: 'Learn more →'
-  - title: Global Presence
-    desc: Shipping to 50+ countries from our Qingdao facility with authorized service partners across Europe, Asia-Pacific, and the Americas.
+    link_label: 'Lue lisää →'
+  - title: Maailmanlaajuinen läsnäolo
+    desc: 'Toimitamme yli 50 maahan Qingdaon tehtaaltamme valtuutettujen palvelukumppaneiden kanssa Euroopassa, Aasia-Tyynenmeren alueella ja Amerikoissa.'
     link: /brand-global-presence/
-    link_label: 'Learn more →'
-  - title: Why OLagoon
-    desc: A brand built on verified quality — dual certification (ISO 9001 + BSCI), CE compliance, and exclusive country partnerships with limited co-branded collections for pool and leisure businesses.
+    link_label: 'Lue lisää →'
+  - title: Miksi OLagoon
+    desc: 'Brändi, joka rakentuu todennettuun laatuun — kaksoissertifiointi (ISO 9001 + BSCI), CE-vaatimustenmukaisuus ja yksinoikeudelliset maakumppanuudet rajattujen yhteisbrändättyjen kokoelmien kera allas- ja vapaa-ajan yrityksille.'
     link: /brand-why-olagoon/
-    link_label: 'Learn more →'
+    link_label: 'Lue lisää →'

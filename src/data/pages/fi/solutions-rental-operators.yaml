@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'Vuokrausaltaitten toimittaja ja kalustoratkaisut | {SITE}'
+  description: 'Vuokrausaltaitten toimittaja juhla- ja tapahtumavuokraamon operaattoreille. Suuren kierron kaupalliset drop stitch -altaat, jotka on suunniteltu toistuvaan vuokraukseen — UV-kestävä PVC, vahvistetut saumat, nopeasti kuivuvat pinnat. Kasvata vuokrausliiketoimintaasi OLagoonin kanssa.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: Vuokrausoperaattorit
+  title: 'Kasvata vuokrausliiketoimintaasi<br />luottavaisin mielin'
+  subtitle: 'Vuokrausaltaitten toimittaja juhla- ja tapahtumavuokraamon operaattoreille. Suuren kierron altaat, jotka on suunniteltu viikosta toiseen toistuviin vuokrauksiin koko kauden ajan. Kalenterisi ei jää koskaan tyhjäksi.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: OLagoonin vuokrausaltaiden kalusto valmiina viikonloppuvarauksiin
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: Rakennettu kestämään vuokrauksen rasitusta
+  subtitle: 'Jokainen allas on suunniteltu kestämään yli 500 vuokrauskiertoa minimalisella huollolla.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: 'Yli 500 vuokrauskiertoa'
+      description: 'Venttiilit ja saumat kierrätystestattu yli 500 pystytyksen, purkamisen ja rullaamisen läpi.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'UV-kestävä kangas'
+      description: 'Ei haalistumista eikä rapautumista täyden ulkokauden käytön jälkeen.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Drop-Stitch 2.0 -runko'
+      description: '16 000 lankaa/m² — jäykät seinät 5–6 PSI:n paineessa, selvästi kestävämmät kuin tavalliset ilmatäytteiset tuotteet.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Nopeasti kuivuvat pinnat'
+      description: 'Altaat pyyhitään ja rullataan seuraavaa varausta varten alle 30 minuutissa.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Kompakti varastointi'
+      description: 'Altaat taitetaan varastopusseihin — koko vuokrauskalusto mahtuu yhteen tavarankuljetusautoon.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Värikoodatut koot'
+      description: 'Henkilökunta nappaa oikean altaan heti värikoodatun kokomerkinnin ansiosta.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: Toimintamittarit
   stats:
-    - title: Pool Setup
+    - title: Alltaan pystytys
       amount: '< 30 min'
-    - title: Daily Care
+    - title: Päivittäinen hoito
       amount: '~15 min'
-    - title: Parts Dispatch
+    - title: Osausten lähetys
       amount: '48h'
-    - title: Defect Rate
-      amount: '< 0.5%'
+    - title: Vikaosuus
+      amount: '< 0,5%'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: Kalustokoon opas
+  subtitle: 'Arvioi vuokrausliiketoimintasi kaluston koko ja tulopotentiaali.'
   tiers:
-    - label: Starter Fleet
+    - label: Aloituskalusto
       pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
+      revenue: '25 000 – 45 000 $/v'
+    - label: Kasvava toiminta
       pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
+      revenue: '45 000 – 90 000 $/v'
+    - label: Monen tiimin toiminta
       pools: '8-12'
-      revenue: '$90K-$150K/yr'
+      revenue: '90 000 – 150 000 $/v'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Valmiina kasvattamaan vuokrausliiketoimintaasi?'
+  subtitle: 'Saa vuokraushinnat tai vertaile allasmalleja toiminnallesi.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Saa vuokraushinnat'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Vertaile allasmalleja'
       href: '/compare/'
       variant: 'secondary'
