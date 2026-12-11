@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'Basseinide hulgimüügi jaotuspartnerlus programm | {SITE}'
+  description: 'Liitu OLagooni globaalse basseinide hulgimüügi jaotusvõrguga. Eksklusiivsed territooriumid, täielik täispuhutavate basseinide tooteportfell, konkurentsivõimeline hulgihind ja pühendunud kontohaldus 50+ riigis.'
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: Levitajad
+  title: 'Liitu meie globaalse<br />jaotusvõrguga'
+  subtitle: 'Basseinide hulgimüügi jaotuspartnerluse programm koos eksklusiivsete territooriumide, täieliku täispuhutavate basseinide tooteportfelli ja tipptasemel toega. OLagoon saadab kaupa 50+ riiki — otsime kogenud välis- ja vabaajakaupade levitajaid.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: OLagooni basseinide disaini- ja insenerimeeskonna koosolek
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: Mida levitajad saavad
+  subtitle: 'Kõik, mida vajad oma turul edu saavutamiseks.'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'Eksklusiivsed territoriaalsed õigused'
+    - 'Täielik tootekataloog (bassein, tarvikud, varuosad)'
+    - 'Konkurentsivõimeline hulgihind'
+    - 'Turundus- ja müügimaterjalid (tõlgitud)'
+    - 'Koolitusprogramm (toode, müük, hooldus)'
+    - 'Messide tugi'
+    - 'Näidisprogramm'
+    - 'Otsekohaletoimetuse (drop-ship) võimekus'
+    - 'Pühendunud levitaja kontohaldur'
+    - '45-60-päevased maksetingimused'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: Praegune levik
+  subtitle: 'OLagoon teenindab neid turge otse.'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
-    - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
-    - name: Oceania
-      countries: 'Australia, New Zealand'
-    - name: Africa
-      countries: 'South Africa, Morocco'
+    - name: Euroopa
+      countries: 'Prantsusmaa, Saksamaa, Suurbritannia, Hispaania, Itaalia, Holland, Rootsi, Norra, Poola, Kreeka'
+    - name: Aasia
+      countries: 'Jaapan, Lõuna-Korea, Hiina, Tai, Singapur'
+    - name: Lähis-Ida
+      countries: 'AÜE, Saudi Araabia'
+    - name: Ameerikad
+      countries: 'USA, Kanada, Brasiilia, Mehhiko'
+    - name: Okeaania
+      countries: 'Austraalia, Uus-Meremaa'
+    - name: Aafrika
+      countries: 'Lõuna-Aafrika Vabariik, Maroko'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'Valmis saama levitajaks?'
+  subtitle: 'Kandideeri meie levitajaprogrammi või laadi alla levitaja infokomplekt.'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'Kandideeri levitajaprogrammi'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'Laadi alla levitaja komplekt'
       href: '/resources/download-catalog/'
       variant: 'secondary'

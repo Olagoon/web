@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Meediakeskus — press ja OLagooni ressursid | {SITE}'
+  description: 'OLagooni meediakeskus: pressiteated, kaubamärgi varad ja ressursid meie täispuhutavate basseinide tootmisettevõttest.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'OLagooni press'
+    - 'basseinitootja meedia'
+    - 'täispuhutava basseini pressikomplekt'
+    - 'basseiniettevõtte uudised'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: Ressursid
+  title: Meediakeskus
+  subtitle: Laadi alla kaubamärgi varad, tootepildid, kataloogid ja videod
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: Tootepildid
+    desc: Kõrge eraldusvõimega tootefotod veebi, trüki ja jaemüügi jaoks.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - Basseinide galerii
+      - Drop-stitch basseinide galerii
+      - Täispuhutavate basseinide galerii
+      - Tarvikud ja ohutusvarustus
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: Logo ja kaubamärgi komplekt
+    desc: Ametlikud OLagooni logofailid, värvipalett, tüpograafia ja kaubamärgi juhised.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - Pealogo (PNG/SVG/EPS)
+      - Ikoonimärk
+      - Värvipalett
+      - Tüpograafia spetsifikatsioonid
+      - Kaubamärgi juhised PDF
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: PDF-kataloogid
+    desc: Tootekataloogid, spetsifikatsioonilehed ja tehniline dokumentatsioon allalaadimiseks.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - 2026. aasta tootekataloog
+      - OEM/ODM võimekuse esitlus
+      - Basseinisarja brošüür
+      - Tehnilised spetsifikatsioonid
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: Videod
+    desc: Tootedemod, tehaseekskursioonid, kaubamärgifilmid ja klientide tagasiside.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - Tootedemod
+      - Tehaseekskursioon
+      - Kaubamärgifilm
+      - Klientide lood
+      - Kasutusjuhendid
 
-request_access: Request access →
+request_access: 'Taotle ligipääsu →'
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: 'Vajad abi ressursside leidmisel?'
+  desc: Võta ühendust meie kaubamärgimeeskonnaga kohandatud varade, meediapartnerluste või pressipäringute jaoks.
   links:
-    - label: Visit our factory
+    - label: Külasta meie tehast
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: Vaata meie 12 000-ruutmeetrilist tootmisrajatist
+    - label: Kaubamärgi juhised
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: Tutvu OLagooni kaubamärgiga
+    - label: Ole meie partner
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: OEM-, ODM- ja levitamispäringud

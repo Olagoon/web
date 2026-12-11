@@ -1,168 +1,170 @@
 meta:
-  title: OLagoon Drop-Stitch Inflatable Pools | Your Backyard Lagoon, Engineered Like a Yacht
+  title: OLagooni drop-stitch täispuhutavad basseinid | Sinu hoovi laguun, ehitatud nagu jaht
   description: >-
-    OLagoon drop-stitch inflatable pools bring yacht-grade engineering to your backyard — rigid
-    20 cm walls at 5–6 PSI, integrated sand filtration, and 15-minute inflation. Three sizes from
-    2 m to 5 m, shipped free in the contiguous US.
+    OLagooni drop-stitch täispuhutavad basseinid toovad jahtklassi inseneritöö sinu hoovi —
+    jäigad 20 cm seinad 5–6 PSI juures, integreeritud liivafiltratsioon ja 15-minutine
+    õhutäitmine. Kolm suurust alates 2 m kuni 5 m, tasuta saatmine USA mandriosas.
   keywords:
-    - drop-stitch inflatable pool
-    - inflatable pool
-    - backyard inflatable pool
-    - plunge pool
-    - family pool
-    - portable swimming pool
-    - rigid inflatable pool
+    - 'drop-stitch täispuhutav bassein'
+    - 'täispuhutav bassein'
+    - 'hoovi täispuhutav bassein'
+    - 'plunge-bassein'
+    - 'perebassein'
+    - 'portatiivne ujumisbassein'
+    - 'jäik täispuhutav bassein'
 hero:
-  tagline: Drop-Stitch Inflatable Pools
-  title: Your Backyard Lagoon, Engineered Like a Yacht.
-  slogan: Rigid at 5–6 PSI. Ready in an afternoon.
+  tagline: Drop-stitch täispuhutavad basseinid
+  title: Sinu hoovi laguun, ehitatud nagu jaht.
+  slogan: Jäigad 5–6 PSI juures. Valmis ühe pärastlõunaga.
   subtitle: >-
-    OLagoon pools inflate to yacht-tender pressure with 20 cm sit-on walls, integrated sand
-    filtration, and none of the digging, permits, or five-figure budgets of a built-in pool.
+    OLagooni basseinid täituvad jaht-tenderi rõhuni 20 cm istumisseintega, integreeritud
+    liivafiltratsiooniga ja ilma sisseehitatud basseini kaevamise, lubade või viiekohaliste
+    eelarveteta.
   bullets:
-    - 5–6 PSI drop-stitch walls
-    - 20 cm sit-on rigid walls
-    - 15-minute inflation
-    - 2-year structural warranty
+    - 5–6 PSI drop-stitch seinad
+    - 20 cm jäigad istumisseinad
+    - 15-minutine õhutäitmine
+    - 2-aastane konstruktsioonigarantii
   actions:
     - variant: primary
-      text: Explore the Pools
+      text: Tutvu basseinidega
       href: /products/
-    - text: Find Your Size
+    - text: Leia oma suurus
       href: /size-guide/
-    - text: Why OLagoon
+    - text: Miks OLagoon
       href: /about/
   image:
     src: /images/olagoon/hero/pool-lagoon-hero.webp
-    alt: An OLagoon drop-stitch inflatable pool set up on a sunny backyard lawn
+    alt: OLagooni drop-stitch täispuhutav bassein üles seatud päikeselisel hoovi murul
 collection:
-  tagline: The Pool Collection
-  title: Three Lagoons. Pick Your Size.
+  tagline: Basseinide kollektsioon
+  title: Kolm laguuni. Vali oma suurus.
   subtitle: >-
-    From a two-person plunge to a 5-metre party lagoon — the same drop-stitch engineering and
-    rigid walls, in three footprints.
+    Kahekesi plunge-basseinist kuni 5-meetrise peolaguunini — sama drop-stitch inseneritöö ja
+    jäigad seinad kolmes jaljes.
   cta:
-    text: Compare All Models
+    text: Võrdle kõiki mudeleid
     href: /products/compare/
 who_we_serve:
-  tagline: Which Lagoon Fits?
-  title: Find the Pool That Fits Your Backyard
-  subtitle: Start with your space and who is swimming — every OLagoon pool shares the same yacht-grade core.
+  tagline: Milline laguun sobib?
+  title: Leia bassein, mis sobib sinu hoovi
+  subtitle: Alusta oma ruumist ja ujujatest — igal OLagooni basseinil on sama jahtklassi tuum.
   items:
-    - title: Small Patios & Cold Plunges
-      keywords: plunge pool, compact inflatable pool, cold plunge
+    - title: Väikesed terrassid ja külmplunge
+      keywords: plunge-bassein, kompaktne täispuhutav bassein, külmplunge
       description: >-
-        A 2 m × 1.5 m plunge pool with sit-on walls — big enough for two, small enough for a
-        patio, deck, or garden corner.
+        2 m × 1,5 m plunge-bassein istumisseintega — piisavalt suur kahele, piisavalt väike
+        terrassile, tekile või aianurgale.
       icon: tabler:ripple
-      cta: View the Compact Plunge
+      cta: Vaata Compact Plunge
       link: /products/compact-plunge/
-    - title: Family Backyards
-      keywords: family pool, kids pool, backyard swimming
+    - title: Pere hoovid
+      keywords: perebassein, lastebassein, ujumine hoovis
       description: >-
-        The best-selling 3 m × 2 m family pool — real swimming for 4–6 people, filtered water,
-        and walls the adults can sit on.
+        Enim müüdud 3 m × 2 m perebassein — päris ujumine 4–6 inimesele, filtreeritud vesi ja
+        seinad, millel täiskasvanud istuda saavad.
       icon: tabler:users
-      cta: View the Family Oasis
+      cta: Vaata Family Oasis
       link: /products/family-oasis/
-    - title: Full-Size Entertaining
-      keywords: party pool, large inflatable pool, 5m pool
+    - title: Täismõõdus meelelahutus
+      keywords: peobassein, suur täispuhutav bassein, 5m bassein
       description: >-
-        A flagship 5 m × 2.5 m lagoon for pool parties and entertaining — space for 8–10
-        swimmers and the whole summer crew.
+        Lippulaev 5 m × 2,5 m laguun basseinipeodeks ja vastuvõttudeks — ruumi 8–10 ujujale ja
+        kogu suveseltskonnale.
       icon: tabler:beach
-      cta: View the Grand Lagoon
+      cta: Vaata Grand Lagoon
       link: /products/grand-lagoon/
 business_solutions:
-  tagline: Engineered Like a Yacht
-  title: Yacht-Grade Construction, Backyard-Sized
+  tagline: Ehitatud nagu jaht
+  title: Jahtklassi konstruktsioon, hoovi mõõdus
   subtitle: >-
-    The same drop-stitch technology that keeps yacht tenders rigid at sea keeps OLagoon walls
-    ruler-straight in your garden.
+    Sama drop-stitch tehnoloogia, mis hoiab jaht-tenderid merel jäigad, hoiab OLagooni seinad
+    sinu aias joonlaua-sirged.
   items:
-    - title: High-Density Drop-Stitch Core
+    - title: Suure tihedusega drop-stitch tuum
       description: >-
-        Thousands of polyester threads lock the top and bottom PVC layers together, so the pool
-        runs hard at 5–6 PSI without bulging.
+        Tuhandeted polüesterlõimed lukustavad ülemise ja alumise PVC-kihi kokku, nii et bassein
+        töötab kõvasti 5–6 PSI juures väljapoole punnitamata.
       icon: tabler:grid-dots
-    - title: 20 cm Sit-On Walls
+    - title: 20 cm istumisseinad
       description: >-
-        Rigid, flat-topped walls rated for seated adults — benches built into the pool, not
-        sagging vinyl rings.
+        Jäigad, lameda ülaservaga seinad istuvatele täiskasvanutele — pingid on basseini sisse
+        ehitatud, mitte longus vinüülrõngad.
       icon: tabler:layout-navbar
-    - title: Integrated Filtration
+    - title: Integreeritud filtratsioon
       description: >-
-        Matched plumbing ports accept the OLagoon sand-filter pump, keeping thousands of litres
-        clear all season without cartridge refills.
+        Sobivad sanitaaravade võtavad vastu OLagooni liivafiltripumba, hoides tuhandeid liitreid
+        kogu hooaja selgetena ilma kassettide vahetuseta.
       icon: tabler:filter
-    - title: Tested Before It Ships
+    - title: Testitud enne saatmist
       description: >-
-        Every pool is pressure-tested and inspected before packing, and backed by a 2-year
-        structural warranty.
+        Iga bassein survestestitakse ja kontrollitakse enne pakkimist ning seda toetab
+        2-aastane konstruktsioonigarantii.
       icon: tabler:shield-check
 proof_points:
-  title: Numbers That Hold Water
-  subtitle: Engineering and quality you can verify — on the label and in the backyard.
+  title: Numbrid, mis peavad paika
+  subtitle: Inseneritöö ja kvaliteet, mida saad kontrollida — nii sildil kui ka hoovis.
   items:
     - metric: 5–6 PSI
-      label: Operating Pressure
-      detail: Yacht-tender pressure class
+      label: Töörõhk
+      detail: Jaht-tenderi rõhuklass
     - metric: 20 cm
-      label: Rigid Wall Thickness
-      detail: Straight, sit-on strong
+      label: Jäiga seina paksus
+      detail: Sirge, istumiskindel
     - metric: 15 min
-      label: Setup Time
-      detail: Unroll, inflate, fill
-    - metric: 2-year
-      label: Structural Warranty
-      detail: On every pool
+      label: Ülesseadmise aeg
+      detail: Rulli lahti, puhu täis, täida
+    - metric: 2-aastane
+      label: Konstruktsioonigarantii
+      detail: Igal basseinil
 accessories:
-  tagline: Pool Essentials
-  title: Everything Your Lagoon Needs
+  tagline: Basseini põhivahendid
+  title: Kõik, mida sinu laguun vajab
   subtitle: >-
-    Filtration, heat retention, base protection, and safe entry — designed to pair with every
-    OLagoon pool.
+    Filtratsioon, soojuse hoidmine, aluskaitse ja turvaline sissepääs — loodud sobima iga
+    OLagooni basseini külge.
 faqs:
-  title: Backyard Pool FAQs
-  subtitle: Common questions from OLagoon owners about setup, care, and storage.
+  title: Hoovibasseini KKK
+  subtitle: Levinud küsimused OLagooni omanikelt ülesseadmisest, hooldusest ja hoiustamisest.
   items:
-    - q: How long does setup take?
+    - q: Kui kaua võtab ülesseadmine aega?
       a: >-
-        About 15 minutes to inflate with the electric pump, then 1–3 hours to fill depending on
-        your water pressure. No tools, no professional installation — unroll, inflate, connect
-        the filter, and fill with a garden hose.
-    - q: How rigid are the walls really?
+        Umbes 15 minutit õhutäitmiseks elektripumbaga, seejärel 1–3 tundi veega täitmiseks
+        sõltuvalt sinu veerõhust. Tööriistu ega professionaalset paigaldust pole vaja — rulli
+        lahti, puhu täis, ühenda filter ja täida aianohaga.
+    - q: Kui jäigad seinad tegelikult on?
       a: >-
-        OLagoon pools run at 5–6 PSI — the same pressure class as inflatable yacht tenders.
-        Thousands of drop-stitch threads lock the wall layers together, so the 20 cm walls stay
-        ruler-straight and adults can sit on the edge.
-    - q: What does maintenance involve?
+        OLagooni basseinid töötavad 5–6 PSI juures — samas rõhuklassis nagu täispuhutavad
+        jaht-tenderid. Tuhandeted drop-stitch lõimed lukustavad seina kihid kokku, nii et 20 cm
+        seinad jäävad joonlaua-sirged ja täiskasvanud saavad serval istuda.
+    - q: Mida hõlmab hooldus?
       a: >-
-        The sand-filter pump circulates and cleans the water; backwash it about once a week with
-        the 6-way valve. Keep the thermal cover on between swims to keep debris out. The filter
-        sand lasts about 5 seasons — no cartridge refills.
-    - q: Can I leave it up all summer?
+        Liivafiltripump tsirkuleerib ja puhastab vett; loputa seda tagasi umbes kord nädalas
+        kuueviisilise ventiiliga. Hoia termokaas ujumiste vahel peal, et prügi eemal hoida.
+        Filtreeriv liiv kestab umbes 5 hooaega — kassettide vahetust pole vaja.
+    - q: Kas ma võin selle kogu suveks püsti jätta?
       a: >-
-        Yes. The UV-resistant PVC fabric is rated for full-season exposure. Use the included
-        ground mat on any surface, keep filtration running, and cover the pool overnight to
-        retain warmth and keep it clean.
-    - q: What surface can it go on?
+        Jah. UV-kindel PVC-kangas on mõeldud kogu hooaja väliskeskkonnale. Kasuta kaasasolevat
+        alusmatti mistahes pinnasel, hoia filtratsioon töötamas ja kata bassein ööseks, et
+        soojust hoida ja puhtana hoida.
+    - q: Millisele pinnale see võib panna?
       a: >-
-        Any firm, level surface — lawn, pavers, or a concrete pad. Remove stones and sharp
-        objects first and lay the protective ground mat underneath. Filled pools are heavy, so
-        confirm decks are rated for a similar water volume.
-    - q: What happens in winter?
+        Mistahes kindlale, tasasele pinnale — murule, kiviplaatidele või betoonialusele.
+        Eemalda enne kivid ja teravad esemed ning aseta kaitsematt alla. Täidetud basseinid on
+        rasked, seega veendu, et tekid on hinnatud sarnase veemahu jaoks.
+    - q: Mis juhtub talvel?
       a: >-
-        Drain, deflate, and fold the pool into its storage bag for indoor storage. That is the
-        point of drop-stitch: a full-size pool that packs into a box and comes back next summer.
+        Tühjenda, lase õhk välja ja voldi bassein hoiustuskotisse sisehoiustamiseks. See ongi
+        drop-stitchi mõte: täismõõdus bassein, mis mahutab kasti ja tuleb järgmisel suvel
+        tagasi.
 cta:
-  title: Ready to Build Your Backyard Lagoon?
+  title: Valmis ehitama oma hoovi laguuni?
   subtitle: >-
-    Pick your size, add filtration, and be swimming this weekend — free shipping in the
-    contiguous US.
+    Vali oma suurus, lisa filtratsioon ja uju juba sel nädalavahetusel — tasuta transport USA
+    mandriosas.
   actions:
     - variant: primary
-      text: Become a Dealer
+      text: Hakka edasimüüjaks
       href: /oem-odm-manufacturer/
-    - text: Contact Us
+    - text: Võta meiega ühendust
       href: /contact/

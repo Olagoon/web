@@ -1,32 +1,32 @@
 meta:
-  title: 'Safety — Standards & Certifications | {SITE}'
-  description: 'OLagoon product safety: CE certified inflatable pools, rigorous testing, and compliance with international safety standards.'
+  title: 'Ohutus — standardid ja sertifikaadid | {SITE}'
+  description: 'OLagooni toodete ohutus: CE-sertifitseeritud täispuhutavad basseinid, põhjalik testimine ja vastavus rahvusvahelistele ohutusstandarditele.'
   keywords:
-    - 'pool safety standards'
-    - 'ce certified inflatable pool'
-    - 'inflatable pools safety'
-    - 'backyard pool compliance'
+    - 'basseini ohutusstandardid'
+    - 'ce-sertifitseeritud täispuhutav bassein'
+    - 'täispuhutavate basseinide ohutus'
+    - 'tagaaia basseini vastavus'
 hero:
-  tagline: Safety
-  title: Safety Standards & Certification
-  subtitle: Every OLagoon product undergoes rigorous testing and meets international safety standards for family and professional use.
+  tagline: Ohutus
+  title: Ohutusstandardid ja sertifitseerimine
+  subtitle: Iga OLagooni toode läbib põhjaliku testimise ja vastab rahvusvahelistele ohutusstandarditele pere- ja professionaalseks kasutamiseks.
 
 certifications:
-  - title: CE Certification
-    description: All OLagoon pools comply with CE marking requirements under applicable European regulations for domestic inflatable swimming pools, including material safety and structural integrity testing.
-  - title: EN 71-8 Testing
-    description: Inflatable pools intended for domestic use are tested against EN 71-8 requirements for inflatable activity equipment — material strength, entrapment hazards, and structural integrity under load.
-  - title: REACH & RoHS Compliance
-    description: All pool materials — PVC fabrics, adhesives, and valve components — comply with EU REACH and RoHS regulations. No restricted substances, no compromises.
+  - title: CE-sertifitseerimine
+    description: Kõik OLagooni basseinid vastavad CE-märgise nõuetele kohaldatavate Euroopa määruste alusel koduste täispuhutavate ujumisbasseinide kohta, sealhulgas materjaliohutuse ja konstruktsiooniterviklikkuse testimine.
+  - title: EN 71-8 testimine
+    description: Koduseks kasutamiseks mõeldud täispuhutavad basseinid testitakse EN 71-8 nõuete järgi täispuhutavate tegevusseadmete kohta — materjalitugevus, kinnijäämisoht ja konstruktsiooniterviklikkus koormuse all.
+  - title: REACHi ja RoHSi vastavus
+    description: Kõik basseini materjalid — PVC-kangad, liimid ja ventiilide komponendid — vastavad ELi REACHi ja RoHSi määrustele. Piiratud aineid ei ole, järeleandmisi ei tehta.
 
 related:
-  title: Related
+  title: Seotud
   links:
-    - text: Pool Safety Essentials Guide
+    - text: Basseini ohutuse põhijuhend
       url: /guides/pool-safety-essentials
-    - text: Technology
+    - text: Tehnoloogia
       url: /technology
-    - text: All Products
+    - text: Kõik tooted
       url: /products
-    - text: Guides
+    - text: Juhendid
       url: /guides

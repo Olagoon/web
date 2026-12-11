@@ -1,52 +1,52 @@
 meta:
-  title: 'Manufacturing Process — From Raw Material to Pool | {SITE}'
-  description: 'From raw material to backyard-ready pool: every step of the OLagoon manufacturing process under our control, from cutting and welding to testing.'
+  title: 'Tootmisprotsess — toormaterjalist basseinini | {SITE}'
+  description: 'Toormaterjalist tagaaiavalmis basseinini: OLagooni tootmisprotsessi iga samm meie kontrolli all, alates lõikamisest ja keevitamisest kuni testimiseni.'
   keywords:
-    - 'pool manufacturing process'
-    - 'inflatable pools factory'
-    - 'inflatable pool production steps'
-    - 'pvc welding pool'
+    - 'basseinide tootmisprotsess'
+    - 'täispuhutavate basseinide tehas'
+    - 'täispuhutavate basseinide tootmise sammud'
+    - 'pvc keevitamine bassein'
 hero:
-  tagline: Process
-  title: Manufacturing Process
-  subtitle: From raw material to backyard-ready pool — every step under our control
-  back_label: Back to Factory
+  tagline: Protsess
+  title: Tootmisprotsess
+  subtitle: Toormaterjalist tagaaiavalmis basseinini — iga samm meie kontrolli all
+  back_label: Tagasi tehasesse
   back_link: /factory/
 
-intro: Unlike brands that outsource production to third-party factories, OLagoon owns and operates its entire manufacturing chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom requirements, and deliver consistent product quality batch after batch. Here is how a pool is built in our facility.
+intro: Erinevalt kaubamärkidest, kes annavad tootmise tegeleda kolmandate osapoolte tehastesse, omab ja haldab OLagoon kogu oma tootmisahelat. See vertikaalne integratsioon võimaldab meil hoida ranget kvaliteedikontrolli igal etapil, reageerida kiiresti kohandatud nõuetele ja tagada ühtlane toote kvaliteet partii haaval. Nii ehitatakse bassein meie rajatises.
 
 steps:
   - step: '01'
-    title: Material Receipt & Inspection
-    description: Every incoming batch of PVC fabric, drop-stitch material, EVA foam, and hardware is inspected against specification. Fabric samples are tested for tensile strength, thickness uniformity, and UV resistance before release to production. Non-conforming materials are quarantined and returned.
-    duration: 1–2 days
+    title: Materjali vastuvõtt ja kontroll
+    description: Iga sisse tulev PVC-kangase, drop-stitch materjali, EVA-vahu ja riistvara partii kontrollitakse spetsifikatsiooniga. Kangasproove testitakse tõmbetugevuse, paksuse ühtluse ja UV-kindluse osas enne tootmisse lubamist. Mittetingimustele vastavad materjalid pannakse karantiini ja saadetakse tagasi.
+    duration: 1–2 päeva
   - step: '02'
-    title: Automatic PVC Cutting
-    description: Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by pool model and chamber, then bundled for transfer to the welding workshop.
-    duration: 2–4 hours per pool kit
+    title: Automaatne PVC-lõikamine
+    description: Heakskiidetud kangased laotakse automaatsele CNC-lõikusmasinale ja lõigatakse millimeetrist täpsema täpsusega. Arvutioptimeeritud pesastus paigutab paneelid jäätmete minimeerimiseks — tavaliselt alla 5%. Lõigatud paneelid sildistatakse basseinimudeli ja kambri järgi ning seotakse kimpuks üleviimiseks keevitustöökotta.
+    duration: 2–4 tundi basseinikomplekti kohta
   - step: '03'
-    title: Chamber Heat Sealing & Welding
-    description: Panels are tacked and bonded using heat sealing machines with hot-air welding at controlled temperatures of 200–300 °C. Main seams are reinforced with RF dielectric welding for airtight, high-strength joints. Completed chambers are inflated to 1.5× working pressure for 30-minute air-retention validation.
-    duration: 1–2 days per pool
+    title: Kambrite kuumtihendamine ja keevitamine
+    description: 'Paneelid kinnitatakse ja liidetakse kuumtihendusmasinatega, kuumõhu keevitamisel juhitud temperatuuridel 200–300 °C. Peamised õmblused tugevdatakse RF-dielektrilise keevitamisega õhukindlate, suure tugevusega ühenduste saamiseks. Valmis kambrit täidetakse 1,5-kordse töörõhuni 30-minutiliseks õhusäilituse valideerimiseks.'
+    duration: 1–2 päeva basseini kohta
   - step: '04'
-    title: Pool Printing & Decoration
-    description: Pool wall graphics are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and sealed for UV and abrasion resistance.
-    duration: 1–2 days
+    title: Basseini trükkimine ja kaunistamine
+    description: Basseiniseinte graafika kantakse digitaaltrükiga täisvärvi fotokvaliteediga disainide jaoks ning siiltrükiga vastupidavate logode ja korduvate mustrite jaoks. Trükid kõvastatakse ja tihendatakse UV- ning kulumiskindluse tagamiseks.
+    duration: 1–2 päeva
   - step: '05'
-    title: Final Assembly & Fitting
-    description: Pools are fitted on the assembly line with valves, fittings, and accessories. Each unit follows a 100-point assembly checklist with mandatory sign-off at each stage.
-    duration: 2–4 days
+    title: Lõplik kokkupanek ja paigaldus
+    description: Basseinid varustatakse kokkupanekuliinil ventiilide, liitmike ja tarikutega. Iga üksus järgib 100-punktilist kokkupaneku kontroll-loendit kohustusliku kinnitusega igal etapil.
+    duration: 2–4 päeva
   - step: '06'
-    title: Quality Testing & Inspection
-    description: 'Every completed pool undergoes mandatory quality gate: chamber air-retention test, hardware function check, fastener torque verification, and cosmetic inspection. Custom and prototype builds also receive full-water trials covering stability and structural integrity.'
-    duration: 1–2 days
+    title: Kvaliteedi testimine ja kontroll
+    description: 'Iga valmis bassein läbib kohustusliku kvaliteedivärava: kambri õhusäilituse test, riistvara toimimise kontroll, kinnitite momentide kontroll ja välimuse ülevaatus. Kohandatud ja prototüüp-versioonid läbivad lisaks täisveega katsed, hõlmates stabiilsust ja konstruktsiooni terviklikkust.'
+    duration: 1–2 päeva
   - step: '07'
-    title: Packing & Shipping
-    description: Pools are deflated, folded per procedure, packed in heavy-duty woven bags or plywood crates, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.
-    duration: 1 day
+    title: Pakendamine ja saatmine
+    description: Basseinid tühjendatakse, volditakse juhendi järgi, pakitakse vastupidavatesse kootud kotidesse või vineerkastidesse ja laaditakse saadetiseks. Iga pakk märgistatakse mudeli, seerianumbri ja sihtkohaga. Koordineerime veomaailmijatega FCL- ja LCL-konteinerite saadetisi üle kogu maailma.
+    duration: 1 päev
 
 cta:
-  title: See our equipment and machinery
-  desc: Explore the industrial-grade equipment behind every OLagoon pool.
-  label: View equipment →
+  title: Vaata meie seadmeid ja masinaid
+  desc: Tutvu tööstusliku klassi seadmetega, mis seisavad iga OLagooni basseini taga.
+  label: 'Vaata seadmeid →'
   link: /factory/equipment/

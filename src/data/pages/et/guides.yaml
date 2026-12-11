@@ -1,26 +1,26 @@
 meta:
-  title: 'pool Guides — Buy, Choose, Practice | {SITE}'
-  description: 'OLagoon pool guides: how to buy, choose, and set up inflatable pools. Sizing, materials, and expert tips for beginners and pros.'
+  title: 'basseini juhendid — osta, vali, harjuta | {SITE}'
+  description: 'OLagooni basseini juhendid: kuidas osta, valida ja üles seada täispuhutavaid basseine. Mõõdud, materjalid ja ekspertnõuanded algajatele ja proffidele.'
   keywords:
-    - 'pool buying guide'
-    - 'how to choose pool'
-    - 'pool sizing guide'
-    - 'inflatable pool tips'
+    - 'basseini ostujuhend'
+    - 'kuidas valida basseini'
+    - 'basseini mõõtmete juhend'
+    - 'täispuhutava basseini nõuanded'
 hero:
-  tagline: Guides
-  title: New to pool?
-  subtitle: Practical guides to help you choose, use, and enjoy inflatable pools.
+  tagline: Juhendid
+  title: Esimest korda bassein?
+  subtitle: Praktilised juhendid, mis aitavad sul täispuhutavaid basseine valida, kasutada ja nautida.
 
 size_guide:
-  tagline: Size & Specs
-  title: Find the Right Size for Your Needs
-  desc: Compare pool dimensions, water capacity, and recommended uses. Whether you need a compact plunge, a family pool, or a grand swim lounge — our size guide helps you choose the right fit.
-  link_label: 'Full size guide with product specs →'
+  tagline: Mõõdud ja spetsifikatsioonid
+  title: Leia oma vajadustele õige suurus
+  desc: "Olenemata sellest, kas vajad kompaktset plunge-basseini, perebasseini või suurt ujumislounge'i — meie suurusjuhend aitab valida õige variandi."
+  link_label: 'Täielik suurusjuhend toodete spetsifikatsioonidega →'
   link: /size-guide/
   cards:
-    - title: pools
-      desc: Choose size based on your household and intended use. Larger pools (3 m+) fit the whole family. Compact models (2 m) fit patios and small gardens.
-    - title: Large Family Pools
-      desc: Grand Lagoon (5 m × 2.5 m) for real lap swimming and full-family use. Always check your available space and water capacity.
-    - title: All-Around pools
-      desc: Choose size by household and use. Family Oasis (3 m × 2 m) balances play space and backyard footprint. Versatile for recreation and fitness.
+    - title: basseinid
+      desc: Vali suurus vastavalt leibkonnale ja ettenähtud kasutusele. Suuremad basseinid (3 m+) mahutavad kogu pere. Kompaktmudelid (2 m) sobivad terrassidele ja väikestesse aedadesse.
+    - title: Suured perebasseinid
+      desc: Grand Lagoon (5 m × 2,5 m) päris ujumiseks ja kogu pere kasutamiseks. Kontrolli alati oma saadaolevat ruumi ja veemahtu.
+    - title: Universaalsed basseinid
+      desc: Vali suurus leibkonna ja kasutuse järgi. Family Oasis (3 m × 2 m) tasakaalustab mänguruumi ja hoovi jalje. Mitmekülgne nii vabaajaks kui ka treeninguks.

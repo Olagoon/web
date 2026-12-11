@@ -1,158 +1,159 @@
 meta:
-  title: 'Our Story — Inflatable Pool Manufacturer | {SITE}'
-  description: 'From a coastal workshop to a global pool manufacturer: the OLagoon story of engineering freedom on water with a 12,000 m² certified factory.'
+  title: 'Meie lugu — täispuhutavate basseinide tootja | {SITE}'
+  description: 'Rannikutöökojast üleilmseks basseinitootjaks: OLagooni lugu insenerlikust vabadusest vees 12 000 m² sertifitseeritud tehasega.'
   keywords:
-    - 'OLagoon history'
-    - 'OLagoon brand'
-    - 'inflatable pools manufacturer'
-    - 'inflatable pool factory'
+    - 'OLagooni ajalugu'
+    - 'OLagooni kaubamärk'
+    - 'täispuhutavate basseinide tootja'
+    - 'täispuhutavate basseinide tehas'
 hero:
-  tagline: Our Story
-  title: 'OLagoon — Engineering Freedom On Water'
-  subtitle: 'From a coastal workshop to a global pool manufacturer — our journey is built on a stubborn belief: pools should be engineered like they matter, because they do.'
+  tagline: Meie lugu
+  title: 'OLagoon — insenerlik vabadus vees'
+  subtitle: 'Rannikutöökojast üleilmseks basseinitootjaks — meie teekond põhineb kangekaelsel veendumusel: basseine tuleb ehitada nii, nagu loetuks oluline, sest nad ongi.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon factory and pool manufacturing facility in Qingdao
+    alt: OLagooni tehas ja basseinide tootmisrajatis Qingdaos
 
 stats:
-  title: OLagoon by the Numbers
+  title: OLagoon arvudes
   stats:
-    - title: Founded
+    - title: Asutatud
       amount: 2012
-    - title: Facility
-      amount: '12,000 m²'
-    - title: Countries Served
+    - title: Rajatis
+      amount: '12 000 m²'
+    - title: Teenindatud riike
       amount: '50+'
-    - title: Annual Capacity
-      amount: '15,000+ units'
-    - title: Employees
+    - title: Aastane mahutavus
+      amount: '15 000+ ühikut'
+    - title: Töötajaid
       amount: '200+'
-    - title: R&D Engineers
+    - title: R&D insenere
       amount: '14+'
 
 timeline:
   - year: '2012'
-    title: 'Marine Manufacturing Foundation'
-    body: 'OLagoon began as a specialized watercraft workshop in Qingdao, China, committed to marine craftsmanship and watercraft manufacturing. The early focus was building reliable inflatable products through practical engineering experience and manufacturing discipline.'
+    title: 'Mere tootmise alus'
+    body: 'OLagoon algas spetsialiseeritud veesõidukite töökojana Qingdaos, Hiinas, pühendunud merekäsitööle ja veesõidukite tootmisele. Varajane fookus oli usaldusväärsete täispuhutavate toodete ehitamine praktilise insenerikogemuse ja tootmisdistsipliini kaudu.'
   - year: '2015'
-    title: 'First Export & CE Certification'
-    body: "Initial export orders reached Japan and Korea. CE certification was achieved for core product lines, marking OLagoon's entry into international markets. The company began serving commercial and recreational users beyond China."
+    title: 'Esimene eksport ja CE-sertifitseerimine'
+    body: 'Esimesed eksporditellimused jõudsid Jaapanisse ja Koreasse. Tuumtootesarjadele saadi CE-sertifikaat, mis tähistas OLagooni sisenemist rahvusvahelistele turgudele. Ettevõte hakkas teenindama kommerts- ja vabaajakasutajaid väljaspool Hiinat.'
   - year: '2018'
-    title: 'Factory Expansion'
-    body: 'Relocated to a 12,000 m² production facility. Added RF welding lines and drop-stitch production capacity, enabling larger-scale manufacturing and improved quality control systems.'
+    title: 'Tehase laienemine'
+    body: 'Koliti 12 000 m² tootmisrajatisse. Lisandusid RF-keevitusliinid ja drop-stitch tootmismahutavus, võimaldades suuremamahulist tootmist ja täiustatud kvaliteedikontrolli süsteeme.'
   - year: '2020'
-    title: 'R&D Center Established'
-    body: 'Opened a dedicated R&D center with PVC fabric lab, hydrodynamic test tank, and CAD/FEA simulation studio. Product development expanded to focus on lightweight construction, improved durability, and user-centered design.'
+    title: 'R&D-keskuse asutamine'
+    body: 'Avati pühendatud R&D-keskus koos PVC-kangaste labori, hüdrodünaamilise testimispaagiga ning CAD/FEA simulatsioonistuudioga. Tootearendus laienes kergkonstruktsioonile, täiustatud vastupidavusele ja kasutajakesksele disainile.'
   - year: '2022'
-    title: 'Certification & Global Growth'
-    body: 'Achieved ISO 9001 certification. Expanded to 14 R&D engineers and 200+ workers. Products reached customers across Europe, Americas, and Asia-Pacific through distributor and co-brand partnerships.'
+    title: 'Sertifitseerimine ja üleilmne kasv'
+    body: 'Saadi ISO 9001 sertifikaat. Laiendati 14 R&D insenerini ja 200+ töötajani. Tooted jõudsid klientideni kogu Euroopas, Ameerikas ja Aasia-Vaikse ookeani piirkonnas levitaja- ja kaasbrändipartnerluste kaudu.'
   - year: '2024'
-    title: 'Innovation & Design Studio'
-    body: 'Launched full-service design and innovation studio for custom co-brand projects, from concept to production. Strengthened professional marine applications including rescue, commercial, and government contracts.'
+    title: 'Innovatsiooni- ja disainistuudio'
+    body: 'Käivitati täisteenuse disaini- ja innovatsioonistuudio kohandatud kaasbrändiprojektide jaoks, kontseptsioonist tootmiseni. Tugevdati professionaalseid mererakendusi, sealhulgas pääste-, kommerts- ja valitsuslepinguid.'
   - year: '2026'
-    title: 'Building The Future Of Water Exploration'
-    body: "Today, OLagoon continues to develop pool systems and accessories — connecting people and organizations with the world's waters. 50+ countries served, 15,000+ units annual capacity."
+    title: 'Veeuurimise tuleviku ehitamine'
+    body: 'Tänapäeval arendab OLagoon edasi basseinisüsteeme ja tarvikuid — ühendades inimesi ja organisatsioone maailma vetega. 50+ teenindatud riiki, 15 000+ ühiku aastane mahutavus.'
 
 content_founding:
-  tagline: The Beginning
-  title: 'Born on the Waterfront'
-  subtitle: 'OLagoon started in a Qingdao workshop in 2012 with one pool and a vision: to build inflatable pools that could handle real family use, season after season.'
+  tagline: Algus
+  title: 'Sünd rannaveerel'
+  subtitle: 'OLagoon sai alguse Qingdao töökojas 2012. aastal ühe basseini ja visiooniga: ehitada täispuhutavad basseinid, mis taluvad tõelist perekasutust hooajast hooajani.'
   paragraphs:
-    - 'In 2012, our founders saw a gap in the market — most inflatable watercraft were either affordable but unreliable, or high-quality but prohibitively expensive. They believed there was room for a manufacturer that delivered both quality and value.'
-    - 'The first hull was built by hand, tested in local waters, and refined based on real feedback from fishermen and small commercial operators. That feedback loop — build, test, listen, improve — remains at the core of our engineering philosophy today.'
-    - 'By 2015, word had spread beyond Qingdao. International distributors began requesting samples. What started as a local workshop was becoming a global supplier.'
+    - '2012. aastal nägid meie asutajad turul lünka — enamik täispuhutavaid veesõidukeid olid kas taskukohased, kuid ebausaldusväärsed, või kvaliteetsed, kuid keelatult kallid. Nad uskusid, et on ruumi tootjale, kes pakub nii kvaliteeti kui ka väärtust.'
+    - 'Esimene kere ehitati käsitsi, testiti kohalikes vetes ja täiustati kalurite ja väikeste kommertsoperaatorite tegeliku tagasiside põhjal. See tagasisideahel — ehita, testi, kuula, täiusta — on tänapäevani meie insenerifilosoofia tuum.'
+    - '2015. aastaks oli sõna Qingdaost kaugemale levinud. Rahvusvahelised levitajad hakkasid proove paluma. See, mis algas kohaliku töökojana, sai üleilmseks tarnijaks.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-    alt: OLagoon early production workshop and manufacturing
+    alt: OLagooni varajane tootmistöökoda ja tootmine
 
 content_growth:
-  tagline: Growth & Innovation
-  title: 'From Workshop to 12,000 m² Facility'
-  subtitle: 'Continuous investment in people, equipment, and process has transformed OLagoon into a modern pool manufacturing facility.'
+  tagline: Kasv ja innovatsioon
+  title: 'Töökojast 12 000 m² rajatiseni'
+  subtitle: 'Pidev investeering inimestesse, seadmetesse ja protsessidesse on muutnud OLagooni kaasaegseks basseinide tootmisrajatiseks.'
   paragraphs:
-    - 'As demand grew, so did our facility. We expanded from a small workshop to a 12,000 m² factory with dedicated production lines for pools and accessories.'
-    - 'We invested in CNC cutting machines, high-frequency welding equipment, drop stitch production lines, and comprehensive testing rigs — allowing us to control every aspect of production quality.'
-    - 'Today, our team of 200+ includes design engineers, material scientists, quality control specialists, and skilled craftspeople — many of whom have been with OLagoon since the early days.'
+    - 'Nõudluse kasvades kasvas ka meie rajatis. Laienesime väikesest töökojast 12 000 m² tehaseks, kus on pühendatud tootmisliinid basseinidele ja tarvikutele.'
+    - 'Investeerisime CNC-lõikusseadmetesse, kõrgsageduskeevitusvarustusse, drop-stitch tootmisliinidesse ja põhjalikesse testimisseadmetesse — see võimaldab meil kontrollida tootmise kvaliteedi iga aspekti.'
+    - 'Tänapäeval kuulub meie 200+ liikmelisse meeskonda disainiinsenere, materjaliteadlasi, kvaliteedikontrolli spetsialiste ja oskuslikke käsitöölisi — paljud neist on olnud OLagooniga alates esimestest päevadest.'
 
 philosophy:
-  tagline: 'Brand Philosophy'
-  title: 'Engineering Freedom On Water'
-  body: 'Freedom on water is not only about movement. It represents discovering new places, creating outdoor experiences, connecting people with nature, and enabling professional missions. Engineering makes that freedom possible.'
+  tagline: 'Kaubamärgi filosoofia'
+  title: 'Insenerlik vabadus vees'
+  body: 'Vabadus vees ei ole ainult liikumine. See tähendab uute kohtade avastamist, vabadeõhu kogemuste loomist, inimeste ühendamist loodusega ja professionaalsete missioonide võimaldamist. Inseneritöö teeb selle vabaduse võimalikuks.'
   pillars:
-    - title: 'Reliability First'
-      body: 'Water environments demand trust. OLagoon products are designed around stability, durability, safety, and consistent performance.'
-    - title: 'Human-Centered Design'
-      body: 'Products should serve people, not technology. Every design decision begins with understanding how people use our pools, where they use them, and what challenges they face.'
-    - title: 'Accessible Exploration'
-      body: 'Water should not belong only to experts. OLagoon creates equipment that allows more people to safely experience rivers, lakes, oceans, and coastal environments.'
-    - title: 'Continuous Innovation'
-      body: 'Innovation is not only creating new products. It is improving every detail — materials, structures, manufacturing, and user experience.'
+    - title: 'Esiteks usaldusväärsus'
+      body: 'Vee keskkonnad nõuavad usaldust. OLagooni tooted on disainitud stabiilsuse, vastupidavuse, ohutuse ja ühtlase jõudluse ümber.'
+    - title: 'Inimesekeskne disain'
+      body: 'Tooted peaksid teenima inimesi, mitte tehnoloogiat. Iga disainiotsus algab sellest, et mõistame, kuidas inimesed meie basseine kasutavad, kus nad neid kasutavad ja milliste väljakutsetega nad silmitsi seisavad.'
+    - title: 'Ligipääsetav avastamine'
+      body: 'Vesi ei tohiks kuuluda ainult ekspertidele. OLagoon loob varustust, mis võimaldab rohkematel inimestel ohutult kogeda jõgesid, järvi, ookeane ja rannikukeskkondi.'
+    - title: 'Pidev innovatsioon'
+      body: 'Innovatsioon ei ole ainult uute toodete loomine. See on iga detaili täiustamine — materjalid, konstruktsioonid, tootmine ja kasutuskogemus.'
 
 engineeringDna:
-  tagline: 'Engineering DNA'
-  title: 'How OLagoon Creates Products'
+  tagline: 'Inseneri-DNA'
+  title: 'Kuidas OLagoon tooteid loob'
   areas:
-    - title: 'Material Science'
-      body: 'OLagoon focuses on selecting appropriate materials for different pool environments and climates. Key considerations include abrasion resistance, UV resistance, pressure stability, and long-term durability.'
-      items: ['Abrasion Resistance', 'UV Resistance', 'Pressure Stability', 'Long-Term Durability']
-    - title: 'Structural Engineering'
-      body: 'Inflatable pools require precise balance between rigidity, weight, portability, and stability. OLagoon engineering focuses on optimizing these factors through drop-stitch core technology and advanced seam construction.'
-      items: ['Rigidity', 'Weight Optimization', 'Portability', 'Stability']
-    - title: 'Manufacturing Precision'
-      body: 'Every product goes through controlled processes: material preparation, precision cutting, welding and bonding, assembly, quality inspection, and performance verification.'
-      items: ['Material Prep', 'Precision Cutting', 'Welding & Bonding', 'Assembly & QC']
-    - title: 'User Scenario Engineering'
-      body: 'Products are developed around real applications — recreation, adventure, and professional use — ensuring each design meets the specific demands of its intended environment.'
-      items: ['Recreation', 'Adventure', 'Professional', 'Commercial']
+    - title: 'Materjaliteadus'
+      body: 'OLagoon keskendub sobivate materjalide valikule erinevate basseini keskkondade ja kliimade jaoks. Peamised kaalutlused hõlmavad kulumiskindlust, UV-kindlust, rõhustabiilsust ja pikaajalist vastupidavust.'
+      items: ['Kulumiskindlus', 'UV-kindlus', 'Rõhustabiilsus', 'Pikaajaline vastupidavus']
+    - title: 'Konstruktsiooniinseneritöö'
+      body: 'Täispuhutavad basseinid nõuavad täpset tasakaalu jäikuse, kaalu, portatiivsuse ja stabiilsuse vahel. OLagooni inseneritöö keskendub nende tegurite optimeerimisele drop-stitch tuuma tehnoloogia ja täiustatud õmbluskonstruktsiooni kaudu.'
+      items: ['Jäikus', 'Kaalu optimeerimine', 'Portatiivsus', 'Stabiilsus']
+    - title: 'Tootmise täpsus'
+      body: 'Iga toode läbib kontrollitud protsessid: materjalide ettevalmistus, täpne lõikamine, keevitamine ja liitmine, kokkupanek, kvaliteedi kontroll ja jõudluse verifitseerimine.'
+      items:
+        ['Materjalide ettevalmistus', 'Täpne lõikamine', 'Keevitamine ja liitmine', 'Kokkupanek ja kvaliteedikontroll']
+    - title: 'Kasutusstsenaariumi inseneritöö'
+      body: 'Tooteid arendatakse tegelike rakenduste ümber — vabaaja, seiklus ja professionaalne kasutus — tagades, et iga disain vastab oma ettenähtud keskkonna nõuetele.'
+      items: ['Vabaaja', 'Seiklus', 'Professionaalne', 'Kommerts']
 
 trustSignals:
-  tagline: 'Trust Signals'
-  title: 'Why OLagoon Is A Reliable Partner'
+  tagline: 'Usaldussignaalid'
+  title: 'Miks OLagoon on usaldusväärne partner'
   manufacturing:
-    title: 'Manufacturing Capability'
-    body: '12,000 m² production facility with 200+ skilled workers and 14+ R&D engineers. ISO 9001 certified quality management system. Annual output of 15,000+ pool units serving 50+ countries.'
+    title: 'Tootmisvõimekus'
+    body: '12 000 m² tootmisrajatis koos 200+ oskusliku töötaja ja 14+ R&D inseneriga. ISO 9001 sertifitseeritud kvaliteedijuhtimissüsteem. Aastane toodang 15 000+ basseiniühikut, teenindades 50+ riiki.'
     stats:
-      - label: 'Facility Size'
-        value: '12,000 m²'
-      - label: 'Workforce'
+      - label: 'Rajatise suurus'
+        value: '12 000 m²'
+      - label: 'Tööjõud'
         value: '200+'
-      - label: 'R&D Engineers'
+      - label: 'R&D insenere'
         value: '14+'
-      - label: 'Annual Capacity'
-        value: '15,000+'
+      - label: 'Aastane mahutavus'
+        value: '15 000+'
   quality:
-    title: 'Quality Commitment'
-    body: 'From material inspection to final testing, OLagoon maintains systematic quality processes to deliver dependable pool products. Every unit undergoes pressure testing, seam inspection, and performance verification before shipping.'
+    title: 'Kvaliteedikohustus'
+    body: 'Materjalide kontrollist lõpptestini hoiab OLagoon süstemaatilisi kvaliteediprotsesse, et tarnida usaldusväärseid basseinitooteid. Iga üksus läbib surve testimise, õmbluste kontrolli ja jõudluse verifitseerimise enne saatmist.'
     items:
-      - 'CE Certified — All products meet European safety standards'
-      - 'ISO 9001:2015 — Quality management system certified'
-      - 'UKCA Marked — UK market conformity'
-      - 'FCC Compliant — US electronic component compliance'
+      - 'CE-sertifitseeritud — kõik tooted vastavad Euroopa ohutusstandarditele'
+      - 'ISO 9001:2015 — sertifitseeritud kvaliteedijuhtimissüsteem'
+      - 'UKCA-märgistus — Ühendkuningriigi turu vastavus'
+      - 'FCC-vastavus — USA elektroonikakomponentide vastavus'
   global:
-    title: 'Global Presence'
-    body: 'OLagoon serves customers across multiple global markets, supporting distributors, outdoor brands, and commercial pool buyers in 50+ countries across Europe, Asia-Pacific, Americas, Middle East, and Africa.'
+    title: 'Üleilmne kohalolek'
+    body: 'OLagoon teenindab kliente mitmel üleilmse turul, toetades levitajaid, vabadeõhu kaubamärke ja kommertsbasseinide ostjaid 50+ riigis kogu Euroopas, Aasia-Vaikse ookeani piirkonnas, Ameerikas, Lähis-Idas ja Aafrikas.'
 
 comparison:
-  tagline: 'Brand Positioning'
-  title: 'OLagoon in the Market'
-  position: 'Engineering-focused pool brand combining inflatable manufacturing expertise with co-branded collections, custom solutions, and deep manufacturing experience.'
+  tagline: 'Kaubamärgi positsioneerimine'
+  title: 'OLagoon turul'
+  position: 'Inseneritööle keskendunud basseinikaubamärk, mis ühendab täispuhutavate toodete tootmise ekspertiisi kaasbrändi kollektsioonide, kohandatud lahenduste ja süva tootmiskogemusega.'
   strengths:
-    - 'Inflatable pool engineering expertise'
-    - 'Full co-brand and private-label capability'
-    - 'Custom product development and design'
-    - '12,000 m² ISO 9001 certified production facility'
+    - 'Täispuhutavate basseinide inseneriekspertiis'
+    - 'Täielik kaasbrändi ja privaatmärgi võimekus'
+    - 'Kohandatud tootearendus ja disain'
+    - '12 000 m² ISO 9001 sertifitseeritud tootmisrajatis'
   bestFor:
-    - 'Outdoor recreation users seeking reliable inflatable pools'
-    - 'Resort and commercial operators requiring commercial-grade pool equipment'
-    - 'Brand partners seeking co-branded collections'
-    - 'Professional rescue and training organizations'
+    - 'Vabadeõhu kasutajad, kes otsivad usaldusväärseid täispuhutavaid basseine'
+    - 'Kuurordi- ja kommertsoperaatorid, kes vajavad kommertsklassi basseinivarustust'
+    - 'Kaubamärgi partnerid, kes otsivad kaasbrändi kollektsioone'
+    - 'Professionaalsed pääste- ja treeningorganisatsioonid'
 
 cta:
-  title: 'Ready to partner with a manufacturer<br />that cares about quality?'
-  subtitle: 'Contact our team to discuss your co-brand or private-label project — no minimum order pressure, just honest advice.'
+  title: 'Valmis partneriks tootjaga,<br />kellele kvaliteet oluline on?'
+  subtitle: 'Võta ühendust meie meeskonnaga, et arutada oma kaasbrändi või privaatmärgi projekti — ei mingit miinimumtellimuse survet, ainult aus nõu.'
   actions:
     - variant: primary
-      text: Start a conversation
+      text: Alusta jutuajamist
       href: /contact/
-    - text: Explore our products
+    - text: Avasta meie tooteid
       href: /products/

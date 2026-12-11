@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'Tehase seadmed — lõikamine, RF-keevitamine ja trükkimine | {SITE}'
+  description: 'Tööstusliku klassi OLagooni tootmisseadmed: PVC lõikamine, RF-keevitamine, digitaalne trükkimine, kokkupanek ja testimine täispuhutavate basseinide jaoks.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'basseinide tootmisseadmed'
+    - 'täispuhutavate basseinide tehas'
+    - 'rf keevitamine pvc'
+    - 'täispuhutavate basseinide tootmine'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: Seadmed
+  title: Tootmisseadmed ja masinad
+  subtitle: Tööstusliku klassi seadmed lõikamise, keevitamise, trükkimise ja kokkupaneku alal
+  back_label: Tagasi tehasesse
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: Lõikamine ja materjali ettevalmistus
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+      - name: Automaatne PVC-lõikusmasin
+        spec: 'CNC-juhitav, 6,5 m × 2,5 m, 0,1 mm täpsus'
+        desc: Arvutijuhtimisega automaatne lõikusmasin PVC- ja drop-stitch kangaste jaoks. Pesastustarkvara optimeerib materjali kasutuse, jättes alla 5% jäätmeid.
+      - name: Kangaste laotaja
+        spec: 'Kuni 3 m laius, pingega juhitav sööt'
+        desc: Laotab kangase ühe- või mitmekihiliselt juhitud pingega, vältides moonutusi enne lõikamist.
 
-  - title: Chamber Welding & Bonding
+  - title: Kambrite keevitamine ja liitmine
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+      - name: Kuumööduga tihendusmasin
+        spec: 'Kuumõhu keevitus, reguleeritav 200–600 °C, 0,5–5 m/min'
+        desc: Kuumõhu kuumtihendusmasin PVC ja õmblusvööde liitmiseks ning keevitamiseks. Kasutatakse kinnituseks, tihendamiseks ja seinakambrite ning põrandaühenduste ühendamiseks.
+      - name: Dielektriline RF-press
+        spec: '15 kW, plaadi mõõdud 2000 × 600 mm'
+        desc: Raadiosageduskeevituspress peamiste pikisuunaliste õmbluste, õmblusvööde ja suurte kambrite valmistamiseks.
+      - name: CNC-juhitav RF-keevitaja
+        spec: '8 kW, XY-laud 2500 × 1200 mm'
+        desc: Programmeeritav kõverõmbluste keevitamine keeruliste geomeetriate, logo reljeefi ja täppisparandustööde jaoks.
 
-  - title: pools Manufacturing
+  - title: Basseinide tootmine
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+      - name: Drop-stitch tuuma laminaatpress
+        spec: Suuremõõduline press kuni 5 m pikkuste drop-stitch tuumade jaoks
+        desc: Drop-stitch tuumade täpne lammineerimine välimiste PVC-kattekihtidega. Iga kiht liidetakse rõhu all ühtlase kvaliteedi ja tugevuse tagamiseks.
+      - name: CNC-frees (5-teljeline)
+        spec: 'Tööala 3 m × 2 m × 1 m, veega jahutatud spindel'
+        desc: Ventiilipesade, käepidemete väljalõigete ja kohandatud basseinikomponentide töötlemine.
 
-  - title: Pool Printing & Decoration
+  - title: Basseinide trükkimine ja kaunistamine
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+      - name: Digitaalprinter
+        spec: 'Kõrge eraldusvõimega tindiprinter, kuni 2 m trükilaius'
+        desc: Otse kangasele trükkiv digitaalprintimine täisvärvis basseiniseinte graafikaks. Trükib kohandatud mustrid, üleminekud ja fotokvaliteediga kujutised UV-kindlate veepõhiste tintidega.
+      - name: Siiltrükimasin
+        spec: 'Manuaalne ja poolautomaatne, mitmevärviline joondus'
+        desc: Siiltrükk basseini logode, kaubamärgi tunnuste ja korduvate mustrite jaoks. Annab vastupidavad, katvad trükid ereda värviküllastusega.
 
-  - title: Assembly & Fitting
+  - title: Kokkupanek ja paigaldus
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+      - name: Basseinide kokkupanekujaam
+        spec: 'Modulaarne reguleeritav, mitme jaama paigutus'
+        desc: Käepidemete, D-rõngaste, ventiilide, tühjendusliitmike ja tarvikute paigaldamine basseini korpustele.
+      - name: Ventiilipaigalduse press
+        spec: Pneumaatiline, reguleeritava rõhuga
+        desc: Halkey-Robertsi ja Leafield ventiilide täpne paigaldus ja tihendamine.
+      - name: Tarvikute liimimispress
+        spec: '3 m × 1,5 m, temperatuuriga juhitav'
+        desc: Käepidemete, D-rõngaste ja kinnitustäkkide kuumkeevitamine basseiniseintele ühtlase koorimistugevusega.
 
-  - title: Testing & Quality Control
+  - title: Testimine ja kvaliteedikontroll
     items:
-      - name: Universal Tensile Tester
-        spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+      - name: Universaalne tõmbetestimisseade
+        spec: '50 kN, vastavalt ASTM D751-le'
+        desc: Katkestav jõud, purunemispikenemine ja rebimise leviku testimine kangaspartiide jaoks.
+      - name: Õhusäilituse testimisjang
+        spec: 'Programmeeritav, 30-minutine rõhuhoide'
+        desc: Automatiseeritud rõhuhoide test iga seinakambri jaoks enne kokkupanekut.
+      - name: Õmbluse koorimistester
+        spec: 'Mootoriga 180° koorimine kiirusel 100 mm/min'
+        desc: Keevitus- ja liimitud õmbluste koorimistugevuse testimine vastavalt ASTM D751-le.
+      - name: Ksenoonkaarlampide vananemiskamber
+        spec: '2000 h kokkupuude'
+        desc: UV-kindluse testimine värvi muutumise ja tugevuse säilitamise osas.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: 'Huvi tehaseekskursiooni vastu?'
+  desc: 'Ootame külastajaid meie Qingdao rajatisse. Vaata meie seadmeid ja protsesse kohapeal.'
+  label: 'Broneeri külastus →'
   link: /contact/

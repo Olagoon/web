@@ -1,24 +1,24 @@
 meta:
-  title: 'Journal — Pool Articles & Guides | {SITE}'
-  description: 'The OLagoon journal: articles and guides about inflatable pools, pool care, and the backyard pool industry.'
+  title: 'Ajakiri — basseiniartiklid ja juhendid | {SITE}'
+  description: 'OLagooni ajakiri: artiklid ja juhendid täispuhutavate basseinide, basseinihoolduse ja hoovibasseini tööstuse kohta.'
   keywords:
-    - 'pool journal'
-    - 'inflatable pool articles'
-    - 'inflatable pools blog'
-    - 'pool guides'
+    - 'basseiniajakiri'
+    - 'täispuhutava basseini artiklid'
+    - 'täispuhutavate basseinide blogi'
+    - 'basseini juhendid'
 hero:
-  title: Journal
-  subtitle: Pool guides, gear comparisons, and backyard stories — written for real conditions.
+  title: Ajakiri
+  subtitle: Basseini juhendid, varustuse võrdlused ja hoovilood — kirjutatud tegelike tingimuste jaoks.
 
 latest:
-  tagline: Latest
-  title: Guides & Comparisons
-  browse_all: Browse all 20 →
-  read: Read →
+  tagline: Viimati lisatud
+  title: Juhendid ja võrdlused
+  browse_all: 'Sirvi kõiki 20 →'
+  read: 'Loe →'
 
 social_section:
-  tagline: Content × Social
-  title: Every guide becomes 5 social posts
-  subtitle: TikTok · Instagram · X · Pinterest · Reddit — from every article.
-  pipeline_cta: Social Pipeline →
-  guides_cta: Browse Guides
+  tagline: 'Sisu × sotsiaalmeedia'
+  title: Iga juhendist saab 5 sotsiaalmeedia postitust
+  subtitle: 'TikTok · Instagram · X · Pinterest · Reddit — igast artiklist.'
+  pipeline_cta: 'Sotsiaalmeedia konveier →'
+  guides_cta: Sirvi juhendeid
