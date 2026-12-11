@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'Προμηθευτής Εξοπλισμού Ενοικίασης Πισινών & Λύσεις Στόλων | {SITE}'
+  description: 'Προμηθευτής εξοπλισμού ενοικίασης πισίνων για ενοικιαστές πάρτι και εκδηλώσεων. Εμπορικές πισίνες drop-stitch υψηλής περιστροφής σχεδιασμένες για επαναλαμβανόμενες ενοικιάσεις — PVC ανθεκτικό σε UV, ενισχυμένες ραφές, επιφάνειες γρήγορου στεγνώματος. Κλιμακώστε την επιχείρηση ενοικίασής σας με την OLagoon.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: Ενοικιαστές
+  title: 'Κλιμακώστε την Επιχείρηση Ενοικίασής σας<br />με Αξιοπιστία'
+  subtitle: 'Προμηθευτής εξοπλισμού ενοικίασης πισινών για ενοικιαστές πάρτι και εκδηλώσεων. Πισίνες υψηλής περιστροφής σχεδιασμένες για ενοικιάσεις σαββατοκύριακο με σαββατοκύριακο, όλη τη σεζόν. Το ημερολόγιό σας δεν μένει ποτέ άδειο.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: Στόλος ενοικίασης πισινών OLagoon έτοιμος για κρατήσεις σαββατοκύριακου
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: Φτιαγμένη για τον Ρυθμό της Ενοικίασης
+  subtitle: 'Κάθε πισίνα είναι σχεδιασμένη για 500+ κύκλους ενοικίασης με ελάχιστη συντήρηση.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: '500+ Κύκλοι Ενοικίασης'
+      description: 'Βαλβίδες και ραφές δοκιμασμένες σε κύκλους πέραν των 500 στησεων, αποσυναρμολογήσεων και τυλιγμάτων.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'Ύφασμα Ανθεκτικό σε UV'
+      description: 'Χωρίς ξεθώριασμα ή υποβάθμιση μετά από ολόκληρη σεζόν εξωτερικής χρήσης.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Πυρήνας Drop-Stitch 2.0'
+      description: '16.000 νήματα/m² — άκαμπτα τοιχώματα στα 5-6 PSI, πολύ πιο ανθεκτικά από τα γενικά φουσκωτά.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Επιφάνειες Γρήγορου Στεγνώματος'
+      description: 'Πισίνες που σφουγγαρίζονται και τυλίγονται ξανά για την επόμενη κράτηση σε λιγότερο από 30 λεπτά.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Συμπαγής Αποθήκευση'
+      description: 'Οι πισίνες διπλώνουν σε σακούλες αποθήκευσης — ένας ολόκληρος στόλος ενοικίασης χωράει σε ένα φορτηγό βαν.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Μεγέθη με Χρωματικό Κώδικα'
+      description: 'Το προσωπικό αρπάζει αμέσως τη σωστή πισίνα χάρη στο χρωματικό κώδικα μεγεθών.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: Μετρικές Λειτουργίας
   stats:
-    - title: Pool Setup
-      amount: '< 30 min'
-    - title: Daily Care
-      amount: '~15 min'
-    - title: Parts Dispatch
-      amount: '48h'
-    - title: Defect Rate
-      amount: '< 0.5%'
+    - title: Στήση Πισίνας
+      amount: '< 30 λεπτά'
+    - title: Καθημερινή Φροντίδα
+      amount: '~15 λεπτά'
+    - title: Αποστολή Ανταλλακτικών
+      amount: '48 ώρες'
+    - title: Ποσοστό Ελαττωμάτων
+      amount: '< 0,5%'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: Οδηγός Μεγέθους Στόλου
+  subtitle: 'Εκτιμήστε το μέγεθος του στόλου και τα δυνητικά έσοδα για τη λειτουργία ενοικίασής σας.'
   tiers:
-    - label: Starter Fleet
+    - label: Στόλος Εκκίνησης
       pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
+      revenue: '25.000-45.000 $/έτος'
+    - label: Λειτουργία σε Ανάπτυξη
       pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
+      revenue: '45.000-90.000 $/έτος'
+    - label: Λειτουργία Πολλαπλών Ομάδων
       pools: '8-12'
-      revenue: '$90K-$150K/yr'
+      revenue: '90.000-150.000 $/έτος'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Έτοιμοι να κλιμακώσετε την επιχείρηση ενοικίασής σας;'
+  subtitle: 'Λάβετε τιμές ενοικίασης ή συγκρίνετε μοντέλα πισίνας για τη λειτουργία σας.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Λάβετε Τιμές Ενοικίασης'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Σύγκριση Μοντέλων Πισίνας'
       href: '/compare/'
       variant: 'secondary'

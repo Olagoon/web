@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'Εξοπλισμός Εργοστασίου — Κοπή, Συγκόλληση RF & Εκτύπωση | {SITE}'
+  description: 'Βιομηχανικός εξοπλισμός κατασκευής OLagoon: κοπή PVC, συγκόλληση RF, ψηφιακή εκτύπωση, συναρμολόγηση και δοκιμές για φουσκωτές πισίνες.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'εξοπλισμός κατασκευής πισινών'
+    - 'εργοστάσιο φουσκωτών πισινών'
+    - 'συγκόλληση rf pvc'
+    - 'παραγωγή φουσκωτής πισίνας'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: Εξοπλισμός
+  title: Εξοπλισμός & Μηχανήματα Κατασκευής
+  subtitle: Βιομηχανικός εξοπλισμός σε κοπή, συγκόλληση, εκτύπωση και συναρμολόγηση
+  back_label: Πίσω στο Εργοστάσιο
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: Κοπή & Προετοιμασία Υλικών
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+      - name: Αυτόματη Μηχανή Κοπής PVC
+        spec: 'CNC ελεγχόμενη, 6,5 m × 2,5 m, ακρίβεια 0,1 mm'
+        desc: Αυτόματη μηχανή κοπής με υπολογιστικό έλεγχο για υφάσματα PVC και drop-stitch. Το λογισμικό διάταξης βελτιστοποιεί την αξιοποίηση του υλικού με απόβλητα κάτω από 5%.
+      - name: Μηχανή Άπλωσης Υφάσματος
+        spec: 'μέγιστο πλάτος 3 m, τροφοδοσία με ελεγχόμενη τάση'
+        desc: Απλώνει το ύφασμα σε μία ή πολλαπλές στρώσεις με ελεγχόμενη τάση για την αποφυγή παραμόρφωσης πριν από την κοπή.
 
-  - title: Chamber Welding & Bonding
+  - title: Συγκόλληση & Ένωση Θαλάμων
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+      - name: Μηχανή Θερμής Σφράγισης
+        spec: 'συγκόλληση θερμού αέρα, μεταβλητή 200–600 °C, 0,5–5 m/min'
+        desc: Μηχανή θερμής σφράγισης με θερμό αέρα για ένωση και συγκόλληση PVC και αρμών ταινιών. Χρησιμοποιείται για προσωρινή στερέωση, σφράγιση και τήξη θαλάμων τοιχωμάτων και αρμών δαπέδου.
+      - name: Διηλεκτρική Πρέσα RF
+        spec: '15 kW, πλάκα 2000 × 600 mm'
+        desc: Πρέσα συγκόλλησης ραδιοσυχνότητας για κύριες διαμήκεις ραφές, ταινίες ραφών και κατασκευή μεγάλων θαλάμων.
+      - name: Συγκολλητής RF με CNC
+        spec: '8 kW, τραπέζι XY 2500 × 1200 mm'
+        desc: Προγραμματιζόμενη συγκόλληση καμπύλων ραφών για σύνθετες γεωμετρίες, ανάγλυφο λογοτύπου και ακριβή μπαλωματα.
 
-  - title: pools Manufacturing
+  - title: Παραγωγή Πισινών
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+      - name: Πρέσα Λαμιναρίσματος Πυρήνων Drop-Stitch
+        spec: 'Πρέσα μεγάλου μεγέθους για πυρήνες drop-stitch έως 5 m μήκος'
+        desc: Ακριβές λαμινάρισμα πυρήνων drop-stitch σε εξωτερικά λαμινέ PVC. Κάθε στρώμα συγκρατείται με πίεση για συνεπή ποιότητα και αντοχή.
+      - name: CNC Router (5 αξόνων)
+        spec: 'χώρος εργασίας 3 m × 2 m × 1 m, υδρόψυκτος άξονας'
+        desc: Επεξεργασία θυρών βαλβίδων, ανοιγμάτων λαβών και προσαρμοσμένων εξαρτημάτων πισίνας.
 
-  - title: Pool Printing & Decoration
+  - title: Εκτύπωση & Διακόσμηση Πισίνας
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+      - name: Ψηφιακός Εκτυπωτής
+        spec: 'inkjet υψηλής ανάλυσης, πλάτος εκτύπωσης έως 2 m'
+        desc: Απευθείας ψηφιακή εκτύπωση σε ύφασμα για γραφικά τοιχώματος πισίνας πλήρους χρώματος. Εκτυπώνει προσαρμοσμένα μοτίβα, διαβαθμίσεις και εικόνες φωτογραφικής ποιότητας με μελάνια νερού ανθεκτικά στο UV.
+      - name: Μηχανή Μεταξοτυπίας
+        spec: 'χειροκίνητη και ημιαυτόματη, εγγραφή πολλών χρωμάτων'
+        desc: Μεταξοτυπία για λογότυπα πισίνας, σημάδια επωνυμίας και επαναλαμβανόμενα μοτίβα. Παρέχει ανθεκτικές, αδιαφανείς εκτυπώσεις με ζωντανό κορεσμό χρώματος.
 
-  - title: Assembly & Fitting
+  - title: Συναρμολόγηση & Τοποθέτηση
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+      - name: Σταθμός Συναρμολόγησης Πισίνας
+        spec: 'αρθρωτός ρυθμιζόμενος, διάταξη πολλαπλών σταθμών'
+        desc: Συναρμολόγηση λαβών, D-rings, βαλβίδων, εξαρτημάτων παροχέτευσης και αξεσουάρ σε σώματα πισίνας.
+      - name: Πρέσα Τοποθέτησης Βαλβίδων
+        spec: 'πνευματική, ρυθμιζόμενη πίεση'
+        desc: Ακριβής τοποθέτηση και σφράγιση βαλβίδων Halkey-Roberts και Leafield.
+      - name: Πρέσα Ένωσης Αξεσουάρ
+        spec: '3 m × 1,5 m, ελεγχόμενη θερμοκρασία'
+        desc: Θερμή συγκόλληση λαβών, D-rings και μπαλωμάτων στερέωσης στα τοιχώματα της πισίνας με συνεπή αντοχή αποκόλλησης.
 
-  - title: Testing & Quality Control
+  - title: Δοκιμές & Ποιοτικός Έλεγχος
     items:
-      - name: Universal Tensile Tester
-        spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+      - name: Συσκευή Καθολικής Δοκιμής Έλξης
+        spec: '50 kN, κατά ASTM D751'
+        desc: Δοκιμή δύναμης θραύσης, επιμήκυνσης κατά τη θραύση και διάδοσης σχισίματος για παρτίδες υφάσματος.
+      - name: Συσκευή Δοκιμής Διακράτησης Αέρα
+        spec: 'προγραμματιζόμενη, διακράτηση πίεσης 30 λεπτών'
+        desc: Αυτοματοποιημένη δοκιμή διακράτησης πίεσης για κάθε θάλαμο τοιχώματος πριν από τη συναρμολόγηση.
+      - name: Δοκιμαστής Αποκόλλησης Ραφής
+        spec: 'μηχανική αποκόλληση 180° με 100 mm/min'
+        desc: Δοκιμή αντοχής αποκόλλησης συγκολλημένων και κολλημένων ραφών κατά ASTM D751.
+      - name: Θάλαμος Γήρανσης Xenon-Arc
+        spec: 'έκθεση 2000 h'
+        desc: Δοκιμή αντοχής στο UV για αλλαγή χρώματος και διατήρηση αντοχής.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: Ενδιαφέρεστε για επίσκεψη στο εργοστάσιο;
+  desc: Υποδεχόμαστε επισκέπτες στην εγκατάστασή μας στο Κινγκντάο. Δείτε τον εξοπλισμό και τις διαδικασίες μας από κοντά.
+  label: 'Προγραμματίστε επίσκεψη →'
   link: /contact/

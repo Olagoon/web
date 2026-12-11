@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'Η Μάρκα OLagoon — Μηχανική Πισίνας & Συνεργασία | {SITE}'
+  description: 'OLagoon: μια μάρκα φουσκωτών πισινών που συνεργάζεται με μάρκες αναψυχής, διανομείς, κολυμβητικούς συλλόγους και επιχειρήσεις μέσω συν-επωνυμικών συλλογών, ιδιωτικής ετικέτας και προγραμμάτων διανομής ανά χώρα.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'μάρκα OLagoon'
+    - 'μάρκα φουσκωτών πισινών'
+    - 'κατασκευαστής πισινών Κίνα'
 hero:
-  tagline: Brand
+  tagline: Μάρκα
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Ωκεάνια Απόδοση για Κάθε Σέρφερ
+  cta: Εξερευνήστε τον Εξοπλισμό →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Εξερευνήστε τις Πισίνες
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Θέση
+  subtitle: Ωκεάνια Απόδοση για Κάθε Σέρφερ
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Προϊόντα
+  cta: Όλα τα Προϊόντα →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: Παγκόσμια
+  title: Διαθέσιμο σε {count} Περιοχές
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: Κοινωνικά
+  title: Τι διαβάζουν οι σέρφερ
+  read_guide: Διαβάστε τον οδηγό →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Ξεκινήστε το ωκεάνιο ταξίδι σας
+  subtitle: Κάθε προϊόν πιστοποιημένο CE. Με εγγύηση. Σχεδιασμένο για πραγματικές αυλές.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: Σχετικά με την {BRAND}

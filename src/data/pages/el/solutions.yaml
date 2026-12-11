@@ -1,63 +1,63 @@
 meta:
-  title: 'Business Solutions — A Pool Program for Every Business | {SITE}'
-  description: 'OLagoon business solutions: drop-stitch pool programs for resorts, swim schools, rentals, retail, distribution, and private labels. Professional inflatable pool manufacturer for B2B.'
+  title: 'Επιχειρηματικές Λύσεις — Ένα Πρόγραμμα Πισίνας για Κάθε Επιχείρηση | {SITE}'
+  description: 'Επιχειρηματικές λύσεις OLagoon: προγράμματα πισινών drop-stitch για θέρετρα, σχολεία κολύμβησης, ενοικιάσεις, λιανική, διανομή και ιδιωτικές ετικέτες. Επαγγελματικός κατασκευαστής φουσκωτών πισινών για B2B.'
   keywords:
-    - 'pool business solutions'
-    - 'inflatable pool supplier'
-    - 'commercial inflatable pools'
-    - 'inflatable pool manufacturer'
+    - 'επιχειρηματικές λύσεις πισίνας'
+    - 'προμηθευτής φουσκωτής πισίνας'
+    - 'εμπορικές φουσκωτές πισίνες'
+    - 'κατασκευαστής φουσκωτής πισίνας'
 hero:
-  tagline: Business Solutions
-  title: 'Pool Solutions<br />For Every Business'
-  subtitle: 'From resorts to retail, rental operators to global distributors — OLagoon provides complete drop-stitch pool programs tailored to your business model.'
+  tagline: Επιχειρηματικές Λύσεις
+  title: 'Λύσεις Πισίνας<br />για Κάθε Επιχείρηση'
+  subtitle: 'Από θέρετρα έως λιανική, από ενοικιαστές έως παγκόσμιους διανομείς — η OLagoon παρέχει ολοκληρωμένα προγράμματα πισινών drop-stitch προσαρμοσμένα στο επιχειρηματικό σας μοντέλο.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools for business and professional applications
+    alt: Πισίνες OLagoon για επιχειρηματικές και επαγγελματικές εφαρμογές
 stats:
-  title: OLagoon at a Glance
+  title: 'Η OLagoon με μια Ματιά'
   stats:
-    - title: Years Experience
-      amount: Since 2012
-    - title: Custom Solutions
+    - title: Χρόνια Εμπειρίας
+      amount: Από το 2012
+    - title: Προσαρμοσμένες Λύσεις
       amount: 100+
-    - title: Markets Served
+    - title: Αγορές που Εξυπηρετούνται
       amount: '50+'
-    - title: Pools Delivered
-      amount: 15,000+
+    - title: Πισίνες που Παραδόθηκαν
+      amount: 15.000+
 features3_solutions:
-  tagline: Solutions By Business Type
-  title: 'Purpose-Built Pools<br />For Your Business'
+  tagline: Λύσεις ανά Τύπο Επιχείρησης
+  title: 'Πισίνες Σχεδιασμένες με Σκοπό<br />για την Επιχείρησή σας'
   isBeforeContent: false
   columns: 2
   items:
-    - title: Resorts & Hotels
-      description: 'Complete resort pool programs for hospitality properties — durable drop-stitch pools, custom branding, and staff training support.'
+    - title: Θέρετρα & Ξενοδοχεία
+      description: 'Ολοκληρωμένα προγράμματα πισίνας θερέτρων για επιχειρήσεις φιλοξενίας — ανθεκτικές πισίνες drop-stitch, προσαρμοσμένη επωνυμία και υποστήριξη εκπαίδευσης προσωπικού.'
       icon: tabler:building
       link: /solutions/resorts-hotels/
-    - title: Swim Schools & Clubs
-      description: 'Shallow, controllable water for lessons and training — commercial-grade pools with supervised-program pricing.'
+    - title: Σχολεία & Σύλλογοι Κολύμβησης
+      description: 'Ρηχό, ελεγχόμενο νερό για μαθήματα και προπόνηση — πισίνες εμπορικού βαθμού με τιμολόγηση εποπτευόμενων προγραμμάτων.'
       icon: tabler:users
       link: /solutions/swim-school-pool-program/
-    - title: Rental & Events Operators
-      description: 'High-rotation pools engineered for repeated rentals. UV-resistant, quick-dry, compact — designed for the rental grind.'
+    - title: Ενοικιαστές & Διοργανωτές Εκδηλώσεων
+      description: 'Πισίνες υψηλής περιστροφής σχεδιασμένες για επαναλαμβανόμενες ενοικιάσεις. Ανθεκτικές σε UV, γρήγορου στεγνώματος, συμπαγείς — φτιαγμένες για τον ρυθμό της ενοικίασης.'
       icon: tabler:currency-dollar
       link: /solutions/rental-operators/
-    - title: Retail Partners
-      description: 'Sell the fastest-growing inflatable pool brand in your market. Full product line, marketing materials, dropshipping, and competitive margins.'
+    - title: Συνεργάτες Λιανικής
+      description: 'Πουλήστε τη ταχύτερα αναπτυσσόμενη μάρκα φουσκωτής πισίνας στην αγορά σας. Πλήρης γραμμή προϊόντων, υλικά μάρκετινγκ, dropshipping και ανταγωνιστικά περιθώρια.'
       icon: tabler:shopping-cart
       link: /solutions/retail-partners/
-    - title: Distributors
-      description: 'Exclusive territories, complete product portfolio, dedicated account management. Join our global distribution network in 50+ countries.'
+    - title: Διανομείς
+      description: 'Αποκλειστικές περιοχές, πλήρες χαρτοφυλάκιο προϊόντων, αποκλειστική διαχείριση λογαριασμού. Ενωθείτε με το παγκόσμιο δίκτυο διανομής μας σε 50+ χώρες.'
       icon: tabler:world
       link: /solutions/distributors/
-    - title: Build Your Own Brand
-      description: 'End-to-end OEM/ODM pool manufacturing — design, prototyping, mass production, and logistics. Launch your brand with OLagoon.'
+    - title: Χτίστε τη Δική σας Μάρκα
+      description: 'Ολοκληρωμένη κατασκευή πισινών OEM/ODM — σχεδιασμός, πρωτοτυποποίηση, μαζική παραγωγή και εφοδιαστική. Ξεκινήστε τη μάρκα σας με την OLagoon.'
       icon: tabler:package
       link: /solutions/build-your-own-brand/
 cta:
-  title: 'Not sure which solution fits your needs?'
-  subtitle: 'Describe your application to our team and we will recommend the right configuration.'
+  title: 'Δεν είστε σίγουροι ποια λύση ταιριάζει στις ανάγκες σας;'
+  subtitle: 'Περιγράψτε την εφαρμογή σας στην ομάδα μας και θα σας προτείνουμε τη σωστή διαμόρφωση.'
   actions:
     - variant: primary
-      text: Get a recommendation
+      text: Λάβετε σύσταση
       href: /contact/

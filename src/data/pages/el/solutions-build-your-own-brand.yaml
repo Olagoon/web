@@ -1,115 +1,115 @@
 meta:
-  title: 'Private Label Pool Manufacturing & Custom Brand Launch | {SITE}'
-  description: 'Private label pool manufacturer for new inflatable pool brands. Launch your own pool brand with OLagoon — full OEM/ODM service including design, prototyping, custom branding, production, and global logistics.'
+  title: 'Κατασκευή Πισινών Ιδιωτικής Ετικέτας & Λανσάρισμα Προσαρμοσμένης Επωνυμίας | {SITE}'
+  description: 'Κατασκευαστής πισινών ιδιωτικής ετικέτας για νέες επωνυμίες φουσκωτών πισινών. Λανσάρετε τη δική σας επωνυμία πισίνας με την OLagoon — πλήρης υπηρεσία OEM/ODM που περιλαμβάνει σχεδιασμό, πρωτοτυποποίηση, προσαρμοσμένη επωνυμία, παραγωγή και παγκόσμια εφοδιαστική.'
 
 hero:
-  tagline: Build Your Own Brand
-  title: 'Launch Your Own<br />Pool Brand'
-  subtitle: "You have the vision. We have the factory, the expertise, and the supply chain. Private label pool manufacturing and custom pool brand development — together, we'll build a brand that stands out."
+  tagline: Χτίστε τη Δική σας Επωνυμία
+  title: 'Λανσάρετε τη Δική σας<br />Επωνυμία Πισίνας'
+  subtitle: 'Έχετε την όραση. Εμείς έχουμε το εργοστάσιο, την τεχνογνωσία και την εφοδιαστική αλυσίδα. Κατασκευή πισινών ιδιωτικής ετικέτας και ανάπτυξη προσαρμοσμένης επωνυμίας πισίνας — μαζί, θα χτίσουμε μια επωνυμία που ξεχωρίζει.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: Custom branded OLagoon pools ready for a new brand launch
+    alt: Προσαρμοσμένες επώνυμες πισίνες OLagoon έτοιμες για το λανσάρισμα νέας επωνυμίας
 
 process:
-  title: Your Brand Journey
-  subtitle: 'From idea to market in 5 phases.'
+  title: Το Ταξίδι της Επωνυμίας σας
+  subtitle: 'Από την ιδέα στην αγορά σε 5 φάσεις.'
   steps:
-    - phase: 'Phase 1'
-      title: 'Idea'
-      period: 'Week 1-2'
+    - phase: 'Φάση 1'
+      title: 'Ιδέα'
+      period: 'Εβδομάδα 1-2'
       items:
-        - 'Market research & competitor analysis'
-        - 'Target customer definition'
-        - 'Brand positioning workshop'
-        - 'Product line strategy'
-    - phase: 'Phase 2'
-      title: 'Design'
-      period: 'Week 3-6'
+        - 'Έρευνα αγοράς & ανάλυση ανταγωνισμού'
+        - 'Ορισμός πελάτη-στόχου'
+        - 'Εργαστήριο τοποθέτησης επωνυμίας'
+        - 'Στρατηγική γραμμής προϊόντων'
+    - phase: 'Φάση 2'
+      title: 'Σχεδιασμός'
+      period: 'Εβδομάδα 3-6'
       items:
-        - 'Pool shape & graphic design'
-        - 'Color matching & material selection'
-        - 'Accessory specification'
-        - 'Packaging & label design'
-    - phase: 'Phase 3'
-      title: 'Prototype'
-      period: 'Week 7-10'
+        - 'Σχεδιασμός σχήματος & γραφικών πισίνας'
+        - 'Ταίριασμα χρωμάτων & επιλογή υλικών'
+        - 'Προδιαγραφή αξεσουάρ'
+        - 'Σχεδιασμός συσκευασίας & ετικέτας'
+    - phase: 'Φάση 3'
+      title: 'Πρωτότυπο'
+      period: 'Εβδομάδα 7-10'
       items:
-        - 'Sample production'
-        - 'Quality testing (pressure, seams, UV)'
-        - 'Design adjustments'
-        - 'Final approval'
-    - phase: 'Phase 4'
-      title: 'Production'
-      period: 'Week 11-14'
+        - 'Παραγωγή δείγματος'
+        - 'Δοκιμές ποιότητας (πίεση, ραφές, UV)'
+        - 'Προσαρμογές σχεδιασμού'
+        - 'Τελική έγκριση'
+    - phase: 'Φάση 4'
+      title: 'Παραγωγή'
+      period: 'Εβδομάδα 11-14'
       items:
-        - 'Bulk manufacturing'
-        - 'QC inspection (per unit)'
-        - 'Sea freight / air freight'
-        - 'Customs clearance documents'
-    - phase: 'Phase 5'
-      title: 'Launch'
-      period: 'Week 15-16'
+        - 'Μαζική κατασκευή'
+        - 'Έλεγχος QC (ανά μονάδα)'
+        - 'Θαλάσσιος / αεροπορικός ναύλος'
+        - 'Έγγραφα τελωνειακής εκκαθάρισης'
+    - phase: 'Φάση 5'
+      title: 'Λανσάρισμα'
+      period: 'Εβδομάδα 15-16'
       items:
-        - 'Product photography'
-        - 'Website product feed'
-        - 'Marketing materials'
-        - 'Launch support'
+        - 'Φωτογράφιση προϊόντων'
+        - 'Ροή προϊόντων στον ιστότοπο'
+        - 'Υλικά μάρκετινγκ'
+        - 'Υποστήριξη λανσαρίσματος'
 
 packages:
-  title: Startup Packages
-  subtitle: 'Packages designed for every stage of brand growth.'
+  title: Πακέτα Εκκίνησης
+  subtitle: 'Πακέτα σχεδιασμένα για κάθε στάδιο της ανάπτυξης της επωνυμίας.'
   items:
-    - name: Starter Brand
-      tagline: 'From 100 units · 2 pool models'
+    - name: Επωνυμία Εκκίνησης
+      tagline: 'Από 100 μονάδες · 2 μοντέλα πισίνας'
       features:
-        - 'Basic logo printing'
-        - 'Standard packaging'
-        - 'Email support'
-    - name: Growing Brand
-      tagline: '300-1,000 units · 3-5 pool models'
+        - 'Βασική εκτύπωση λογότυπου'
+        - 'Τυπική συσκευασία'
+        - 'Υποστήριξη μέσω email'
+    - name: Επωνυμία σε Ανάπτυξη
+      tagline: '300-1.000 μονάδες · 3-5 μοντέλα πισίνας'
       features:
-        - 'Custom color + logo'
-        - 'Custom packaging'
-        - 'Product photos'
-        - 'Dedicated manager'
-    - name: Established Brand
-      tagline: '1,000+ units · Full product line'
+        - 'Προσαρμοσμένο χρώμα + λογότυπο'
+        - 'Προσαρμοσμένη συσκευασία'
+        - 'Φωτογραφίες προϊόντος'
+        - 'Αποκλειστικός υπεύθυνος'
+    - name: Εδραιωμένη Επωνυμία
+      tagline: '1.000+ μονάδες · Πλήρης γραμμή προϊόντων'
       features:
-        - 'Full customization'
-        - 'Premium packaging'
-        - 'Marketing collateral'
-        - 'Priority production'
+        - 'Πλήρης προσαρμογή'
+        - 'Premium συσκευασία'
+        - 'Υλικά μάρκετινγκ'
+        - 'Προτεραιότητα στην παραγωγή'
 
 features:
-  title: Why Brands Choose OLagoon
-  subtitle: '10+ years of OEM experience, full certification, and flexible startup MOQs.'
+  title: Γιατί οι Επωνυμίες Επιλέγουν την OLagoon
+  subtitle: '10+ χρόνια εμπειρίας OEM, πλήρης πιστοποίηση και ευέλικτα MOQ εκκίνησης.'
   items:
-    - title: '10+ Years OEM Experience'
-      description: 'Pools delivered to brands in 50+ countries since 2012.'
+    - title: '10+ Χρόνια Εμπειρίας OEM'
+      description: 'Πισίνες που παραδόθηκαν σε επωνυμίες σε 50+ χώρες από το 2012.'
       icon: 'tabler:clock'
-    - title: 'Full Certification'
-      description: 'CE / ISO / UKCA / BSCI / REACH — all certified.'
+    - title: 'Πλήρης Πιστοποίηση'
+      description: 'CE / ISO / UKCA / BSCI / REACH — όλα πιστοποιημένα.'
       icon: 'tabler:certificate'
-    - title: 'Tiered Lead Times'
-      description: 'Samples in 15–20 days; production in 8–16 weeks by volume.'
+    - title: 'Κλιμακωτοί Χρόνοι Παράδοσης'
+      description: 'Δείγματα σε 15–20 ημέρες· παραγωγή σε 8–16 εβδομάδες ανάλογα με τον όγκο.'
       icon: 'tabler:truck-delivery'
-    - title: 'Low MOQ'
-      description: 'From 100 units — flexible startup volumes.'
+    - title: 'Χαμηλό MOQ'
+      description: 'Από 100 μονάδες — ευέλικτοι όγκοι εκκίνησης.'
       icon: 'tabler:package'
-    - title: 'In-House Design'
-      description: 'Full design support from concept to final artwork.'
+    - title: 'Εσωτερικός Σχεδιασμός'
+      description: 'Πλήρης υποστήριξη σχεδιασμού από την ιδέα έως το τελικό γραφικό.'
       icon: 'tabler:palette'
-    - title: 'Global Logistics'
-      description: 'Sea freight, air freight, and customs clearance support.'
+    - title: 'Παγκόσμια Εφοδιαστική'
+      description: 'Θαλάσσιος ναύλος, αεροπορικός ναύλος και υποστήριξη τελωνειακής εκκαθάρισης.'
       icon: 'tabler:world'
 
 cta:
-  title: 'Ready to launch your brand?'
-  subtitle: 'Start your brand journey or download our OEM guide.'
+  title: 'Έτοιμοι να λανσάρετε την επωνυμία σας;'
+  subtitle: 'Ξεκινήστε το ταξίδι της επωνυμίας σας ή κατεβάστε τον οδηγό OEM.'
   actions:
-    - text: 'Start Your Brand Journey'
+    - text: 'Ξεκινήστε το Ταξίδι της Επωνυμίας σας'
       href: '/contact/?package=oem'
       variant: 'primary'
-    - text: 'Download OEM Guide'
+    - text: 'Κατεβάστε τον Οδηγό OEM'
       href: '/resources/download-catalog/'
       variant: 'secondary'

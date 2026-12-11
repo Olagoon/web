@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'Μήτρα Λύσεων Πελατών B2B | {SITE}'
+  description: 'Ολοκληρωμένη μήτρα λύσεων B2B της OLagoon που καλύπτει 12 τύπους πελατών — από ιδρυτές startups εξωτερικού χώρου μέχρι χειριστές καλοκαιρινών κατασκηνώσεων.'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: Λύσεις Πελατών B2B
+  title: '12 Λύσεις B2B<br />Εναρμονισμένες με την Επιχείρησή σας'
+  subtitle: 'Από ιδρυτές startups μέχρι παγκόσμιους διανομείς — βρείτε την ακριβή λύση OLagoon σχεδιασμένη για το επιχειρηματικό σας μοντέλο, τον κλάδο και τους στόχους σας.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: Εργοστάσιο και εγκατάσταση παραγωγής OLagoon
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: Μήτρα Λύσεων Πελατών
+  subtitle: 'Κάθε τύπος πελάτη, η βασική του ανάγκη και η σελίδα λύσης OLagoon σχεδιασμένη για αυτόν.'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: Ιδρυτής Startup Εξωτερικού Χώρου
+      need: Δημιουργία Μάρκας
+      solutionPage: Χτίστε τη Μάρκα Πισίνας σας
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: Διευθυντής Υπάρχουσας Μάρκας Εξωτερικού Χώρου
+      need: Επέκταση Μάρκας Εξωτερικού Χώρου
+      solutionPage: Επεκτείνετε ένα Χαρτοφυλάκιο Μάρκας Εξωτερικού Χώρου
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: Επιχειρηματίας Ηλεκτρονικού Εμπορίου
+      need: Ανάπτυξη Ηλεκτρονικού Εμπορίου
+      solutionPage: Ανάπτυξη Μάρκας Πισίνας για Ηλεκτρονικό Εμπόριο
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: Χειριστής Ευεξίας & Spa
+      need: Προγραμματισμός Ευεξίας
+      solutionPage: Πρόγραμμα Πισίνας Ευεξίας & Spa
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: Χειριστής Ενοικίασης & Εκδηλώσεων
+      need: Λειτουργίες Ενοικίασης
+      solutionPage: Ανθεκτικός Στόλος Ενοικίασης Πισινών
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: Χειριστής Θερέτρου & Ξενοδοχείου
+      need: Παροχές Επισκεπτών
+      solutionPage: Πακέτο Πισίνας Θερέτρου
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: Σχολή Κολύμβησης & Πρόγραμμα Υδατικών Αθλημάτων
+      need: Εκπαίδευση & Διδασκαλία
+      solutionPage: Πρόγραμμα Πισίνας Σχολής Κολύμβησης
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: Χειριστής Πολυτελών Βιλών & Ενοικιαζόμενων Διακοπών
+      need: Πολυτελής Εμπειρία Επισκεπτών
+      solutionPage: Πακέτο Πισίνας Πολυτελούς Βίλας
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: Αγοραστής Αλυσίδας Λιανικής
+      need: Κανάλι Λιανικής
+      solutionPage: Πρόγραμμα Ιδιωτικής Ετικέτας Λιανικής
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: Περιφερειακός Διανομέας & Συνεργάτης Εφοδιαστικής Αλυσίδας
+      need: Περιφερειακή Διανομή
+      solutionPage: Περιφερειακός Συνεργάτης OEM & Εφοδιαστικής Αλυσίδας
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: Εταιρεία Εταιρικών Εκδηλώσεων & Προώθησης
+      need: Εταιρικές Εκδηλώσεις
+      solutionPage: Πακέτο Πισίνας Εταιρικών Εκδηλώσεων
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: Χειριστής Καλοκαιρινής Κατασκήνωσης & Προγράμματος Νεολαίας
+      need: Προγράμματα Νεολαίας
+      solutionPage: Πακέτο Πισίνας Καλοκαιρινής Κατασκήνωσης
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: 'Δεν είστε σίγουροι ποια λύση ταιριάζει στην επιχείρησή σας;'
+  subtitle: 'Περιγράψτε το έργο σας στην ομάδα B2B μας και θα σας προτείνουμε τη σωστή διαμόρφωση και τιμολόγηση.'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: Μιλήστε με την Ομάδα B2B μας
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: Κατεβάστε τον Κατάλογο
       href: /resources/download-catalog/
