@@ -1,98 +1,98 @@
 meta:
-  title: 'Request a Quotation — OEM pool Manufacturing | {SITE}'
-  description: 'Request a detailed quotation for your inflatable pools project. OEM/ODM manufacturing, private label, or custom fleets — we respond within 2 business days.'
+  title: 'Αίτημα Προσφοράς — Κατασκευή πισινών OEM | {SITE}'
+  description: 'Ζητήστε αναλυτική προσφορά για το έργο φουσκωτών πισινών σας. Κατασκευή OEM/ODM, ιδιωτική ετικέτα ή προσαρμοσμένοι στόλοι — απαντάμε εντός 2 εργάσιμων ημερών.'
   keywords:
-    - 'request pool quote'
-    - 'oem inflatable pool quote'
-    - 'pool factory quotation'
-    - 'inflatable pools price'
+    - 'αίτημα προσφοράς πισίνας'
+    - 'προσφορά φουσκωτής πισίνας OEM'
+    - 'προσφορά εργοστασίου πισινών'
+    - 'τιμή φουσκωτών πισινών'
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Project'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Λάβετε Προσφορά
+  title: 'Αίτημα Προσφοράς<br />για το Έργο σας'
+  subtitle: 'Πείτε μας για τις απαιτήσεις σας και η ομάδα μας θα απαντήσει με αναλυτική προσφορά εντός 2 εργάσιμων ημερών.'
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Πώς Λειτουργεί
+  subtitle: 'Τέσσερα απλά βήματα από το αίτημα στην προσφορά.'
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your product type, quantity, and specifications. The more detail you provide, the more accurate your quotation.'
+    - title: 'Βήμα 1: Υποβάλετε τις Απαιτήσεις σας'
+      description: 'Συμπληρώστε την παρακάτω φόρμα με τον τύπο προϊόντος, την ποσότητα και τις προδιαγραφές σας. Όσο περισσότερες λεπτομέρειες παρέχετε, τόσο πιο ακριβής θα είναι η προσφορά σας.'
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our engineering team reviews your requirements and may contact you for clarification. We provide recommendations on product configuration and options.'
+    - title: 'Βήμα 2: Αξιολογούμε & Συμβουλεύουμε'
+      description: 'Η ομάδα μηχανικής μας εξετάζει τις απαιτήσεις σας και ενδέχεται να επικοινωνήσει μαζί σας για διευκρινίσεις. Παρέχουμε συστάσεις για τη διαμόρφωση του προϊόντος και τις επιλογές.'
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, MOQ, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'Βήμα 3: Λάβετε την Προσφορά σας'
+      description: 'Λαμβάνετε αναλυτική προσφορά που περιλαμβάνει τιμές μονάδας, ελάχιστη ποσότητα παραγγελίας, χρόνο παράδοσης, όρους πληρωμής και επιλογές αποστολής. Συνήθως εντός 48 ωρών.'
       icon: tabler:currency-dollar
-    - title: 'Step 4: Sample & Production'
-      description: 'After quote acceptance, we proceed to sample production (if applicable) or directly to mass production. Regular updates throughout the process.'
+    - title: 'Βήμα 4: Δείγμα & Παραγωγή'
+      description: 'Μετά την αποδοχή της προσφοράς, προχωράμε σε παραγωγή δείγματος (εάν εφαρμόζεται) ή απευθείας σε μαζική παραγωγή. Τακτικές ενημερώσεις σε όλη τη διαδικασία.'
       icon: tabler:building-factory
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us About Your Project'
-  subtitle: 'All fields with * are required.'
+  tagline: Φόρμα Αίτησης Προσφοράς
+  title: 'Πείτε μας για το Έργο σας'
+  subtitle: 'Όλα τα πεδία με * είναι υποχρεωτικά.'
   contact_fields:
-    firstName: First Name
-    lastName: Last Name
-    companyName: Company Name
+    firstName: Όνομα
+    lastName: Επώνυμο
+    companyName: Επωνυμία Εταιρείας
     email: E-mail
   fields:
-    - name: Product Category
+    - name: Κατηγορία Προϊόντος
       type: select
       options:
-        - Inflatable Pools
-        - Portable Hot Tubs
-        - Thermal Cover
-        - Pool Accessory
-        - Custom OEM/ODM
-    - name: Application
+        - Φουσκωτές Πισίνες
+        - Φορητά Υδρομασάζ
+        - Θερμική Κάλυψη
+        - Αξεσουάρ Πισίνας
+        - Προσαρμοσμένο OEM/ODM
+    - name: Εφαρμογή
       type: select
       options:
-        - Backyard / Family
-        - Resort & Hospitality
-        - Therapy & Rehabilitation
-        - Fire & Rescue Training
-        - Municipal / Institutional
-        - OEM / Private Label
-        - Personal / Recreational
-        - Other
-    - name: Quantity
+        - Κήπος / Οικογένεια
+        - Θέρετρα & Φιλοξενία
+        - Θεραπεία & Αποκατάσταση
+        - Εκπαίδευση Πυρόσβεσης & Διάσωσης
+        - Δημοτικό / Θεσμικό
+        - OEM / Ιδιωτική Ετικέτα
+        - Προσωπικό / Αναψυχή
+        - Άλλο
+    - name: Ποσότητα
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: π.χ. 50 μονάδες
+    - name: Αγορά-Στόχος
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: π.χ. Ευρώπη, Βόρεια Αμερική, Μέση Ανατολή
+    - name: Χώρα Παράδοσης
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Material Preference
+      placeholder: π.χ. Ιταλία, ΗΑΕ, ΗΠΑ, Αυστραλία
+    - name: Προτίμηση Υλικού
       type: select
       options:
-        - No Preference
-        - Marine-Grade PVC (1100 dtex)
-        - Drop-Stitch Core
-        - EVA Foam Padding
-    - name: Filtration & Pump Requirement
+        - Χωρίς Προτίμηση
+        - PVC Ναυτικού Βαθμού (1100 dtex)
+        - Πυρήνας Drop-Stitch
+        - Επίστρωση Αφρού EVA
+    - name: Απαίτηση Φίλτρανσης & Αντλίας
       type: text
-      placeholder: e.g. standard filtration package, electric pump, custom colors
-    - name: Customization Required
+      placeholder: π.χ. τυπικό πακέτο φίλτρανσης, ηλεκτρική αντλία, προσαρμοσμένα χρώματα
+    - name: Απαιτούμενη Προσαρμογή
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: π.χ. προσαρμοσμένα χρώματα, branding/λογότυπο, συσκευασία, ειδικά εξαρτήματα
+    - name: Χρονοδιάγραμμα
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: π.χ. παράδοση εντός 90 ημερών
+    - name: Πρόσθετες Απαιτήσεις
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements — include reference drawings, specifications, or links if available
-    - name: Upload Specification
+      placeholder: Περιγράψτε την εφαρμογή σας, τις τεχνικές προδιαγραφές ή τυχόν ειδικές απαιτήσεις — επισυνάψτε σχέδια αναφοράς, προδιαγραφές ή συνδέσμους εάν υπάρχουν
+    - name: Μεταφόρτωση Προδιαγραφής
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, DWG, DXF)
-    - name: Upload Logo / Artwork
+      placeholder: Μεταφορτώστε το φύλλο προδιαγραφών, το σχέδιο ή το έγγραφο αναφοράς σας (PDF, DWG, DXF)
+    - name: Μεταφόρτωση Λογότυπου / Γραφικών
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
+      placeholder: Μεταφορτώστε το λογότυπο ή τα γραφικά σας για προσαρμοσμένο branding (AI, EPS, PNG)
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our sales team and we will respond within 24 hours.'
+  title: 'Προτιμάτε να το συζητήσουμε μέσω email;'
+  subtitle: 'Στείλτε το αίτημά σας απευθείας στην ομάδα πωλήσεών μας και θα απαντήσουμε εντός 24 ωρών.'
   actions:
     - variant: primary
-      text: Email us directly
+      text: Στείλτε μας email απευθείας
       href: /contact/

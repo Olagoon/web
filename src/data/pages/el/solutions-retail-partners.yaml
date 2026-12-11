@@ -1,103 +1,103 @@
 meta:
-  title: 'Pool Wholesale & Retail Partner Program | {SITE}'
-  description: 'Pool wholesale partner program for retailers and garden centres. Full product line, dropshipping options, competitive wholesale margins from 20–35%, and low MOQ to start.'
+  title: 'Χονδρική Πισινών & Πρόγραμμα Συνεργατών Λιανικής | {SITE}'
+  description: 'Πρόγραμμα συνεργατών χονδρικής πισινών για καταστήματα λιανικής και κέντρα κήπων. Πλήρης γραμμή προϊόντων, επιλογές dropshipping, ανταγωνιστικά περιθώρια χονδρικής από 20–35% και χαμηλή ελάχιστη ποσότητα παραγγελίας για να ξεκινήσετε.'
 
 hero:
-  tagline: Retail Partners
-  title: 'Sell Premium Inflatable Pools<br />With Margins That Work'
-  subtitle: 'Become an OLagoon retail partner — carry the fastest-growing inflatable pool brand in your market with full wholesale pricing, dropshipping, professional marketing materials, and dedicated support.'
+  tagline: Συνεργάτες Λιανικής
+  title: 'Πουλήστε Premium Φουσκωτές Πισίνες<br />με Περιθώρια που Λειτουργούν'
+  subtitle: 'Γίνετε συνεργάτης λιανικής της OLagoon — μεταφέρετε τη ταχύτερα αναπτυσσόμενη μάρκα φουσκωτής πισίνας στην αγορά σας με πλήρεις τιμές χονδρικής, dropshipping, επαγγελματικά υλικά μάρκετινγκ και αποκλειστική υποστήριξη.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools displayed in a retail store
+    alt: Πισίνες OLagoon σε προβολή σε κατάστημα λιανικής
 
 margin_section:
-  title: 'Retail Margins & MOQ'
-  subtitle: 'Wholesale pricing tiers designed for retail profitability.'
+  title: 'Περιθώρια Λιανικής & Ελάχιστη Ποσότητα Παραγγελίας'
+  subtitle: 'Κλιμακωτές τιμές χονδρικής σχεδιασμένες για κερδοφορία λιανικής.'
   items:
-    - tier: 'Basic Partner'
+    - tier: 'Βασικός Συνεργάτης'
       discount: '20%'
-      moq: '500 units/yr'
-      margin_note: '~$200–350 profit per pool'
+      moq: '500 μονάδες/έτος'
+      margin_note: '~200–350 $ κέρδος ανά πισίνα'
       features:
-        - 'Access to full product line'
-        - 'Marketing materials package'
-        - 'Email support'
-        - 'Product catalog access'
-    - tier: 'Premium Partner'
+        - 'Πρόσβαση στην πλήρη γραμμή προϊόντων'
+        - 'Πακέτο υλικών μάρκετινγκ'
+        - 'Υποστήριξη μέσω email'
+        - 'Πρόσβαση στον κατάλογο προϊόντων'
+    - tier: 'Premium Συνεργάτης'
       discount: '30%'
-      moq: '2,000+ units/yr'
-      margin_note: '~$350–650 profit per pool'
+      moq: '2.000+ μονάδες/έτος'
+      margin_note: '~350–650 $ κέρδος ανά πισίνα'
       features:
-        - 'Dedicated account manager'
-        - 'Exclusive territory protection'
-        - 'Custom marketing support'
-        - 'First access to new products'
-        - 'Staff training sessions'
-    - tier: 'Flagship Partner'
+        - 'Αποκλειστικός υπεύθυνος λογαριασμού'
+        - 'Προστασία αποκλειστικής περιοχής'
+        - 'Προσαρμοσμένη υποστήριξη μάρκετινγκ'
+        - 'Πρώτη πρόσβαση σε νέα προϊόντα'
+        - 'Συνεδρίες εκπαίδευσης προσωπικού'
+    - tier: 'Συνεργάτης Flagship'
       discount: '35%+'
-      moq: '5,000+ units/yr'
-      margin_note: '~$650–1,200+ profit per pool'
+      moq: '5.000+ μονάδες/έτος'
+      margin_note: '~650–1.200+ $ κέρδος ανά πισίνα'
       features:
-        - 'Co-branded marketing campaigns'
-        - 'In-store display support'
-        - 'On-site staff training'
-        - 'Joint social media promotions'
-        - 'Priority production allocation'
+        - 'Καμπάνιες μάρκετινγκ συν-επωνυμίας'
+        - 'Υποστήριξη προβολής εντός καταστήματος'
+        - 'Επιτόπια εκπαίδευση προσωπικού'
+        - 'Κοινές προωθήσεις στα μέσα κοινωνικής δικτύωσης'
+        - 'Κατανομή παραγωγής προτεραιότητας'
 
 product_line:
-  title: Complete Product Line
-  subtitle: 'A pool for every customer who walks through your door.'
+  title: Πλήρης Γραμμή Προϊόντων
+  subtitle: 'Μια πισίνα για κάθε πελάτη που μπαίνει από την πόρτα σας.'
   items:
     - name: The Compact Plunge
-      description: 'Entry price point — small patios and couples'
+      description: 'Τιμή εισόδου — μικρές βεράντες και ζευγάρια'
     - name: The Family Oasis
-      description: 'Best seller — the volume driver for most stores'
+      description: 'Το κορυφαίο σε πωλήσεις — ο οδηγός όγκου για τα περισσότερα καταστήματα'
     - name: The Grand Lagoon
-      description: 'Premium statement piece — higher margin'
+      description: 'Premium κομμάτι αναφοράς — υψηλότερο περιθώριο'
     - name: Sand-Filter Pumps
-      description: 'Essential attachment — bundles with every pool'
+      description: 'Ουσιώδες συνοδευτικό — πωλείται σε πακέτο με κάθε πισίνα'
     - name: Covers & Ground Mats
-      description: 'Care add-ons with high attach rates'
+      description: 'Πρόσθετα φροντίδας με υψηλά ποσοστά προσθήκης'
     - name: Entry Steps
-      description: 'Family safety upsell with strong margins'
+      description: 'Upsell οικογενειακής ασφάλειας με ισχυρά περιθώρια'
 
 catalog:
-  title: Retail Partner Resources
-  subtitle: 'Download our comprehensive retail partner kit.'
+  title: Πόροι Συνεργατών Λιανικής
+  subtitle: 'Κατεβάστε το ολοκληρωμένο πακέτο συνεργατών λιανικής μας.'
   items:
-    - name: '2026 Product Catalog'
-      desc: 'Full lineup with specs, pricing, and ordering information'
+    - name: 'Κατάλογος Προϊόντων 2026'
+      desc: 'Πλήρης σειρά με προδιαγραφές, τιμές και πληροφορίες παραγγελίας'
       icon: 'tabler:file-text'
       link: '/resources/download-catalog/'
-    - name: 'Retail Partner Guide'
-      desc: 'Margin calculator, merchandising tips, and best practices'
+    - name: 'Οδηγός Συνεργατών Λιανικής'
+      desc: 'Υπολογιστής περιθωρίων, συμβουλές εμπορικής προβολής και βέλτιστες πρακτικές'
       icon: 'tabler:book'
       link: '/resources/download-catalog/'
-    - name: 'Marketing Asset Pack'
-      desc: 'Hi-res product photos, lifestyle images, and POS materials'
+    - name: 'Πακέτο Υλικών Μάρκετινγκ'
+      desc: 'Φωτογραφίες προϊόντων υψηλής ανάλυσης, εικόνες lifestyle και υλικά POS'
       icon: 'tabler:photo'
       link: '/media/'
 
 support:
-  title: Retail Partner Support
-  subtitle: 'Everything you need to sell confidently.'
+  title: Υποστήριξη Συνεργατών Λιανικής
+  subtitle: 'Όλα όσα χρειάζεστε για να πουλάτε με σιγουριά.'
   items:
-    - 'High-res product images (professional photography)'
-    - 'Lifestyle photos for social media, website, and catalog'
-    - 'Marketing materials — posters, shelf talkers, banners'
-    - 'Product training videos for staff education'
-    - 'Social media content pack (weekly posts)'
-    - 'SEO-optimized product descriptions'
-    - 'Dropshipping option available — no inventory risk'
-    - 'Net 30 payment terms'
+    - 'Εικόνες προϊόντων υψηλής ανάλυσης (επαγγελματική φωτογράφιση)'
+    - 'Φωτογραφίες lifestyle για μέσα κοινωνικής δικτύωσης, ιστότοπο και κατάλογο'
+    - 'Υλικά μάρκετινγκ — αφίσες, shelf talkers, πανό'
+    - 'Βίντεο εκπαίδευσης προϊόντων για την εκπαίδευση του προσωπικού'
+    - 'Πακέτο περιεχομένου μέσων κοινωνικής δικτύωσης (εβδομαδιαίες δημοσιεύσεις)'
+    - 'Περιγραφές προϊόντων βελτιστοποιημένες για SEO'
+    - 'Διαθέσιμη επιλογή dropshipping — χωρίς κίνδυνο αποθέματος'
+    - 'Όροι πληρωμής Net 30'
 
 cta:
-  title: 'Ready to become an OLagoon retail partner?'
-  subtitle: 'Apply for partnership or download our retail catalog to get started.'
+  title: 'Έτοιμοι να γίνετε συνεργάτης λιανικής της OLagoon;'
+  subtitle: 'Κάντε αίτηση για συνεργασία ή κατεβάστε τον κατάλογο λιανικής μας για να ξεκινήσετε.'
   actions:
-    - text: 'Apply for Partnership'
+    - text: 'Αίτηση για Συνεργασία'
       href: '/contact/?partner=retail'
       variant: 'primary'
-    - text: 'Download Retail Catalog'
+    - text: 'Κατέβασμα Καταλόγου Λιανικής'
       href: '/resources/download-catalog/'
       variant: 'secondary'

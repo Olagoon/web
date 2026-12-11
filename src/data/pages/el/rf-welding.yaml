@@ -1,89 +1,89 @@
 meta:
-  title: 'RF Welding Center — Dielectric Bonding for Airtight Seams | {SITE}'
-  description: 'Radio-frequency welding technology delivering compliant airtight seams. Peel testing, air-retention validation, and custom seam specifications.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Κέντρο Συγκόλλησης RF — Διηλεκτρική Ένωση για Στεγανές Ραφές | {SITE}'
+  description: 'Τεχνολογία συγκόλλησης ραδιοσυχνότητας που προσφέρει συμμορφούμενες στεγανές ραφές. Δοκιμές αποκόλλησης, επαλήθευση διακράτησης αέρα και προσαρμοσμένες προδιαγραφές ραφών.'
+back_text: 'Πίσω στο Κέντρο R&D'
+home_label: 'Αρχική'
 
 hero:
   tagline: 'Lab 03'
-  title: 'RF Welding Center'
-  subtitle: 'Dielectric bonding technology for welds that hold under pressure'
+  title: 'Κέντρο Συγκόλλησης RF'
+  subtitle: 'Τεχνολογία διηλεκτρικής ένωσης για συγκολλήσεις που αντέχουν υπό πίεση'
   image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-  image_alt: 'OLagoon RF welding dielectric bonding process'
+  image_alt: 'Διεργασία διηλεκτρικής συγκόλλησης RF της OLagoon'
 
-intro: 'An inflatable pool is only as reliable as its seams. A single weak weld can compromise an entire chamber — and in a filled pool, a chamber failure is not an inconvenience; it is a safety hazard. At OLagoon, we have invested in a dedicated Radio-Frequency (RF) Welding Center that combines industrial-grade dielectric welding presses with rigorous process control and post-weld testing. Every seam we produce is documented, traceable, and certified to meet or exceed the requirements of EN 16582-1 and EN 16582-3 — the European standards for domestic above-ground swimming pools.'
+intro: 'Μια φουσκωτή πισίνα είναι εξίσου αξιόπιστη με τις ραφές της. Μια μόνο αδύναμη συγκόλληση μπορεί να θέσει σε κίνδυνο έναν ολόκληρο θάλαμο — και σε μια γεμάτη πισίνα, μια αστοχία θαλάμου δεν είναι απλώς ταλαιπωρία· είναι κίνδυνος για την ασφάλεια. Στην OLagoon έχουμε επενδύσει σε ένα αφιερωμένο Κέντρο Συγκόλλησης Ραδιοσυχνότητας (RF) που συνδυάζει πρέσες διηλεκτρικής συγκόλλησης βιομηχανικού βαθμού με αυστηρό έλεγχο διεργασιών και δοκιμές μετά τη συγκόλληση. Κάθε ραφή που παράγουμε είναι τεκμηριωμένη, ιχνηλάσιμη και πιστοποιημένη ότι πληροί ή υπερβαίνει τις απαιτήσεις των EN 16582-1 και EN 16582-3 — των ευρωπαϊκών προτύπων για τις οικιακές επίγειες πισίνες κολύμβησης.'
 
 content_html: |
-  <h2>The science behind the seam</h2>
-  <p>RF welding uses high-frequency electromagnetic energy (typically 27.12 MHz) to excite the polar molecules within PVC-coated fabric, generating heat precisely at the material interface. Unlike hot-air or hot-wedge welding, RF welding creates a true molecular bond — the two fabric layers fuse into a single homogeneous material at the weld zone, producing a joint that is as strong as the parent material itself.</p>
+  <h2>Η επιστήμη πίσω από τη ραφή</h2>
+  <p>Η συγκόλληση RF χρησιμοποιεί ηλεκτρομαγνητική ενέργεια υψηλής συχνότητας (τυπικά 27,12 MHz) για να διεγείρει τα πολικά μόρια μέσα στο ύφασμα επικαλυμμένο με PVC, παράγοντας θερμότητα ακριβώς στη διεπαφή του υλικού. Σε αντίθεση με τη συγκόλληση θερμού αέρα ή θερμού σφήνα, η συγκόλληση RF δημιουργεί έναν πραγματικό μοριακό δεσμό — τα δύο στρώματα υφάσματος συγχωνεύονται σε ένα ενιαίο ομογενές υλικό στη ζώνη συγκόλλησης, παράγοντας μια ένωση το ίδιο ισχυρή με το βασικό υλικό.</p>
 
-  <h2>Welding equipment and process control</h2>
-  <p>Our welding centre is equipped with:</p>
+  <h2>Εξοπλισμός συγκόλλησης και έλεγχος διεργασίας</h2>
+  <p>Το κέντρο συγκόλλησής μας είναι εξοπλισμένο με:</p>
   <table>
-    <thead><tr><th>Machine</th><th>Power / Capacity</th><th>Application</th></tr></thead>
+    <thead><tr><th>Μηχάνημα</th><th>Ισχύς / Ικανότητα</th><th>Εφαρμογή</th></tr></thead>
     <tbody>
-      <tr><td>Dielectric RF press 1</td><td>15 kW, platen 2000 × 600 mm</td><td>Main longitudinal seams, seam-band-to-wall joints</td></tr>
-      <tr><td>Dielectric RF press 2</td><td>10 kW, platen 1500 × 500 mm</td><td>Baffle welds, seam-band closure joints, valve patches</td></tr>
-      <tr><td>CNC controlled RF welder</td><td>8 kW, XY table 2500 × 1200 mm</td><td>Curved seams, logo/panel embossing, precision patchwork</td></tr>
-      <tr><td>Hot-wedge automatic welder</td><td>Variable temperature, 1.2 m/min max</td><td>Backup method for thick PVC seam-band fabric and repair work</td></tr>
+      <tr><td>Πρέσα διηλεκτρική RF 1</td><td>15 kW, πλάκα 2000 × 600 mm</td><td>Κύριες διαμήκειες ραφές, αρμοί ταινίας ραφής προς τοίχωμα</td></tr>
+      <tr><td>Πρέσα διηλεκτρική RF 2</td><td>10 kW, πλάκα 1500 × 500 mm</td><td>Συγκολλήσεις διαφραγμάτων, αρμοί κλεισίματος ταινιών ραφής, μπαλώματα βαλβίδων</td></tr>
+      <tr><td>Συγκολλητής RF ελεγχόμενος με CNC</td><td>8 kW, τραπέζι XY 2500 × 1200 mm</td><td>Καμπύλες ραφές, ανάγλυφη σφράγιση λογότυπου/πάνελ, ακριβή μπαλώματα</td></tr>
+      <tr><td>Αυτόματος συγκολλητής θερμού σφήνα</td><td>Μεταβλητή θερμοκρασία, μέγιστο 1,2 m/min</td><td>Εφεδρική μέθοδος για παχύ ύφασμα ταινιών ραφής PVC και εργασίες επισκευής</td></tr>
     </tbody>
   </table>
-  <p>Every RF press is equipped with closed-loop temperature and pressure monitoring. Weld parameters — power, press time, cooling time, electrode pressure — are programmed per material type and recorded in our Manufacturing Execution System (MES) for full traceability.</p>
+  <p>Κάθε πρέσα RF διαθέτει παρακολούθηση θερμοκρασίας και πίεσης κλειστού βρόχου. Οι παράμετροι συγκόλλησης — ισχύς, χρόνος πίεσης, χρόνος ψύξης, πίεση ηλεκτροδίου — προγραμματίζονται ανά τύπο υλικού και καταγράφονται στο Σύστημα Εκτέλεσης Κατασκευής μας (MES) για πλήρη ιχνηλασιμότητα.</p>
 
-  <h2>Weld quality tests — every seam, every pool</h2>
-  <p>Weld integrity is verified through a mandatory four-test protocol:</p>
+  <h2>Δοκιμές ποιότητας συγκόλλησης — κάθε ραφή, κάθε πισίνα</h2>
+  <p>Η ακεραιότητα των συγκολλήσεων επαληθεύεται μέσω υποχρεωτικού πρωτοκόλλου τεσσάρων δοκιμών:</p>
   <ol>
-    <li><strong>Visual inspection</strong> — 100 % of seams are visually inspected for burn-through, misalignment, contamination, or incomplete fusion. Reject rate threshold: 0.5 % of linear metres.</li>
-    <li><strong>Peel test</strong> — A 25 mm wide strip is cut from a test coupon welded with each production batch. Minimum peel force: 120 N/25 mm for PVC 1100 dtex.</li>
-    <li><strong>Air-retention test</strong> — Every completed chamber is pressurised to 1.5 × working pressure and held for 30 minutes. Pressure drop must not exceed 2 %.</li>
-    <li><strong>Thermal cycling test</strong> — Sample coupons are cycled from -20 °C to +60 °C for 50 cycles, then peel-tested again. Acceptable strength loss: &lt; 10 %.</li>
+    <li><strong>Οπτική επιθεώρηση</strong> — Το 100 % των ραφών επιθεωρείται οπτικά για διάτρηση από κάψιμο, κακή ευθυγράμμιση, ρύπανση ή ατελή συντήξη. Κατώφλι ποσοστού απόρριψης: 0,5 % των γραμμικών μέτρων.</li>
+    <li><strong>Δοκιμή αποκόλλησης</strong> — Κόβεται λωρίδα πλάτους 25 mm από δοκιμαστικό κουπόνι συγκολλημένο με κάθε παρτίδα παραγωγής. Ελάχιστη δύναμη αποκόλλησης: 120 N/25 mm για PVC 1100 dtex.</li>
+    <li><strong>Δοκιμή διακράτησης αέρα</strong> — Κάθε ολοκληρωμένος θάλαμος πιέζεται σε 1,5 × την πίεση λειτουργίας και διακρατείται για 30 λεπτά. Η πτώση πίεσης δεν πρέπει να υπερβαίνει το 2 %.</li>
+    <li><strong>Δοκιμή θερμικών κύκλων</strong> — Δοκιμαστικά κουπόνια υποβάλλονται σε κύκλους από -20 °C έως +60 °C για 50 κύκλους και στη συνέχεια δοκιμάζονται ξανά σε αποκόλληση. Αποδεκτή απώλεια αντοχής: &lt; 10 %.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Peel Strength Comparison — RF vs Hot-Air Welding (PVC 1100 dtex)</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Σύγκριση Αντοχής Αποκόλλησης — RF έναντι Συγκόλλησης Θερμού Αέρα (PVC 1100 dtex)</p>
     <div class="space-y-3">
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">RF Weld</span>
+        <span class="w-24 text-xs font-medium">Συγκόλληση RF</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">184 N</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Hot-Air</span>
+        <span class="w-24 text-xs font-medium">Θερμού Αέρα</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">130 N</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Min</span>
+        <span class="w-24 text-xs font-medium">Ελάχιστο</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-green-500 rounded" style="width:48%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">96 N</span>
       </div>
     </div>
-    <p class="text-xs text-gray-400 mt-2">RF welding consistently achieves 90-95 % of parent-material strength, well above the minimum.</p>
+    <p class="text-xs text-gray-400 mt-2">Η συγκόλληση RF επιτυγχάνει σταθερά 90-95 % της αντοχής του βασικού υλικού, πολύ πάνω από το ελάχιστο.</p>
   </div>
 
-  <h2>Professional expertise</h2>
-  <p>Our welding team is led by a senior process engineer with 11 years of experience in dielectric welding of coated textiles. Each operator completes a 6-month in-house certification programme before being allowed to work on production seams. Recertification is required annually, including a practical weld test evaluated against our internal Grade-A standard (peel strength ≥ 160 N/25 mm).</p>
+  <h2>Επαγγελματική τεχνογνωσία</h2>
+  <p>Η ομάδα συγκόλλησής μας καθοδηγείται από έναν ανώτερο μηχανικό διεργασιών με 11 χρόνια εμπειρίας στη διηλεκτρική συγκόλληση επικαλυμμένων υφασμάτων. Κάθε χειριστής ολοκληρώνει εξαμήνου εσωτερικό πρόγραμμα πιστοποίησης προριν του επιτραπεί να εργαστεί σε ραφές παραγωγής. Απαιτείται ετήσια επαναπιστοποίηση, που περιλαμβάνει πρακτική δοκιμή συγκόλλησης αξιολογούμενη έναντι του εσωτερικού μας προτύπου Grade-A (αντοχή αποκόλλησης ≥ 160 N/25 mm).</p>
 
-  <h2>Custom welding solutions for unique requirements</h2>
-  <p>We understand that one welding specification does not fit every application. Our RF Welding Center routinely develops custom seam configurations for clients with special requirements:</p>
+  <h2>Προσαρμοσμένες λύσεις συγκόλλησης για μοναδικές απαιτήσεις</h2>
+  <p>Κατανοούμε ότι μια και μοναδική προδιαγραφή συγκόλλησης δεν ταιριάζει σε κάθε εφαρμογή. Το Κέντρο Συγκόλλησης RF μας αναπτύσσει τακτικά προσαρμοσμένες διαμορφώσεις ραφών για πελάτες με ειδικές απαιτήσεις:</p>
   <ul>
-    <li><strong>Multi-layer reinforcement patches</strong> — for high-wear areas such as the wall corners and entry points, we develop multi-pass RF welds that integrate a wear-resistant outer layer without compromising flexibility.</li>
-    <li><strong>Conductive or RF-opaque seams</strong> — for specialty applications requiring electromagnetic shielding, we weld in conductive mesh layers within the seam stack-up.</li>
-    <li><strong>Colour-change panel welding</strong> — dual-colour fabric panels (e.g. orange wall + grey floor) welded with a concealed overlap to maintain brand aesthetics without a visible join line.</li>
+    <li><strong>Μπαλώματα πολυστρωματικής ενίσχυσης</strong> — για περιοχές υψηλής φθοράς όπως οι γωνίες τοιχωμάτων και τα σημεία εισόδου, αναπτύσσουμε συγκολλήσεις RF πολλαπλών διελεύσεων που ενσωματώνουν ένα ανθεκτικό στη φθορά εξωτερικό στρώμα χωρίς να θυσιάζεται η ευελιξία.</li>
+    <li><strong>Αγωγιμες ή RF-αδιαφανείς ραφές</strong> — για ειδικές εφαρμογές που απαιτούν ηλεκτρομαγνητική θωράκιση, συγκολλούμε αγώγιμα στρώματα πλέγματος μέσα στη στοίβα της ραφής.</li>
+    <li><strong>Συγκόλληση πάνελ αλλαγής χρώματος</strong> — πάνελ υφάσματος διπλού χρώματος (π.χ. πορτοκαλί τοίχωμα + γκρι δάπεδο) συγκολλημένα με κρυφή επικάλυψη για τη διατήρηση της αισθητικής της επωνυμίας χωρίς ορατή γραμμή ένωσης.</li>
   </ul>
 
-  <h2>Our commitment to you</h2>
-  <p>Every pool we deliver carries our weld-quality guarantee: if any seam fails in normal service within the warranty period, we repair or replace the affected chamber at no cost, and a root-cause investigation is performed to prevent recurrence. This is not simply a warranty — it is a commitment to continuous improvement driven by real-world operational data.</p>
-  <p>When you choose OLagoon, you are choosing seams that are engineered, tested, and documented — not just welded. That is the difference between a pool that holds water and a pool that holds up season after season.</p>
+  <h2>Η δέσμευσή μας προς εσάς</h2>
+  <p>Κάθε πισίνα που παραδίδουμε φέρει την εγγύηση ποιότητας των συγκολλήσεών μας: εάν οποιαδήποτε ραφή αποτύχει σε κανονική χρήση εντός της περιόδου εγγύησης, επισκευάζουμε ή αντικαθιστούμε τον θάλαμο που επηρεάστηκε χωρίς κόστος, και διενεργείται έρευνα βασικής αιτίας για την αποτροπή επανάληψης. Αυτό δεν είναι απλώς μια εγγύηση — είναι μια δέσμευση για συνεχή βελτίωση που καθοδηγείται από πραγματικά λειτουργικά δεδομένα.</p>
+  <p>Όταν επιλέγετε την OLagoon, επιλέγετε ραφές που είναι σχεδιασμένες, δοκιμασμένες και τεκμηριωμένες — όχι απλώς συγκολλημένες. Αυτή είναι η διαφορά μεταξύ μιας πισίνας που κρατά το νερό και μιας πισίνας που αντέχει εποχή μετά την εποχή.</p>
 
 cta:
-  title: 'Discuss your welding requirements'
-  subtitle: 'Custom seam specifications, material compatibility, or process validation.'
-  button_text: 'Contact our welding team'
+  title: 'Συζητήστε τις απαιτήσεις συγκόλλησής σας'
+  subtitle: 'Προσαρμοσμένες προδιαγραφές ραφών, συμβατότητα υλικών ή επικύρωση διεργασίας.'
+  button_text: 'Επικοινωνήστε με την ομάδα συγκόλλησής μας'
   button_link: /contact/

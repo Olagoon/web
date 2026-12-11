@@ -1,95 +1,95 @@
 meta:
-  title: 'Prototype Workshop — Full-Scale Pool Prototyping & Water Testing | {SITE}'
-  description: 'From CAD to backyard-ready pool in 8-12 weeks. Our Prototype Workshop builds, fits, and water-tests custom inflatable pools. Start your prototype project today.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Εργαστήριο Πρωτοτύπων — Πρωτοτυποποίηση Πισίνας Πλήρους Κλίμακας & Δοκιμές Νερού | {SITE}'
+  description: 'Από το CAD σε πισίνα έτοιμη για τον κήπο σε 8-12 εβδομάδες. Το Εργαστήριο Πρωτοτύπων μας κατασκευάζει, εξοπλίζει και δοκιμάζει στο νερό προσαρμοσμένες φουσκωτές πισίνες. Ξεκινήστε το έργο πρωτοτύπου σας σήμερα.'
+back_text: 'Πίσω στο Κέντρο R&D'
+home_label: 'Αρχική'
 
 hero:
-  tagline: 'Lab 05'
-  title: 'Prototype Workshop'
-  subtitle: 'From CAD model to water-ready pool — built, fitted, and proven'
+  tagline: 'Εργαστήριο 05'
+  title: 'Εργαστήριο Πρωτοτύπων'
+  subtitle: 'Από μοντέλο CAD σε πισίνα έτοιμη για νερό — κατασκευασμένη, εξοπλισμένη και αποδεδειγμένη'
   image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-  image_alt: 'OLagoon prototype workshop pool fabrication'
+  image_alt: 'Κατασκευή πισίνας στο εργαστήριο πρωτοτύπων OLagoon'
 
-intro: 'A CAD model, no matter how detailed, cannot reveal how a pool will actually perform until it meets the water. That is why our Prototype Workshop is designed to translate engineering data into a physical, water-ready pool as quickly and accurately as possible. Every new OLagoon model — and every significant custom build — passes through this workshop before the production tooling is committed.'
+intro: 'Ένα μοντέλο CAD, όσο λεπτομερειακό κι αν είναι, δεν μπορεί να αποκαλύψει πώς θα αποδώσει πραγματικά μια πισίνα μέχρι να συναντήσει το νερό. Γι’ αυτό το Εργαστήριο Πρωτοτύπων μας είναι σχεδιασμένο να μεταφράζει τα μηχανικά δεδομένα σε μια φυσική, έτοιμη για νερό πισίνα όσο πιο γρήγορα και ακριβώς γίνεται. Κάθε νέο μοντέλο OLagoon — και κάθε σημαντική προσαρμοσμένη κατασκευή — περνά από αυτό το εργαστήριο πριν δεσμευτούν τα εργαλεία παραγωγής.'
 
 content_html: |
-  <h2>Where design becomes reality</h2>
-  <p>The workshop is fully equipped for simultaneous fabrication of walls, floor, and fittings. This parallel-workflow approach cuts prototype lead time to 8-12 weeks from engineering release, compared to the industry norm of 16-20 weeks. When your application demands a specialised solution, we can move from concept to full-water validation in under three months.</p>
+  <h2>Εκεί που ο σχεδιασμός γίνεται πραγματικότητα</h2>
+  <p>Το εργαστήριο είναι πλήρως εξοπλισμένο για ταυτόχρονη κατασκευή τοιχωμάτων, δαπέδου και εξαρτημάτων. Αυτή η προσέγγιση παράλληλης ροής εργασιών κόβει τον χρόνο παράδοσης πρωτοτύπου σε 8-12 εβδομάδες από την έκδοση μηχανικής, έναντι του κλαδικού κανόνα των 16-20 εβδομάδων. Όταν η εφαρμογή σας απαιτεί εξειδικευμένη λύση, μπορούμε να περάσουμε από την ιδέα σε πλήρη επαλήθευση με νερό σε λιγότερο από τρεις μήνες.</p>
 
-  <h2>Workshop capabilities</h2>
+  <h2>Δυνατότητες του εργαστηρίου</h2>
   <table>
-    <thead><tr><th>Workstation</th><th>Equipment</th><th>Purpose</th></tr></thead>
+    <thead><tr><th>Σταθμός Εργασίας</th><th>Εξοπλισμός</th><th>Σκοπός</th></tr></thead>
     <tbody>
-      <tr><td>Wall &amp; floor fabrication</td><td>CNC fabric cutter, heat-lamination press, drop-stitch core preparation station</td><td>Full-scale wall and floor production in all three construction types</td></tr>
-      <tr><td>Seam band &amp; chamber assembly</td><td>RF welding press, hot-air tacking station, inflation test jig</td><td>Fabrication of full-size seam band and chamber assemblies with all baffles and valves</td></tr>
-      <tr><td>Fitting &amp; assembly</td><td>Handle and D-ring welding fixtures, valve installation jigs, accessory bonding station</td><td>Complete outfitting: handles, D-rings, valves, drain fittings, accessories</td></tr>
-      <tr><td>Instrumentation bay</td><td>GPS speed sensor, pressure transducers, accelerometers, thermocouple array, data-logger</td><td>Water-test instrumentation installation and calibration</td></tr>
+      <tr><td>Κατασκευή τοιχωμάτων &amp; δαπέδου</td><td>CNC κοπέας υφάσματος, πρέσα θερμού λαμιναρίσματος, σταθμός προετοιμασίας πυρήνων drop-stitch</td><td>Παραγωγή τοιχωμάτων και δαπέδου πλήρους κλίμακας και στους τρεις τύπους κατασκευής</td></tr>
+      <tr><td>Συναρμολόγηση ταινιών ραφών &amp; θαλάμων</td><td>Πρέσα συγκόλλησης RF, σταθμός θερμού αέρα, εξάρτημα δοκιμής φουσκώματος</td><td>Κατασκευή ταινιών ραφών και συναρμολογήσεων θαλάμων πλήρους μεγέθους με όλα τα διαφράγματα και τις βαλβίδες</td></tr>
+      <tr><td>Εξοπλισμός &amp; συναρμολόγηση</td><td>Συσκευές συγκόλλησης λαβών και D-rings, εξαρτήματα τοποθέτησης βαλβίδων, σταθμός πρόσφυσης αξεσουάρ</td><td>Πλήρης εξοπλισμός: λαβές, D-rings, βαλβίδες, εξαρτήματα παροχέτευσης, αξεσουάρ</td></tr>
+      <tr><td>Κόλπος οργάνων μέτρησης</td><td>Αισθητήρας ταχύτητας GPS, μετατροπείς πίεσης, επιταχυνσιόμετρα, συστοιχία θερμοζευγών, καταγραφέας δεδομένων</td><td>Εγκατάσταση και βαθμονόμηση οργάνων δοκιμής νερού</td></tr>
     </tbody>
   </table>
 
-  <h2>The prototype journey — step by step</h2>
+  <h2>Το ταξίδι του πρωτοτύπου — βήμα προς βήμα</h2>
   <ol>
-    <li><strong>Engineering handover</strong> — The design package (3D model, FEA report, bill of materials, layup schedule) is formally reviewed by the workshop lead and the project engineer. Any manufacturing concerns are flagged and resolved before cutting begins.</li>
-    <li><strong>Wall &amp; floor production</strong> — The walls and floor are built according to the engineering specification. For single-layer construction: the drop-stitch core is laminated with the specified PVC skin. For double-layer construction: the additional skin is applied over the base laminate before the pattern is cut. For fused construction: the lamination parameters are loaded from the approved process sheet and verified on a first-off coupon.</li>
-    <li><strong>Seam band fabrication</strong> — Fabric is cut using CNC-pattern templates, then RF-welded into full-size seam bands and chambers. Each chamber is inflated to test pressure and left for 24 h for initial stabilisation.</li>
-    <li><strong>Assembly &amp; fitting</strong> — Walls and floor are mated. Handles and D-rings are fitted, drain fittings and carry handles are installed, the inflation valve is torqued in, and the seam bands are aligned.</li>
-    <li><strong>Static tests</strong> — Before the pool is filled, it undergoes: structural check (full water load + 30 % reserve), chamber pressure-hold test, valve leak-down test, handle and mount pull-test.</li>
-    <li><strong>Water trial programme</strong> — 20 hours of in-water testing, detailed below.</li>
-    <li><strong>Prototype review</strong> — A formal sign-off meeting is held with engineering, production, and quality teams. Any required design changes are documented and incorporated into the production release.</li>
+    <li><strong>Παράδοση μηχανικής</strong> — Το πακέτο σχεδιασμού (τρισδιάστατο μοντέλο, έκθεση FEA, κατάλογος υλικών, πρόγραμμα στοιβάδων) εξετάζεται τυπικά από τον υπεύθυνο εργαστηρίου και τον μηχανικό έργου. Τυχόν προβληματισμοί κατασκευής επισημαίνονται και επιλύονται πριν ξεκινήσει η κοπή.</li>
+    <li><strong>Παραγωγή τοιχωμάτων &amp; δαπέδου</strong> — Τα τοιχώματα και το δάπεδο κατασκευάζονται σύμφωνα με τη μηχανική προδιαγραφή. Για μονοστιβάδα κατασκευή: ο πυρήνας drop-stitch λαμιναρίζεται με το καθορισμένο δέρμα PVC. Για διπλοστιβάδα κατασκευή: το πρόσθετο δέρμα εφαρμόζεται πάνω στο βασικό λαμινέ πριν κοπεί το υπόδειγμα. Για συγχωνευμένη κατασκευή: οι παράμετροι λαμιναρίσματος φορτώνονται από το εγκεκριμένο φύλλο διαδικασίας και επαληθεύονται σε δοκιμαστικό κουπόνι.</li>
+    <li><strong>Κατασκευή ταινιών ραφών</strong> — Το ύφασμα κόβεται με πρότυπα υποδειγμάτων CNC και μετά συγκολλείται με RF σε ταινίες ραφών και θαλάμους πλήρους μεγέθους. Κάθε θάλαμος φουσκώνεται σε δοκιμαστική πίεση και αφήνεται για 24 h για αρχική σταθεροποίηση.</li>
+    <li><strong>Συναρμολόγηση &amp; εξοπλισμός</strong> — Τοιχώματα και δάπεδο ενώνουν. Λαβές και D-rings τοποθετούνται, τα εξαρτήματα παροχέτευσης και οι λαβές μεταφοράς εγκαθίστανται, η βαλβίδα φουσκώματος σφίγγεται με ροπή και οι ταινίες ραφών ευθυγραμμίζονται.</li>
+    <li><strong>Στατικές δοκιμές</strong> — Πριν γεμίσει η πισίνα, υποβάλλεται σε: δομικό έλεγχο (πλήρες φορτίο νερού + 30 % εφεδρεία), δοκιμή διακράτησης πίεσης θαλάμων, δοκιμή διαρροής βαλβίδας, δοκιμή έλξης λαβών και βάσεων στήριξης.</li>
+    <li><strong>Πρόγραμμα δοκιμής νερού</strong> — 20 ώρες δοκιμών στο νερό, αναλυτικά παρακάτω.</li>
+    <li><strong>Αναθεώρηση πρωτοτύπου</strong> — Λαμβάνει χώρα τυπική συνάντηση έγκρισης με τις ομάδες μηχανικής, παραγωγής και ποιότητας. Τυχόν απαιτούμενες αλλαγές σχεδιασμού τεκμηριώνονται και ενσωματώνονται στην έκδοση παραγωγής.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-Hour Water Trial Programme — Test Schedule</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Πρόγραμμα Δοκιμής Νερού 20 Ωρών — Χρονοδιάγραμμα Δοκιμών</p>
     <div class="space-y-2 text-sm">
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">First fill — inflation check, wall alignment, and top-edge rigidity check</span>
+        <span class="flex-1">Πρώτο γέμισμα — έλεγχος φουσκώματος, ευθυγράμμιση τοιχώματος και έλεγχος ακαμψίας άνω ακμής</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">4 h</span>
-        <span class="flex-1">Pressure trial — full-pressure hold, top-edge firmness, and sustained rigidity at 3 checkpoints</span>
+        <span class="flex-1">Δοκιμή πίεσης — διακράτηση πλήρους πίεσης, σκληρότητα άνω ακμής και διατηρούμενη ακαμψία σε 3 σημεία ελέγχου</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Stability test — wall rigidity, floor firmness, and seating comfort under full load</span>
+        <span class="flex-1">Δοκιμή σταθερότητας — ακαμψία τοιχώματος, σκληρότητα δαπέδου και άνεση καθίσματος σε πλήρες φορτίο</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Edge-load test — seated load at four points along the top edge; deflection measured at the wall</span>
+        <span class="flex-1">Δοκιμή φορτίου ακμής — καθιστό φορτίο σε τέσσερα σημεία κατά μήκος της άνω ακμής· απόκλιση μετριέται στο τοίχωμα</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Uneven-load test — offset load with 4 occupants of varying weight at the wall edge</span>
+        <span class="flex-1">Δοκιμή άνισου φορτίου — μετατοπισμένο φορτίο με 4 επιβάτες διαφορετικού βάρους στην ακμή του τοιχώματος</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Endurance run — 3 h continuous filtration cycle; monitoring of chamber pressure, wall temperature, and seam condition</span>
+        <span class="flex-1">Δοκιμή αντοχής — 3 h συνεχής κύκλος φίλτρασης· παρακολούθηση πίεσης θαλάμων, θερμοκρασίας τοιχώματος και κατάστασης ραφών</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">Final inspection — post-trial inspection of all components, tighten/check all fasteners, document findings</span>
+        <span class="flex-1">Τελική επιθεώρηση — επιθεώρηση μετά τη δοκιμή όλων των εξαρτημάτων, σφίξιμο/έλεγχος όλων των συνδετήρων, τεκμηρίωση ευρημάτων</span>
       </div>
     </div>
   </div>
 
-  <h2>Custom prototyping for unique applications</h2>
-  <p>The Prototype Workshop is where we solve the problems that standard production pools cannot address. Recent examples include:</p>
+  <h2>Προσαρμοσμένη πρωτοτυποποίηση για μοναδικές εφαρμογές</h2>
+  <p>Το Εργαστήριο Πρωτοτύπων είναι εκεί που λύνουμε τα προβλήματα που οι τυπικές πισίνες παραγωγής δεν μπορούν να αντιμετωπίσουν. Πρόσφατα παραδείγματα περιλαμβάνουν:</p>
   <ul>
-    <li>A rapid-deploy training pool for a fire-and-rescue academy, requiring integrated grab handles, reinforced entry points, and a heavy-duty floor for daily training drills — all prototyped, fitted, and tested at our facility.</li>
-    <li>A mobile therapy pool for a sports rehabilitation clinic, with a chiller-compatible circulation system, sealed equipment ports, and an insulated double-layer wall designed to hold temperature.</li>
-    <li>A compact family pool for a resort chain, where the prototype was used to validate stability, seating comfort, and durability under daily guest use before the client committed to a fleet of twelve.</li>
+    <li>Μια πισίνα εκπαίδευσης ταχείας ανάπτυξης για ακαδημία πυρόσβεσης και διάσωσης, με ενσωματωμένες λαβές αρπαγής, ενισχυμένα σημεία εισόδου και βαριάς χρήσης δάπεδο για καθημερινές ασκήσεις εκπαίδευσης — όλα πρωτοτυποποιημένα, εξοπλισμένα και δοκιμασμένα στην εγκατάστασή μας.</li>
+    <li>Μια φορητή πισίνα θεραπείας για κλινική αθλητικής αποκατάστασης, με σύστημα κυκλοφορίας συμβατό με ψύκτη, σφραγισμένες θύρες εξοπλισμού και μονωμένο διπλοστιβάδα τοίχωμα σχεδιασμένο να διατηρεί θερμοκρασία.</li>
+    <li>Μια συμπαγή οικογενειακή πισίνα για αλυσίδα θερέτρων, όπου το πρωτότυπο χρησιμοποιήθηκε για την επαλήθευση σταθερότητας, άνεσης καθίσματος και αντοχής σε καθημερινή χρήση από επισκέπτες πριν ο πελάτης δεσμευτεί για στόλο δώδεκα.</li>
   </ul>
 
-  <h2>Our prototyping team</h2>
-  <p>The workshop is staffed by eight multi-skilled fabrication technicians, each cross-trained in at least two of the three core disciplines (walls, chambers, fittings). The team lead is a master fabricator with 16 years of experience spanning custom one-off builds to production series. Every prototype is assigned a dedicated project engineer who serves as the single point of contact for the client throughout the build and trial process.</p>
+  <h2>Η ομάδα πρωτοτυποποίησής μας</h2>
+  <p>Το εργαστήριο στελεχώνεται από οκτώ πολυσχιδείς τεχνίτες κατασκευής, εκπαιδευμένους ο καθένας σε τουλάχιστον δύο από τις τρεις βασικές ειδικότητες (τοιχώματα, θάλαμοι, εξαρτήματα). Ο υπεύθυνος ομάδας είναι μάστορας κατασκευαστής με 16 χρόνια εμπειρίας από προσαρμοσμένες μοναδικές κατασκευές έως σειρές παραγωγής. Κάθε πρωτότυπο λαμβάνει έναν αποκλειστικό μηχανικό έργου που αποτελεί το μοναδικό σημείο επαφής για τον πελάτη σε όλη τη διαδικασία κατασκευής και δοκιμής.</p>
 
-  <h2>Client involvement</h2>
-  <p>We actively encourage our clients to attend key milestones during the prototype build — particularly the initial fit-out review and the water trial. Your operational feedback during these stages is invaluable in fine-tuning the pool before it enters production. We do not build in a vacuum; we build in partnership with you.</p>
-  <p>The 20-hour water trial is also an opportunity for your team to familiarise themselves with the pool's operation, layout, and maintenance requirements, ensuring a smooth transition to service when the production pools are delivered.</p>
+  <h2>Συμμετοχή πελάτη</h2>
+  <p>Ενθαρρύνουμε ενεργά τους πελάτες μας να παρακολουθήσουν βασικά ορόσημα κατά την κατασκευή του πρωτοτύπου — ιδιαίτερα την αρχική αναθεώρηση εξοπλισμού και τη δοκιμή νερού. Τα λειτουργικά σας σχόλια κατά αυτά τα στάδια είναι ανεκτίμητα στη λεπτομερή ρύθμιση της πισίνας πριν εισέλθει στην παραγωγή. Δεν κατασκευάζουμε στο κενό· κατασκευάζουμε σε συνεργασία με εσάς.</p>
+  <p>Η δοκιμή νερού 20 ωρών είναι επίσης μια ευκαιρία για την ομάδα σας να εξοικειωθεί με τη λειτουργία, τη διάταξη και τις απαιτήσεις συντήρησης της πισίνας, εξασφαλίζοντας ομαλή μετάβαση σε υπηρεσία όταν παραδοθούν οι πισίνες παραγωγής.</p>
 
 cta:
-  title: 'Start your prototype project'
-  subtitle: 'Tell us about the pool you need and we will propose a prototype development plan.'
-  button_text: 'Contact our prototyping team'
+  title: 'Ξεκινήστε το έργο πρωτοτύπου σας'
+  subtitle: 'Πείτε μας για την πισίνα που χρειάζεστε και θα προτείνουμε σχέδιο ανάπτυξης πρωτοτύπου.'
+  button_text: 'Επικοινωνήστε με την ομάδα πρωτοτυποποίησής μας'
   button_link: /contact/

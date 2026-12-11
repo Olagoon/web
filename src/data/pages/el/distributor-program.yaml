@@ -1,117 +1,123 @@
 meta:
-  title: 'Country Partners — One Country, One Official OLagoon Distributor | {SITE}'
-  description: 'Apply to become the official OLagoon distributor for your country. One authorized partner per market, territory protection, direct-factory margins, annual rebates, and a 10-module country partner support program for global pool distributors.'
+  title: 'Εθνικοί Συνεργάτες — Μία Χώρα, Ένας Επίσημος Διανομέας OLagoon | {SITE}'
+  description: 'Αιτηθείτε να γίνετε ο επίσημος διανομέας OLagoon για τη χώρα σας. Ένας εξουσιοδοτημένος συνεργάτης ανά αγορά, προστασία εδάφους, περιθώρια απευθείας από το εργοστάσιο, ετήσιες εκπτώσεις και ένα πρόγραμμα υποστήριξης εθνικών συνεργατών 10 ενοτήτων για παγκόσμιους διανομείς πισινών.'
   keywords:
-    - 'country partnership program'
-    - 'become a distributor'
-    - 'pool distributorship'
-    - 'one country one distributor'
-    - 'inflatable pool distributor'
-    - 'pool distribution'
-    - 'country partnership application'
+    - 'πρόγραμμα εθνικής συνεργασίας'
+    - 'γίνετε διανομέας'
+    - 'δικαιώματα διανομής πισινών'
+    - 'μία χώρα ένας διανομέας'
+    - 'διανομέας φουσκωτών πισινών'
+    - 'διανομή πισινών'
+    - 'αίτηση εθνικής συνεργασίας'
 hero:
-  tagline: 'Country Partnership'
-  title: 'One Country.<br />One Official OLagoon Distributor.'
-  subtitle: 'OLagoon appoints a single authorized country distributor for each approved market. Exclusive territory, dealer pricing with annual rebates, and a full distributor support program — in exchange for a signed agreement and a real commitment to build the market.'
+  tagline: 'Εθνική Συνεργασία'
+  title: 'Μία Χώρα.<br />Ένας Επίσημος Διανομέας OLagoon.'
+  subtitle: 'Η OLagoon διορίζει έναν μόνο εξουσιοδοτημένο εθνικό διανομέα για κάθε εγκεκριμένη αγορά. Αποκλειστικό έδαφος, τιμές αντιπροσώπου με ετήσιες εκπτώσεις και ένα πλήρες πρόγραμμα υποστήριξης διανομέων — σε αντάλλαγμα για μια υπογεγραμμένη συμφωνία και μια πραγματική δέσμευση ανάπτυξης της αγοράς.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Αίτηση για Εθνική Συνεργασία'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Find Your Local Distributor'
+    - text: 'Βρείτε τον Τοπικό σας Διανομέα'
       href: /distributor-program/
       variant: secondary
-    - text: 'Request Dealer Price List'
+    - text: 'Ζητήστε τον Τιμοκατάλογο Αντιπροσώπου'
       href: /contact/?subject=Dealer Price List
       variant: secondary
 stats:
   - value: '1'
-    label: 'Official distributor per country or region'
+    label: 'Επίσημος διανομέας ανά χώρα ή περιοχή'
   - value: '100–300'
-    label: 'Minimum first order (Country / Regional)'
+    label: 'Ελάχιστη πρώτη παραγγελία (Εθνικός / Περιφερειακός)'
   - value: '50+'
-    label: 'Countries served globally'
+    label: 'Χώρες που εξυπηρετούνται παγκοσμίως'
   - value: '12–16'
-    label: 'Weeks standard lead time (FOB Qingdao)'
+    label: 'Εβδομάδες τυπικού χρόνου παράδοσης (FOB Κινγκντάο)'
 features:
-  title: 'Why Partner With OLagoon'
-  subtitle: 'A one-country-one-distributor model with the support structure to make the territory pay. Exclusivity is earned and maintained — not a permanent right.'
+  title: 'Γιατί να Συνεργαστείτε με την OLagoon'
+  subtitle: 'Ένα μοντέλο μιας χώρας-ενός διανομέα με τη δομή υποστήριξης ώστε το έδαφος να αποδώσει. Η αποκλειστικότητα κερδίζεται και διατηρείται — δεν είναι μόνιμο δικαίωμα.'
   columns: 3
   items:
-    - title: 'Territory Exclusivity'
-      description: 'One authorized distributor per country or region. No parallel imports, no internal competition. Your investment builds your own moat.'
+    - title: 'Εδαφική Αποκλειστικότητα'
+      description: 'Ένας εξουσιοδοτημένος διανομέας ανά χώρα ή περιοχή. Όχι παράλληλες εισαγωγές, όχι εσωτερικός ανταγωνισμός. Η επένδυσή σας χτίζει το δικό σας αμυντικό όφελος.'
       icon: 'tabler:shield-check'
-    - title: 'Channel Conflict Protection'
-      description: 'Direct orders from your region are routed through you, and pricing protects your margin. OLagoon does not sell around its country partners.'
+    - title: 'Προστασία από Συγκρούσεις Καναλιών'
+      description: 'Οι απευθείας παραγγελίες από την περιοχή σας διοχετεύονται μέσω εσάς και οι τιμές προστατεύουν το περιθώριό σας. Η OLagoon δεν πωλεί παρακάμπτοντας τους εθνικούς της συνεργάτες.'
       icon: 'tabler:users'
-    - title: 'Direct-Factory Margins & Rebates'
-      description: 'Dealer price list with rebates on committed volumes. No middlemen. FOB Qingdao shipping with full export documentation.'
+    - title: 'Περιθώρια Εργοστασίου & Εκπτώσεις'
+      description: 'Τιμοκατάλογος αντιπροσώπου με εκπτώσεις σε δεσμευμένους όγκους. Χωρίς μεσάζοντες. Αποστολές FOB Κινγκντάο με πλήρη εξαγωγική τεκμηρίωση.'
       icon: 'tabler:coins'
-    - title: '10-Module Partner Support Program'
-      description: 'Onboarding, go-to-market, training, marketing and joint market funding, spare parts and after-sales, warranty, ordering tools, and a partner portal — covered in your Distribution Agreement.'
+    - title: 'Πρόγραμμα Υποστήριξης Συνεργατών 10 Ενοτήτων'
+      description: 'Ενσωμάτωση, είσοδος στην αγορά, εκπαίδευση, μάρκετινγκ και κοινή χρηματοδότηση αγοράς, ανταλλακτικά και υποστήριξη μετά την πώληση, εγγύηση, εργαλεία παραγγελίας και πύλη συνεργατών — όλα καλυμμένα στη Συμφωνία Διανομής σας.'
       icon: 'tabler:rocket'
-    - title: 'Marketing & Joint Market Funds'
-      description: 'Localized campaign assets, dealer POS materials, event kits, digital content in multiple languages, and co-marketing support for launch seasons.'
+    - title: 'Μάρκετινγκ & Κοινά Κεφάλαια Αγοράς'
+      description: 'Τοπικά στοιχεία καμπάνιας, υλικά POS αντιπροσώπων, κιτ εκδηλώσεων, ψηφιακό περιεχόμενο σε πολλές γλώσσες και υποστήριξη συνδιαφήμισης για τις σεζόν κυκλοφορίας.'
       icon: 'tabler:mood-smile'
-    - title: 'Product, Sales & Technical Training'
-      description: 'Structured onboarding sessions on product, sales, and technical knowledge, with updated materials as the range evolves.'
+    - title: 'Εκπαίδευση Προϊόντος, Πωλήσεων & Τεχνική'
+      description: 'Δομημένες συνεδρίες ενσωμάτωσης σε γνώσεις προϊόντος, πωλήσεων και τεχνικές γνώσεις, με ενημερωμένα υλικά καθώς εξελίσσεται η γκάμα.'
       icon: 'tabler:presentation'
-    - title: 'Spare Parts & After-Sales Support'
-      description: 'Spare parts supply, warranty registration and claims handling, and product datasheets and manuals for your local service team.'
+    - title: 'Ανταλλακτικά & Υποστήριξη Μετά την Πώληση'
+      description: 'Προμήθεια ανταλλακτικών, εγγραφή εγγύησης και διαχείριση απαιτήσεων, και φύλλα δεδομένων προϊόντων και εγχειρίδια για την τοπική σας ομάδα service.'
       icon: 'tabler:settings'
-    - title: 'Dedicated Account Manager & Partner Portal'
-      description: 'A personal distributor manager plus access to price lists, order status, and marketing resources through the OLagoon partner portal.'
+    - title: 'Αφιερωμένος Διαχειριστής Λογαριασμού & Πύλη Συνεργατών'
+      description: 'Ένας προσωπικός διαχειριστής διανομέα και πρόσβαση σε τιμοκαταλόγους, κατάσταση παραγγελιών και πόρους μάρκετινγκ μέσω της πύλης συνεργατών OLagoon.'
       icon: 'tabler:user-check'
 table:
-  title: 'Partnership Tiers, MOQ & Order Terms'
-  subtitle: 'Choose the tier that matches your market potential. All prices in USD, FOB Qingdao.'
-  caption: 'Sample and trial orders (5–30 units) carry no territorial protection. Country exclusivity applies only to signed Country / Regional Distributor agreements — it is maintained by first-order completion, annual purchase targets, local stock, after-sales capability, and continued market investment, and is not a permanent or perpetual right.'
+  title: 'Επίπεδα Συνεργασίας, MOQ & Όροι Παραγγελίας'
+  subtitle: 'Επιλέξτε το επίπεδο που ταιριάζει στις δυνατότητες της αγοράς σας. Όλες οι τιμές σε USD, FOB Κινγκντάο.'
+  caption: 'Οι παραγγελίες δειγμάτων και δοκιμής (5–30 μονάδες) δεν φέρουν εδαφική προστασία. Η εθνική αποκλειστικότητα ισχύει μόνο για υπογεγραμμένες συμφωνίες Εθνικού / Περιφερειακού Διανομέα — διατηρείται με την ολοκλήρωση της πρώτης παραγγελίας, ετήσιους στόχους αγορών, τοπικό απόθεμα, ικανότητα υποστήριξης μετά την πώληση και συνεχή επένδυση στην αγορά, και δεν αποτελεί μόνιμο ή διαρκές δικαίωμα.'
   head:
-    - Program Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Επίπεδο Προγράμματος
+    - Ελάχιστη Παραγγελία (μονάδες)
+    - Χρόνος Παράδοσης
+    - Πληρωμή
   rows:
-    - [Sample / Product Evaluation, 5–10, 15–20 working days, 100% prepaid]
-    - [Trial Order, 10–30, 15–20 working days, 100% prepaid]
-    - [Authorized Dealer, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Country / Regional Distributor, 100–300, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [Custom & Private Label (standard), 50+, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Deep Custom (new molds, packaging), 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
-    - [Full Product Line Rights, '300–1,000', 10–14 weeks, 30% deposit / 70% before shipment]
+    - [Δείγμα / Αξιολόγηση Προϊόντος, 5–10, 15–20 εργάσιμες ημέρες, 100% προπληρωμή]
+    - [Δοκιμαστική Παραγγελία, 10–30, 15–20 εργάσιμες ημέρες, 100% προπληρωμή]
+    - [Εξουσιοδοτημένος Αντιπρόσωπος, 30–50, 12–16 εβδομάδες, 30% προκαταβολή / 70% πριν από την αποστολή]
+    - [Εθνικός / Περιφερειακός Διανομέας, 100–300, 10–14 εβδομάδες, 30% προκαταβολή / 70% πριν από την αποστολή]
+    - ['Προσαρμογή & Ιδιωτική Ετικέτα (τυπική)', 50+, 12–16 εβδομάδες, 30% προκαταβολή / 70% πριν από την αποστολή]
+    - [
+        Βαθιά Προσαρμογή (νέα καλούπια,
+        συσκευασία),
+        200+,
+        12–16 εβδομάδες + 15–20 ημέρες εργαλείων,
+        30% προκαταβολή / 70% πριν από την αποστολή,
+      ]
+    - [Δικαιώματα Πλήρους Γκάμας Προϊόντων, '300–1.000', 10–14 εβδομάδες, 30% προκαταβολή / 70% πριν από την αποστολή]
 faqs:
-  title: 'Country Partnership — FAQ'
-  subtitle: 'The questions serious country partners ask before applying.'
+  title: 'Εθνική Συνεργασία — Συχνές Ερωτήσεις'
+  subtitle: 'Οι ερωτήσεις που κάνουν οι σοβαροί εθνικοί συνεργάτες πριν από την αίτηση.'
   items:
-    - title: 'What does one-country-one-distributor really mean?'
-      description: 'OLagoon appoints a single authorized distributor with exclusive rights for a defined territory. We do not sell from our global or regional channels into a protected country. Your territory ownership holds for as long as the Distribution Agreement is met.'
-    - title: 'Is the territory exclusive forever?'
-      description: 'No. Exclusivity is conditional, not perpetual. It is maintained through a signed Distribution Agreement, completion of your first order, annual purchase targets, local stock, after-sales capability, and continued market investment. If these are not met, the territory can be renegotiated or reassigned.'
-    - title: 'What is the minimum first order?'
-      description: 'Country and regional distributors start at 100–300 units; authorized dealers at 30–50 units; trial orders from 10–30 units let you validate the market first (trial and sample orders carry no territory protection). Custom and private-label programs follow separate MOQs listed in the tiers above.'
-    - title: 'What support is included in the 10-module support program?'
-      description: 'Tiers and qualification, territory protection, MOQ / pricing / annual rebates, inventory and order execution, marketing assets and joint market funds, product / sales / technical training, spare parts and after-sales, warranty registration, the partner portal, and product datasheets, marketing asset library, annual rebate schedule, and shipping and packing lists.'
-    - title: 'How does OLagoon protect me from channel conflict?'
-      description: 'Each territory has exactly one authorized distributor. Inquiries and direct orders from your region are routed through you, website forms are forwarded toward the local partner where one exists, and the global team only escalates when a partner does not respond.'
-    - title: 'What are the shipping and payment terms?'
-      description: 'Orders ship FOB Qingdao with full export documentation. Production orders are 30% deposit with 70% before shipment; trial and sample orders are prepaid. Production runs take 12–16 weeks at 50–100 units, 10–14 weeks at 300–1,000 units, and 8–12 weeks above 1,000 units; sample runs ship in 15–20 working days.'
-    - title: 'How do I apply?'
-      description: 'Send your application via the contact form with market details. We review market fit, retail presence, and logistics capability, then respond within 3 business days with next steps and a sample Distribution Agreement.'
+    - title: 'Τι σημαίνει στην πράξη το μία χώρα-ένας διανομέας;'
+      description: 'Η OLagoon διορίζει έναν μόνο εξουσιοδοτημένο διανομέα με αποκλειστικά δικαιώματα για ένα ορισμένο έδαφος. Δεν πωλούμε από τα παγκόσμια ή περιφερειακά μας κανάλια σε προστατευμένη χώρα. Η ιδιοκτησία του εδάφους σας διατηρείται εφόσον τηρείται η Συμφωνία Διανομής.'
+    - title: 'Είναι το έδαφος αποκλειστικό για πάντα;'
+      description: 'Όχι. Η αποκλειστικότητα είναι υπό όρους, όχι διαρκής. Διατηρείται μέσω μιας υπογεγραμμένης Συμφωνίας Διανομής, της ολοκλήρωσης της πρώτης σας παραγγελίας, ετήσιων στόχων αγορών, τοπικού αποθέματος, ικανότητας υποστήριξης μετά την πώληση και συνεχούς επένδυσης στην αγορά. Αν αυτοί οι όροι δεν τηρούνται, το έδαφος μπορεί να επαναδιαπραγματευτεί ή να ανατεθεί αλλού.'
+    - title: 'Ποια είναι η ελάχιστη πρώτη παραγγελία;'
+      description: 'Οι εθνικοί και περιφερειακοί διανομείς ξεκινούν από 100–300 μονάδες· οι εξουσιοδοτημένοι αντιπρόσωποι από 30–50 μονάδες· οι δοκιμαστικές παραγγελίες από 10–30 μονάδες σας επιτρέπουν να επαληθεύσετε πρώτα την αγορά (δοκιμαστικές και δειγματικές παραγγελίες δεν φέρουν εδαφική προστασία). Τα προγράμματα προσαρμογής και ιδιωτικής ετικέτας ακολουθούν ξεχωριστά MOQ που αναφέρονται στα παραπάνω επίπεδα.'
+    - title: 'Τι υποστήριξη περιλαμβάνει το πρόγραμμα υποστήριξης των 10 ενοτήτων;'
+      description: 'Επίπεδα και προσόντα, προστασία εδάφους, MOQ / τιμολόγηση / ετήσιες εκπτώσεις, απόθεμα και εκτέλεση παραγγελιών, στοιχεία μάρκετινγκ και κοινά κεφάλαια αγοράς, εκπαίδευση προϊόντος / πωλήσεων / τεχνική εκπαίδευση, ανταλλακτικά και υποστήριξη μετά την πώληση, εγγραφή εγγύησης, η πύλη συνεργατών και φύλλα δεδομένων προϊόντων, βιβλιοθήκη στοιχείων μάρκετινγκ, πρόγραμμα ετήσιων εκπτώσεων και λίστες αποστολής και συσκευασίας.'
+    - title: 'Πώς με προστατεύει η OLagoon από συγκρούσεις καναλιών;'
+      description: 'Κάθε έδαφος έχει ακριβώς έναν εξουσιοδοτημένο διανομέα. Ερωτήματα και απευθείας παραγγελίες από την περιοχή σας διοχετεύονται μέσω εσάς, οι φόρμες του ιστότοπου προωθούνται στον τοπικό συνεργάτη όπου υπάρχει τέτοιος, και η παγκόσμια ομάδα κλιμακώνει μόνο όταν ένας συνεργάτης δεν ανταποκρίνεται.'
+    - title: 'Ποιοι είναι οι όροι αποστολής και πληρωμής;'
+      description: 'Οι παραγγελίες αποστέλλονται FOB Κινγκντάο με πλήρη εξαγωγική τεκμηρίωση. Οι παραγγελίες παραγωγής είναι 30% προκαταβολή με 70% πριν από την αποστολή· οι δοκιμαστικές και δειγματικές παραγγελίες προπληρώνονται. Οι παραγωγικές σειρές διαρκούν 12–16 εβδομάδες για 50–100 μονάδες, 10–14 εβδομάδες για 300–1.000 μονάδες και 8–12 εβδομάδες άνω των 1.000 μονάδων· οι δειγματικές σειρές αποστέλλονται σε 15–20 εργάσιμες ημέρες.'
+    - title: 'Πώς υποβάλλω αίτηση;'
+      description: 'Στείλτε την αίτησή σας μέσω της φόρμας επικοινωνίας με στοιχεία της αγοράς. Ελέγχουμε την καταλληλότητα της αγοράς, την παρουσία στη λιανική και τις δυνατότητες εφοδιαστικής και στη συνέχεια απαντάμε εντός 3 εργάσιμων ημερών με τα επόμενα βήματα και ένα δείγμα Συμφωνίας Διανομής.'
 cta:
-  title: 'Own your market.'
-  subtitle: 'Apply for the OLagoon Country Partnership and get a response within 3 business days.'
+  title: 'Κάντε την αγορά σας δική σας.'
+  subtitle: 'Αιτηθείτε για την Εθνική Συνεργασία OLagoon και λάβετε απάντηση εντός 3 εργάσιμων ημερών.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Αίτηση για Εθνική Συνεργασία'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Download the Program Overview'
+    - text: 'Λήψη της Επισκόπησης του Προγράμματος'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Partner With'
-  sentence: 'OLagoon partners with established outdoor, garden, and leisure distributors who serve retail chains, rental operators, swim schools, resorts, and residential buyers with premium drop-stitch inflatable pools — and who commit to building the OLagoon brand in their country.'
+  tagline: 'Με Ποιον Συνεργαζόμαστε'
+  sentence: 'Η OLagoon συνεργάζεται με εδραιωμένους διανομείς ειδών υπαίθρου, κήπου και αναψυχής που εξυπηρετούν αλυσίδες λιανικής, λειτουργούς ενοικίασης, σχολές κολύμβησης, θέρετρα και αγοραστές κατοικιών με premium φουσκωτές πισίνες drop-stitch — και που δεσμεύονται να αναπτύξουν την επωνυμία OLagoon στη χώρα τους.'
   audiences:
-    - 'Pool & Outdoor Leisure Distributors'
-    - 'Outdoor & Sports Retail'
-    - 'Rental & Resort Operators'
-    - 'Swim & Aquatic Schools'
-    - 'Backyard Leisure Communities'
+    - 'Διανομείς Πισινών & Υπαίθριας Αναψυχής'
+    - 'Λιανική Υπαίθρου & Αθλητικών Ειδών'
+    - 'Λειτουργοί Ενοικίασης & Θερέτρων'
+    - 'Σχολές Κολύμβησης & Υδάτινου Αθλητισμού'
+    - 'Κοινότητες Αναψυχής Κήπου'

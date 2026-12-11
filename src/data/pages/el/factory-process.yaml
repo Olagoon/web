@@ -1,52 +1,52 @@
 meta:
-  title: 'Manufacturing Process — From Raw Material to Pool | {SITE}'
-  description: 'From raw material to backyard-ready pool: every step of the OLagoon manufacturing process under our control, from cutting and welding to testing.'
+  title: 'Διαδικασία Κατασκευής — Από την Πρώτη Ύλη έως την Πισίνα | {SITE}'
+  description: 'Από την πρώτη ύλη έως την πισίνα έτοιμη για τον κήπο: κάθε βήμα της διαδικασίας κατασκευής της OLagoon υπό τον έλεγχό μας, από την κοπή και τη συγκόλληση έως τις δοκιμές.'
   keywords:
-    - 'pool manufacturing process'
-    - 'inflatable pools factory'
-    - 'inflatable pool production steps'
-    - 'pvc welding pool'
+    - 'διαδικασία κατασκευής πισίνας'
+    - 'εργοστάσιο φουσκωτής πισίνας'
+    - 'βήματα παραγωγής φουσκωτής πισίνας'
+    - 'συγκόλληση pvc πισίνας'
 hero:
-  tagline: Process
-  title: Manufacturing Process
-  subtitle: From raw material to backyard-ready pool — every step under our control
-  back_label: Back to Factory
+  tagline: Διαδικασία
+  title: Διαδικασία Κατασκευής
+  subtitle: Από την πρώτη ύλη έως την πισίνα έτοιμη για τον κήπο — κάθε βήμα υπό τον έλεγχό μας
+  back_label: Πίσω στο Εργοστάσιο
   back_link: /factory/
 
-intro: Unlike brands that outsource production to third-party factories, OLagoon owns and operates its entire manufacturing chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom requirements, and deliver consistent product quality batch after batch. Here is how a pool is built in our facility.
+intro: Σε αντίθεση με τις μάρκες που αναθέτουν την παραγωγή σε τρίτα εργοστάσια, η OLagoon κατέχει και λειτουργεί ολόκληρη την αλυσίδα κατασκευής της. Αυτή η κατακόρυφη ενσωμάτωση μάς επιτρέπει να διατηρούμε αυστηρό έλεγχο ποιότητας σε κάθε στάδιο, να ανταποκρινόμαστε γρήγορα σε προσαρμοσμένες απαιτήσεις και να παραδίδουμε σταθερή ποιότητα προϊόντος παρτίδα μετά την παρτίδα. Δείτε πώς κατασκευάζεται μια πισίνα στην εγκατάστασή μας.
 
 steps:
   - step: '01'
-    title: Material Receipt & Inspection
-    description: Every incoming batch of PVC fabric, drop-stitch material, EVA foam, and hardware is inspected against specification. Fabric samples are tested for tensile strength, thickness uniformity, and UV resistance before release to production. Non-conforming materials are quarantined and returned.
-    duration: 1–2 days
+    title: Παραλαβή & Έλεγχος Υλικών
+    description: Κάτια εισερχόμενη παρτίδα υφάσματος PVC, υλικού drop-stitch, αφρού EVA και εξαρτημάτων ελέγχεται έναντι της προδιαγραφής. Δείγματα υφάσματος ελέγχονται για αντοχή σε ελκυσμό, ομοιομορφία πάχους και αντοχή σε UV πριν αφεθούν στην παραγωγή. Τα μη σύμφωνα υλικά τελούν σε καραντίνα και επιστρέφονται.
+    duration: 1–2 ημέρες
   - step: '02'
-    title: Automatic PVC Cutting
-    description: Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by pool model and chamber, then bundled for transfer to the welding workshop.
-    duration: 2–4 hours per pool kit
+    title: Αυτόματη Κοπή PVC
+    description: Τα εγκεκριμένα υφάσματα τοποθετούνται στην αυτόματη μηχανή κοπής CNC και κόβονται με ακρίβεια κάτω του χιλιοστού. Η διάταξη βελτιστοποιημένη με υπολογιστή τοποθετεί τα πάνελ ώστε να ελαχιστοποιείται η σπατάλη — τυπικά κάτω από 5%. Τα κομμένα πάνελ επισημαίνονται ανά μοντέλο πισίνας και θάλαμο και δένονται για μεταφορά στο εργαστήριο συγκόλλησης.
+    duration: 2–4 ώρες ανά σετ πισίνας
   - step: '03'
-    title: Chamber Heat Sealing & Welding
-    description: Panels are tacked and bonded using heat sealing machines with hot-air welding at controlled temperatures of 200–300 °C. Main seams are reinforced with RF dielectric welding for airtight, high-strength joints. Completed chambers are inflated to 1.5× working pressure for 30-minute air-retention validation.
-    duration: 1–2 days per pool
+    title: Θερμή Σφράγιση & Συγκόλληση Θαλάμων
+    description: Τα πάνελ προσωρινά στερεώνονται και ενώνουν με μηχανές θερμής σφράγισης με συγκόλληση θερμού αέρα σε ελεγχόμενες θερμοκρασίες 200–300 °C. Οι κύριες ραφές ενισχύονται με διηλεκτρική συγκόλληση RF για στεγανές, υψηλής αντοχής ενώσεις. Οι ολοκληρωμένοι θάλαμοι φουσκώνονται σε 1,5× την εργασιακή πίεση για 30λεπτη επικύρωση διακράτησης αέρα.
+    duration: 1–2 ημέρες ανά πισίνα
   - step: '04'
-    title: Pool Printing & Decoration
-    description: Pool wall graphics are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and sealed for UV and abrasion resistance.
-    duration: 1–2 days
+    title: Εκτύπωση & Διακόσμηση Πισίνας
+    description: Τα γραφικά τοιχώματος της πισίνας εφαρμόζονται με ψηφιακή εκτύπωση για σχέδια πλήρους χρώματος φωτογραφικής ποιότητας και με μεταξοτυπία για ανθεκτικά λογότυπα και επαναλαμβανόμενα μοτίβα. Οι εκτυπώσεις πασσατοποιούνται και σφραγίζονται για αντοχή σε UV και τριβή.
+    duration: 1–2 ημέρες
   - step: '05'
-    title: Final Assembly & Fitting
-    description: Pools are fitted on the assembly line with valves, fittings, and accessories. Each unit follows a 100-point assembly checklist with mandatory sign-off at each stage.
-    duration: 2–4 days
+    title: Τελική Συναρμολόγηση & Τοποθέτηση
+    description: Οι πισίνες εξοπλίζονται στη γραμμή συναρμολόγησης με βαλβίδες, εξαρτήματα και αξεσουάρ. Κάθε μονάδα ακολουθεί έναν κατάλογο συναρμολόγησης 100 σημείων με υποχρεωτική έγκριση σε κάθε στάδιο.
+    duration: 2–4 ημέρες
   - step: '06'
-    title: Quality Testing & Inspection
-    description: 'Every completed pool undergoes mandatory quality gate: chamber air-retention test, hardware function check, fastener torque verification, and cosmetic inspection. Custom and prototype builds also receive full-water trials covering stability and structural integrity.'
-    duration: 1–2 days
+    title: Δοκιμές Ποιότητας & Επιθεώρηση
+    description: 'Κάθε ολοκληρωμένη πισίνα υποβάλλεται σε υποχρεωτικό έλεγχο ποιότητας: δοκιμή διακράτησης αέρα θαλάμων, έλεγχος λειτουργίας εξαρτημάτων, επαλήθευση ροπής συνδετήρων και αισθητική επιθεώρηση. Τα προσαρμοσμένα και πρωτοτυπία κτίσματα λαμβάνουν επίσης πλήρεις δοκιμές με νερό που καλύπτουν σταθερότητα και δομική ακεραιότητα.'
+    duration: 1–2 ημέρες
   - step: '07'
-    title: Packing & Shipping
-    description: Pools are deflated, folded per procedure, packed in heavy-duty woven bags or plywood crates, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.
-    duration: 1 day
+    title: Συσκευασία & Αποστολή
+    description: Οι πισίνες ξεφουσκώνονται, διπλώνουν κατά τη διαδικασία, συσκευάζονται σε ανθεκτικές υφασμάτινες σακούλες ή κιβώτια κόντρα πλακε και φορτώνονται για αποστολή. Κάθε συσκευασία φέρει ένδειξη μοντέλου, σειριακού αριθμού και προορισμού. Συνεργαζόμαστε με μεσολαβητές φορτώσεων για αποστολές κοντέινερ FCL και LCL παγκοσμίως.
+    duration: 1 ημέρα
 
 cta:
-  title: See our equipment and machinery
-  desc: Explore the industrial-grade equipment behind every OLagoon pool.
-  label: View equipment →
+  title: Δείτε τον εξοπλισμό και τα μηχανήματά μας
+  desc: Εξερευνήστε τον βιομηχανικό εξοπλισμό πίσω από κάθε πισίνα OLagoon.
+  label: Προβολή εξοπλισμού →
   link: /factory/equipment/

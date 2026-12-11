@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'Πρόγραμμα Συνεργατών Χονδρικής Διανομής Πισινών | {SITE}'
+  description: 'Ενωθείτε με το παγκόσμιο δίκτυο χονδρικής διανομής πισινών της OLagoon. Αποκλειστικές περιοχές, πλήρες χαρτοφυλάκιο προϊόντων φουσκωτών πισινών, ανταγωνιστικές τιμές χονδρικής και αποκλειστική διαχείριση λογαριασμών σε 50+ χώρες.'
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: Διανομείς
+  title: 'Ενωθείτε με το Παγκόσμιο<br />Δίκτυο Διανομής μας'
+  subtitle: 'Πρόγραμμα συνεργατών χονδρικής διανομής πισινών με αποκλειστικές περιοχές, πλήρες χαρτοφυλάκιο προϊόντων φουσκωτών πισινών και υποστήριξη παγκόσμιας κλάσης. Η OLagoon αποστέλλει σε 50+ χώρες — αναζητούμε καθιερωμένους διανομείς εξοπλισμού υπαίθρου και αναψυχής.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: Συνάντηση ομάδας σχεδιασμού και μηχανικής πισινών OLagoon
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: Τι Παίρνουν οι Διανομείς
+  subtitle: 'Όλα όσα χρειάζεστε για να επιτύχετε στην αγορά σας.'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'Αποκλειστικά δικαιώματα περιοχής'
+    - 'Πλήρης κατάλογος προϊόντων (πισίνα, αξεσουάρ, ανταλλακτικά)'
+    - 'Ανταγωνιστικές τιμές χονδρικής'
+    - 'Υλικά μάρκετινγκ & πωλήσεων (μεταφρασμένα)'
+    - 'Πρόγραμμα εκπαίδευσης (προϊόν, πωλήσεις, συντήρηση)'
+    - 'Υποστήριξη εκθέσεων'
+    - 'Πρόγραμμα δειγμάτων'
+    - 'Δυνατότητα drop-ship'
+    - 'Αποκλειστικός υπεύθυνος λογαριασμού διανομέα'
+    - 'Όροι πληρωμής 45-60 ημερών'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: Τρέχουσα Διανομή
+  subtitle: 'Η OLagoon εξυπηρετεί σήμερα άμεσα αυτές τις αγορές.'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
-    - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
-    - name: Oceania
-      countries: 'Australia, New Zealand'
-    - name: Africa
-      countries: 'South Africa, Morocco'
+    - name: Ευρώπη
+      countries: 'Γαλλία, Γερμανία, Ηνωμένο Βασίλειο, Ισπανία, Ιταλία, Ολλανδία, Σουηδία, Νορβηγία, Πολωνία, Ελλάδα'
+    - name: Ασία
+      countries: 'Ιαπωνία, Νότια Κορέα, Κίνα, Ταϊλάνδη, Σιγκαπούρη'
+    - name: Μέση Ανατολή
+      countries: 'ΗΑΕ, Σαουδική Αραβία'
+    - name: Αμερικές
+      countries: 'ΗΠΑ, Καναδάς, Βραζιλία, Μεξικό'
+    - name: Ωκεανία
+      countries: 'Αυστραλία, Νέα Ζηλανδία'
+    - name: Αφρική
+      countries: 'Νότια Αφρική, Μαρόκο'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'Έτοιμοι να γίνετε διανομέας;'
+  subtitle: 'Κάντε αίτηση για το πρόγραμμα διανομέων μας ή κατεβάστε το πακέτο πληροφοριών διανομέα.'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'Αίτηση για το Πρόγραμμα Διανομέων'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'Κατέβασμα Πακέτου Διανομέα'
       href: '/resources/download-catalog/'
       variant: 'secondary'

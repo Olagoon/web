@@ -1,72 +1,72 @@
 meta:
-  title: 'Partners — Distribution & Wholesale | {SITE}'
-  description: 'Become an OLagoon partner: distribution networks, wholesale pricing, OEM/private label programs, and support for inflatable pool businesses worldwide.'
+  title: 'Συνεργάτες — Διανομή & Χονδρική | {SITE}'
+  description: 'Γίνετε συνεργάτης OLagoon: δίκτυα διανομής, χονδρικές τιμές, προγράμματα OEM/ιδιωτικής ετικέτας και υποστήριξη για επιχειρήσεις φουσκωτών πισινών παγκοσμίως.'
   keywords:
-    - 'pool distribution partner'
-    - 'inflatable pool wholesale'
-    - 'inflatable pools distributor'
-    - 'pool partnership'
+    - 'συνεργάτης διανομής πισινών'
+    - 'χονδρική φουσκωτής πισίνας'
+    - 'διανομέας φουσκωτών πισινών'
+    - 'συνεργασία πισίνας'
 hero:
-  tagline: Partners & Distribution
-  title: 'Become an OLagoon Partner<br />— Global Distribution Network'
-  subtitle: "Join OLagoon's global partner network. We work with pool and outdoor distributors, specialty retailers, equipment dealers, and brand partners in 50+ countries."
+  tagline: Συνεργάτες & Διανομή
+  title: 'Γίνετε Συνεργάτης OLagoon<br />— Παγκόσμιο Δίκτυο Διανομής'
+  subtitle: 'Ενωθείτε με το παγκόσμιο δίκτυο συνεργατών της OLagoon. Συνεργαζόμαστε με διανομείς πισινών και υπαίθρου, εξειδικευμένους λιανοπωλητές, έμπορους εξοπλισμού και εταίρους επωνυμίας σε 50+ χώρες.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global partner and distributor network
+    alt: Παγκόσμιο δίκτυο συνεργατών και διανομέων OLagoon
 content_programs:
-  tagline: Partner Programs
-  title: 'Partner Programs<br />Built for Growth'
-  subtitle: 'Whether you are a distributor, dealer, or brand partner, OLagoon offers programs designed to support your business.'
+  tagline: Προγράμματα Συνεργατών
+  title: 'Προγράμματα Συνεργατών<br />Φτιαγμένα για Ανάπτυξη'
+  subtitle: 'Είτε είστε διανομέας, έμπορος είτε εταίρος επωνυμίας, η OLagoon προσφέρει προγράμματα σχεδιασμένα να υποστηρίξουν την επιχείρησή σας.'
   columns: 3
   items:
-    - title: 'Distributor Program'
-      description: 'Exclusive territory distribution with volume pricing, marketing support, and direct factory access. Minimum commitment required based on territory size.'
+    - title: 'Πρόγραμμα Διανομέα'
+      description: 'Αποκλειστική διανομή εδάφους με τιμολόγηση όγκου, υποστήριξη μάρκετινγκ και άμεση πρόσβαση στο εργοστάσιο. Απαιτείται ελάχιστη δέσμευση βάσει του μεγέθους της περιοχής.'
       icon: tabler:world
-    - title: 'Dealer Program'
-      description: 'Direct dealer pricing, product training, marketing materials, and warranty support for retail locations and online stores.'
+    - title: 'Πρόγραμμα Εμπόρων'
+      description: 'Άμεση τιμολόγηση εμπόρων, εκπαίδευση προϊόντων, υλικό μάρκετινγκ και υποστήριξη εγγύησης για σημεία λιανικής και διαδικτυακά καταστήματα.'
       icon: tabler:building-store
-    - title: 'OEM/ODM Partnership'
-      description: 'Full-service OEM and ODM manufacturing with custom branding, packaging, and product specifications. From concept to container.'
+    - title: 'Συνεργασία OEM/ODM'
+      description: 'Υπηρεσίες κατασκευής OEM και ODM πλήρους εξυπηρέτησης με προσαρμοσμένη επωνυμία, συσκευασία και προδιαγραφές προϊόντων. Από την ιδέα έως το κοντέινερ.'
       icon: tabler:certificate
-    - title: 'Brand Partnership'
-      description: 'Co-branding, private label, and exclusive model programs for established brands in the pool and outdoor recreation space.'
+    - title: 'Συνεργασία Επωνυμίας'
+      description: 'Συν-επωνυμία, ιδιωτική ετικέτα και προγράμματα αποκλειστικών μοντέλων για καθιερωμένες επωνυμίες στον χώρο των πισινών και της υπαίθριας αναψυχής.'
       icon: tabler:stars
-    - title: 'Government & Institutional'
-      description: 'Preferred supplier programs for government agencies, municipalities, and humanitarian organizations. Tender-ready documentation.'
+    - title: 'Κυβερνητικό & Θεσμικό'
+      description: 'Προγράμματα προτιμώμενου προμηθευτή για κυβερνητικούς οργανισμούς, δήμους και ανθρωπιστικές οργανώσεις. Τεκμηρίωση έτοιμη για διαγωνισμούς.'
       icon: tabler:building-community
-    - title: 'Resort & Rental Partner'
-      description: 'Fleet pricing, consistent quality, and custom branding for resorts, hotels, and rental operations worldwide.'
+    - title: 'Συνεργάτης Θερέτρων & Ενοικιάσεων'
+      description: 'Τιμολόγηση στόλου, συνεπής ποιότητα και προσαρμοσμένη επωνυμία για θέρετρα, ξενοδοχεία και επιχειρήσεις ενοικίασης παγκοσμίως.'
       icon: tabler:sun
 content_benefits:
-  tagline: Why Partner With Us
-  title: 'Why Partners Choose OLagoon'
-  subtitle: 'Our partners benefit from real manufacturing capability, consistent quality, and responsive support.'
+  tagline: Γιατί να Συνεργαστείτε Μαζί μας
+  title: 'Γιατί οι Συνεργάτες Επιλέγουν την OLagoon'
+  subtitle: 'Οι συνεργάτες μας ωφελούνται από πραγματική κατασκευαστική ικανότητα, συνεπή ποιότητα και άμεση υποστήριξη.'
   list:
-    - 'Direct Factory Access: Work directly with our manufacturing team — no middlemen. Get faster responses, better pricing, and full visibility into production.'
-    - 'Customization Ready: Brand your products with custom colors, logos, packaging, and specifications. Minimum order quantities tailored to your market.'
-    - 'Quality Guaranteed: ISO 9001 certified production with CE, UKCA, and BSCI compliance. Every product tested before shipping.'
-    - 'Global Logistics: Shipping from Qingdao, China with FOB, CIF, and DDP options. US warehouse in Montclair, CA for North American distribution.'
-    - 'Marketing Support: Product catalogs, photography, technical documentation, and digital assets to support your sales efforts.'
-    - 'Training & Support: Product training for your sales team, technical support for your customers, and warranty service coordination.'
+    - 'Άμεση Πρόσβαση στο Εργοστάσιο: Δουλέψτε απευθείας με την κατασκευαστική μας ομάδα — χωρίς μεσάζοντες. Αποκτήστε ταχύτερες απαντήσεις, καλύτερες τιμές και πλήρη ορατότητα στην παραγωγή.'
+    - 'Έτοιμοι για Προσαρμογή: Σημαδέψτε τα προϊόντα σας με προσαρμοσμένα χρώματα, λογότυπα, συσκευασία και προδιαγραφές. Ελάχιστες ποσότητες παραγγελίας προσαρμοσμένες στην αγορά σας.'
+    - 'Εγγυημένη Ποιότητα: Πιστοποιημένη παραγωγή ISO 9001 με συμμόρφωση CE, UKCA και BSCI. Κάθε προϊόν ελέγχεται πριν την αποστολή.'
+    - 'Παγκόσμια Εφοδιαστική: Αποστολές από το Κινγκντάο της Κίνας με επιλογές FOB, CIF και DDP. Αποθήκη ΗΠΑ στο Montclair, CA για διανομή Βόρειας Αμερικής.'
+    - 'Υποστήριξη Μάρκετινγκ: Κατάλογοι προϊόντων, φωτογραφία, τεχνική τεκμηρίωση και ψηφιακοί πόροι για την υποστήριξη των πωλήσεών σας.'
+    - 'Εκπαίδευση & Υποστήριξη: Εκπαίδευση προϊόντων για την ομάδα πωλήσεών σας, τεχνική υποστήριξη για τους πελάτες σας και συντονισμό υπηρεσίας εγγύησης.'
 content_process:
-  tagline: How to Become a Partner
-  title: 'Simple Partnership Process'
-  subtitle: 'Our partnership process is straightforward — designed to get you selling OLagoon products quickly.'
+  tagline: Πώς να Γίνετε Συνεργάτης
+  title: 'Απλή Διαδικασία Συνεργασίας'
+  subtitle: 'Η διαδικασία συνεργασίας μας είναι απλή — σχεδιασμένη για να αρχίσετε να πουλάτε προϊόντα OLagoon γρήγορα.'
   items:
-    - title: 'Step 1: Submit Application'
-      description: 'Complete our partner application form with your company profile, target market, and product interests.'
-    - title: 'Step 2: Qualification Review'
-      description: 'Our partnership team reviews your application and contacts you within 3 business days to discuss opportunities.'
-    - title: 'Step 3: Agreement & Setup'
-      description: 'Sign a partnership agreement, set up your account, and receive partner pricing, marketing materials, and product samples.'
-    - title: 'Step 4: Training & Launch'
-      description: 'Product training, sales support, and marketing collateral provided. You are ready to start selling.'
+    - title: 'Βήμα 1: Υποβολή Αίτησης'
+      description: 'Συμπληρώστε τη φόρμα αίτησης συνεργάτη με το προφίλ της εταιρείας σας, την αγορά-στόχο και τα ενδιαφέροντα προϊόντα.'
+    - title: 'Βήμα 2: Αξιολόγηση Προσόντων'
+      description: 'Η ομάδα συνεργασιών μας εξετάζει την αίτησή σας και επικοινωνεί μαζί σας εντός 3 εργάσιμων ημερών για να συζητήσει ευκαιρίες.'
+    - title: 'Βήμα 3: Συμφωνία & Ρύθμιση'
+      description: 'Υπογράψτε συμφωνία συνεργασίας, ρυθμίστε τον λογαριασμό σας και λάβετε τιμολόγηση συνεργάτη, υλικό μάρκετινγκ και δείγματα προϊόντων.'
+    - title: 'Βήμα 4: Εκπαίδευση & Εκκίνηση'
+      description: 'Παρέχεται εκπαίδευση προϊόντων, υποστήριξη πωλήσεων και υλικό μάρκετινγκ. Είστε έτοιμοι να ξεκινήσετε τις πωλήσεις.'
 cta:
-  title: 'Ready to become an OLagoon partner?'
-  subtitle: 'Apply for partnership and our team will respond within 3 business days.'
+  title: 'Έτοιμοι να γίνετε συνεργάτης OLagoon;'
+  subtitle: 'Κάντε αίτηση για συνεργασία και η ομάδα μας θα απαντήσει εντός 3 εργάσιμων ημερών.'
   actions:
     - variant: primary
-      text: Apply for partnership
+      text: Αίτηση για συνεργασία
       href: /contact/
-    - text: View our products
+    - text: Δείτε τα προϊόντα μας
       href: /products/

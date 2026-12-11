@@ -1,91 +1,91 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'Επικοινωνία — Ερωτήματα Συνεργασίας & Προϊόντων | {SITE}'
+  description: 'Επικοινωνήστε με την OLagoon για ερωτήματα συνεργασίας, συν-επωνυμίας και ιδιωτικής ετικέτας ή για επαγγελματικούς στόλους. μάρκα φουσκωτών πισινών, απαντάμε εντός 2 εργάσιμων ημερών.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'προσφορά διανομέα πισινών'
+    - 'επαγγελματικός προμηθευτής πισινών'
+    - 'επικοινωνία με κατασκευαστή πισινών'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: Επικοινωνία
+  title: ΕΛΑΤΕ ΣΕ ΕΠΑΦΗ
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: Στείλτε μας ένα μήνυμα
+  subtitle: Για προσφορές, τεχνικές ερωτήσεις ή ερωτήματα συνεργασίας, γράψτε μας. Απαντάμε εντός μίας εργάσιμης ημέρας.
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: Αποστολή Ερωτήματος → Λήψη Προσφοράς
+  success_message: Ευχαριστούμε! Το μήνυμά σας έφτασε στα εισερχόμενά μας. Θα απαντήσουμε εντός μίας εργάσιμης ημέρας.
+  error_message: Κάτι πήγε στραβά με την αποστολή του μηνύματός σας. Δοκιμάστε ξανά ή στείλτε μας email απευθείας.
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'Προστασία από spam: λύστε το παρακάτω'
   fields:
     - name: country
-      label: Country
+      label: Χώρα
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: Εκτιμώμενος Όγκος Παραγγελίας
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: Επιλέξτε τον εκτιμώμενο όγκο σας...
         - value: sample
-          label: Samples / Prototypes only
+          label: Μόνο δείγματα / πρωτότυπα
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 μονάδες (δείγματα / δοκιμή)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 μονάδες
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 μονάδες
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ μονάδες (τιμές όγκου)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: 'Χρειάζεστε Προσαρμογή;'
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: Επιλέξτε τον τύπο προσαρμογής...
         - value: none
-          label: Standard product (no customization)
+          label: Τυπικό προϊόν (χωρίς προσαρμογή)
         - value: logo
-          label: Custom Logo / Branding only
+          label: Μόνο προσαρμοσμένο λογότυπο / επωνυμία
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: Πλήρης συν-επωνυμία (μέγεθος, χρώμα, γραφικά, συσκευασία)
         - value: consultation
-          label: Not sure — need consultation
+          label: Δεν είμαι βέβαιος/-η — χρειάζομαι συμβουλή
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: Κατηγορίες Προϊόντων που σας Ενδιαφέρουν
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: Επιλέξτε κατηγορία προϊόντος...
         - value: all
-          label: All products / Full catalog
+          label: Όλα τα προϊόντα / Πλήρης κατάλογος
         - value: pool
-          label: pools / inflatable pool
+          label: πισίνες / φουσκωτή πισίνα
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: Αξεσουάρ Πισίνας & Ανταλλακτικά
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: Αξεσουάρ (αντλίες, κουπιά, τσάντες)
       step: 1
     - name: firstName
-      label: First Name
+      label: Όνομα
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: Επώνυμο
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: Επωνυμία Εταιρείας
       row: 2
       step: 2
     - name: email
@@ -94,53 +94,53 @@ contact_form:
       type: email
       step: 2
     - name: tel
-      label: TEL
+      label: Τηλέφωνο
       row: 3
       type: tel
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: Διεύθυνση
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: Ταχυδρομικός Κώδικας
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: Θέμα
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: Μήνυμα
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: Άλλοι τρόποι για να επικοινωνήσετε μαζί μας
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: Ερωτήματα πωλήσεων
+      description: Προσφορές, διαμορφώσεις, αιτήσεις αντιπροσώπων και μαζικές παραγγελίες.
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: Τεχνική υποστήριξη
+      description: Εγγύηση, επισκευές, ανταλλακτικά και ερωτήσεις λειτουργίας.
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: Τύπος & συνεργασίες
+      description: Πακέτα τύπου, χορηγίες και συνεργασίες στον κλάδο.
       icon: tabler:news
-    - title: Phone
+    - title: Τηλέφωνο
       description: '+1 279 732 3333'
       icon: tabler:headset
     - title: Email
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
+    - title: Έδρα
       description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
+  title: Η Τοποθεσία μας
+  subtitle: Επισκεφθείτε μας στην έδρα μας
   address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
   zoom: 15

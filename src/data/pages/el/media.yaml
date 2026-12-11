@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Κέντρο Μέσων — Τύπος & Πόροι OLagoon | {SITE}'
+  description: 'Το κέντρο μέσων της OLagoon: δελτία τύπου, πόροι επωνυμίας και υλικό από την κατασκευαστική μας εταιρεία φουσκωτών πισινών.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'τύπος OLagoon'
+    - 'μέσα κατασκευαστή πισινών'
+    - 'ντοσιέ τύπου φουσκωτής πισίνας'
+    - 'ειδήσεις εταιρείας πισινών'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: Πόροι
+  title: Κέντρο Μέσων
+  subtitle: Κάντε λήψη πόρων επωνυμίας, εικόνων προϊόντων, καταλόγων και βίντεο
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: Εικόνες Προϊόντων
+    desc: Φωτογραφίες προϊόντων υψηλής ανάλυσης για χρήση στο διαδίκτυο, σε έντυπα και στη λιανική.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - Συλλογή Φωτογραφιών Πισινών
+      - Συλλογή Φωτογραφιών Πισινών Drop-Stitch
+      - Συλλογή Φωτογραφιών Φουσκωτών Πισινών
+      - Αξεσουάρ & Εξοπλισμός Ασφαλείας
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: Λογότυπο & Σετ Επωνυμίας
+    desc: Επίσημα αρχεία λογοτύπου OLagoon, χρωματική παλέτα, τυπογραφία και κατευθυντικές γραμμές επωνυμίας.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - Κύριο Λογότυπο (PNG/SVG/EPS)
+      - Σήμα Εικονιδίου
+      - Χρωματική Παλέτα
+      - Προδιαγραφές Τυπογραφίας
+      - Κατευθυντικές Γραμμές Επωνυμίας PDF
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: Κατάλογοι PDF
+    desc: Κατάλογοι προϊόντων, τεχνικά φύλλα και τεχνική τεκμηρίωση για λήψη.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - Κατάλογος Προϊόντων 2026
+      - Παρουσίαση Δυνατοτήτων OEM/ODM
+      - Φυλλάδιο Σειράς Πισινών
+      - Τεχνικές Προδιαγραφές
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: Βίντεο
+    desc: Επιδείξεις προϊόντων, περιηγήσεις στο εργοστάσιο, ταινίες επωνυμίας και μαρτυρίες πελατών.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - Επιδείξεις Προϊόντων
+      - Περιήγηση στο Εργοστάσιο
+      - Ταινία Επωνυμίας
+      - Ιστορίες Πελατών
+      - Οδηγοί Πώς-Να
 
-request_access: Request access →
+request_access: Αίτημα πρόσβασης →
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: Χρειάζεστε βοήθεια στην αναζήτηση πόρων;
+  desc: Επικοινωνήστε με την ομάδα επωνυμίας μας για εξατομικευμένα αιτήματα πόρων, συνεργασίες μέσων ή ερωτήματα τύπου.
   links:
-    - label: Visit our factory
+    - label: Επισκεφθείτε το εργοστάσιό μας
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: Δείτε την κατασκευαστική μας εγκατάσταση 12.000 m²
+    - label: Κατευθυντικές γραμμές επωνυμίας
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: Μάθετε για την επωνυμία OLagoon
+    - label: Συνεργαστείτε μαζί μας
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: Ερωτήματα OEM, ODM και διανομής
