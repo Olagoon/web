@@ -1,86 +1,86 @@
 meta:
-  title: 'Global Presence — pool Manufacturer Serving 50+ Countries | {SITE}'
-  description: 'OLagoon exports inflatable pools to 50+ countries across every continent. Professional manufacturer and supplier for brands, distributors, and fleets.'
+  title: 'Veikla visame pasaulyje — baseinų gamintojas, aptarnaujantis 50+ šalių | {SITE}'
+  description: 'OLagoon eksportuoja pripučiamus baseinus į daugiau nei 50 šalių kiekviename žemyne. Profesionalus gamintojas ir tiekėjas prekės ženklams, platintojams ir flotilėms.'
   keywords:
-    - 'global pool manufacturer'
-    - 'inflatable pool exporter'
-    - 'pool factory china'
-    - 'professional pool supplier'
+    - 'pasaulinis baseinų gamintojas'
+    - 'pripučiamų baseinų eksportuotojas'
+    - 'baseinų gamykla Kinijoje'
+    - 'profesionalus baseinų tiekėjas'
 hero:
-  tagline: Global Presence
-  title: 'Serving 50+ Countries<br />Across Every Continent'
-  subtitle: 'From European resort operators to Australian outdoor retailers to Middle East hospitality groups — OLagoon pools are in backyards worldwide.'
+  tagline: Veikla visame pasaulyje
+  title: 'Aptarnaujame 50+ šalių<br />kiekviename žemyne'
+  subtitle: 'Nuo Europos kurortų operatorių iki Australijos lauko prekybininkų ir Artimųjų Rytų svetingumo grupių — OLagoon baseinai stovi kiemuose visame pasaulyje.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global pool manufacturing and distribution
+    alt: OLagoon pasaulinė baseinų gamyba ir platinimas
 stats:
-  title: Global Reach
+  title: Pasaulinis pasiekiamumas
   stats:
-    - title: Countries
+    - title: Šalys
       amount: '50+'
-    - title: Export Markets
-      amount: Europe, Americas, Asia, Middle East, Oceania
-    - title: Production
-      amount: Qingdao, China
-    - title: US Warehouse
+    - title: Eksporto rinkos
+      amount: Europa, Amerika, Azija, Artimieji Rytai, Okeanija
+    - title: Gamyba
+      amount: Čingdao, Kinija
+    - title: JAV sandėlis
       amount: Montclair, CA
 features3_markets:
-  tagline: Key Markets
-  title: 'Regional Expertise<br />for Local Requirements'
-  subtitle: 'We understand that different markets have different regulatory requirements, preferences, and use cases.'
+  tagline: Pagrindinės rinkos
+  title: 'Regioninė kompetencija<br />vietiniams reikalavimams'
+  subtitle: 'Suprantame, kad skirtingos rinkos turi skirtingus reglamentavimo reikalavimus, pageidavimus ir naudojimo atvejus.'
   isBeforeContent: false
   columns: 4
   items:
-    - title: Europe & UK
-      description: 'CE-certified products. Strong demand for pools across EU markets. UK distributors appreciate our quick turnaround.'
+    - title: Europa ir JK
+      description: 'CE sertifikuoti produktai. Stiprus baseinų poreikis ES rinkose. JK platintojai vertina mūsų greitą įvykdymą.'
       icon: tabler:map-pin
-    - title: North America
-      description: 'ASTM F2666 compliant manufacturing. US warehouse in Montclair, CA for fast West Coast delivery. Growing demand for family, resort, and recreational pools.'
+    - title: Šiaurės Amerika
+      description: 'Gamyba, atitinkanti ASTM F2666. JAV sandėlis Montclair, CA greitam Vakarų pakrantės pristatymui. Augantis poreikis šeimos, kurortų ir poilsio baseinams.'
       icon: tabler:map-pin
-    - title: Australia & Oceania
-      description: 'Strong market for pools and pool accessories. Australian distributors value our UV-resistant PVC construction in harsh sun conditions. Quick shipping from our Asia facility.'
+    - title: Australija ir Okeanija
+      description: 'Stipri baseinų ir baseinų priedų rinka. Australijos platintojai vertina mūsų UV atsparią PVC konstrukciją atšiauriomis saulės sąlygomis. Greitas siuntimas iš mūsų Azijos gamyklos.'
       icon: tabler:map-pin
-    - title: Middle East
-      description: 'Growing demand for premium backyard pools. Our commercial-grade pools are popular with resorts, schools, and rental centers. Custom configurations for high-temperature environments.'
+    - title: Artimieji Rytai
+      description: 'Augantis aukščiausios klasės kiemo baseinų poreikis. Mūsų komercinės klasės baseinai populiarūs kurortuose, mokyklose ir nuomos centruose. Individualios konfigūracijos aukštos temperatūros aplinkai.'
       icon: tabler:map-pin
 features3_distribution:
-  tagline: Distribution Network
-  title: 'Partnering with Distributors<br />Worldwide'
-  subtitle: 'We work with established pool equipment distributors, leisure brands, and institutional procurement agencies.'
+  tagline: Platinimo tinklas
+  title: 'Partnerystė su platintojais<br />visame pasaulyje'
+  subtitle: 'Bendradarbiaujame su įsitvirtinusiais baseinų įrangos platintojais, laisvalaikio prekės ženklais ir institucinio pirkimo agentūromis.'
   isBeforeContent: false
   columns: 3
   items:
-    - title: Co-Brand Programs
-      description: 'Private label manufacturing for global leisure brands. We handle everything from design to production to drop-shipping.'
+    - title: Bendro prekės ženklo programos
+      description: 'Nuosavo prekės ženklo gamyba pasauliniams laisvalaikio prekės ženklams. Tvarkome viską — nuo dizaino iki gamybos ir siuntimo tiesiai klientui.'
       icon: tabler:building
-    - title: Distributor Network
-      description: 'Authorized distributors in 20+ countries carry stock and provide local support. New distributor inquiries welcome.'
+    - title: Platintojų tinklas
+      description: 'Įgalioti platintojai daugiau nei 20-yje šalių laiko atsargas ir teikia vietinį palaikymą. Laukiami naujų platintojų prašymai.'
       icon: tabler:users
-    - title: Government & Institutional
-      description: 'Direct supply to resorts, training academies, and institutional procurement programs. Compliance with institutional procurement requirements.'
+    - title: Vyriausybinis ir institucinis sektorius
+      description: 'Tiesioginis tiekimas kurortams, mokymo akademijoms ir institucinėms pirkimo programoms. Atitiktis institucinio pirkimo reikalavimams.'
       icon: tabler:building-community
 steps2_logistics:
-  title: 'Global Logistics & Support'
-  subtitle: 'From factory to destination — we manage the entire supply chain.'
+  title: Pasaulinė logistika ir palaikymas
+  subtitle: 'Nuo gamyklos iki galutinio punkto — valdome visą tiekimo grandinę.'
   items:
-    - title: Shipping Options
-      description: 'Sea freight (FOB Qingdao), air freight for urgent orders, and express courier for samples and spare parts.'
+    - title: Siuntimo parinktys
+      description: 'Jūrų kroviniai (FOB Čingdao), oro kroviniai skubiems užsakymams ir greitoji siuntų tarnyba pavyzdžiams bei atsarginėms dalims.'
       icon: tabler:truck-delivery
-    - title: US Warehouse
-      description: 'Stock held in Montclair, CA for fast delivery across North America. West Coast: 2-3 days, Central: 3-4 days, East Coast: 4-5 days.'
+    - title: JAV sandėlis
+      description: 'Atsargos laikomos Montclair, CA greitam pristatymui visoje Šiaurės Amerikoje. Vakarų pakrantė: 2–3 dienos, centrinė dalis: 3–4 dienos, Rytų pakrantė: 4–5 dienos.'
       icon: tabler:building-warehouse
-    - title: Spare Parts
-      description: 'Genuine OLagoon spare parts and consumables stocked year-round. Common parts ship within 24 hours.'
+    - title: Atsarginės dalys
+      description: 'Originalios OLagoon atsarginės dalys ir eksploatacinės medžiagos sandėlyje ištisus metus. Dažniausios dalys išsiunčiamos per 24 valandas.'
       icon: tabler:package
-    - title: Technical Support
-      description: 'Direct line to our engineering team for technical questions, repair advice, and replacement-part support. We support every pool generation we have built.'
+    - title: Techninis palaikymas
+      description: 'Tiesioginė linija į mūsų inžinierių komandą techniniams klausimams, remonto patarimams ir atsarginių dalių palaikymui. Palaikome kiekvieną baseinų kartą, kurią kada nors pagaminome.'
       icon: tabler:headset
 cta:
-  title: 'Want to become a distributor?'
-  subtitle: 'We are actively expanding our distribution network. Contact our export team to discuss partnership opportunities.'
+  title: Norite tapti platintoju?
+  subtitle: 'Aktyviai plečiame savo platinimo tinklą. Susisiekite su mūsų eksporto komanda, kad aptartumėte partnerystės galimybes.'
   actions:
     - variant: primary
-      text: Partnership inquiry
+      text: Partnerystės užklausa
       href: /contact/
-    - text: View our product range
+    - text: Peržiūrėkite mūsų produktų asortimentą
       href: /products/

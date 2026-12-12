@@ -1,116 +1,116 @@
 meta:
-  title: 'Resort & Hotel Pool Supplier | Resort Pool Programs | {SITE}'
-  description: 'Resort pool supplier for hotels and resorts worldwide. Commercial-grade drop-stitch pool packages, custom branding, staff training, and guest-ready installation in a single day.'
+  title: 'Kurortų ir viešbučių baseinų tiekėjas | Kurortų baseinų programos | {SITE}'
+  description: 'Kurortų baseinų tiekėjas viešbučiams ir kurortams visame pasaulyje. Komercinės klasės drop-stitch baseinų paketai, individualus prekės ženklas, personalo mokymai ir svečiams paruoštas įrengimas per vieną dieną.'
 
 hero:
-  tagline: Resorts & Hotels
-  title: 'Turn Your Lawn Into a Guest Magnet<br />With Premium Pool Programs'
-  subtitle: 'OLagoon equips resorts worldwide with commercial-grade drop-stitch pools — from 2-pool boutique packages to 6+ pool flagship programs. Custom branding, staff training, and replacement parts included.'
+  tagline: 'Kurortai ir viešbučiai'
+  title: 'Paverskite savo veją svečių traukos centru<br />su premium baseinų programomis'
+  subtitle: 'OLagoon aprūpina kurortus visame pasaulyje komercinės klasės drop-stitch baseinais — nuo 2 baseinų butikinių paketų iki 6+ baseinų flagmano programų. Individualus prekės ženklas, personalo mokymai ir atsarginės dalys įskaičiuotos.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Resort guests enjoying a drop-stitch pool on the lawn
+    alt: 'Kurorto svečiai mėgaujasi drop-stitch baseinu ant vejos'
 
 roi_section:
-  title: 'The Resort Pool Amenity Model'
-  subtitle: 'How resorts add guest-ready pool experiences in a single season — without permanent construction.'
+  title: 'Kurortų baseinų patogumo modelis'
+  subtitle: 'Kaip kurortai prideda svečiams paruoštas baseinų patirtis per vieną sezoną — be nuolatinės statybos.'
   metrics:
-    - metric: '1 Day'
-      label: Installation Time
-      detail: A complete pool zone set up in a day — no construction; permits vary by jurisdiction
-    - metric: '90% Less'
-      label: vs In-Ground Construction
-      detail: Typical investment compared with a permanent pool build
+    - metric: '1 diena'
+      label: 'Įrengimo laikas'
+      detail: 'Pilna baseinų zona įrengiama per dieną — be statybos; leidimai priklauso nuo jurisdikcijos'
+    - metric: '90 % mažiau'
+      label: 'Palyginti su žemėje įrengimu'
+      detail: 'Tipinė investicija, palyginti su nuolatinio baseino statyba'
     - metric: '20 cm'
-      label: Sit-On Walls
-      detail: Shallow, supervision-friendly water depth for families
-    - metric: '48h'
-      label: Parts Dispatch
-      detail: Replacement parts shipped worldwide within 48 hours
+      label: 'Sėdinčios sienos'
+      detail: 'Seklus, prižiūrėti patogus vandens gylis šeimoms'
+    - metric: '48 val.'
+      label: 'Dalių išsiuntimas'
+      detail: 'Atsarginės dalys išsiunčiamos visame pasaulyje per 48 valandas'
 
 packages:
-  title: Resort Package System
-  subtitle: 'Choose the package that fits your guest capacity and season length. All packages include a 2-year warranty and CE certification.'
+  title: 'Kurortų paketų sistema'
+  subtitle: 'Pasirinkite paketą, atitinkantį jūsų svečių talpą ir sezono ilgį. Visuose paketuose įskaičiuota 2 metų garantija ir CE sertifikavimas.'
   items:
-    - name: Starter Package
-      tagline: 'For boutique resorts and cabin parks'
+    - name: 'Pradinis paketas'
+      tagline: 'Butikiniams kurortams ir namelių parkams'
       features:
-        - '2 pools (Family Oasis 3 m × 2 m)'
-        - '2 sand-filter pump systems'
-        - 'Thermal covers + ground mats'
-        - 'Entry steps for easy access'
-        - 'Custom logo print on every pool'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $30K–$45K per season'
-      cta_text: 'Get Starter Package'
-    - name: Premium Package
-      tagline: 'For family resorts, 50-100 guests/day'
+        - '2 baseinai (Family Oasis 3 m × 2 m)'
+        - '2 smėlio filtro siurblių sistemos'
+        - 'Terminės dangos + gruntui skirti kilimėliai'
+        - 'Įėjimo laipteliai patogiai prieigai'
+        - 'Individualus logotipo atspaudas ant kiekvieno baseino'
+        - '2 metų garantija + CE sertifikuota'
+      revenue: 'Visa programa nuo 30 000–45 000 USD per sezoną'
+      cta_text: 'Gauti pradinį paketą'
+    - name: 'Premium paketas'
+      tagline: 'Šeimyniniams kurortams, 50–100 svečių per dieną'
       features:
-        - '4 pools (Family Oasis + Grand Lagoon flagship)'
-        - '4 sand-filter pump systems'
-        - 'Complete accessory sets (covers, mats, steps)'
-        - 'Full custom branding on every pool'
-        - 'Staff training session (online)'
-        - '48-hour replacement parts dispatch'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $45K–$70K per season'
+        - '4 baseinai (Family Oasis + flagmanas Grand Lagoon)'
+        - '4 smėlio filtro siurblių sistemos'
+        - 'Pilni priedų rinkiniai (dangos, kilimėliai, laipteliai)'
+        - 'Pilnas individualus prekės ženklo apipavidalinimas ant kiekvieno baseino'
+        - 'Personalo mokymų sesija (internetu)'
+        - 'Atsarginių dalių išsiuntimas per 48 valandas'
+        - '2 metų garantija + CE sertifikuota'
+      revenue: 'Visa programa nuo 45 000–70 000 USD per sezoną'
       popular: true
-      cta_text: 'Get Premium Package'
-    - name: Flagship Package
-      tagline: 'For large resorts & resort groups'
+      cta_text: 'Gauti Premium paketą'
+    - name: 'Flagmano paketas'
+      tagline: 'Dideliems kurortams ir kurortų grupėms'
       features:
-        - '6+ pools including the Grand Lagoon flagship'
-        - 'Complete accessory sets (pumps, covers, mats, steps)'
-        - 'On-site staff training (2 days)'
-        - 'Dedicated account manager'
-        - 'Priority replacement parts (24h dispatch)'
-        - 'Full custom branding across the fleet'
-        - 'Marketing photo & video package'
-        - '2-year warranty + CE certified'
-      revenue: 'Custom programs from $70K per season'
-      cta_text: 'Get Flagship Package'
+        - '6+ baseinai, įskaitant flagmaną Grand Lagoon'
+        - 'Pilni priedų rinkiniai (siurbliai, dangos, kilimėliai, laipteliai)'
+        - 'Personalo mokymai vietoje (2 dienos)'
+        - 'Atskiras klientų vadybininkas'
+        - 'Prioritetinės atsarginės dalys (išsiuntimas per 24 val.)'
+        - 'Pilnas individualus prekės ženklo apipavidalinimas visoje flotilėje'
+        - 'Rinkodaros foto ir video paketas'
+        - '2 metų garantija + CE sertifikuota'
+      revenue: 'Individualios programos nuo 70 000 USD per sezoną'
+      cta_text: 'Gauti Flagmano paketą'
 
 case_study:
-  quote: 'Two pools, one morning of setup, zero construction permits. By the first weekend our lawn had become the most photographed spot at the resort.'
-  author: 'General Manager'
-  location: 'Lakeside family resort, Minnesota, USA'
+  quote: 'Du baseinai, vienas rytas įrengimui, nulis statybos leidimų. Jau pirmąjį savaitgalį mūsų veja tapo daugiausiai fotografuojama kurorto vieta.'
+  author: 'Generalinis direktorius'
+  location: 'Šeimyninis kurortas prie ežero, Minesota, JAV'
   results:
-    - label: 'Setup Time'
-      value: '1 Morning'
-    - label: 'Investment vs In-Ground'
+    - label: 'Įrengimo laikas'
+      value: '1 rytas'
+    - label: 'Investicija, palyginti su žemėje įrengimu'
       value: '-90%'
-    - label: 'Warranty'
-      value: '2 Years'
+    - label: 'Garantija'
+      value: '2 metai'
 
 features:
-  title: Why Resorts Choose OLagoon
-  subtitle: 'Commercial-grade durability, global logistics, and a partner who understands hospitality.'
+  title: 'Kodėl kurortai renkasi OLagoon'
+  subtitle: 'Komercinės klasės patvarumas, pasaulinė logistika ir partneris, suprantantis svetingumo verslą.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Every pool is cycle-tested to survive season after season of daily guest use.'
+    - title: '500+ nuomos ciklų'
+      description: 'Kiekvienas baseinas cikliškai patikrintas, kad atlaikytų sezoną po sezono kasdienio svečių naudojimo.'
       icon: 'tabler:shield-check'
-    - title: '48h Parts Dispatch'
-      description: 'Replacement parts shipped within 48 hours — your guest experience never waits.'
+    - title: 'Dalių išsiuntimas per 48 val.'
+      description: 'Atsarginės dalys išsiunčiamos per 48 valandas — jūsų svečių patirtis niekada nelaukia.'
       icon: 'tabler:truck-delivery'
-    - title: 'Custom Branding'
-      description: 'Match your resort identity with custom colors and logo on every pool.'
+    - title: 'Individualus prekės ženklas'
+      description: 'Suderinkite su savo kurorto tapatybe — individualios spalvos ir logotipas ant kiekvieno baseino.'
       icon: 'tabler:palette'
-    - title: 'Staff Training'
-      description: 'Online and on-site training on setup, water care, and supervision for your activities team.'
+    - title: 'Personalo mokymai'
+      description: 'Mokymai internetu ir vietoje apie įrengimą, vandens priežiūrą ir priežiūrą jūsų veiklų komandai.'
       icon: 'tabler:school'
-    - title: 'Global Logistics'
-      description: 'Shipping to 50+ countries with consolidated freight options.'
+    - title: 'Pasaulinė logistika'
+      description: 'Siuntimas į 50+ šalių su konsoliduoto krovinio parinktimis.'
       icon: 'tabler:world'
-    - title: 'CE Certified'
-      description: 'Every pool CE-marked, REACH-compliant, and built in an ISO 9001:2015 factory.'
+    - title: 'CE sertifikuota'
+      description: 'Kiekvienas baseinas su CE žymėjimu, atitinkantis REACH, pagamintas ISO 9001:2015 gamykloje.'
       icon: 'tabler:certificate'
 
 cta:
-  title: 'Ready to turn your lawn into a guest magnet?'
-  subtitle: 'Get your resort package quote or download our complete resort catalog.'
+  title: 'Pasirengę paversti savo veją svečių traukos centru?'
+  subtitle: 'Gaukite savo kurortų paketo komercinį pasiūlymą arba atsisiųskite visą kurortų katalogą.'
   actions:
-    - text: 'Get Resort Package'
+    - text: 'Gauti kurortų paketą'
       href: '/contact/?package=resort'
       variant: 'primary'
-    - text: 'Download Resort Catalog'
+    - text: 'Atsisiųsti kurortų katalogą'
       href: '/resources/download-catalog/'
       variant: 'secondary'

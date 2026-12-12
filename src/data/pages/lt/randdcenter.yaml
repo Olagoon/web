@@ -1,130 +1,130 @@
 meta:
-  title: 'R&D Center | {SITE}'
-  description: 'Research & Development — PVC fabric testing, drop-stitch engineering, RF welding, pressure and load testing, and quality control. Custom R&D services available.'
+  title: 'M&S centras | {SITE}'
+  description: 'Moksliniai tyrimai ir taikomoji plėtra — PVC audinių bandymai, drop-stitch inžinerija, RF suvirinimas, slėgio ir apkrovos bandymai bei kokybės kontrolė. Teikiamos individualios M&S paslaugos.'
 
 hero:
-  tagline: R&D Center
-  title: R & D Center
-  subtitle: Focused on Progress
+  tagline: M&S centras
+  title: M & S centras
+  subtitle: Atsidavę pažangai
 
 intro:
-  - OLagoon's Research and Development (R&D) Center is the driving force behind our mission to revolutionize backyard pools. We empower families globally with safer, more comfortable, and more enjoyable products through relentless innovation in inflatable drop-stitch pools. Our dedicated team of engineers, designers, and passionate product experts are shaping the future of the industry, consistently raising the bar for quality, performance, and sustainability.
-  - Our R&D facility brings together material scientists, design engineers, and production engineers under one roof. From fabric formulation and structural simulation to welding process development and full-scale water testing, every stage of product development is driven by data and validated by testing.
+  - OLagoon mokslinių tyrimų ir taikomosios plėtros (M&S) centras yra varomoji jėga už mūsų misijos revoliucionizuoti kiemo baseinus. Mes įgaliname šeimas visame pasaulyje saugesniais, patogesniais ir džiaugsmingesniais produktais per nuolatines inovacijas pripučiamuose drop-stitch baseinuose. Mūsų atsidavusi inžinierių, dizainerių ir aistringų produktų ekspertų komanda formuoja pramonės ateitį, nuolat keldama kokybės, našumo ir tvarumo kartelę.
+  - Mūsų M&S įmonė po vienu stogu sujungia medžiagotyrininkus, dizaino inžinierius ir gamybos inžinierius. Nuo audinių formuliavimo ir konstrukcinio modeliavimo iki suvirinimo procesų kūrimo ir visavertių vandens bandymų — kiekviena produkto kūrimo stadija grindžiama duomenimis ir patvirtinama bandymais.
 
 mission:
-  tagline: Our Mission
-  title: Innovating the Future of Inflatable Pools
+  tagline: Mūsų misija
+  title: Kuriame pripučiamų baseinų ateitį
   pillars:
     - icon: lightning
-      title: Technological Advancement
-      desc: Pioneering new materials, designs, and manufacturing for superior product performance and longevity.
+      title: Technologinė pažanga
+      desc: Kuriame naujas medžiagas, dizainus ir gamybą pranašesniam produkto našumui ir ilgamžiškumui.
     - icon: design
-      title: User-Centric Design
-      desc: Deeply understanding and exceeding user needs through ergonomic and intuitive product design.
+      title: Vartotojui orientuotas dizainas
+      desc: Giliai suprantame ir lenkiame vartotojų lūkesčius per ergonomišką ir intuityvų produkto dizainą.
     - icon: globe
-      title: Sustainable Practices
-      desc: Minimizing our environmental footprint by utilizing eco-friendly materials and processes.
+      title: Tvarios praktikos
+      desc: Minimizuojame pėdsaką aplinkoje naudodami ekologiškas medžiagas ir procesus.
     - icon: shield
-      title: Uncompromising Safety
-      desc: Ensuring the highest safety standards through rigorous testing and certification.
+      title: Kompromisų nepripažįstanti sauga
+      desc: Užtikriname aukščiausius saugos standartus per griežtus bandymus ir sertifikavimą.
 
 pillars:
-  - title: Technological Advancement
-    desc: Pioneering new materials, designs, and manufacturing processes to deliver superior product performance and longevity.
+  - title: Technologinė pažanga
+    desc: Kuriame naujas medžiagas, dizainus ir gamybos procesus pranašesniam produkto našumui ir ilgamžiškumui.
     icon: tech
-  - title: Advanced Materials
-    desc: Investigating cutting-edge PVC, composites, and sustainable alternatives for enhanced product characteristics.
+  - title: Pažangios medžiagos
+    desc: Tiriamos pažangiausios PVC, kompozitai ir tvarios alternatyvos geresnėms produkto savybėms.
     icon: materials
-  - title: Sustainability
-    desc: 'A Core Commitment: We are dedicated to environmental stewardship through sustainable manufacturing and recyclable materials.'
+  - title: Tvarumas
+    desc: 'Pagrindinis įsipareigojimas: esame atsidavę aplinkosaugai per tvarią gamybą ir perdirbamas medžiagas.'
     icon: sustainability
 
 capabilities:
-  tagline: Capabilities
-  title: R&D Capabilities
-  subtitle: Four core disciplines that give us end-to-end control over product development — from raw material research to final certification.
+  tagline: Galimybės
+  title: M&S galimybės
+  subtitle: 'Keturios pagrindinės sritys, suteikiančios mums visapusę produkto kūrimo kontrolę — nuo žaliavų tyrimų iki galutinio sertifikavimo.'
   groups:
-    - title: Material Science & Fabric Technology
+    - title: Medžiagotyra ir audinių technologijos
       items:
-        - PVC formulation analysis and optimisation
-        - UV stabilisation, flame retardancy, and anti-microbial additive development
-        - Multi-layer fabric lamination and adhesion engineering
-        - Accelerated ageing testing (UV, thermal, humidity, salt spray)
-    - title: Structural Engineering & Performance
+        - PVC formulių analizė ir optimizavimas
+        - UV stabilizavimo, nedegumo ir antimikrobinių priedų kūrimas
+        - Daugiasluoksnių audinių laminavimas ir sukibimo inžinerija
+        - Pagreitinto senėjimo bandymai (UV, terminiai, drėgmės, druskos rūko)
+    - title: Konstrukcinė inžinerija ir našumas
       items:
-        - Parametric 3D pool design and FEA-driven shape optimisation
-        - Finite element analysis for structural and impact loads
-        - Scale-model prototyping and performance validation
-        - Custom pool development for special applications
-    - title: Welding & Joining Technology
+        - Parametrinis 3D baseinų dizainas ir MKE grindžiamas formos optimizavimas
+        - Baigtinių elementų analizė konstrukcinėms ir smūgio apkrovoms
+        - Masto modelių prototipavimas ir našumo patvirtinimas
+        - Individualūs baseinai specialiems taikymams
+    - title: Suvirinimo ir jungimo technologijos
       items:
-        - RF dielectric welding process development and optimisation
-        - Hot-air, hot-wedge, and ultrasonic welding methods
-        - Adhesive bonding and seam tape qualification
-        - Weld strength modelling and lifetime prediction
-    - title: Testing, Certification & Compliance
+        - RF dielektrinio suvirinimo proceso kūrimas ir optimizavimas
+        - Karšto oro, karšto pleišto ir ultragarso suvirinimo metodai
+        - Klijavimas ir siūlių juostų kvalifikavimas
+        - Suvirinimo stiprio modeliavimas ir tarnavimo prognozė
+    - title: Bandymai, sertifikavimas ir atitiktis
       items:
-        - Quality management and CE compliance testing
-        - Independent third-party testing and certification support
-        - Custom test protocol development for procurement qualification
-        - In-service failure analysis and root-cause investigation
+        - Kokybės vadyba ir CE atitikties bandymai
+        - Nepriklausomi trečiųjų šalių bandymai ir sertifikavimo palaikymas
+        - Individualūs bandymų protokolai pirkimo kvalifikavimui
+        - Eksploatacinių gedimų analizė ir priežasčių tyrimas
 
 rd_numbers:
-  tagline: Innovation
-  title: R&D by the Numbers
+  tagline: Inovacijos
+  title: M&S skaičiais
   stats:
     - value: '14'
-      label: R&D engineers & scientists
+      label: M&S inžinieriai ir mokslininkai
     - value: '8'
-      label: Active patents & filings
+      label: Aktyvūs patentai ir paraiškos
     - value: '6'
-      label: Specialised labs
-    - value: 12 yr
-      label: Average team experience
+      label: Specializuotos laboratorijos
+    - value: 12 m.
+      label: Vidutinė komandos patirtis
 
 rd_services:
-  tagline: Custom R&D
-  title: R&D Services for Partners
+  tagline: Individuali M&S
+  title: M&S paslaugos partneriams
   services:
-    - title: Custom Material Development
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: OEM / ODM Product Engineering
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: Third-Party Testing & Certification
-      desc: Use our ISO-compliant test facilities for independent material testing, product validation, and certification support.
-  cta: Discuss your R&D requirements →
+    - title: Individualus medžiagų kūrimas
+      desc: Kuriame individualias audinių formules, laminatų paketus ir klijų sistemas, pritaikytas jūsų eksploatacijos aplinkai ir našumo tikslams.
+    - title: OEM / ODM produktų inžinerija
+      desc: Kuriame individualias audinių formules, laminatų paketus ir klijų sistemas, pritaikytas jūsų eksploatacijos aplinkai ir našumo tikslams.
+    - title: Trečiųjų šalių bandymai ir sertifikavimas
+      desc: Naudokite mūsų ISO atitinkančias bandymų įstaigas nepriklausomiems medžiagų bandymams, produkto patvirtinimui ir sertifikavimo palaikymui.
+  cta: 'Aptarkite savo M&S reikalavimus →'
   cta_link: /contact/
 
 vision:
-  tagline: Our Vision
-  title: Shaping the Future of Backyard Swimming
-  body: OLagoon strives to lead the inflatable pool industry through continuous innovation, unwavering quality, and a steadfast commitment to safety and sustainability — ultimately enriching backyard summers for families worldwide. The OLagoon R&D Center is where passion meets innovation, setting new standards for the backyard pool industry.
+  tagline: Mūsų vizija
+  title: Formuojame kiemo plaukiojimo ateitį
+  body: OLagoon siekia pirmauti pripučiamų baseinų pramonėje per nuolatines inovacijas, nepajudinamą kokybę ir tvirtą įsipareigojimą saugai ir tvarumui — galiausiai praturtindamas kiemo vasaras šeimoms visame pasaulyje. OLagoon M&S centras yra vieta, kur aistra susitinka su inovacijomis, nustatydama naujus kiemo baseinų pramonės standartus.
 
 labs_section:
-  tagline: Labs
-  title: Our Laboratories
+  tagline: Laboratorijos
+  title: Mūsų laboratorijos
   labs:
     - image: https://assets.olagoon.com/images/olagoon/randd/olagoon-pvc-material-lab.webp
-      title: PVC Fabric Lab
-      description: Continuous research and testing of PVC fabrics for tensile strength, UV resistance, abrasion, and low-temperature flexibility to ensure long-term reliability in marine environments.
+      title: PVC audinio laboratorija
+      description: Nuolatiniai PVC audinių tyrimai ir bandymai dėl tempiamojo stiprio, UV atsparumo, dilimo ir žemos temperatūros lankstumo — užtikrinantys ilgalaikį patikimumą jūrinėje aplinkoje.
       href: /randdcenter/pvc-fabric-lab/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-      title: Design & Engineering Studio
-      description: CAD-driven design and finite element analysis of drop-stitch structures and PVC laminates. Every pool is digitally simulated for stress distribution and impact resistance before the first prototype is built.
+      title: Dizaino ir inžinerijos studija
+      description: CAD grindžiamas dizainas ir baigtinių elementų analizė drop-stitch konstrukcijoms ir PVC laminatams. Kiekvienas baseinas skaitmeniškai modeliuojamas įtempimų pasiskirstymui ir smūgio atsparumui prieš statant pirmąjį prototipą.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-      title: RF Welding Center
-      description: Dedicated radio-frequency welding facility with precision temperature and pressure control, producing high-strength, airtight seams that meet international standards for inflatable pools.
+      title: RF suvirinimo centras
+      description: Specializuota radijo dažnio suvirinimo įmonė su tikslia temperatūros ir slėgio kontrole, gaminanti didelio stiprio, oro nepralaidžias siūles, atitinkančias tarptautinius pripučiamų baseinų standartus.
       href: /randdcenter/rf-welding/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-original.webp
-      title: Water Test Tank
-      description: Scale-model and full-size testing in our in-house water tank to verify wall rigidity, seam strength, stability, and load safety margins across a range of conditions.
+      title: Vandens bandymų baseinas
+      description: Masto modelių ir viso dydžio bandymai mūsų vidaus vandens baseine — sienų standumui, siūlių stipriui, stabilumui ir apkrovos saugos atsargoms patikrinti įvairiomis sąlygomis.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-      title: Prototype Workshop
-      description: Full-scale prototyping and fitting facility where new models are built, fitted, and water-tested. Every prototype undergoes a minimum 20-hour in-water test programme before production approval.
+      title: Prototipų dirbtuvės
+      description: Visavertė prototipų gamybos ir įrengimo įmonė, kurioje nauji modeliai statomi, įrengiami ir bandomi vandenyje. Kiekvienas prototipas prieš gamybos patvirtinimą atlaiko mažiausiai 20 valandų vandens bandymų programą.
       href: /randdcenter/prototype-workshop/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-      title: Quality & Inspection Lab
-      description: Dedicated quality assurance lab performing tensile testing, air-retention cycling, seam peel tests, and material certification to ensure every pool leaving the workshop meets our published specifications.
+      title: Kokybės ir inspekcijos laboratorija
+      description: Specializuota kokybės užtikrinimo laboratorija, atliekanti tempimo bandymus, oro sulaikymo ciklus, siūlių atplėšimo bandymus ir medžiagų sertifikavimą — užtikrinanti, kad kiekvienas iš dirbtuvių išvykstantis baseinas atitiktų mūsų skelbiamas specifikacijas.
       href: /randdcenter/quality-inspection-lab/

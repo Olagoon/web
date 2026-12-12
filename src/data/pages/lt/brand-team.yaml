@@ -1,85 +1,85 @@
 meta:
-  title: 'Our Team — Engineers & Builders | {SITE}'
-  description: 'Founded in 2012 in Qingdao, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts. Meet the team behind the factory.'
+  title: 'Mūsų komanda — inžinieriai ir kūrėjai | {SITE}'
+  description: 'Įkurta 2012 m. Čingdao, OLagoon gimė iš jūrų inžinierių, medžiagotyrininkų ir vandens sporto entuziastų. Susipažinkite su komanda, stovinčia už gamyklos sienų.'
   keywords:
-    - 'OLagoon team'
-    - 'OLagoon engineers'
-    - 'inflatable pools manufacturer'
-    - 'pool factory team'
+    - 'OLagoon komanda'
+    - 'OLagoon inžinieriai'
+    - 'pripučiamų baseinų gamintojas'
+    - 'baseinų gamyklos komanda'
 hero:
-  tagline: Our Team
-  title: 'The People Behind OLagoon<br />— Engineering Freedom on Water'
-  subtitle: 'Founded in 2012 in Qingdao, China, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts who believed in making professional-grade inflatable watercraft accessible worldwide.'
+  tagline: Mūsų komanda
+  title: 'Žmonės už OLagoon<br />— inžinerinė laisvė vandenyje'
+  subtitle: 'Įkurta 2012 m. Čingdao, Kinijoje, OLagoon gimė iš jūrų inžinierių, medžiagotyrininkų ir vandens sporto entuziastų, tikinčių, kad profesionalaus lygio pripučiami vandens įrenginiai turi būti prieinami visame pasaulyje.'
   image:
     src: /images/team-all.webp
-    alt: OLagoon full team photo — engineering, production, and leadership
+    alt: OLagoon visos komandos nuotrauka — inžinerija, gamyba ir vadovybė
 founding:
-  tagline: Our Founding
-  title: 'From a Coastal Workshop<br />to a 12,000 m² Facility'
-  subtitle: 'OLagoon was founded by a team of marine engineers with decades of combined experience in inflatable pools design, PVC fabrication, and global marine equipment manufacturing.'
+  tagline: Mūsų įkūrimas
+  title: 'Nuo pajūrio dirbtuvių<br />iki 12 000 m² gamyklos'
+  subtitle: 'OLagoon įkūrė jūrų inžinierių komanda su daugelio dešimtmečių bendra patirtimi pripučiamų baseinų dizaine, PVC apdirbime ir pasaulinėje jūrinės įrangos gamyboje.'
   items:
-    - title: 'Founded: 2012'
-      description: 'Established in Qingdao, China — a major maritime hub with deep shipbuilding heritage.'
+    - title: 'Įkurta: 2012 m.'
+      description: 'Įsteigta Čingdao, Kinijoje — dideliame jūrų transporte mazge su giliomis laivų statybos tradicijomis.'
       icon: tabler:calendar
-    - title: '200+ Employees'
-      description: 'Including 50+ R&D engineers, quality control specialists, and production technicians.'
+    - title: 200+ darbuotojų
+      description: 'Įskaitant 50+ R&D inžinierių, kokybės kontrolės specialistų ir gamybos technikų.'
       icon: tabler:users
-    - title: '12,000 m² Facility'
-      description: 'Dedicated manufacturing plant with 6 production lines for inflatable pools.'
+    - title: 12 000 m² gamykla
+      description: 'Specializuota gamybos įmonė su 6 pripučiamų baseinų gamybos linijomis.'
       icon: tabler:building-factory
-    - title: '50+ Countries Served'
-      description: 'Exporting to Europe, Americas, Middle East, Asia-Pacific, and Africa.'
+    - title: Aptarnautos 50+ šalys
+      description: 'Eksportuojame į Europą, Ameriką, Artimuosius Rytus, Azijos ir Ramiojo vandenyno regioną bei Afriką.'
       icon: tabler:globe
 leadership:
-  tagline: Leadership
-  title: 'Management & Engineering Leadership'
-  subtitle: 'Our leadership team brings together deep expertise in inflatable pool engineering, international trade, and quality management.'
+  tagline: Vadovybė
+  title: Valdymo ir inžinerijos vadovybė
+  subtitle: 'Mūsų vadovybės komanda sujungia gilią patirtį pripučiamų baseinų inžinerijoje, tarptautinėje prekyboje ir kokybės valdyme.'
   columns: 3
   items:
-    - title: 'Founder & CEO'
+    - title: Įkūrėjas ir generalinis direktorius
       name: 'Toby Liu'
-      description: '15+ years in marine manufacturing. Previously led R&D at a major Chinese inflatable products manufacturer. Holds multiple patents in inflatable pools design.'
+      description: '15+ metų jūrinėje gamyboje. Anksčiau vadovavo R&D didelėje Kinijos pripučiamų produktų gamybos įmonėje. Turi keletą patentų pripučiamų baseinų dizaine.'
       icon: tabler:crown
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-toby-liu-team.webp
-    - title: 'Chief Engineer'
+    - title: Vyrasis inžinierius
       name: 'Zhang Wei'
-      description: '20+ years in PVC fabrication and drop-stitch design. Former technical director at a European inflatable products brand.'
+      description: '20+ metų PVC apdirbimo ir drop-stitch dizaino srityje. Anksčiau technikos direktorius Europos pripučiamų produktų prekės ženkle.'
       icon: tabler:engine
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Head of R&D'
+    - title: R&D vadovas
       name: 'Chen Ming'
-      description: 'PhD in Materials Science. Specializes in drop-stitch technology and high-frequency welding processes. 10+ years in textile composites.'
+      description: 'Medžiagotyros mokslų daktaras. Specializuojasi drop-stitch technologijoje ir aukšto dažnio suvirinimo procesuose. 10+ metų tekstilės kompozitų srityje.'
       icon: tabler:flask
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Production Director'
+    - title: Gamybos direktorius
       name: 'Liu Qiang'
-      description: '18+ years in lean manufacturing and production line optimization. Six Sigma Black Belt. Implemented ISO 9001 quality systems.'
+      description: '18+ metų taupiosios gamybos ir gamybos linijų optimizavimo srityje. Six Sigma juodojo diržo specialistas. Įgyvendino ISO 9001 kokybės sistemas.'
       icon: tabler:settings
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Quality Manager'
+    - title: Kokybės vadovė
       name: 'Wang Fang'
-      description: '12+ years in marine quality control. Certified CE and ISO auditor. Oversees testing for every production batch.'
+      description: '12+ metų jūrinėje kokybės kontrolėje. Sertifikuota CE ir ISO auditorė. Prižiūri kiekvienos gamybos partijos testavimą.'
       icon: tabler:shield-check
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Sales & Operations Director'
+    - title: Pardavimų ir operacijų direktorė
       name: 'Helen Lee'
-      description: '15+ years in international B2B trade. Managed co-brand and distribution partnerships across 30+ countries. Fluent in 4 languages.'
+      description: '15+ metų tarptautinėje B2B prekyboje. Valdė bendro prekės ženklo ir platinimo partnerystes daugiau nei 30-yje šalių. Laisvai kalba 4 kalbomis.'
       icon: tabler:briefcase
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-helen-contact-sales.webp
 philosophy:
-  tagline: Design Philosophy
-  title: 'Engineering-Led Design<br />— Every Detail Matters'
-  subtitle: 'Our engineering philosophy centers on three principles that guide every product we build.'
+  tagline: Dizaino filosofija
+  title: 'Inžinerija pirmiausia<br />— kiekviena detalė svarbi'
+  subtitle: 'Mūsų inžinerijos filosofija remiasi trimis principais, kurie veda kiekvieną mūsų kuriamą produktą.'
   list:
-    - 'Reliability First: Every OLagoon product is tested to withstand real-world conditions — from cold-climate installations to tropical resort rentals. We over-engineer where it matters most.'
-    - 'Manufacturing Precision: Our facilities use CNC cutting, high-frequency welding, and automated pressure testing. Every seam, every valve, every fitting meets documented specifications.'
-    - 'Continuous Innovation: Our R&D team evaluates new materials, production methods, and design improvements continuously. We do not wait for problems — we anticipate them.'
+    - 'Patikimumas pirmiausia: kiekvienas OLagoon produktas išbandomas realiomis sąlygomis — nuo šalto klimato įrengimų iki tropinių kurortų nuomos. Kur ten svarbiausia, projektuojame su atsarga.'
+    - 'Gamybos preciziškumas: mūsų gamyklos naudoja CNC pjovimą, aukšto dažnio suvirinimą ir automatizuotą slėgio testavimą. Kiekviena siūlė, kiekvienas vožtuvas ir kiekviena jungtis atitinka dokumentuotas specifikacijas.'
+    - 'Nuolatinės inovacijos: mūsų R&D komanda nuolat vertina naujas medžiagas, gamybos metodus ir dizaino patobulinimus. Mes nelaukiame problemų — mes jas numatome.'
 cta:
-  title: 'Want to discuss a project with our team?'
-  subtitle: 'Our engineers are ready to advise on product selection, customization, and co-branded collections.'
+  title: Norite aptarti projektą su mūsų komanda?
+  subtitle: 'Mūsų inžinieriai pasirengę patarti dėl produktų parinkimo, pritaikymo ir bendro prekės ženklo kolekcijų.'
   actions:
     - variant: primary
-      text: Contact our team
+      text: Susisiekite su mūsų komanda
       href: /contact/
-    - text: View our products
+    - text: Peržiūrėkite mūsų produktus
       href: /products/

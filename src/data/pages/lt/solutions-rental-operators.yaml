@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'Baseinų nuomos įrangos tiekėjas ir flotilės sprendimai | {SITE}'
+  description: 'Baseinų nuomos įrangos tiekėjas vakarėlių ir renginių nuomos operatoriams. Didelio intensyvumo komerciniai drop-stitch baseinai, sukurti pakartotinei nuomai — UV atsparus PVC, sutvirtintos siūlės, greitai džiūstantys paviršiai. Plėskite savo nuomos verslą su OLagoon.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: 'Nuomos operatoriai'
+  title: 'Plėskite savo nuomos verslą<br />su pasitikėjimu'
+  subtitle: 'Baseinų nuomos įrangos tiekėjas vakarėlių ir renginių nuomos operatoriams. Didelio intensyvumo baseinai, sukurti nuomai savaitgalį po savaitgalio visą sezoną. Jūsų kalendorius niekada nestovi tuščias.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: 'OLagoon baseinų nuomos flotilė, paruošta savaitgalio užsakymams'
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: 'Sukurta nuomos ritmui'
+  subtitle: 'Kiekvienas baseinas sukurtas 500+ nuomos ciklams su minimalia priežiūra.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: '500+ nuomos ciklų'
+      description: 'Vožtuvai ir siūlės cikliškai patikrintos daugiau nei 500 montavimų, išmontavimų ir suvyniojimų.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'UV atsparus audinys'
+      description: 'Nėra blukimo ar degradacijos po viso lauko naudojimo sezono.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Drop-Stitch 2.0 branduolys'
+      description: '16 000 siūlų/m² — standžios sienos esant 5–6 PSI, gerokai atsparesnės už įprastus pripučiamus gaminius.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Greitai džiūstantys paviršiai'
+      description: 'Baseinai nuvalomi ir vėl suvyniojami kitam užsakymui per mažiau nei 30 minučių.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Kompaktiškas sandėliavimas'
+      description: 'Baseinai sulankstomi į sandėliavimo maišus — visa nuomos flotilė telpa į vieną krovininį furgoną.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Spalvomis pažymėti dydžiai'
+      description: 'Personalas iš karto paima tinkamą baseiną pagal spalvomis pažymėtus dydžius.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: 'Operacijų rodikliai'
   stats:
-    - title: Pool Setup
-      amount: '< 30 min'
-    - title: Daily Care
-      amount: '~15 min'
-    - title: Parts Dispatch
-      amount: '48h'
-    - title: Defect Rate
-      amount: '< 0.5%'
+    - title: 'Baseino surinkimas'
+      amount: '< 30 min.'
+    - title: 'Kasdienė priežiūra'
+      amount: '~15 min.'
+    - title: 'Dalių išsiuntimas'
+      amount: '48 val.'
+    - title: 'Defektų dažnis'
+      amount: '< 0,5%'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: 'Flotilės dydžio vadovas'
+  subtitle: 'Įvertinkite flotilės dydį ir pajamų potencialą savo nuomos operacijai.'
   tiers:
-    - label: Starter Fleet
-      pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
-      pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
-      pools: '8-12'
-      revenue: '$90K-$150K/yr'
+    - label: 'Pradinė flotilė'
+      pools: '2–3'
+      revenue: '25 000–45 000 USD per metus'
+    - label: 'Auganti operacija'
+      pools: '4–6'
+      revenue: '45 000–90 000 USD per metus'
+    - label: 'Kelių komandų operacija'
+      pools: '8–12'
+      revenue: '90 000–150 000 USD per metus'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Pasirengę plėsti savo nuomos verslą?'
+  subtitle: 'Gaukite nuomos kainas arba palyginkite baseinų modelius savo operacijai.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Gauti nuomos kainas'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Palyginti baseinų modelius'
       href: '/compare/'
       variant: 'secondary'

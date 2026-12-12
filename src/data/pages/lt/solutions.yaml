@@ -1,63 +1,63 @@
 meta:
-  title: 'Business Solutions — A Pool Program for Every Business | {SITE}'
-  description: 'OLagoon business solutions: drop-stitch pool programs for resorts, swim schools, rentals, retail, distribution, and private labels. Professional inflatable pool manufacturer for B2B.'
+  title: 'Verslo sprendimai — baseinų programa kiekvienam verslui | {SITE}'
+  description: 'OLagoon verslo sprendimai: drop-stitch baseinų programos kurortams, plaukiojimo mokykloms, nuomai, mažmeninei prekybai, platinimui ir nuosaviems prekės ženklams. Profesionalus pripučiamų baseinų gamintojas B2B segmentui.'
   keywords:
-    - 'pool business solutions'
-    - 'inflatable pool supplier'
-    - 'commercial inflatable pools'
-    - 'inflatable pool manufacturer'
+    - 'baseinų verslo sprendimai'
+    - 'pripučiamų baseinų tiekėjas'
+    - 'komerciniai pripučiami baseinai'
+    - 'pripučiamų baseinų gamintojas'
 hero:
-  tagline: Business Solutions
-  title: 'Pool Solutions<br />For Every Business'
-  subtitle: 'From resorts to retail, rental operators to global distributors — OLagoon provides complete drop-stitch pool programs tailored to your business model.'
+  tagline: 'Verslo sprendimai'
+  title: 'Baseinų sprendimai<br />kiekvienam verslui'
+  subtitle: 'Nuo kurortų iki mažmeninės prekybos, nuomos operatorių iki pasaulinių platintojų — OLagoon teikia išsamias drop-stitch baseinų programas, pritaikytas jūsų verslo modeliui.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools for business and professional applications
+    alt: 'OLagoon baseinai verslui ir profesionalioms programoms'
 stats:
-  title: OLagoon at a Glance
+  title: 'OLagoon iš arti'
   stats:
-    - title: Years Experience
-      amount: Since 2012
-    - title: Custom Solutions
-      amount: 100+
-    - title: Markets Served
+    - title: 'Metų patirtis'
+      amount: 'Nuo 2012 m.'
+    - title: 'Individualūs sprendimai'
+      amount: '100+'
+    - title: 'Aptarnaujamos rinkos'
       amount: '50+'
-    - title: Pools Delivered
-      amount: 15,000+
+    - title: 'Pristatyti baseinai'
+      amount: '15 000+'
 features3_solutions:
-  tagline: Solutions By Business Type
-  title: 'Purpose-Built Pools<br />For Your Business'
+  tagline: 'Sprendimai pagal verslo tipą'
+  title: 'Tiksliai sukurti baseinai<br />jūsų verslui'
   isBeforeContent: false
   columns: 2
   items:
-    - title: Resorts & Hotels
-      description: 'Complete resort pool programs for hospitality properties — durable drop-stitch pools, custom branding, and staff training support.'
+    - title: 'Kurortai ir viešbučiai'
+      description: 'Išsamios kurortų baseinų programos svetingumo objektams — patvarūs drop-stitch baseinai, individualus prekės ženklas ir personalo mokymų palaikymas.'
       icon: tabler:building
       link: /solutions/resorts-hotels/
-    - title: Swim Schools & Clubs
-      description: 'Shallow, controllable water for lessons and training — commercial-grade pools with supervised-program pricing.'
+    - title: 'Plaukiojimo mokyklos ir klubai'
+      description: 'Seklus, valdomas vanduo pamokoms ir treniruotėms — komercinės klasės baseinai su prižiūrimų programų kainomis.'
       icon: tabler:users
       link: /solutions/swim-school-pool-program/
-    - title: Rental & Events Operators
-      description: 'High-rotation pools engineered for repeated rentals. UV-resistant, quick-dry, compact — designed for the rental grind.'
+    - title: 'Nuomos ir renginių operatoriai'
+      description: 'Didelio intensyvumo baseinai, sukurti pakartotinei nuomai. UV atsparūs, greitai džiūstantys, kompaktiški — pritaikyti nuomos ritmui.'
       icon: tabler:currency-dollar
       link: /solutions/rental-operators/
-    - title: Retail Partners
-      description: 'Sell the fastest-growing inflatable pool brand in your market. Full product line, marketing materials, dropshipping, and competitive margins.'
+    - title: 'Mažmeninės prekybos partneriai'
+      description: 'Parduokite sparčiausiai augantį pripučiamų baseinų prekės ženklą savo rinkoje. Visa produktų linija, rinkodaros medžiagos, dropshipping ir konkurencingos maržos.'
       icon: tabler:shopping-cart
       link: /solutions/retail-partners/
-    - title: Distributors
-      description: 'Exclusive territories, complete product portfolio, dedicated account management. Join our global distribution network in 50+ countries.'
+    - title: 'Platintojai'
+      description: 'Išskirtinės teritorijos, visas produktų portfelis, nuolatinė klientų vadyba. Prisijunkite prie mūsų pasaulinio platinimo tinklo 50+ šalių.'
       icon: tabler:world
       link: /solutions/distributors/
-    - title: Build Your Own Brand
-      description: 'End-to-end OEM/ODM pool manufacturing — design, prototyping, mass production, and logistics. Launch your brand with OLagoon.'
+    - title: 'Sukurkite savo prekės ženklą'
+      description: 'Galutinis OEM/ODM baseinų gamybos sprendimas — dizainas, prototipai, serijinė gamyba ir logistika. Pradėkite savo prekės ženklą su OLagoon.'
       icon: tabler:package
       link: /solutions/build-your-own-brand/
 cta:
-  title: 'Not sure which solution fits your needs?'
-  subtitle: 'Describe your application to our team and we will recommend the right configuration.'
+  title: 'Nežinote, kuris sprendimas jums tinka?'
+  subtitle: 'Apmokykite mūsų komandai apie savo taikymą, o mes rekomenduosime tinkamą konfigūraciją.'
   actions:
     - variant: primary
-      text: Get a recommendation
+      text: 'Gauti rekomendaciją'
       href: /contact/

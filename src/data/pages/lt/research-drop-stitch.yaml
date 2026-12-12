@@ -1,68 +1,68 @@
 meta:
-  title: 'How Drop Stitch Works — The Engineering Behind Inflatable Rigid Cores | {SITE}'
-  description: 'Deep dive into drop stitch technology: how thousands of internal threads turn flexible PVC into a rigid, high-pressure core. Construction methods, materials, quality indicators, and applications across the OLagoon pool lineup.'
-back_text: 'Back to Research'
+  title: 'Kaip veikia drop-stitch — inžinerija, slypinti pripučiamuose standžiuosiuose branduoliuose | {SITE}'
+  description: 'Gilus žvilgsnis į drop-stitch technologiją: kaip tūkstančiai vidinių siūlų paverčia lankstų PVC standžiu, aukšto slėgio branduoliu. Konstrukcijos metodai, medžiagos, kokybės rodikliai ir taikymai visame OLagoon baseinų modelių sąraše.'
+back_text: 'Atgal į tyrimus'
 
 hero:
-  tagline: 'Technology'
-  title: 'How Drop Stitch Works — The Engineering Behind Inflatable Rigid Cores'
-  subtitle: '8 min read'
+  tagline: 'Technologija'
+  title: 'Kaip veikia drop-stitch — inžinerija, slypinti pripučiamuose standžiuosiuose branduoliuose'
+  subtitle: 'Skaitymo laikas 8 min.'
 
 content_html: |
-  <h2>What Is Drop Stitch?</h2>
-  <p>Drop stitch (also called "drop-stitch fabric" or "drop-stitch core") is a construction method in which thousands of individual polyester threads connect the top and bottom layers of a fabric shell. When the shell is inflated, these threads act as internal tension members — they prevent the top and bottom panels from bulging outward into a round shape, forcing the panel to remain flat and rigid.</p>
-  <p>The result is a lightweight, portable structure that can withstand 5 – 6 PSI of internal pressure — comparable to the rigidity of a hard-walled pool but fully deflatable for storage and transport.</p>
+  <h2>Kas yra drop-stitch?</h2>
+  <p>Drop stitch (dar vadinamas „drop-stitch audiniu" arba „drop-stitch branduoliu") yra konstrukcijos metodas, kuriame tūkstančiai atskirų poliesterio siūlų sujungia audinio apvalkalo viršutinį ir apatinį sluoksnius. Kai apvalkalas pripučiamas, šie siūlai veikia kaip vidiniai tempimo elementai — jie neleidžia viršutinėms ir apatinėms plokštėms išsiskleisti į apvalią formą ir priverčia plokštę likti plokščia ir standi.</p>
+  <p>Rezultatas — lengva, perkeliama konstrukcija, atlaikanti 5 – 6 PSI vidinį slėgį — panašaus standumo kaip kietasis baseinas, bet visiškai išpučiama sandėliavimui ir transportavimui.</p>
 
-  <h2>How It Works: The Physics</h2>
-  <p>In a conventional inflatable structure (like a balloon or an air mattress), the internal air pressure pushes equally in all directions. Without internal restraint, the structure becomes cylindrical or spherical. Drop stitch solves this by introducing tensile reinforcement:</p>
+  <h2>Kaip tai veikia: fizika</h2>
+  <p>Įprastoje pripučiamoje konstrukcijoje (pvz., balione ar čiužinyje) vidinis oro slėgis spaudžia vienodai visomis kryptimis. Be vidinio suvaržymo konstrukcija tampa cilindro ar rutulio formos. Drop stitch tai išsprendžia įvesdamas tempimo sutvirtinimą:</p>
   <ul>
-    <li>Thousands of threads connect the top and bottom fabric layers</li>
-    <li>When inflated, the air pressure tries to push the top and bottom apart</li>
-    <li>The threads resist this separation, transferring the load into tension along the thread axis</li>
-    <li>The result is a flat, rigid panel that resists bending</li>
+    <li>Tūkstančiai siūlų sujungia viršutinį ir apatinį audinio sluoksnius</li>
+    <li>Pripūtus oras bando išstumti viršų ir apačią į šonus</li>
+    <li>Siūlai priešinasi šiam atsiskyrimui ir perduoda apkrovą į tempimą išilgai siūlo ašies</li>
+    <li>Rezultatas — plokščia, standi plokštė, priešinanti lenkimui</li>
   </ul>
-  <p>The thread density (typically 12,000 – 16,000 threads per square metre) determines the maximum pressure the panel can withstand. Higher density = higher pressure capacity = greater rigidity.</p>
+  <p>Siūlų tankis (paprastai 12 000 – 16 000 siūlų kvadratiniam metrui) lemia didžiausią slėgį, kurį plokštė gali atlaikyti. Didesnis tankis = didesnė slėgio talpa = didesnis standumas.</p>
 
-  <h2>Construction Process</h2>
+  <h2>Konstrukcijos procesas</h2>
   <ol>
-    <li><strong>Weaving:</strong> Polyester threads are woven simultaneously into two separate layers of base fabric (typically 1,100 DTEX or 1,680 DTEX PVC-coated polyester). The threads are loop-woven between the layers at a 90&deg; angle.</li>
-    <li><strong>Coating:</strong> The woven base fabric is coated with PVC (or occasionally TPU) using a knife-coating or calendar-coating process. This seals the threads and creates the air-tight membrane.</li>
-    <li><strong>Layer bonding:</strong> The drop-stitch core is bonded to outer laminated layers (typically 0.9 mm or 1.2 mm PVC) using heat lamination or adhesive.</li>
-    <li><strong>Welding:</strong> Seam bands are welded along the edges using hot air welding, RF welding, or high-frequency welding to create the side walls of the pool.</li>
-    <li><strong>Valve installation:</strong> Boston valves or Halkey-Roberts valves are installed, typically with a pressure relief mechanism to prevent over-inflation.</li>
+    <li><strong>Audimas:</strong> Poliesterio siūlai audžiami vienu metu į du atskirus pagrindinio audinio sluoksnius (paprastai 1 100 DTEX arba 1 680 DTEX PVC dengtas poliesteris). Siūlai įaustomi tarp sluoksnių 90&deg; kampu.</li>
+    <li><strong>Dengimas:</strong> Austas pagrindinis audinys padengiamas PVC (kartais TPU) naudojant dengimo peiliuku ar kalendravimo procesą. Tai užsandarina siūlus ir sukuria oro nepraleidžiančią membraną.</li>
+    <li><strong>Sluoksnių suklijuojimas:</strong> Drop-stitch branduolys suklijuojamas su išoriniais laminuotais sluoksniais (paprastai 0,9 mm arba 1,2 mm PVC) šiluminiu laminavimu ar klijais.</li>
+    <li><strong>Suvirinimas:</strong> Išilginės juostos suvirinamos išilgai kraštų karšto oro, RF ar aukštojo dažnio suvirinimu, suformuojant baseino šonines sienas.</li>
+    <li><strong>Vožtuvų montavimas:</strong> Montuojami Boston ar Halkey-Roberts vožtuvai, paprastai su slėgio atlaisvinimo mechanizmu, kad būtų išvengta per didelio pripūtimo.</li>
   </ol>
 
-  <h2>Key Quality Indicators</h2>
+  <h2>Pagrindiniai kokybės rodikliai</h2>
   <table class="w-full text-sm border-collapse">
     <thead>
       <tr class="bg-gray-100">
-        <th class="p-3 text-left font-semibold text-gray-900 border">Parameter</th>
-        <th class="p-3 text-left font-semibold text-gray-900 border">Entry Level</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Parametras</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Pradinis lygis</th>
         <th class="p-3 text-left font-semibold text-gray-900 border">Premium</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td class="p-3 border">Thread density</td><td class="p-3 border">12,000 threads / m²</td><td class="p-3 border">16,000 threads / m²</td></tr>
-      <tr><td class="p-3 border">Base fabric</td><td class="p-3 border">1,100 DTEX</td><td class="p-3 border">1,680 DTEX</td></tr>
-      <tr><td class="p-3 border">PVC thickness</td><td class="p-3 border">0.6 – 0.9 mm</td><td class="p-3 border">1.0 – 1.2 mm</td></tr>
-      <tr><td class="p-3 border">Seam construction</td><td class="p-3 border">Folded &amp; glued</td><td class="p-3 border">Welded &amp; fusion-bonded</td></tr>
+      <tr><td class="p-3 border">Siūlų tankis</td><td class="p-3 border">12 000 siūlų / m²</td><td class="p-3 border">16 000 siūlų / m²</td></tr>
+      <tr><td class="p-3 border">Pagrindinis audinys</td><td class="p-3 border">1 100 DTEX</td><td class="p-3 border">1 680 DTEX</td></tr>
+      <tr><td class="p-3 border">PVC storis</td><td class="p-3 border">0,6 – 0,9 mm</td><td class="p-3 border">1,0 – 1,2 mm</td></tr>
+      <tr><td class="p-3 border">Siūlių konstrukcija</td><td class="p-3 border">Sulenktos &amp; suklijuotos</td><td class="p-3 border">Suvirintos &amp; lydmetalinės</td></tr>
     </tbody>
   </table>
 
-  <h2>Applications</h2>
+  <h2>Taikymai</h2>
   <ul>
-    <li><strong>Pool walls &amp; floors:</strong> 15 – 20 cm thickness, 5 – 6 PSI operating pressure, 12,000 – 16,000 threads/m²</li>
-    <li><strong>Hot tub shells:</strong> Lower-pressure drop stitch for comfortable seating walls with flat faces</li>
+    <li><strong>Baseino sienos &amp; dugnai:</strong> 15 – 20 cm storis, 5 – 6 PSI darbinis slėgis, 12 000 – 16 000 siūlų/m²</li>
+    <li><strong>Karštų vonių korpusai:</strong> Žemesnio slėgio drop stitch patogioms sėdynių sienoms su plokščiais paviršiais</li>
   </ul>
 
-  <h2>Drop Stitch vs. Rigid-Frame Pools</h2>
-  <p>Steel-frame and hard-sided pools use rigid walls with foam or steel reinforcement. They are stiff and permanent — but they cannot be moved or stored. Drop stitch trades some of that permanence for full portability. For most families, modern drop-stitch pools at 5 – 6 PSI are comparably rigid for swimming and play, with none of the installation burden.</p>
+  <h2>Drop stitch arba kieto karkaso baseinai</h2>
+  <p>Plieninio karkaso ir kietų sienų baseinai naudoja standžias sienas su putplasčio ar plieno sutvirtinimu. Jie yra standūs ir nuolatiniai — tačiau jų negalima nei perkelti, nei sandėliuoti. Drop stitch paaukoja dalį šio pastovumo mainais už visišką perkeliamumą. Daugumai šeimų šiuolaikiniai drop-stitch baseinai esant 5 – 6 PSI slėgiui yra palyginamai standūs plaukiojimui ir žaidimams, be jokios montavimo naštos.</p>
 
-  <h2>How OLagoon Uses Drop Stitch</h2>
-  <p>OLagoon uses a 1,680 DTEX drop-stitch core across its pool lineup, with 16,000 threads per square metre and a reinforced PVC outer laminate. Pools operate at a 5–6 PSI working pressure with pressure relief valves that vent automatically at 6–9 PSI, and undergo a 24–48 hour pressure hold test before shipment. Seams are hot-air welded with triple-layer fusion, and pressure relief valves are standard across all models.</p>
+  <h2>Kaip OLagoon naudoja drop stitch</h2>
+  <p>OLagoon visuose baseinų modeliuose naudoja 1 680 DTEX drop-stitch branduolį su 16 000 siūlų kvadratiniam metrui ir sutvirtintu išoriniu PVC laminatu. Baseinai veikia esant 5–6 PSI darbiniam slėgiui su slėgio atlaisvinimo vožtuvais, kurie automatiškai atsidaro esant 6–9 PSI, o prieš siunčiant atliekamas 24–48 valandų slėgio išlaikymo bandymas. Siūlės suvirinamos karštu oru su trigubu sluoksnių lydymu, o slėgio atlaisvinimo vožtuvai yra standartiniai visuose modeliuose.</p>
 
 cta:
-  title: 'Want to learn more about drop stitch?'
-  subtitle: 'Contact us for technical specifications and OEM inquiries.'
-  button_text: 'Contact sales'
+  title: 'Norite sužinoti daugiau apie drop stitch?'
+  subtitle: 'Susisiekite dėl techninių specifikacijų ir OEM užklausų.'
+  button_text: 'Susisiekite su pardavimais'
   button_link: /contact/

@@ -1,52 +1,52 @@
 meta:
-  title: 'Manufacturing Process — From Raw Material to Pool | {SITE}'
-  description: 'From raw material to backyard-ready pool: every step of the OLagoon manufacturing process under our control, from cutting and welding to testing.'
+  title: 'Gamybos procesas — nuo žaliavos iki baseino | {SITE}'
+  description: 'Nuo žaliavos iki kiemo baseino: kiekvienas OLagoon gamybos proceso žingsnis po mūsų kontrole — nuo pjaustymo ir suvirinimo iki bandymų.'
   keywords:
-    - 'pool manufacturing process'
-    - 'inflatable pools factory'
-    - 'inflatable pool production steps'
-    - 'pvc welding pool'
+    - 'baseinų gamybos procesas'
+    - 'pripučiamų baseinų gamykla'
+    - 'pripučiamų baseinų gamybos etapai'
+    - 'PVC baseinų suvirinimas'
 hero:
-  tagline: Process
-  title: Manufacturing Process
-  subtitle: From raw material to backyard-ready pool — every step under our control
-  back_label: Back to Factory
+  tagline: Procesas
+  title: Gamybos procesas
+  subtitle: Nuo žaliavos iki kiemo baseino — kiekvienas žingsnis po mūsų kontrole
+  back_label: Atgal į gamyklą
   back_link: /factory/
 
-intro: Unlike brands that outsource production to third-party factories, OLagoon owns and operates its entire manufacturing chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom requirements, and deliver consistent product quality batch after batch. Here is how a pool is built in our facility.
+intro: Skirtingai nei prekės ženklai, perkančios gamybą iš trečiųjų šalių gamyklų, OLagoon pati valdo ir eksploatuoja visą savo gamybos grandinę. Tokia vertikali integracija leidžia mums palaikyti griežtą kokybės kontrolę kiekvienoje stadijoje, greitai reaguoti į individualius reikalavimus ir užtikrinti pastovią produkto kokybę partija po partijos. Štai kaip mūsų įmonėje gaminamas baseinas.
 
 steps:
   - step: '01'
-    title: Material Receipt & Inspection
-    description: Every incoming batch of PVC fabric, drop-stitch material, EVA foam, and hardware is inspected against specification. Fabric samples are tested for tensile strength, thickness uniformity, and UV resistance before release to production. Non-conforming materials are quarantined and returned.
-    duration: 1–2 days
+    title: Medžiagų gavimas ir patikra
+    description: Kiekviena įeinanti PVC audinio, drop-stitch medžiagos, EVA putplasčio ir furnitūros partija tikrinama pagal specifikaciją. Audinių mėginiai prieš paleidimą į gamybą bandomi dėl tempiamojo stiprio, storio tolygumo ir UV atsparumo. Neatitinkančios medžiagos izoliuojamos ir grąžinamos.
+    duration: 1–2 dienos
   - step: '02'
-    title: Automatic PVC Cutting
-    description: Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by pool model and chamber, then bundled for transfer to the welding workshop.
-    duration: 2–4 hours per pool kit
+    title: Automatinis PVC pjaustymas
+    description: Patvirtinti audiniai klojami ant automatinės CNC pjaustymo mašinos ir pjaunami mažesniu nei milimetro tikslumu. Kompiuterinis išdėstymo optimizavimas išdėsto segmentus taip, kad atliekos būtų minimalios — paprastai mažiau nei 5 %. Išpjaustyti segmentai žymimi pagal baseino modelį ir kamerą, tada suskirstomi rinkiniais ir perkeliami į suvirinimo cechą.
+    duration: 2–4 val. vienam baseino rinkiniui
   - step: '03'
-    title: Chamber Heat Sealing & Welding
-    description: Panels are tacked and bonded using heat sealing machines with hot-air welding at controlled temperatures of 200–300 °C. Main seams are reinforced with RF dielectric welding for airtight, high-strength joints. Completed chambers are inflated to 1.5× working pressure for 30-minute air-retention validation.
-    duration: 1–2 days per pool
+    title: Kamerų terminis sandarinimas ir suvirinimas
+    description: Segmentai preliminariai tvirtinami ir sukibdomi terminio sandarinimo mašinomis su karšto oro suvirinimu esant kontroliuojamai 200–300 °C temperatūrai. Pagrindinės siūlės sutvirtinamos radijo dažnio dielektriniu suvirinimu — gaunamos oro nepralaidžios, didelio stiprio jungtys. Baigtos kameros pripučiamos iki 1,5 karto didesnio darbinio slėgio 30 minučių oro sulaikymo patikrai.
+    duration: 1–2 dienos vienam baseinui
   - step: '04'
-    title: Pool Printing & Decoration
-    description: Pool wall graphics are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and sealed for UV and abrasion resistance.
-    duration: 1–2 days
+    title: Baseino spausdinimas ir dekoravimas
+    description: Baseino sienų grafika dengiama skaitmeniniu spausdinimu — visaspalvei fotokokybės grafikai, o logotipams ir pasikartojantiems raštams naudojama šilkografija. Atspaudai kietinami ir padengiami apsauga UV atsparumui ir atsparumui dilimui.
+    duration: 1–2 dienos
   - step: '05'
-    title: Final Assembly & Fitting
-    description: Pools are fitted on the assembly line with valves, fittings, and accessories. Each unit follows a 100-point assembly checklist with mandatory sign-off at each stage.
-    duration: 2–4 days
+    title: Galutinis surinkimas ir įrengimas
+    description: Baseinuose surinkimo linijoje montuojami vožtuvai, jungtys ir priedai. Kiekvienas vienetas seka 100 punktų surinkimo kontrolinį sąrašą su privalomu patvirtinimu kiekvienoje stadijoje.
+    duration: 2–4 dienos
   - step: '06'
-    title: Quality Testing & Inspection
-    description: 'Every completed pool undergoes mandatory quality gate: chamber air-retention test, hardware function check, fastener torque verification, and cosmetic inspection. Custom and prototype builds also receive full-water trials covering stability and structural integrity.'
-    duration: 1–2 days
+    title: Kokybės bandymai ir patikra
+    description: 'Kiekvienas baigtas baseinas praeina privalomus kokybės vartus: kamerų oro sulaikymo bandymą, furnitūros veikimo patikrą, tvirtinimo detalių sukimo momento patikrinimą ir išvaizdos inspekciją. Individualūs ir prototipiniai gaminiai taip pat atlaiko pilnus vandens bandymus, apimančius stabilumą ir konstrukcinį vientisumą.'
+    duration: 1–2 dienos
   - step: '07'
-    title: Packing & Shipping
-    description: Pools are deflated, folded per procedure, packed in heavy-duty woven bags or plywood crates, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.
-    duration: 1 day
+    title: Pakavimas ir siuntimas
+    description: Baseinai išleidžiamas oras, jie sulankstomi pagal procedūrą, supakuojami į patvarius audinius maišus arba fanerines dėžes ir pakraunami siuntimui. Kiekviena pakuotė pažymima modeliu, serijiniu numeriu ir paskirties vieta. Mes koordinuojamės su ekspeditoriais dėl FCL ir LCL konteinerių siuntimų į visą pasaulį.
+    duration: 1 diena
 
 cta:
-  title: See our equipment and machinery
-  desc: Explore the industrial-grade equipment behind every OLagoon pool.
-  label: View equipment →
+  title: Peržiūrėkite mūsų įrangą ir mašinas
+  desc: Susipažinkite su pramoninės klasės įranga, gaminančia kiekvieną OLagoon baseiną.
+  label: Žiūrėti įrangą →
   link: /factory/equipment/

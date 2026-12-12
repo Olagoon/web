@@ -1,68 +1,68 @@
 meta:
-  title: 'Certifications — CE, ISO 9001 & Compliance | {SITE}'
-  description: 'OLagoon quality certifications: CE (EN 16582-1/-3), ISO 9001:2015, BSCI. Compliance and safety for an inflatable pool manufacturer.'
+  title: 'Sertifikatai — CE, ISO 9001 ir atitiktis | {SITE}'
+  description: 'OLagoon kokybės sertifikavimas: CE (EN 16582-1/-3), ISO 9001:2015, BSCI. Atitiktis ir sauga pripučiamų baseinų gamintojui.'
   keywords:
-    - 'ce certification pool'
-    - 'iso 9001 pool'
-    - 'pool compliance'
-    - 'inflatable pool certification'
+    - 'CE sertifikavimas baseinams'
+    - 'ISO 9001 baseinai'
+    - 'baseinų atitiktis'
+    - 'pripučiamų baseinų sertifikavimas'
 hero:
-  tagline: Certifications & Standards
-  title: 'Quality Certifications<br />& Compliance Standards'
-  subtitle: 'OLagoon pool manufacturing is certified to international pool safety standards, quality management systems, and environmental regulations — CE, ISO 9001, UKCA, BSCI, and REACH.'
+  tagline: Sertifikatai ir standartai
+  title: 'Kokybės sertifikavimas<br />ir atitikties standartai'
+  subtitle: 'OLagoon baseinų gamyba yra sertifikuota pagal tarptautinius baseinų saugos standartus, kokybės vadybos sistemas ir aplinkosaugos reglamentus — CE, ISO 9001, UKCA, BSCI ir REACH.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-    alt: OLagoon quality certifications and compliance documentation
+    alt: OLagoon kokybės sertifikatai ir atitikties dokumentacija
 content_certifications:
-  tagline: Our Certifications
-  title: 'Certified Quality,<br />Globally Recognized'
-  subtitle: 'Every OLagoon product is backed by certifications that demonstrate our commitment to quality, safety, and environmental responsibility.'
+  tagline: Mūsų sertifikatai
+  title: 'Sertifikuota kokybė,<br />pripažinta visame pasaulyje'
+  subtitle: 'Kiekvieną OLagoon produktą patvirtina sertifikatai, rodantys mūsų įsipareigojimą kokybei, saugai ir aplinkosauginei atsakomybei.'
   items:
-    - title: 'CE Certified'
-      description: 'All OLagoon products comply with European CE marking requirements for residential swimming pools, ensuring safety, health, and environmental protection standards are met.'
+    - title: 'CE sertifikavimas'
+      description: 'Visi OLagoon produktai atitinka Europos CE ženklinimo reikalavimus gyvenamųjų namų baseinams, užtikrinant saugos, sveikatos ir aplinkos apsaugos standartų laikymąsi.'
       icon: tabler:certificate
     - title: 'ISO 9001:2015'
-      description: 'Our quality management system is ISO 9001:2015 certified, covering design, manufacturing, and distribution of inflatable pools and accessories.'
+      description: 'Mūsų kokybės vadybos sistema yra ISO 9001:2015 sertifikuota, apimanti pripučiamų baseinų ir priedų dizainą, gamybą ir platinimą.'
       icon: tabler:clipboard-check
-    - title: 'UKCA Marked'
-      description: 'Products sold in the UK market carry UKCA marking, confirming compliance with UK regulations for residential swimming pools and related products.'
+    - title: 'UKCA ženklinimas'
+      description: 'Produktai, parduodami JK rinkoje, turi UKCA ženklinimą, patvirtinantį atitiktį Jungtinės Karalystės reglamentams dėl gyvenamųjų namų baseinų ir susijusių produktų.'
       icon: tabler:shield
-    - title: 'BSCI Compliant'
-      description: 'OLagoon is BSCI (Business Social Compliance Initiative) audited, demonstrating ethical manufacturing practices, fair labor conditions, and supply chain responsibility.'
+    - title: 'BSCI atitiktis'
+      description: 'OLagoon yra BSCI (Business Social Compliance Initiative) audituota, rodanti etišką gamybą, sąžiningas darbo sąlygas ir tiekimo grandinės atsakomybę.'
       icon: tabler:heart-handshake
-    - title: 'REACH Compliant'
-      description: 'All materials used in OLagoon products comply with EU REACH regulations for chemical safety, ensuring no restricted substances in our PVC, EVA, or components.'
+    - title: 'REACH atitiktis'
+      description: 'Visos medžiagos, naudojamos OLagoon produktuose, atitinka ES REACH reglamentus dėl cheminės saugos, užtikrinant, kad mūsų PVC, EVA ar komponentuose nėra ribojamų medžiagų.'
       icon: tabler:flask
-    - title: 'Material Testing'
-      description: 'Fabrics are tested for tensile strength, tear resistance, UV degradation, and cold-crack performance. Every production batch is sampled and verified.'
+    - title: 'Medžiagų bandymai'
+      description: 'Audiniai bandomi dėl tempimo stiprio, atsparumo plyšimui, UV degradacijos ir atsparumo šalčio įtrūkimams. Kiekviena gamybos partija atrenkama ir tikrinama.'
       icon: tabler:test-pipe
 content_factory:
-  tagline: Factory Standards
-  title: 'Manufacturing Excellence<br />— Built to Specification'
-  subtitle: 'Our 12,000 m² facility operates under strict quality control protocols at every stage of production.'
+  tagline: Gamyklos standartai
+  title: 'Gamybos meistriškumas<br />— pagal specifikaciją'
+  subtitle: 'Mūsų 12 000 m² įmonė veikia pagal griežtos kokybės kontrolės protokolus kiekvienoje gamybos stadijoje.'
   list:
-    - 'Incoming Material Inspection: All raw materials — PVC fabric, EVA foam, adhesives, hardware — are tested against specifications before entering production.'
-    - 'In-Process Quality Control: Every production stage has documented QC checkpoints. Weld strength, seam alignment, valve installation, and fitting torque are verified inline.'
-    - 'Pressure Testing: Every inflatable chamber is pressure-tested at full rated pressure for 24–48 hours. Pressure drop must stay below 5% for a passing grade.'
-    - 'Final Inspection: Completed products are inspected for dimensional accuracy, cosmetic finish, accessory completeness, and packaging integrity before shipping.'
-    - 'Batch Traceability: Every product carries a serial number linked to production batch records, enabling full traceability from raw material to finished goods.'
+    - 'Įeinančių medžiagų patikra: Visos žaliavos — PVC audinys, EVA putos, klijai, furnitūra — bandomos pagal specifikacijas prieš patekdamos į gamybą.'
+    - 'Gamybos proceso kokybės kontrolė: Kiekviena gamybos stadija turi dokumentuotus QC kontrolinius taškus. Suvirinimo stipris, siūlių suderinimas, vožtuvų montavimas ir jungčių sukimo momentas tikrinami tiesiogiai linijoje.'
+    - 'Slėgio bandymai: Kiekviena pripučiama kamera bandoma slėgiu pilnu darbiniu slėgiu 24–48 valandas. Slėgio sumažėjimas turi likti žemiau 5 %, kad bandymas būtų įskaitomas.'
+    - 'Galutinė patikra: Baigti produktai prieš siunčiant apžiūrimi dėl matmenų tikslumo, išvaizdos apdailos, priedų užbaigtumo ir pakuotės vientisumo.'
+    - 'Partijų atsekamumas: Kiekvienas produktas turi serijinį numerį, susietą su gamybos partijos įrašais, užtikrinantį visapusį atsekamumą nuo žaliavos iki baigtų gaminių.'
 content_safety:
-  tagline: Pool Safety Standards
-  title: 'Safety First<br />— Designed for Reliable Operation'
-  subtitle: 'OLagoon products are designed and tested to meet international pool safety standards for residential and commercial use.'
+  tagline: Baseinų saugos standartai
+  title: 'Sauguma pirmiausia<br />— sukurtas patikimam veikimui'
+  subtitle: 'OLagoon produktai yra suprojektuoti ir išbandyti pagal tarptautinius baseinų saugos standartus namų ir komerciniam naudojimui.'
   items:
     - title: 'EN 16582-1 / EN 16582-3'
-      description: 'Inflatable pools comply with EN 16582-1 and EN 16582-3 standards for construction, stability, safety, and load capacity.'
+      description: 'Pripučiami baseinai atitinka EN 16582-1 ir EN 16582-3 standartus, skirtus konstrukcijai, stabilumui, saugai ir keliamajai galiai.'
       icon: tabler:shield-check
-    - title: 'US Standards Compliance'
-      description: 'Pools for the US market meet ASTM F2666-26 and ANSI/PHTA/ICC-4 (2025) requirements for residential above-ground swimming pools.'
+    - title: 'JAV standartų atitiktis'
+      description: 'JAV rinkai skirti baseinai atitinka ASTM F2666-26 ir ANSI/PHTA/ICC-4 (2025) reikalavimus gyvenamųjų namų antžeminiams baseinams.'
       icon: tabler:certificate
 cta:
-  title: 'Need certified products for your project?'
-  subtitle: 'Contact our team to discuss certification requirements, documentation, and compliance for your market.'
+  title: 'Reikia sertifikuotų produktų jūsų projektui?'
+  subtitle: 'Susisiekite su mūsų komanda, kad aptartumėte sertifikavimo reikalavimus, dokumentaciją ir atitiktį jūsų rinkai.'
   actions:
     - variant: primary
-      text: Request certification docs
+      text: Užklausti sertifikavimo dokumentų
       href: /contact/
-    - text: View our quality page
+    - text: Peržiūrėti mūsų kokybės puslapį
       href: /quality/

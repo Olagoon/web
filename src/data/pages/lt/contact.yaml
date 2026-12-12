@@ -1,95 +1,95 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'Kontaktai — partnerystės ir produktų užklausos | {SITE}'
+  description: 'Susisiekite su OLagoon dėl partnerystės, bendro prekės ženklo ir nuosavo prekės ženklo užklausų arba profesionalių flotilių. Pripučiamų baseinų prekės ženklas — atsakome per 2 darbo dienas.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'baseinų platintojo pasiūlymas'
+    - 'profesionalus baseinų tiekėjas'
+    - 'susisiekti su baseinų gamintoju'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: Kontaktai
+  title: SUSISIEKITE SU MUMIS
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: Atsiųskite mums žinutę
+  subtitle: Dėl pasiūlymų, techninių klausimų ar partnerystės užklausų parašykite mums. Atsakome per vieną darbo dieną.
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: Siųsti užklausą → Gauti pasiūlymą
+  success_message: Dėkojame! Jūsų žinutė atsidūrė mūsų gautųjų dėžutėje. Atsakysime per vieną darbo dieną.
+  error_message: Išsiunčiant žinutę įvyko klaida. Bandykite dar kartą arba rašykite mums tiesiogiai el. paštu.
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'Apsauga nuo šlamšto: išspręskite šį uždavinį'
   fields:
     - name: country
-      label: Country
+      label: Šalis
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: Numatomas užsakymo kiekis
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: Pasirinkite numatomą kiekį...
         - value: sample
-          label: Samples / Prototypes only
+          label: Tik pavyzdžiai / prototipai
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 vnt. (pavyzdžiai / bandomasis)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 vnt.
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 vnt.
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ vnt. (kainos pagal kiekį)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: Reikalinga individualizacija?
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: Pasirinkite individualizacijos tipą...
         - value: none
-          label: Standard product (no customization)
+          label: Standartinis produktas (be individualizacijos)
         - value: logo
-          label: Custom Logo / Branding only
+          label: Tik individualus logotipas / prekės ženklas
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: Pilnas bendras prekės ženklas (dydis, spalva, grafika, pakuotė)
         - value: consultation
-          label: Not sure — need consultation
+          label: Nesu tikras — reikia konsultacijos
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: Dominančios produktų kategorijos
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: Pasirinkite produktų kategoriją...
         - value: all
-          label: All products / Full catalog
+          label: Visi produktai / Visas katalogas
         - value: pool
-          label: pools / inflatable pool
+          label: baseinai / pripučiamas baseinas
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: Baseinų priedai ir atsarginės dalys
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: Priedai (siurbliai, irklai, maišai)
       step: 1
     - name: firstName
-      label: First Name
+      label: Vardas
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: Pavardė
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: Įmonės pavadinimas
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: El. paštas
       row: 3
       type: email
       step: 2
@@ -100,47 +100,47 @@ contact_form:
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: Adresas
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: Pašto kodas
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: Tema
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: Žinutė
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: Kiti būdai susisiekti su mumis
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: Pardavimų užklausos
+      description: Pasiūlymai, konfigūracijos, dealerių paraiškos ir didmeniniai užsakymai.
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: Techninis palaikymas
+      description: Garantija, remontas, atsarginės dalys ir eksploatavimo klausimai.
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: Žiniasklaida ir partnerystės
+      description: Medijų rinkiniai, rėmimas ir pramonės bendradarbiavimas.
       icon: tabler:news
-    - title: Phone
+    - title: Telefonas
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: El. paštas
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
+    - title: Būstinė
       description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
+  title: Mūsų vieta
+  subtitle: Aplankykite mus mūsų būstinėje
   address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
   zoom: 15
