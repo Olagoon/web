@@ -1,68 +1,68 @@
 meta:
-  title: 'Quality Lab — Testing & Quality Assurance | {SITE}'
-  description: 'Independent quality lab with ISO 9001 processes at OLagoon: every unit tested before shipment to guarantee inflatable pools quality.'
+  title: 'Kvalitetslaboratorium — testing og kvalitetssikring | {SITE}'
+  description: 'Uavhengig kvalitetslaboratorium med ISO 9001-prosesser hos OLagoon: hver enhet testes før forsendelse for å garantere kvaliteten på oppblåsbare bassenger.'
   keywords:
-    - 'pool quality control'
-    - 'inflatable pool testing lab'
-    - 'iso 9001 pool factory'
-    - 'inflatable pools quality'
+    - 'bassengkvalitetskontroll'
+    - 'testlaboratorium for oppblåsbare bassenger'
+    - 'iso 9001 bassengfabrikk'
+    - 'kvalitet på oppblåsbare bassenger'
 hero:
-  tagline: Quality Control Laboratory
-  title: Testing Laboratory & Quality Assurance
-  subtitle: Independent quality lab with ISO 9001 processes — every unit tested before shipment
+  tagline: Kvalitetskontrollaboratorium
+  title: Testlaboratorium og kvalitetssikring
+  subtitle: Uavhengig kvalitetslaboratorium med ISO 9001-prosesser — hver enhet testes før forsendelse
 
-intro: OLagoon operates a dedicated quality control laboratory that operates independently from production. Every batch of raw material and every finished pool passes through documented inspection protocols before release. Our QC team reports directly to management, ensuring impartial quality decisions.
+intro: OLagoon driver et dedikert kvalitetskontrollaboratorium som arbeider uavhengig av produksjonen. Hver batch råmateriale og hvert ferdige basseng går gjennom dokumenterte inspeksjonsprotokoller før frigivelse. QC-teamet vårt rapporterer direkte til ledelsen, noe som sikrer upartiske kvalitetsbeslutninger.
 
 highlights:
   - value: 100%
-    label: Units pressure-tested
-    detail: Every chamber, every pool
-  - value: 24–48 h
-    label: Air retention test duration
-    detail: At full rated pressure
+    label: Enheter trykktestet
+    detail: Hvert kammer, hvert basseng
+  - value: 24–48 t
+    label: Varighet på lufttetthetstesten
+    detail: Ved fullt nominert trykk
   - value: '&lt;5%'
-    label: Max allowed pressure drop
-    detail: Over the 24–48 hour hold period
+    label: Maks. tillatt trykkfall
+    detail: Over 24–48-timersperioden
   - value: AQL 2.5
-    label: Major defect threshold
-    detail: Per ISO 2859 sampling
+    label: Grenseverdi for store feil
+    detail: Etter ISO 2859-prøvetaking
 
 test_procedures:
-  - title: Raw Material Inspection
-    description: Every incoming batch of PVC, drop-stitch fabric, and hardware is tested before acceptance. Tensile strength (ASTM D751), tear resistance (ISO 4674), and UV resistance are verified. Non-conforming materials are quarantined and returned.
+  - title: Kontroll av råmaterialer
+    description: Hver innkommende batch med PVC, drop-stitch-stoff og beslag testes før aksept. Strekkfasthet (ASTM D751), rivemotstand (ISO 4674) og UV-motstand verifiseres. Materialer som ikke lever opp til spesifikasjonen, settes i karantene og returneres.
     standards:
-      - ASTM D751 (tensile)
-      - ISO 4674 (tear)
+      - ASTM D751 (strekk)
+      - ISO 4674 (riving)
       - ISO 4892 (UV)
-  - title: In-Process QC Checkpoints
-    description: Production operators perform self-inspection at each stage. QC auditors conduct random sampling throughout the shift. Weld peel tests are performed every 50 units. Dimensional checks happen every 20th panel.
+  - title: QC-kontrollpunkter under prosessen
+    description: Produksjonsoperatører utfører selvinspeksjon på hvert trinn. QC-revisorer tar stikkprøver gjennom hele skiftet. Skrelletest av sveiser utføres for hver 50. enhet. Dimensjonskontroll skjer for hvert 20. panel.
     standards:
-      - ASTM D751 (peel)
-      - Internal 100-point checklist
-      - ISO 2859 sampling
-  - title: 24–48 Hour Air Retention Test
-    description: Every wall chamber is inflated to its full rated pressure and held for 24–48 hours. Pressure sensors log continuously with temperature compensation. Any chamber exceeding 5% pressure drop triggers automatic batch re-inspection.
+      - ASTM D751 (skrelletest)
+      - Intern sjekkliste med 100 punkter
+      - ISO 2859-prøvetaking
+  - title: 24–48 timers lufttetthetstest
+    description: Hvert veggkammer blåses opp til sitt fulle nominerte trykk og holdes i 24–48 timer. Trykksensorer logger fortløpende med temperaturkompensasjon. Ethvert kammer som overskrider 5 % trykkfall, utløser automatisk ny inspeksjon av batchen.
     standards:
       - EN 16582-1
       - EN 16582-3
-  - title: Load & Balance Testing
-    description: Completed pools are tested at maximum rated capacity for stability and rigidity. Each pool undergoes water testing before final inspection approval.
+  - title: Belastnings- og balansetesting
+    description: Ferdige bassenger testes ved maksimal nominert kapasitet for stabilitet og stivhet. Hvert basseng gjennomgår vanntest før den endelige inspeksjonen godkjennes.
     standards:
       - EN 16582-3
       - ASTM F2666-26
 
 equipment:
-  - name: Universal Testing Machine (tensile)
-    spec: 5 kN, ASTM D751 compliant
-  - name: Pressure Decay Tester
-    spec: Multi-channel, 0–50 psi, datalogging
-  - name: UV Weathering Chamber
-    spec: ISO 4892, 1,000 h cycles
-  - name: Thickness Gauge (digital)
-    spec: 0.01 mm resolution
-  - name: Peel Tester (weld)
-    spec: Motorized, 50 N capacity
-  - name: Temperature Chamber
-    spec: -40 °C to +100 °C
-  - name: Leak Detection Tank
-    spec: 6 m × 2 m, illuminated
+  - name: Universell testmaskin (strekk)
+    spec: 5 kN, ASTM D751-samsvarende
+  - name: Trykkfallstester
+    spec: Flerkanals, 0–50 psi, datalogging
+  - name: UV-væringskammer
+    spec: ISO 4892, 1 000 t-sykluser
+  - name: Tykkelsesmåler (digital)
+    spec: 0,01 mm oppløsning
+  - name: Skrelletestmaskin (sveising)
+    spec: Motorisert, 50 N kapasitet
+  - name: Temperaturskap
+    spec: -40 °C til +100 °C
+  - name: Lekkasjesøkings-tank
+    spec: 6 m × 2 m, belyst

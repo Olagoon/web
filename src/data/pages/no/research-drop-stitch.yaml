@@ -1,68 +1,68 @@
 meta:
-  title: 'How Drop Stitch Works — The Engineering Behind Inflatable Rigid Cores | {SITE}'
-  description: 'Deep dive into drop stitch technology: how thousands of internal threads turn flexible PVC into a rigid, high-pressure core. Construction methods, materials, quality indicators, and applications across the OLagoon pool lineup.'
-back_text: 'Back to Research'
+  title: 'Slik fungerer drop-stitch — engineeringen bak oppblåsbare stive kjerner | {SITE}'
+  description: 'Dybdegående gjennomgang av drop-stitch-teknologien: hvordan titusenvis av interne tråder forvandler fleksibelt PVC til en stiv kjerne med høyt trykk. Konstruksjonsmetoder, materialer, kvalitetsindikatorer og anvendelser på tvers av OLagoons bassengprogram.'
+back_text: 'Tilbake til Research'
 
 hero:
-  tagline: 'Technology'
-  title: 'How Drop Stitch Works — The Engineering Behind Inflatable Rigid Cores'
-  subtitle: '8 min read'
+  tagline: 'Teknologi'
+  title: 'Slik fungerer drop-stitch — engineeringen bak oppblåsbare stive kjerner'
+  subtitle: '8 min lesing'
 
 content_html: |
-  <h2>What Is Drop Stitch?</h2>
-  <p>Drop stitch (also called "drop-stitch fabric" or "drop-stitch core") is a construction method in which thousands of individual polyester threads connect the top and bottom layers of a fabric shell. When the shell is inflated, these threads act as internal tension members — they prevent the top and bottom panels from bulging outward into a round shape, forcing the panel to remain flat and rigid.</p>
-  <p>The result is a lightweight, portable structure that can withstand 5 – 6 PSI of internal pressure — comparable to the rigidity of a hard-walled pool but fully deflatable for storage and transport.</p>
+  <h2>Hva er drop-stitch?</h2>
+  <p>Drop-stitch (også kalt «drop-stitch-stoff» eller «drop-stitch-kjerne») er en konstruksjonsmetode hvor titusenvis av enkeltstående polyestertråder forbinder topp- og bunnlaget i et stoffskall. Når skallet blåses opp, fungerer trådene som interne strekkraft-medlemmer — de forhindrer at topp- og bunnpanelene buler utover til en rund form, og tvinger panelet til å forbli flatt og stivt.</p>
+  <p>Resultatet er en lett konstruksjon som kan flyttes og som tåler 5 – 6 PSI internt trykk — sammenlignbart med stivheten i et basseng med harde vegger, men fullt tømmbart for oppbevaring og transport.</p>
 
-  <h2>How It Works: The Physics</h2>
-  <p>In a conventional inflatable structure (like a balloon or an air mattress), the internal air pressure pushes equally in all directions. Without internal restraint, the structure becomes cylindrical or spherical. Drop stitch solves this by introducing tensile reinforcement:</p>
+  <h2>Slik virker det: fysikken</h2>
+  <p>I en konvensjonell oppblåsbar konstruksjon (som en ballong eller en luftmadras) trykker den interne luften like mye i alle retninger. Uten intern begrensning blir konstruksjonen sylindrisk eller kuleformet. Drop-stitch løser dette ved å innføre strekkforsterkning:</p>
   <ul>
-    <li>Thousands of threads connect the top and bottom fabric layers</li>
-    <li>When inflated, the air pressure tries to push the top and bottom apart</li>
-    <li>The threads resist this separation, transferring the load into tension along the thread axis</li>
-    <li>The result is a flat, rigid panel that resists bending</li>
+    <li>Titusenvis av tråder forbinder stoffets topp- og bunnlag</li>
+    <li>Ved oppblåsing prøver lufttrykket å skille topp og bunn ad</li>
+    <li>Trådene motstår denne adskillelsen og overfører lasten til strekk langs trådens akse</li>
+    <li>Resultatet er et flatt, stivt panel som motstår bøyning</li>
   </ul>
-  <p>The thread density (typically 12,000 – 16,000 threads per square metre) determines the maximum pressure the panel can withstand. Higher density = higher pressure capacity = greater rigidity.</p>
+  <p>Trådtettheten (typisk 12 000 – 16 000 tråder per kvadratmeter) bestemmer det maksimale trykket panelet tåler. Høyere tetthet = høyere trykkapasitet = større stivhet.</p>
 
-  <h2>Construction Process</h2>
+  <h2>Konstruksjonsprosess</h2>
   <ol>
-    <li><strong>Weaving:</strong> Polyester threads are woven simultaneously into two separate layers of base fabric (typically 1,100 DTEX or 1,680 DTEX PVC-coated polyester). The threads are loop-woven between the layers at a 90&deg; angle.</li>
-    <li><strong>Coating:</strong> The woven base fabric is coated with PVC (or occasionally TPU) using a knife-coating or calendar-coating process. This seals the threads and creates the air-tight membrane.</li>
-    <li><strong>Layer bonding:</strong> The drop-stitch core is bonded to outer laminated layers (typically 0.9 mm or 1.2 mm PVC) using heat lamination or adhesive.</li>
-    <li><strong>Welding:</strong> Seam bands are welded along the edges using hot air welding, RF welding, or high-frequency welding to create the side walls of the pool.</li>
-    <li><strong>Valve installation:</strong> Boston valves or Halkey-Roberts valves are installed, typically with a pressure relief mechanism to prevent over-inflation.</li>
+    <li><strong>Veving:</strong> Polyestertråder veves samtidig inn i to separate lag basisstoff (typisk 1 100 DTEX eller 1 680 DTEX PVC-belagt polyester). Trådene veves i løkker mellom lagene i en 90&deg; vinkel.</li>
+    <li><strong>Belegg:</strong> Det vevde basisstoffet belegges med PVC (eller i sjeldne tilfeller TPU) via en rakelbelegg- eller kalenderbeleggprosess. Dette forsegler trådene og skaper den lufttette membranen.</li>
+    <li><strong>Lagsammenføyning:</strong> Drop-stitch-kjernen limes sammen med ytre laminatlag (typisk 0,9 mm eller 1,2 mm PVC) ved hjelp av varmelaminering eller lim.</li>
+    <li><strong>Sveising:</strong> Sømbånd sveises langs kantene med varmluftsveising, RF-sveising eller høyfrekvenssveising for å danne bassengets sidevegger.</li>
+    <li><strong>Ventilmontering:</strong> Boston-ventiler eller Halkey-Roberts-ventiler monteres, typisk med en overtrykksventil som forhindrer overoppblåsing.</li>
   </ol>
 
-  <h2>Key Quality Indicators</h2>
+  <h2>Viktigste kvalitetsindikatorer</h2>
   <table class="w-full text-sm border-collapse">
     <thead>
       <tr class="bg-gray-100">
         <th class="p-3 text-left font-semibold text-gray-900 border">Parameter</th>
-        <th class="p-3 text-left font-semibold text-gray-900 border">Entry Level</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Basisnivå</th>
         <th class="p-3 text-left font-semibold text-gray-900 border">Premium</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td class="p-3 border">Thread density</td><td class="p-3 border">12,000 threads / m²</td><td class="p-3 border">16,000 threads / m²</td></tr>
-      <tr><td class="p-3 border">Base fabric</td><td class="p-3 border">1,100 DTEX</td><td class="p-3 border">1,680 DTEX</td></tr>
-      <tr><td class="p-3 border">PVC thickness</td><td class="p-3 border">0.6 – 0.9 mm</td><td class="p-3 border">1.0 – 1.2 mm</td></tr>
-      <tr><td class="p-3 border">Seam construction</td><td class="p-3 border">Folded &amp; glued</td><td class="p-3 border">Welded &amp; fusion-bonded</td></tr>
+      <tr><td class="p-3 border">Trådtetthet</td><td class="p-3 border">12 000 tråder / m²</td><td class="p-3 border">16 000 tråder / m²</td></tr>
+      <tr><td class="p-3 border">Basisstoff</td><td class="p-3 border">1 100 DTEX</td><td class="p-3 border">1 680 DTEX</td></tr>
+      <tr><td class="p-3 border">PVC-tykkelse</td><td class="p-3 border">0,6 – 0,9 mm</td><td class="p-3 border">1,0 – 1,2 mm</td></tr>
+      <tr><td class="p-3 border">Sømkonstruksjon</td><td class="p-3 border">Brettet og limt</td><td class="p-3 border">Sveist og fusjonssammenføyd</td></tr>
     </tbody>
   </table>
 
-  <h2>Applications</h2>
+  <h2>Anvendelser</h2>
   <ul>
-    <li><strong>Pool walls &amp; floors:</strong> 15 – 20 cm thickness, 5 – 6 PSI operating pressure, 12,000 – 16,000 threads/m²</li>
-    <li><strong>Hot tub shells:</strong> Lower-pressure drop stitch for comfortable seating walls with flat faces</li>
+    <li><strong>Bassengvegger og gulv:</strong> 15 – 20 cm tykkelse, 5 – 6 PSI driftstrykk, 12 000 – 16 000 tråder/m²</li>
+    <li><strong>Spabad-skall:</strong> Drop-stitch med lavere trykk til behagelige sittevegger med flate flater</li>
   </ul>
 
-  <h2>Drop Stitch vs. Rigid-Frame Pools</h2>
-  <p>Steel-frame and hard-sided pools use rigid walls with foam or steel reinforcement. They are stiff and permanent — but they cannot be moved or stored. Drop stitch trades some of that permanence for full portability. For most families, modern drop-stitch pools at 5 – 6 PSI are comparably rigid for swimming and play, with none of the installation burden.</p>
+  <h2>Drop-stitch vs. bassenger med stiv ramme</h2>
+  <p>Stålramme-bassenger og bassenger med harde sider bruker stive vegger med skum- eller stålforsterkning. De er stive og permanente — men de kan ikke flyttes eller oppbevares. Drop-stitch bytter en del av den permanentheten mot full flyttbarhet. For de fleste familier er moderne drop-stitch-bassenger ved 5 – 6 PSI tilsvarende stive til svømming og lek — uten installasjonsbyrden.</p>
 
-  <h2>How OLagoon Uses Drop Stitch</h2>
-  <p>OLagoon uses a 1,680 DTEX drop-stitch core across its pool lineup, with 16,000 threads per square metre and a reinforced PVC outer laminate. Pools operate at a 5–6 PSI working pressure with pressure relief valves that vent automatically at 6–9 PSI, and undergo a 24–48 hour pressure hold test before shipment. Seams are hot-air welded with triple-layer fusion, and pressure relief valves are standard across all models.</p>
+  <h2>Slik bruker OLagoon drop-stitch</h2>
+  <p>OLagoon bruker en 1 680 DTEX drop-stitch-kjerne i hele bassengprogrammet, med 16 000 tråder per kvadratmeter og et forsterket PVC-yterlaminat. Bassengene arbeider ved et driftstrykk på 5–6 PSI med overtrykksventiler som åpner automatisk ved 6–9 PSI, og gjennomgår en 24–48 timers trykkhold-test før forsendelse. Sømmer er varmluftssveist med trelags fusjon, og overtrykksventiler er standard på alle modeller.</p>
 
 cta:
-  title: 'Want to learn more about drop stitch?'
-  subtitle: 'Contact us for technical specifications and OEM inquiries.'
-  button_text: 'Contact sales'
+  title: 'Vil du vite mer om drop-stitch?'
+  subtitle: 'Kontakt oss for tekniske spesifikasjoner og OEM-henvendelser.'
+  button_text: 'Kontakt salget'
   button_link: /contact/

@@ -1,63 +1,63 @@
 meta:
-  title: 'Business Solutions — A Pool Program for Every Business | {SITE}'
-  description: 'OLagoon business solutions: drop-stitch pool programs for resorts, swim schools, rentals, retail, distribution, and private labels. Professional inflatable pool manufacturer for B2B.'
+  title: 'Bedriftsløsninger — et bassengprogram for enhver virksomhet | {SITE}'
+  description: 'OLagoon bedriftsløsninger: drop-stitch-bassengprogrammer for resorter, svømmeskoler, utleie, detaljhandel, distribusjon og private labels. Profesjonell produsent av oppblåsbare bassenger for B2B.'
   keywords:
-    - 'pool business solutions'
-    - 'inflatable pool supplier'
-    - 'commercial inflatable pools'
-    - 'inflatable pool manufacturer'
+    - 'bassengløsninger for bedrifter'
+    - 'leverandør av oppblåsbare bassenger'
+    - 'kommersielle oppblåsbare bassenger'
+    - 'produsent av oppblåsbare bassenger'
 hero:
-  tagline: Business Solutions
-  title: 'Pool Solutions<br />For Every Business'
-  subtitle: 'From resorts to retail, rental operators to global distributors — OLagoon provides complete drop-stitch pool programs tailored to your business model.'
+  tagline: Bedriftsløsninger
+  title: 'Bassengløsninger<br />for enhver virksomhet'
+  subtitle: 'Fra resorter til detaljhandel, fra utleieoperatører til globale distributører — OLagoon leverer komplette drop-stitch-bassengprogrammer skreddersydd for din forretningsmodell.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools for business and professional applications
+    alt: OLagoon-bassenger for næringsliv og profesjonell bruk
 stats:
-  title: OLagoon at a Glance
+  title: OLagoon i oversikten
   stats:
-    - title: Years Experience
-      amount: Since 2012
-    - title: Custom Solutions
+    - title: Års erfaring
+      amount: Siden 2012
+    - title: Skreddersydde løsninger
       amount: 100+
-    - title: Markets Served
-      amount: '50+'
-    - title: Pools Delivered
-      amount: 15,000+
+    - title: Betjente markeder
+      amount: '+50'
+    - title: Leverte bassenger
+      amount: 15 000+
 features3_solutions:
-  tagline: Solutions By Business Type
-  title: 'Purpose-Built Pools<br />For Your Business'
+  tagline: Løsninger etter virksomhetstype
+  title: 'Bassenger bygget med et formål<br />for virksomheten din'
   isBeforeContent: false
   columns: 2
   items:
-    - title: Resorts & Hotels
-      description: 'Complete resort pool programs for hospitality properties — durable drop-stitch pools, custom branding, and staff training support.'
+    - title: Resorter og hoteller
+      description: 'Komplette resortbassengprogrammer for hospitality-virksomheter — holdbare drop-stitch-bassenger, custom-branding og støtte til opplæring av personalet.'
       icon: tabler:building
       link: /solutions/resorts-hotels/
-    - title: Swim Schools & Clubs
-      description: 'Shallow, controllable water for lessons and training — commercial-grade pools with supervised-program pricing.'
+    - title: Svømmeskoler og klubber
+      description: 'Grunt, kontrollerbart vann for undervisning og trening — kommersielle bassenger i industriell kvalitet med priser for oppsynsprogrammer.'
       icon: tabler:users
       link: /solutions/swim-school-pool-program/
-    - title: Rental & Events Operators
-      description: 'High-rotation pools engineered for repeated rentals. UV-resistant, quick-dry, compact — designed for the rental grind.'
+    - title: Utleie- og eventoperatører
+      description: 'Bassenger for høy omsetning, konstruert for gjentatt utleie. UV-bestandige, hurtigtørkende, kompakte — bygget for utleiehverdagen.'
       icon: tabler:currency-dollar
       link: /solutions/rental-operators/
-    - title: Retail Partners
-      description: 'Sell the fastest-growing inflatable pool brand in your market. Full product line, marketing materials, dropshipping, and competitive margins.'
+    - title: Detaljhandelspartnere
+      description: 'Selg det raskest voksende merket av oppblåsbare bassenger i markedet ditt. Komplett produktlinje, markedsføringsmateriell, dropshipping og konkurransekraftige marginer.'
       icon: tabler:shopping-cart
       link: /solutions/retail-partners/
-    - title: Distributors
-      description: 'Exclusive territories, complete product portfolio, dedicated account management. Join our global distribution network in 50+ countries.'
+    - title: Distributører
+      description: 'Eksklusive områder, komplett produktportefølje, dedikert kundeoppfølging. Bli en del av det globale distribusjonsnettverket vårt i over 50 land.'
       icon: tabler:world
       link: /solutions/distributors/
-    - title: Build Your Own Brand
-      description: 'End-to-end OEM/ODM pool manufacturing — design, prototyping, mass production, and logistics. Launch your brand with OLagoon.'
+    - title: Bygg ditt eget merke
+      description: 'Komplett OEM/ODM-bassengproduksjon — design, prototyper, serieproduksjon og logistikk. Lanser merket ditt med OLagoon.'
       icon: tabler:package
       link: /solutions/build-your-own-brand/
 cta:
-  title: 'Not sure which solution fits your needs?'
-  subtitle: 'Describe your application to our team and we will recommend the right configuration.'
+  title: 'Usikker på hvilken løsning som passer behovene dine?'
+  subtitle: 'Beskriv anvendelsen din for teamet vårt, og vi anbefaler riktig konfigurasjon.'
   actions:
     - variant: primary
-      text: Get a recommendation
+      text: Få en anbefaling
       href: /contact/

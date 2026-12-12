@@ -1,87 +1,82 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'Fabrikutstyr — kapping, RF-sveising og trykk | {SITE}'
+  description: 'Industrielt OLagoon-produksjonsutstyr: PVC-kapping, RF-sveising, digitaltrykk, montering og testing av oppblåsbare bassenger.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'bassengproduksjonsutstyr'
+    - 'fabrikk for oppblåsbare bassenger'
+    - 'rf-sveising av pvc'
+    - 'produksjon av oppblåsbare bassenger'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: Utstyr
+  title: Produksjonsutstyr og maskiner
+  subtitle: Industrigrade-utstyr innen kapping, sveising, trykk og montering
+  back_label: Tilbake til fabrikken
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: Kapping og materiaalforberedelse
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
-
-  - title: Chamber Welding & Bonding
+      - name: Automatisk PVC-kappemaskin
+        spec: CNC-styrt, 6,5 m × 2,5 m, 0,1 mm nøyaktighet
+        desc: Datamaskinstyrt automatisk kappemaskin for PVC- og drop-stitch-stoffer. Nesting-programvare optimaliserer materialeutnyttelsen til under 5 % svinn.
+      - name: Stoffutlegger
+        spec: 3 m maks. bredde, spenningsstyrt mating
+        desc: Legger stoff i ett eller flere lag med styrt spenning for å unngå forvrengning før kapping.
+  - title: Kamresveising og sammenføyning
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
-
-  - title: pools Manufacturing
+      - name: Varmesveisemaskin
+        spec: Varmluftsveising, variabel 200–600 °C, 0,5–5 m/min
+        desc: Varmluft-sveisemaskin for sammenføyning og sveising av PVC- og sømbåndsfuger. Brukes til hefting, forsegling og sammensmeltning av veggkamre og gulvfuger.
+      - name: Dielektrisk RF-presse
+        spec: 15 kW, plate 2000 × 600 mm
+        desc: Radiofrekvens-sveisepresse for primære langsgående sømmer, sømbånd og fremstilling av store kamre.
+      - name: CNC-styrt RF-sveiser
+        spec: 8 kW, XY-bord 2500 × 1200 mm
+        desc: Programmerbar sveising av buede sømmer for komplekse geometrier, logo-prægning og presisjonslapper.
+  - title: Bassengproduksjon
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
-
-  - title: Pool Printing & Decoration
+      - name: Lamineringspresse for drop-stitch-kjerner
+        spec: Storpresse for drop-stitch-kjerner opptil 5 m lengde
+        desc: Presisjonslaminering av drop-stitch-kjerner til ytre PVC-laminater. Hvert lag trykkbindes for jevn kvalitet og styrke.
+      - name: CNC-fraser (5-akset)
+        spec: Arbeidsområde 3 m × 2 m × 1 m, vannkjølt spindel
+        desc: Bearbeiding av ventilporter, utskjæringer for håndtak og skreddersydde bassengkomponenter.
+  - title: Bassengtrykk og dekorasjon
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
-
-  - title: Assembly & Fitting
+      - name: Digital skriver
+        spec: Høyoppløselig inkjet, opptil 2 m trykkbredde
+        desc: Direkte digitalt stofftrykk for fullfarget vegggrafikk på bassenger. Skriver ut skreddersydde mønstre, fargeoverganger og fotorealistiske bilder med UV-bestandige vannbaserte blekk.
+      - name: Silketrykksmaskin
+        spec: Manuell og halvautomatisk, fargepasning i flere farger
+        desc: Silketrykk for bassenglogoer, merkevaremerker og gjentatte mønstre. Gir holdbare, dekkende trykk med kraftig fargemetning.
+  - title: Montering og fitting
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
-
-  - title: Testing & Quality Control
+      - name: Bassengmonteringsstasjon
+        spec: Modulbasert justerbar, flerstasjonslayout
+        desc: Montering av håndtak, D-ringer, ventiler, tappefittings og tilbehør på bassengkropper.
+      - name: Ventilmonteringspresse
+        spec: Pneumatisk, justerbart trykk
+        desc: Presis montering og forsegling av Halkey-Roberts- og Leafield-ventiler.
+      - name: Sammenføyningspresse for tilbehør
+        spec: 3 m × 1,5 m, temperaturstyrt
+        desc: Varmesveising av håndtak, D-ringer og monteringslapper på bassengvegger med jevn skrellestyrke.
+  - title: Testing og kvalitetskontroll
     items:
-      - name: Universal Tensile Tester
+      - name: Universell strekktestmaskin
         spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+        desc: Testing av bruddkraft, bruddforlengelse og riveutbredelse for stoffbatcher.
+      - name: Lufttetthetstestrigg
+        spec: Programmerbar, 30 min trykkhold
+        desc: Automatisert trykkhold-test av hvert veggkammer før montering.
+      - name: Sømskrelletestmaskin
+        spec: Motorisert 180° skrell ved 100 mm/min
+        desc: Testing av skrellestyrke i sveisde og limde sømmer iht. ASTM D751.
+      - name: Xenon-væringskammer
+        spec: 2000 t eksponering
+        desc: UV-motstandstest for fargeendring og styrkebevaring.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: Interessert i en omvisning på fabrikken?
+  desc: Vi ønsker besøkende velkommen til anlegget vårt i Qingdao. Se utstyret og prosessene våre med egne øyne.
+  label: Planlegg et besøk →
   link: /contact/

@@ -1,52 +1,52 @@
 meta:
-  title: 'Manufacturing Process — From Raw Material to Pool | {SITE}'
-  description: 'From raw material to backyard-ready pool: every step of the OLagoon manufacturing process under our control, from cutting and welding to testing.'
+  title: 'Produksjonsprosess — fra råmateriale til basseng | {SITE}'
+  description: 'Fra råmateriale til basseng klart for hagen: hvert trinn i OLagoons produksjonsprosess under vår kontroll, fra kapping og sveising til testing.'
   keywords:
-    - 'pool manufacturing process'
-    - 'inflatable pools factory'
-    - 'inflatable pool production steps'
-    - 'pvc welding pool'
+    - 'bassengproduksjonsprosess'
+    - 'fabrikk for oppblåsbare bassenger'
+    - 'produksjonstrinn for oppblåsbare bassenger'
+    - 'pvc-sveising basseng'
 hero:
-  tagline: Process
-  title: Manufacturing Process
-  subtitle: From raw material to backyard-ready pool — every step under our control
-  back_label: Back to Factory
+  tagline: Prosess
+  title: Produksjonsprosess
+  subtitle: Fra råmateriale til basseng klart for hagen — hvert trinn under vår kontroll
+  back_label: Tilbake til fabrikken
   back_link: /factory/
 
-intro: Unlike brands that outsource production to third-party factories, OLagoon owns and operates its entire manufacturing chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom requirements, and deliver consistent product quality batch after batch. Here is how a pool is built in our facility.
+intro: I motsetning til merkevarer som legger ut produksjonen til tredjepartsfabrikker, eier og driver OLagoon hele produksjonskjeden sin. Denne vertikale integrasjonen gjør det mulig for oss å opprettholde streng kvalitetskontroll på hvert trinn, reagere raskt på skreddersydde krav og levere jevn produktkvalitet batch etter batch. Slik bygges et basseng i anlegget vårt.
 
 steps:
   - step: '01'
-    title: Material Receipt & Inspection
-    description: Every incoming batch of PVC fabric, drop-stitch material, EVA foam, and hardware is inspected against specification. Fabric samples are tested for tensile strength, thickness uniformity, and UV resistance before release to production. Non-conforming materials are quarantined and returned.
-    duration: 1–2 days
+    title: Mottak og kontroll av materialer
+    description: Hver innkommende batch med PVC-stoff, drop-stitch-materiale, EVA-skum og beslag kontrolleres mot spesifikasjonen. Stoffprøver testes for strekkfasthet, tykkelsesjevnhet og UV-motstand før materialet frigis til produksjon. Materialer som ikke lever opp til spesifikasjonen, settes i karantene og returneres.
+    duration: 1–2 dager
   - step: '02'
-    title: Automatic PVC Cutting
-    description: Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by pool model and chamber, then bundled for transfer to the welding workshop.
-    duration: 2–4 hours per pool kit
+    title: Automatisk PVC-kapping
+    description: Godkjente stoffer legges på den automatiske CNC-kappemaskinen og kappes med sub-millimeter presisjon. Datamaskinoptimalisert nesting arrangerer panelene for å minimere svinn — typisk under 5 %. Kappede paneler merkes med bassengmodell og kammer og buntles for transport til sveiseverkstedet.
+    duration: 2–4 timer per bassengsett
   - step: '03'
-    title: Chamber Heat Sealing & Welding
-    description: Panels are tacked and bonded using heat sealing machines with hot-air welding at controlled temperatures of 200–300 °C. Main seams are reinforced with RF dielectric welding for airtight, high-strength joints. Completed chambers are inflated to 1.5× working pressure for 30-minute air-retention validation.
-    duration: 1–2 days per pool
+    title: Varmesveising av kamre
+    description: Paneler heftes og sammenføyes på varmesveisemaskiner med varmluftsveising ved styrte temperaturer på 200–300 °C. Hovedsømmer forsterkes med dielektrisk RF-sveising for lufttette, sterke fuger. Ferdige kamre blåses opp til 1,5× arbeidstrykk for 30 minutters validering av lufttetthet.
+    duration: 1–2 dager per basseng
   - step: '04'
-    title: Pool Printing & Decoration
-    description: Pool wall graphics are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and sealed for UV and abrasion resistance.
-    duration: 1–2 days
+    title: Bassengtrykk og dekorasjon
+    description: Vegggrafikk påføres med digitaltrykk for fullfargede fotorealistiske design og silketrykk for holdbare logoer og gjentatte mønstre. Trykk herdes og forsegles for UV- og slitasjemotstand.
+    duration: 1–2 dager
   - step: '05'
-    title: Final Assembly & Fitting
-    description: Pools are fitted on the assembly line with valves, fittings, and accessories. Each unit follows a 100-point assembly checklist with mandatory sign-off at each stage.
-    duration: 2–4 days
+    title: Endelig montering og fitting
+    description: Bassenger utstyres på monteringslinjen med ventiler, fittings og tilbehør. Hver enhet følger en monteringssjekkliste med 100 punkter med obligatorisk godkjenning på hvert trinn.
+    duration: 2–4 dager
   - step: '06'
-    title: Quality Testing & Inspection
-    description: 'Every completed pool undergoes mandatory quality gate: chamber air-retention test, hardware function check, fastener torque verification, and cosmetic inspection. Custom and prototype builds also receive full-water trials covering stability and structural integrity.'
-    duration: 1–2 days
+    title: Kvalitetstesting og inspeksjon
+    description: 'Hvert ferdig basseng gjennomgår obligatorisk kvalitetsport: lufttetthetstest av kamre, funksjonskontroll av beslag, verifisering av moment på festemidler og kosmetisk inspeksjon. Skreddersydde og prototypebygg gjennomgår i tillegg full vanntest som dekker stabilitet og strukturell integritet.'
+    duration: 1–2 dager
   - step: '07'
-    title: Packing & Shipping
-    description: Pools are deflated, folded per procedure, packed in heavy-duty woven bags or plywood crates, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.
-    duration: 1 day
+    title: Pakking og forsendelse
+    description: Bassenger tømmes for luft, foldes etter prosedyre, pakkes i holdbare vevde poser eller kryssfinerkasser og lastes for forsendelse. Hver pakke merkes med modell, serienummer og destinasjon. Vi koordinerer med speditører for FCL- og LCL-containerforsendelser til hele verden.
+    duration: 1 dag
 
 cta:
-  title: See our equipment and machinery
-  desc: Explore the industrial-grade equipment behind every OLagoon pool.
-  label: View equipment →
+  title: Se utstyret og maskinene våre
+  desc: Utforsk det industrielle utstyret bak hvert OLagoon-basseng.
+  label: Se utstyret →
   link: /factory/equipment/

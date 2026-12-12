@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'Merkevaren OLagoon — basseng-ingeniørarbeid og partnerskap | {SITE}'
+  description: 'OLagoon: en merkevare for oppblåsbare bassenger som inngår partnerskap med fritidsmerker, distributører, svømmeklubber og bedrifter gjennom sammerkede kolleksjoner, private label og landsdistribusjonsprogrammer.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'merkevaren OLagoon'
+    - 'merke for oppblåsbare bassenger'
+    - 'kinesisk bassengprodusent'
 hero:
-  tagline: Brand
+  tagline: Merkevare
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Ocean Performance for hver bølgesurfer
+  cta: Utforsk utstyret →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Utforsk bassengene
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Posisjon
+  subtitle: Ocean Performance for hver bølgesurfer
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Produkter
+  cta: Alle produkter →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: Globalt
+  title: Tilgjengelig i {count} regioner
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: Sosiale medier
+  title: Det surfere leser
+  read_guide: Les guiden →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Begynn din reise ut i havet
+  subtitle: Hvert produkt CE-sertifisert. Dekket av garanti. Konstruert for ekte hager.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: Om {BRAND}
