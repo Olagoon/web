@@ -1,95 +1,95 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'Hubungi Kami — Pertanyaan Perkongsian & Produk | {SITE}'
+  description: 'Hubungi OLagoon untuk pertanyaan perkongsian, co-brand, dan label peribadi, atau armada profesional. jenama kolam tiup, kami membalas dalam tempoh 2 hari bekerja.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'sebut harga pengedar kolam'
+    - 'pembekal kolam profesional'
+    - 'hubungi pengilang kolam'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: Hubungi
+  title: HUBUNGI KAMI
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: Hantar mesej kepada kami
+  subtitle: Untuk sebut harga, pertanyaan teknikal atau pertanyaan perkongsian, tulis kepada kami. Kami membalas dalam tempoh satu hari bekerja.
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: Hantar Pertanyaan → Minta Sebut Harga
+  success_message: Terima kasih! Mesej anda telah masuk ke peti masuk kami. Kami akan membalas dalam tempoh satu hari bekerja.
+  error_message: Sesuatu tidak kena semasa menghantar mesej anda. Sila cuba lagi atau e-mel kami terus.
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'Anti-spam: sila selesaikan yang berikut'
   fields:
     - name: country
-      label: Country
+      label: Negara
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: Anggaran Volume Pesanan
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: Pilih anggaran volume anda...
         - value: sample
-          label: Samples / Prototypes only
+          label: Sampel / Prototaip sahaja
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 unit (Sampel / Percubaan)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 unit
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 unit
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ unit (Harga volume)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: Perlukan Penyesuaian?
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: Pilih jenis penyesuaian...
         - value: none
-          label: Standard product (no customization)
+          label: Produk standard (tiada penyesuaian)
         - value: logo
-          label: Custom Logo / Branding only
+          label: Logo Tersuai / Pencitraan Jenama sahaja
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: Co-Brand Penuh (saiz, warna, grafik, pembungkusan)
         - value: consultation
-          label: Not sure — need consultation
+          label: Belum pasti — perlukan perundingan
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: Kategori Produk yang Diminati
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: Pilih kategori produk...
         - value: all
-          label: All products / Full catalog
+          label: Semua produk / Katalog penuh
         - value: pool
-          label: pools / inflatable pool
+          label: kolam / kolam tiup
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: Aksesori Kolam & Alat Ganti
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: Aksesori (pam, pendayung, beg)
       step: 1
     - name: firstName
-      label: First Name
+      label: Nama Pertama
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: Nama Akhir
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: Nama Syarikat
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: E-mel
       row: 3
       type: email
       step: 2
@@ -100,47 +100,47 @@ contact_form:
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: Alamat
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: Poskod
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: Subjek
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: Mesej
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: Cara lain untuk menghubungi kami
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: Pertanyaan jualan
+      description: Sebut harga, konfigurasi, pendaftaran pengedar, dan pesanan pukal.
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: Sokongan teknikal
+      description: Waranti, pembaikan, alat ganti, dan pertanyaan pengendalian.
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: Media & perkongsian
+      description: Media kit, penajaan, dan kolaborasi industri.
       icon: tabler:news
-    - title: Phone
+    - title: Telefon
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: E-mel
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
+    - title: Ibu Pejabat
       description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
+  title: Lokasi Kami
+  subtitle: Lawati kami di ibu pejabat kami
   address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
   zoom: 15

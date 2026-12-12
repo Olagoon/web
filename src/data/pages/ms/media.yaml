@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Pusat Media — Akhbar & Sumber OLagoon | {SITE}'
+  description: 'Pusat media OLagoon: siaran akhbar, aset jenama, dan sumber daripada syarikat pembuatan kolam tiup kami.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'akhbar OLagoon'
+    - 'media pengilang kolam'
+    - 'pakej akhbar kolam tiup'
+    - 'berita syarikat kolam'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: Sumber
+  title: Pusat Media
+  subtitle: Muat turun aset jenama, imej produk, katalog, dan video
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: Imej Produk
+    desc: Foto produk resolusi tinggi untuk kegunaan web, cetakan, dan runcit.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - Galeri Kolam
+      - Galeri Kolam Drop-Stitch
+      - Galeri Kolam Tiup
+      - Aksesori & Peralatan Keselamatan
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: Logo & Kit Jenama
+    desc: Fail logo rasmi OLagoon, palet warna, tipografi, dan garis panduan jenama.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - Logo Utama (PNG/SVG/EPS)
+      - Tanda Ikon
+      - Palet Warna
+      - Spesifikasi Tipografi
+      - PDF Garis Panduan Jenama
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: Katalog PDF
+    desc: Katalog produk, helaian spesifikasi, dan dokumentasi teknikal untuk dimuat turun.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - Katalog Produk 2026
+      - Dokumen Keupayaan OEM/ODM
+      - Brosur Siri Kolam
+      - Spesifikasi Teknikal
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: Video
+    desc: Demo produk, lawatan kilang, filem jenama, dan testimoni pelanggan.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - Demo Produk
+      - Lawatan Kilang
+      - Filem Jenama
+      - Kisah Pelanggan
+      - Panduan Cara Guna
 
-request_access: Request access →
+request_access: Minta akses →
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: Perlukan bantuan mencari aset?
+  desc: Hubungi pasukan jenama kami untuk permintaan aset tersuai, perkongsian media, atau pertanyaan akhbar.
   links:
-    - label: Visit our factory
+    - label: Lawati kilang kami
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: Lihat kemudahan pembuatan 12,000 m² kami
+    - label: Garis panduan jenama
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: Ketahui tentang jenama OLagoon
+    - label: Berkongsi dengan kami
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: Pertanyaan OEM, ODM, dan pengedaran

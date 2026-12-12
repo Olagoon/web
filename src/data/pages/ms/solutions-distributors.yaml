@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'Program Perkongsian Pengedaran Borong Kolam | {SITE}'
+  description: 'Sertai rangkaian pengedaran borong kolam global OLagoon. Wilayah eksklusif, portfolio produk kolam tiup lengkap, harga borong daya saing, dan pengurusan akaun khusus di 50+ negara.'
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: Pengedar
+  title: 'Sertai Rangkaian<br />Pengedaran Global Kami'
+  subtitle: 'Program perkongsian pengedaran borong kolam dengan wilayah eksklusif, portfolio produk kolam tiup lengkap, dan sokongan bertaraf dunia. OLagoon menghantar ke 50+ negara — kami mencari pengedar produk luar dan riadah yang telah mantap.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: Pasukan reka bentuk dan kejuruteraan kolam OLagoon dalam mesyuarat
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: Apakah yang Diterima oleh Pengedar
+  subtitle: 'Semua yang anda perlukan untuk berjaya di pasaran anda.'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'Hak wilayah eksklusif'
+    - 'Katalog produk lengkap (kolam, aksesori, alat ganti)'
+    - 'Harga borong daya saing'
+    - 'Bahan pemasaran & jualan (diterjemah)'
+    - 'Program latihan (produk, jualan, penyenggaraan)'
+    - 'Sokongan pameran perdagangan'
+    - 'Program sampel'
+    - 'Keupayaan drop-ship'
+    - 'Pengurus akaun pengedar khusus'
+    - 'Syarat pembayaran 45-60 hari'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: Pengedaran Semasa
+  subtitle: 'OLagoon pada masa ini berkhidmat terus kepada pasaran-pasaran ini.'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
+    - name: Eropah
+      countries: 'Perancis, Jerman, United Kingdom, Sepanyol, Itali, Belanda, Sweden, Norway, Poland, Greece'
     - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
-    - name: Oceania
-      countries: 'Australia, New Zealand'
-    - name: Africa
-      countries: 'South Africa, Morocco'
+      countries: 'Jepun, Korea Selatan, China, Thailand, Singapura'
+    - name: Timur Tengah
+      countries: 'UAE, Arab Saudi'
+    - name: Amerika
+      countries: 'Amerika Syarikat, Kanada, Brazil, Mexico'
+    - name: Oseania
+      countries: 'Australia & New Zealand'
+    - name: Afrika
+      countries: 'Afrika Selatan, Maghribi'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'Sedia menjadi pengedar?'
+  subtitle: 'Mohon program pengedar kami atau muat turun kit maklumat pengedar kami.'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'Mohon Program Pengedar'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'Muat Turun Kit Pengedar'
       href: '/resources/download-catalog/'
       variant: 'secondary'

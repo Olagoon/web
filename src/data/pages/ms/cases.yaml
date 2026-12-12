@@ -1,96 +1,96 @@
 meta:
-  title: 'Case Studies — Pool Partnership & OEM Projects | {SITE}'
-  description: 'Real projects, real results: resort pool programs, private label lines, dealer distribution, and community pools. See how OLagoon supports its partners.'
+  title: 'Kajian Kes — Perkongsian Kolam & Projek OEM | {SITE}'
+  description: 'Projek sebenar, hasil sebenar: program kolam resort, lini label peribadi, pengedaran pengedar, dan kolam komuniti. Lihat bagaimana OLagoon menyokong rakan kongsinya.'
   keywords:
-    - 'pool case studies'
-    - 'inflatable pool partnership projects'
-    - 'drop stitch pool brand references'
-    - 'OEM pool project examples'
+    - 'kajian kes kolam'
+    - 'projek perkongsian kolam tiup'
+    - 'rujukan jenama kolam drop stitch'
+    - 'contoh projek kolam OEM'
 hero:
-  tagline: Case Studies
-  title: 'Real Projects, Real Results<br />— OLagoon in Action'
-  subtitle: 'See how OLagoon partners with dealers, brands, and operators worldwide to deliver drop-stitch pool solutions for every application.'
+  tagline: Kajian Kes
+  title: 'Projek Sebenar, Hasil Sebenar<br />— OLagoon Beraksi'
+  subtitle: 'Lihat bagaimana OLagoon bekerjasama dengan pengedar, jenama, dan pengendali di seluruh dunia untuk menghadirkan penyelesaian kolam drop-stitch bagi setiap aplikasi.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon case studies — custom pool manufacturing projects
+    alt: Kajian kes OLagoon — projek pembuatan kolam tersuai
 features3_cases:
-  tagline: Featured Cases
-  title: 'Custom Solutions<br />For Real Challenges'
+  tagline: Kes Terpilih
+  title: 'Penyelesaian Tersuai<br />untuk Cabaran Sebenar'
   isBeforeContent: false
   columns: 3
   items:
-    - title: Caribbean Resort Pool Program
+    - title: Program Kolam Resort Karibia
       customer: Paradise Island Resorts Ltd
-      country: Bahamas
-      industry: Hospitality & Resort Operations
-      challenge: 'Luxury resort wanted to add guest swimming capacity without a construction project. Needed 12 pools across three properties, custom resort branding, matched filtration, and delivery before peak season — all within 60 days.'
-      solution: 'Produced 12 Family Oasis pools with custom resort graphics, 8 sand filter pumps, thermal covers, and entry steps. Each pool was pressure-tested and branded with the customer livery. All units shipped from Qingdao within 55 days.'
-      product: Family Oasis Resort Package
-      results: 'All 12 pools delivered on time for peak season. Pools have been in daily operation for 18+ months with zero material failures. The resort ordered 6 additional units in year two.'
+      country: Bahama
+      industry: Hospitaliti & Operasi Resort
+      challenge: 'Resort mewah ingin menambah kapasiti renang tetamu tanpa projek pembinaan. Memerlukan 12 kolam di tiga hartanah, identiti jenama resort tersuai, penapisan serasi, dan penghantaran sebelum musim puncak — semuanya dalam tempoh 60 hari.'
+      solution: 'Mengeluarkan 12 kolam Family Oasis dengan grafik resort tersuai, 8 pam penapis pasir, penutup terma, dan tangga masuk. Setiap kolam diuji tekanan dan diberi livery pelanggan. Semua unit dihantar dari Qingdao dalam tempoh 55 hari.'
+      product: Pakej Resort Family Oasis
+      results: 'Semua 12 kolam dihantar tepat pada masanya untuk musim puncak. Kolam telah beroperasi setiap hari selama 18+ bulan tanpa sebarang kegagalan bahan. Resort menempah 6 unit tambahan pada tahun kedua.'
       image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-      quote: 'The Family Oasis pools became our most requested guest amenity. Setup took minutes, water care is simple, and the resort branding looks fantastic.'
+      quote: 'Kolam Family Oasis menjadi kemudahan tetamu yang paling banyak diminta. Pemasangan hanya mengambil masa beberapa minit, penjagaan air mudah, dan identiti jenama resort kelihatan hebat.'
       icon: tabler:beach
-    - title: Australian Distributor Private-Label Program
+    - title: Program Label Peribadi Pengedar Australia
       customer: Pacific Leisure Pty Ltd
       country: Australia
-      industry: Private Label & Distribution
-      challenge: 'Australian distributor needed a private-label pool range at competitive pricing to compete with direct-to-consumer imports. Required models covering plunge, family, and lounge segments, with custom graphics, retail packaging, and drop-ship fulfillment.'
-      solution: 'Developed a 3-model private-label line (2 m plunge, 3 m family, 5 m lounge) with exclusive Australian graphics package. Custom retail packaging with QR codes linking to setup videos. Drop-ship logistics configured from Qingdao direct to Australian retail stores.'
-      product: Custom Pool Line (3 models)
-      results: 'Concept to first shipment in 90 days. Retail sell-through rate of 85% in first season. Distributor expanded the partnership with accessory SKUs in year two.'
+      industry: Label Peribadi & Pengedaran
+      challenge: 'Pengedar Australia memerlukan julat kolam label peribadi pada harga berdaya saing untuk bersaing dengan import terus kepada pengguna. Memerlukan model yang merangkumi segmen plunge, keluarga, dan lounge, dengan grafik tersuai, pembungkusan runcit, dan pemenuhan drop-ship.'
+      solution: 'Membangunkan lini label peribadi 3 model (plunge 2 m, keluarga 3 m, lounge 5 m) dengan pakej grafik eksklusif Australia. Pembungkusan runcit tersuai dengan kod QR yang dipautkan ke video pemasangan. Logistik drop-ship dikonfigurasi dari Qingdao terus ke kedai runcit Australia.'
+      product: Lini Kolam Tersuai (3 model)
+      results: 'Dari konsep hingga penghantaran pertama dalam 90 hari. Kadar jualan runcit mencapai 85% pada musim pertama. Pengedar memperluaskan perkongsian dengan SKU aksesori pada tahun kedua.'
       image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-      quote: 'OLagoon delivered a complete pool line in 90 days — from initial design to retail floor. The quality matches brands selling at twice the price point.'
+      quote: 'OLagoon menghadirkan lini kolam lengkap dalam 90 hari — dari reka bentuk awal hingga lantai runcit. Kualitinya setanding jenama yang dijual pada dua kali ganda harganya.'
       icon: tabler:currency-dollar
-    - title: US Community Pool Program
+    - title: Program Kolam Komuniti AS
       customer: Riverside Parks & Recreation
-      country: United States
-      industry: Municipal & Community Programs
-      challenge: 'City parks department needed seasonal swimming capacity for three neighborhood parks without permanent pool construction budgets. Required durable pools, easy staff setup, and ADA-considerate entry options for public programs.'
-      solution: 'Supplied 6 Grand Lagoon pools with sand filter pumps, ground mats, entry steps, and thermal covers. High-visibility safety graphics, reinforced construction, and staff training materials were included with each unit.'
-      product: Grand Lagoon Community Package
-      results: 'Pools deployed across 3 parks for two seasons. Operating in sustained heat and heavy public use with no degradation. Summer program attendance doubled.'
+      country: Amerika Syarikat
+      industry: Program Perbandaran & Komuniti
+      challenge: 'Jabatan taman bandar memerlukan kapasiti renang bermusim untuk tiga taman kejiranan tanpa bajet pembinaan kolam kekal. Memerlukan kolam yang tahan lama, pemasangan mudah oleh kakitangan, dan pilihan masuk yang mengambil kira ADA untuk program awam.'
+      solution: 'Membekalkan 6 kolam Grand Lagoon dengan pam penapis pasir, matras tanah, tangga masuk, dan penutup terma. Grafik keselamatan berkebolehlihatan tinggi, binaan diperkukuh, dan bahan latihan kakitangan disertakan dengan setiap unit.'
+      product: Pakej Komuniti Grand Lagoon
+      results: 'Kolam digunakan di 3 taman selama dua musim. Beroperasi dalam kepanasan berterusan dan penggunaan awam berat tanpa degradasi. Kehadiran program musim panas meningkat dua kali ganda.'
       image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-      quote: 'The Grand Lagoon pools survived two summers of daily public use with only routine water care. Our staff can set one up in under 30 minutes.'
+      quote: 'Kolam Grand Lagoon bertahan dua musim panas penggunaan awam harian dengan hanya penjagaan air rutin. Kakitangan kami boleh memasangnya dalam masa kurang daripada 30 minit.'
       icon: tabler:building-community
-    - title: European White-Label Partnership
+    - title: Perkongsian White-Label Eropah
       customer: NordPool Equipment BV
-      country: Netherlands
-      industry: White Label & Brand Licensing
-      challenge: 'Established European outdoor brand wanted to enter the backyard pool market without investing in manufacturing. Needed a white-label partner capable of producing a 3-model pool line with private branding, CE documentation, and exclusive EU distribution rights.'
-      solution: 'Established white-label manufacturing agreement for a 3-model line. Each model branded with customer logos and color scheme. CE certification documentation prepared per model. Exclusive EU distribution rights granted with minimum order commitments.'
-      product: Custom Pool Line (3 models)
-      results: 'Multi-year agreement signed. First production run of 50 units shipped within 75 days. Brand launched at a major trade show with positive dealer reception.'
+      country: Belanda
+      industry: White Label & Lesen Jenama
+      challenge: 'Jenama luar Eropah yang mantap ingin memasuki pasaran kolam halaman belakang tanpa melabur dalam pembuatan. Memerlukan rakan white-label yang mampu mengeluarkan lini kolam 3 model dengan identiti jenama peribadi, dokumentasi CE, dan hak pengedaran EU eksklusif.'
+      solution: 'Menubuhkan perjanjian pembuatan white-label untuk lini 3 model. Setiap model diberi logo dan skema warna pelanggan. Dokumentasi pensijilan CE disediakan bagi setiap model. Hak pengedaran EU eksklusif diberikan dengan komitmen pesanan minimum.'
+      product: Lini Kolam Tersuai (3 model)
+      results: 'Perjanjian pelbagai tahun ditandatangani. Kumpulan produksi pertama 50 unit dihantar dalam tempoh 75 hari. Jenama dilancarkan di pameran perdagangan besar dengan sambutan pengedar yang positif.'
       image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-      quote: 'Working with OLagoon allowed us to enter the pool market without building a factory — they delivered a complete turnkey solution with CE documentation and dealer support.'
+      quote: 'Bekerjasama dengan OLagoon membolehkan kami memasuki pasaran kolam tanpa membina kilang — mereka menghadirkan penyelesaian turnkey lengkap dengan dokumentasi CE dan sokongan pengedar.'
       icon: tabler:building
-    - title: Holiday Park Rental Fleet
+    - title: Armada Sewa Taman Percutian
       customer: SunnyFields Holiday Parks
-      country: France
-      industry: Tourism & Rental Operations
-      challenge: 'Chain of 5 holiday parks wanted to offer pool rentals to guests at campsites without permanent infrastructure. Needed a durable fleet with fast turnover, simple water care, and compact off-season storage.'
-      solution: 'Produced a 15-pool fleet of Compact Plunge and Family Oasis models with matched filtration, quick-drain valve configurations, and shared spare-parts kits. Staff training covered setup, water care, and turnover procedures.'
-      product: Rental Fleet (15 units)
-      results: 'Fleet launched across 5 parks in spring. Rental utilization reached 70% in the first season. Pools stack in a storage room over winter with zero winterization cost.'
+      country: Perancis
+      industry: Pelancongan & Operasi Sewaan
+      challenge: 'Rangkaian 5 taman percutian ingin menawarkan sewaan kolam kepada tetamu di tapak perkhemahan tanpa infrastruktur kekal. Memerlukan armada tahan lama dengan pusingan ganti pantas, penjagaan air mudah, dan storan musim sepi yang padat.'
+      solution: 'Mengeluarkan armada 15 kolam daripada model Compact Plunge dan Family Oasis dengan penapisan serasi, konfigurasi injap saliran pantas, dan kit alat ganti dikongsi. Latihan kakitangan merangkumi pemasangan, penjagaan air, dan prosedur pusingan ganti.'
+      product: Armada Sewa (15 unit)
+      results: 'Armada dilancarkan di 5 taman pada musim bunga. Penggunaan sewaan mencapai 70% pada musim pertama. Kolam disusun bertindih dalam bilik stor sepanjang musim sejuk tanpa kos penyediaan musim sejuk.'
       image: 'https://assets.olagoon.com/images/olagoon/products/compact-plunge.webp'
-      quote: 'The complete package approach meant we received everything we needed in one shipment — pools, filters, and spares, all branded and ready for guests.'
+      quote: 'Pendekatan pakej lengkap bermakna kami menerima semua yang diperlukan dalam satu penghantaran — kolam, penapis, dan alat ganti, semuanya berjenama dan sedia untuk tetamu.'
       icon: tabler:sun
-    - title: US Retail Chain Rollout
+    - title: Pelancaran Rangkaian Runcit AS
       customer: GreatOutdoors Retail Co.
-      country: United States
-      industry: Retail & Distribution
-      challenge: 'National outdoor retailer wanted a premium inflatable pool program for the spring season across 40 stores. Required reliable supply of 800 units, retail-ready packaging, in-store display materials, and a warranty support process.'
-      solution: 'Built a 3-SKU retail program (Compact Plunge, Family Oasis, sand filter pump) with shelf-ready packaging, planogram displays, and a dedicated warranty line. Production scheduled across two runs with QA sampling at each stage. 800 units delivered to regional DCs in phases.'
-      product: Retail Pool Program (800 units)
-      results: 'Program sold through 92% by mid-summer. Warranty claims below 0.5%. Retailer renewed the program for the following season with expanded accessory SKUs.'
+      country: Amerika Syarikat
+      industry: Runcit & Pengedaran
+      challenge: 'Peruncit luar negara nasional menginginkan program kolam tiup premium untuk musim bunga di 40 kedai. Memerlukan bekalan boleh dipercayai sebanyak 800 unit, pembungkusan sedia runcit, bahan paparan dalam kedai, dan proses sokongan waranti.'
+      solution: 'Membina program runcit 3 SKU (Compact Plunge, Family Oasis, pam penapis pasir) dengan pembungkusan sedia rak, paparan planogram, dan talian waranti khusus. Pengeluaran dijadualkan dalam dua kumpulan dengan persampelan QA pada setiap peringkat. 800 unit dihantar ke DC serantau secara berperingkat.'
+      product: Program Kolam Runcit (800 unit)
+      results: 'Program terjual habis 92% menjelang pertengahan musim panas. Tuntutan waranti di bawah 0.5%. Peruncit memperbaharui program untuk musim berikutnya dengan SKU aksesori yang diperluaskan.'
       image: 'https://assets.olagoon.com/images/olagoon/products/sand-filter-pump.webp'
-      quote: 'OLagoon gave us a turnkey seasonal program — the pools sold through fast, and their warranty handling kept our customer service team out of trouble.'
+      quote: 'OLagoon memberi kami program bermusim turnkey — kolamnya terjual pantas, dan pengendalian waranti mereka menyelamatkan pasukan khidmat pelanggan kami daripada masalah.'
       icon: tabler:shield
 cta:
-  title: 'Have a project you want to discuss?'
-  subtitle: 'Every OLagoon partnership starts with a conversation. Tell us about your requirements and we will develop a solution.'
+  title: 'Ada projek yang ingin dibincangkan?'
+  subtitle: 'Setiap perkongsian OLagoon bermula dengan perbualan. Ceritakan keperluan anda dan kami akan membangunkan penyelesaiannya.'
   actions:
     - variant: primary
-      text: Start your project
+      text: Mulakan projek anda
       href: /contact/
-    - text: View our capabilities
+    - text: Lihat keupayaan kami
       href: /factory/

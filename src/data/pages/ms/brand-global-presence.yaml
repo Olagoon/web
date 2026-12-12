@@ -1,86 +1,86 @@
 meta:
-  title: 'Global Presence — pool Manufacturer Serving 50+ Countries | {SITE}'
-  description: 'OLagoon exports inflatable pools to 50+ countries across every continent. Professional manufacturer and supplier for brands, distributors, and fleets.'
+  title: 'Kehadiran Global — Pengilang Kolam yang Melayani 50+ Negara | {SITE}'
+  description: 'OLagoon mengeksport kolam tiup ke 50+ negara di seluruh benua. Pengilang dan pembekal profesional untuk jenama, pengedar, dan armada.'
   keywords:
-    - 'global pool manufacturer'
-    - 'inflatable pool exporter'
-    - 'pool factory china'
-    - 'professional pool supplier'
+    - 'pengilang kolam global'
+    - 'pengeksport kolam tiup'
+    - 'kilang kolam China'
+    - 'pembekal kolam profesional'
 hero:
-  tagline: Global Presence
-  title: 'Serving 50+ Countries<br />Across Every Continent'
-  subtitle: 'From European resort operators to Australian outdoor retailers to Middle East hospitality groups — OLagoon pools are in backyards worldwide.'
+  tagline: Kehadiran Global
+  title: 'Melayani 50+ Negara<br />di Seluruh Benua'
+  subtitle: 'Daripada pengendali resort Eropah hingga peruncit luar rumah Australia dan kumpulan perhotelan Timur Tengah — kolam OLagoon berada di halaman belakang di seluruh dunia.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global pool manufacturing and distribution
+    alt: Pembuatan dan pengedaran kolam global OLagoon
 stats:
-  title: Global Reach
+  title: Jangkauan Global
   stats:
-    - title: Countries
+    - title: Negara
       amount: '50+'
-    - title: Export Markets
-      amount: Europe, Americas, Asia, Middle East, Oceania
-    - title: Production
-      amount: Qingdao, China
-    - title: US Warehouse
+    - title: Pasaran Eksport
+      amount: Eropah, Amerika, Asia, Timur Tengah, Oceania
+    - title: Pengeluaran
+      amount: Qingdao, Republik Rakyat China
+    - title: Gudang AS
       amount: Montclair, CA
 features3_markets:
-  tagline: Key Markets
-  title: 'Regional Expertise<br />for Local Requirements'
-  subtitle: 'We understand that different markets have different regulatory requirements, preferences, and use cases.'
+  tagline: Pasaran Utama
+  title: 'Kepakaran Serantau<br />untuk Keperluan Tempatan'
+  subtitle: 'Kami memahami bahawa pasaran yang berbeza mempunyai keperluan kawal selia, preferensi, dan kes penggunaan yang berbeza.'
   isBeforeContent: false
   columns: 4
   items:
-    - title: Europe & UK
-      description: 'CE-certified products. Strong demand for pools across EU markets. UK distributors appreciate our quick turnaround.'
+    - title: Eropah & UK
+      description: 'Produk disahkan CE. Permintaan kukuh untuk kolam di pasaran EU. Pengedar UK menghargai masa pemprosesan kami yang pantas.'
       icon: tabler:map-pin
-    - title: North America
-      description: 'ASTM F2666 compliant manufacturing. US warehouse in Montclair, CA for fast West Coast delivery. Growing demand for family, resort, and recreational pools.'
+    - title: Amerika Utara
+      description: 'Pembuatan yang mematuhi ASTM F2666. Gudang AS di Montclair, CA untuk penghantaran pantas Pantai Barat. Permintaan kolam keluarga, resort, dan rekreasi yang terus berkembang.'
       icon: tabler:map-pin
-    - title: Australia & Oceania
-      description: 'Strong market for pools and pool accessories. Australian distributors value our UV-resistant PVC construction in harsh sun conditions. Quick shipping from our Asia facility.'
+    - title: Australia & Oseania
+      description: 'Pasaran yang kukuh untuk kolam dan aksesori kolam. Pengedar Australia menghargai binaan PVC tahan UV kami dalam keadaan sinaran matahari yang terik. Penghantaran pantas daripada kemudahan Asia kami.'
       icon: tabler:map-pin
-    - title: Middle East
-      description: 'Growing demand for premium backyard pools. Our commercial-grade pools are popular with resorts, schools, and rental centers. Custom configurations for high-temperature environments.'
+    - title: Timur Tengah
+      description: 'Permintaan yang terus berkembang untuk kolam halaman belakang premium. Kolam gred komersial kami popular di kalangan resort, sekolah, dan pusat sewaan. Konfigurasi tersuai untuk persekitaran bersuhu tinggi.'
       icon: tabler:map-pin
 features3_distribution:
-  tagline: Distribution Network
-  title: 'Partnering with Distributors<br />Worldwide'
-  subtitle: 'We work with established pool equipment distributors, leisure brands, and institutional procurement agencies.'
+  tagline: Rangkaian Pengedaran
+  title: 'Bergabung dengan Pengedar<br />di Seluruh Dunia'
+  subtitle: 'Kami bekerjasama dengan pengedar peralatan kolam yang mantap, jenama rekreasi, dan agensi perolehan institusi.'
   isBeforeContent: false
   columns: 3
   items:
-    - title: Co-Brand Programs
-      description: 'Private label manufacturing for global leisure brands. We handle everything from design to production to drop-shipping.'
+    - title: Program Jenama Bersama
+      description: 'Pembuatan label peribadi untuk jenama rekreasi global. Kami mengendalikan segala-galanya daripada reka bentuk hingga pengeluaran hingga drop-shipping.'
       icon: tabler:building
-    - title: Distributor Network
-      description: 'Authorized distributors in 20+ countries carry stock and provide local support. New distributor inquiries welcome.'
+    - title: Rangkaian Pengedar
+      description: 'Pengedar sah di 20+ negara menyimpan stok dan menyediakan sokongan tempatan. Pertanyaan daripada pengedar baharu dialu-alukan.'
       icon: tabler:users
-    - title: Government & Institutional
-      description: 'Direct supply to resorts, training academies, and institutional procurement programs. Compliance with institutional procurement requirements.'
+    - title: Kerajaan & Institusi
+      description: 'Bekalan terus ke resort, akademi latihan, dan program perolehan institusi. Pematuhan terhadap keperluan perolehan institusi.'
       icon: tabler:building-community
 steps2_logistics:
-  title: 'Global Logistics & Support'
-  subtitle: 'From factory to destination — we manage the entire supply chain.'
+  title: 'Logistik & Sokongan Global'
+  subtitle: 'Dari kilang hingga ke destinasi — kami menguruskan keseluruhan rantai bekalan.'
   items:
-    - title: Shipping Options
-      description: 'Sea freight (FOB Qingdao), air freight for urgent orders, and express courier for samples and spare parts.'
+    - title: Pilihan Penghantaran
+      description: 'Penghantaran laut (FOB Qingdao), penghantaran udara untuk pesanan segera, dan kurier ekspres untuk sampel dan alat ganti.'
       icon: tabler:truck-delivery
-    - title: US Warehouse
-      description: 'Stock held in Montclair, CA for fast delivery across North America. West Coast: 2-3 days, Central: 3-4 days, East Coast: 4-5 days.'
+    - title: Gudang AS
+      description: 'Stok disimpan di Montclair, CA untuk penghantaran pantas di seluruh Amerika Utara. Pantai Barat: 2-3 hari, Tengah: 3-4 hari, Pantai Timur: 4-5 hari.'
       icon: tabler:building-warehouse
-    - title: Spare Parts
-      description: 'Genuine OLagoon spare parts and consumables stocked year-round. Common parts ship within 24 hours.'
+    - title: Alat Ganti
+      description: 'Alat ganti dan bahan penggunaan tulen OLagoon tersedia sepanjang tahun. Alat ganti biasa dihantar dalam masa 24 jam.'
       icon: tabler:package
-    - title: Technical Support
-      description: 'Direct line to our engineering team for technical questions, repair advice, and replacement-part support. We support every pool generation we have built.'
+    - title: Sokongan Teknikal
+      description: 'Talian terus kepada pasukan kejuruteraan kami untuk soalan teknikal, nasihat pembaikan, dan sokongan alat ganti. Kami menyokong setiap generasi kolam yang pernah kami bina.'
       icon: tabler:headset
 cta:
-  title: 'Want to become a distributor?'
-  subtitle: 'We are actively expanding our distribution network. Contact our export team to discuss partnership opportunities.'
+  title: 'Ingin menjadi pengedar?'
+  subtitle: 'Kami sedang aktif mengembangkan rangkaian pengedaran kami. Hubungi pasukan eksport kami untuk membincangkan peluang perkongsian.'
   actions:
     - variant: primary
-      text: Partnership inquiry
+      text: Pertanyaan perkongsian
       href: /contact/
-    - text: View our product range
+    - text: Lihat julat produk kami
       href: /products/
