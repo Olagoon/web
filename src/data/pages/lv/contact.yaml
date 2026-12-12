@@ -1,95 +1,95 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'Kontakti — partnerības un produktu pieprasījumi | {SITE}'
+  description: 'Sazinieties ar OLagoon par partnerību, kopzīmolu un privātā zīmola jautājumiem vai profesionālām flotēm. Piepūšamo baseinu zīmols — atbildam 2 darba dienu laikā.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'baseinu izplatītāja cenu piedāvājums'
+    - 'profesionāls baseinu piegādātājs'
+    - 'sazināties ar baseinu ražotāju'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: Kontakti
+  title: SAZINĀTIES AR MUMS
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: Nosūtiet mums ziņu
+  subtitle: Cenu piedāvājumiem, tehniskiem jautājumiem vai partnerības pieprasījumiem — uzrakstiet mums. Atbildam vienas darba dienas laikā.
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: Nosūtīt pieprasījumu → Saņemt cenu piedāvājumu
+  success_message: 'Paldies! Jūsu ziņa nonāca mūsu iesūtnē. Atbildēsim vienas darba dienas laikā.'
+  error_message: 'Nosūtot ziņu, radās kļūda. Mēģiniet vēlreiz vai rakstiet mums tieši uz e-pastu.'
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'Aizsardzība pret surogātpastu: lūdzu, atrisiniet šo uzdevumu'
   fields:
     - name: country
-      label: Country
+      label: Valsts
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: Paredzamais pasūtījuma apjoms
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: Izvēlieties paredzamo apjomu...
         - value: sample
-          label: Samples / Prototypes only
+          label: Tikai paraugi / prototipi
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 gab. (paraugi / izmēģinājuma)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 gab.
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 gab.
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ gab. (cenas pēc apjoma)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: Nepieciešama individualizācija?
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: Izvēlieties individualizācijas veidu...
         - value: none
-          label: Standard product (no customization)
+          label: Standarta produkts (bez individualizācijas)
         - value: logo
-          label: Custom Logo / Branding only
+          label: Tikai individuāls logotips / zīmols
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: Pilns kopzīmols (izmērs, krāsa, grafika, iepakojums)
         - value: consultation
-          label: Not sure — need consultation
+          label: Neesmu pārliecināts — nepieciešama konsultācija
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: Interesējošās produktu kategorijas
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: Izvēlieties produktu kategoriju...
         - value: all
-          label: All products / Full catalog
+          label: Visi produkti / Pilns katalogs
         - value: pool
-          label: pools / inflatable pool
+          label: baseini / piepūšams baseins
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: Baseinu piederumi un rezerves daļas
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: Piederumi (sūkņi, airas, somas)
       step: 1
     - name: firstName
-      label: First Name
+      label: Vārds
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: Uzvārds
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: Uzņēmuma nosaukums
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: E-pasts
       row: 3
       type: email
       step: 2
@@ -100,47 +100,47 @@ contact_form:
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: Adrese
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: Pasta indekss
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: Tēma
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: Ziņa
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: Citi veidi, kā sazināties ar mums
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: Pārdošanas pieprasījumi
+      description: Cenu piedāvājumi, konfigurācijas, dīleru pieteikumi un vairumpasūtījumi.
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: Tehniskais atbalsts
+      description: Garantija, remonts, rezerves daļas un ekspluatācijas jautājumi.
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: Prese un partnerības
+      description: Mediju komplekti, sponsorēšana un nozares sadarbība.
       icon: tabler:news
-    - title: Phone
+    - title: Tālrunis
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: E-pasts
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
+    - title: Galvenā mītne
       description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
+  title: Mūsu atrašanās vieta
+  subtitle: Apmeklējiet mūsu galveno mītni
   address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
   zoom: 15

@@ -1,86 +1,86 @@
 meta:
-  title: 'Global Presence — pool Manufacturer Serving 50+ Countries | {SITE}'
-  description: 'OLagoon exports inflatable pools to 50+ countries across every continent. Professional manufacturer and supplier for brands, distributors, and fleets.'
+  title: 'Klātbūtne visā pasaulē — baseinu ražotājs, kas apkalpo 50+ valstis | {SITE}'
+  description: 'OLagoon eksportē piepūšamos baseinus uz vairāk nekā 50 valstīm katrā kontinentā. Profesionāls ražotājs un piegādātājs zīmoliem, izplatītājiem un flotēm.'
   keywords:
-    - 'global pool manufacturer'
-    - 'inflatable pool exporter'
-    - 'pool factory china'
-    - 'professional pool supplier'
+    - 'pasaules baseinu ražotājs'
+    - 'piepūšamo baseinu eksportētājs'
+    - 'baseinu rūpnīca Ķīnā'
+    - 'profesionāls baseinu piegādātājs'
 hero:
-  tagline: Global Presence
-  title: 'Serving 50+ Countries<br />Across Every Continent'
-  subtitle: 'From European resort operators to Australian outdoor retailers to Middle East hospitality groups — OLagoon pools are in backyards worldwide.'
+  tagline: Klātbūtne visā pasaulē
+  title: 'Apkalpojam 50+ valstis<br />katrā kontinentā'
+  subtitle: 'No Eiropas kūrortu operatoriem līdz Austrālijas āra mazumtirgotājiem un Tuvo Austrumu viesmīlības grupām — OLagoon baseini stāv pagalmos visā pasaulē.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global pool manufacturing and distribution
+    alt: OLagoon pasaules baseinu ražošana un izplatīšana
 stats:
-  title: Global Reach
+  title: Pasaules sasniedzamība
   stats:
-    - title: Countries
+    - title: Valstis
       amount: '50+'
-    - title: Export Markets
-      amount: Europe, Americas, Asia, Middle East, Oceania
-    - title: Production
-      amount: Qingdao, China
-    - title: US Warehouse
+    - title: Eksporta tirgi
+      amount: Eiropa, Amerika, Āzija, Tuvo Austrumu reģions, Okeānija
+    - title: Ražošana
+      amount: Cindao, Ķīna
+    - title: ASV noliktava
       amount: Montclair, CA
 features3_markets:
-  tagline: Key Markets
-  title: 'Regional Expertise<br />for Local Requirements'
-  subtitle: 'We understand that different markets have different regulatory requirements, preferences, and use cases.'
+  tagline: Galvenie tirgi
+  title: 'Reģionālā kompetence<br />vietējām prasībām'
+  subtitle: 'Saprotam, ka dažādiem tirgiem ir dažādas regulatīvās prasības, vēlmes un lietošanas gadījumi.'
   isBeforeContent: false
   columns: 4
   items:
-    - title: Europe & UK
-      description: 'CE-certified products. Strong demand for pools across EU markets. UK distributors appreciate our quick turnaround.'
+    - title: Eiropa un Lielbritānija
+      description: 'CE sertificēti produkti. Spēcīgs baseinu pieprasījums ES tirgos. Lielbritānijas izplatītāji novērtē mūsu ātro izpildi.'
       icon: tabler:map-pin
-    - title: North America
-      description: 'ASTM F2666 compliant manufacturing. US warehouse in Montclair, CA for fast West Coast delivery. Growing demand for family, resort, and recreational pools.'
+    - title: Ziemeļamerika
+      description: 'Ražošana, kas atbilst ASTM F2666. ASV noliktava Montclair, CA ātrai piegādei Rietumu krastā. Augošs pieprasījums pēc ģimenes, kūrortu un atpūtas baseiniem.'
       icon: tabler:map-pin
-    - title: Australia & Oceania
-      description: 'Strong market for pools and pool accessories. Australian distributors value our UV-resistant PVC construction in harsh sun conditions. Quick shipping from our Asia facility.'
+    - title: Austrālija un Okeānija
+      description: 'Spēcīga baseinu un baseinu piederumu tirgus. Austrālijas izplatītāji novērtē mūsu UV izturīgo PVC konstrukciju skarbos saules apstākļos. Ātra piegāde no mūsu Āzijas ražotnes.'
       icon: tabler:map-pin
-    - title: Middle East
-      description: 'Growing demand for premium backyard pools. Our commercial-grade pools are popular with resorts, schools, and rental centers. Custom configurations for high-temperature environments.'
+    - title: Tuvo Austrumu reģions
+      description: 'Augošs pieprasījums pēc augstākās klases pagalma baseiniem. Mūsu komercklases baseini ir populāri kūrortos, skolās un nomas centros. Individuālas konfigurācijas augstas temperatūras vidēm.'
       icon: tabler:map-pin
 features3_distribution:
-  tagline: Distribution Network
-  title: 'Partnering with Distributors<br />Worldwide'
-  subtitle: 'We work with established pool equipment distributors, leisure brands, and institutional procurement agencies.'
+  tagline: Izplatīšanas tīkls
+  title: 'Partnerība ar izplatītājiem<br />visā pasaulē'
+  subtitle: 'Sadarbojamies ar pieredzējušiem baseinu aprīkojuma izplatītājiem, atpūtas zīmoliem un institucionālā iepirkuma aģentūrām.'
   isBeforeContent: false
   columns: 3
   items:
-    - title: Co-Brand Programs
-      description: 'Private label manufacturing for global leisure brands. We handle everything from design to production to drop-shipping.'
+    - title: Kopzīmola programmas
+      description: 'Privātā zīmola ražošana pasaules atpūtas zīmoliem. Pārvaldām visu — no dizaina līdz ražošanai un piegādei tieši klientam.'
       icon: tabler:building
-    - title: Distributor Network
-      description: 'Authorized distributors in 20+ countries carry stock and provide local support. New distributor inquiries welcome.'
+    - title: Izplatītāju tīkls
+      description: 'Autorizēti izplatītāji vairāk nekā 20 valstīs tur krājumus un sniedz vietējo atbalstu. Aicinām jaunus izplatītājus pieteikties.'
       icon: tabler:users
-    - title: Government & Institutional
-      description: 'Direct supply to resorts, training academies, and institutional procurement programs. Compliance with institutional procurement requirements.'
+    - title: Valdības un institucionālais sektors
+      description: 'Tieša piegāde kūrortiem, mācību akadēmijām un institucionālā iepirkuma programmām. Atbilstība institucionālā iepirkuma prasībām.'
       icon: tabler:building-community
 steps2_logistics:
-  title: 'Global Logistics & Support'
-  subtitle: 'From factory to destination — we manage the entire supply chain.'
+  title: Pasaules loģistika un atbalsts
+  subtitle: 'No rūpnīcas līdz galamērķim — pārvaldām visu piegādes ķēdi.'
   items:
-    - title: Shipping Options
-      description: 'Sea freight (FOB Qingdao), air freight for urgent orders, and express courier for samples and spare parts.'
+    - title: Piegādes iespējas
+      description: 'Jūras kravas (FOB Cindao), gaisa kravas steidzamiem pasūtījumiem un eksprespakalpojums paraugiem un rezerves daļām.'
       icon: tabler:truck-delivery
-    - title: US Warehouse
-      description: 'Stock held in Montclair, CA for fast delivery across North America. West Coast: 2-3 days, Central: 3-4 days, East Coast: 4-5 days.'
+    - title: ASV noliktava
+      description: 'Krājumi Montclair, CA ātrai piegādei visā Ziemeļamerikā. Rietumu krasts: 2–3 dienas, centrālā daļa: 3–4 dienas, Austrumu krasts: 4–5 dienas.'
       icon: tabler:building-warehouse
-    - title: Spare Parts
-      description: 'Genuine OLagoon spare parts and consumables stocked year-round. Common parts ship within 24 hours.'
+    - title: Rezerves daļas
+      description: 'Oriģinālās OLagoon rezerves daļas un ekspluatācijas materiāli noliktavā visa gada garumā. Biežākās daļas nosūtāmas 24 stundu laikā.'
       icon: tabler:package
-    - title: Technical Support
-      description: 'Direct line to our engineering team for technical questions, repair advice, and replacement-part support. We support every pool generation we have built.'
+    - title: Tehniskais atbalsts
+      description: 'Tiešā līnija uz mūsu inženieru komandu tehniskiem jautājumiem, remonta padomiem un rezerves daļu atbalstam. Atbalstām visas baseinu paaudzes, kadas jebkad esam izgatavojuši.'
       icon: tabler:headset
 cta:
-  title: 'Want to become a distributor?'
-  subtitle: 'We are actively expanding our distribution network. Contact our export team to discuss partnership opportunities.'
+  title: Vēlaties kļūt par izplatītāju?
+  subtitle: 'Aktīvi paplašinām savu izplatīšanas tīklu. Sazinieties ar mūsu eksporta komandu, lai apspriestu partnerības iespējas.'
   actions:
     - variant: primary
-      text: Partnership inquiry
+      text: Partnerības pieprasījums
       href: /contact/
-    - text: View our product range
+    - text: Apskatiet mūsu produktu klāstu
       href: /products/

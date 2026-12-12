@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'B2B klientu risinājumu matrica | {SITE}'
+  description: 'Pilnīgā OLagoon B2B klientu risinājumu matrica, kas aptver 12 klientu tipus — no āra jaunuzņēmumu dibinātājiem līdz vasaras nometņu operatoriem.'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: B2B klientu risinājumi
+  title: '12 B2B risinājumu,<br />pielāgotu jūsu uzņēmumam'
+  subtitle: 'No jaunuzņēmumu dibinātājiem līdz globāliem izplatītājiem — atrodiet tieši jūsu biznesa modelim, nozarei un mērķiem izstrādāto OLagoon risinājumu.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: OLagoon rūpnīca un ražošanas uzņēmums
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: Klientu risinājumu matrica
+  subtitle: 'Katrs klienta tips, tā pamatvajadzība un tam paredzētā OLagoon risinājuma lapa.'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: Āra jaunuzņēmuma dibinātājs
+      need: Zīmola izveide
+      solutionPage: Izveidojiet savu baseinu zīmolu
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: Esošā āra zīmola vadītājs
+      need: Āra zīmola paplašināšana
+      solutionPage: Paplašiniet āra zīmola portfeli
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: E-komercijas uzņēmējs
+      need: E-komercijas izaugsme
+      solutionPage: E-komercijas baseinu zīmola attīstība
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: Veselības un SPA operators
+      need: Veselības programmas
+      solutionPage: Veselības un SPA baseinu programma
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: Nomas un pasākumu operators
+      need: Nomas darbība
+      solutionPage: Ilgmūžīga baseinu nomas flote
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: Kūrortu un viesnīcu operators
+      need: Viesu ērtības
+      solutionPage: Kūrortu baseinu pakete
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: Peldēšanas skola un ūdens sporta programma
+      need: Apmācības un izglītība
+      solutionPage: Peldēšanas skolas baseinu programma
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: Grezno villu un atvaļinājuma nomu operators
+      need: Augstākā līmeņa viesu pieredze
+      solutionPage: Grezno villu baseinu pakete
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: Mazumtirdzniecības tīkla pircējs
+      need: Mazumtirdzniecības kanāls
+      solutionPage: Mazumtirdzniecības privātā zīmola programma
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: Reģionālais izplatītājs un piegādes ķēdes partneris
+      need: Reģionālā izplatīšana
+      solutionPage: Reģionālais OEM un piegādes ķēdes partneris
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: Korporatīvo pasākumu un aktivitāšu aģentūra
+      need: Korporatīvie pasākumi
+      solutionPage: Korporatīvo pasākumu baseinu pakete
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: Vasaras nometņu un jaunatnes programmu operators
+      need: Jaunatnes programmas
+      solutionPage: Vasaras nometnes baseinu pakete
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: 'Nezināt, kurš risinājums der jūsu uzņēmumam?'
+  subtitle: 'Aprakstiet savu projektu mūsu B2B komandai, un mēs ieteiksim piemērotu konfigurāciju un cenas.'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: Runājiet ar mūsu B2B komandu
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: Lejupielādēt katalogu
       href: /resources/download-catalog/

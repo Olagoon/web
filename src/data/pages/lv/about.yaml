@@ -1,122 +1,122 @@
 meta:
-  title: 'About OLagoon — Inflatable Pool Brand & Manufacturer | {SITE}'
-  description: 'OLagoon is a global inflatable pool brand, operated by Olagoon LLC and built by our Qingdao Operation Team. Discover our story, engineering, certified quality, and country partner programs.'
+  title: 'Par OLagoon — piepūšamo baseinu zīmols un ražotājs | {SITE}'
+  description: 'OLagoon ir globāls piepūšamo baseinu zīmols, ko pārvalda Olagoon LLC un veido mūsu Cindao komanda. Atklājiet mūsu stāstu, inženieriju, sertificēto kvalitāti un valstu partneru programmas.'
   keywords:
-    - 'inflatable pools brand'
-    - 'inflatable pool brand'
-    - 'country pool distributor'
-    - 'co-branded pool collections'
+    - 'piepūšamo baseinu zīmols'
+    - 'piepūšamā baseina zīmols'
+    - 'baseinu izplatītājs valstī'
+    - 'kopzīmola baseinu kolekcijas'
 hero:
-  tagline: About us
+  tagline: Par mums
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/round-drop-stitch-wall-rings.webp
-    alt: OLagoon round drop-stitch pool wall rings
+    alt: OLagoon apaļie drop-stitch baseina sienu gredzeni
   title: |
-    Pool engineering, <br />
-    built the <span class="text-accent dark:text-white">OLagoon</span> way
-  subtitle: 'We started in a Qingdao workshop with one pool and a stubborn belief: backyard products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every pool still passes through the same hands that started the company.'
+    Baseinu inženierija, <br />
+    radīta <span class="text-accent dark:text-white">OLagoon</span> veidā
+  subtitle: 'Sākām Cindao darbnīcā ar vienu baseinu un neatlaidīgu pārliecību: pagalma produktiem jābūt konstruētiem tā, it kā tas būtu svarīgi, jo tā arī ir. Šodien mēs piegādājam produktus uz vairāk nekā 50 valstīm, taču katrs baseins joprojām iziet caur tām pašām rokām, kas nodibināja uzņēmumu.'
 
 stats:
-  title: By the numbers
+  title: Skaitļos
   columns: 4
   stats:
-    - title: Pools delivered
-      amount: '2,400+'
-    - title: Countries shipped
+    - title: Pristatīti baseini
+      amount: '2 400+'
+    - title: Valstis, uz kurām piegādājam
       amount: '40'
-    - title: Years of combined experience
+    - title: Gadu kopējā pieredze
       amount: '60'
-    - title: Average warranty response (hours)
+    - title: Vidējais garantijas atbildes laiks (stundas)
       amount: '24'
 
 features3_what_we_build:
-  title: What we build
-  subtitle: 'We started in a Qingdao workshop with one pool and a stubborn belief: backyard products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every pool still passes through the same hands that started the company.'
+  title: Ko radām
+  subtitle: 'Sākām Cindao darbnīcā ar vienu baseinu un neatlaidīgu pārliecību: pagalma produktiem jābūt konstruētiem tā, it kā tas būtu svarīgi, jo tā arī ir. Šodien mēs piegādājam produktus uz vairāk nekā 50 valstīm, taču katrs baseins joprojām iziet caur tām pašām rokām, kas nodibināja uzņēmumu.'
   columns: 3
   isBeforeContent: true
   items:
-    - title: Inflatable Pools
-      description: Family inflatable pools from 9 ft to 12 ft with rigid drop-stitch walls for full-size backyard swimming.
+    - title: Piepūšami baseini
+      description: 'Ģimenes piepūšami baseini no 9 līdz 12 pēdām ar stingrām drop-stitch sienām pilnvērtīgai peldēšanai pagalmā.'
       icon: tabler:pool
-    - title: Portable Hot Tubs
-      description: Portable hot tubs that heat, filter, and inflate in minutes — spa comfort without plumbing or wiring.
+    - title: Pārvietojami džakuzi
+      description: 'Pārvietojami džakuzi, kas uzsilst, filtrē un uzpūšas dažās minūtēs — SPA komforts bez santehnikas un elektroinstalācijas.'
       icon: tabler:ripple
-    - title: Premium Pool Packages
-      description: Complete pool packages with covers, filtration, and entry steps — everything a backyard needs, in one delivery.
+    - title: Augstākās klases baseinu komplekti
+      description: 'Pilnīgi baseinu komplekti ar segumiem, filtrēšanu un iekāpšanas pakāpieniem — viss, kas nepieciešams pagalmam, vienā piegādē.'
       icon: tabler:crown
 
 features3_more:
   columns: 3
   isAfterContent: true
   items:
-    - title: Accessories
-      description: Filters, pumps, covers, and accessories. All matched to our pools.
+    - title: Piederumi
+      description: 'Filtri, sūkņi, segumi un piederumi. Visi saderīgi ar mūsu baseiniem.'
       icon: tabler:package
-    - title: Repair & service
-      description: In-house pool repair, liner replacement and accessory upgrades.
+    - title: Remonts un apkope
+      description: 'Baseinu remonts pašu uzņēmumā, iekšējā apvalka nomaiņa un piederumu modernizācija.'
       icon: tabler:tool
-    - title: Custom builds
-      description: Project-by-project design for commercial, resort, and institutional customers.
+    - title: Individuāli pasūtījumi
+      description: 'Dizains, izstrādāts atsevišķi katram projektam, komerciāliem, kūrortu un institucionāliem klientiem.'
       icon: tabler:hammer
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-    alt: Pool design and engineering discussion
+    alt: Baseinu dizaina un inženierijas apspriede
 
 steps2_values:
-  title: Our values
-  subtitle: Three principles that have shaped every product since day one.
+  title: Mūsu vērtības
+  subtitle: Trīs principi, kas noteikuši katru produktu jau kopš pirmās dienas.
   items:
-    - title: Build like it carries your family
-      description: Every pool, weld and fastener is treated as if our own families will use it.
+    - title: Būvējiet tā, it kā tajā peldētos jūsu ģimene
+      description: 'Ar katru baseinu, metinājumu un stiprinājuma detaļu apietas tā, it kā tajos peldētos mūsu pašu ģimenes.'
       icon: tabler:heart
-    - title: Engineer before we sell
-      description: Every design is prototyped, pressure-tested, and certified before a single unit goes on sale.
+    - title: Inženierija pirms pārdošanas
+      description: 'Katrs dizains vispirms tiek pārveidots par prototipu, pārbaudīts zem spiediena un sertificēts, pirms pārdošanā nonāk pirmā vienība.'
       icon: tabler:settings
-    - title: Support that outlasts the warranty
-      description: Twenty-year-old pools still call us for spare parts, and we still pick up.
+    - title: Atbalsts, kas pārdzīvo garantiju
+      description: 'Divdesmit gadus kalpojušu baseinu īpašnieki joprojām zvana mums pēc rezerves daļām — un mēs joprojām atsaucamies.'
       icon: tabler:headset
 
 steps2_milestones:
-  title: Milestones
-  subtitle: A short version of the OLagoon story.
+  title: Svarīgākie posmi
+  subtitle: Īss OLagoon stāsts.
   isReversed: true
   items:
-    - title: Founded in a coastal workshop
-      description: Started by two marine engineers with a CNC mill and a stubborn idea.
+    - title: Dibināta piejūras darbnīcā
+      description: 'Sāka divi jūras inženieri ar CNC frēzmašīnu un neatlaidīgu ideju.'
       icon: tabler:building-factory
-    - title: First 1,000 pools delivered
-      description: Reached in our seventh year, mostly through word of mouth and repeat customers.
+    - title: Pirmie 1 000 baseinu piegādāti
+      description: 'Šo robežu sasniegām septītajā darbības gadā — galvenokārt pateicoties mutvārdu ieteikumiem un atkārtotiem klientiem.'
       icon: tabler:circle-check
-    - title: International export programme
-      description: Now shipping to 40+ countries with localised support partners on five continents.
+    - title: Starptautiska eksporta programma
+      description: 'Šodien piegādājam uz vairāk nekā 40 valstīm ar vietējiem atbalsta partneriem piecos kontinentos.'
       icon: tabler:world
 
 features2_locations:
-  title: Our locations
-  tagline: Find us
+  title: Mūsu atrašanās vietas
+  tagline: Atrodiet mūs
   columns: 3
   items:
-    - title: Headquarters & workshop
-      description: Qingdao, China — our design studio, factory, and main workshop under one roof.
-    - title: EU service centre
-      description: European warehouse and service centre handling spares, warranty claims, and fast local delivery.
-    - title: APAC partner network
-      description: Authorised service partners in Australia, Japan, Singapore and Hong Kong.
+    - title: Štābs un darbnīca
+      description: 'Cindao, Ķīna — mūsu dizaina studija, rūpnīca un galvenā darbnīca zem viena jumta.'
+    - title: ES servisa centrs
+      description: 'Eiropas noliktava un servisa centrs, kas apstrādā rezerves daļas, garantijas prasības un ātras vietējās piegādes.'
+    - title: Āzijas un Klusā okeāna partneru tīkls
+      description: 'Autorizēti servisa partneri Austrālijā, Japānā, Singapūrā un Honkongā.'
 
-brand_hub_tagline: Brand
-brand_hub_title: Explore Our Brand
-brand_hub_subtitle: Dive deeper into our pool engineering expertise, global presence, and the principles that drive us.
+brand_hub_tagline: Zīmols
+brand_hub_title: Atklājiet mūsu zīmolu
+brand_hub_subtitle: 'Iedziļinieties mūsu baseinu inženierijas kompetencē, pasaules klātbūtnē un principos, kas mūs vada.'
 
 brand_hub_cards:
-  - title: Engineering Expertise
-    desc: Decades of material science, precision manufacturing, and real-world testing — from PVC fabrication to drop-stitch technology.
+  - title: Inženierijas kompetence
+    desc: 'Desmitgažu materiālzinātne, precīza ražošana un testēšana reālos apstākļos — no PVC apstrādes līdz drop-stitch tehnoloģijai.'
     link: /brand-marine-expertise/
-    link_label: 'Learn more →'
-  - title: Global Presence
-    desc: Shipping to 50+ countries from our Qingdao facility with authorized service partners across Europe, Asia-Pacific, and the Americas.
+    link_label: 'Uzzināt vairāk →'
+  - title: Klātbūtne visā pasaulē
+    desc: 'Piegādes uz vairāk nekā 50 valstīm no mūsu Cindao rūpnīcas ar autorizētiem servisa partneriem visā Eiropā, Āzijas un Klusā okeāna reģionā un Amerikā.'
     link: /brand-global-presence/
-    link_label: 'Learn more →'
-  - title: Why OLagoon
-    desc: A brand built on verified quality — dual certification (ISO 9001 + BSCI), CE compliance, and exclusive country partnerships with limited co-branded collections for pool and leisure businesses.
+    link_label: 'Uzzināt vairāk →'
+  - title: Kāpēc OLagoon
+    desc: 'Zīmols, kura pamatā ir pārbaudīta kvalitāte — dubultā sertifikācija (ISO 9001 + BSCI), CE atbilstība un ekskluzīvas valsts partnerības ar ierobežotām kopzīmola kolekcijām baseinu un atpūtas uzņēmumiem.'
     link: /brand-why-olagoon/
-    link_label: 'Learn more →'
+    link_label: 'Uzzināt vairāk →'

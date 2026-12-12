@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'Baseinu nomas aprīkojuma piegādātājs un flotes risinājumi | {SITE}'
+  description: 'Baseinu nomas aprīkojuma piegādātājs ballīšu un pasākumu nomas operatoriem. Augstas rotācijas komerciālie drop-stitch baseini, radīti atkārtotai nomai — UV noturīgs PVC, pastiprinātas šuves, ātri žūstošas virsmas. Paplašiniet savu nomas biznesu ar OLagoon.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: 'Nomas operatori'
+  title: 'Paplašiniet savu nomas biznesu<br />ar pārliecību'
+  subtitle: 'Baseinu nomas aprīkojuma piegādātājs ballīšu un pasākumu nomas operatoriem. Augstas rotācijas baseini, radīti nomai brīvdienas pēc brīvdienas visu sezonu. Jūsu kalendārs nekad nestāv tukšs.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: 'OLagoon baseinu nomas flote, gatava brīvdienu rezervācijām'
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: 'Radīts nomas ritmam'
+  subtitle: 'Katrs baseins ir radīts 500+ nomas cikliem ar minimālu apkopi.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: '500+ nomas ciklu'
+      description: 'Vārsti un šuves cikliski testēti vairāk nekā 500 uzstādīšanu, nojaukšanu un satīšanu garumā.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'UV noturīgs audums'
+      description: 'Nekādas izbalēšanas vai degradācijas pēc pilnas āra lietošanas sezonas.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Drop-Stitch 2.0 kodols'
+      description: '16 000 diegu/m² — stingras sienas pie 5–6 PSI, ievērojami izturīgākas par parastiem piepūšamajiem izstrādājumiem.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Ātri žūstošas virsmas'
+      description: 'Baseini tiek noslaucīti un atkal satīti nākamajai rezervācijai mazāk nekā 30 minūtēs.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Kompakta uzglabāšana'
+      description: 'Baseini salokās uzglabāšanas maisos — visa nomas flote ietilpst vienā kravas furgonā.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Krāsu kodēti izmēri'
+      description: 'Personāls uzreiz paņem pareizo baseinu pēc krāsu kodētajiem izmēriem.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: 'Operāciju rādītāji'
   stats:
-    - title: Pool Setup
+    - title: 'Baseina uzstādīšana'
       amount: '< 30 min'
-    - title: Daily Care
+    - title: 'Ikdienas apkope'
       amount: '~15 min'
-    - title: Parts Dispatch
-      amount: '48h'
-    - title: Defect Rate
-      amount: '< 0.5%'
+    - title: 'Detaļu nosūtīšana'
+      amount: '48 h'
+    - title: 'Defektu līmenis'
+      amount: '< 0,5%'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: 'Flotes izmēra ceļvedis'
+  subtitle: 'Novērtējiet flotes izmēru un ienākumu potenciālu savai nomas operācijai.'
   tiers:
-    - label: Starter Fleet
-      pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
-      pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
-      pools: '8-12'
-      revenue: '$90K-$150K/yr'
+    - label: 'Sākuma flote'
+      pools: '2–3'
+      revenue: '25 000–45 000 USD gadā'
+    - label: 'Augoša operācija'
+      pools: '4–6'
+      revenue: '45 000–90 000 USD gadā'
+    - label: 'Vairāku komandu operācija'
+      pools: '8–12'
+      revenue: '90 000–150 000 USD gadā'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Gatavi paplašināt savu nomas biznesu?'
+  subtitle: 'Saņemiet nomas cenas vai salīdziniet baseinu modeļus savai operācijai.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Saņemt nomas cenas'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Salīdzināt baseinu modeļus'
       href: '/compare/'
       variant: 'secondary'

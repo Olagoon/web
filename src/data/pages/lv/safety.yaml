@@ -1,32 +1,32 @@
 meta:
-  title: 'Safety — Standards & Certifications | {SITE}'
-  description: 'OLagoon product safety: CE certified inflatable pools, rigorous testing, and compliance with international safety standards.'
+  title: 'Drošība — standarti un sertifikācija | {SITE}'
+  description: 'OLagoon produktu drošība: CE sertificēti piepūšami baseini, rūpīgi testi un atbilstība starptautiskajiem drošības standartiem.'
   keywords:
-    - 'pool safety standards'
-    - 'ce certified inflatable pool'
-    - 'inflatable pools safety'
-    - 'backyard pool compliance'
+    - 'baseinu drošības standarti'
+    - 'ce sertificēts piepūšams baseins'
+    - 'piepūšamo baseinu drošība'
+    - 'pagalma baseina atbilstība'
 hero:
-  tagline: Safety
-  title: Safety Standards & Certification
-  subtitle: Every OLagoon product undergoes rigorous testing and meets international safety standards for family and professional use.
+  tagline: 'Drošība'
+  title: 'Drošības standarti un sertifikācija'
+  subtitle: 'Katrs OLagoon produkts iziet rūpīgus testus un atbilst starptautiskajiem drošības standartiem ģimenes un profesionālai lietošanai.'
 
 certifications:
-  - title: CE Certification
-    description: All OLagoon pools comply with CE marking requirements under applicable European regulations for domestic inflatable swimming pools, including material safety and structural integrity testing.
-  - title: EN 71-8 Testing
-    description: Inflatable pools intended for domestic use are tested against EN 71-8 requirements for inflatable activity equipment — material strength, entrapment hazards, and structural integrity under load.
-  - title: REACH & RoHS Compliance
-    description: All pool materials — PVC fabrics, adhesives, and valve components — comply with EU REACH and RoHS regulations. No restricted substances, no compromises.
+  - title: 'CE sertifikācija'
+    description: 'Visi OLagoon baseini atbilst CE marķējuma prasībām saskaņā ar piemērojamajiem Eiropas noteikumiem mājsaimniecības piepūšamiem peldbaseiniem, tostarp materiālu drošības un konstrukcijas integritātes testiem.'
+  - title: 'EN 71-8 testi'
+    description: 'Piepūšami baseini, kas paredzēti mājsaimniecības lietošanai, tiek testēti pēc EN 71-8 prasībām piepūšamajām aktīvās atpūtas iekārtām — materiālu stiprums, iesprūšanas bīstamība un konstrukcijas integritāte slodzē.'
+  - title: 'REACH un RoHS atbilstība'
+    description: 'Visi baseina materiāli — PVC audumi, līmes un vārstu komponenti — atbilst ES REACH un RoHS regulām. Nav ierobežoto vielu, nav kompromisu.'
 
 related:
-  title: Related
+  title: 'Saistīts'
   links:
-    - text: Pool Safety Essentials Guide
+    - text: 'Ceļvedis: baseinu drošības pamati'
       url: /guides/pool-safety-essentials
-    - text: Technology
+    - text: 'Tehnoloģija'
       url: /technology
-    - text: All Products
+    - text: 'Visi produkti'
       url: /products
-    - text: Guides
+    - text: 'Ceļveži'
       url: /guides
