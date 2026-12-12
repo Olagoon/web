@@ -1,116 +1,116 @@
 meta:
-  title: 'Resort & Hotel Pool Supplier | Resort Pool Programs | {SITE}'
-  description: 'Resort pool supplier for hotels and resorts worldwide. Commercial-grade drop-stitch pool packages, custom branding, staff training, and guest-ready installation in a single day.'
+  title: 'Resort- og hotellbassengleverandør | Resortbassengprogrammer | {SITE}'
+  description: 'Resortbassengleverandør for hoteller og resorter i hele verden. Pakker med kommersielle drop-stitch-bassenger, custom-branding, opplæring av personalet og gjesteklar installasjon på én dag.'
 
 hero:
-  tagline: Resorts & Hotels
-  title: 'Turn Your Lawn Into a Guest Magnet<br />With Premium Pool Programs'
-  subtitle: 'OLagoon equips resorts worldwide with commercial-grade drop-stitch pools — from 2-pool boutique packages to 6+ pool flagship programs. Custom branding, staff training, and replacement parts included.'
+  tagline: Resorter og hoteller
+  title: 'Forvandle gressplenene dine til en gjestemagnet<br />med premium bassengprogrammer'
+  subtitle: 'OLagoon utstyrer resorter i hele verden med kommersielle drop-stitch-bassenger i industriel kvalitet — fra boutiquepakker med 2 bassenger til flagskibsprogrammer med 6+ bassenger. Custom-branding, opplæring av personalet og reservedeler er inkludert.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Resort guests enjoying a drop-stitch pool on the lawn
+    alt: Resortgjester som nyter et drop-stitch-basseng på gressplenen
 
 roi_section:
-  title: 'The Resort Pool Amenity Model'
-  subtitle: 'How resorts add guest-ready pool experiences in a single season — without permanent construction.'
+  title: 'Resortens bassengmodell'
+  subtitle: 'Slik tilføyer resorter gjesteklare bassengopplevelser på én sesong — uten permanent bygging.'
   metrics:
-    - metric: '1 Day'
-      label: Installation Time
-      detail: A complete pool zone set up in a day — no construction; permits vary by jurisdiction
-    - metric: '90% Less'
-      label: vs In-Ground Construction
-      detail: Typical investment compared with a permanent pool build
+    - metric: '1 dag'
+      label: Installasjonstid
+      detail: En komplett bassengsone satt opp på én dag — uten bygging; tillatelser varierer etter jurisdiksjon
+    - metric: '90 % mindre'
+      label: vs. nedgravet anlegg
+      detail: Typisk investering sammenlignet med et permanent bassenganlegg
     - metric: '20 cm'
-      label: Sit-On Walls
-      detail: Shallow, supervision-friendly water depth for families
-    - metric: '48h'
-      label: Parts Dispatch
-      detail: Replacement parts shipped worldwide within 48 hours
+      label: Sittevegger
+      detail: Grunn, oversiktlig vanndybde egnet for familier
+    - metric: '48 t'
+      label: Forsendelse av reservedeler
+      detail: Reservedeler sendes til hele verden innen 48 timer
 
 packages:
-  title: Resort Package System
-  subtitle: 'Choose the package that fits your guest capacity and season length. All packages include a 2-year warranty and CE certification.'
+  title: Pakkesystem for resorter
+  subtitle: 'Velg pakken som passer gjestekapasiteten og sesonglengden din. Alle pakkene inkluderer 2 års garanti og CE-sertifisering.'
   items:
-    - name: Starter Package
-      tagline: 'For boutique resorts and cabin parks'
+    - name: Startpakke
+      tagline: 'For boutique-resorter og hytteparker'
       features:
-        - '2 pools (Family Oasis 3 m × 2 m)'
-        - '2 sand-filter pump systems'
-        - 'Thermal covers + ground mats'
-        - 'Entry steps for easy access'
-        - 'Custom logo print on every pool'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $30K–$45K per season'
-      cta_text: 'Get Starter Package'
-    - name: Premium Package
-      tagline: 'For family resorts, 50-100 guests/day'
+        - '2 bassenger: Family Oasis (3 m × 2 m)'
+        - '2 sandfilterpumpesystemer'
+        - 'Termotrekk + undermatter'
+        - 'Inngangstrinn for enkel adgang'
+        - 'Custom logo-print på hvert basseng'
+        - '2 års garanti + CE-sertifisert'
+      revenue: 'Komplett program fra 30 000-45 000 $ per sesong'
+      cta_text: 'Få startpakken'
+    - name: Premium-pakke
+      tagline: 'For familieresorter, 50-100 gjester/dag'
       features:
-        - '4 pools (Family Oasis + Grand Lagoon flagship)'
-        - '4 sand-filter pump systems'
-        - 'Complete accessory sets (covers, mats, steps)'
-        - 'Full custom branding on every pool'
-        - 'Staff training session (online)'
-        - '48-hour replacement parts dispatch'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $45K–$70K per season'
+        - '4 bassenger (Family Oasis + flagskipet Grand Lagoon)'
+        - '4 sandfilterpumpesystemer'
+        - 'Komplette tilbehørsett (trekk, matter, trinn)'
+        - 'Full custom-branding på hvert basseng'
+        - 'Opplæring av personalet (online)'
+        - 'Forsendelse av reservedeler innen 48 timer'
+        - '2 års garanti + CE-sertifisert'
+      revenue: 'Komplett program fra 45 000-70 000 $ per sesong'
       popular: true
-      cta_text: 'Get Premium Package'
-    - name: Flagship Package
-      tagline: 'For large resorts & resort groups'
+      cta_text: 'Få premium-pakken'
+    - name: Flagskipspakke
+      tagline: 'For store resorter og resortkjeder'
       features:
-        - '6+ pools including the Grand Lagoon flagship'
-        - 'Complete accessory sets (pumps, covers, mats, steps)'
-        - 'On-site staff training (2 days)'
-        - 'Dedicated account manager'
-        - 'Priority replacement parts (24h dispatch)'
-        - 'Full custom branding across the fleet'
-        - 'Marketing photo & video package'
-        - '2-year warranty + CE certified'
-      revenue: 'Custom programs from $70K per season'
-      cta_text: 'Get Flagship Package'
+        - '6+ bassenger inkludert flagskipet Grand Lagoon'
+        - 'Komplette tilbehørsett (pumper, trekk, matter, trinn)'
+        - 'Opplæring på stedet (2 dager)'
+        - 'Dedikert account manager'
+        - 'Prioriterte reservedeler (forsendelse innen 24 timer)'
+        - 'Full custom-branding på hele flåten'
+        - 'Markedsføringspakke med foto og video'
+        - '2 års garanti + CE-sertifisert'
+      revenue: 'Skreddersydde programmer fra 70 000 $ per sesong'
+      cta_text: 'Få flagskipspakken'
 
 case_study:
-  quote: 'Two pools, one morning of setup, zero construction permits. By the first weekend our lawn had become the most photographed spot at the resort.'
-  author: 'General Manager'
-  location: 'Lakeside family resort, Minnesota, USA'
+  quote: 'To bassenger, én morgen med oppsetting, null byggetillatelser. Ved den første helgen hadde gressplenen vår blitt resortens mest fotograferte sted.'
+  author: 'Hotellsjef'
+  location: 'Familieresort ved sjøen, Minnesota, USA'
   results:
-    - label: 'Setup Time'
-      value: '1 Morning'
-    - label: 'Investment vs In-Ground'
-      value: '-90%'
-    - label: 'Warranty'
-      value: '2 Years'
+    - label: 'Oppsettingstid'
+      value: '1 morgen'
+    - label: 'Investering vs. nedgravet'
+      value: '-90 %'
+    - label: 'Garanti'
+      value: '2 år'
 
 features:
-  title: Why Resorts Choose OLagoon
-  subtitle: 'Commercial-grade durability, global logistics, and a partner who understands hospitality.'
+  title: Hvorfor resorter velger OLagoon
+  subtitle: 'Holdbarhet i kommersiell kvalitet, global logistikk og en partner som forstår hospitality.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Every pool is cycle-tested to survive season after season of daily guest use.'
+    - title: '500+ utleiesykluser'
+      description: 'Hvert basseng er syklustestet for å overleve sesong etter sesong med daglig gjestebruk.'
       icon: 'tabler:shield-check'
-    - title: '48h Parts Dispatch'
-      description: 'Replacement parts shipped within 48 hours — your guest experience never waits.'
+    - title: 'Reservedeler innen 48 t'
+      description: 'Reservedeler sendes innen 48 timer — gjesteopplevelsen din venter aldri.'
       icon: 'tabler:truck-delivery'
-    - title: 'Custom Branding'
-      description: 'Match your resort identity with custom colors and logo on every pool.'
+    - title: 'Custom-branding'
+      description: 'Match resortidentiteten din med custom-farger og logo på hvert basseng.'
       icon: 'tabler:palette'
-    - title: 'Staff Training'
-      description: 'Online and on-site training on setup, water care, and supervision for your activities team.'
+    - title: 'Opplæring av personalet'
+      description: 'Online og på stedet — opplæring i oppsetting, vannpleie og oppsyn for aktivitetsteamet ditt.'
       icon: 'tabler:school'
-    - title: 'Global Logistics'
-      description: 'Shipping to 50+ countries with consolidated freight options.'
+    - title: 'Global logistikk'
+      description: 'Forsendelse til over 50 land med konsoliderte fraktalternativer.'
       icon: 'tabler:world'
-    - title: 'CE Certified'
-      description: 'Every pool CE-marked, REACH-compliant, and built in an ISO 9001:2015 factory.'
+    - title: 'CE-sertifisert'
+      description: 'Hvert basseng er CE-merket, REACH-samsvar og bygget i en fabrikk sertifisert etter ISO 9001:2015.'
       icon: 'tabler:certificate'
 
 cta:
-  title: 'Ready to turn your lawn into a guest magnet?'
-  subtitle: 'Get your resort package quote or download our complete resort catalog.'
+  title: 'Klar til å forvandle gressplenene dine til en gjestemagnet?'
+  subtitle: 'Få tilbud på resortpakken din, eller last ned det komplette resortkatalogen vårt.'
   actions:
-    - text: 'Get Resort Package'
+    - text: 'Få resortpakken'
       href: '/contact/?package=resort'
       variant: 'primary'
-    - text: 'Download Resort Catalog'
+    - text: 'Last ned resortkatalogen'
       href: '/resources/download-catalog/'
       variant: 'secondary'

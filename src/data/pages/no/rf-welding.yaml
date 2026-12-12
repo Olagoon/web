@@ -1,89 +1,89 @@
 meta:
-  title: 'RF Welding Center — Dielectric Bonding for Airtight Seams | {SITE}'
-  description: 'Radio-frequency welding technology delivering compliant airtight seams. Peel testing, air-retention validation, and custom seam specifications.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'RF-sveisesenter — dielektrisk sammenføyning for lufttette sømmer | {SITE}'
+  description: 'Radiofrekvens-sveiseteknologi som leverer godkjente lufttette sømmer. Peel-testing, validering av luftfastholdelse og skreddersydde sømspesifikasjoner.'
+back_text: 'Tilbake til FoU-senteret'
+home_label: 'Hjem'
 
 hero:
   tagline: 'Lab 03'
-  title: 'RF Welding Center'
-  subtitle: 'Dielectric bonding technology for welds that hold under pressure'
+  title: 'RF-sveisesenter'
+  subtitle: 'Dielektrisk sammenføyningsteknologi for sveiser som holder under trykk'
   image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-  image_alt: 'OLagoon RF welding dielectric bonding process'
+  image_alt: 'OLagoons RF-sveiseprosess med dielektrisk sammenføyning'
 
-intro: 'An inflatable pool is only as reliable as its seams. A single weak weld can compromise an entire chamber — and in a filled pool, a chamber failure is not an inconvenience; it is a safety hazard. At OLagoon, we have invested in a dedicated Radio-Frequency (RF) Welding Center that combines industrial-grade dielectric welding presses with rigorous process control and post-weld testing. Every seam we produce is documented, traceable, and certified to meet or exceed the requirements of EN 16582-1 and EN 16582-3 — the European standards for domestic above-ground swimming pools.'
+intro: 'Et oppblåsbart basseng er bare like pålitelig som sømmene sine. Én enkelt svak sveis kan kompromittere et helt kammer — og i et fylt basseng er et kammerbrudd ikke en forstyrrelse; det er en sikkerhetsrisiko. Hos OLagoon har vi investert i et dedikert RF-sveisesenter (radiofrekvens) som kombinerer dielektriske sveisepresser i industriel kvalitet med stringent prosesskontroll og testing etter sveising. Hver søm vi produserer er dokumentert, sporbar og sertifisert til å oppfylle eller overstige kravene i EN 16582-1 og EN 16582-3 — de europeiske standardene for private svømmebassenger over bakken.'
 
 content_html: |
-  <h2>The science behind the seam</h2>
-  <p>RF welding uses high-frequency electromagnetic energy (typically 27.12 MHz) to excite the polar molecules within PVC-coated fabric, generating heat precisely at the material interface. Unlike hot-air or hot-wedge welding, RF welding creates a true molecular bond — the two fabric layers fuse into a single homogeneous material at the weld zone, producing a joint that is as strong as the parent material itself.</p>
+  <h2>Vitenskapen bak sømmen</h2>
+  <p>RF-sveising bruker høyfrekvent elektromagnetisk energi (typisk 27,12 MHz) til å aktivere de polære molekylene i PVC-belagt stoff og generere varme presist ved materialets grenseflate. I motsetning til varmluft- eller varmekilesveising skaper RF-sveising en ekte molekylær binding — de to stofflagene smelter sammen til ett homogent materiale i sveissonen og danner en forbindelse som er like sterk som selve grunnmaterialet.</p>
 
-  <h2>Welding equipment and process control</h2>
-  <p>Our welding centre is equipped with:</p>
+  <h2>Sveiseutstyr og prosesskontroll</h2>
+  <p>Sveisesenteret vårt er utstyrt med:</p>
   <table>
-    <thead><tr><th>Machine</th><th>Power / Capacity</th><th>Application</th></tr></thead>
+    <thead><tr><th>Maskin</th><th>Effekt/kapasitet</th><th>Anvendelse</th></tr></thead>
     <tbody>
-      <tr><td>Dielectric RF press 1</td><td>15 kW, platen 2000 × 600 mm</td><td>Main longitudinal seams, seam-band-to-wall joints</td></tr>
-      <tr><td>Dielectric RF press 2</td><td>10 kW, platen 1500 × 500 mm</td><td>Baffle welds, seam-band closure joints, valve patches</td></tr>
-      <tr><td>CNC controlled RF welder</td><td>8 kW, XY table 2500 × 1200 mm</td><td>Curved seams, logo/panel embossing, precision patchwork</td></tr>
-      <tr><td>Hot-wedge automatic welder</td><td>Variable temperature, 1.2 m/min max</td><td>Backup method for thick PVC seam-band fabric and repair work</td></tr>
+      <tr><td>Dielektrisk RF-presse 1</td><td>15 kW, plate 2000 × 600 mm</td><td>Viktigste langsgående sømmer, sammenføyninger mellom sømbånd og vegg</td></tr>
+      <tr><td>Dielektrisk RF-presse 2</td><td>10 kW, plate 1500 × 500 mm</td><td>Skottsveisinger, sammenføyninger for lukking av sømbånd, ventilplastre</td></tr>
+      <tr><td>CNC-styrt RF-sveiser</td><td>8 kW, XY-bord 2500 × 1200 mm</td><td>Buede sømmer, prägning av logo/paneler, presisjonsarbeid</td></tr>
+      <tr><td>Automatisk varmekilesveiser</td><td>Variabel temperatur, maks. 1,2 m/min</td><td>Reservemetode for tykt PVC-sømbåndsstoff og reparasjoner</td></tr>
     </tbody>
   </table>
-  <p>Every RF press is equipped with closed-loop temperature and pressure monitoring. Weld parameters — power, press time, cooling time, electrode pressure — are programmed per material type and recorded in our Manufacturing Execution System (MES) for full traceability.</p>
+  <p>Hver RF-presse er utstyrt med lukket temperatur- og trykkovervåking. Sveiseparametre — effekt, presstid, kjøletid, elektrodetrykk — programmeres per materialtype og registreres i vårt Manufacturing Execution System (MES) for full sporbarhet.</p>
 
-  <h2>Weld quality tests — every seam, every pool</h2>
-  <p>Weld integrity is verified through a mandatory four-test protocol:</p>
+  <h2>Testing av sveisekvalitet — hver søm, hvert basseng</h2>
+  <p>Sveisens integritet verifiseres gjennom en obligatorisk firetestprotokoll:</p>
   <ol>
-    <li><strong>Visual inspection</strong> — 100 % of seams are visually inspected for burn-through, misalignment, contamination, or incomplete fusion. Reject rate threshold: 0.5 % of linear metres.</li>
-    <li><strong>Peel test</strong> — A 25 mm wide strip is cut from a test coupon welded with each production batch. Minimum peel force: 120 N/25 mm for PVC 1100 dtex.</li>
-    <li><strong>Air-retention test</strong> — Every completed chamber is pressurised to 1.5 × working pressure and held for 30 minutes. Pressure drop must not exceed 2 %.</li>
-    <li><strong>Thermal cycling test</strong> — Sample coupons are cycled from -20 °C to +60 °C for 50 cycles, then peel-tested again. Acceptable strength loss: &lt; 10 %.</li>
+    <li><strong>Visuell inspeksjon</strong> — 100 % av sømmene inspiseres visuelt for gjennombrenning, feiljustering, forurensning eller ufullstendig fusjon. Avvisningsgrense: 0,5 % av løpende meter.</li>
+    <li><strong>Peel-test</strong> — En strimmel på 25 mm klippes fra en testprøve sveist med hver produksjonsbatch. Minste peel-kraft: 120 N/25 mm for PVC 1100 dtex.</li>
+    <li><strong>Luftfastholdelsestest</strong> — Hvert ferdig kammer trykksattes til 1,5 × arbeidstrykk og holdes i 30 minutter. Trykkfallet må ikke overstige 2 %.</li>
+    <li><strong>Termisk syklustest</strong> — Prøvemateriale sykles fra -20 °C til +60 °C i 50 sykluser og peel-testes deretter på nytt. Akseptabelt styrketap: &lt; 10 %.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Peel Strength Comparison — RF vs Hot-Air Welding (PVC 1100 dtex)</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Sammenligning av peel-styrke — RF vs. varmluftssveising (PVC 1100 dtex)</p>
     <div class="space-y-3">
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">RF Weld</span>
+        <span class="w-24 text-xs font-medium">RF-sveis</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">184 N</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Hot-Air</span>
+        <span class="w-24 text-xs font-medium">Varmluft</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">130 N</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Min</span>
+        <span class="w-24 text-xs font-medium">Min.</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-green-500 rounded" style="width:48%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">96 N</span>
       </div>
     </div>
-    <p class="text-xs text-gray-400 mt-2">RF welding consistently achieves 90-95 % of parent-material strength, well above the minimum.</p>
+    <p class="text-xs text-gray-400 mt-2">RF-sveising oppnår konsekvent 90-95 % av grunnmaterialets styrke — godt over minimumskravet.</p>
   </div>
 
-  <h2>Professional expertise</h2>
-  <p>Our welding team is led by a senior process engineer with 11 years of experience in dielectric welding of coated textiles. Each operator completes a 6-month in-house certification programme before being allowed to work on production seams. Recertification is required annually, including a practical weld test evaluated against our internal Grade-A standard (peel strength ≥ 160 N/25 mm).</p>
+  <h2>Profesjonell ekspertise</h2>
+  <p>Sveiseteamet vårt ledes av en senior prosessingeniør med 11 års erfaring med dielektrisk sveising av belagte tekstiler. Hver operatør fullfører et 6-måneders internt sertifiseringsprogram før vedkommende får arbeide på produksjonssømmer. Re-sertifisering kreves årlig, inkludert en praktisk sveisetest vurdert etter vår interne A-standard (peel-styrke ≥ 160 N/25 mm).</p>
 
-  <h2>Custom welding solutions for unique requirements</h2>
-  <p>We understand that one welding specification does not fit every application. Our RF Welding Center routinely develops custom seam configurations for clients with special requirements:</p>
+  <h2>Skreddersydde sveiseløsninger for særlige behov</h2>
+  <p>Vi forstår at én sveisesspesifikasjon ikke passer til alle anvendelser. RF-sveisesenteret vårt utvikler løpende skreddersydde sømkonfigurasjoner for kunder med særlige krav:</p>
   <ul>
-    <li><strong>Multi-layer reinforcement patches</strong> — for high-wear areas such as the wall corners and entry points, we develop multi-pass RF welds that integrate a wear-resistant outer layer without compromising flexibility.</li>
-    <li><strong>Conductive or RF-opaque seams</strong> — for specialty applications requiring electromagnetic shielding, we weld in conductive mesh layers within the seam stack-up.</li>
-    <li><strong>Colour-change panel welding</strong> — dual-colour fabric panels (e.g. orange wall + grey floor) welded with a concealed overlap to maintain brand aesthetics without a visible join line.</li>
+    <li><strong>Flerlags-forsterkningsplastre</strong> — for områder med stort slitasje som vegghjørner og inngangspunkter utvikler vi flerpass-RF-sveiser som integrerer et slitasjestærkt ytre lag uten å gå på kompromiss med fleksibiliteten.</li>
+    <li><strong>Ledende eller RF-uigjennomtrengelige sømmer</strong> — for spesialanvendelser som krever elektromagnetisk avskjerming, sveiser vi ledende mesh-lag inn i sømstabelen.</li>
+    <li><strong>Sveising av panelskifte</strong> — tofargede stoffpaneler (f.eks. oransje vegg + grått gulv) sveises med en skjult overlappning, slik at merkevarens estetikk bevares uten en synlig overgangslinje.</li>
   </ul>
 
-  <h2>Our commitment to you</h2>
-  <p>Every pool we deliver carries our weld-quality guarantee: if any seam fails in normal service within the warranty period, we repair or replace the affected chamber at no cost, and a root-cause investigation is performed to prevent recurrence. This is not simply a warranty — it is a commitment to continuous improvement driven by real-world operational data.</p>
-  <p>When you choose OLagoon, you are choosing seams that are engineered, tested, and documented — not just welded. That is the difference between a pool that holds water and a pool that holds up season after season.</p>
+  <h2>Løftet vårt til deg</h2>
+  <p>Hvert basseng vi leverer bærer vår garanti for sveisekvalitet: hvis en søm svikter ved normal bruk innen garantiperioden, reparerer eller erstatter vi det berørte kammeret uten kostnad, og det gjennomføres en årsaksanalyse for å forhindre gjentakelse. Dette er ikke bare en garanti — det er et engasjement for løpende forbedring drevet av driftsdata fra virkeligheten.</p>
+  <p>Når du velger OLagoon, velger du sømmer som er konstruert, testet og dokumentert — ikke bare sveist. Det er forskjellen på et basseng som holder vann og et basseng som holder sesong etter sesong.</p>
 
 cta:
-  title: 'Discuss your welding requirements'
-  subtitle: 'Custom seam specifications, material compatibility, or process validation.'
-  button_text: 'Contact our welding team'
+  title: 'Diskuter sveisekravene dine'
+  subtitle: 'Skreddersydde sømspesifikasjoner, materialkompatibilitet eller prosessvalidering.'
+  button_text: 'Kontakt sveiseteamet vårt'
   button_link: /contact/

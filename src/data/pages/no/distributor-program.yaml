@@ -1,117 +1,123 @@
 meta:
-  title: 'Country Partners — One Country, One Official OLagoon Distributor | {SITE}'
-  description: 'Apply to become the official OLagoon distributor for your country. One authorized partner per market, territory protection, direct-factory margins, annual rebates, and a 10-module country partner support program for global pool distributors.'
+  title: 'Landspartnere — ett land, én offisiell OLagoon-distributør | {SITE}'
+  description: 'Søk på å bli den offisielle OLagoon-distributøren i landet ditt. Én autorisert partner per marked, områdebeskyttelse, marginer direkte fra fabrikken, årlige rabatter og et landspartnerstøtteprogram med 10 moduler for globale bassengdistributører.'
   keywords:
-    - 'country partnership program'
-    - 'become a distributor'
-    - 'pool distributorship'
-    - 'one country one distributor'
-    - 'inflatable pool distributor'
-    - 'pool distribution'
-    - 'country partnership application'
+    - 'landspartnerskapsprogram'
+    - 'bli distributør'
+    - 'bassengdistribusjon'
+    - 'ett land én distributør'
+    - 'distributør av oppblåsbare bassenger'
+    - 'bassengdistribusjon'
+    - 'søknad om landspartnerskap'
 hero:
-  tagline: 'Country Partnership'
-  title: 'One Country.<br />One Official OLagoon Distributor.'
-  subtitle: 'OLagoon appoints a single authorized country distributor for each approved market. Exclusive territory, dealer pricing with annual rebates, and a full distributor support program — in exchange for a signed agreement and a real commitment to build the market.'
+  tagline: 'Landspartnerskap'
+  title: 'Ett land.<br />Én offisiell OLagoon-distributør.'
+  subtitle: 'OLagoon utpeker én enkelt autorisert landsdistributør for hvert godkjente marked. Eksklusivt område, forhandlerpriser med årlige rabatter og et fullstendig distributørstøtteprogram — i bytte mot en undertegnet avtale og en reell forpliktelse til å bygge opp markedet.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Søk på landspartnerskap'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Find Your Local Distributor'
+    - text: 'Finn din lokale distributør'
       href: /distributor-program/
       variant: secondary
-    - text: 'Request Dealer Price List'
+    - text: 'Be om forhandlerprisliste'
       href: /contact/?subject=Dealer Price List
       variant: secondary
 stats:
   - value: '1'
-    label: 'Official distributor per country or region'
+    label: 'Offisiell distributør per land eller region'
   - value: '100–300'
-    label: 'Minimum first order (Country / Regional)'
+    label: 'Minimum første ordre (land / region)'
   - value: '50+'
-    label: 'Countries served globally'
+    label: 'Land betjent globalt'
   - value: '12–16'
-    label: 'Weeks standard lead time (FOB Qingdao)'
+    label: 'Ukers standard leveringstid (FOB Qingdao)'
 features:
-  title: 'Why Partner With OLagoon'
-  subtitle: 'A one-country-one-distributor model with the support structure to make the territory pay. Exclusivity is earned and maintained — not a permanent right.'
+  title: 'Hvorfor inngå partnerskap med OLagoon'
+  subtitle: 'En ett-land-én-distributør-modell med støttestrukturen som gjør området lønnsomt. Eksklusivitet tjenes og opprettholdes — det er ikke en permanent rettighet.'
   columns: 3
   items:
-    - title: 'Territory Exclusivity'
-      description: 'One authorized distributor per country or region. No parallel imports, no internal competition. Your investment builds your own moat.'
+    - title: 'Områdeeksklusivitet'
+      description: 'Én autorisert distributør per land eller region. Ingen parallelimport, ingen intern konkurranse. Investeringen din bygger din egen grav.'
       icon: 'tabler:shield-check'
-    - title: 'Channel Conflict Protection'
-      description: 'Direct orders from your region are routed through you, and pricing protects your margin. OLagoon does not sell around its country partners.'
+    - title: 'Beskyttelse mot kanalkonflikt'
+      description: 'Direkte ordrer fra regionen din sendes gjennom deg, og prissettingen beskytter marginen din. OLagoon selger ikke utenom landspartnerne sine.'
       icon: 'tabler:users'
-    - title: 'Direct-Factory Margins & Rebates'
-      description: 'Dealer price list with rebates on committed volumes. No middlemen. FOB Qingdao shipping with full export documentation.'
+    - title: 'Marginer og rabatter direkte fra fabrikken'
+      description: 'Forhandlerprisliste med rabatter ved forpliktede volumer. Ingen mellomledd. FOB Qingdao-forsendelse med full eksportdokumentasjon.'
       icon: 'tabler:coins'
-    - title: '10-Module Partner Support Program'
-      description: 'Onboarding, go-to-market, training, marketing and joint market funding, spare parts and after-sales, warranty, ordering tools, and a partner portal — covered in your Distribution Agreement.'
+    - title: 'Partnerstøtteprogram med 10 moduler'
+      description: 'Onboarding, go-to-market, opplæring, markedsføring og felles markedsfinansiering, reservedeler og ettersalg, garanti, bestillingsverktøy og en partnerportal — alt dekket i distribusjonsavtalen din.'
       icon: 'tabler:rocket'
-    - title: 'Marketing & Joint Market Funds'
-      description: 'Localized campaign assets, dealer POS materials, event kits, digital content in multiple languages, and co-marketing support for launch seasons.'
+    - title: 'Markedsføring og felles markedsmidler'
+      description: 'Lokaliserte kampanjeaktiver, POS-materiell til forhandlere, arrangementskasser, digitalt innhold på flere språk og co-marketing-støtte til lanseringssesonger.'
       icon: 'tabler:mood-smile'
-    - title: 'Product, Sales & Technical Training'
-      description: 'Structured onboarding sessions on product, sales, and technical knowledge, with updated materials as the range evolves.'
+    - title: 'Produkt-, salgs- og teknisk opplæring'
+      description: 'Strukturerte onboarding-økter i produkt-, salgs- og teknisk kunnskap, med oppdatert materiell etter hvert som sortimentet utvikler seg.'
       icon: 'tabler:presentation'
-    - title: 'Spare Parts & After-Sales Support'
-      description: 'Spare parts supply, warranty registration and claims handling, and product datasheets and manuals for your local service team.'
+    - title: 'Reservedeler og ettersalgsstøtte'
+      description: 'Forsyning av reservedeler, garantiregistrering og saksbehandling samt produktdatablad og manualer til det lokale serviceteamet ditt.'
       icon: 'tabler:settings'
-    - title: 'Dedicated Account Manager & Partner Portal'
-      description: 'A personal distributor manager plus access to price lists, order status, and marketing resources through the OLagoon partner portal.'
+    - title: 'Dedikert kundeansvarlig og partnerportal'
+      description: 'En personlig distribusjonsansvarlig pluss tilgang til prislister, ordrestatus og markedsføringsressurser via OLagoons partnerportal.'
       icon: 'tabler:user-check'
 table:
-  title: 'Partnership Tiers, MOQ & Order Terms'
-  subtitle: 'Choose the tier that matches your market potential. All prices in USD, FOB Qingdao.'
-  caption: 'Sample and trial orders (5–30 units) carry no territorial protection. Country exclusivity applies only to signed Country / Regional Distributor agreements — it is maintained by first-order completion, annual purchase targets, local stock, after-sales capability, and continued market investment, and is not a permanent or perpetual right.'
+  title: 'Partnerskapsnivåer, MOQ og ordrevilkår'
+  subtitle: 'Velg nivået som matcher markedspotensialet ditt. Alle priser i USD, FOB Qingdao.'
+  caption: 'Prøve- og testordrer (5–30 enheter) har ingen områdebeskyttelse. Landeksklusivitet gjelder bare undertegnede avtaler som lands-/regiondistributør — den opprettholdes gjennom gjennomføring av første ordre, årlige kjøpsmål, lokalt lager, ettersalgsevne og fortsatt markedsinvestering, og er ikke en permanent eller evig rettighet.'
   head:
-    - Program Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Programnivå
+    - Minimumsordre (enheter)
+    - Leveringstid
+    - Betaling
   rows:
-    - [Sample / Product Evaluation, 5–10, 15–20 working days, 100% prepaid]
-    - [Trial Order, 10–30, 15–20 working days, 100% prepaid]
-    - [Authorized Dealer, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Country / Regional Distributor, 100–300, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [Custom & Private Label (standard), 50+, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Deep Custom (new molds, packaging), 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
-    - [Full Product Line Rights, '300–1,000', 10–14 weeks, 30% deposit / 70% before shipment]
+    - [Prøve / produktevaluering, 5–10, 15–20 arbeidsdager, 100 % forhåndsbetalt]
+    - [Testordre, 10–30, 15–20 arbeidsdager, 100 % forhåndsbetalt]
+    - [Autorisert forhandler, 30–50, 12–16 uker, 30 % depositum / 70 % før forsendelse]
+    - [Lands- / regiondistributør, 100–300, 10–14 uker, 30 % depositum / 70 % før forsendelse]
+    - [Custom og private label (standard), 50+, 12–16 uker, 30 % depositum / 70 % før forsendelse]
+    - [
+        Dyp custom (nytt verktøy,
+        emballasje),
+        200+,
+        12–16 uker + 15–20 dager med verktøy,
+        30 % depositum / 70 % før forsendelse,
+      ]
+    - [Rettigheter til hele produktlinjen, '300–1 000', 10–14 uker, 30 % depositum / 70 % før forsendelse]
 faqs:
-  title: 'Country Partnership — FAQ'
-  subtitle: 'The questions serious country partners ask before applying.'
+  title: 'Landspartnerskap — FAQ'
+  subtitle: 'Spørsmålene seriøse landspartnere stiller før de søker.'
   items:
-    - title: 'What does one-country-one-distributor really mean?'
-      description: 'OLagoon appoints a single authorized distributor with exclusive rights for a defined territory. We do not sell from our global or regional channels into a protected country. Your territory ownership holds for as long as the Distribution Agreement is met.'
-    - title: 'Is the territory exclusive forever?'
-      description: 'No. Exclusivity is conditional, not perpetual. It is maintained through a signed Distribution Agreement, completion of your first order, annual purchase targets, local stock, after-sales capability, and continued market investment. If these are not met, the territory can be renegotiated or reassigned.'
-    - title: 'What is the minimum first order?'
-      description: 'Country and regional distributors start at 100–300 units; authorized dealers at 30–50 units; trial orders from 10–30 units let you validate the market first (trial and sample orders carry no territory protection). Custom and private-label programs follow separate MOQs listed in the tiers above.'
-    - title: 'What support is included in the 10-module support program?'
-      description: 'Tiers and qualification, territory protection, MOQ / pricing / annual rebates, inventory and order execution, marketing assets and joint market funds, product / sales / technical training, spare parts and after-sales, warranty registration, the partner portal, and product datasheets, marketing asset library, annual rebate schedule, and shipping and packing lists.'
-    - title: 'How does OLagoon protect me from channel conflict?'
-      description: 'Each territory has exactly one authorized distributor. Inquiries and direct orders from your region are routed through you, website forms are forwarded toward the local partner where one exists, and the global team only escalates when a partner does not respond.'
-    - title: 'What are the shipping and payment terms?'
-      description: 'Orders ship FOB Qingdao with full export documentation. Production orders are 30% deposit with 70% before shipment; trial and sample orders are prepaid. Production runs take 12–16 weeks at 50–100 units, 10–14 weeks at 300–1,000 units, and 8–12 weeks above 1,000 units; sample runs ship in 15–20 working days.'
-    - title: 'How do I apply?'
-      description: 'Send your application via the contact form with market details. We review market fit, retail presence, and logistics capability, then respond within 3 business days with next steps and a sample Distribution Agreement.'
+    - title: 'Hva betyr ett-land-én-distributør egentlig?'
+      description: 'OLagoon utpeker én enkelt autorisert distributør med eksklusive rettigheter for et definert område. Vi selger ikke fra våre globale eller regionale kanaler inn i et beskyttet land. Området ditt tilhører deg så lenge betingelsene i distribusjonsavtalen er oppfylt.'
+    - title: 'Er området eksklusivt for evig?'
+      description: 'Nei. Eksklusivitet er betinget, ikke evig. Den opprettholdes gjennom en undertegnet distribusjonsavtale, gjennomføring av første ordre, årlige kjøpsmål, lokalt lager, ettersalgsevne og fortsatt markedsinvestering. Hvis disse betingelsene ikke er oppfylt, kan området forhandles på nytt eller overføres til andre.'
+    - title: 'Hva er minimum for den første ordren?'
+      description: 'Lands- og regiondistributører starter ved 100–300 enheter; autoriserte forhandlere ved 30–50 enheter; testordrer fra 10–30 enheter lar deg validere markedet først (test- og prøveordrer har ingen områdebeskyttelse). Custom- og private label-programmer følger separate MOQer som er oppført i nivåene ovenfor.'
+    - title: 'Hvilken støtte inngår i støtteprogrammet med 10 moduler?'
+      description: 'Nivåer og kvalifikasjon, områdebeskyttelse, MOQ / prissetting / årlige rabatter, lager og ordrekjøring, markedsføringsaktiver og felles markedsmidler, produkt- / salgs- / teknisk opplæring, reservedeler og ettersalg, garantiregistrering, partnerportalen samt produktdatablad, bibliotek med markedsføringsaktiver, årlig rabattplan og frakt- og pakklister.'
+    - title: 'Hvordan beskytter OLagoon meg mot kanalkonflikt?'
+      description: 'Hvert område har nøyaktig én autorisert distributør. Forespørsler og direkte ordrer fra regionen din sendes gjennom deg, nettskjemaer videresendes til den lokale partneren der en slik finnes, og det globale teamet eskalerer bare når en partner ikke svarer.'
+    - title: 'Hva er frakt- og betalingsvilkårene?'
+      description: 'Ordrer sendes FOB Qingdao med full eksportdokumentasjon. Produksjonsordrer betales med 30 % depositum og 70 % før forsendelse; test- og prøveordrer forhåndsbetales. Produksjonsserier tar 12–16 uker ved 50–100 enheter, 10–14 uker ved 300–1 000 enheter og 8–12 uker over 1 000 enheter; prøveserier sendes på 15–20 arbeidsdager.'
+    - title: 'Hvordan søker jeg?'
+      description: 'Send søknaden din via kontaktskjemaet med detaljer om markedet. Vi går gjennom markedspass, detaljhandelstilstedeværelse og logistikkapasitet, og svarer innen 3 virkedager med neste trinn og et eksemplar av distribusjonsavtalen.'
 cta:
-  title: 'Own your market.'
-  subtitle: 'Apply for the OLagoon Country Partnership and get a response within 3 business days.'
+  title: 'Ei markedet ditt.'
+  subtitle: 'Søk på OLagoon-landspartnerskapet og få svar innen 3 virkedager.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Søk på landspartnerskap'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Download the Program Overview'
+    - text: 'Last ned programoversikten'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Partner With'
-  sentence: 'OLagoon partners with established outdoor, garden, and leisure distributors who serve retail chains, rental operators, swim schools, resorts, and residential buyers with premium drop-stitch inflatable pools — and who commit to building the OLagoon brand in their country.'
+  tagline: 'Hvem vi inngår partnerskap med'
+  sentence: 'OLagoon inngår partnerskap med etablerte outdoor-, hage- og fritidsdistributører som betjener detaljhandelskjeder, utleieoperatører, svømmeskoler, resorter og private kjøpere med premium drop-stitch-bassenger — og som forplikter seg til å bygge opp merket OLagoon i landet sitt.'
   audiences:
-    - 'Pool & Outdoor Leisure Distributors'
-    - 'Outdoor & Sports Retail'
-    - 'Rental & Resort Operators'
-    - 'Swim & Aquatic Schools'
-    - 'Backyard Leisure Communities'
+    - 'Basseng- og outdoordistributører'
+    - 'Outdoor- og sportsdetaljhandel'
+    - 'Utleie- og resortoperatører'
+    - 'Svømme- og vannskoler'
+    - 'Fritidsfellesskap i hagen'
