@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'Peralatan Kilang — Pemotongan, Kimpalan RF & Percetakan | {SITE}'
+  description: 'Peralatan pembuatan OLagoon gred industri: pemotongan PVC, kimpalan RF, percetakan digital, pemasangan, dan ujian untuk kolam tiup.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'peralatan pembuatan kolam'
+    - 'kilang kolam tiup'
+    - 'kimpalan rf pvc'
+    - 'pengeluaran kolam tiup'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: Peralatan
+  title: Peralatan & Jentera Pembuatan
+  subtitle: Peralatan gred industri merentas pemotongan, kimpalan, percetakan, dan pemasangan
+  back_label: Kembali ke Kilang
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: Pemotongan & Penyediaan Bahan
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+      - name: Mesin Pemotong PVC Automatik
+        spec: Terkawal CNC, 6.5 m × 2.5 m, ketepatan 0.1 mm
+        desc: Mesin pemotong automatik terkawal komputer untuk fabrik PVC dan drop-stitch. Perisian penyusunan mengoptimumkan penggunaan bahan sehingga sisa di bawah 5%.
+      - name: Mesin Sebar Fabrik
+        spec: Lebar maksimum 3 m, suapan terkawal tegangan
+        desc: Menyebarkan fabrik dalam satu atau beberapa lapisan dengan tegangan terkawal untuk mengelakkan herotan sebelum pemotongan.
 
-  - title: Chamber Welding & Bonding
+  - title: Kimpalan & Pengikatan Kebuk
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+      - name: Mesin Penyegelan Haba
+        spec: Kimpalan udara panas, boleh ubah 200–600 °C, 0.5–5 m/min
+        desc: Mesin penyegelan haba udara panas untuk mengikat dan mengimpal sambungan PVC dan jalur jahitan. Digunakan untuk mencantum, menyegel, dan meleburkan kebuk dinding dan sambungan lantai.
+      - name: Akuan RF Dielektrik
+        spec: 15 kW, pelat 2000 × 600 mm
+        desc: Akuan kimpalan frekuensi radio untuk jahitan membujur utama, jalur jahitan, dan fabrikasi kebuk besar.
+      - name: Alat Kimpal RF Terkawal CNC
+        spec: 8 kW, meja XY 2500 × 1200 mm
+        desc: Kimpalan jahitan melengkung boleh atur cara untuk geometri kompleks, timbulan logo, dan tampalan berketepatan tinggi.
 
-  - title: pools Manufacturing
+  - title: Pembuatan Kolam
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+      - name: Akuan Laminasi Teras Drop-Stitch
+        spec: Akuan format besar untuk teras drop-stitch sehingga panjang 5 m
+        desc: Laminasi berketepatan tinggi teras drop-stitch kepada laminat PVC luar. Setiap lapisan diikat dengan tekanan untuk kualiti dan kekuatan yang konsisten.
+      - name: Penghala CNC (5-paksi)
+        spec: Ruang kerja 3 m × 2 m × 1 m, spindel berpenyejuk air
+        desc: Pemesinan pelabuhan injap, keratan pemegang, dan komponen kolam tersuai.
 
-  - title: Pool Printing & Decoration
+  - title: Percetakan & Hiasan Kolam
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+      - name: Pencetak Digital
+        spec: Inkjet resolusi tinggi, lebar cetak sehingga 2 m
+        desc: Percetakan digital terus-ke-fabrik untuk grafik dinding kolam warna penuh. Mencetak corak tersuai, gradien, dan imej berkualiti foto dengan dakwa berasaskan air tahan UV.
+      - name: Mesin Cetakan Skrin
+        spec: Manual dan semi-automatik, pendaftaran pelbagai warna
+        desc: Cetakan skrin untuk logo kolam, tanda jenama, dan corak berulang. Menghasilkan cetakan tahan lama dan legap dengan penepuan warna jelas.
 
-  - title: Assembly & Fitting
+  - title: Pemasangan & Penyesuaian
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+      - name: Stesen Pemasangan Kolam
+        spec: Modular boleh laras, susun atur pelbagai stesen
+        desc: Pemasangan pemegang, D-ring, injap, fitting saliran, dan aksesori pada badan kolam.
+      - name: Akuan Pemasangan Injap
+        spec: Pneumatik, tekanan boleh laras
+        desc: Pemasangan dan penyegelan berketepatan tinggi injap Halkey-Roberts dan Leafield.
+      - name: Akuan Pengikatan Aksesori
+        spec: 3 m × 1.5 m, terkawal suhu
+        desc: Kimpalan haba pemegang, D-ring, dan tampalan pemasangan pada dinding kolam dengan kekuatan pelepasan yang konsisten.
 
-  - title: Testing & Quality Control
+  - title: Ujian & Kawalan Kualiti
     items:
-      - name: Universal Tensile Tester
+      - name: Penguji Tegangan Universal
         spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+        desc: Ujian daya putus, pemanjangan semasa putus, dan perambatan koyakan untuk kumpulan fabrik.
+      - name: Rig Ujian Penahanan Udara
+        spec: Boleh atur cara, penahanan tekanan 30 minit
+        desc: Ujian penahanan tekanan automatik bagi setiap kebuk dinding sebelum pemasangan.
+      - name: Penguji Pelepasan Jahitan
+        spec: Pelepasan 180° bermotor pada 100 mm/min
+        desc: Ujian kekuatan pelepasan jahitan kimpalan dan dilekat mengikut ASTM D751.
+      - name: Kebuk Penyehatan Xenon-Arc
+        spec: Pendedahan 2000 jam
+        desc: Ujian rintangan UV untuk perubahan warna dan pengekalan kekuatan.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: Berminat dengan lawatan kilang?
+  desc: Kami mengalu-alukan pelawat ke kemudahan Qingdao kami. Lihat peralatan dan proses kami secara langsung.
+  label: Jadualkan lawatan →
   link: /contact/

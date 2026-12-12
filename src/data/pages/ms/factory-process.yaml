@@ -1,52 +1,52 @@
 meta:
-  title: 'Manufacturing Process — From Raw Material to Pool | {SITE}'
-  description: 'From raw material to backyard-ready pool: every step of the OLagoon manufacturing process under our control, from cutting and welding to testing.'
+  title: 'Proses Pembuatan — Daripada Bahan Mentah ke Kolam | {SITE}'
+  description: 'Daripada bahan mentah ke kolam sedia halaman belakang: setiap langkah proses pembuatan OLagoon di bawah kawalan kami, daripada pemotongan dan kimpalan hingga ujian.'
   keywords:
-    - 'pool manufacturing process'
-    - 'inflatable pools factory'
-    - 'inflatable pool production steps'
-    - 'pvc welding pool'
+    - 'proses pembuatan kolam'
+    - 'kilang kolam tiup'
+    - 'langkah pengeluaran kolam tiup'
+    - 'kimpalan pvc kolam'
 hero:
-  tagline: Process
-  title: Manufacturing Process
-  subtitle: From raw material to backyard-ready pool — every step under our control
-  back_label: Back to Factory
+  tagline: Proses
+  title: Proses Pembuatan
+  subtitle: Daripada bahan mentah ke kolam sedia halaman belakang — setiap langkah di bawah kawalan kami
+  back_label: Kembali ke Kilang
   back_link: /factory/
 
-intro: Unlike brands that outsource production to third-party factories, OLagoon owns and operates its entire manufacturing chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom requirements, and deliver consistent product quality batch after batch. Here is how a pool is built in our facility.
+intro: Berbeza dengan jenama yang mengupahkan pengeluaran kepada kilang pihak ketiga, OLagoon memiliki dan mengendalikan keseluruhan rantaian pembuatannya sendiri. Integrasi menegak ini membolehkan kami mengekalkan kawalan kualiti yang ketat di setiap peringkat, membalas dengan pantas terhadap keperluan tersuai, dan menghadirkan kualiti produk yang konsisten kumpulan demi kumpulan. Beginilah sebuah kolam dibina di kemudahan kami.
 
 steps:
   - step: '01'
-    title: Material Receipt & Inspection
-    description: Every incoming batch of PVC fabric, drop-stitch material, EVA foam, and hardware is inspected against specification. Fabric samples are tested for tensile strength, thickness uniformity, and UV resistance before release to production. Non-conforming materials are quarantined and returned.
-    duration: 1–2 days
+    title: Penerimaan & Pemeriksaan Bahan
+    description: Setiap kumpulan fabrik PVC, bahan drop-stitch, buih EVA, dan perkakasan yang masuk diperiksa terhadap spesifikasi. Sampel fabrik diuji untuk kekuatan tegangan, keseragaman ketebalan, dan rintangan UV sebelum dilepaskan ke pengeluaran. Bahan tidak menepati spesifikasi dikuarantin dan dipulangkan.
+    duration: 1–2 hari
   - step: '02'
-    title: Automatic PVC Cutting
-    description: Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by pool model and chamber, then bundled for transfer to the welding workshop.
-    duration: 2–4 hours per pool kit
+    title: Pemotongan PVC Automatik
+    description: Fabrik yang diluluskan diletakkan pada mesin pemotong CNC automatik dan dipotong dengan ketepatan sub-milimeter. Penyusunan dioptimumkan komputer menyusun panel untuk meminimumkan sisa — lazimnya di bawah 5%. Panel terpotong dilabel mengikut model kolam dan kebuk, kemudian diikat untuk dipindahkan ke bengkel kimpalan.
+    duration: 2–4 jam setiap kit kolam
   - step: '03'
-    title: Chamber Heat Sealing & Welding
-    description: Panels are tacked and bonded using heat sealing machines with hot-air welding at controlled temperatures of 200–300 °C. Main seams are reinforced with RF dielectric welding for airtight, high-strength joints. Completed chambers are inflated to 1.5× working pressure for 30-minute air-retention validation.
-    duration: 1–2 days per pool
+    title: Penyegelan Haba & Kimpalan Kebuk
+    description: Panel dicantum dan diikat menggunakan mesin penyegelan haba dengan kimpalan udara panas pada suhu terkawal 200–300 °C. Jahitan utama diperkukuh dengan kimpalan dielektrik RF untuk sambungan kedap udara berkekuatan tinggi. Kebuk siap dimasukkan angin sehingga 1.5× tekanan kerja untuk pengesahan penahanan udara 30 minit.
+    duration: 1–2 hari setiap kolam
   - step: '04'
-    title: Pool Printing & Decoration
-    description: Pool wall graphics are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and sealed for UV and abrasion resistance.
-    duration: 1–2 days
+    title: Percetakan & Hiasan Kolam
+    description: Grafik dinding kolam diaplikasikan menggunakan percetakan digital untuk reka bentuk warna penuh berkualiti foto, dan cetakan skrin untuk logo tahan lama dan corak berulang. Cetakan dikeringkan dan disegel untuk rintangan UV dan kehausan.
+    duration: 1–2 hari
   - step: '05'
-    title: Final Assembly & Fitting
-    description: Pools are fitted on the assembly line with valves, fittings, and accessories. Each unit follows a 100-point assembly checklist with mandatory sign-off at each stage.
-    duration: 2–4 days
+    title: Pemasangan Akhir & Penyesuaian
+    description: Kolam dilengkapi di lini pemasangan dengan injap, fitting, dan aksesori. Setiap unit mengikut senarai semak pemasangan 100 titik dengan pengesahan wajib di setiap peringkat.
+    duration: 2–4 hari
   - step: '06'
-    title: Quality Testing & Inspection
-    description: 'Every completed pool undergoes mandatory quality gate: chamber air-retention test, hardware function check, fastener torque verification, and cosmetic inspection. Custom and prototype builds also receive full-water trials covering stability and structural integrity.'
-    duration: 1–2 days
+    title: Ujian Kualiti & Pemeriksaan
+    description: 'Setiap kolam siap menjalani pintu kualiti wajib: ujian penahanan udara kebuk, semakan fungsi perkakasan, pengesahan kilauan pengikat, dan pemeriksaan kosmetik. Binaan tersuai dan prototaip juga menerima ujian air penuh yang merangkumi kestabilan dan integriti struktur.'
+    duration: 1–2 hari
   - step: '07'
-    title: Packing & Shipping
-    description: Pools are deflated, folded per procedure, packed in heavy-duty woven bags or plywood crates, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.
-    duration: 1 day
+    title: Pembungkusan & Penghantaran
+    description: Kolam dikempiskan, dilipat mengikut prosedur, dibungkus dalam beg tenunan berat atau kotak kayu lapis, dan dimuatkan untuk penghantaran. Setiap pakej dilabel dengan model, nombor siri, dan destinasi. Kami menyelaraskan dengan penghantar barang untuk penghantaran kontena FCL dan LCL ke seluruh dunia.
+    duration: 1 hari
 
 cta:
-  title: See our equipment and machinery
-  desc: Explore the industrial-grade equipment behind every OLagoon pool.
-  label: View equipment →
+  title: Lihat peralatan dan jentera kami
+  desc: Terokai peralatan gred industri di sebalik setiap kolam OLagoon.
+  label: Lihat peralatan →
   link: /factory/equipment/
