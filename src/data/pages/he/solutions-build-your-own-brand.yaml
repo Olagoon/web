@@ -1,115 +1,115 @@
 meta:
-  title: 'Private Label Pool Manufacturing & Custom Brand Launch | {SITE}'
-  description: 'Private label pool manufacturer for new inflatable pool brands. Launch your own pool brand with OLagoon — full OEM/ODM service including design, prototyping, custom branding, production, and global logistics.'
+  title: 'ייצור בריכות במותג פרטי והשקת מותג מותאם | {SITE}'
+  description: 'יצרן בריכות במותג פרטי למותגי בריכות מתנפחות חדשים. השיקו מותג בריכות משלכם עם OLagoon — שירות OEM/ODM מלא הכולל עיצוב, אבות-טיפוס, מיתוג מותאם, ייצור ולוגיסטיקה גלובלית.'
 
 hero:
-  tagline: Build Your Own Brand
-  title: 'Launch Your Own<br />Pool Brand'
-  subtitle: "You have the vision. We have the factory, the expertise, and the supply chain. Private label pool manufacturing and custom pool brand development — together, we'll build a brand that stands out."
+  tagline: בנו את המותג שלכם
+  title: 'השיקו מותג בריכות<br />משלכם'
+  subtitle: 'יש לכם את החזון. יש לנו את המפעל, המומחיות ושרשרת האספקה. ייצור בריכות במותג פרטי ופיתוח מותג בריכות מותאם — יחד נבנה מותג שבולט.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: Custom branded OLagoon pools ready for a new brand launch
+    alt: בריכות OLagoon במיתוג מותאם מוכנות להשקת מותג חדש
 
 process:
-  title: Your Brand Journey
-  subtitle: 'From idea to market in 5 phases.'
+  title: מסע המותג שלכם
+  subtitle: 'מרעיון לשוק בחמישה שלבים.'
   steps:
-    - phase: 'Phase 1'
-      title: 'Idea'
-      period: 'Week 1-2'
+    - phase: 'שלב 1'
+      title: 'רעיון'
+      period: 'שבוע 1-2'
       items:
-        - 'Market research & competitor analysis'
-        - 'Target customer definition'
-        - 'Brand positioning workshop'
-        - 'Product line strategy'
-    - phase: 'Phase 2'
-      title: 'Design'
-      period: 'Week 3-6'
+        - 'מחקר שוק וניתוח מתחרים'
+        - 'הגדרת לקוח יעד'
+        - 'סדנת מיצוב מותג'
+        - 'אסטרטגיית קו מוצרים'
+    - phase: 'שלב 2'
+      title: 'עיצוב'
+      period: 'שבוע 3-6'
       items:
-        - 'Pool shape & graphic design'
-        - 'Color matching & material selection'
-        - 'Accessory specification'
-        - 'Packaging & label design'
-    - phase: 'Phase 3'
-      title: 'Prototype'
-      period: 'Week 7-10'
+        - 'עיצוב צורת הבריכה והגרפיקה'
+        - 'התאמת צבעים ובחירת חומרים'
+        - 'מפרט אביזרים'
+        - 'עיצוב אריזה ותווית'
+    - phase: 'שלב 3'
+      title: 'אב-טיפוס'
+      period: 'שבוע 7-10'
       items:
-        - 'Sample production'
-        - 'Quality testing (pressure, seams, UV)'
-        - 'Design adjustments'
-        - 'Final approval'
-    - phase: 'Phase 4'
-      title: 'Production'
-      period: 'Week 11-14'
+        - 'ייצור דגימה'
+        - 'בדיקות איכות (לחץ, תפרים, UV)'
+        - 'התאמות עיצוב'
+        - 'אישור סופי'
+    - phase: 'שלב 4'
+      title: 'ייצור'
+      period: 'שבוע 11-14'
       items:
-        - 'Bulk manufacturing'
-        - 'QC inspection (per unit)'
-        - 'Sea freight / air freight'
-        - 'Customs clearance documents'
-    - phase: 'Phase 5'
-      title: 'Launch'
-      period: 'Week 15-16'
+        - 'ייצור סדרתי'
+        - 'בדיקת איכות (לכל יחידה)'
+        - 'הובלה ימית / אווירית'
+        - 'מסמכי שחרור ממכס'
+    - phase: 'שלב 5'
+      title: 'השקה'
+      period: 'שבוע 15-16'
       items:
-        - 'Product photography'
-        - 'Website product feed'
-        - 'Marketing materials'
-        - 'Launch support'
+        - 'צילום מוצר'
+        - 'פיד מוצרים לאתר'
+        - 'חומרי שיווק'
+        - 'תמיכת השקה'
 
 packages:
-  title: Startup Packages
-  subtitle: 'Packages designed for every stage of brand growth.'
+  title: חבילות התחלה
+  subtitle: 'חבילות שעוצבו לכל שלב בצמיחת המותג.'
   items:
-    - name: Starter Brand
-      tagline: 'From 100 units · 2 pool models'
+    - name: מותג מתחיל
+      tagline: 'מ-100 יחידות · 2 דגמי בריכה'
       features:
-        - 'Basic logo printing'
-        - 'Standard packaging'
-        - 'Email support'
-    - name: Growing Brand
-      tagline: '300-1,000 units · 3-5 pool models'
+        - 'הדפסת לוגו בסיסית'
+        - 'אריזה סטנדרטית'
+        - 'תמיכה בדוא״ל'
+    - name: מותג צומח
+      tagline: '300-1,000 יחידות · 3-5 דגמי בריכה'
       features:
-        - 'Custom color + logo'
-        - 'Custom packaging'
-        - 'Product photos'
-        - 'Dedicated manager'
-    - name: Established Brand
-      tagline: '1,000+ units · Full product line'
+        - 'צבע מותאם + לוגו'
+        - 'אריזה מותאמת'
+        - 'תמונות מוצר'
+        - 'מנהל ייעודי'
+    - name: מותג מבוסס
+      tagline: '1,000+ יחידות · קו מוצרים מלא'
       features:
-        - 'Full customization'
-        - 'Premium packaging'
-        - 'Marketing collateral'
-        - 'Priority production'
+        - 'התאמה אישית מלאה'
+        - 'אריזת פרימיום'
+        - 'חומרי שיווק'
+        - 'עדיפות בייצור'
 
 features:
-  title: Why Brands Choose OLagoon
-  subtitle: '10+ years of OEM experience, full certification, and flexible startup MOQs.'
+  title: למה מותגים בוחרים ב-OLagoon
+  subtitle: 'למעלה מ-10 שנות ניסיון OEM, הסמכה מלאה ו-MOQ התחלתי גמיש.'
   items:
-    - title: '10+ Years OEM Experience'
-      description: 'Pools delivered to brands in 50+ countries since 2012.'
+    - title: 'למעלה מ-10 שנות ניסיון OEM'
+      description: 'בריכות שנמסרו למותגים בלמעלה מ-50 מדינות מאז 2012.'
       icon: 'tabler:clock'
-    - title: 'Full Certification'
-      description: 'CE / ISO / UKCA / BSCI / REACH — all certified.'
+    - title: 'הסמכה מלאה'
+      description: 'CE / ISO / UKCA / BSCI / REACH — הכול מוסמך.'
       icon: 'tabler:certificate'
-    - title: 'Tiered Lead Times'
-      description: 'Samples in 15–20 days; production in 8–16 weeks by volume.'
+    - title: 'זמני אספקה מדורגים'
+      description: 'דגימות תוך 15–20 יום; ייצור ב-8–16 שבועות לפי נפח.'
       icon: 'tabler:truck-delivery'
-    - title: 'Low MOQ'
-      description: 'From 100 units — flexible startup volumes.'
+    - title: 'MOQ נמוך'
+      description: 'מ-100 יחידות — נפחי התחלה גמישים.'
       icon: 'tabler:package'
-    - title: 'In-House Design'
-      description: 'Full design support from concept to final artwork.'
+    - title: 'עיצוב בבית'
+      description: 'תמיכת עיצוב מלאה מהקונספט ועד הגרפיקה הסופית.'
       icon: 'tabler:palette'
-    - title: 'Global Logistics'
-      description: 'Sea freight, air freight, and customs clearance support.'
+    - title: 'לוגיסטיקה גלובלית'
+      description: 'הובלה ימית, הובלה אווירית ותמיכה בשחרור ממכס.'
       icon: 'tabler:world'
 
 cta:
-  title: 'Ready to launch your brand?'
-  subtitle: 'Start your brand journey or download our OEM guide.'
+  title: 'מוכנים להשיק את המותג שלכם?'
+  subtitle: 'התחילו את מסע המותג שלכם או הורידו את מדריך ה-OEM שלנו.'
   actions:
-    - text: 'Start Your Brand Journey'
+    - text: 'התחילו את מסע המותג שלכם'
       href: '/contact/?package=oem'
       variant: 'primary'
-    - text: 'Download OEM Guide'
+    - text: 'הורידו את מדריך ה-OEM'
       href: '/resources/download-catalog/'
       variant: 'secondary'

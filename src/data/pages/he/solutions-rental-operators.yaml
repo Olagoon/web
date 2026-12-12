@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'ספק ציוד בריכות להשכרה ופתרונות ציי | {SITE}'
+  description: 'ספק ציוד בריכות להשכרה עבור מפעילי השכרת מסיבות ואירועים. בריכות drop-stitch מסחריות בסבב גבוה שהונדסו להשכרות חוזרות — PVC עמיד ל-UV, תפרים מחוזקים, משטחים המתייבשים במהירות. הרחיבו את עסקי ההשכרה שלכם עם OLagoon.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: מפעילי השכרה
+  title: 'הרחיבו את עסקי ההשכרה שלכם<br />בביטחון מלא'
+  subtitle: 'ספק ציוד בריכות להשכרה עבור מפעילי השכרת מסיבות ואירועים. בריכות בסבב גבוה שהונדסו להשכרות סוף-שבוע אחר סוף-שבוע, לכל אורך העונה. היומן שלכם לעולם לא עומד בטל.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: צי בריכות OLagoon להשכרה מוכן להזמנות סוף-שבוע
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: נבנו לתלאות ההשכרה
+  subtitle: 'כל בריכה מהונדסת ללמעלה מ-500 מחזורי השכרה עם תחזוקה מינימלית.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: 'למעלה מ-500 מחזורי השכרה'
+      description: 'שסתומים ותפרים שנוסו בלמעלה מ-500 הקמות, פירוקים וגלגולים חוזרים.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'בד עמיד ל-UV'
+      description: 'ללא דהייה או התדרדרות אחרי עונה מלאה של שימוש בחוץ.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'ליבת Drop-Stitch 2.0'
+      description: '16,000 חוטים למ״ר — קירות קשיחים בלחץ 5-6 PSI, קשוחים בהרבה ממוצרים מתנפחים גנריים.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'משטחים המתייבשים במהירות'
+      description: 'בריכות שנוגבות ונגלגלות מחדש להזמנה הבאה בתוך פחות מ-30 דקות.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'אחסון קומפקטי'
+      description: 'הבריכות מתקפלות לשקי אחסון — צי השכרה מלא נכנס לרכב מסחרי אחד.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'גדלים מסומנים בצבע'
+      description: 'הצוות תופס את הבריכה הנכונה מיד עם סימון גודל צבעוני.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: מדדי תפעול
   stats:
-    - title: Pool Setup
-      amount: '< 30 min'
-    - title: Daily Care
-      amount: '~15 min'
-    - title: Parts Dispatch
-      amount: '48h'
-    - title: Defect Rate
+    - title: הקמת בריכה
+      amount: '< 30 דק׳'
+    - title: טיפול יומי
+      amount: 'כ-15 דק׳'
+    - title: משלוח חלקים
+      amount: '48 שע׳'
+    - title: 'שיעור פגמים'
       amount: '< 0.5%'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: מדריך לגודל הצי
+  subtitle: 'העריכו את גודל הצי ואת פוטנציאל ההכנסות של פעילות ההשכרה שלכם.'
   tiers:
-    - label: Starter Fleet
+    - label: צי התחלתי
       pools: '2-3'
       revenue: '$25K-$45K/yr'
-    - label: Growing Operation
+    - label: פעילות צומחת
       pools: '4-6'
       revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
+    - label: פעילות רב-צוותית
       pools: '8-12'
       revenue: '$90K-$150K/yr'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'מוכנים להרחיב את עסקי ההשכרה שלכם?'
+  subtitle: 'קבלו מחירי השכרה או השוו דגמי בריכות לפעילות שלכם.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'קבלו מחירי השכרה'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'השוו דגמי בריכות'
       href: '/compare/'
       variant: 'secondary'

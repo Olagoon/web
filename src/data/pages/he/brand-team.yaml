@@ -1,85 +1,85 @@
 meta:
-  title: 'Our Team — Engineers & Builders | {SITE}'
-  description: 'Founded in 2012 in Qingdao, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts. Meet the team behind the factory.'
+  title: 'הצוות שלנו — מהנדסים ובונים | {SITE}'
+  description: 'OLagoon נוסדה ב-2012 בצ׳ינגדאו על ידי מהנדסים ימיים, מדעני חומרים וחובבי ספורט מים. הכירו את הצוות שמאחורי המפעל.'
   keywords:
-    - 'OLagoon team'
-    - 'OLagoon engineers'
-    - 'inflatable pools manufacturer'
-    - 'pool factory team'
+    - 'צוות OLagoon'
+    - 'מהנדסי OLagoon'
+    - 'יצרן בריכות מתנפחות'
+    - 'צוות מפעל בריכות'
 hero:
-  tagline: Our Team
-  title: 'The People Behind OLagoon<br />— Engineering Freedom on Water'
-  subtitle: 'Founded in 2012 in Qingdao, China, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts who believed in making professional-grade inflatable watercraft accessible worldwide.'
+  tagline: הצוות שלנו
+  title: 'האנשים מאחורי OLagoon<br />— הנדסת חופש על המים'
+  subtitle: 'OLagoon נוסדה ב-2012 בצ׳ינגדאו, סין, על ידי מהנדסים ימיים, מדעני חומרים וחובבי ספורט מים שהאמינו בהנגשת כלי שיט מתנפחים ברמה מקצועית לכל העולם.'
   image:
     src: /images/team-all.webp
-    alt: OLagoon full team photo — engineering, production, and leadership
+    alt: תמונת הצוות המלא של OLagoon — הנדסה, ייצור והנהלה
 founding:
-  tagline: Our Founding
-  title: 'From a Coastal Workshop<br />to a 12,000 m² Facility'
-  subtitle: 'OLagoon was founded by a team of marine engineers with decades of combined experience in inflatable pools design, PVC fabrication, and global marine equipment manufacturing.'
+  tagline: ההקמה שלנו
+  title: 'מסדנה לחוף הים<br />ועד מתקן של 12,000 m²'
+  subtitle: 'OLagoon נוסדה על ידי צוות מהנדסים ימיים עם עשרות שנות ניסיון מצטבר בעיצוב בריכות מתנפחות, בעיבוד PVC ובייצור ציוד ימי גלובלי.'
   items:
-    - title: 'Founded: 2012'
-      description: 'Established in Qingdao, China — a major maritime hub with deep shipbuilding heritage.'
+    - title: 'נוסדה: 2012'
+      description: 'הוקמה בצ׳ינגדאו, סין — מרכז ימי חשוב עם מורשת עמוקה של בניית ספינות.'
       icon: tabler:calendar
-    - title: '200+ Employees'
-      description: 'Including 50+ R&D engineers, quality control specialists, and production technicians.'
+    - title: 'למעלה מ-200 עובדים'
+      description: 'לרבות יותר מ-50 מהנדסי מו״פ, מומחי בקרת איכות וטכנאי ייצור.'
       icon: tabler:users
-    - title: '12,000 m² Facility'
-      description: 'Dedicated manufacturing plant with 6 production lines for inflatable pools.'
+    - title: 'מתקן של 12,000 m²'
+      description: 'מפעל ייצור ייעודי עם 6 קווי ייצור לבריכות מתנפחות.'
       icon: tabler:building-factory
-    - title: '50+ Countries Served'
-      description: 'Exporting to Europe, Americas, Middle East, Asia-Pacific, and Africa.'
+    - title: 'למעלה מ-50 מדינות משורתות'
+      description: 'ייצוא לאירופה, לאמריקות, למזרח התיכון, לאסיה-פסיפיק ולאפריקה.'
       icon: tabler:globe
 leadership:
-  tagline: Leadership
-  title: 'Management & Engineering Leadership'
-  subtitle: 'Our leadership team brings together deep expertise in inflatable pool engineering, international trade, and quality management.'
+  tagline: הנהלה
+  title: 'הנהלה ניהולית והנדסית'
+  subtitle: 'צוות ההנהלה שלנו משלב מומחיות עמוקה בהנדסת בריכות מתנפחות, במסחר בינלאומי ובניהול איכות.'
   columns: 3
   items:
-    - title: 'Founder & CEO'
+    - title: 'מייסד ומנכ״ל'
       name: 'Toby Liu'
-      description: '15+ years in marine manufacturing. Previously led R&D at a major Chinese inflatable products manufacturer. Holds multiple patents in inflatable pools design.'
+      description: 'למעלה מ-15 שנה בייצור ימי. בעבר הוביל מו״פ אצל יצרן סיני מוביל של מוצרים מתנפחים. מחזיק בפטנטים רבים בעיצוב בריכות מתנפחות.'
       icon: tabler:crown
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-toby-liu-team.webp
-    - title: 'Chief Engineer'
+    - title: 'מהנדס ראשי'
       name: 'Zhang Wei'
-      description: '20+ years in PVC fabrication and drop-stitch design. Former technical director at a European inflatable products brand.'
+      description: 'למעלה מ-20 שנה בעיבוד PVC ובעיצוב drop-stitch. בעבר מנהל טכני במותג אירופי של מוצרים מתנפחים.'
       icon: tabler:engine
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Head of R&D'
+    - title: 'ראש מו״פ'
       name: 'Chen Ming'
-      description: 'PhD in Materials Science. Specializes in drop-stitch technology and high-frequency welding processes. 10+ years in textile composites.'
+      description: 'דוקטורט במדע החומרים. מתמחה בטכנולוגיית drop-stitch ובתהליכי ריתוך בתדר גבוה. למעלה מ-10 שנים בחומרים מרוכבים טקסטיליים.'
       icon: tabler:flask
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Production Director'
+    - title: 'מנהל ייצור'
       name: 'Liu Qiang'
-      description: '18+ years in lean manufacturing and production line optimization. Six Sigma Black Belt. Implemented ISO 9001 quality systems.'
+      description: 'למעלה מ-18 שנה בייצור רזה ובאופטימיזציה של קווי ייצור. חגורה שחורה ב-Six Sigma. יישם מערכות איכות ISO 9001.'
       icon: tabler:settings
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Quality Manager'
+    - title: 'מנהלת איכות'
       name: 'Wang Fang'
-      description: '12+ years in marine quality control. Certified CE and ISO auditor. Oversees testing for every production batch.'
+      description: 'למעלה מ-12 שנה בבקרת איכות ימית. מבקרת CE ו-ISO מוסמכת. מפקחת על הבדיקות של כל סדרת ייצור.'
       icon: tabler:shield-check
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Sales & Operations Director'
+    - title: 'מנהלת מכירות ותפעול'
       name: 'Helen Lee'
-      description: '15+ years in international B2B trade. Managed co-brand and distribution partnerships across 30+ countries. Fluent in 4 languages.'
+      description: 'למעלה מ-15 שנה במסחר B2B בינלאומי. ניהלה שותפויות מיתוג משותף והפצה ביותר מ-30 מדינות. דוברת 4 שפות.'
       icon: tabler:briefcase
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-helen-contact-sales.webp
 philosophy:
-  tagline: Design Philosophy
-  title: 'Engineering-Led Design<br />— Every Detail Matters'
-  subtitle: 'Our engineering philosophy centers on three principles that guide every product we build.'
+  tagline: פילוסופיית עיצוב
+  title: 'עיצוב מונחה הנדסה<br />— כל פרט חשוב'
+  subtitle: 'הפילוסופיה ההנדסית שלנו נסובה סביב שלושה עקרונות המנחים כל מוצר שאנו בונים.'
   list:
-    - 'Reliability First: Every OLagoon product is tested to withstand real-world conditions — from cold-climate installations to tropical resort rentals. We over-engineer where it matters most.'
-    - 'Manufacturing Precision: Our facilities use CNC cutting, high-frequency welding, and automated pressure testing. Every seam, every valve, every fitting meets documented specifications.'
-    - 'Continuous Innovation: Our R&D team evaluates new materials, production methods, and design improvements continuously. We do not wait for problems — we anticipate them.'
+    - 'אמינות קודם לכול: כל מוצר OLagoon נבדק כדי לעמוד בתנאים אמיתיים — מהתקנות באקלים קר ועד השכרות באתרי נופש טרופיים. אנו מהנדסים יתר על המידה היכן שזה חשוב ביותר.'
+    - 'דיוק ייצור: המתקנים שלנו משתמשים בחיתוך CNC, בריתוך בתדר גבוה ובבדיקות לחץ אוטומטיות. כל תפר, כל שסתום וכל חיבור עומדים במפרטים מתועדים.'
+    - 'חדשנות מתמדת: צוות המו״פ שלנו מעריך חומרים חדשים, שיטות ייצור ושיפורי עיצוב באופן רציף. אנו לא ממתינים לבעיות — אנו צופים אותן מראש.'
 cta:
-  title: 'Want to discuss a project with our team?'
-  subtitle: 'Our engineers are ready to advise on product selection, customization, and co-branded collections.'
+  title: 'רוצים לדון בפרויקט עם הצוות שלנו?'
+  subtitle: 'המהנדסים שלנו מוכנים לייעץ על בחירת מוצרים, על התאמה אישית ועל אוספי מיתוג משותף.'
   actions:
     - variant: primary
-      text: Contact our team
+      text: צרו קשר עם הצוות שלנו
       href: /contact/
-    - text: View our products
+    - text: צפו במוצרים שלנו
       href: /products/

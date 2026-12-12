@@ -1,60 +1,60 @@
 meta:
-  title: Size & Specs Guide — Drop-Stitch Inflatable Pools | {SITE}
-  description: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory. Find the right inflatable pool size for your backyard.
+  title: מדריך מידות ומפרטים — בריכות מתנפחות drop-stitch | {SITE}
+  description: ממדים, קיבולות ושימושים מומלצים לכל בריכת OLagoon ואביזר. מצאו את גודל הבריכה המתנפחת המתאים לחצר שלכם.
   keywords:
-    - inflatable pool size guide
-    - drop-stitch pool dimensions
-    - inflatable pool specs
-    - pool size chart
+    - מדריך מידות לבריכה מתנפחת
+    - ממדי בריכת drop-stitch
+    - מפרטי בריכה מתנפחת
+    - טבלת גדלי בריכות
 hero:
-  title: Size & Specs Guide
-  subtitle: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory.
+  title: מדריך מידות ומפרטים
+  subtitle: ממדים, קיבולות ושימושים מומלצים לכל בריכת OLagoon ואביזר.
 categories:
-  pool: Drop-stitch inflatable pools with rigid 20 cm sit-on walls. Choose by backyard size, household, and how many people will swim.
-  accessory: Accessories and maintenance equipment to complement your OLagoon pool. Universal fit across all three pool models.
+  pool: בריכות מתנפחות drop-stitch עם קירות ישיבה קשיחים בגובה 20 ס״מ. בחרו לפי גודל החצר, משק הבית ומספר השוחים.
+  accessory: אביזרים וציוד תחזוקה שמשלימים את בריכת ה-OLagoon שלכם. התאמה אוניברסלית לכל שלושת דגמי הבריכה.
 table:
   headers:
-    product: Product
-    length: Length
-    width: Width
-    weight: Weight
-    max_load: Capacity
-    best_for: Best For
+    product: מוצר
+    length: אורך
+    width: רוחב
+    weight: משקל
+    max_load: קיבולת
+    best_for: מתאים במיוחד
 how_to_choose:
-  title: How to Choose the Right Size
+  title: איך לבחור את הגודל הנכון
   cards:
-    - title: Measure Your Space
-      description: Allow at least 60 cm of clear walkway around the pool. The Compact Plunge fits most patios and decks; the Family Oasis needs a small lawn; the Grand Lagoon suits a large backyard.
-    - title: Count Your Swimmers
-      description: Two adults? The Compact Plunge. A family of four to six? The Family Oasis. Regular pool parties of eight or more? The Grand Lagoon.
-    - title: Check Your Ground
-      description: Any firm, level surface works — lawn, pavers, or a concrete pad. Lay the protective ground mat first and confirm decks are rated for a filled pool.
+    - title: מדדו את השטח שלכם
+      description: השאירו מעבר פנוי של 60 ס״מ לפחות סביב הבריכה. Compact Plunge מתאימה לרוב המרפסות והדקים; Family Oasis דורשת דשא קטן; Grand Lagoon מתאימה לחצר גדולה.
+    - title: ספרו את השוחים שלכם
+      description: שני מבוגרים? Compact Plunge. משפחה של ארבע עד שש נפשות? Family Oasis. מסיבות בריכה קבועות של שמונה ומעלה? Grand Lagoon.
+    - title: בדקו את הקרקע שלכם
+      description: כל משטח מוצק ומפולס מתאים — דשא, מרצפות או משטח בטון. פרשו קודם את שטיח הקרקע המגן וודאו שהדקים מדורגים לעומס של בריכה מלאה.
 finder:
-  title: Find Your Pool
-  subtitle: Answer three quick questions and we will match you with the right pool.
-  q_experience: Who will use it?
-  exp_beginner: Adults only
-  exp_beginner_hint: Plunge, soak, and recovery
-  exp_intermediate: Family with kids
-  exp_intermediate_hint: Play and swim together
-  exp_advanced: Entertaining crowds
-  exp_advanced_hint: Parties and gatherings
-  q_use: How will you use your pool?
-  use_allaround: Cold plunge & recovery
-  use_touring: Family fun & kids play
-  use_yoga: Soaking & relaxation
-  use_fishing: Pool parties
-  use_performance: Fitness & exercise
-  use_family: Family & multi-person
-  use_kids: Kids & teens
-  q_weight: Backyard size
-  w_lt140: Small patio or deck
-  w_140_180: Small to mid lawn
-  w_180_230: Mid to large lawn
-  w_gt230: Large backyard
-  results_title: Your matches
-  results_hint: Select your swimmers, planned use, and backyard size to see your pool matches.
-  badge_best: Best Match
-  view_details: View details
-  start_over: Start over
-  compare_all: Compare all pools
+  title: מצאו את הבריכה שלכם
+  subtitle: ענו על שלוש שאלות מהירות ונתאים לכם את הבריכה הנכונה.
+  q_experience: מי ישתמש בה?
+  exp_beginner: מבוגרים בלבד
+  exp_beginner_hint: טבילה, השריה והתאוששות
+  exp_intermediate: משפחה עם ילדים
+  exp_intermediate_hint: משחק ושחייה משותפים
+  exp_advanced: אירוח קהלים
+  exp_advanced_hint: מסיבות והתכנסויות
+  q_use: איך תשתמשו בבריכה?
+  use_allaround: טבילה קרה והתאוששות
+  use_touring: כיף משפחתי ומשחקי ילדים
+  use_yoga: השריה והרפיה
+  use_fishing: מסיבות בריכה
+  use_performance: כושר ואימון
+  use_family: משפחתי ורב-משתתפים
+  use_kids: ילדים ובני נוער
+  q_weight: גודל החצר
+  w_lt140: מרפסת או דק קטן
+  w_140_180: דשא קטן עד בינוני
+  w_180_230: דשא בינוני עד גדול
+  w_gt230: חצר גדולה
+  results_title: ההתאמות שלכם
+  results_hint: בחרו שוחים, שימוש מתוכנן וגודל חצר כדי לראות את התאמות הבריכה שלכם.
+  badge_best: ההתאמה הטובה ביותר
+  view_details: צפו בפרטים
+  start_over: התחילו מחדש
+  compare_all: השוו את כל הבריכות
