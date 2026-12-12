@@ -1,87 +1,82 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'Rūpnīcas iekārtas — griešana, RF metināšana un drukāšana | {SITE}'
+  description: 'Rūpnieciskās klases OLagoon ražošanas iekārtas: PVC griešana, RF metināšana, ciparu drukāšana, montāža un testēšana piepūšamajiem baseiniem.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'baseinu ražošanas iekārtas'
+    - 'piepūšamo baseinu rūpnīca'
+    - 'RF PVC metināšana'
+    - 'piepūšamo baseinu ražošana'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: Iekārtas
+  title: Ražošanas iekārtas un mašīnas
+  subtitle: Rūpnieciskās klases iekārtas griešanai, metināšanai, drukāšanai un montāžai
+  back_label: Atpakaļ uz rūpnīcu
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: Griešana un materiālu sagatavošana
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
-
-  - title: Chamber Welding & Bonding
+      - name: Automātiskā PVC griešanas mašīna
+        spec: CNC vadāma, 6,5 m × 2,5 m, 0,1 mm precizitāte
+        desc: Ar datoru vadāma automātiskā griešanas mašīna PVC un drop-stitch audumiem. Izkārtojuma programmatūra optimizē materiālu izmantošanu līdz mazāk nekā 5 % atkritumu.
+      - name: Auduma izklājmašīna
+        spec: līdz 3 m platums, ar spriegumu vadāta padeve
+        desc: Izklāj audumu vienā vai vairākos slāņos ar kontrolētu spriegumu, lai tas pirms griešanas nodeformētos.
+  - title: Kameras metināšana un sasaiste
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
-
-  - title: pools Manufacturing
+      - name: Termiskās hermetizēšanas mašīna
+        spec: karstā gaisa metināšana, regulējama 200–600 °C, 0,5–5 m/min
+        desc: Karstā gaisa termiskās hermetizēšanas mašīna PVC un šuvju joslu savienojumu metināšanai. Izmanto priekšējai piestiprināšanai, hermetizēšanai un sienu kameru un grīdas savienojumu kausēšanai.
+      - name: Dielektriskais RF presis
+        spec: 15 kW, plātne 2000 × 600 mm
+        desc: Radiofrekvences metināšanas presis galvenajām garenajām šuvēm, šuvju joslām un lielo kameru izgatavošanai.
+      - name: CNC vadāms RF metinātājs
+        spec: 8 kW, XY galds 2500 × 1200 mm
+        desc: Programmējama līkumu šuvju metināšana sarežģītām ģeometrijām, logotipu reljefam un precīziem ielāpiem.
+  - title: Baseinu ražošana
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
-
-  - title: Pool Printing & Decoration
+      - name: Drop-stitch kodola laminēšanas presis
+        spec: Lielformāta presis drop-stitch kodoliem līdz 5 m garumā
+        desc: Precīza drop-stitch kodolu laminēšana ar ārējiem PVC laminātiem. Katrs slānis tiek sasaistīts ar spiedumu viendabīgai kvalitātei un stiprumam.
+      - name: CNC frēzstacijas (5 ass)
+        spec: 3 m × 2 m × 1 m darba zona, ar ūdeni dzesēts vārpsta
+        desc: Vārstu atveru, rokturu izgriezumu un individuālu baseina komponentu apstrāde.
+  - title: Baseinu drukāšana un noformējums
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
-
-  - title: Assembly & Fitting
+      - name: Ciparu printeris
+        spec: Augstas izšķirtspējas tintes drukāšana, līdz 2 m platums
+        desc: Tieša uz auduma ciparu drukāšana pilnkrāsas baseina sienu grafikai. Drukā individuālus rakstus, pārejas un fotokvalitātes attēlus ar UV noturīgām ūdens bāzes tintēm.
+      - name: Silkogrāfijas mašīna
+        spec: Manuāla un pusautomātiska, daudzkrāsu savienošana
+        desc: Silkogrāfija baseinu logotipiem, zīmola zīmēm un atkārtotiem rakstiem. Piešķir noturīgus, necaurspīdīgus nospiedumus ar košu krāsu piesātinājumu.
+  - title: Montāža un uzstādīšana
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
-
-  - title: Testing & Quality Control
+      - name: Baseinu montāžas stacija
+        spec: Modulāra regulējama, daudzstaciju izkārtojums
+        desc: Rokturu, D gredzenu, vārstu, noteces savienojumu un piederumu montāža uz baseina korpusiem.
+      - name: Vārstu uzstādīšanas presis
+        spec: Pneimatisks, regulējams spiediens
+        desc: Precīza Halkey-Roberts un Leafield vārstu uzstādīšana un hermetizēšana.
+      - name: Piederumu sasaistes presis
+        spec: 3 m × 1,5 m, temperatūras vadība
+        desc: Rokturu, D gredzenu un piestiprināšanas ielāpu termiskā metināšana pie baseina sienām viendabīgam atdalīšanas stiprumam.
+  - title: Testēšana un kvalitātes kontrole
     items:
-      - name: Universal Tensile Tester
+      - name: Universālā stiepes testēšanas mašīna
         spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+        desc: Lūšanas spēka, pārrāvuma stiepes un plīšanas izplatības testi audumu partijām.
+      - name: Gaisa noturēšanas testēšanas stends
+        spec: Programmējams, 30 min spiediena noturēšana
+        desc: Automatizēts spiediena noturēšanas tests katrai sienu kamerai pirms montāžas.
+      - name: Šuvju atdalīšanas testētājs
+        spec: Mehāniska 180° atdalīšana ar 100 mm/min
+        desc: Sametināto un pielīmēto šuvju atdalīšanas stipruma testi saskaņā ar ASTM D751.
+      - name: Ksenona loka atmosfēras kamera
+        spec: 2000 h iedarbība
+        desc: UV noturības testi krāsas izmaiņām un stipruma saglabāšanai.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: Vai jūs interesē rūpnīcas apskate?
+  desc: 'Mēs priecājamies par apmeklētājiem mūsu Cindao uzņēmumā. Apskatiet mūsu iekārtas un procesus klātienē.'
+  label: Izplānot apmeklējumu →
   link: /contact/

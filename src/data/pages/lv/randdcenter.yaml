@@ -1,130 +1,130 @@
 meta:
-  title: 'R&D Center | {SITE}'
-  description: 'Research & Development — PVC fabric testing, drop-stitch engineering, RF welding, pressure and load testing, and quality control. Custom R&D services available.'
+  title: 'R&D centrs | {SITE}'
+  description: 'Pētījumi un izstrāde — PVC audumu testi, drop-stitch inženierija, RF metināšana, spiediena un slodzes testi un kvalitātes kontrole. Pieejami individuāli R&D pakalpojumi.'
 
 hero:
-  tagline: R&D Center
-  title: R & D Center
-  subtitle: Focused on Progress
+  tagline: R&D centrs
+  title: R & D centrs
+  subtitle: Veltīti progresam
 
 intro:
-  - OLagoon's Research and Development (R&D) Center is the driving force behind our mission to revolutionize backyard pools. We empower families globally with safer, more comfortable, and more enjoyable products through relentless innovation in inflatable drop-stitch pools. Our dedicated team of engineers, designers, and passionate product experts are shaping the future of the industry, consistently raising the bar for quality, performance, and sustainability.
-  - Our R&D facility brings together material scientists, design engineers, and production engineers under one roof. From fabric formulation and structural simulation to welding process development and full-scale water testing, every stage of product development is driven by data and validated by testing.
+  - OLagoon pētījumu un izstrādes (R&D) centrs ir dzinējspēks aiz mūsu misijas revolucionizēt pagalma baseinus. Mēs ļaujam ģimenēm visā pasaulē izmantot drošākus, ērtākus un priekpilnākus produktus, nemitīgi inovējot piepūšamos drop-stitch baseinos. Mūsu veltītā inženieru, dizaineru un aizrautīgu produktu ekspertu komanda veido nozares nākotni, pastāvīgi ceļot kvalitātes, veiktspējas un ilgtspējas latiņu.
+  - Mūsu R&D centrs zem viena jumta apvieno materiālzinātniekus, dizaina inženierus un ražošanas inženierus. No auduma formulēšanas un konstrukcijas modelēšanas līdz metināšanas procesu izstrādei un pilna izmēra ūdens testiem — katrs produkta izstrādes posms balstās uz datiem un tiek apstiprināts ar testiem.
 
 mission:
-  tagline: Our Mission
-  title: Innovating the Future of Inflatable Pools
+  tagline: Mūsu misija
+  title: Inovējam piepūšamo baseinu nākotni
   pillars:
     - icon: lightning
-      title: Technological Advancement
-      desc: Pioneering new materials, designs, and manufacturing for superior product performance and longevity.
+      title: Tehnoloģisks progress
+      desc: Ieviešam jaunus materiālus, dizainu un ražošanu pārākai produkta veiktspējai un ilgmūžībai.
     - icon: design
-      title: User-Centric Design
-      desc: Deeply understanding and exceeding user needs through ergonomic and intuitive product design.
+      title: Lietotājam centrēts dizains
+      desc: Dziļi izprotam un pārsniedzam lietotāju vajadzības ar ergonomisku un intuitīvu produkta dizainu.
     - icon: globe
-      title: Sustainable Practices
-      desc: Minimizing our environmental footprint by utilizing eco-friendly materials and processes.
+      title: Ilgtspējīgas prakses
+      desc: Minimizējam savu vides pēdu, izmantojot videi draudzīgus materiālus un procesus.
     - icon: shield
-      title: Uncompromising Safety
-      desc: Ensuring the highest safety standards through rigorous testing and certification.
+      title: Neiekārtota drošība
+      desc: Nodrošinām augstākos drošības standartus ar stingriem testiem un sertifikāciju.
 
 pillars:
-  - title: Technological Advancement
-    desc: Pioneering new materials, designs, and manufacturing processes to deliver superior product performance and longevity.
+  - title: Tehnoloģisks progress
+    desc: Ieviešam jaunus materiālus, dizainu un ražošanas procesus pārākai produkta veiktspējai un ilgmūžībai.
     icon: tech
-  - title: Advanced Materials
-    desc: Investigating cutting-edge PVC, composites, and sustainable alternatives for enhanced product characteristics.
+  - title: Progressīvi materiāli
+    desc: Pētām vismodernošos PVC, kompozītus un ilgtspējīgas alternatīvas uzlabotām produkta īpašībām.
     icon: materials
-  - title: Sustainability
-    desc: 'A Core Commitment: We are dedicated to environmental stewardship through sustainable manufacturing and recyclable materials.'
+  - title: Ilgtspēja
+    desc: 'Pamatapņemšanās: esam veltīti vides aizsardzībai caur ilgtspējīgu ražošanu un pārstrādājamiem materiāliem.'
     icon: sustainability
 
 capabilities:
-  tagline: Capabilities
-  title: R&D Capabilities
-  subtitle: Four core disciplines that give us end-to-end control over product development — from raw material research to final certification.
+  tagline: Iespējas
+  title: R&D iespējas
+  subtitle: 'Četras pamata disciplīnas, kas dod mums pilnīgu kontroli pār produkta izstrādi — no izejvielu pētījumiem līdz galīgajai sertifikācijai.'
   groups:
-    - title: Material Science & Fabric Technology
+    - title: Materiālzinātne un audumu tehnoloģijas
       items:
-        - PVC formulation analysis and optimisation
-        - UV stabilisation, flame retardancy, and anti-microbial additive development
-        - Multi-layer fabric lamination and adhesion engineering
-        - Accelerated ageing testing (UV, thermal, humidity, salt spray)
-    - title: Structural Engineering & Performance
+        - PVC formulējumu analīze un optimizācija
+        - UV stabilizācijas, grūti degošu un antimikrobiālu piedevu izstrāde
+        - Daudzslāņu audumu laminēšana un saistes inženierija
+        - Paātrinātās novecošanas testi (UV, termiskie, mitrums, sāls migla)
+    - title: Konstrukcijas inženierija un veiktspēja
       items:
-        - Parametric 3D pool design and FEA-driven shape optimisation
-        - Finite element analysis for structural and impact loads
-        - Scale-model prototyping and performance validation
-        - Custom pool development for special applications
-    - title: Welding & Joining Technology
+        - Parametriskais 3D baseinu dizains un FEA balstīta formas optimizācija
+        - Galīgo elementu analīze konstrukcijas un triecienu slodzēm
+        - Mazgabarīta modeļu prototipēšana un veiktspējas validācija
+        - Individuāli baseini īpašiem lietojumiem
+    - title: Metināšanas un savienošanas tehnoloģijas
       items:
-        - RF dielectric welding process development and optimisation
-        - Hot-air, hot-wedge, and ultrasonic welding methods
-        - Adhesive bonding and seam tape qualification
-        - Weld strength modelling and lifetime prediction
-    - title: Testing, Certification & Compliance
+        - RF dielektriskās metināšanas procesa izstrāde un optimizācija
+        - Karstā gaisa, karstā ķīļa un ultraskaņas metināšanas metodes
+        - Līmēšana un šuvju joslu kvalifikācija
+        - Metinājuma stipruma modelēšana un kalpošanas prognoze
+    - title: Testēšana, sertifikācija un atbilstība
       items:
-        - Quality management and CE compliance testing
-        - Independent third-party testing and certification support
-        - Custom test protocol development for procurement qualification
-        - In-service failure analysis and root-cause investigation
+        - Kvalitātes vadība un CE atbilstības testi
+        - Neatkarīga trešo pušu testēšana un sertifikācijas atbalsts
+        - Individuālu testu protokolu izstrāde iepirkumu kvalifikācijai
+        - Ekspluatācijas avāriju analīze un cēloņu izmeklēšana
 
 rd_numbers:
-  tagline: Innovation
-  title: R&D by the Numbers
+  tagline: Inovācijas
+  title: R&D skaitļos
   stats:
     - value: '14'
-      label: R&D engineers & scientists
+      label: R&D inženieri un zinātnieki
     - value: '8'
-      label: Active patents & filings
+      label: Aktīvi patenti un pieteikumi
     - value: '6'
-      label: Specialised labs
-    - value: 12 yr
-      label: Average team experience
+      label: Specializētās laboratorijas
+    - value: 12 g.
+      label: Vidējā komandas pieredze
 
 rd_services:
-  tagline: Custom R&D
-  title: R&D Services for Partners
+  tagline: Individuāls R&D
+  title: R&D pakalpojumi partneriem
   services:
-    - title: Custom Material Development
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: OEM / ODM Product Engineering
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: Third-Party Testing & Certification
-      desc: Use our ISO-compliant test facilities for independent material testing, product validation, and certification support.
-  cta: Discuss your R&D requirements →
+    - title: Individuāla materiālu izstrāde
+      desc: Izstrādājam individuālus auduma formulējumus, laminātu paketes un līmju sistēmas, pielāgotas jūsu ekspluatācijas videi un veiktspējas mērķiem.
+    - title: OEM / ODM produktu inženierija
+      desc: Izstrādājam individuālus auduma formulējumus, laminātu paketes un līmju sistēmas, pielāgotas jūsu ekspluatācijas videi un veiktspējas mērķiem.
+    - title: Trešo pušu testēšana un sertifikācija
+      desc: Izmantojiet mūsu ISO atbilstošās testu iestādes neatkarīgai materiālu testēšanai, produkta validācijai un sertifikācijas atbalstam.
+  cta: 'Apspriediet savas R&D prasības →'
   cta_link: /contact/
 
 vision:
-  tagline: Our Vision
-  title: Shaping the Future of Backyard Swimming
-  body: OLagoon strives to lead the inflatable pool industry through continuous innovation, unwavering quality, and a steadfast commitment to safety and sustainability — ultimately enriching backyard summers for families worldwide. The OLagoon R&D Center is where passion meets innovation, setting new standards for the backyard pool industry.
+  tagline: Mūsu vīzija
+  title: Veidojam pagalma peldēšanās nākotni
+  body: OLagoon tiecas vadīt piepūšamo baseinu nozari ar pastāvīgām inovācijām, nelokāmu kvalitāti un stipru apņemšanos drošībai un ilgtspējai — galu galā bagātinot pagalma vasaras ģimenēm visā pasaulē. OLagoon R&D centrs ir vieta, kur aizrautība satiekas ar inovācijām, noteicot jaunus pagalma baseinu nozares standartus.
 
 labs_section:
-  tagline: Labs
-  title: Our Laboratories
+  tagline: Laboratorijas
+  title: Mūsu laboratorijas
   labs:
     - image: https://assets.olagoon.com/images/olagoon/randd/olagoon-pvc-material-lab.webp
-      title: PVC Fabric Lab
-      description: Continuous research and testing of PVC fabrics for tensile strength, UV resistance, abrasion, and low-temperature flexibility to ensure long-term reliability in marine environments.
+      title: PVC auduma laboratorija
+      description: Nepārtraukti PVC audumu pētījumi un testi par stiepes stiprumu, UV noturību, berzi un zemas temperatūras lokanību — ilgtermiņa uzticamībai jūras vidē.
       href: /randdcenter/pvc-fabric-lab/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-      title: Design & Engineering Studio
-      description: CAD-driven design and finite element analysis of drop-stitch structures and PVC laminates. Every pool is digitally simulated for stress distribution and impact resistance before the first prototype is built.
+      title: Dizaina un inženierijas studija
+      description: CAD balstīts dizains un galīgo elementu analīze drop-stitch konstrukcijām un PVC laminātiem. Katrs baseins tiek digitāli modelēts spriegumu sadalei un trieciena izturībai, pirms tiek būvēts pirmais prototips.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-      title: RF Welding Center
-      description: Dedicated radio-frequency welding facility with precision temperature and pressure control, producing high-strength, airtight seams that meet international standards for inflatable pools.
+      title: RF metināšanas centrs
+      description: Specializēta radiofrekvences metināšanas iestāde ar precīzu temperatūras un spiediena kontroli, kas ražo augsta stipruma, gaisu necaurlaidīgas šuves, kas atbilst starptautiskajiem piepūšamo baseinu standartiem.
       href: /randdcenter/rf-welding/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-original.webp
-      title: Water Test Tank
-      description: Scale-model and full-size testing in our in-house water tank to verify wall rigidity, seam strength, stability, and load safety margins across a range of conditions.
+      title: Ūdens testu baseins
+      description: Mazgabarīta modeļu un pilna izmēra testi mūsu iekšējā ūdens baseinā — sienu stingrības, šuvju stipruma, stabilitātes un slodzes drošības rezervju pārbaudei dažādos apstākļos.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-      title: Prototype Workshop
-      description: Full-scale prototyping and fitting facility where new models are built, fitted, and water-tested. Every prototype undergoes a minimum 20-hour in-water test programme before production approval.
+      title: Prototipu darbnīca
+      description: Pilna izmēra prototipēšanas un aprīkošanas iestāde, kur jaunie modeļi tiek būvēti, aprīkoti un testēti ūdenī. Katrs prototips pirms ražošanas apstiprinājuma iziet vismaz 20 stundu ūdens testu programmu.
       href: /randdcenter/prototype-workshop/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-      title: Quality & Inspection Lab
-      description: Dedicated quality assurance lab performing tensile testing, air-retention cycling, seam peel tests, and material certification to ensure every pool leaving the workshop meets our published specifications.
+      title: Kvalitātes un inspekcijas laboratorija
+      description: Specializēta kvalitātes nodrošināšanas laboratorija, kas veic stiepes testus, gaisa noturēšanas ciklus, šuvju atraušanas testus un materiālu sertifikāciju — nodrošinot, ka katrs no darbnīcas aizejošais baseins atbilst mūsu publicētajām specifikācijām.
       href: /randdcenter/quality-inspection-lab/

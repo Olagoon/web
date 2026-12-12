@@ -1,105 +1,110 @@
 meta:
-  title: 'Co-Brand With OLagoon — Limited Co-Branded Pool Collections | {SITE}'
-  description: 'OLagoon creates limited co-branded inflatable pool collections with qualified clubs, resorts, events, communities, and country partners. Co-branded products remain OLagoon products — designed, engineered, and backed by the OLagoon brand.'
+  title: 'Kopzīmols ar OLagoon — ierobežotas kopzīmola baseinu kolekcijas | {SITE}'
+  description: 'OLagoon veido ierobežotas kopzīmola piepūšamo baseinu kolekcijas ar kvalificētiem klubiem, kūrortiem, pasākumiem, kopienām un valsts partneriem. Kopzīmola produkti paliek OLagoon produkti — izstrādāti, konstruēti un apstiprināti ar OLagoon zīmolu.'
   keywords:
-    - 'co-brand inflatable pools'
-    - 'pool co-branded collection'
-    - 'inflatable pool partnership'
-    - 'pool for clubs and resorts'
-    - 'pool brand collaboration'
-    - 'OLagoon co-branding'
+    - 'kopzīmola piepūšami baseini'
+    - 'kopzīmola baseinu kolekcija'
+    - 'piepūšamo baseinu partnerība'
+    - 'baseini klubiem un kūrortiem'
+    - 'baseinu zīmolu sadarbība'
+    - 'OLagoon kopzīmols'
 hero:
-  tagline: 'Co-Brand With OLagoon'
-  title: 'Create a<br />Co-Branded Collection'
-  subtitle: 'OLagoon is a global inflatable pool brand building exclusive country partnerships and limited co-branded collections with qualified pool and leisure businesses. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand.'
+  tagline: 'Kopzīmols ar OLagoon'
+  title: 'Izveidojiet<br />kopzīmola kolekciju'
+  subtitle: 'OLagoon ir globāls piepūšamo baseinu zīmols, kas veido ekskluzīvas valsts partnerības un ierobežotas kopzīmola kolekcijas ar kvalificētiem baseinu un atpūtas uzņēmumiem. Kopzīmola produkti paliek OLagoon produkti — izstrādāti, konstruēti, kvalitātes pārbaudīti un apstiprināti ar OLagoon zīmolu.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Sākt kopzīmola projektu'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Request the Co-Brand Pack'
+    - text: 'Pieprasīt kopzīmola paketi'
       href: /contact/?subject=Co-Brand Pack
       variant: secondary
-    - text: 'Explore the Country Partnership'
+    - text: 'Uzziniet vairāk par valsts partnerību'
       href: /distributor-program/
       variant: secondary
 stats:
   - value: '1'
-    label: 'Country call / market for each distributor'
+    label: 'Viena valsts / tirgus katram izplatītājam'
   - value: '50+'
-    label: 'Countries served with partners'
+    label: 'Valstis, kas apkalpotas ar partneriem'
   - value: '12–15'
-    label: 'PSI drop-stitch rigidity, collection standard'
+    label: 'PSI drop-stitch stingums, kolekcijas standarts'
   - value: '100%'
-    label: 'Pressure-tested unit by unit before shipping'
+    label: 'Ar spiedienu pārbaudīts pa vienam pirms nosūtīšanas'
 features:
-  title: 'What Co-Branding Means at OLagoon'
-  subtitle: 'Co-branding is our design-partnership program — built around the OLagoon brand, territory protection, and limited collections, not unbranded production.'
+  title: 'Ko nozīmē kopzīmols OLagoon'
+  subtitle: 'Kopzīmols ir mūsu dizaina partnerības programma — veidota ap OLagoon zīmolu, teritorijas aizsardzību un ierobežotām kolekcijām, nevis ražošanu bez zīmola.'
   columns: 3
   items:
-    - title: 'OLagoon Products Stay OLagoon Products'
-      description: 'A co-branded collection is a limited edition of OLagoon pools with your identity woven in. It is never unbranded, never a third-party brand, and never an open private-label program.'
+    - title: 'OLagoon produkti paliek OLagoon produkti'
+      description: 'Kopzīmola kolekcija ir ierobežota OLagoon baseinu sērija ar ieaustu jūsu identitāti. Tā nekad nav bez zīmola, nekad trešās puses zīmols un nekad atvērta privātā zīmola programma.'
       icon: 'tabler:trademark'
-    - title: 'Designed With You'
-      description: 'Your colors, naming, and story shape the collection. Our design and engineering team handles layouts, graphics, packaging, and documentation from brief to delivery.'
+    - title: 'Izveidots kopā ar jums'
+      description: 'Jūsu krāsas, nosaukumi un stāsts veido kolekciju. Mūsu dizaina un inženierijas komanda pārvalda maketus, grafiku, iepakojumu un dokumentāciju no uzdevuma līdz piegādei.'
       icon: 'tabler:pencil'
-    - title: 'For Clubs, Resorts, Events & Communities'
-      description: 'Fleet collections for swim schools and resorts, event editions for festivals and community series — all carrying the OLagoon quality and warranty.'
+    - title: 'Klubiem, kūrortiem, pasākumiem un kopienām'
+      description: 'Flotes kolekcijas peldēšanas skolām un kūrortiem, pasākumu izdevumi festivāliem un kopienas sērijām — visi ar OLagoon kvalitāti un garantiju.'
       icon: 'tabler:users'
-    - title: 'Protects Country Partners'
-      description: 'Co-branding runs alongside our one-country-one-distributor model. National partners keep their territory; co-brand collections do not open the door to parallel brands in their market.'
+    - title: 'Aizsargā valstu partnerus'
+      description: 'Kopzīmols darbojas līdzās mūsu vienas valsts — viena izplatītāja modelim. Nacionālie partneri saglabā savu teritoriju; kopzīmola kolekcijas neatver durvis paralēliem zīmoliem viņu tirgū.'
       icon: 'tabler:shield-check'
-    - title: 'Engineering & Quality Standards'
-      description: 'Every collection ships from our certified supply chain with CE and ISO 9001 documentation, pressure-testing, and the same QC checkpoints as our core range.'
+    - title: 'Inženierija un kvalitātes standarti'
+      description: 'Katra kolekcija tiek nosūtīta no mūsu sertificētās piegādes ķēdes ar CE un ISO 9001 dokumentāciju, spiediena testēšanu un tiem pašiem QC kontroles punktiem kā mūsu pamata klāstam.'
       icon: 'tabler:certificate'
-    - title: 'Becomes a Brand Asset'
-      description: 'A limited co-branded collection builds your own story — sell-through margin, media content, and a reason for members to come back season after season.'
+    - title: 'Kļūst par zīmola aktīvu'
+      description: 'Ierobežota kopzīmola kolekcija veido jūsu pašu stāstu — pārdošanas peļņa līdz pēdējam izstrādājumam, mediju saturs un iemesls dalībniekiem atgriezties sezonu pēc sezonas.'
       icon: 'tabler:star'
 table:
-  title: 'Co-Brand Collection Tiers'
-  subtitle: 'Typical co-brand collection terms. Prices in USD, FOB Qingdao. Custom print designs add 15–20 working days for development; new molds are quoted per project.'
-  caption: 'All co-branded products remain OLagoon products and carry the OLagoon brand identity. Project scope, exclusivity window, and final terms are agreed in the Co-Brand Project Agreement.'
+  title: 'Kopzīmola kolekciju līmeņi'
+  subtitle: 'Tipiski kopzīmola kolekcijas nosacījumi. Cenas USD, FOB Cindao. Individuāli drukāti dizaini pievieno 15–20 darba dienas izstrādei; jaunas formas tiek aprēķinātas pēc projekta.'
+  caption: 'Visi kopzīmola produkti paliek OLagoon produkti un nes OLagoon zīmola identitāti. Projekta apjoms, ekskluzivitātes periods un gala nosacījumi tiek vienoti Kopzīmola projekta līgumā.'
   head:
-    - Co-Brand Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Kopzīmola līmenis
+    - Minimālais pasūtījums (gab.)
+    - Izpildes laiks
+    - Maksājums
   rows:
-    - [Pilot Collection, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Standard Co-Branded Collection, 50–100, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Large / Multi-Region Collection, 100+, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [New Mold or Deep Localization, 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
+    - [Pilotkolekcija, 30–50, 12–16 nedēļas, '30 % avanss / 70 % pirms nosūtīšanas']
+    - [Standarta kopzīmola kolekcija, 50–100, 12–16 nedēļas, '30 % avanss / 70 % pirms nosūtīšanas']
+    - [Liela / vairāku reģionu kolekcija, 100+, 10–14 nedēļas, '30 % avanss / 70 % pirms nosūtīšanas']
+    - [
+        Jauna forma vai padziļināta lokalizācija,
+        200+,
+        '12–16 nedēļas + 15–20 dienas formu izgatavošana',
+        '30 % avanss / 70 % pirms nosūtīšanas',
+      ]
 faqs:
-  title: 'Co-Brand — FAQ'
-  subtitle: 'How OLagoon co-branding works, and how it differs from OEM and private label.'
+  title: 'Kopzīmols — BUJ'
+  subtitle: 'Kā darbojas OLagoon kopzīmola programma un kā tā atšķiras no OEM un privātā zīmola.'
   items:
-    - title: 'Is co-branding the same as OEM or private label?'
-      description: 'No. OLagoon no longer runs an open OEM/private-label program. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand. Your identity appears as a co-brand, not as an unbranded third-party product.'
-    - title: 'Who can start a co-brand project?'
-      description: 'Qualified pool and leisure businesses: existing country partners, swim schools, resorts and hotels, event organizers, and communities. Send us a project brief and we confirm applicability before design work begins.'
-    - title: 'Will co-branding conflict with my country distributor?'
-      description: 'No. The one-country-one-distributor model takes priority. Co-brand collections are coordinated with the local country partner where one exists, so no parallel or competing brand appears inside a protected territory.'
-    - title: 'What is the minimum order for a co-brand collection?'
-      description: 'Pilot collections start at 30–50 units. Standard collections are 50–100 units; large or multi-region editions are 100+ units. Custom development timelines are agreed per project.'
-    - title: 'What amounts to OLagoon quality versus partner input?'
-      description: 'OLagoon owns product design, engineering, materials, construction, QC, and warranty. Partners contribute collection concept, naming, colors, graphics input, and go-to-market. This keeps one quality standard across every collection.'
-    - title: 'How do I apply?'
-      description: 'Complete the co-brand inquiry form with your business, market, and collection idea. We review fit, then respond within 3 business days with a proposal and the Co-Brand Project Agreement.'
+    - title: 'Vai kopzīmols ir tas pats, kas OEM vai privātais zīmols?'
+      description: 'Nē. OLagoon vairs neīsteno atvērtu OEM un privātā zīmola programmu. Kopzīmola produkti paliek OLagoon produkti — izstrādāti, konstruēti, kvalitātes pārbaudīti un apstiprināti ar OLagoon zīmolu. Jūsu identitāte parādās kā kopzīmols, nevis kā produkts bez zīmola vai trešās puses produkts.'
+    - title: 'Kas var sākt kopzīmola projektu?'
+      description: 'Kvalificēti baseinu un atpūtas uzņēmumi: esošie valsts partneri, peldēšanas skolas, kūrorti un viesnīcas, pasākumu organizatori un kopienas. Atsūtiet mums projekta aprakstu, un mēs apstiprinām atbilstību pirms dizaina darbu sākuma.'
+    - title: 'Vai kopzīmols konfliktēs ar manu valsts izplatītāju?'
+      description: 'Nē. Vienas valsts — viena izplatītāja modelim ir priekšroka. Kopzīmola kolekcijas tiek saskaņotas ar vietējo valsts partneri, ja tāds ir, tāpēc aizsargātajā teritorijā neparādās neviens paralēls vai konkurējošs zīmols.'
+    - title: 'Kāds ir minimālais kopzīmola kolekcijas pasūtījums?'
+      description: 'Pilotkolekcijas sākas ar 30–50 vienībām. Standarta kolekcijas — 50–100 vienības; lielie vai vairāku reģionu izdevumi — 100+ vienības. Individuālas izstrādes termiņi tiek vienoti pēc projekta.'
+    - title: 'Kas ir OLagoon kvalitāte un kas — partnera ieguldījums?'
+      description: 'OLagoon pārvalda produkta dizainu, inženieriju, materiālus, konstrukciju, kvalitātes kontroli un garantiju. Partneri piedalās kolekcijas konceptā, nosaukumos, krāsās, grafikā un tirgus ieviešanā. Tādējādi katrā kolekcijā tiek saglabāts viens kvalitātes standarts.'
+    - title: 'Kā pieteikties?'
+      description: 'Aizpildiet kopzīmola pieprasījuma formu ar savu uzņēmumu, tirgu un kolekcijas ideju. Mēs izvērtējam atbilstību un atbildam 3 darba dienu laikā ar priekšlikumu un Kopzīmola projekta līgumu.'
 cta:
-  title: 'Build a limited collection your members will remember.'
-  subtitle: 'Start a co-brand project with OLagoon and turn your club, resort, or community into a season-long attraction — backed by OLagoon engineering and warranty.'
+  title: 'Izveidojiet ierobežotu kolekciju, ko jūsu dalībnieki atcerēsies.'
+  subtitle: 'Sāciet kopzīmola projektu ar OLagoon un pārvērsiet savu klubu, kūrortu vai kopienu visu sezonu pievilcošu objektu — ar OLagoon inženieriju un garantiju.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Sākt kopzīmola projektu'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Explore Country Partnership'
+    - text: 'Uzziniet vairāk par valsts partnerību'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Co-Brand With'
-  sentence: 'OLagoon co-brands with established pool and leisure businesses — country partners, swim schools, resorts and hotels, event organizers, and community programs — that want a distinctive, limited collection built on a reliable global brand.'
+  tagline: 'Ar ko mēs veidojam kopzīmolu'
+  sentence: 'OLagoon veido kopzīmolus ar pazīstamiem baseinu un atpūtas uzņēmumiem — valsts partneriem, peldēšanas skolām, kūrortiem un viesnīcām, pasākumu organizatoriem un kopienas programmām — kas vēlas īpašu, ierobežotu kolekciju, veidotu uz uzticama globāla zīmola bāzes.'
   audiences:
-    - 'Country Distributors'
-    - 'Swim & Aquatic Clubs'
-    - 'Resorts & Hotels'
-    - 'Event & Festival Organizers'
-    - 'Community Programs'
+    - 'Valstu izplatītāji'
+    - 'Peldēšanas un ūdens sporta klubi'
+    - 'Kūrorti un viesnīcas'
+    - 'Pasākumu un festivālu organizatori'
+    - 'Kopienas programmas'

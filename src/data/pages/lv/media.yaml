@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Mediju centrs — prese un OLagoon resursi | {SITE}'
+  description: 'OLagoon mediju centrs: preses relīzes, zīmola materiāli un resursi no mūsu piepūšamo baseinu ražošanas uzņēmuma.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'OLagoon prese'
+    - 'baseinu ražotāja mediji'
+    - 'piepūšamo baseinu preses komplekts'
+    - 'baseinu uzņēmuma ziņas'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: Resursi
+  title: Mediju centrs
+  subtitle: Lejupielādējiet zīmola materiālus, produktu attēlus, katalogus un video
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: Produktu attēli
+    desc: Augsta izšķirtspējas produktu fotogrāfijas tīmeklim, drukai un mazumtirdzniecībai.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - Baseinu galerija
+      - Drop-stitch baseinu galerija
+      - piepūšamo baseinu galerija
+      - Piederumi un drošības aprīkojums
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: Logotips un zīmola komplekts
+    desc: Oficiālie OLagoon logotipa faili, krāsu palete, tipogrāfija un zīmola vadlīnijas.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - Galvenais logotips (PNG/SVG/EPS)
+      - Ikonas zīme
+      - Krāsu palete
+      - Tipogrāfijas specifikācijas
+      - Zīmola vadlīniju PDF
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: PDF katalogi
+    desc: Produktu katalogi, specifikāciju lapas un tehniskā dokumentācija lejupielādei.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - 2026. gada produktu katalogs
+      - OEM/ODM iespēju prezentācija
+      - Baseinu sērijas brošūra
+      - Tehniskās specifikācijas
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: Video
+    desc: Produktu demonstrācijas, rūpnīcas apskates, zīmola filmas un klientu atsauksmes.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - Produktu demonstrācijas
+      - Rūpnīcas apskate
+      - Zīmola filma
+      - Klientu stāsti
+      - Lietošanas ceļveži
 
-request_access: Request access →
+request_access: 'Pieprasīt piekļuvi →'
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: Nepieciešama palīdzība, meklējot materiālus?
+  desc: Sazinieties ar mūsu zīmola komandu par individuāliem materiālu pieprasījumiem, mediju partnerībām vai preses pieprasījumiem.
   links:
-    - label: Visit our factory
+    - label: Apmeklējiet mūsu rūpnīcu
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: Apskatiet mūsu 12 000 m² ražošanas uzņēmumu
+    - label: Zīmola vadlīnijas
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: Uzziniet par OLagoon zīmolu
+    - label: Kļūstiet par mūsu partneri
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: OEM, ODM un izplatības pieprasījumi

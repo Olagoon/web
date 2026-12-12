@@ -1,60 +1,60 @@
 meta:
-  title: Size & Specs Guide — Drop-Stitch Inflatable Pools | {SITE}
-  description: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory. Find the right inflatable pool size for your backyard.
+  title: 'Izmēru un specifikāciju ceļvedis — drop-stitch piepūšami baseini | {SITE}'
+  description: 'Izmēri, ietilpības un ieteicamie lietojumi katram OLagoon baseinam un piederumam. Atrodiet pareizo piepūšamā baseina izmēru savam pagalmam.'
   keywords:
-    - inflatable pool size guide
-    - drop-stitch pool dimensions
-    - inflatable pool specs
-    - pool size chart
+    - 'piepūšamo baseinu izmēru ceļvedis'
+    - 'drop-stitch baseinu izmēri'
+    - 'piepūšamo baseinu specifikācijas'
+    - 'baseinu izmēru tabula'
 hero:
-  title: Size & Specs Guide
-  subtitle: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory.
+  title: 'Izmēru un specifikāciju ceļvedis'
+  subtitle: 'Izmēri, ietilpības un ieteicamie lietojumi katram OLagoon baseinam un piederumam.'
 categories:
-  pool: Drop-stitch inflatable pools with rigid 20 cm sit-on walls. Choose by backyard size, household, and how many people will swim.
-  accessory: Accessories and maintenance equipment to complement your OLagoon pool. Universal fit across all three pool models.
+  pool: 'Drop-stitch piepūšami baseini ar stingrām 20 cm sēžu sienām. Izvēlieties pēc pagalma izmēra, ģimenes un tā, cik daudz cilvēku peldēs.'
+  accessory: 'Piederumi un kopšanas aprīkojums jūsu OLagoon baseina papildināšanai. Universāla piemērotība visiem trim baseinu modeļiem.'
 table:
   headers:
-    product: Product
-    length: Length
-    width: Width
-    weight: Weight
-    max_load: Capacity
-    best_for: Best For
+    product: 'Produkts'
+    length: 'Garums'
+    width: 'Platums'
+    weight: 'Svars'
+    max_load: 'Ietilpība'
+    best_for: 'Vislabāk piemērots'
 how_to_choose:
-  title: How to Choose the Right Size
+  title: 'Kā izvēlēties pareizo izmēru'
   cards:
-    - title: Measure Your Space
-      description: Allow at least 60 cm of clear walkway around the pool. The Compact Plunge fits most patios and decks; the Family Oasis needs a small lawn; the Grand Lagoon suits a large backyard.
-    - title: Count Your Swimmers
-      description: Two adults? The Compact Plunge. A family of four to six? The Family Oasis. Regular pool parties of eight or more? The Grand Lagoon.
-    - title: Check Your Ground
-      description: Any firm, level surface works — lawn, pavers, or a concrete pad. Lay the protective ground mat first and confirm decks are rated for a filled pool.
+    - title: 'Izmēriet savu telpu'
+      description: 'Atstājiet vismaz 60 cm brīva ejas ap baseinu. Compact Plunge iederas vairumā terašu un platformu; Family Oasis vajag nelielu zālienu; Grand Lagoon piemērots lielam pagalmam.'
+    - title: 'Saskaitiet peldētājus'
+      description: 'Divi pieaugušie? Compact Plunge. Ģimene no četrām līdz sešām personām? Family Oasis. Regulāras baseina ballītes astoņiem un vairāk? Grand Lagoon.'
+    - title: 'Pārbaudiet pamatni'
+      description: 'Der jebkura stingra, līdzena virsma — zāliens, bruģakmeņi vai betona laukums. Vispirms izklājiet aizsargmats un pārliecinieties, ka platformas ir aprēķinātas piepildītam baseinam.'
 finder:
-  title: Find Your Pool
-  subtitle: Answer three quick questions and we will match you with the right pool.
-  q_experience: Who will use it?
-  exp_beginner: Adults only
-  exp_beginner_hint: Plunge, soak, and recovery
-  exp_intermediate: Family with kids
-  exp_intermediate_hint: Play and swim together
-  exp_advanced: Entertaining crowds
-  exp_advanced_hint: Parties and gatherings
-  q_use: How will you use your pool?
-  use_allaround: Cold plunge & recovery
-  use_touring: Family fun & kids play
-  use_yoga: Soaking & relaxation
-  use_fishing: Pool parties
-  use_performance: Fitness & exercise
-  use_family: Family & multi-person
-  use_kids: Kids & teens
-  q_weight: Backyard size
-  w_lt140: Small patio or deck
-  w_140_180: Small to mid lawn
-  w_180_230: Mid to large lawn
-  w_gt230: Large backyard
-  results_title: Your matches
-  results_hint: Select your swimmers, planned use, and backyard size to see your pool matches.
-  badge_best: Best Match
-  view_details: View details
-  start_over: Start over
-  compare_all: Compare all pools
+  title: 'Atrodiet savu baseinu'
+  subtitle: 'Atbildiet uz trim īsiem jautājumiem, un mēs piedāvāsim jums pareizo baseinu.'
+  q_experience: 'Kas to izmantos?'
+  exp_beginner: 'Tikai pieaugušie'
+  exp_beginner_hint: 'Iegremdēšanās, mērcēšanās un atveseļošanās'
+  exp_intermediate: 'Ģimene ar bērniem'
+  exp_intermediate_hint: 'Rotaļājieties un peldiet kopā'
+  exp_advanced: 'Viesu uzņemšana'
+  exp_advanced_hint: 'Ballītes un tikšanās'
+  q_use: 'Kā izmantosiet baseinu?'
+  use_allaround: 'Auksta iegremdēšanās un atveseļošanās'
+  use_touring: 'Ģimenes jautrība un bērnu rotaļas'
+  use_yoga: 'Mērcēšanās un atslābināšanās'
+  use_fishing: 'Baseina ballītes'
+  use_performance: 'Fitness un vingrošana'
+  use_family: 'Ģimenei un vairākām personām'
+  use_kids: 'Bērniem un pusaudžiem'
+  q_weight: 'Pagalma izmērs'
+  w_lt140: 'Maza terase vai platforma'
+  w_140_180: 'Mazs līdz vidējs zāliens'
+  w_180_230: 'Vidējs līdz liels zāliens'
+  w_gt230: 'Liels pagalms'
+  results_title: 'Jūsu atbilstības'
+  results_hint: 'Izvēlieties peldētājus, plānoto lietojumu un pagalma izmēru, lai redzētu jums atbilstošos baseinus.'
+  badge_best: 'Labākā atbilstība'
+  view_details: 'Skatīt detaļas'
+  start_over: 'Sākt no jauna'
+  compare_all: 'Salīdzināt visus baseinus'

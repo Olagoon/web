@@ -1,68 +1,68 @@
 meta:
-  title: 'How Drop Stitch Works — The Engineering Behind Inflatable Rigid Cores | {SITE}'
-  description: 'Deep dive into drop stitch technology: how thousands of internal threads turn flexible PVC into a rigid, high-pressure core. Construction methods, materials, quality indicators, and applications across the OLagoon pool lineup.'
-back_text: 'Back to Research'
+  title: 'Kā darbojas drop stitch — inženierija aiz piepūšamiem stingriem kodoliem | {SITE}'
+  description: 'Padziļināts ieskats drop-stitch tehnoloģijā: kā tūkstoši iekšēju diegu pārvērš lokano PVC stingrā, augsta spiediena kodolā. Konstrukcijas metodes, materiāli, kvalitātes rādītāji un lietojumi visā OLagoon baseinu modeļu klāstā.'
+back_text: 'Atpakaļ uz pētījumiem'
 
 hero:
-  tagline: 'Technology'
-  title: 'How Drop Stitch Works — The Engineering Behind Inflatable Rigid Cores'
-  subtitle: '8 min read'
+  tagline: 'Tehnoloģija'
+  title: 'Kā darbojas drop stitch — inženierija aiz piepūšamiem stingriem kodoliem'
+  subtitle: 'Lasi 8 min'
 
 content_html: |
-  <h2>What Is Drop Stitch?</h2>
-  <p>Drop stitch (also called "drop-stitch fabric" or "drop-stitch core") is a construction method in which thousands of individual polyester threads connect the top and bottom layers of a fabric shell. When the shell is inflated, these threads act as internal tension members — they prevent the top and bottom panels from bulging outward into a round shape, forcing the panel to remain flat and rigid.</p>
-  <p>The result is a lightweight, portable structure that can withstand 5 – 6 PSI of internal pressure — comparable to the rigidity of a hard-walled pool but fully deflatable for storage and transport.</p>
+  <h2>Kas ir drop stitch?</h2>
+  <p>Drop stitch (saukts arī par „drop-stitch audumu" vai „drop-stitch kodolu") ir konstrukcijas metode, kurā tūkstoši atsevišķu poliestera diegu savieno auduma čaulas augšējo un apakšējo slāni. Kad čaula tiek piepūsta, šie diegi darbojas kā iekšēji stiepes elementi — tie neļauj augšējam un apakšējam panelim izliekties apaļā formā un piespiež paneli palikt plakanam un stingram.</p>
+  <p>Rezultāts ir viegla, pārvietojama konstrukcija, kas iztur 5 – 6 PSI iekšējo spiedienu — salīdzināma stingrība ar cietsienu baseinu, taču pilnībā izpūšama uzglabāšanai un transportēšanai.</p>
 
-  <h2>How It Works: The Physics</h2>
-  <p>In a conventional inflatable structure (like a balloon or an air mattress), the internal air pressure pushes equally in all directions. Without internal restraint, the structure becomes cylindrical or spherical. Drop stitch solves this by introducing tensile reinforcement:</p>
+  <h2>Kā tas darbojas: fizika</h2>
+  <p>Parastā piepūšamā konstrukcijā (piemēram, balonā vai matracī) iekšējais gaisa spiediens spiež vienādi visos virzienos. Bez iekšēja ierobežojuma konstrukcija kļūst cilindriska vai sfēriska. Drop stitch to atrisina, ieviešot stiepes pastiprinājumu:</p>
   <ul>
-    <li>Thousands of threads connect the top and bottom fabric layers</li>
-    <li>When inflated, the air pressure tries to push the top and bottom apart</li>
-    <li>The threads resist this separation, transferring the load into tension along the thread axis</li>
-    <li>The result is a flat, rigid panel that resists bending</li>
+    <li>Tūkstoši diegu savieno augšējo un apakšējo auduma slāni</li>
+    <li>Piepūšot gaisa spiediens mēģina izstumt augšu un apakšu pretējos virzienos</li>
+    <li>Diegi pretojas šai atdalīšanai, pārnesot slodzi stiepē gar diega asi</li>
+    <li>Rezultāts ir plakans, stings panels, kas pretojas liekšanai</li>
   </ul>
-  <p>The thread density (typically 12,000 – 16,000 threads per square metre) determines the maximum pressure the panel can withstand. Higher density = higher pressure capacity = greater rigidity.</p>
+  <p>Diegu blīvums (parasti 12 000 – 16 000 diegu uz kvadrātmetru) nosaka maksimālo spiedienu, ko panelis spēj izturēt. Lielāks blīvums = lielāka spiediena jauda = lielāka stingrība.</p>
 
-  <h2>Construction Process</h2>
+  <h2>Konstrukcijas process</h2>
   <ol>
-    <li><strong>Weaving:</strong> Polyester threads are woven simultaneously into two separate layers of base fabric (typically 1,100 DTEX or 1,680 DTEX PVC-coated polyester). The threads are loop-woven between the layers at a 90&deg; angle.</li>
-    <li><strong>Coating:</strong> The woven base fabric is coated with PVC (or occasionally TPU) using a knife-coating or calendar-coating process. This seals the threads and creates the air-tight membrane.</li>
-    <li><strong>Layer bonding:</strong> The drop-stitch core is bonded to outer laminated layers (typically 0.9 mm or 1.2 mm PVC) using heat lamination or adhesive.</li>
-    <li><strong>Welding:</strong> Seam bands are welded along the edges using hot air welding, RF welding, or high-frequency welding to create the side walls of the pool.</li>
-    <li><strong>Valve installation:</strong> Boston valves or Halkey-Roberts valves are installed, typically with a pressure relief mechanism to prevent over-inflation.</li>
+    <li><strong>Audums:</strong> Poliestera diegi vienlaikus tiek austi divos atsevišķos pamatauduma slāņos (parasti 1 100 DTEX vai 1 680 DTEX PVC pārklāts poliesters). Diegi tiek ieausti starp slāņiem 90&deg; leņķī.</li>
+    <li><strong>Pārklāšana:</strong> Austais pamataudums tiek pārklāts ar PVC (vai dažkārt TPU), izmantojot naža pārklāšanas vai kalandrēšanas procesu. Tas noslēdz diegus un izveido gaisu necaurlaidīgu membrānu.</li>
+    <li><strong>Slāņu salīmēšana:</strong> Drop-stitch kodols tiek salīmēts ar ārējiem lamināta slāņiem (parasti 0,9 mm vai 1,2 mm PVC) ar termisko laminēšanu vai līmi.</li>
+    <li><strong>Metināšana:</strong> Šuvju joslas tiek metinātas gar malām ar karstā gaisa, RF vai augstfrekvences metināšanu, veidojot baseina sānu sienas.</li>
+    <li><strong>Vārstu uzstādīšana:</strong> Tiek uzstādīti Boston vai Halkey-Roberts vārsti, parasti ar spiediena atbrīvošanas mehānismu, lai novērstu pārpūšanu.</li>
   </ol>
 
-  <h2>Key Quality Indicators</h2>
+  <h2>Galvenie kvalitātes rādītāji</h2>
   <table class="w-full text-sm border-collapse">
     <thead>
       <tr class="bg-gray-100">
-        <th class="p-3 text-left font-semibold text-gray-900 border">Parameter</th>
-        <th class="p-3 text-left font-semibold text-gray-900 border">Entry Level</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Parametrs</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Ieejas līmenis</th>
         <th class="p-3 text-left font-semibold text-gray-900 border">Premium</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td class="p-3 border">Thread density</td><td class="p-3 border">12,000 threads / m²</td><td class="p-3 border">16,000 threads / m²</td></tr>
-      <tr><td class="p-3 border">Base fabric</td><td class="p-3 border">1,100 DTEX</td><td class="p-3 border">1,680 DTEX</td></tr>
-      <tr><td class="p-3 border">PVC thickness</td><td class="p-3 border">0.6 – 0.9 mm</td><td class="p-3 border">1.0 – 1.2 mm</td></tr>
-      <tr><td class="p-3 border">Seam construction</td><td class="p-3 border">Folded &amp; glued</td><td class="p-3 border">Welded &amp; fusion-bonded</td></tr>
+      <tr><td class="p-3 border">Diegu blīvums</td><td class="p-3 border">12 000 diegu / m²</td><td class="p-3 border">16 000 diegu / m²</td></tr>
+      <tr><td class="p-3 border">Pamataudums</td><td class="p-3 border">1 100 DTEX</td><td class="p-3 border">1 680 DTEX</td></tr>
+      <tr><td class="p-3 border">PVC biezums</td><td class="p-3 border">0,6 – 0,9 mm</td><td class="p-3 border">1,0 – 1,2 mm</td></tr>
+      <tr><td class="p-3 border">Šuvju konstrukcija</td><td class="p-3 border">Pārlocītas &amp; salīmētas</td><td class="p-3 border">Metinātas &amp; kausējuma</td></tr>
     </tbody>
   </table>
 
-  <h2>Applications</h2>
+  <h2>Lietojumi</h2>
   <ul>
-    <li><strong>Pool walls &amp; floors:</strong> 15 – 20 cm thickness, 5 – 6 PSI operating pressure, 12,000 – 16,000 threads/m²</li>
-    <li><strong>Hot tub shells:</strong> Lower-pressure drop stitch for comfortable seating walls with flat faces</li>
+    <li><strong>Baseina sienas &amp; grīdas:</strong> 15 – 20 cm biezums, 5 – 6 PSI darba spiediens, 12 000 – 16 000 diegu/m²</li>
+    <li><strong>Karstās vannas korpusi:</strong> Zemāka spiediena drop stitch ērtām sēdvietu sienām ar plakanām virsmām</li>
   </ul>
 
-  <h2>Drop Stitch vs. Rigid-Frame Pools</h2>
-  <p>Steel-frame and hard-sided pools use rigid walls with foam or steel reinforcement. They are stiff and permanent — but they cannot be moved or stored. Drop stitch trades some of that permanence for full portability. For most families, modern drop-stitch pools at 5 – 6 PSI are comparably rigid for swimming and play, with none of the installation burden.</p>
+  <h2>Drop stitch pret cietrāmja baseiniem</h2>
+  <p>Tērauda rāmja un cietsienu baseini izmanto stingras sienas ar putu vai tērauda pastiprinājumu. Tie ir stīvi un pastāvīgi — taču tos nevar pārvietot vai noglabāt. Drop stitch upurē daļu no šīs pastāvības apmaiņā pret pilnīgu pārvietojamību. Vairumam ģimeņu mūsdienu drop-stitch baseini pie 5 – 6 PSI ir salīdzināmi stingri peldēšanai un rotaļām, bez jebkādas uzstādīšanas nastas.</p>
 
-  <h2>How OLagoon Uses Drop Stitch</h2>
-  <p>OLagoon uses a 1,680 DTEX drop-stitch core across its pool lineup, with 16,000 threads per square metre and a reinforced PVC outer laminate. Pools operate at a 5–6 PSI working pressure with pressure relief valves that vent automatically at 6–9 PSI, and undergo a 24–48 hour pressure hold test before shipment. Seams are hot-air welded with triple-layer fusion, and pressure relief valves are standard across all models.</p>
+  <h2>Kā OLagoon izmanto drop stitch</h2>
+  <p>OLagoon visā baseinu modeļu klāstā izmanto 1 680 DTEX drop-stitch kodolu ar 16 000 diegu uz kvadrātmetru un pastiprinātu PVC ārējo laminātu. Baseini darbojas pie 5–6 PSI darba spiediena ar spiediena atbrīvošanas vārstiem, kas automātiski atveras pie 6–9 PSI, un pirms nosūtīšanas iziet 24–48 stundu spiediena noturēšanas testu. Šuves tiek metinātas ar karstu gaisu ar trīsslāņu kausējumu, un spiediena atbrīvošanas vārsti ir standarta visos modeļos.</p>
 
 cta:
-  title: 'Want to learn more about drop stitch?'
-  subtitle: 'Contact us for technical specifications and OEM inquiries.'
-  button_text: 'Contact sales'
+  title: 'Vēlaties uzzināt vairāk par drop stitch?'
+  subtitle: 'Sazinieties ar mums tehnisko specifikāciju un OEM pieprasījumu jautājumos.'
+  button_text: 'Sazināties ar pārdošanu'
   button_link: /contact/

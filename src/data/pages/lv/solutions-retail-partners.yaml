@@ -1,103 +1,103 @@
 meta:
-  title: 'Pool Wholesale & Retail Partner Program | {SITE}'
-  description: 'Pool wholesale partner program for retailers and garden centres. Full product line, dropshipping options, competitive wholesale margins from 20–35%, and low MOQ to start.'
+  title: 'Baseinu vairumtirdzniecības un mazumtirdzniecības partneru programma | {SITE}'
+  description: 'Baseinu vairumtirdzniecības partneru programma mazumtirgotājiem un dārzu centriem. Pilna produktu līnija, dropshipping opcijas, konkurētspējīgas vairumtirdzniecības maržas no 20–35 % un zems MOQ sākšanai.'
 
 hero:
-  tagline: Retail Partners
-  title: 'Sell Premium Inflatable Pools<br />With Margins That Work'
-  subtitle: 'Become an OLagoon retail partner — carry the fastest-growing inflatable pool brand in your market with full wholesale pricing, dropshipping, professional marketing materials, and dedicated support.'
+  tagline: 'Mazumtirdzniecības partneri'
+  title: 'Pārdodiet premium piepūšamos baseinus<br />ar strādājošām maržām'
+  subtitle: 'Kļūstiet par OLagoon mazumtirdzniecības partneri — tirgojiet visstraujāk augošo piepūšamo baseinu zīmolu savā tirgū ar pilnu vairumtirdzniecības cenu noteikšanu, dropshipping, profesionāliem mārketinga materiāliem un veltītu atbalstu.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools displayed in a retail store
+    alt: 'OLagoon baseini, izstādīti mazumtirdzniecības veikalā'
 
 margin_section:
-  title: 'Retail Margins & MOQ'
-  subtitle: 'Wholesale pricing tiers designed for retail profitability.'
+  title: 'Mazumtirdzniecības maržas un MOQ'
+  subtitle: 'Vairumtirdzniecības cenu līmeņi, veidoti mazumtirdzniecības rentabilitātei.'
   items:
-    - tier: 'Basic Partner'
+    - tier: 'Pamata partneris'
       discount: '20%'
-      moq: '500 units/yr'
-      margin_note: '~$200–350 profit per pool'
+      moq: '500 vienības gadā'
+      margin_note: '~200–350 USD peļņa no baseina'
       features:
-        - 'Access to full product line'
-        - 'Marketing materials package'
-        - 'Email support'
-        - 'Product catalog access'
-    - tier: 'Premium Partner'
+        - 'Pieeja pilnai produktu līnijai'
+        - 'Mārketinga materiālu pakete'
+        - 'Atbalsts pa e-pastu'
+        - 'Pieeja produktu katalogam'
+    - tier: 'Premium partneris'
       discount: '30%'
-      moq: '2,000+ units/yr'
-      margin_note: '~$350–650 profit per pool'
+      moq: '2 000+ vienības gadā'
+      margin_note: '~350–650 USD peļņa no baseina'
       features:
-        - 'Dedicated account manager'
-        - 'Exclusive territory protection'
-        - 'Custom marketing support'
-        - 'First access to new products'
-        - 'Staff training sessions'
-    - tier: 'Flagship Partner'
-      discount: '35%+'
-      moq: '5,000+ units/yr'
-      margin_note: '~$650–1,200+ profit per pool'
+        - 'Veltīts klientu menedžeris'
+        - 'Ekskluzīva teritorijas aizsardzība'
+        - 'Individuāls mārketinga atbalsts'
+        - 'Pirmā pieeja jaunajiem produktiem'
+        - 'Personāla apmācības sesijas'
+    - tier: 'Flagmaņa partneris'
+      discount: '35 %+'
+      moq: '5 000+ vienības gadā'
+      margin_note: '~650–1 200+ USD peļņa no baseina'
       features:
-        - 'Co-branded marketing campaigns'
-        - 'In-store display support'
-        - 'On-site staff training'
-        - 'Joint social media promotions'
-        - 'Priority production allocation'
+        - 'Kopzīmola mārketinga kampaņas'
+        - 'Veikala izstāžu atbalsts'
+        - 'Personāla apmācība uz vietas'
+        - 'Kopīgas sociālo tīklu akcijas'
+        - 'Prioritāra ražošanas sadale'
 
 product_line:
-  title: Complete Product Line
-  subtitle: 'A pool for every customer who walks through your door.'
+  title: 'Pilna produktu līnija'
+  subtitle: 'Baseins katram klientam, kas šķērso jūsu slieksni.'
   items:
-    - name: The Compact Plunge
-      description: 'Entry price point — small patios and couples'
-    - name: The Family Oasis
-      description: 'Best seller — the volume driver for most stores'
-    - name: The Grand Lagoon
-      description: 'Premium statement piece — higher margin'
-    - name: Sand-Filter Pumps
-      description: 'Essential attachment — bundles with every pool'
-    - name: Covers & Ground Mats
-      description: 'Care add-ons with high attach rates'
-    - name: Entry Steps
-      description: 'Family safety upsell with strong margins'
+    - name: 'Compact Plunge'
+      description: 'Ieejas cenas punkts — mazas terases un pāri'
+    - name: 'Family Oasis'
+      description: 'Visvairāk pirktais — apjoma dzinējs vairumam veikalu'
+    - name: 'Grand Lagoon'
+      description: 'Premium akcents — lielāka marža'
+    - name: 'Smilšu filtra sūkņi'
+      description: 'Būtisks papildinājums — komplektējas ar katru baseinu'
+    - name: 'Pārsegas un pamatnes mati'
+      description: 'Kopšanas piedevas ar augstu pievienošanas līmeni'
+    - name: 'Ieejas pakāpieni'
+      description: 'Ģimenes drošības papildpārdošana ar stiprām maržām'
 
 catalog:
-  title: Retail Partner Resources
-  subtitle: 'Download our comprehensive retail partner kit.'
+  title: 'Mazumtirdzniecības partneru resursi'
+  subtitle: 'Lejupielādējiet mūsu padziļināto mazumtirdzniecības partneru komplektu.'
   items:
-    - name: '2026 Product Catalog'
-      desc: 'Full lineup with specs, pricing, and ordering information'
+    - name: '2026 produktu katalogs'
+      desc: 'Pilns klāsts ar specifikācijām, cenām un pasūtījumu informāciju'
       icon: 'tabler:file-text'
       link: '/resources/download-catalog/'
-    - name: 'Retail Partner Guide'
-      desc: 'Margin calculator, merchandising tips, and best practices'
+    - name: 'Mazumtirdzniecības partnera ceļvedis'
+      desc: 'Maržu kalkulators, preču izkārtojuma padomi un labākā prakse'
       icon: 'tabler:book'
       link: '/resources/download-catalog/'
-    - name: 'Marketing Asset Pack'
-      desc: 'Hi-res product photos, lifestyle images, and POS materials'
+    - name: 'Mārketinga līdzekļu pakete'
+      desc: 'Augstas izšķirtspējas produktu foto, dzīvesveida attēli un POS materiāli'
       icon: 'tabler:photo'
       link: '/media/'
 
 support:
-  title: Retail Partner Support
-  subtitle: 'Everything you need to sell confidently.'
+  title: 'Mazumtirdzniecības partneru atbalsts'
+  subtitle: 'Viss, kas jums vajadzīgs, lai pārdotu ar pārliecību.'
   items:
-    - 'High-res product images (professional photography)'
-    - 'Lifestyle photos for social media, website, and catalog'
-    - 'Marketing materials — posters, shelf talkers, banners'
-    - 'Product training videos for staff education'
-    - 'Social media content pack (weekly posts)'
-    - 'SEO-optimized product descriptions'
-    - 'Dropshipping option available — no inventory risk'
-    - 'Net 30 payment terms'
+    - 'Augstas izšķirtspējas produktu attēli (profesionāla fotografēšana)'
+    - 'Dzīvesveida fotogrāfijas sociālajiem tīkliem, vietnei un katalogam'
+    - 'Mārketinga materiāli — plakāti, plauktu etiķetes, baneri'
+    - 'Produktu apmācības video personāla izglītībai'
+    - 'Sociālo tīklu satura pakete (iknedēļas ieraksti)'
+    - 'SEO optimizēti produktu apraksti'
+    - 'Dropshipping opcija — nav krājumu riska'
+    - 'Maksājuma termiņš 30 dienas (Net 30)'
 
 cta:
-  title: 'Ready to become an OLagoon retail partner?'
-  subtitle: 'Apply for partnership or download our retail catalog to get started.'
+  title: 'Gatavi kļūt par OLagoon mazumtirdzniecības partneri?'
+  subtitle: 'Piesakieties partnerībai vai lejupielādējiet mūsu mazumtirdzniecības katalogu, lai sāktu.'
   actions:
-    - text: 'Apply for Partnership'
+    - text: 'Pieteikties partnerībai'
       href: '/contact/?partner=retail'
       variant: 'primary'
-    - text: 'Download Retail Catalog'
+    - text: 'Lejupielādēt mazumtirdzniecības katalogu'
       href: '/resources/download-catalog/'
       variant: 'secondary'

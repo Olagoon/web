@@ -1,175 +1,175 @@
 meta:
-  title: 'Academy — Pool Care Guides & Learning Center | {SITE}'
-  description: 'OLagoon Academy: drop-stitch pool guides, setup tutorials, water care, safety essentials, and materials knowledge for pool owners and professionals.'
+  title: 'Akadēmija — baseinu kopšanas ceļveži un mācību centrs | {SITE}'
+  description: 'OLagoon akadēmija: drop-stitch baseinu ceļveži, uzstādīšanas pamācības, ūdens kopšana, drošības pamati un materiālu zināšanas baseinu īpašniekiem un profesionāļiem.'
   keywords:
-    - 'drop stitch pool guide'
-    - 'inflatable pool setup'
-    - 'pool water care'
-    - 'pool safety essentials'
-    - 'pool maintenance'
+    - 'drop-stitch baseina ceļvedis'
+    - 'piepūšamā baseina uzstādīšana'
+    - 'baseina ūdens kopšana'
+    - 'baseina drošības pamati'
+    - 'baseina apkope'
 hero:
-  tagline: OLagoon Academy
-  title: Learning Center
-  subtitle: Guides and tutorials for every pool owner — from first setup to water care, safety, and seasonal maintenance
+  tagline: OLagoon akadēmija
+  title: Mācību centrs
+  subtitle: 'Ceļveži un pamācības katram baseina īpašniekam — no pirmās uzstādīšanas līdz ūdens kopšanai, drošībai un sezonālajai apkopei'
 
 categories:
-  - level: Getting Started
+  - level: Sākums
     color: from-green-500 to-emerald-600
     badge: bg-green-100 text-green-700
     guides:
-      - title: Choosing Your Pool
-        desc: Size, capacity, and placement — how to pick the right drop-stitch pool for your backyard and family.
+      - title: Baseina izvēle
+        desc: 'Izmērs, ietilpība un novietojums — kā izvēlēties pareizo drop-stitch baseinu jūsu pagalmam un ģimenei.'
         slug: choosing-a-drop-stitch-pool
-      - title: First Setup
-        desc: Unbox, inflate, fill, and swim — a complete walkthrough of your first pool setup in under 30 minutes.
+      - title: Pirmā uzstādīšana
+        desc: 'Izpakojiet, uzpūšiet, piepildiet un peldieties — pilnīgs pirmās baseina uzstādīšanas ceļvedis mazāk nekā 30 minūtēs.'
         slug: pool-setup-guide
-      - title: Pool Safety Essentials
-        desc: Supervision rules, entry and exit practice, barrier placement, and everyday water safety habits.
+      - title: Baseina drošības pamati
+        desc: 'Uzraudzības noteikumi, iekāpšanas un izkāpšanas prakse, barjeru izvietojums un ikdienas ūdens drošības ieradumi.'
         slug: pool-safety-essentials
-  - level: Water Care
+  - level: Ūdens kopšana
     color: from-blue-500 to-indigo-600
     badge: bg-blue-100 text-blue-700
     guides:
-      - title: Water Care Basics
-        desc: Filtration schedules, sanitizer levels, and testing routines for clear, healthy pool water all season.
+      - title: Ūdens kopšanas pamati
+        desc: 'Filtrēšanas grafiki, dezinfekcijas līdzekļu līmeņi un testēšanas rutīnas caurspīdīgam, veselīgam baseina ūdenim visu sezonu.'
         slug: pool-water-care
-      - title: Filtration & Circulation
-        desc: How your sand filter pump works, when to backwash, and how to keep water circulating efficiently.
+      - title: Filtrēšana un cirkulācija
+        desc: 'Kā darbojas smilšu filtra sūknis, kad veikt atpakaļskalošanu un kā nodrošināt efektīvu ūdens cirkulāciju.'
         slug: pool-water-care
-      - title: Preventing Algae & Cloudiness
-        desc: Troubleshooting green or cloudy water — causes, quick fixes, and prevention routines.
+      - title: Aļģu un duļķainības novēršana
+        desc: 'Zaļa vai duļķaina ūdens problēmu risināšana — cēloņi, ātri labojumi un profilakses rutīnas.'
         slug: pool-water-care
-  - level: Technology
+  - level: Tehnoloģijas
     color: from-purple-500 to-violet-600
     badge: bg-purple-100 text-purple-700
     guides:
-      - title: Drop-Stitch Engineering
-        desc: How thousands of internal threads turn flexible PVC into a rigid, high-pressure pool structure.
+      - title: Drop-stitch inženierija
+        desc: 'Kā tūkstošiem iekšējo diegu pārvērš elastīgo PVC par stingru, augsta spiediena baseina struktūru.'
         slug: drop-stitch-pool-engineering
-      - title: Inflatable vs Rigid Pools
-        desc: Cost, setup, storage, durability, and feel — a complete comparison for backyard buyers.
+      - title: Piepūšami vai cietie baseini
+        desc: 'Izmaksas, uzstādīšana, uzglabāšana, ilgmūžība un sajūtas — pilnīgs salīdzinājums pagalma pircējiem.'
         slug: inflatable-pool-vs-rigid-pool
-      - title: Materials Deep Dive
-        desc: PVC layers, UV stabilizers, and reinforced seam bands — what makes a drop-stitch pool last a decade.
+      - title: Padziļināts materiālu ieskats
+        desc: 'PVC slāņi, UV stabilizatori un pastiprinātas šuvju lentes — kāpēc drop-stitch baseins kalpo veselu desmitgadi.'
         slug: drop-stitch-pool-engineering
-  - level: Maintenance
+  - level: Apkope
     color: from-amber-500 to-orange-600
     badge: bg-amber-100 text-amber-700
     guides:
-      - title: Cleaning & Care
-        desc: Surface cleaning, UV protection, seam inspection, and proper drying before every storage.
+      - title: Tīrīšana un kopšana
+        desc: 'Virsmas tīrīšana, UV aizsardzība, šuvju pārbaude un pareiza žāvēšana pirms katras uzglabāšanas.'
         slug: pool-setup-guide
-      - title: Winter Storage
-        desc: Drain, clean, dry, fold — best practices for storing your pool through the off-season.
+      - title: Ziemas uzglabāšana
+        desc: 'Iztukšojiet, iztīriet, izžāvējiet, salokiet — labākās prakses baseina uzglabāšanai ārpus sezonas.'
         slug: pool-winter-storage
-      - title: Repairs & Patches
-        desc: Fix small punctures and seam issues with the included PVC repair kit — step by step.
+      - title: Remonts un lāpi
+        desc: 'Kā novērst mazus caurdurumus un šuvju problēmas ar iekļauto PVC remonta komplektu — soli pa solim.'
         slug: pool-setup-guide
 
-knowledge_center_tagline: 'Knowledge Center'
-knowledge_center_title: 'Pool Ownership & Industry Guides'
-knowledge_center_subtitle: 'Expert knowledge and buying guides for pool owners, facilities operators, and retail partners.'
+knowledge_center_tagline: 'Zināšanu centrs'
+knowledge_center_title: 'Baseinu turēšanas un nozares ceļveži'
+knowledge_center_subtitle: 'Ekspertu zināšanas un pirkšanas ceļveži baseinu īpašniekiem, iestāžu operatoriem un mazumtirdzniecības partneriem.'
 
 knowledge_sections:
-  - title: 'Buying Knowledge'
-    tagline: 'Drop-Stitch Pool Guides'
-    desc: 'Everything about drop-stitch pools — sizing, materials, construction, and buying advice for families and commercial buyers.'
+  - title: 'Pirkšanas zināšanas'
+    tagline: 'Drop-stitch baseinu ceļveži'
+    desc: 'Viss par drop-stitch baseiniem — izmēri, materiāli, konstrukcija un pirkšanas padomi ģimenēm un komerciāliem pircējiem.'
     guides:
-      - title: 'How to Choose the Right Pool'
-        desc: 'Complete guide to selecting a drop-stitch pool — size, capacity, material, and intended use.'
+      - title: 'Kā izvēlēties pareizo baseinu'
+        desc: 'Pilnīgs drop-stitch baseina izvēles ceļvedis — izmērs, ietilpība, materiāls un paredzētais lietojums.'
         href: '/v2/choosing-a-drop-stitch-pool/'
-      - title: 'Inflatable vs Rigid Pool'
-        desc: 'Inflatable vs rigid pools — cost, setup, storage, durability, and value compared.'
+      - title: 'Piepūšams vai ciets baseins'
+        desc: 'Piepūšami un cietie baseini — izmaksas, uzstādīšana, uzglabāšana, ilgmūžība un vērtība salīdzinājumā.'
         href: '/v2/inflatable-pool-vs-rigid-pool/'
-      - title: 'Compact Plunge vs Family vs Grand Lagoon'
-        desc: 'The three OLagoon pool sizes compared — footprint, capacity, and ideal backyard.'
+      - title: 'Compact Plunge, Family un Grand Lagoon'
+        desc: 'Trīs OLagoon baseinu izmēri salīdzinājumā — aizņemtais platums, ietilpība un ideālais pagalms.'
         href: '/products/'
-      - title: 'Drop-Stitch vs Traditional Construction'
-        desc: 'Why drop-stitch cores beat vinyl-tube and frame-pool construction in rigidity and lifespan.'
+      - title: 'Drop-stitch vai tradicionālā konstrukcija'
+        desc: 'Kāpēc drop-stitch kodoli pārspēj vinila cauruļu un karkasa baseinu konstrukcijas stingumā un kalpošanas ilgumā.'
         href: '/v2/drop-stitch-pool-engineering/'
-  - title: 'Setup & Care Guide'
-    tagline: 'Pool Ownership Knowledge'
-    desc: 'Comprehensive guides on inflatable pool setup, water care, filtration, and maintenance best practices.'
+  - title: 'Uzstādīšanas un kopšanas ceļvedis'
+    tagline: 'Baseinu turēšanas zināšanas'
+    desc: 'Padziļināti ceļveži par piepūšamo baseinu uzstādīšanu, ūdens kopšanu, filtrēšanu un apkopes labākajām praksēm.'
     guides:
-      - title: 'PVC Material Guide'
-        desc: 'The PVC materials used in OLagoon pool construction — layers, coatings, and UV resistance.'
+      - title: 'PVC materiālu ceļvedis'
+        desc: 'PVC materiāli, ko izmanto OLagoon baseinu konstrukcijā, — slāņi, pārklājumi un UV izturība.'
         href: '/learn/materials/'
-      - title: 'How Pools Are Made'
-        desc: 'Manufacturing process — material cutting, drop-stitch bonding, seam welding, pressure testing, and quality control.'
+      - title: 'Kā tiek ražoti baseini'
+        desc: 'Ražošanas process — materiālu griešana, drop-stitch līmēšana, šuvju metināšana, spiediena testēšana un kvalitātes kontrole.'
         href: '/learn/inflatable-technology/'
-      - title: 'Water Safety Guide'
-        desc: 'Safety standards, capacity limits, supervision rules, and emergency procedures.'
+      - title: 'Ūdens drošības ceļvedis'
+        desc: 'Drošības standarti, ietilpības ierobežojumi, uzraudzības noteikumi un ārkārtas procedūras.'
         href: '/learn/water-safety/'
-      - title: 'Seasonal Maintenance'
-        desc: 'Cleaning, water care, and protection routines for a season-long clear pool.'
+      - title: 'Sezonālā apkope'
+        desc: 'Tīrīšanas, ūdens kopšanas un aizsardzības rutīnas caurspīdīgam baseina ūdenim visu sezonu.'
         href: '/v2/pool-water-care/'
-  - title: 'Engineering Knowledge'
-    tagline: 'Technology Hub'
-    desc: 'Technical guides covering pool construction, materials, pressure ratings, and structural testing.'
+  - title: 'Inženierijas zināšanas'
+    tagline: 'Tehnoloģiju centrs'
+    desc: 'Tehniskie ceļveži par baseinu konstrukciju, materiāliem, spiediena vērtībām un strukturālo testēšanu.'
     guides:
-      - title: 'Pool Types Explained'
-        desc: 'Plunge pools, family pools, swim lounges, and custom shapes — learn the differences.'
+      - title: 'Baseinu tipi izskaidroti'
+        desc: 'Iegremdēšanas baseini, ģimenes baseini, peldēšanas atpūtas zonas un individuālas formas — uzziniet atšķirības.'
         href: '/products/'
-      - title: 'Drop-Stitch Technology'
-        desc: 'How thousands of internal threads create rigid, high-pressure inflatable structures.'
+      - title: 'Drop-stitch tehnoloģija'
+        desc: 'Kā tūkstošiem iekšējo diegu rada stingras, augsta spiediena piepūšamas struktūras.'
         href: '/learn/drop-stitch-core/'
-      - title: 'Materials Reference'
-        desc: 'PVC denier ratings, fabric weights, UV resistance, and marine-grade materials explained.'
+      - title: 'Materiālu rokasgrāmata'
+        desc: 'PVC denjēra rādītāji, auduma blīvums, UV izturība un jūras klases materiāli izskaidroti.'
         href: '/learn/materials/'
-      - title: 'Pressure & Rigidity'
-        desc: 'Why 5–6 PSI operating pressure keeps 20 cm walls rock-solid under full load.'
+      - title: 'Spiediens un stingums'
+        desc: 'Kāpēc 5–6 PSI darba spiediens notur 20 cm sienas klintscietas pilnas slodzes apstākļos.'
         href: '/learn/inflatable-technology/'
-  - title: 'Safety Knowledge'
-    tagline: 'Water Safety Guides'
-    desc: 'Everything about pool safety — supervision, barriers, first aid, and safe play for all ages.'
+  - title: 'Drošības zināšanas'
+    tagline: 'Ūdens drošības ceļveži'
+    desc: 'Viss par baseinu drošību — uzraudzība, barjeras, pirmā palīdzība un drošas rotaļas visos vecumos.'
     guides:
-      - title: 'Inflatable vs Rigid Pool Safety'
-        desc: 'Safety trade-offs between inflatable and rigid pools — surfaces, edges, and depth.'
+      - title: 'Piepūšamo un cieto baseinu drošība'
+        desc: 'Drošības kompromisi starp piepūšamiem un cietiem baseiniem — virsmas, malas un dziļums.'
         href: '/v2/inflatable-pool-vs-rigid-pool/'
-      - title: 'Dimensions & Capacity Guide'
-        desc: 'How length, width, and wall height affect capacity, stability, and safe occupancy.'
+      - title: 'Izmēru un ietilpības ceļvedis'
+        desc: 'Kā garums, platums un sienu augstums ietekmē ietilpību, stabilitāti un drošu cilvēku skaitu.'
         href: '/products/'
-      - title: 'Safe Setup & Placement'
-        desc: 'Ground preparation, drainage, and placement rules for a safe pool area.'
+      - title: 'Droša uzstādīšana un izvietojums'
+        desc: 'Pamata sagatavošana, drenāža un izvietojuma noteikumi drošai baseina zonai.'
         href: '/v2/pool-setup-guide/'
-      - title: 'Choosing Your First Pool'
-        desc: "Beginner's guide to selecting the right drop-stitch pool for your space, budget, and family."
+      - title: 'Pirmā baseina izvēle'
+        desc: 'Iesācēju ceļvedis, kā izvēlēties pareizo drop-stitch baseinu jūsu telpai, budžetam un ģimenei.'
         href: '/v2/choosing-a-drop-stitch-pool/'
-  - title: 'Rental & Programs Guide'
-    tagline: 'Fleet Management for Rental Businesses'
-    desc: 'Guides on running pool rental and community pool programs for holiday parks, camps, and activity centers.'
+  - title: 'Nomas un programmu ceļvedis'
+    tagline: 'Flotes pārvaldība nomas uzņēmumiem'
+    desc: 'Ceļveži par baseinu nomas un kopienas baseinu programmu vadīšanu atpūtas parkiem, nometnēm un aktivitāšu centriem.'
     guides:
-      - title: 'Building Your Rental Fleet'
-        desc: 'How to choose pools for a rental operation — durability, sizing, and ROI considerations.'
+      - title: 'Nomas flotes izveide'
+        desc: 'Kā izvēlēties baseinus nomas darbībai — ilgmūžība, izmēri un ieguldījumu atdeves apsvērumi.'
         href: '/solutions/rental-operators/'
-      - title: 'Fleet Maintenance Guide'
-        desc: 'Essential maintenance practices to maximize pool lifespan and minimize downtime across a fleet.'
+      - title: 'Flotes apkopes ceļvedis'
+        desc: 'Būtiskākās apkopes prakses, kas palielina baseinu kalpošanas laiku un mazina dīkstāvi visā flotē.'
         href: '/solutions/rental-operators/'
-  - title: 'Resort & Hospitality Guide'
-    tagline: 'Pools for Hospitality'
-    desc: 'Guides on adding drop-stitch pool programs for resorts, hotels, and vacation properties.'
+  - title: 'Kūrortu un viesmīlības ceļvedis'
+    tagline: 'Baseini viesmīlības nozarei'
+    desc: 'Ceļveži par drop-stitch baseinu programmu pievienošanu kūrortiem, viesnīcām un atpūtas īpašumiem.'
     guides:
-      - title: 'Starting a Resort Pool Program'
-        desc: 'Factors to consider when adding guest pools — sizing, placement, staffing, and revenue modeling.'
+      - title: 'Kūrorta baseinu programmas uzsākšana'
+        desc: 'Faktori, ko vērts apsvērt, pievienojot baseinus viesiem — izmēri, izvietojums, personāls un ieņēmumu modelēšana.'
         href: '/solutions/resorts-hotels/'
-      - title: 'Pools vs Built-In Facilities'
-        desc: 'How drop-stitch pools complement built-in facilities for guest experience and flexibility.'
+      - title: 'Baseini un stacionāras iekārtas'
+        desc: 'Kā drop-stitch baseini papildina stacionāras iekārtas viesu pieredzei un elastībai.'
         href: '/learn/safety-in-water-sports/'
-  - title: 'Retail & Distribution Guide'
-    tagline: 'Pool Business Partnerships'
-    desc: 'Guides on becoming an OLagoon retail partner or distributor — inventory planning, market positioning, and growth strategies.'
+  - title: 'Mazumtirdzniecības un izplatīšanas ceļvedis'
+    tagline: 'Baseinu biznesa partnerības'
+    desc: 'Ceļveži, kā kļūt par OLagoon mazumtirdzniecības partneri vai izplatītāju — krājumu plānošana, tirgus pozicionēšana un izaugsmes stratēģijas.'
     guides:
-      - title: 'Becoming a Pool Retailer'
-        desc: 'How to choose product lines, manage inventory, and market pools in your retail store.'
+      - title: 'Kā kļūt par baseinu mazumtirgotāju'
+        desc: 'Kā izvēlēties produktu līnijas, pārvaldīt krājumus un tirgot baseinus jūsu veikalā.'
         href: '/solutions/retail-partners/'
-      - title: 'Pools for Commercial Operations'
-        desc: 'Why drop-stitch pools are a versatile product for camps, community centers, and professional operators.'
+      - title: 'Baseini komercdarbībai'
+        desc: 'Kāpēc drop-stitch baseini ir universāls produkts nometnēm, kopienas centriem un profesionāliem operatoriem.'
         href: '/solutions/rental-operators/'
 
-read_guide: Read guide →
+read_guide: Lasīt ceļvedi →
 
 cta:
-  title: Not sure where to start?
-  desc: Contact our team and we will help you pick the right pool and accessories for your backyard.
-  label: Contact us →
+  title: 'Nezināt, ar ko sākt?'
+  desc: 'Sazinieties ar mūsu komandu, un mēs palīdzēsim izvēlēties pareizo baseinu un piederumus jūsu pagalmam.'
+  label: Sazinieties ar mums →
   link: /contact/

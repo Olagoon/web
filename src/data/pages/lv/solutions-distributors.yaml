@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'Baseinu vairumtirdzniecības izplatīšanas partneru programma | {SITE}'
+  description: 'Pievienojieties OLagoon globālajam baseinu vairumtirdzniecības izplatīšanas tīklam. Ekskluzīvas teritorijas, pilns piepūšamo baseinu produktu portfelis, konkurētspējīgas vairumtirdzniecības cenas un veltīta klientu vadība 50+ valstīs.'
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: 'Izplatītāji'
+  title: 'Pievienojieties mūsu globālajam<br />izplatīšanas tīklam'
+  subtitle: 'Baseinu vairumtirdzniecības izplatīšanas partneru programma ar ekskluzīvām teritorijām, pilnu piepūšamo baseinu produktu portfeli un pasaules līmeņa atbalstu. OLagoon sūta uz 50+ valstīm — meklējam pieredzējušus āra un atpūtas izplatītājus.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: 'OLagoon baseinu dizaina un inženierijas komandas sanāksme'
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: 'Ko saņem izplatītāji'
+  subtitle: 'Viss, kas jums vajadzīgs, lai gūtu panākumus savā tirgū.'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'Ekskluzīvas teritorijas tiesības'
+    - 'Pilns produktu katalogs (baseini, piederumi, detaļas)'
+    - 'Konkurētspējīgas vairumtirdzniecības cenas'
+    - 'Mārketinga un pārdošanas materiāli (iztulkoti)'
+    - 'Apmācību programma (produkti, pārdošana, kopšana)'
+    - 'Izstāžu atbalsts'
+    - 'Paraugu programma'
+    - 'Tiešās nosūtīšanas iespēja'
+    - 'Veltīts izplatītāju klientu menedžeris'
+    - '45–60 dienu maksājuma nosacījumi'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: 'Pašreizējā izplatīšana'
+  subtitle: 'OLagoon šobrīd tieši apkalpo šos tirgus.'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
-    - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
-    - name: Oceania
-      countries: 'Australia, New Zealand'
-    - name: Africa
-      countries: 'South Africa, Morocco'
+    - name: Eiropa
+      countries: 'Francija, Vācija, Lielbritānija, Spānija, Itālija, Nīderlande, Zviedrija, Norvēģija, Polija, Grieķija'
+    - name: Āzija
+      countries: 'Japāna, Koreja, Ķīna, Taizeme, Singapūra'
+    - name: 'Tuvie Austrumi'
+      countries: 'AAE, Saūda Arābija'
+    - name: Amerika
+      countries: 'ASV, Kanāda, Brazīlija, Meksika'
+    - name: Okeānija
+      countries: 'Austrālija, Jaunzēlande'
+    - name: Āfrika
+      countries: 'Dienvidāfrika, Maroka'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'Gatavi kļūt par izplatītāju?'
+  subtitle: 'Piesakieties mūsu izplatītāju programmā vai lejupielādējiet izplatītāju informācijas komplektu.'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'Pieteikties izplatītāju programmā'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'Lejupielādēt izplatītāju komplektu'
       href: '/resources/download-catalog/'
       variant: 'secondary'
