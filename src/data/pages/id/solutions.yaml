@@ -1,63 +1,63 @@
 meta:
-  title: 'Business Solutions — A Pool Program for Every Business | {SITE}'
-  description: 'OLagoon business solutions: drop-stitch pool programs for resorts, swim schools, rentals, retail, distribution, and private labels. Professional inflatable pool manufacturer for B2B.'
+  title: 'Solusi Bisnis — Program Kolam untuk Setiap Bisnis | {SITE}'
+  description: 'Solusi bisnis OLagoon: program kolam drop-stitch untuk resor, sekolah renang, sewa, ritel, distribusi, dan private label. Produsen kolam tiup profesional untuk B2B.'
   keywords:
-    - 'pool business solutions'
-    - 'inflatable pool supplier'
-    - 'commercial inflatable pools'
-    - 'inflatable pool manufacturer'
+    - 'solusi bisnis kolam'
+    - 'pemasok kolam tiup'
+    - 'kolam tiup komersial'
+    - 'produsen kolam tiup'
 hero:
-  tagline: Business Solutions
-  title: 'Pool Solutions<br />For Every Business'
-  subtitle: 'From resorts to retail, rental operators to global distributors — OLagoon provides complete drop-stitch pool programs tailored to your business model.'
+  tagline: Solusi Bisnis
+  title: 'Solusi Kolam<br />Untuk Setiap Bisnis'
+  subtitle: 'Dari resor hingga ritel, operator sewa hingga distributor global — OLagoon menyediakan program kolam drop-stitch lengkap yang disesuaikan dengan model bisnis Anda.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools for business and professional applications
+    alt: Kolam OLagoon untuk aplikasi bisnis dan profesional
 stats:
-  title: OLagoon at a Glance
+  title: OLagoon Sekilas
   stats:
-    - title: Years Experience
-      amount: Since 2012
-    - title: Custom Solutions
+    - title: Tahun Pengalaman
+      amount: Sejak 2012
+    - title: Solusi Kustom
       amount: 100+
-    - title: Markets Served
+    - title: Pasar yang Dilayani
       amount: '50+'
-    - title: Pools Delivered
-      amount: 15,000+
+    - title: Kolam Terkirim
+      amount: 15.000+
 features3_solutions:
-  tagline: Solutions By Business Type
-  title: 'Purpose-Built Pools<br />For Your Business'
+  tagline: Solusi Berdasarkan Jenis Bisnis
+  title: 'Kolam yang Dirancang Khusus<br />Untuk Bisnis Anda'
   isBeforeContent: false
   columns: 2
   items:
-    - title: Resorts & Hotels
-      description: 'Complete resort pool programs for hospitality properties — durable drop-stitch pools, custom branding, and staff training support.'
+    - title: Resor & Hotel
+      description: 'Program kolam resor lengkap untuk properti perhotelan — kolam drop-stitch yang tahan lama, branding kustom, dan dukungan pelatihan staf.'
       icon: tabler:building
       link: /solutions/resorts-hotels/
-    - title: Swim Schools & Clubs
-      description: 'Shallow, controllable water for lessons and training — commercial-grade pools with supervised-program pricing.'
+    - title: Sekolah & Klub Renang
+      description: 'Air dangkal yang terkendali untuk pelajaran dan pelatihan — kolam kelas komersial dengan harga program terbimbing.'
       icon: tabler:users
       link: /solutions/swim-school-pool-program/
-    - title: Rental & Events Operators
-      description: 'High-rotation pools engineered for repeated rentals. UV-resistant, quick-dry, compact — designed for the rental grind.'
+    - title: Operator Sewa & Acara
+      description: 'Kolam rotasi tinggi yang direkayasa untuk penyewaan berulang. Tahan UV, cepat kering, kompak — dirancang untuk rutinitas sewa.'
       icon: tabler:currency-dollar
       link: /solutions/rental-operators/
-    - title: Retail Partners
-      description: 'Sell the fastest-growing inflatable pool brand in your market. Full product line, marketing materials, dropshipping, and competitive margins.'
+    - title: Mitra Ritel
+      description: 'Jual merek kolam tiup dengan pertumbuhan tercepat di pasar Anda. Lini produk penuh, materi pemasaran, dropshipping, dan margin kompetitif.'
       icon: tabler:shopping-cart
       link: /solutions/retail-partners/
-    - title: Distributors
-      description: 'Exclusive territories, complete product portfolio, dedicated account management. Join our global distribution network in 50+ countries.'
+    - title: Distributor
+      description: 'Wilayah eksklusif, portofolio produk lengkap, manajemen akun khusus. Bergabunglah dengan jaringan distribusi global kami di 50+ negara.'
       icon: tabler:world
       link: /solutions/distributors/
-    - title: Build Your Own Brand
-      description: 'End-to-end OEM/ODM pool manufacturing — design, prototyping, mass production, and logistics. Launch your brand with OLagoon.'
+    - title: Bangun Merek Anda Sendiri
+      description: 'Manufaktur kolam OEM/ODM ujung-ke-ujung — desain, prototyping, produksi massal, dan logistik. Luncurkan merek Anda bersama OLagoon.'
       icon: tabler:package
       link: /solutions/build-your-own-brand/
 cta:
-  title: 'Not sure which solution fits your needs?'
-  subtitle: 'Describe your application to our team and we will recommend the right configuration.'
+  title: 'Tidak yakin solusi mana yang cocok untuk kebutuhan Anda?'
+  subtitle: 'Jelaskan aplikasi Anda kepada tim kami dan kami akan merekomendasikan konfigurasi yang tepat.'
   actions:
     - variant: primary
-      text: Get a recommendation
+      text: Dapatkan rekomendasi
       href: /contact/

@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'Pemasok Peralatan Sewa Kolam & Solusi Armada | {SITE}'
+  description: 'Pemasok peralatan sewa kolam untuk operator sewa pesta dan acara. Kolam drop-stitch komersial rotasi tinggi yang direkayasa untuk penyewaan berulang — PVC tahan UV, sambungan diperkuat, permukaan cepat kering. Kembangkan bisnis sewa Anda bersama OLagoon.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: Operator Sewa
+  title: 'Kembangkan Bisnis Sewa Anda<br />Dengan Percaya Diri'
+  subtitle: 'Pemasok peralatan sewa kolam untuk operator sewa pesta dan acara. Kolam rotasi tinggi yang direkayasa untuk penyewaan akhir pekan demi akhir pekan, sepanjang musim. Kalender Anda tidak pernah menganggur.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: Armada sewa kolam OLagoon siap untuk pemesanan akhir pekan
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: Dibangun untuk Rutinitas Sewa
+  subtitle: 'Setiap kolam direkayasa untuk 500+ siklus sewa dengan perawatan minimal.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: '500+ Siklus Sewa'
+      description: 'Katup dan sambungan diuji siklus melampaui 500 kali pemasangan, pembongkaran, dan penggulungan ulang.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'Kain Tahan UV'
+      description: 'Tanpa pudar atau degradasi setelah satu musim penuh penggunaan luar ruangan.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Inti Drop-Stitch 2.0'
+      description: '16.000 benang/m² — dinding kaku pada 5-6 PSI, jauh lebih tangguh daripada produk tiup generik.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Permukaan Cepat Kering'
+      description: 'Kolam dilap kering dan digulung ulang untuk pemesanan berikutnya dalam waktu kurang dari 30 menit.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Penyimpanan Kompak'
+      description: 'Kolam terlipat ke dalam tas penyimpanan — seluruh armada sewa muat dalam satu van kargo.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Ukuran Berkode Warna'
+      description: 'Staf mengambil kolam yang tepat secara instan dengan ukuran berkode warna.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: Metrik Operasi
   stats:
-    - title: Pool Setup
-      amount: '< 30 min'
-    - title: Daily Care
-      amount: '~15 min'
-    - title: Parts Dispatch
-      amount: '48h'
-    - title: Defect Rate
-      amount: '< 0.5%'
+    - title: Pemasangan Kolam
+      amount: '< 30 mnt'
+    - title: Perawatan Harian
+      amount: '~15 mnt'
+    - title: Pengiriman Suku Cadang
+      amount: '48 jam'
+    - title: Tingkat Cacat
+      amount: '< 0,5%'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: Panduan Ukuran Armada
+  subtitle: 'Estimasikan ukuran armada dan potensi pendapatan untuk operasi sewa Anda.'
   tiers:
-    - label: Starter Fleet
+    - label: Armada Pemula
       pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
+      revenue: 'US$25.000–45.000/tahun'
+    - label: Operasi Berkembang
       pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
+      revenue: 'US$45.000–90.000/tahun'
+    - label: Operasi Multi-Kru
       pools: '8-12'
-      revenue: '$90K-$150K/yr'
+      revenue: 'US$90.000–150.000/tahun'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Siap mengembangkan bisnis sewa Anda?'
+  subtitle: 'Dapatkan harga sewa atau bandingkan model kolam untuk operasi Anda.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Dapatkan Harga Sewa'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Bandingkan Model Kolam'
       href: '/compare/'
       variant: 'secondary'

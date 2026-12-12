@@ -1,175 +1,175 @@
 meta:
-  title: 'Academy — Pool Care Guides & Learning Center | {SITE}'
-  description: 'OLagoon Academy: drop-stitch pool guides, setup tutorials, water care, safety essentials, and materials knowledge for pool owners and professionals.'
+  title: 'Akademi — Panduan Perawatan Kolam & Pusat Belajar | {SITE}'
+  description: 'Akademi OLagoon: panduan kolam drop-stitch, tutorial pemasangan, perawatan air, esensial keamanan, dan pengetahuan material untuk pemilik kolam dan profesional.'
   keywords:
-    - 'drop stitch pool guide'
-    - 'inflatable pool setup'
-    - 'pool water care'
-    - 'pool safety essentials'
-    - 'pool maintenance'
+    - 'panduan kolam drop stitch'
+    - 'pemasangan kolam tiup'
+    - 'perawatan air kolam'
+    - 'esensial keamanan kolam'
+    - 'perawatan kolam'
 hero:
-  tagline: OLagoon Academy
-  title: Learning Center
-  subtitle: Guides and tutorials for every pool owner — from first setup to water care, safety, and seasonal maintenance
+  tagline: Akademi OLagoon
+  title: Pusat Belajar
+  subtitle: Panduan dan tutorial untuk setiap pemilik kolam — dari pemasangan pertama hingga perawatan air, keamanan, dan perawatan musiman
 
 categories:
-  - level: Getting Started
+  - level: Memulai
     color: from-green-500 to-emerald-600
     badge: bg-green-100 text-green-700
     guides:
-      - title: Choosing Your Pool
-        desc: Size, capacity, and placement — how to pick the right drop-stitch pool for your backyard and family.
+      - title: Memilih Kolam Anda
+        desc: Ukuran, kapasitas, dan penempatan — cara memilih kolam drop-stitch yang tepat untuk halaman belakang dan keluarga Anda.
         slug: choosing-a-drop-stitch-pool
-      - title: First Setup
-        desc: Unbox, inflate, fill, and swim — a complete walkthrough of your first pool setup in under 30 minutes.
+      - title: Pemasangan Pertama
+        desc: Buka kemasan, kembangkan, isi air, dan berenang — panduan lengkap pemasangan kolam pertama Anda dalam waktu kurang dari 30 menit.
         slug: pool-setup-guide
-      - title: Pool Safety Essentials
-        desc: Supervision rules, entry and exit practice, barrier placement, and everyday water safety habits.
+      - title: Esensial Keamanan Kolam
+        desc: Aturan pengawasan, praktik masuk dan keluar, penempatan pembatas, dan kebiasaan keamanan air sehari-hari.
         slug: pool-safety-essentials
-  - level: Water Care
+  - level: Perawatan Air
     color: from-blue-500 to-indigo-600
     badge: bg-blue-100 text-blue-700
     guides:
-      - title: Water Care Basics
-        desc: Filtration schedules, sanitizer levels, and testing routines for clear, healthy pool water all season.
+      - title: Dasar Perawatan Air
+        desc: Jadwal filtrasi, level sanitiser, dan rutinitas pengujian untuk air kolam yang jernih dan sehat sepanjang musim.
         slug: pool-water-care
-      - title: Filtration & Circulation
-        desc: How your sand filter pump works, when to backwash, and how to keep water circulating efficiently.
+      - title: Filtrasi & Sirkulasi
+        desc: Cara kerja pompa filter pasir Anda, kapan melakukan backwash, dan cara menjaga air tetap bersirkulasi secara efisien.
         slug: pool-water-care
-      - title: Preventing Algae & Cloudiness
-        desc: Troubleshooting green or cloudy water — causes, quick fixes, and prevention routines.
+      - title: Mencegah Alga & Kekeruhan
+        desc: Memecahkan masalah air hijau atau keruh — penyebab, solusi cepat, dan rutinitas pencegahan.
         slug: pool-water-care
-  - level: Technology
+  - level: Teknologi
     color: from-purple-500 to-violet-600
     badge: bg-purple-100 text-purple-700
     guides:
-      - title: Drop-Stitch Engineering
-        desc: How thousands of internal threads turn flexible PVC into a rigid, high-pressure pool structure.
+      - title: Rekayasa Drop-Stitch
+        desc: Bagaimana ribuan benang internal mengubah PVC fleksibel menjadi struktur kolam kaku bertekanan tinggi.
         slug: drop-stitch-pool-engineering
-      - title: Inflatable vs Rigid Pools
-        desc: Cost, setup, storage, durability, and feel — a complete comparison for backyard buyers.
+      - title: Kolam Tiup vs Kolam Kaku
+        desc: Biaya, pemasangan, penyimpanan, daya tahan, dan nuansa — perbandingan lengkap untuk pembeli kolam halaman belakang.
         slug: inflatable-pool-vs-rigid-pool
-      - title: Materials Deep Dive
-        desc: PVC layers, UV stabilizers, and reinforced seam bands — what makes a drop-stitch pool last a decade.
+      - title: Bedah Material
+        desc: Lapisan PVC, stabiliser UV, dan pita jahitan yang diperkuat — apa yang membuat kolam drop-stitch bertahan satu dekade.
         slug: drop-stitch-pool-engineering
-  - level: Maintenance
+  - level: Perawatan
     color: from-amber-500 to-orange-600
     badge: bg-amber-100 text-amber-700
     guides:
-      - title: Cleaning & Care
-        desc: Surface cleaning, UV protection, seam inspection, and proper drying before every storage.
+      - title: Pembersihan & Perawatan
+        desc: Pembersihan permukaan, perlindungan UV, inspeksi jahitan, dan pengeringan yang benar sebelum setiap penyimpanan.
         slug: pool-setup-guide
-      - title: Winter Storage
-        desc: Drain, clean, dry, fold — best practices for storing your pool through the off-season.
+      - title: Penyimpanan Musim Dingin
+        desc: Kosongkan, bersihkan, keringkan, lipat — praktik terbaik menyimpan kolam Anda selama musim lowong.
         slug: pool-winter-storage
-      - title: Repairs & Patches
-        desc: Fix small punctures and seam issues with the included PVC repair kit — step by step.
+      - title: Perbaikan & Tambalan
+        desc: Perbaiki bocor kecil dan masalah jahitan dengan kit perbaikan PVC yang disertakan — langkah demi langkah.
         slug: pool-setup-guide
 
-knowledge_center_tagline: 'Knowledge Center'
-knowledge_center_title: 'Pool Ownership & Industry Guides'
-knowledge_center_subtitle: 'Expert knowledge and buying guides for pool owners, facilities operators, and retail partners.'
+knowledge_center_tagline: 'Pusat Pengetahuan'
+knowledge_center_title: 'Panduan Kepemilikan Kolam & Industri'
+knowledge_center_subtitle: 'Pengetahuan ahli dan panduan pembelian untuk pemilik kolam, operator fasilitas, dan mitra ritel.'
 
 knowledge_sections:
-  - title: 'Buying Knowledge'
-    tagline: 'Drop-Stitch Pool Guides'
-    desc: 'Everything about drop-stitch pools — sizing, materials, construction, and buying advice for families and commercial buyers.'
+  - title: 'Pengetahuan Pembelian'
+    tagline: 'Panduan Kolam Drop-Stitch'
+    desc: 'Segala hal tentang kolam drop-stitch — ukuran, material, konstruksi, dan saran pembelian untuk keluarga dan pembeli komersial.'
     guides:
-      - title: 'How to Choose the Right Pool'
-        desc: 'Complete guide to selecting a drop-stitch pool — size, capacity, material, and intended use.'
+      - title: 'Cara Memilih Kolam yang Tepat'
+        desc: 'Panduan lengkap memilih kolam drop-stitch — ukuran, kapasitas, material, dan penggunaan yang dimaksudkan.'
         href: '/v2/choosing-a-drop-stitch-pool/'
-      - title: 'Inflatable vs Rigid Pool'
-        desc: 'Inflatable vs rigid pools — cost, setup, storage, durability, and value compared.'
+      - title: 'Kolam Tiup vs Kolam Kaku'
+        desc: 'Kolam tiup vs kolam kaku — biaya, pemasangan, penyimpanan, daya tahan, dan nilai dibandingkan.'
         href: '/v2/inflatable-pool-vs-rigid-pool/'
       - title: 'Compact Plunge vs Family vs Grand Lagoon'
-        desc: 'The three OLagoon pool sizes compared — footprint, capacity, and ideal backyard.'
+        desc: 'Ketiga ukuran kolam OLagoon dibandingkan — jejak lahan, kapasitas, dan halaman belakang ideal.'
         href: '/products/'
-      - title: 'Drop-Stitch vs Traditional Construction'
-        desc: 'Why drop-stitch cores beat vinyl-tube and frame-pool construction in rigidity and lifespan.'
+      - title: 'Drop-Stitch vs Konstruksi Tradisional'
+        desc: 'Mengapa inti drop-stitch mengungguli konstruksi tabung vinil dan kolam rangka dalam kekakuan dan umur pakai.'
         href: '/v2/drop-stitch-pool-engineering/'
-  - title: 'Setup & Care Guide'
-    tagline: 'Pool Ownership Knowledge'
-    desc: 'Comprehensive guides on inflatable pool setup, water care, filtration, and maintenance best practices.'
+  - title: 'Panduan Pemasangan & Perawatan'
+    tagline: 'Pengetahuan Kepemilikan Kolam'
+    desc: 'Panduan komprehensif tentang pemasangan kolam tiup, perawatan air, filtrasi, dan praktik terbaik perawatan.'
     guides:
-      - title: 'PVC Material Guide'
-        desc: 'The PVC materials used in OLagoon pool construction — layers, coatings, and UV resistance.'
+      - title: 'Panduan Material PVC'
+        desc: 'Material PVC yang digunakan dalam konstruksi kolam OLagoon — lapisan, pelapisan, dan ketahanan UV.'
         href: '/learn/materials/'
-      - title: 'How Pools Are Made'
-        desc: 'Manufacturing process — material cutting, drop-stitch bonding, seam welding, pressure testing, and quality control.'
+      - title: 'Bagaimana Kolam Dibuat'
+        desc: 'Proses manufaktur — pemotongan material, pengikatan drop-stitch, pengelasan jahitan, pengujian tekanan, dan kontrol kualitas.'
         href: '/learn/inflatable-technology/'
-      - title: 'Water Safety Guide'
-        desc: 'Safety standards, capacity limits, supervision rules, and emergency procedures.'
+      - title: 'Panduan Keamanan Air'
+        desc: 'Standar keamanan, batas kapasitas, aturan pengawasan, dan prosedur darurat.'
         href: '/learn/water-safety/'
-      - title: 'Seasonal Maintenance'
-        desc: 'Cleaning, water care, and protection routines for a season-long clear pool.'
+      - title: 'Perawatan Musiman'
+        desc: 'Rutinitas pembersihan, perawatan air, dan perlindungan untuk kolam yang jernih sepanjang musim.'
         href: '/v2/pool-water-care/'
-  - title: 'Engineering Knowledge'
-    tagline: 'Technology Hub'
-    desc: 'Technical guides covering pool construction, materials, pressure ratings, and structural testing.'
+  - title: 'Pengetahuan Rekayasa'
+    tagline: 'Hub Teknologi'
+    desc: 'Panduan teknis yang mencakup konstruksi kolam, material, peringkat tekanan, dan pengujian struktural.'
     guides:
-      - title: 'Pool Types Explained'
-        desc: 'Plunge pools, family pools, swim lounges, and custom shapes — learn the differences.'
+      - title: 'Jenis-Jenis Kolam Dijelaskan'
+        desc: 'Kolam plunge, kolam keluarga, swim lounge, dan bentuk kustom — pelajari perbedaannya.'
         href: '/products/'
-      - title: 'Drop-Stitch Technology'
-        desc: 'How thousands of internal threads create rigid, high-pressure inflatable structures.'
+      - title: 'Teknologi Drop-Stitch'
+        desc: 'Bagaimana ribuan benang internal menciptakan struktur tiup yang kaku dan bertekanan tinggi.'
         href: '/learn/drop-stitch-core/'
-      - title: 'Materials Reference'
-        desc: 'PVC denier ratings, fabric weights, UV resistance, and marine-grade materials explained.'
+      - title: 'Referensi Material'
+        desc: 'Peringkat denier PVC, berat kain, ketahanan UV, dan material kelas marin dijelaskan.'
         href: '/learn/materials/'
-      - title: 'Pressure & Rigidity'
-        desc: 'Why 5–6 PSI operating pressure keeps 20 cm walls rock-solid under full load.'
+      - title: 'Tekanan & Kekakuan'
+        desc: 'Mengapa tekanan operasional 5–6 PSI menjaga dinding 20 cm tetap kokoh di bawah beban penuh.'
         href: '/learn/inflatable-technology/'
-  - title: 'Safety Knowledge'
-    tagline: 'Water Safety Guides'
-    desc: 'Everything about pool safety — supervision, barriers, first aid, and safe play for all ages.'
+  - title: 'Pengetahuan Keamanan'
+    tagline: 'Panduan Keamanan Air'
+    desc: 'Segala hal tentang keamanan kolam — pengawasan, pembatas, pertolongan pertama, dan bermain aman untuk semua usia.'
     guides:
-      - title: 'Inflatable vs Rigid Pool Safety'
-        desc: 'Safety trade-offs between inflatable and rigid pools — surfaces, edges, and depth.'
+      - title: 'Keamanan Kolam Tiup vs Kolam Kaku'
+        desc: 'Trade-off keamanan antara kolam tiup dan kolam kaku — permukaan, tepi, dan kedalaman.'
         href: '/v2/inflatable-pool-vs-rigid-pool/'
-      - title: 'Dimensions & Capacity Guide'
-        desc: 'How length, width, and wall height affect capacity, stability, and safe occupancy.'
+      - title: 'Panduan Dimensi & Kapasitas'
+        desc: 'Bagaimana panjang, lebar, dan tinggi dinding memengaruhi kapasitas, stabilitas, dan hunian yang aman.'
         href: '/products/'
-      - title: 'Safe Setup & Placement'
-        desc: 'Ground preparation, drainage, and placement rules for a safe pool area.'
+      - title: 'Pemasangan & Penempatan yang Aman'
+        desc: 'Persiapan tanah, drainase, dan aturan penempatan untuk area kolam yang aman.'
         href: '/v2/pool-setup-guide/'
-      - title: 'Choosing Your First Pool'
-        desc: "Beginner's guide to selecting the right drop-stitch pool for your space, budget, and family."
+      - title: 'Memilih Kolam Pertama Anda'
+        desc: 'Panduan pemula memilih kolam drop-stitch yang tepat untuk ruang, anggaran, dan keluarga Anda.'
         href: '/v2/choosing-a-drop-stitch-pool/'
-  - title: 'Rental & Programs Guide'
-    tagline: 'Fleet Management for Rental Businesses'
-    desc: 'Guides on running pool rental and community pool programs for holiday parks, camps, and activity centers.'
+  - title: 'Panduan Sewa & Program'
+    tagline: 'Manajemen Armada untuk Bisnis Penyewaan'
+    desc: 'Panduan menjalankan penyewaan kolam dan program kolam komunitas untuk taman liburan, kemah, dan pusat aktivitas.'
     guides:
-      - title: 'Building Your Rental Fleet'
-        desc: 'How to choose pools for a rental operation — durability, sizing, and ROI considerations.'
+      - title: 'Membangun Armada Sewa Anda'
+        desc: 'Cara memilih kolam untuk operasi penyewaan — pertimbangan daya tahan, ukuran, dan ROI.'
         href: '/solutions/rental-operators/'
-      - title: 'Fleet Maintenance Guide'
-        desc: 'Essential maintenance practices to maximize pool lifespan and minimize downtime across a fleet.'
+      - title: 'Panduan Perawatan Armada'
+        desc: 'Praktik perawatan esensial untuk memaksimalkan umur pakai kolam dan meminimalkan waktu henti di seluruh armada.'
         href: '/solutions/rental-operators/'
-  - title: 'Resort & Hospitality Guide'
-    tagline: 'Pools for Hospitality'
-    desc: 'Guides on adding drop-stitch pool programs for resorts, hotels, and vacation properties.'
+  - title: 'Panduan Resor & Hospitalitas'
+    tagline: 'Kolam untuk Hospitalitas'
+    desc: 'Panduan menambahkan program kolam drop-stitch untuk resor, hotel, dan properti liburan.'
     guides:
-      - title: 'Starting a Resort Pool Program'
-        desc: 'Factors to consider when adding guest pools — sizing, placement, staffing, and revenue modeling.'
+      - title: 'Memulai Program Kolam Resor'
+        desc: 'Faktor yang perlu dipertimbangkan saat menambahkan kolam tamu — ukuran, penempatan, staf, dan pemodelan pendapatan.'
         href: '/solutions/resorts-hotels/'
-      - title: 'Pools vs Built-In Facilities'
-        desc: 'How drop-stitch pools complement built-in facilities for guest experience and flexibility.'
+      - title: 'Kolam vs Fasilitas Terpasang'
+        desc: 'Bagaimana kolam drop-stitch melengkapi fasilitas terpasang untuk pengalaman tamu dan fleksibilitas.'
         href: '/learn/safety-in-water-sports/'
-  - title: 'Retail & Distribution Guide'
-    tagline: 'Pool Business Partnerships'
-    desc: 'Guides on becoming an OLagoon retail partner or distributor — inventory planning, market positioning, and growth strategies.'
+  - title: 'Panduan Ritel & Distribusi'
+    tagline: 'Kemitraan Bisnis Kolam'
+    desc: 'Panduan menjadi mitra ritel atau distributor OLagoon — perencanaan inventori, positioning pasar, dan strategi pertumbuhan.'
     guides:
-      - title: 'Becoming a Pool Retailer'
-        desc: 'How to choose product lines, manage inventory, and market pools in your retail store.'
+      - title: 'Menjadi Pengecer Kolam'
+        desc: 'Cara memilih lini produk, mengelola inventori, dan memasarkan kolam di toko ritel Anda.'
         href: '/solutions/retail-partners/'
-      - title: 'Pools for Commercial Operations'
-        desc: 'Why drop-stitch pools are a versatile product for camps, community centers, and professional operators.'
+      - title: 'Kolam untuk Operasi Komersial'
+        desc: 'Mengapa kolam drop-stitch adalah produk serbaguna untuk kemah, pusat komunitas, dan operator profesional.'
         href: '/solutions/rental-operators/'
 
-read_guide: Read guide →
+read_guide: Baca panduan →
 
 cta:
-  title: Not sure where to start?
-  desc: Contact our team and we will help you pick the right pool and accessories for your backyard.
-  label: Contact us →
+  title: Belum yakin mulai dari mana?
+  desc: Hubungi tim kami dan kami akan membantu Anda memilih kolam serta aksesori yang tepat untuk halaman belakang Anda.
+  label: Hubungi kami →
   link: /contact/

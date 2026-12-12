@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'Merk OLagoon — Rekayasa Kolam & Kemitraan | {SITE}'
+  description: 'OLagoon: merk kolam tiup yang bermitra dengan merk rekreasi, distributor, klub renang, dan perusahaan melalui koleksi co-branded, private label, dan program distribusi negara.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'merk OLagoon'
+    - 'merk kolam tiup'
+    - 'pabrikan kolam tiongkok'
 hero:
-  tagline: Brand
+  tagline: Merk
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Performa Samudra untuk Setiap Peselancar
+  cta: Jelajahi Perlengkapan →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Jelajahi Kolam
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Posisi
+  subtitle: Performa Samudra untuk Setiap Peselancar
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Produk
+  cta: Semua Produk →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: Sedunia
+  title: Tersedia di {count} Wilayah
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: Sosial
+  title: Yang dibaca para peselancar
+  read_guide: Baca panduan →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Mulai perjalanan samudra Anda
+  subtitle: Setiap produk tersertifikasi CE. Didukung garansi. Direkayasa untuk halaman belakang nyata.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: Tentang {BRAND}
