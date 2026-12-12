@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'Medence-nagykereskedelmi disztribútori partnerprogram | {SITE}'
+  description: 'Csatlakozzon az OLagoon globális medence-nagykereskedelmi disztribúciós hálózatához. Exkluzív területek, teljes felfújható medence termékportfólió, versenyképes nagykereskedelmi árazás és dedikált ügyfélkezelés 50+ országban.'
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: Disztribútorok
+  title: 'Csatlakozzon globális<br />disztribúciós hálózatunkhoz'
+  subtitle: 'Medence-nagykereskedelmi disztribútori partnerprogram exkluzív területekkel, teljes felfújható medence termékportfólióval és világszínvonalú támogatással. Az OLagoon 50+ országba szállít — bevált szabadtéri és szabadidős disztribútorokat keresünk.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: OLagoon medencetervező és mérnöki csapat értekezlete
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: Amit a disztribútorok kapnak
+  subtitle: 'Minden, amire szüksége van a piaci sikerhez.'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'Exkluzív területi jogok'
+    - 'Teljes termékkatalógus (medence, kiegészítők, alkatrészek)'
+    - 'Versenyképes nagykereskedelmi árazás'
+    - 'Marketing- és értékesítési anyagok (lefordítva)'
+    - 'Képzési program (termék, értékesítés, karbantartás)'
+    - 'Szakvásári támogatás'
+    - 'Mintaprogram'
+    - 'Közvetlen szállítási képesség'
+    - 'Dedikált disztribútori ügyfélkezelő'
+    - '45-60 napos fizetési feltételek'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: Jelenlegi disztribúció
+  subtitle: 'Az OLagoon jelenleg ezeket a piacokat szolgálja ki közvetlenül.'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
-    - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
-    - name: Oceania
-      countries: 'Australia, New Zealand'
-    - name: Africa
-      countries: 'South Africa, Morocco'
+    - name: Európa
+      countries: 'Franciaország, Németország, Egyesült Királyság, Spanyolország, Olaszország, Hollandia, Svédország, Norvégia, Lengyelország, Görögország'
+    - name: Ázsia
+      countries: 'Japán, Dél-Korea, Kína, Thaiföld, Szingapúr'
+    - name: Közel-Kelet
+      countries: 'EAE, Szaúd-Arábia'
+    - name: Amerikák
+      countries: 'USA, Kanada, Brazília, Mexikó'
+    - name: Óceánia
+      countries: 'Ausztrália, Új-Zéland'
+    - name: Afrika
+      countries: 'Dél-afrikai Köztársaság, Marokkó'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'Készen áll a disztribútori lépésre?'
+  subtitle: 'Jelentkezzen disztribútori programunkba vagy töltse le disztribútori információs csomagunkat.'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'Jelentkezés disztribútori programba'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'Disztribútori csomag letöltése'
       href: '/resources/download-catalog/'
       variant: 'secondary'

@@ -1,60 +1,60 @@
 meta:
-  title: Size & Specs Guide — Drop-Stitch Inflatable Pools | {SITE}
-  description: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory. Find the right inflatable pool size for your backyard.
+  title: 'Méret- és specifikációs útmutató — Drop-stitch felfújható medencék | {SITE}'
+  description: 'Méretek, kapacitások és javasolt felhasználások minden OLagoon medencéhez és kiegészítőhöz. Találja meg a megfelelő felfújható medenceméretet a hátsó kertjéhez.'
   keywords:
-    - inflatable pool size guide
-    - drop-stitch pool dimensions
-    - inflatable pool specs
-    - pool size chart
+    - 'felfújható medence méret útmutató'
+    - 'drop-stitch medence méretek'
+    - 'felfújható medence specifikációk'
+    - 'medence mérettáblázat'
 hero:
-  title: Size & Specs Guide
-  subtitle: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory.
+  title: Méret- és specifikációs útmutató
+  subtitle: Méretek, kapacitások és javasolt felhasználások minden OLagoon medencéhez és kiegészítőhöz.
 categories:
-  pool: Drop-stitch inflatable pools with rigid 20 cm sit-on walls. Choose by backyard size, household, and how many people will swim.
-  accessory: Accessories and maintenance equipment to complement your OLagoon pool. Universal fit across all three pool models.
+  pool: Drop-stitch felfújható medencék merev, 20 cm-es ülőfallal. Válasszon a hátsó kert mérete, a háztartás és az úszók száma alapján.
+  accessory: Kiegészítők és karbantartási eszközök OLagoon-medencéjéhez. Univerzális illeszkedés mindhárom medencemodellhez.
 table:
   headers:
-    product: Product
-    length: Length
-    width: Width
-    weight: Weight
-    max_load: Capacity
-    best_for: Best For
+    product: Termék
+    length: Hossz
+    width: Szélesség
+    weight: Súly
+    max_load: Kapacitás
+    best_for: Legjobb ehhez
 how_to_choose:
-  title: How to Choose the Right Size
+  title: Hogyan válassza ki a megfelelő méretet
   cards:
-    - title: Measure Your Space
-      description: Allow at least 60 cm of clear walkway around the pool. The Compact Plunge fits most patios and decks; the Family Oasis needs a small lawn; the Grand Lagoon suits a large backyard.
-    - title: Count Your Swimmers
-      description: Two adults? The Compact Plunge. A family of four to six? The Family Oasis. Regular pool parties of eight or more? The Grand Lagoon.
-    - title: Check Your Ground
-      description: Any firm, level surface works — lawn, pavers, or a concrete pad. Lay the protective ground mat first and confirm decks are rated for a filled pool.
+    - title: Mérje fel a teret
+      description: Hagyjon legalább 60 cm szabad járófelületet a medence körül. A Compact Plunge a legtöbb teraszra és fedélzetre elfér; a Family Oasis kis pázsitot igényel; a Grand Lagoon nagy hátsó kertbe való.
+    - title: Számolja meg az úszókat
+      description: Két felnőtt? A Compact Plunge. Négy-hat fős család? A Family Oasis. Rendszeres medencebulik nyolc vagy több résztvevővel? A Grand Lagoon.
+    - title: Ellenőrizze a talajt
+      description: Bármilyen szilárd, szintes felület megfelel — pázsit, járólap vagy betonlap. Terítse le először a védő talajmatracot, és győződjön meg róla, hogy a fedélzetek bírják a megtöltött medence súlyát.
 finder:
-  title: Find Your Pool
-  subtitle: Answer three quick questions and we will match you with the right pool.
-  q_experience: Who will use it?
-  exp_beginner: Adults only
-  exp_beginner_hint: Plunge, soak, and recovery
-  exp_intermediate: Family with kids
-  exp_intermediate_hint: Play and swim together
-  exp_advanced: Entertaining crowds
-  exp_advanced_hint: Parties and gatherings
-  q_use: How will you use your pool?
-  use_allaround: Cold plunge & recovery
-  use_touring: Family fun & kids play
-  use_yoga: Soaking & relaxation
-  use_fishing: Pool parties
-  use_performance: Fitness & exercise
-  use_family: Family & multi-person
-  use_kids: Kids & teens
-  q_weight: Backyard size
-  w_lt140: Small patio or deck
-  w_140_180: Small to mid lawn
-  w_180_230: Mid to large lawn
-  w_gt230: Large backyard
-  results_title: Your matches
-  results_hint: Select your swimmers, planned use, and backyard size to see your pool matches.
-  badge_best: Best Match
-  view_details: View details
-  start_over: Start over
-  compare_all: Compare all pools
+  title: Találja meg medencéjét
+  subtitle: Válaszoljon három rövid kérdésre, és megtaláljuk Önnek a megfelelő medencét.
+  q_experience: Ki fogja használni?
+  exp_beginner: Csak felnőttek
+  exp_beginner_hint: Merülés, áztatás és regeneráció
+  exp_intermediate: Család gyerekekkel
+  exp_intermediate_hint: Játék és úszás együtt
+  exp_advanced: Tömegek szórakoztatása
+  exp_advanced_hint: Bulik és összejövetelek
+  q_use: Hogyan fogja használni medencéjét?
+  use_allaround: Hideg merülés és regeneráció
+  use_touring: Családi móka és gyerekjáték
+  use_yoga: Áztatás és pihenés
+  use_fishing: Medencebulik
+  use_performance: Fitnesz és testmozgás
+  use_family: Családi és több személyes
+  use_kids: Gyerekek és tinik
+  q_weight: Hátsó kert mérete
+  w_lt140: Kis terasz vagy fedélzet
+  w_140_180: Kis-közepes pázsit
+  w_180_230: Közepes-nagy pázsit
+  w_gt230: Nagy hátsó kert
+  results_title: Az Ön találatai
+  results_hint: Válassza ki az úszókat, a tervezett használatot és a hátsó kert méretét a medencetalálatokhoz.
+  badge_best: Legjobb találat
+  view_details: Részletek megtekintése
+  start_over: Újrakezdés
+  compare_all: Minden medence összehasonlítása

@@ -1,86 +1,86 @@
 meta:
-  title: 'Global Presence — pool Manufacturer Serving 50+ Countries | {SITE}'
-  description: 'OLagoon exports inflatable pools to 50+ countries across every continent. Professional manufacturer and supplier for brands, distributors, and fleets.'
+  title: 'Globális jelenlét — 50+ országban működő medencegyártó | {SITE}'
+  description: 'Az OLagoon felfújható medencéket exportál 50+ országba minden kontinensen. Professzionális gyártó és beszállító márkáknak, forgalmazóknak és flottáknak.'
   keywords:
-    - 'global pool manufacturer'
-    - 'inflatable pool exporter'
-    - 'pool factory china'
-    - 'professional pool supplier'
+    - 'globális medencegyártó'
+    - 'felfújható medence exportőr'
+    - 'medencegyár Kínában'
+    - 'professzionális medencebeszállító'
 hero:
-  tagline: Global Presence
-  title: 'Serving 50+ Countries<br />Across Every Continent'
-  subtitle: 'From European resort operators to Australian outdoor retailers to Middle East hospitality groups — OLagoon pools are in backyards worldwide.'
+  tagline: Globális jelenlét
+  title: '50+ ország kiszolgálása<br />minden kontinensen'
+  subtitle: 'Az európai üdülőüzemeltetőktől az ausztrál szabadtéri kiskereskedőkön át a közel-keleti vendéglátó csoportokig — az OLagoon medencék a világ kertjeiben vannak.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global pool manufacturing and distribution
+    alt: OLagoon globális medencegyártás és -disztribúció
 stats:
-  title: Global Reach
+  title: Globális elérés
   stats:
-    - title: Countries
+    - title: Országok
       amount: '50+'
-    - title: Export Markets
-      amount: Europe, Americas, Asia, Middle East, Oceania
-    - title: Production
-      amount: Qingdao, China
-    - title: US Warehouse
+    - title: Exportpiacok
+      amount: Európa, Amerikák, Ázsia, Közel-Kelet, Óceánia
+    - title: Gyártás
+      amount: Qingdao, Kína
+    - title: Amerikai raktár
       amount: Montclair, CA
 features3_markets:
-  tagline: Key Markets
-  title: 'Regional Expertise<br />for Local Requirements'
-  subtitle: 'We understand that different markets have different regulatory requirements, preferences, and use cases.'
+  tagline: Fő piacok
+  title: 'Regionális szakértelem<br />a helyi követelményekhez'
+  subtitle: 'Értjük, hogy a különböző piacok eltérő szabályozási követelményekkel, preferenciákkal és felhasználási esetekkel rendelkeznek.'
   isBeforeContent: false
   columns: 4
   items:
-    - title: Europe & UK
-      description: 'CE-certified products. Strong demand for pools across EU markets. UK distributors appreciate our quick turnaround.'
+    - title: Európa és Egyesült Királyság
+      description: 'CE-tanúsított termékek. Erős medencekereslet az EU-piacokon. Az Egyesült Királyság forgalmazói értékelik a gyors átfutást.'
       icon: tabler:map-pin
-    - title: North America
-      description: 'ASTM F2666 compliant manufacturing. US warehouse in Montclair, CA for fast West Coast delivery. Growing demand for family, resort, and recreational pools.'
+    - title: Észak-Amerika
+      description: 'ASTM F2666 szerinti gyártás. Amerikai raktár Montclairben (CA) a gyors nyugati parti kiszállításhoz. Növekvő kereslet családi, üdülő- és szabadidős medencékre.'
       icon: tabler:map-pin
-    - title: Australia & Oceania
-      description: 'Strong market for pools and pool accessories. Australian distributors value our UV-resistant PVC construction in harsh sun conditions. Quick shipping from our Asia facility.'
+    - title: Ausztrália és Óceánia
+      description: 'Erős piac medencékhez és medencekiegészítőkhöz. Az ausztrál forgalmazók értékelik UV-álló PVC szerkezetünket a mostoha napsütésben. Gyors szállítás ázsiai üzemünkből.'
       icon: tabler:map-pin
-    - title: Middle East
-      description: 'Growing demand for premium backyard pools. Our commercial-grade pools are popular with resorts, schools, and rental centers. Custom configurations for high-temperature environments.'
+    - title: Közel-Kelet
+      description: 'Növekvő kereslet prémium kerti medencékre. Kereskedelmi minőségű medencéink népszerűek üdülőkben, iskolákban és bérlőközpontokban. Egyedi konfigurációk magas hőmérsékletű környezetekhez.'
       icon: tabler:map-pin
 features3_distribution:
-  tagline: Distribution Network
-  title: 'Partnering with Distributors<br />Worldwide'
-  subtitle: 'We work with established pool equipment distributors, leisure brands, and institutional procurement agencies.'
+  tagline: Disztribúciós hálózat
+  title: 'Partnerség forgalmazókkal<br />világszerte'
+  subtitle: 'Bevált medenceberendezés-forgalmazókkal, szabadidős márkákkal és intézményi beszerzési ügynökségekkel dolgozunk együtt.'
   isBeforeContent: false
   columns: 3
   items:
-    - title: Co-Brand Programs
-      description: 'Private label manufacturing for global leisure brands. We handle everything from design to production to drop-shipping.'
+    - title: Közös márka programok
+      description: 'Saját márkás gyártás globális szabadidős márkáknak. Mindent kezelünk a tervezéstől a gyártáson át a drop-shippingig.'
       icon: tabler:building
-    - title: Distributor Network
-      description: 'Authorized distributors in 20+ countries carry stock and provide local support. New distributor inquiries welcome.'
+    - title: Forgalmazói hálózat
+      description: 'Jóváhagyott forgalmazók 20+ országban tartanak készletet és nyújtanak helyi támogatást. Új forgalmazói megkereséseket szívesen fogadunk.'
       icon: tabler:users
-    - title: Government & Institutional
-      description: 'Direct supply to resorts, training academies, and institutional procurement programs. Compliance with institutional procurement requirements.'
+    - title: Kormányzati és intézményi
+      description: 'Közvetlen beszállítás üdülőknek, képzőakadémiáknak és intézményi beszerzési programoknak. Megfelelés az intézményi beszerzési követelményeknek.'
       icon: tabler:building-community
 steps2_logistics:
-  title: 'Global Logistics & Support'
-  subtitle: 'From factory to destination — we manage the entire supply chain.'
+  title: 'Globális logisztika és támogatás'
+  subtitle: 'A gyártól a célállomásig — a teljes ellátási láncot kezeljük.'
   items:
-    - title: Shipping Options
-      description: 'Sea freight (FOB Qingdao), air freight for urgent orders, and express courier for samples and spare parts.'
+    - title: Szállítási lehetőségek
+      description: 'Tengeri szállítás (FOB Qingdao), légi szállítás sürgős megrendelésekhez és expressz futár mintákhoz és alkatrészekhez.'
       icon: tabler:truck-delivery
-    - title: US Warehouse
-      description: 'Stock held in Montclair, CA for fast delivery across North America. West Coast: 2-3 days, Central: 3-4 days, East Coast: 4-5 days.'
+    - title: Amerikai raktár
+      description: 'Készlet Montclairben (CA) az egész Észak-Amerikába történő gyors kiszállításhoz. Nyugati part: 2-3 nap, Középső régió: 3-4 nap, Keleti part: 4-5 nap.'
       icon: tabler:building-warehouse
-    - title: Spare Parts
-      description: 'Genuine OLagoon spare parts and consumables stocked year-round. Common parts ship within 24 hours.'
+    - title: Alkatrészek
+      description: 'Eredeti OLagoon alkatrészek és fogyóeszközök egész évben raktáron. A gyakori alkatrészek 24 órán belül szállíthatók.'
       icon: tabler:package
-    - title: Technical Support
-      description: 'Direct line to our engineering team for technical questions, repair advice, and replacement-part support. We support every pool generation we have built.'
+    - title: Műszaki támogatás
+      description: 'Közvetlen vonal mérnöki csapatunkhoz műszaki kérdésekhez, javítási tanácsokhoz és alkatrész-támogatáshoz. Támogatjuk minden megépített medencegenerációt.'
       icon: tabler:headset
 cta:
-  title: 'Want to become a distributor?'
-  subtitle: 'We are actively expanding our distribution network. Contact our export team to discuss partnership opportunities.'
+  title: 'Forgalmazó szeretne lenni?'
+  subtitle: 'Aktívan bővítjük disztribúciós hálózatunkat. Vegye fel a kapcsolatot exportcsapatunkkal a partnerségi lehetőségekről.'
   actions:
     - variant: primary
-      text: Partnership inquiry
+      text: Partnerségi megkeresés
       href: /contact/
-    - text: View our product range
+    - text: Tekintse meg termékkínálatunkat
       href: /products/

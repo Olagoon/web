@@ -1,89 +1,89 @@
 meta:
-  title: 'RF Welding Center — Dielectric Bonding for Airtight Seams | {SITE}'
-  description: 'Radio-frequency welding technology delivering compliant airtight seams. Peel testing, air-retention validation, and custom seam specifications.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'RF-hegesztő központ — Dielektromos kötés légmentes varratokhoz | {SITE}'
+  description: 'Rádiófrekvenciás hegesztési technológia megfelelő, légmentes varratokhoz. Hámlítási tesztelés, légtartási validáció és egyedi varratspecifikációk.'
+back_text: 'Vissza a K+F-központhoz'
+home_label: 'Kezdőlap'
 
 hero:
   tagline: 'Lab 03'
-  title: 'RF Welding Center'
-  subtitle: 'Dielectric bonding technology for welds that hold under pressure'
+  title: 'RF-hegesztő központ'
+  subtitle: 'Dielektromos kötési technológia nyomás alatt tartó hegesztésekhez'
   image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-  image_alt: 'OLagoon RF welding dielectric bonding process'
+  image_alt: 'OLagoon RF-hegesztési dielektromos kötési folyamat'
 
-intro: 'An inflatable pool is only as reliable as its seams. A single weak weld can compromise an entire chamber — and in a filled pool, a chamber failure is not an inconvenience; it is a safety hazard. At OLagoon, we have invested in a dedicated Radio-Frequency (RF) Welding Center that combines industrial-grade dielectric welding presses with rigorous process control and post-weld testing. Every seam we produce is documented, traceable, and certified to meet or exceed the requirements of EN 16582-1 and EN 16582-3 — the European standards for domestic above-ground swimming pools.'
+intro: 'Egy felfújható medence csak annyira megbízható, amennyire a varratai. Egyetlen gyenge hegesztés kompromittálhat egy egész kamrát — és egy vízzel telt medencében a kamara meghibásodása nem kellemetlenség; biztonsági veszély. Az OLagoonnál egy dedikált rádiófrekvenciás (RF) hegesztő központba fektettünk, amely ipari minőségű dielektromos hegesztőpréseket ötvöz szigorú folyamatirányítással és hegesztés utáni teszteléssel. Minden gyártott varrat dokumentált, nyomon követhető és tanúsított, hogy megfeleljen vagy meghaladja az EN 16582-1 és EN 16582-3 követelményeit — a háztartási, föld feletti úszómedencék európai szabványait.'
 
 content_html: |
-  <h2>The science behind the seam</h2>
-  <p>RF welding uses high-frequency electromagnetic energy (typically 27.12 MHz) to excite the polar molecules within PVC-coated fabric, generating heat precisely at the material interface. Unlike hot-air or hot-wedge welding, RF welding creates a true molecular bond — the two fabric layers fuse into a single homogeneous material at the weld zone, producing a joint that is as strong as the parent material itself.</p>
+  <h2>A varrat mögötti tudomány</h2>
+  <p>Az RF-hegesztés nagyfrekvenciás elektromágneses energiát (jellemzően 27,12 MHz) használ a PVC-bevonatú szövet poláris molekuláinak gerjesztésére, hőt generálva pontosan az anyagi határfelületen. A forrólevegős vagy forróék-hegesztéssel ellentétben az RF-hegesztés valódi molekuláris kötést hoz létre — a két szövetréteg egyetlen homogén anyaggá olvad össze a hegesztési zónában, olyan illesztést hozva létre, amely ugyanolyan erős, mint az alapanyag maga.</p>
 
-  <h2>Welding equipment and process control</h2>
-  <p>Our welding centre is equipped with:</p>
+  <h2>Hegesztőberendezések és folyamatirányítás</h2>
+  <p>Hegesztőközpontunk a következőkkel van felszerelve:</p>
   <table>
-    <thead><tr><th>Machine</th><th>Power / Capacity</th><th>Application</th></tr></thead>
+    <thead><tr><th>Gép</th><th>Teljesítmény / kapacitás</th><th>Alkalmazás</th></tr></thead>
     <tbody>
-      <tr><td>Dielectric RF press 1</td><td>15 kW, platen 2000 × 600 mm</td><td>Main longitudinal seams, seam-band-to-wall joints</td></tr>
-      <tr><td>Dielectric RF press 2</td><td>10 kW, platen 1500 × 500 mm</td><td>Baffle welds, seam-band closure joints, valve patches</td></tr>
-      <tr><td>CNC controlled RF welder</td><td>8 kW, XY table 2500 × 1200 mm</td><td>Curved seams, logo/panel embossing, precision patchwork</td></tr>
-      <tr><td>Hot-wedge automatic welder</td><td>Variable temperature, 1.2 m/min max</td><td>Backup method for thick PVC seam-band fabric and repair work</td></tr>
+      <tr><td>Dielektromos RF-prés 1</td><td>15 kW, présasztal 2000 × 600 mm</td><td>Fő hosszanti varratok, varratszalag-fal illesztések</td></tr>
+      <tr><td>Dielektromos RF-prés 2</td><td>10 kW, présasztal 1500 × 500 mm</td><td>Fojtóhegesztések, varratszalag-záró illesztések, szelepfoltok</td></tr>
+      <tr><td>CNC-vezérelt RF-hegesztő</td><td>8 kW, XY-asztal 2500 × 1200 mm</td><td>Görbe varratok, logó/panel domborítás, precíz foltozások</td></tr>
+      <tr><td>Forróék-automata hegesztő</td><td>Változó hőmérséklet, max. 1,2 m/perc</td><td>Tartalék módszer vastag PVC varratszalag-szövethez és javítási munkákhoz</td></tr>
     </tbody>
   </table>
-  <p>Every RF press is equipped with closed-loop temperature and pressure monitoring. Weld parameters — power, press time, cooling time, electrode pressure — are programmed per material type and recorded in our Manufacturing Execution System (MES) for full traceability.</p>
+  <p>Minden RF-prés zárt hurkú hőmérséklet- és nyomásfigyeléssel van felszerelve. A hegesztési paraméterek — teljesítmény, présidő, hűtési idő, elektróda-nyomás — anyagtípusonként programozottak és a Gyártásirányítási Rendszerben (MES) rögzítettek a teljes nyomonkövethetőség érdekében.</p>
 
-  <h2>Weld quality tests — every seam, every pool</h2>
-  <p>Weld integrity is verified through a mandatory four-test protocol:</p>
+  <h2>Hegesztési minőségi tesztek — minden varrat, minden medence</h2>
+  <p>A hegesztés épsége kötelező négyszeres tesztprotokollal kerül ellenőrzésre:</p>
   <ol>
-    <li><strong>Visual inspection</strong> — 100 % of seams are visually inspected for burn-through, misalignment, contamination, or incomplete fusion. Reject rate threshold: 0.5 % of linear metres.</li>
-    <li><strong>Peel test</strong> — A 25 mm wide strip is cut from a test coupon welded with each production batch. Minimum peel force: 120 N/25 mm for PVC 1100 dtex.</li>
-    <li><strong>Air-retention test</strong> — Every completed chamber is pressurised to 1.5 × working pressure and held for 30 minutes. Pressure drop must not exceed 2 %.</li>
-    <li><strong>Thermal cycling test</strong> — Sample coupons are cycled from -20 °C to +60 °C for 50 cycles, then peel-tested again. Acceptable strength loss: &lt; 10 %.</li>
+    <li><strong>Vizuális ellenőrzés</strong> — a varratok 100%-a vizuálisan ellenőrzésre kerül átégés, eltérés, szennyeződés vagy hiányos fúzió szempontjából. Kizárási küszöb: a folyóméterek 0,5%-a.</li>
+    <li><strong>Hámlítási teszt</strong> — Minden gyártási tétellel hegesztett tesztmintából 25 mm széles csíkot vágnak. Minimális hámlítóerő: 120 N/25 mm a PVC 1100 dtex esetén.</li>
+    <li><strong>Légtartási teszt</strong> — Minden elkészült kamra 1,5-szörös munkanyomásra nyomás alá helyezve, 30 percig tartva. A nyomásesés nem haladhatja meg a 2%-ot.</li>
+    <li><strong>Hőciklusozási teszt</strong> — A mintadarabok -20 °C és +60 °C között ciklusoznak 50 cikluson át, majd újra hámlítási teszten esnek át. Elfogadható szilárdságveszteség: &lt; 10%.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Peel Strength Comparison — RF vs Hot-Air Welding (PVC 1100 dtex)</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Hámlítóerő-összehasonlítás — RF és forrólevegős hegesztés (PVC 1100 dtex)</p>
     <div class="space-y-3">
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">RF Weld</span>
+        <span class="w-24 text-xs font-medium">RF-hegesztés</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">184 N</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Hot-Air</span>
+        <span class="w-24 text-xs font-medium">Forrólevegő</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">130 N</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Min</span>
+        <span class="w-24 text-xs font-medium">Minimum</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-green-500 rounded" style="width:48%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">96 N</span>
       </div>
     </div>
-    <p class="text-xs text-gray-400 mt-2">RF welding consistently achieves 90-95 % of parent-material strength, well above the minimum.</p>
+    <p class="text-xs text-gray-400 mt-2">Az RF-hegesztés következetesen az alapanyag-szilárdság 90-95%-át éri el, jóval a minimum fölött.</p>
   </div>
 
-  <h2>Professional expertise</h2>
-  <p>Our welding team is led by a senior process engineer with 11 years of experience in dielectric welding of coated textiles. Each operator completes a 6-month in-house certification programme before being allowed to work on production seams. Recertification is required annually, including a practical weld test evaluated against our internal Grade-A standard (peel strength ≥ 160 N/25 mm).</p>
+  <h2>Professzionális szakértelem</h2>
+  <p>Hegesztőcsapatunkat egy vezető eljárásmérnök irányítja 11 év bevonatolt textíliák dielektromos hegesztésében szerzett tapasztalattal. Minden operátor 6 hónapos házon belüli tanúsítási programot végez el, mielőtt gyártási varratokon dolgozhat. Az éves újratanúsítás kötelező, beleértve egy gyakorlati hegesztési tesztet, amelyet belső A-osztályú szabványunk szerint értékelnek (hámlítóerő ≥ 160 N/25 mm).</p>
 
-  <h2>Custom welding solutions for unique requirements</h2>
-  <p>We understand that one welding specification does not fit every application. Our RF Welding Center routinely develops custom seam configurations for clients with special requirements:</p>
+  <h2>Egyedi hegesztési megoldások különleges igényekhez</h2>
+  <p>Értjük, hogy egyetlen hegesztési specifikáció nem felel meg minden alkalmazásnak. RF-hegesztő központunk rutinszerűen fejleszt egyedi varratkonfigurációkat különleges igényű ügyfeleknek:</p>
   <ul>
-    <li><strong>Multi-layer reinforcement patches</strong> — for high-wear areas such as the wall corners and entry points, we develop multi-pass RF welds that integrate a wear-resistant outer layer without compromising flexibility.</li>
-    <li><strong>Conductive or RF-opaque seams</strong> — for specialty applications requiring electromagnetic shielding, we weld in conductive mesh layers within the seam stack-up.</li>
-    <li><strong>Colour-change panel welding</strong> — dual-colour fabric panels (e.g. orange wall + grey floor) welded with a concealed overlap to maintain brand aesthetics without a visible join line.</li>
+    <li><strong>Többrétegű megerősítő foltok</strong> — nagy igénybevételű területekre, mint a falsarkok és belépési pontok, többszakaszos RF-hegesztéseket fejlesztünk, amelyek kopásálló külső réteget integrálnak a hajlékonyság feláldozása nélkül.</li>
+    <li><strong>Vezető vagy RF-átlátszatlan varratok</strong> — elektromágneses árnyalást igénylő különleges alkalmazásokhoz vezető hálós rétegeket hegesztünk a varratstruktúrába.</li>
+    <li><strong>Színváltó panelhegesztés</strong> — kétszínű szövetpanelek (pl. narancssárga fal + szürke padló) rejtett átfedéssel hegesztve, hogy a márkaesztétika megőrződjön látható illesztési vonal nélkül.</li>
   </ul>
 
-  <h2>Our commitment to you</h2>
-  <p>Every pool we deliver carries our weld-quality guarantee: if any seam fails in normal service within the warranty period, we repair or replace the affected chamber at no cost, and a root-cause investigation is performed to prevent recurrence. This is not simply a warranty — it is a commitment to continuous improvement driven by real-world operational data.</p>
-  <p>When you choose OLagoon, you are choosing seams that are engineered, tested, and documented — not just welded. That is the difference between a pool that holds water and a pool that holds up season after season.</p>
+  <h2>Elkötelezettségünk Ön mellett</h2>
+  <p>Minden leszállított medence hegesztési minőségi garanciát hordoz: ha bármely varrat meghibásodik normál használatban a garanciaidőszakban, ingyen megjavítjuk vagy kicseréljük az érintett kamrát, és kiváltó ok vizsgálatot végzünk az ismétlődés megelőzésére. Ez nem egyszerűen garancia — elkötelezettség a folyamatos fejlesztésre, amelyet valós működési adatok hajtanak.</p>
+  <p>Amikor az OLagoont választja, tervezett, tesztelt és dokumentált varratokat választ — nem csak hegesztetteket. Ez a különbség egy medence között, amely megtartja a vizet, és egy medence között, amely szezonról szezonra helytáll.</p>
 
 cta:
-  title: 'Discuss your welding requirements'
-  subtitle: 'Custom seam specifications, material compatibility, or process validation.'
-  button_text: 'Contact our welding team'
+  title: 'Beszélje meg hegesztési igényeit'
+  subtitle: 'Egyedi varratspecifikációk, anyagkompatibilitás vagy folyamatvalidáció.'
+  button_text: 'Vegye fel a kapcsolatot hegesztőcsapatunkkal'
   button_link: /contact/

@@ -1,68 +1,68 @@
 meta:
-  title: 'Certifications — CE, ISO 9001 & Compliance | {SITE}'
-  description: 'OLagoon quality certifications: CE (EN 16582-1/-3), ISO 9001:2015, BSCI. Compliance and safety for an inflatable pool manufacturer.'
+  title: 'Tanúsítványok — CE, ISO 9001 és megfelelés | {SITE}'
+  description: 'OLagoon minőségi tanúsítványok: CE (EN 16582-1/-3), ISO 9001:2015, BSCI. Megfelelés és biztonság egy felfújható medencegyártónál.'
   keywords:
-    - 'ce certification pool'
-    - 'iso 9001 pool'
-    - 'pool compliance'
-    - 'inflatable pool certification'
+    - 'CE tanúsítás medence'
+    - 'ISO 9001 medence'
+    - 'medence megfelelés'
+    - 'felfújható medence tanúsítás'
 hero:
-  tagline: Certifications & Standards
-  title: 'Quality Certifications<br />& Compliance Standards'
-  subtitle: 'OLagoon pool manufacturing is certified to international pool safety standards, quality management systems, and environmental regulations — CE, ISO 9001, UKCA, BSCI, and REACH.'
+  tagline: Tanúsítványok és szabványok
+  title: 'Minőségi tanúsítványok<br />és megfelelőségi szabványok'
+  subtitle: 'Az OLagoon medencegyártás nemzetközi medencebiztonsági szabványoknak, minőségirányítási rendszereknek és környezetvédelmi előírásoknak megfelelően tanúsított — CE, ISO 9001, UKCA, BSCI és REACH.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-    alt: OLagoon quality certifications and compliance documentation
+    alt: OLagoon minőségi tanúsítványok és megfelelőségi dokumentáció
 content_certifications:
-  tagline: Our Certifications
-  title: 'Certified Quality,<br />Globally Recognized'
-  subtitle: 'Every OLagoon product is backed by certifications that demonstrate our commitment to quality, safety, and environmental responsibility.'
+  tagline: Tanúsítványaink
+  title: 'Tanúsított minőség,<br />világszerte elismert'
+  subtitle: 'Minden OLagoon terméket tanúsítványok támasztanak alá, amelyek a minőséghez, a biztonsághoz és a környezetvédelmi felelősségvállaláshoz való elkötelezettségünket igazolják.'
   items:
-    - title: 'CE Certified'
-      description: 'All OLagoon products comply with European CE marking requirements for residential swimming pools, ensuring safety, health, and environmental protection standards are met.'
+    - title: 'CE-tanúsítás'
+      description: 'Minden OLagoon termék megfelel az európai CE-jelölési követelményeknek lakossági úszómedencékre, biztosítva a biztonsági, egészségügyi és környezetvédelmi szabványok teljesülését.'
       icon: tabler:certificate
     - title: 'ISO 9001:2015'
-      description: 'Our quality management system is ISO 9001:2015 certified, covering design, manufacturing, and distribution of inflatable pools and accessories.'
+      description: 'Minőségirányítási rendszerünk ISO 9001:2015 tanúsítással rendelkezik, amely a felfújható medencék és tartozékok tervezését, gyártását és disztribúcióját foglalja magában.'
       icon: tabler:clipboard-check
-    - title: 'UKCA Marked'
-      description: 'Products sold in the UK market carry UKCA marking, confirming compliance with UK regulations for residential swimming pools and related products.'
+    - title: 'UKCA-jelölés'
+      description: 'Az Egyesült Királyság piacán értékesített termékek UKCA-jelölést viselnek, amely megerősíti a brit előírásoknak való megfelelést lakossági úszómedencékre és kapcsolódó termékekre.'
       icon: tabler:shield
-    - title: 'BSCI Compliant'
-      description: 'OLagoon is BSCI (Business Social Compliance Initiative) audited, demonstrating ethical manufacturing practices, fair labor conditions, and supply chain responsibility.'
+    - title: 'BSCI-megfelelés'
+      description: 'Az OLagoon BSCI (Business Social Compliance Initiative) auditon esett át, ami etikus gyártási gyakorlatokat, tisztességes munkakörülményeket és ellátási lánc felelősségvállalást igazol.'
       icon: tabler:heart-handshake
-    - title: 'REACH Compliant'
-      description: 'All materials used in OLagoon products comply with EU REACH regulations for chemical safety, ensuring no restricted substances in our PVC, EVA, or components.'
+    - title: 'REACH-megfelelés'
+      description: 'Az OLagoon termékekben használt minden anyag megfelel az EU REACH vegyszerbiztonsági előírásainak, biztosítva, hogy PVC-ben, EVA-ban vagy alkatrészekben ne legyen korlátozott anyag.'
       icon: tabler:flask
-    - title: 'Material Testing'
-      description: 'Fabrics are tested for tensile strength, tear resistance, UV degradation, and cold-crack performance. Every production batch is sampled and verified.'
+    - title: 'Anyagtesztelés'
+      description: 'A szöveteket húzószilárdságra, szakítószilárdságra, UV-degradációra és hidegrepedési teljesítményre teszteljük. Minden gyártási tétel mintavételezve és ellenőrizve van.'
       icon: tabler:test-pipe
 content_factory:
-  tagline: Factory Standards
-  title: 'Manufacturing Excellence<br />— Built to Specification'
-  subtitle: 'Our 12,000 m² facility operates under strict quality control protocols at every stage of production.'
+  tagline: Gyári szabványok
+  title: 'Kiváló gyártás<br />— előírás szerint építve'
+  subtitle: '12 000 m²-es létesítményünk a gyártás minden szakaszában szigorú minőség-ellenőrzési protokollok mellett működik.'
   list:
-    - 'Incoming Material Inspection: All raw materials — PVC fabric, EVA foam, adhesives, hardware — are tested against specifications before entering production.'
-    - 'In-Process Quality Control: Every production stage has documented QC checkpoints. Weld strength, seam alignment, valve installation, and fitting torque are verified inline.'
-    - 'Pressure Testing: Every inflatable chamber is pressure-tested at full rated pressure for 24–48 hours. Pressure drop must stay below 5% for a passing grade.'
-    - 'Final Inspection: Completed products are inspected for dimensional accuracy, cosmetic finish, accessory completeness, and packaging integrity before shipping.'
-    - 'Batch Traceability: Every product carries a serial number linked to production batch records, enabling full traceability from raw material to finished goods.'
+    - 'Belépő anyagellenőrzés: Minden alapanyag — PVC szövet, EVA hab, ragasztók, kellékek — előírások szerinti tesztelésen esik át, mielőtt a gyártásba kerül.'
+    - 'Gyártás közbeni minőség-ellenőrzés: Minden gyártási szakasz dokumentált QC-ellenőrzési pontokkal rendelkezik. A hegesztési szilárdság, varratszíntérés, szelepbeszerelés és szerelvényi nyomaték soron belül ellenőrizve van.'
+    - 'Nyomáspróba: Minden felfújható kamra a teljes névleges nyomáson 24–48 órán át nyomáspróbán esik át. A nyomásesés 5% alatt kell hogy maradjon az áteséshez.'
+    - 'Végellenőrzés: A kész termékeket méretpontosság, esztétikai kialakítás, tartozék-teljesség és csomagolás épsége szempontjából ellenőrizzük szállítás előtt.'
+    - 'Tétel-nyomonkövethetőség: Minden termék szériaszámot visel, amely a gyártási tételrekordokhoz kapcsolódik, lehetővé téve a teljes nyomonkövethetőséget az alapanyagtól a készáruig.'
 content_safety:
-  tagline: Pool Safety Standards
-  title: 'Safety First<br />— Designed for Reliable Operation'
-  subtitle: 'OLagoon products are designed and tested to meet international pool safety standards for residential and commercial use.'
+  tagline: Medencebiztonsági szabványok
+  title: 'Biztonság először<br />— megbízható üzemre tervezve'
+  subtitle: 'Az OLagoon termékek úgy lettek tervezve és tesztelve, hogy megfeleljenek a nemzetközi medencebiztonsági szabványoknak lakossági és kereskedelmi használatra.'
   items:
     - title: 'EN 16582-1 / EN 16582-3'
-      description: 'Inflatable pools comply with EN 16582-1 and EN 16582-3 standards for construction, stability, safety, and load capacity.'
+      description: 'A felfújható medencék megfelelnek az EN 16582-1 és EN 16582-3 szabványoknak a szerkezetre, stabilitásra, biztonságra és teherbírásra vonatkozóan.'
       icon: tabler:shield-check
-    - title: 'US Standards Compliance'
-      description: 'Pools for the US market meet ASTM F2666-26 and ANSI/PHTA/ICC-4 (2025) requirements for residential above-ground swimming pools.'
+    - title: 'Amerikai szabványoknak való megfelelés'
+      description: 'Az amerikai piacra szánt medencék megfelelnek az ASTM F2666-26 és ANSI/PHTA/ICC-4 (2025) követelményeknek lakossági föld feletti úszómedencékre.'
       icon: tabler:certificate
 cta:
-  title: 'Need certified products for your project?'
-  subtitle: 'Contact our team to discuss certification requirements, documentation, and compliance for your market.'
+  title: 'Tanúsított termékekre van szüksége a projektjéhez?'
+  subtitle: 'Vegye fel a kapcsolatot csapatunkkal, hogy megbeszéljék a tanúsítási követelményeket, dokumentációt és a piacára vonatkozó megfelelést.'
   actions:
     - variant: primary
-      text: Request certification docs
+      text: Tanúsítási dokumentumok kérése
       href: /contact/
-    - text: View our quality page
+    - text: Tekintse meg minőség oldalunkat
       href: /quality/

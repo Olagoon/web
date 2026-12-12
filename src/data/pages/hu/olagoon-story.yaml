@@ -1,158 +1,158 @@
 meta:
-  title: 'Our Story — Inflatable Pool Manufacturer | {SITE}'
-  description: 'From a coastal workshop to a global pool manufacturer: the OLagoon story of engineering freedom on water with a 12,000 m² certified factory.'
+  title: 'Történetünk — Felfújható medencegyártó | {SITE}'
+  description: 'Egy parti műhelytől a globális medencegyártóig: az OLagoon története a vízen való szabadság mérnöki megvalósításáról egy 12 000 m²-es tanúsított gyárral.'
   keywords:
-    - 'OLagoon history'
-    - 'OLagoon brand'
-    - 'inflatable pools manufacturer'
-    - 'inflatable pool factory'
+    - 'OLagoon történelem'
+    - 'OLagoon márka'
+    - 'felfújható medencék gyártója'
+    - 'felfújható medencegyár'
 hero:
-  tagline: Our Story
-  title: 'OLagoon — Engineering Freedom On Water'
-  subtitle: 'From a coastal workshop to a global pool manufacturer — our journey is built on a stubborn belief: pools should be engineered like they matter, because they do.'
+  tagline: Történetünk
+  title: 'OLagoon — A vízi szabadság mérnöki megvalósítása'
+  subtitle: 'Egy parti műhelytől a globális medencegyártóig — utunk egy makacs hitre épül: a medencéket úgy kell mérnöki szemmel megépíteni, mintha számítana, mert számít.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon factory and pool manufacturing facility in Qingdao
+    alt: OLagoon gyár és medencegyártó létesítmény Qingdaóban
 
 stats:
-  title: OLagoon by the Numbers
+  title: OLagoon számokban
   stats:
-    - title: Founded
+    - title: Alapítás
       amount: 2012
-    - title: Facility
-      amount: '12,000 m²'
-    - title: Countries Served
+    - title: Létesítmény
+      amount: '12 000 m²'
+    - title: Kiszolgált országok
       amount: '50+'
-    - title: Annual Capacity
-      amount: '15,000+ units'
-    - title: Employees
+    - title: Éves kapacitás
+      amount: '15 000+ egység'
+    - title: Alkalmazottak
       amount: '200+'
-    - title: R&D Engineers
+    - title: K+F-mérnökök
       amount: '14+'
 
 timeline:
   - year: '2012'
-    title: 'Marine Manufacturing Foundation'
-    body: 'OLagoon began as a specialized watercraft workshop in Qingdao, China, committed to marine craftsmanship and watercraft manufacturing. The early focus was building reliable inflatable products through practical engineering experience and manufacturing discipline.'
+    title: 'Tengeri gyártási alapok'
+    body: 'Az OLagoon Qingdaóban, Kínában, specializált vízijármű-műhelyként kezdte, a tengeri kézművességre és vízijármű-gyártásra összpontosítva. A korai fókusz megbízható felfújható termékek építése volt gyakorlati mérnöki tapasztalattal és gyártási fegyelemmel.'
   - year: '2015'
-    title: 'First Export & CE Certification'
-    body: "Initial export orders reached Japan and Korea. CE certification was achieved for core product lines, marking OLagoon's entry into international markets. The company began serving commercial and recreational users beyond China."
+    title: 'Első export és CE-tanúsítás'
+    body: 'Az első exportmegrendelések Japánba és Koreába értek el. A fő termékcsaládok CE-tanúsítást kaptak, ami az OLagoon nemzetközi piacra lépését jelölte. A cég el kezdte kiszolgálni a kereskedelmi és szabadidős felhasználókat Kínán túl.'
   - year: '2018'
-    title: 'Factory Expansion'
-    body: 'Relocated to a 12,000 m² production facility. Added RF welding lines and drop-stitch production capacity, enabling larger-scale manufacturing and improved quality control systems.'
+    title: 'Gyárbővítés'
+    body: 'Átköltöztünk egy 12 000 m²-es gyártólétesítménybe. RF-hegesztő vonalakat és drop-stitch gyártási kapacitást adtunk hozzá, ami nagyobb volumenű gyártást és jobb minőségirányítási rendszereket tett lehetővé.'
   - year: '2020'
-    title: 'R&D Center Established'
-    body: 'Opened a dedicated R&D center with PVC fabric lab, hydrodynamic test tank, and CAD/FEA simulation studio. Product development expanded to focus on lightweight construction, improved durability, and user-centered design.'
+    title: 'K+F-központ létrehozása'
+    body: 'Dedikált K+F-központot nyitottunk PVC-szövet laborral, hidrodinamikai tesztmedencével és CAD/FEA szimulációs stúdióval. A termékfejlesztés a könnyű szerkezetekre, a jobb tartósságra és a felhasználóközpontú tervezésre bővült.'
   - year: '2022'
-    title: 'Certification & Global Growth'
-    body: 'Achieved ISO 9001 certification. Expanded to 14 R&D engineers and 200+ workers. Products reached customers across Europe, Americas, and Asia-Pacific through distributor and co-brand partnerships.'
+    title: 'Tanúsítás és globális növekedés'
+    body: 'ISO 9001 tanúsítást értünk el. 14 K+F-mérnövre és 200+ munkásra bővültünk. Termékeink forgalmazói és közös márkás partnerségeken keresztül elértek ügyfelekhez Európában, Amerikában és az Ázsia-csendes-óceáni régióban.'
   - year: '2024'
-    title: 'Innovation & Design Studio'
-    body: 'Launched full-service design and innovation studio for custom co-brand projects, from concept to production. Strengthened professional marine applications including rescue, commercial, and government contracts.'
+    title: 'Innovációs és tervezőstúdió'
+    body: 'Teljes körű tervezési és innovációs stúdiót indítottunk egyedi közös márkás projektekhez, a koncepciótól a gyártásig. Megszilárdítottuk a professzionális tengeri alkalmazásokat, beleértve a mentési, kereskedelmi és kormányzati szerződéseket.'
   - year: '2026'
-    title: 'Building The Future Of Water Exploration'
-    body: "Today, OLagoon continues to develop pool systems and accessories — connecting people and organizations with the world's waters. 50+ countries served, 15,000+ units annual capacity."
+    title: 'A vízi felfedezés jövőjének építése'
+    body: 'Ma az OLagoon tovább fejleszti a medencerendszereket és kiegészítőket — embereket és szervezeteket kapcsolva össze a világ vizeivel. 50+ kiszolgált ország, 15 000+ egység éves kapacitás.'
 
 content_founding:
-  tagline: The Beginning
-  title: 'Born on the Waterfront'
-  subtitle: 'OLagoon started in a Qingdao workshop in 2012 with one pool and a vision: to build inflatable pools that could handle real family use, season after season.'
+  tagline: A kezdet
+  title: 'A vízparton születtünk'
+  subtitle: 'Az OLagoon 2012-ben egy qingdaói műhelyben indult egy medencével és egy vízióval: olyan felfújható medencéket építeni, amelyek helytállnak a valódi családi használatban, szezonról szezonra.'
   paragraphs:
-    - 'In 2012, our founders saw a gap in the market — most inflatable watercraft were either affordable but unreliable, or high-quality but prohibitively expensive. They believed there was room for a manufacturer that delivered both quality and value.'
-    - 'The first hull was built by hand, tested in local waters, and refined based on real feedback from fishermen and small commercial operators. That feedback loop — build, test, listen, improve — remains at the core of our engineering philosophy today.'
-    - 'By 2015, word had spread beyond Qingdao. International distributors began requesting samples. What started as a local workshop was becoming a global supplier.'
+    - '2012-ben alapítóink rést láttak a piacon — a legtöbb felfújható vízijármű vagy megfizethető, de megbízhatatlan, vagy kiváló minőségű, de megfizethetetlenül drága volt. Hittek benne, hogy van helye egy olyan gyártónak, amely minőséget és értéket egyszerre szállít.'
+    - 'Az első testet kézzel építették, a helyi vizekben tesztelték, és a halászoktól és kis kereskedelmi üzemeltetőktől kapott valódi visszajelzések alapján finomították. Ez a visszacsatolási kör — építés, tesztelés, figyelés, fejlesztés — ma is mérnöki filozófiánk magja.'
+    - '2015-re a hír Qingdaón túlra is eljutott. Nemzetközi forgalmazók kezdtek mintákat kérni. Ami helyi műhelyként indult, globális beszállítóvá vált.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-    alt: OLagoon early production workshop and manufacturing
+    alt: OLagoon korai gyártóműhely és gyártás
 
 content_growth:
-  tagline: Growth & Innovation
-  title: 'From Workshop to 12,000 m² Facility'
-  subtitle: 'Continuous investment in people, equipment, and process has transformed OLagoon into a modern pool manufacturing facility.'
+  tagline: Növekedés és innováció
+  title: 'A műhelytől a 12 000 m²-es létesítményig'
+  subtitle: 'A folyamatos befektetés emberekbe, felszerelésbe és folyamatokba modern medencegyártó létesítménnyé formálta az OLagoont.'
   paragraphs:
-    - 'As demand grew, so did our facility. We expanded from a small workshop to a 12,000 m² factory with dedicated production lines for pools and accessories.'
-    - 'We invested in CNC cutting machines, high-frequency welding equipment, drop stitch production lines, and comprehensive testing rigs — allowing us to control every aspect of production quality.'
-    - 'Today, our team of 200+ includes design engineers, material scientists, quality control specialists, and skilled craftspeople — many of whom have been with OLagoon since the early days.'
+    - 'Ahogy a kereslet nőtt, a létesítményünk is. Egy kis műhelyből 12 000 m²-es gyárrá bővültünk dedikált gyártósorokkal a medencékhez és kiegészítőkhöz.'
+    - 'CNC-vágógépekbe, nagyfrekvenciás hegesztőberendezésekbe, drop-stitch gyártósorokba és átfogó tesztberendezésekbe fektettünk — lehetővé téve a gyártási minőség minden aspektusának irányítását.'
+    - 'Ma 200+ fős csapatunk tervezőmérnökökből, anyagtudósokból, minőség-ellenőrzési szakemberekből és képzett kézművesekből áll — közülük sokan az OLagoonnal vannak a korai napok óta.'
 
 philosophy:
-  tagline: 'Brand Philosophy'
-  title: 'Engineering Freedom On Water'
-  body: 'Freedom on water is not only about movement. It represents discovering new places, creating outdoor experiences, connecting people with nature, and enabling professional missions. Engineering makes that freedom possible.'
+  tagline: 'Márkafilozófia'
+  title: 'A vízi szabadság mérnöki megvalósítása'
+  body: 'A vízi szabadság nem csak a mozgásról szól. Új helyek felfedezését, szabadtéri élmények megteremtését, az emberek és a természet összekapcsolását és professzionális küldetések lehetővé tételét jelenti. A mérnöki munka teszi lehetővé ezt a szabadságot.'
   pillars:
-    - title: 'Reliability First'
-      body: 'Water environments demand trust. OLagoon products are designed around stability, durability, safety, and consistent performance.'
-    - title: 'Human-Centered Design'
-      body: 'Products should serve people, not technology. Every design decision begins with understanding how people use our pools, where they use them, and what challenges they face.'
-    - title: 'Accessible Exploration'
-      body: 'Water should not belong only to experts. OLagoon creates equipment that allows more people to safely experience rivers, lakes, oceans, and coastal environments.'
-    - title: 'Continuous Innovation'
-      body: 'Innovation is not only creating new products. It is improving every detail — materials, structures, manufacturing, and user experience.'
+    - title: 'A megbízhatóság az első'
+      body: 'A vizes környezet bizalmat követel. Az OLagoon termékek a stabilitás, tartósság, biztonság és következetes teljesítmény köré tervezettek.'
+    - title: 'Emberközpontú tervezés'
+      body: 'A termékek az embereket szolgálják, nem a technológiát. Minden tervezési döntés azzal indul, hogy megértjük, hogyan használják az emberek a medencéinket, hol használják, és milyen kihívásokkal néznek szembe.'
+    - title: 'Elérhető felfedezés'
+      body: 'A víz nem csak a szakértőkhez tartozhat. Az OLagoon olyan felszerelést készít, amely több embernek teszi lehetővé a folyók, tavak, óceánok és parti környezetek biztonságos megélését.'
+    - title: 'Folyamatos innováció'
+      body: 'Az innováció nem csak új termékek létrehozása. Minden részlet javítása — anyagok, szerkezetek, gyártás és felhasználói élmény.'
 
 engineeringDna:
-  tagline: 'Engineering DNA'
-  title: 'How OLagoon Creates Products'
+  tagline: 'Mérnöki DNS'
+  title: 'Hogyan készít termékeket az OLagoon'
   areas:
-    - title: 'Material Science'
-      body: 'OLagoon focuses on selecting appropriate materials for different pool environments and climates. Key considerations include abrasion resistance, UV resistance, pressure stability, and long-term durability.'
-      items: ['Abrasion Resistance', 'UV Resistance', 'Pressure Stability', 'Long-Term Durability']
-    - title: 'Structural Engineering'
-      body: 'Inflatable pools require precise balance between rigidity, weight, portability, and stability. OLagoon engineering focuses on optimizing these factors through drop-stitch core technology and advanced seam construction.'
-      items: ['Rigidity', 'Weight Optimization', 'Portability', 'Stability']
-    - title: 'Manufacturing Precision'
-      body: 'Every product goes through controlled processes: material preparation, precision cutting, welding and bonding, assembly, quality inspection, and performance verification.'
-      items: ['Material Prep', 'Precision Cutting', 'Welding & Bonding', 'Assembly & QC']
-    - title: 'User Scenario Engineering'
-      body: 'Products are developed around real applications — recreation, adventure, and professional use — ensuring each design meets the specific demands of its intended environment.'
-      items: ['Recreation', 'Adventure', 'Professional', 'Commercial']
+    - title: 'Anyagtudomány'
+      body: 'Az OLagoon a megfelelő anyagok kiválasztására összpontosít a különböző medencekörnyezetekhez és éghajlatokhoz. A fő szempontok: kopásállóság, UV-állóság, nyomásstabilitás és hosszú távú tartósság.'
+      items: ['Kopásállóság', 'UV-állóság', 'Nyomásstabilitás', 'Hosszú távú tartósság']
+    - title: 'Szerkezeti mérnökség'
+      body: 'A felfújható medencék a merevség, a súly, a hordozhatóság és a stabilitás pontos egyensúlyát igénylik. Az OLagoon mérnöksége ezeknek a tényezőknek az optimalizálására összpontosít drop-stitch magtechnológiával és fejlett varratszerkezettel.'
+      items: ['Merevség', 'Súlyoptimalizálás', 'Hordozhatóság', 'Stabilitás']
+    - title: 'Gyártási precizitás'
+      body: 'Minden termék szabályozott folyamatokon megy át: anyagelőkészítés, precíz vágás, hegesztés és kötés, összeszerelés, minőség-ellenőrzés és teljesítmény-ellenőrzés.'
+      items: ['Anyagelőkészítés', 'Precíz vágás', 'Hegesztés és kötés', 'Összeszerelés és QC']
+    - title: 'Felhasználási forgatókönyv-mérnökség'
+      body: 'A termékek valós alkalmazások köré fejlesztettek — kikapcsolódás, kaland és professzionális használat — biztosítva, hogy minden terv megfeleljen a szánt környezet konkrét követelményeinek.'
+      items: ['Kikapcsolódás', 'Kaland', 'Professzionális', 'Kereskedelmi']
 
 trustSignals:
-  tagline: 'Trust Signals'
-  title: 'Why OLagoon Is A Reliable Partner'
+  tagline: 'Bizalmi jelzések'
+  title: 'Miért megbízható partner az OLagoon'
   manufacturing:
-    title: 'Manufacturing Capability'
-    body: '12,000 m² production facility with 200+ skilled workers and 14+ R&D engineers. ISO 9001 certified quality management system. Annual output of 15,000+ pool units serving 50+ countries.'
+    title: 'Gyártási képesség'
+    body: '12 000 m²-es gyártólétesítmény 200+ képzett munkással és 14+ K+F-mérnökkel. ISO 9001 tanúsítású minőségirányítási rendszer. 15 000+ medenceegység éves kibocsátás, 50+ ország kiszolgálásával.'
     stats:
-      - label: 'Facility Size'
-        value: '12,000 m²'
-      - label: 'Workforce'
+      - label: 'Létesítmény mérete'
+        value: '12 000 m²'
+      - label: 'Munkaerő'
         value: '200+'
-      - label: 'R&D Engineers'
+      - label: 'K+F-mérnökök'
         value: '14+'
-      - label: 'Annual Capacity'
-        value: '15,000+'
+      - label: 'Éves kapacitás'
+        value: '15 000+'
   quality:
-    title: 'Quality Commitment'
-    body: 'From material inspection to final testing, OLagoon maintains systematic quality processes to deliver dependable pool products. Every unit undergoes pressure testing, seam inspection, and performance verification before shipping.'
+    title: 'Minőségi elkötelezettség'
+    body: 'Az anyagellenőrzéstől a végtesztelésig az OLagoon szisztematikus minőségi folyamatokat tart fenn megbízható medencetermékek szállításához. Minden egység nyomáspróbán, varratellenőrzésen és teljesítmény-ellenőrzésen esik át szállítás előtt.'
     items:
-      - 'CE Certified — All products meet European safety standards'
-      - 'ISO 9001:2015 — Quality management system certified'
-      - 'UKCA Marked — UK market conformity'
-      - 'FCC Compliant — US electronic component compliance'
+      - 'CE-tanúsítás — Minden termék megfelel az európai biztonsági szabványoknak'
+      - 'ISO 9001:2015 — Tanúsított minőségirányítási rendszer'
+      - 'UKCA-jelölés — Egyesült Királysági piaci megfelelés'
+      - 'FCC-megfelelés — Amerikai elektronikus alkatrész-megfelelés'
   global:
-    title: 'Global Presence'
-    body: 'OLagoon serves customers across multiple global markets, supporting distributors, outdoor brands, and commercial pool buyers in 50+ countries across Europe, Asia-Pacific, Americas, Middle East, and Africa.'
+    title: 'Globális jelenlét'
+    body: 'Az OLagoon több globális piacon kiszolgál ügyfeleket, támogatva forgalmazókat, outdoor márkákat és kereskedelmi medencevásárlókat 50+ országban Európában, az Ázsia-csendes-óceáni régióban, Amerikában, a Közel-Keleten és Afrikában.'
 
 comparison:
-  tagline: 'Brand Positioning'
-  title: 'OLagoon in the Market'
-  position: 'Engineering-focused pool brand combining inflatable manufacturing expertise with co-branded collections, custom solutions, and deep manufacturing experience.'
+  tagline: 'Márkapozicionálás'
+  title: 'Az OLagoon a piacon'
+  position: 'Mérnöki fókuszú medencemárka, amely ötvözi a felfújható gyártási szakértelmet közös márkás kollekciókkal, egyedi megoldásokkal és mély gyártási tapasztalattal.'
   strengths:
-    - 'Inflatable pool engineering expertise'
-    - 'Full co-brand and private-label capability'
-    - 'Custom product development and design'
-    - '12,000 m² ISO 9001 certified production facility'
+    - 'Felfújható medence-mérnöki szakértelem'
+    - 'Teljes közös márka és saját márka képesség'
+    - 'Egyedi termékfejlesztés és tervezés'
+    - '12 000 m²-es ISO 9001 tanúsítású gyártólétesítmény'
   bestFor:
-    - 'Outdoor recreation users seeking reliable inflatable pools'
-    - 'Resort and commercial operators requiring commercial-grade pool equipment'
-    - 'Brand partners seeking co-branded collections'
-    - 'Professional rescue and training organizations'
+    - 'Szabadtéri kikapcsolódást kereső felhasználók, akik megbízható felfújható medencéket keresnek'
+    - 'Üdülő- és kereskedelmi üzemeltetők, akik kereskedelmi minőségű medencefelszerelést igényelnek'
+    - 'Márkapartnerek, akik közös márkás kollekciókat keresnek'
+    - 'Professzionális mentési és képzési szervezetek'
 
 cta:
-  title: 'Ready to partner with a manufacturer<br />that cares about quality?'
-  subtitle: 'Contact our team to discuss your co-brand or private-label project — no minimum order pressure, just honest advice.'
+  title: 'Készen áll egy olyan gyártóval partnerközösségre lépni,<br />akinek számít a minőség?'
+  subtitle: 'Vegye fel a kapcsolatot csapatunkkal, hogy megbeszéljék közös márkás vagy saját márkás projektjét — minimális rendelési nyomás nélkül, csak őszinte tanáccsal.'
   actions:
     - variant: primary
-      text: Start a conversation
+      text: Kezdjen egy beszélgetést
       href: /contact/
-    - text: Explore our products
+    - text: Fedezze fel termékeinket
       href: /products/

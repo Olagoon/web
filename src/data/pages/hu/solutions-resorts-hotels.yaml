@@ -1,116 +1,116 @@
 meta:
-  title: 'Resort & Hotel Pool Supplier | Resort Pool Programs | {SITE}'
-  description: 'Resort pool supplier for hotels and resorts worldwide. Commercial-grade drop-stitch pool packages, custom branding, staff training, and guest-ready installation in a single day.'
+  title: 'Üdülő- és szállodai medencebeszállító | Üdülői medenceprogramok | {SITE}'
+  description: 'Üdülői medencebeszállító szállodáknak és üdülőknek világszerte. Kereskedelmi minőségű drop-stitch medencecsomagok, egyedi branding, munkatárs-képzés és egyetlen nap alatti, vendégképes telepítés.'
 
 hero:
-  tagline: Resorts & Hotels
-  title: 'Turn Your Lawn Into a Guest Magnet<br />With Premium Pool Programs'
-  subtitle: 'OLagoon equips resorts worldwide with commercial-grade drop-stitch pools — from 2-pool boutique packages to 6+ pool flagship programs. Custom branding, staff training, and replacement parts included.'
+  tagline: Üdülők és szállodák
+  title: 'Alakítsa pázsitját vendégmágnessé<br />prémium medenceprogramokkal'
+  subtitle: 'Az OLagoon világszerte ellát üdülőket kereskedelmi minőségű drop-stitch medencékkel — a 2 medencés butikcsomagoktól a 6+ medencés zászlóshajó programokig. Egyedi branding, munkatárs-képzés és pótalkatrészek benne foglalva.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Resort guests enjoying a drop-stitch pool on the lawn
+    alt: Üdülővendégek élvezik a drop-stitch medencét a pázsiton
 
 roi_section:
-  title: 'The Resort Pool Amenity Model'
-  subtitle: 'How resorts add guest-ready pool experiences in a single season — without permanent construction.'
+  title: 'Az üdülői medence-kényeztető modell'
+  subtitle: 'Hogyan adnak hozzá az üdülők vendégképes medenceélményeket egyetlen szezon alatt — állandó építkezés nélkül.'
   metrics:
-    - metric: '1 Day'
-      label: Installation Time
-      detail: A complete pool zone set up in a day — no construction; permits vary by jurisdiction
-    - metric: '90% Less'
-      label: vs In-Ground Construction
-      detail: Typical investment compared with a permanent pool build
+    - metric: '1 nap'
+      label: Telepítési idő
+      detail: Egy teljes medencezóna egy nap alatt felállítva — építés nélkül; az engedélyek jogszabályonként változnak
+    - metric: '90%-kal kevesebb'
+      label: A beépített medencéhez képest
+      detail: Tipikus befektetés egy állandó medenceépítéssel összevetve
     - metric: '20 cm'
-      label: Sit-On Walls
-      detail: Shallow, supervision-friendly water depth for families
-    - metric: '48h'
-      label: Parts Dispatch
-      detail: Replacement parts shipped worldwide within 48 hours
+      label: Ülőfalak
+      detail: Sekély, felügyeletbarát vízmélység családoknak
+    - metric: '48 ó'
+      label: Alkatrészkiadás
+      detail: Pótalkatrészek 48 órán belül világszerte kiszállítva
 
 packages:
-  title: Resort Package System
-  subtitle: 'Choose the package that fits your guest capacity and season length. All packages include a 2-year warranty and CE certification.'
+  title: Üdülői csomagrendszer
+  subtitle: 'Válassza a vendégkapacitásához és szezonhosszához illő csomagot. Minden csomag 2 éves garanciát és CE-tanúsítást tartalmaz.'
   items:
-    - name: Starter Package
-      tagline: 'For boutique resorts and cabin parks'
+    - name: Kezdő csomag
+      tagline: 'Butiküdülőknek és kunyhóparkoknak'
       features:
-        - '2 pools (Family Oasis 3 m × 2 m)'
-        - '2 sand-filter pump systems'
-        - 'Thermal covers + ground mats'
-        - 'Entry steps for easy access'
-        - 'Custom logo print on every pool'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $30K–$45K per season'
-      cta_text: 'Get Starter Package'
-    - name: Premium Package
-      tagline: 'For family resorts, 50-100 guests/day'
+        - '2 medence (Family Oasis 3 m × 2 m)'
+        - '2 homokszűrős szivattyúrendszer'
+        - 'Hőszigetelt fedők + talajmatracok'
+        - 'Belépőlépcsők a könnyű hozzáféréshez'
+        - 'Egyedi logónyomtatás minden medencén'
+        - '2 éves garancia + CE-tanúsítvány'
+      revenue: 'Teljes program 30-45 ezer $-tól szezononként'
+      cta_text: 'Kezdő csomag kérése'
+    - name: Prémium csomag
+      tagline: 'Családi üdülőknek, napi 50-100 vendég'
       features:
-        - '4 pools (Family Oasis + Grand Lagoon flagship)'
-        - '4 sand-filter pump systems'
-        - 'Complete accessory sets (covers, mats, steps)'
-        - 'Full custom branding on every pool'
-        - 'Staff training session (online)'
-        - '48-hour replacement parts dispatch'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $45K–$70K per season'
+        - '4 medence (Family Oasis + Grand Lagoon zászlóshajó)'
+        - '4 homokszűrős szivattyúrendszer'
+        - 'Teljes kiegészítőkészletek (fedők, matracok, lépcsők)'
+        - 'Teljes egyedi branding minden medencén'
+        - 'Munkatárs-képzés (online)'
+        - '48 órás pótalkatrész-kiadás'
+        - '2 éves garancia + CE-tanúsítvány'
+      revenue: 'Teljes program 45-70 ezer $-tól szezononként'
       popular: true
-      cta_text: 'Get Premium Package'
-    - name: Flagship Package
-      tagline: 'For large resorts & resort groups'
+      cta_text: 'Prémium csomag kérése'
+    - name: Zászlóshajó csomag
+      tagline: 'Nagy üdülőknek és üdülőcsoportoknak'
       features:
-        - '6+ pools including the Grand Lagoon flagship'
-        - 'Complete accessory sets (pumps, covers, mats, steps)'
-        - 'On-site staff training (2 days)'
-        - 'Dedicated account manager'
-        - 'Priority replacement parts (24h dispatch)'
-        - 'Full custom branding across the fleet'
-        - 'Marketing photo & video package'
-        - '2-year warranty + CE certified'
-      revenue: 'Custom programs from $70K per season'
-      cta_text: 'Get Flagship Package'
+        - '6+ medence a Grand Lagoon zászlóshajóval'
+        - 'Teljes kiegészítőkészletek (szivattyúk, fedők, matracok, lépcsők)'
+        - 'Helyszíni munkatárs-képzés (2 nap)'
+        - 'Dedikált ügyfélkezelő'
+        - 'Elsőbbségi pótalkatrészek (24 órás kiadás)'
+        - 'Teljes egyedi branding az egész flottán'
+        - 'Marketingfotó- és videócsomag'
+        - '2 éves garancia + CE-tanúsítvány'
+      revenue: 'Egyedi programok 70 ezer $-tól szezononként'
+      cta_text: 'Zászlóshajó csomag kérése'
 
 case_study:
-  quote: 'Two pools, one morning of setup, zero construction permits. By the first weekend our lawn had become the most photographed spot at the resort.'
-  author: 'General Manager'
-  location: 'Lakeside family resort, Minnesota, USA'
+  quote: 'Két medence, egy reggeli telepítés, nulla építési engedély. Az első hétvégére a pázsitunk lett az üdülő legfotózottabb pontja.'
+  author: 'Általános igazgató'
+  location: 'Tóparti családi üdülő, Minnesota, USA'
   results:
-    - label: 'Setup Time'
-      value: '1 Morning'
-    - label: 'Investment vs In-Ground'
+    - label: 'Telepítési idő'
+      value: '1 reggel'
+    - label: 'Befektetés a beépítetthez képest'
       value: '-90%'
-    - label: 'Warranty'
-      value: '2 Years'
+    - label: 'Garancia'
+      value: '2 év'
 
 features:
-  title: Why Resorts Choose OLagoon
-  subtitle: 'Commercial-grade durability, global logistics, and a partner who understands hospitality.'
+  title: Miért választják az üdülők az OLagoont
+  subtitle: 'Kereskedelmi minőségű tartósság, globális logisztika és a vendéglátást értő partner.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Every pool is cycle-tested to survive season after season of daily guest use.'
+    - title: '500+ bérlési ciklus'
+      description: 'Minden medence ciklustesztelve, hogy szezonról szezonra túlélje a napi vendéghasználatot.'
       icon: 'tabler:shield-check'
-    - title: '48h Parts Dispatch'
-      description: 'Replacement parts shipped within 48 hours — your guest experience never waits.'
+    - title: '48 órás alkatrészkiadás'
+      description: 'Pótalkatrészek 48 órán belül kiszállítva — a vendégélménye sosem vár.'
       icon: 'tabler:truck-delivery'
-    - title: 'Custom Branding'
-      description: 'Match your resort identity with custom colors and logo on every pool.'
+    - title: 'Egyedi branding'
+      description: 'Illessze üdülője identitását egyedi színekkel és logóval minden medencén.'
       icon: 'tabler:palette'
-    - title: 'Staff Training'
-      description: 'Online and on-site training on setup, water care, and supervision for your activities team.'
+    - title: 'Munkatárs-képzés'
+      description: 'Online és helyszíni képzés a felállításról, vízgondozásról és felügyeletről aktivitási csapatának.'
       icon: 'tabler:school'
-    - title: 'Global Logistics'
-      description: 'Shipping to 50+ countries with consolidated freight options.'
+    - title: 'Globális logisztika'
+      description: 'Szállítás 50+ országba konszolidált fuvarlehetőségekkel.'
       icon: 'tabler:world'
-    - title: 'CE Certified'
-      description: 'Every pool CE-marked, REACH-compliant, and built in an ISO 9001:2015 factory.'
+    - title: 'CE-tanúsítvány'
+      description: 'Minden medence CE-jelöléssel, REACH-megfeleléssel, ISO 9001:2015 gyárban készülve.'
       icon: 'tabler:certificate'
 
 cta:
-  title: 'Ready to turn your lawn into a guest magnet?'
-  subtitle: 'Get your resort package quote or download our complete resort catalog.'
+  title: 'Készen áll, hogy pázsitját vendégmágnessé alakítsa?'
+  subtitle: 'Kérjen üdülői csomagajánlatot vagy töltse le teljes üdülői katalógusunkat.'
   actions:
-    - text: 'Get Resort Package'
+    - text: 'Üdülői csomag kérése'
       href: '/contact/?package=resort'
       variant: 'primary'
-    - text: 'Download Resort Catalog'
+    - text: 'Üdülői katalógus letöltése'
       href: '/resources/download-catalog/'
       variant: 'secondary'

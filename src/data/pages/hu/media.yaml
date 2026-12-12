@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Médiaközpont — Sajtó és OLagoon anyagok | {SITE}'
+  description: 'Az OLagoon médiaközpont: sajtóközlemények, márkaanyagok és források felfújható medencéket gyártó cégünktől.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'OLagoon sajtó'
+    - 'medencegyártó média'
+    - 'felfújható medence sajtócsomag'
+    - 'medencecéges hírek'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: Anyagok
+  title: Médiaközpont
+  subtitle: Töltsön le márkaanyagokat, termékfotókat, katalógusokat és videókat
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: Termékfotók
+    desc: Nagy felbontású termékfotók webes, nyomdai és kiskereskedelmi használatra.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - Medencegaléria
+      - Drop-stitch medencegaléria
+      - Felfújható medencegaléria
+      - Kiegészítők és biztonsági felszerelés
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: Logó és márka csomag
+    desc: Hivatalos OLagoon logófájlok, színpaletta, tipográfia és márkaútmutatók.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - Elsődleges logó (PNG/SVG/EPS)
+      - Ikonjel
+      - Színpaletta
+      - Tipográfiai specifikációk
+      - Márkaútmutató PDF
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: PDF katalógusok
+    desc: Termékkatalógusok, műszaki adatlapok és technikai dokumentációk letöltéshez.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - 2026-os termékkatalógus
+      - OEM/ODM képességismertető
+      - Medencesorozat-brossúra
+      - Műszaki specifikációk
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: Videók
+    desc: Termékbemutatók, gyárlátogatások, márkafilmek és ügyféltörténetek.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - Termékbemutatók
+      - Gyárlátogatás
+      - Márkafilm
+      - Ügyféltörténetek
+      - Használati útmutatók
 
-request_access: Request access →
+request_access: Hozzáférés kérése →
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: Segíthetünk megtalálni az anyagokat?
+  desc: Vegye fel a kapcsolatot márka csapatunkkal egyedi anyagkérések, médiapartnerségek vagy sajtómegkeresések ügyében.
   links:
-    - label: Visit our factory
+    - label: Látogasson el a gyárunkba
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: Tekintse meg 12 000 m²-es gyártólétesítményünket
+    - label: Márkaútmutatók
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: Ismerje meg az OLagoon márkát
+    - label: Legyen a partnerünk
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: OEM, ODM és disztribúciós megkeresések

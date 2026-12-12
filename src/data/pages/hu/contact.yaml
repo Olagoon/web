@@ -1,146 +1,146 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'Kapcsolat — Partnerségi és termékérdeklődések | {SITE}'
+  description: 'Vegye fel a kapcsolatot az OLagoonnal partnerségi, közös márkás és saját márkás érdeklődésekhez vagy professzionális flottákhoz. Felfújható medencemárka, 2 munkanapon belül válaszolunk.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'medence forgalmazói ajánlat'
+    - 'professzionális medence beszállító'
+    - 'kapcsolat medencegyártóval'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: Kapcsolat
+  title: VEGYE FEL VELÜNK A KAPCSOLATOT
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: Küldjön üzenetet
+  subtitle: Ajánlatkéréshez, műszaki kérdésekhez vagy partnerségi megkeresésekhez írjon nekünk. Egy munkanapon belül válaszolunk.
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: Érdeklődés elküldése → Ajánlat kérése
+  success_message: Köszönjük! Üzenete megérkezett a postaládánkba. Egy munkanapon belül válaszolunk.
+  error_message: Hiba történt az üzenet küldése közben. Kérjük, próbálja újra, vagy írjon nekünk közvetlenül.
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'Levélszemét elleni védelem: kérjük, oldja meg a következőt'
   fields:
     - name: country
-      label: Country
+      label: Ország
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: Becsült rendelési mennyiség
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: Válassza ki a becsült mennyiséget...
         - value: sample
-          label: Samples / Prototypes only
+          label: Csak minták / prototípusok
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 egység (minták / próba)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 egység
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 egység
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ egység (mennyiségi árazás)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: Szüksége van testreszabásra?
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: Válassza ki a testreszabás típusát...
         - value: none
-          label: Standard product (no customization)
+          label: Standard termék (testreszabás nélkül)
         - value: logo
-          label: Custom Logo / Branding only
+          label: Csak egyedi logó / márkajelzés
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: Teljes közös márka (méret, szín, grafika, csomagolás)
         - value: consultation
-          label: Not sure — need consultation
+          label: Nem biztos benne — konzultációra van szüksége
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: Érdeklődésre jogosult termékkategóriák
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: Válasszon termékkategóriát...
         - value: all
-          label: All products / Full catalog
+          label: Minden termék / teljes katalógus
         - value: pool
-          label: pools / inflatable pool
+          label: Medencék / felfújható medence
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: Medence-kiegészítők és alkatrészek
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: Kiegészítők (szivattyúk, evezők, táskák)
       step: 1
     - name: firstName
-      label: First Name
+      label: Keresztnév
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: Vezetéknév
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: Cégnév
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: E-mail-cím
       row: 3
       type: email
       step: 2
     - name: tel
-      label: TEL
+      label: Telefonszám
       row: 3
       type: tel
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: Cím
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: Irányítószám
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: Tárgy
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: Üzenet
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: Egyéb módok az elérésünkhöz
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: Értékesítési megkeresések
+      description: Ajánlatok, konfigurációk, kereskedői jelentkezések és nagy tételű rendelések.
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: Műszaki támogatás
+      description: Garancia, javítások, alkatrészek és üzemeltetési kérdések.
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: Sajtó és partnerségek
+      description: Média csomagok, szponzoráció és iparági együttműködés.
       icon: tabler:news
-    - title: Phone
+    - title: Telefon
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: E-mail
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
+    - title: Székhely
       description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
+  title: Elhelyezkedésünk
+  subtitle: Látogasson el hozzánk a székhelyünkre
   address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
   zoom: 15

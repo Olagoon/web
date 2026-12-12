@@ -1,175 +1,175 @@
 meta:
-  title: 'Academy — Pool Care Guides & Learning Center | {SITE}'
-  description: 'OLagoon Academy: drop-stitch pool guides, setup tutorials, water care, safety essentials, and materials knowledge for pool owners and professionals.'
+  title: 'Akadémia — Medenceápolási útmutatók és tudásközpont | {SITE}'
+  description: 'OLagoon Akadémia: drop-stitch medence útmutatók, beállítási oktatóanyagok, vízápolás, biztonsági alapismeretek és anyagismeretek medencetulajdonosoknak és szakembereknek.'
   keywords:
-    - 'drop stitch pool guide'
-    - 'inflatable pool setup'
-    - 'pool water care'
-    - 'pool safety essentials'
-    - 'pool maintenance'
+    - 'drop stitch medence útmutató'
+    - 'felfújható medence beállítása'
+    - 'medence vízápolás'
+    - 'medencebiztonsági alapismeretek'
+    - 'medencekarbantartás'
 hero:
-  tagline: OLagoon Academy
-  title: Learning Center
-  subtitle: Guides and tutorials for every pool owner — from first setup to water care, safety, and seasonal maintenance
+  tagline: OLagoon Akadémia
+  title: Tudásközpont
+  subtitle: Útmutatók és oktatóanyagok minden medencetulajdonosnak — az első beállítástól a vízápoláson és a biztonságon át a szezonális karbantartásig
 
 categories:
-  - level: Getting Started
+  - level: Kezdőknek
     color: from-green-500 to-emerald-600
     badge: bg-green-100 text-green-700
     guides:
-      - title: Choosing Your Pool
-        desc: Size, capacity, and placement — how to pick the right drop-stitch pool for your backyard and family.
+      - title: Medenceválasztás
+        desc: Méret, kapacitás és elhelyezés — hogyan válassza ki a megfelelő drop-stitch medencét a kertjébe és családjába.
         slug: choosing-a-drop-stitch-pool
-      - title: First Setup
-        desc: Unbox, inflate, fill, and swim — a complete walkthrough of your first pool setup in under 30 minutes.
+      - title: Első beállítás
+        desc: Kicsomagolás, felfújás, feltöltés és úszás — az első medencebeállítás teljes bemutatása 30 perc alatt.
         slug: pool-setup-guide
-      - title: Pool Safety Essentials
-        desc: Supervision rules, entry and exit practice, barrier placement, and everyday water safety habits.
+      - title: Medencebiztonsági alapismeretek
+        desc: Felügyeleti szabályok, belépési és kilépési gyakorlat, korlátok elhelyezése és a mindennapos vízbiztonsági szokások.
         slug: pool-safety-essentials
-  - level: Water Care
+  - level: Vízápolás
     color: from-blue-500 to-indigo-600
     badge: bg-blue-100 text-blue-700
     guides:
-      - title: Water Care Basics
-        desc: Filtration schedules, sanitizer levels, and testing routines for clear, healthy pool water all season.
+      - title: Vízápolási alapok
+        desc: Szűrési menetrendek, fertőtlenítőszer-szintek és tesztelési rutinok a tiszta, egészséges medencevízhez egész szezonban.
         slug: pool-water-care
-      - title: Filtration & Circulation
-        desc: How your sand filter pump works, when to backwash, and how to keep water circulating efficiently.
+      - title: Szűrés és keringtetés
+        desc: Hogyan működik a homokszűrő szivattyú, mikor kell visszamosni, és hogyan tartsa a vizet hatékonyan keringésben.
         slug: pool-water-care
-      - title: Preventing Algae & Cloudiness
-        desc: Troubleshooting green or cloudy water — causes, quick fixes, and prevention routines.
+      - title: Algák és zavaros víz megelőzése
+        desc: Zöld vagy zavaros víz hibaelhárítása — okok, gyors megoldások és megelőzési rutinok.
         slug: pool-water-care
-  - level: Technology
+  - level: Technológia
     color: from-purple-500 to-violet-600
     badge: bg-purple-100 text-purple-700
     guides:
-      - title: Drop-Stitch Engineering
-        desc: How thousands of internal threads turn flexible PVC into a rigid, high-pressure pool structure.
+      - title: Drop-stitch mérnökség
+        desc: Hogyan alakítják több ezer belső szál a hajlékony PVC-t merev, nagynyomású medenceszerkezetté.
         slug: drop-stitch-pool-engineering
-      - title: Inflatable vs Rigid Pools
-        desc: Cost, setup, storage, durability, and feel — a complete comparison for backyard buyers.
+      - title: Felfújható vagy merev medencék
+        desc: Költség, beállítás, tárolás, tartósság és érzet — teljes összehasonlítás kerti vevőknek.
         slug: inflatable-pool-vs-rigid-pool
-      - title: Materials Deep Dive
-        desc: PVC layers, UV stabilizers, and reinforced seam bands — what makes a drop-stitch pool last a decade.
+      - title: Anyagok mélyreható bemutatása
+        desc: PVC rétegek, UV-stabilizátorok és megerősített varratsávok — mi tart egy drop-stitch medencét egy évtizedig.
         slug: drop-stitch-pool-engineering
-  - level: Maintenance
+  - level: Karbantartás
     color: from-amber-500 to-orange-600
     badge: bg-amber-100 text-amber-700
     guides:
-      - title: Cleaning & Care
-        desc: Surface cleaning, UV protection, seam inspection, and proper drying before every storage.
+      - title: Tisztítás és ápolás
+        desc: Felületi tisztítás, UV-védelem, varratvizsgálat és megfelelő szárítás minden tárolás előtt.
         slug: pool-setup-guide
-      - title: Winter Storage
-        desc: Drain, clean, dry, fold — best practices for storing your pool through the off-season.
+      - title: Téli tárolás
+        desc: Leeresztés, tisztítás, szárítás, összehajtás — bevált gyakorlatok a medence szezonon kívüli tárolásához.
         slug: pool-winter-storage
-      - title: Repairs & Patches
-        desc: Fix small punctures and seam issues with the included PVC repair kit — step by step.
+      - title: Javítások és foltok
+        desc: Kis szúrások és varratproblémák javítása a mellékelt PVC-javítókészlettel — lépésről lépésre.
         slug: pool-setup-guide
 
-knowledge_center_tagline: 'Knowledge Center'
-knowledge_center_title: 'Pool Ownership & Industry Guides'
-knowledge_center_subtitle: 'Expert knowledge and buying guides for pool owners, facilities operators, and retail partners.'
+knowledge_center_tagline: 'Tudásközpont'
+knowledge_center_title: 'Medencetulajdonlási és iparági útmutatók'
+knowledge_center_subtitle: 'Szakértői tudás és vásárlási útmutatók medencetulajdonosoknak, létesítményüzemeltetőknek és kiskereskedelmi partnereknek.'
 
 knowledge_sections:
-  - title: 'Buying Knowledge'
-    tagline: 'Drop-Stitch Pool Guides'
-    desc: 'Everything about drop-stitch pools — sizing, materials, construction, and buying advice for families and commercial buyers.'
+  - title: 'Vásárlási tudás'
+    tagline: 'Drop-Stitch Medence Útmutatók'
+    desc: 'Minden a drop-stitch medencékről — méretezés, anyagok, szerkezet és vásárlási tanácsok családoknak és kereskedelmi vevőknek.'
     guides:
-      - title: 'How to Choose the Right Pool'
-        desc: 'Complete guide to selecting a drop-stitch pool — size, capacity, material, and intended use.'
+      - title: 'Hogyan válassza ki a megfelelő medencét'
+        desc: 'Teljes útmutató a drop-stitch medence kiválasztásához — méret, kapacitás, anyag és tervezett használat.'
         href: '/v2/choosing-a-drop-stitch-pool/'
-      - title: 'Inflatable vs Rigid Pool'
-        desc: 'Inflatable vs rigid pools — cost, setup, storage, durability, and value compared.'
+      - title: 'Felfújható vagy merev medence'
+        desc: 'Felfújható és merev medencék — költség, beállítás, tárolás, tartósság és érték összehasonlítva.'
         href: '/v2/inflatable-pool-vs-rigid-pool/'
       - title: 'Compact Plunge vs Family vs Grand Lagoon'
-        desc: 'The three OLagoon pool sizes compared — footprint, capacity, and ideal backyard.'
+        desc: 'A három OLagoon medenceméret összehasonlítva — helyigény, kapacitás és ideális kert.'
         href: '/products/'
-      - title: 'Drop-Stitch vs Traditional Construction'
-        desc: 'Why drop-stitch cores beat vinyl-tube and frame-pool construction in rigidity and lifespan.'
+      - title: 'Drop-Stitch vagy hagyományos szerkezet'
+        desc: 'Miért többek a drop-stitch magok a vinylcsöves és vázas medenceszerkezeteknél merevségben és élettartamban.'
         href: '/v2/drop-stitch-pool-engineering/'
-  - title: 'Setup & Care Guide'
-    tagline: 'Pool Ownership Knowledge'
-    desc: 'Comprehensive guides on inflatable pool setup, water care, filtration, and maintenance best practices.'
+  - title: 'Beállítási és ápolási útmutató'
+    tagline: 'Medencetulajdonlási tudás'
+    desc: 'Átfogó útmutatók a felfújható medence beállításáról, vízápolásról, szűrésről és karbantartási bevált gyakorlatokról.'
     guides:
-      - title: 'PVC Material Guide'
-        desc: 'The PVC materials used in OLagoon pool construction — layers, coatings, and UV resistance.'
+      - title: 'PVC anyagismertető'
+        desc: 'Az OLagoon medencegyártásban használt PVC anyagok — rétegek, bevonatok és UV-állóság.'
         href: '/learn/materials/'
-      - title: 'How Pools Are Made'
-        desc: 'Manufacturing process — material cutting, drop-stitch bonding, seam welding, pressure testing, and quality control.'
+      - title: 'Hogyan készülnek a medencék'
+        desc: 'Gyártási folyamat — anyagvágás, drop-stitch ragasztás, varrathegesztés, nyomástesztelés és minőségellenőrzés.'
         href: '/learn/inflatable-technology/'
-      - title: 'Water Safety Guide'
-        desc: 'Safety standards, capacity limits, supervision rules, and emergency procedures.'
+      - title: 'Vízbiztonsági útmutató'
+        desc: 'Biztonsági szabványok, kapacitási határok, felügyeleti szabályok és vészhelyzeti eljárások.'
         href: '/learn/water-safety/'
-      - title: 'Seasonal Maintenance'
-        desc: 'Cleaning, water care, and protection routines for a season-long clear pool.'
+      - title: 'Szezonális karbantartás'
+        desc: 'Tisztítási, vízápolási és védelmi rutinok a teljes szezonon át tiszta medencéhez.'
         href: '/v2/pool-water-care/'
-  - title: 'Engineering Knowledge'
-    tagline: 'Technology Hub'
-    desc: 'Technical guides covering pool construction, materials, pressure ratings, and structural testing.'
+  - title: 'Mérnöki tudás'
+    tagline: 'Technológiai központ'
+    desc: 'Műszaki útmutatók a medenceszerkezetről, anyagokról, nyomásosztályozásról és szerkezeti tesztelésről.'
     guides:
-      - title: 'Pool Types Explained'
-        desc: 'Plunge pools, family pools, swim lounges, and custom shapes — learn the differences.'
+      - title: 'Medencetípusok bemutatása'
+        desc: 'Merülőmedencék, családi medencék, úszólounge-ok és egyedi formák — ismerje meg a különbségeket.'
         href: '/products/'
-      - title: 'Drop-Stitch Technology'
-        desc: 'How thousands of internal threads create rigid, high-pressure inflatable structures.'
+      - title: 'Drop-Stitch technológia'
+        desc: 'Hogyan hoznak létre több ezer belső szál merev, nagynyomású felfújható szerkezeteket.'
         href: '/learn/drop-stitch-core/'
-      - title: 'Materials Reference'
-        desc: 'PVC denier ratings, fabric weights, UV resistance, and marine-grade materials explained.'
+      - title: 'Anyagreferencia'
+        desc: ' PVC denier osztályzatok, szövet súlyok, UV-állóság és tengeri minőségű anyagok magyarázata.'
         href: '/learn/materials/'
-      - title: 'Pressure & Rigidity'
-        desc: 'Why 5–6 PSI operating pressure keeps 20 cm walls rock-solid under full load.'
+      - title: 'Nyomás és merevség'
+        desc: 'Miért tartja az 5–6 PSI üzemi nyomás a 20 cm-es falakat kőkeményen teljes terhelés alatt.'
         href: '/learn/inflatable-technology/'
-  - title: 'Safety Knowledge'
-    tagline: 'Water Safety Guides'
-    desc: 'Everything about pool safety — supervision, barriers, first aid, and safe play for all ages.'
+  - title: 'Biztonsági tudás'
+    tagline: 'Vízbiztonsági útmutatók'
+    desc: 'Minden a medencebiztonságról — felügyelet, korlátok, elsősegély és biztonságos játék minden korosztálynak.'
     guides:
-      - title: 'Inflatable vs Rigid Pool Safety'
-        desc: 'Safety trade-offs between inflatable and rigid pools — surfaces, edges, and depth.'
+      - title: 'Felfújható és merev medence biztonsága'
+        desc: 'A felfújható és merev medencék biztonsági kompromisszumai — felületek, élek és mélység.'
         href: '/v2/inflatable-pool-vs-rigid-pool/'
-      - title: 'Dimensions & Capacity Guide'
-        desc: 'How length, width, and wall height affect capacity, stability, and safe occupancy.'
+      - title: 'Méretek és kapacitás útmutató'
+        desc: 'Hogyan befolyásolja a hossz, a szélesség és a fal magassága a kapacitást, a stabilitást és a biztonságos befogadóképességet.'
         href: '/products/'
-      - title: 'Safe Setup & Placement'
-        desc: 'Ground preparation, drainage, and placement rules for a safe pool area.'
+      - title: 'Biztonságos beállítás és elhelyezés'
+        desc: 'Talaj-előkészítés, vízelvezetés és elhelyezési szabályok egy biztonságos medenceövezethez.'
         href: '/v2/pool-setup-guide/'
-      - title: 'Choosing Your First Pool'
-        desc: "Beginner's guide to selecting the right drop-stitch pool for your space, budget, and family."
+      - title: 'Az első medence kiválasztása'
+        desc: 'Kezdők útmutatója a megfelelő drop-stitch medence kiválasztásához a helyéhez, költségvetéséhez és családjához.'
         href: '/v2/choosing-a-drop-stitch-pool/'
-  - title: 'Rental & Programs Guide'
-    tagline: 'Fleet Management for Rental Businesses'
-    desc: 'Guides on running pool rental and community pool programs for holiday parks, camps, and activity centers.'
+  - title: 'Bérlési és programútitmutató'
+    tagline: 'Flottakezelés bérlési vállalkozásoknak'
+    desc: 'Útmutatók medencébérlési és közösségi medenceprogramok működtetéséhez üdülőparkoknak, táboroknak és sportközpontoknak.'
     guides:
-      - title: 'Building Your Rental Fleet'
-        desc: 'How to choose pools for a rental operation — durability, sizing, and ROI considerations.'
+      - title: 'Bérlési flotta felépítése'
+        desc: 'Hogyan válasszon medencéket egy bérlési üzletághoz — tartóssági, méretezési és megtérülési szempontok.'
         href: '/solutions/rental-operators/'
-      - title: 'Fleet Maintenance Guide'
-        desc: 'Essential maintenance practices to maximize pool lifespan and minimize downtime across a fleet.'
+      - title: 'Flottakarbantartási útmutató'
+        desc: 'Alapvető karbantartási gyakorlatok a medence élettartamának maximalizálásához és az állásidő minimalizálásához a flottában.'
         href: '/solutions/rental-operators/'
-  - title: 'Resort & Hospitality Guide'
-    tagline: 'Pools for Hospitality'
-    desc: 'Guides on adding drop-stitch pool programs for resorts, hotels, and vacation properties.'
+  - title: 'Üdülő- és vendéglátó útmutató'
+    tagline: 'Medencék a vendéglátáshoz'
+    desc: 'Útmutatók drop-stitch medenceprogramok hozzáadásához üdülőknek, szállodáknak és nyaralóingatlanoknak.'
     guides:
-      - title: 'Starting a Resort Pool Program'
-        desc: 'Factors to consider when adding guest pools — sizing, placement, staffing, and revenue modeling.'
+      - title: 'Üdülői medenceprogram indítása'
+        desc: 'Szempontok vendégmedencék hozzáadásához — méretezés, elhelyezés, személyzet és bevételi modellezés.'
         href: '/solutions/resorts-hotels/'
-      - title: 'Pools vs Built-In Facilities'
-        desc: 'How drop-stitch pools complement built-in facilities for guest experience and flexibility.'
+      - title: 'Medencék vagy beépített létesítmények'
+        desc: 'Hogyan egészítik ki a drop-stitch medencék a beépített létesítményeket a vendégélmény és a rugalmasság szempontjából.'
         href: '/learn/safety-in-water-sports/'
-  - title: 'Retail & Distribution Guide'
-    tagline: 'Pool Business Partnerships'
-    desc: 'Guides on becoming an OLagoon retail partner or distributor — inventory planning, market positioning, and growth strategies.'
+  - title: 'Kiskereskedelmi és disztribúciós útmutató'
+    tagline: 'Medence-üzleti partnerségek'
+    desc: 'Útmutatók OLagoon kiskereskedelmi partnerré vagy forgalmazóvá váláshoz — készlettervezés, piaci pozicionálás és növekedési stratégiák.'
     guides:
-      - title: 'Becoming a Pool Retailer'
-        desc: 'How to choose product lines, manage inventory, and market pools in your retail store.'
+      - title: 'Medence-kiskereskedővé válás'
+        desc: 'Hogyan válasszon termékvonalakat, kezelje a készletet és értékesítse a medencéket az üzletében.'
         href: '/solutions/retail-partners/'
-      - title: 'Pools for Commercial Operations'
-        desc: 'Why drop-stitch pools are a versatile product for camps, community centers, and professional operators.'
+      - title: 'Medencék kereskedelmi üzemeltetéshez'
+        desc: 'Miért sokoldalú termék a drop-stitch medence táboroknak, közösségi központoknak és szaküzemeltetőknek.'
         href: '/solutions/rental-operators/'
 
-read_guide: Read guide →
+read_guide: Útmutató elolvasása →
 
 cta:
-  title: Not sure where to start?
-  desc: Contact our team and we will help you pick the right pool and accessories for your backyard.
-  label: Contact us →
+  title: Nem tudja, hol kezdje?
+  desc: Vegye fel a kapcsolatot csapatunkkal, és segítünk kiválasztani a megfelelő medencét és kiegészítőket a kertjébe.
+  label: Kapcsolatfelvétel →
   link: /contact/

@@ -1,95 +1,95 @@
 meta:
-  title: 'Prototype Workshop — Full-Scale Pool Prototyping & Water Testing | {SITE}'
-  description: 'From CAD to backyard-ready pool in 8-12 weeks. Our Prototype Workshop builds, fits, and water-tests custom inflatable pools. Start your prototype project today.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Prototípus-műhely — Teljes méretű medenceprototípusok és víztesztek | {SITE}'
+  description: 'CAD-től a kerti használatra kész medencéig 8-12 hét alatt. Prototípus-műhelyünk megépíti, felszereli és vízben teszteli az egyedi felfújható medencéket. Kezdje el prototípus-projektjét még ma.'
+back_text: 'Vissza a K+F-központhoz'
+home_label: 'Kezdőlap'
 
 hero:
   tagline: 'Lab 05'
-  title: 'Prototype Workshop'
-  subtitle: 'From CAD model to water-ready pool — built, fitted, and proven'
+  title: 'Prototípus-műhely'
+  subtitle: 'CAD-modelltől a vízre kész medencéig — megépítve, felszerelve és bizonyítva'
   image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-  image_alt: 'OLagoon prototype workshop pool fabrication'
+  image_alt: 'OLagoon prototípus-műhely medencegyártás'
 
-intro: 'A CAD model, no matter how detailed, cannot reveal how a pool will actually perform until it meets the water. That is why our Prototype Workshop is designed to translate engineering data into a physical, water-ready pool as quickly and accurately as possible. Every new OLagoon model — and every significant custom build — passes through this workshop before the production tooling is committed.'
+intro: 'Egy CAD-modell, bármilyen részletes, nem árulhatja el, hogyan teljesít valójában egy medence, amíg nem találkozik a vízzel. Ezért terveztük úgy a Prototípus-műhelyünket, hogy a mérnöki adatokat a lehető leggyorsabban és legpontosabban fizikai, vízre kész medencévé fordítsa. Minden új OLagoon modell — és minden jelentős egyedi építés — átmegy ezen a műhelyen, mielőtt a gyártási szerszámozás elkezdődik.'
 
 content_html: |
-  <h2>Where design becomes reality</h2>
-  <p>The workshop is fully equipped for simultaneous fabrication of walls, floor, and fittings. This parallel-workflow approach cuts prototype lead time to 8-12 weeks from engineering release, compared to the industry norm of 16-20 weeks. When your application demands a specialised solution, we can move from concept to full-water validation in under three months.</p>
+  <h2>Ahol a tervezés valósággá válik</h2>
+  <p>A műhely teljesen fel van szerelve a falak, a padló és a szerelvények egyidejű gyártásához. Ez a párhuzamos munkafolyamat-megközelítés 8-12 hétre csökkenti a prototípus átfutási idejét a mérnöki kiadástól, szemben az iparági normának számító 16-20 héttel. Amikor a jelentkezése speciális megoldást igényel, a koncepciótól a teljes vízi validációig három hónap alatt eljuthatunk.</p>
 
-  <h2>Workshop capabilities</h2>
+  <h2>A műhely képességei</h2>
   <table>
-    <thead><tr><th>Workstation</th><th>Equipment</th><th>Purpose</th></tr></thead>
+    <thead><tr><th>Munkaállomás</th><th>Berendezés</th><th>Cél</th></tr></thead>
     <tbody>
-      <tr><td>Wall &amp; floor fabrication</td><td>CNC fabric cutter, heat-lamination press, drop-stitch core preparation station</td><td>Full-scale wall and floor production in all three construction types</td></tr>
-      <tr><td>Seam band &amp; chamber assembly</td><td>RF welding press, hot-air tacking station, inflation test jig</td><td>Fabrication of full-size seam band and chamber assemblies with all baffles and valves</td></tr>
-      <tr><td>Fitting &amp; assembly</td><td>Handle and D-ring welding fixtures, valve installation jigs, accessory bonding station</td><td>Complete outfitting: handles, D-rings, valves, drain fittings, accessories</td></tr>
-      <tr><td>Instrumentation bay</td><td>GPS speed sensor, pressure transducers, accelerometers, thermocouple array, data-logger</td><td>Water-test instrumentation installation and calibration</td></tr>
+      <tr><td>Fal- és padluggyártás</td><td>CNC szövetvágó, hőlamináló sajtó, drop-stitch mag-előkészítő állomás</td><td>Teljes méretű fal- és padlógyártás mindhárom szerkezeti típusban</td></tr>
+      <tr><td>Varratsáv- és kamra-összeszerelés</td><td>RF-hegesztő sajtó, forró levegős rögzítő állomás, felfújási tesztelő állvány</td><td>Teljes méretű varratsáv- és kamraszerkezetek gyártása minden válaszfallal és szeleppel</td></tr>
+      <tr><td>Szerelvények és összeszerelés</td><td>Fogantyú- és D-gyűrű hegesztő sablonok, szelepbeszerelő sablonok, kiegészítőkötő állomás</td><td>Teljes felszerelés: fogantyúk, D-gyűrűk, szelepek, leeresztő szerelvények, kiegészítők</td></tr>
+      <tr><td>Műszeres öböl</td><td>GPS sebességérzékelő, nyomásátalakítók, gyorsulásmérők, hőelem-tömb, adatnaplózó</td><td>Vízteszt-műszerek beszerelése és kalibrálása</td></tr>
     </tbody>
   </table>
 
-  <h2>The prototype journey — step by step</h2>
+  <h2>A prototípus-út — lépésről lépésre</h2>
   <ol>
-    <li><strong>Engineering handover</strong> — The design package (3D model, FEA report, bill of materials, layup schedule) is formally reviewed by the workshop lead and the project engineer. Any manufacturing concerns are flagged and resolved before cutting begins.</li>
-    <li><strong>Wall &amp; floor production</strong> — The walls and floor are built according to the engineering specification. For single-layer construction: the drop-stitch core is laminated with the specified PVC skin. For double-layer construction: the additional skin is applied over the base laminate before the pattern is cut. For fused construction: the lamination parameters are loaded from the approved process sheet and verified on a first-off coupon.</li>
-    <li><strong>Seam band fabrication</strong> — Fabric is cut using CNC-pattern templates, then RF-welded into full-size seam bands and chambers. Each chamber is inflated to test pressure and left for 24 h for initial stabilisation.</li>
-    <li><strong>Assembly &amp; fitting</strong> — Walls and floor are mated. Handles and D-rings are fitted, drain fittings and carry handles are installed, the inflation valve is torqued in, and the seam bands are aligned.</li>
-    <li><strong>Static tests</strong> — Before the pool is filled, it undergoes: structural check (full water load + 30 % reserve), chamber pressure-hold test, valve leak-down test, handle and mount pull-test.</li>
-    <li><strong>Water trial programme</strong> — 20 hours of in-water testing, detailed below.</li>
-    <li><strong>Prototype review</strong> — A formal sign-off meeting is held with engineering, production, and quality teams. Any required design changes are documented and incorporated into the production release.</li>
+    <li><strong>Mérnöki átadás</strong> — A tervezési csomagot (3D modell, FEA-jelentés, anyagjegyzék, rétegrend-ütemterv) formálisan felülvizsgálja a műhelyvezető és a projektmérnök. Minden gyártási aggályt megjelölnek és megoldanak a vágás megkezdése előtt.</li>
+    <li><strong>Fal- és padlógyártás</strong> — A falak és a padló a mérnöki specifikáció szerint épülnek. Egyrétegű szerkezetnél: a drop-stitch magot a megadott PVC borítással laminálják. Kétrétegű szerkezetnél: a további borítót az alap laminátumra viszik fel a minta kivágása előtt. Olvasztott szerkezetnél: a laminálási paramétereket a jóváhagyott folyamatlapról töltik be, és egy első darabon ellenőrzik.</li>
+    <li><strong>Varratsáv-gyártás</strong> — A szövetet CNC-mintasablonokkal vágják, majd RF-hegesztéssel teljes méretű varratsávokká és kamrákká hegesztik. Minden kamrát tesztnyomásra fújnak fel, és 24 óráig hagyják kezdeti stabilizálódni.</li>
+    <li><strong>Összeszerelés és felszerelés</strong> — A falak és a padló összeszerelésre kerülnek. A fogantyúk és D-gyűrűk felkerülnek, a leeresztő szerelvények és hordfogantyúk beépítésre kerülnek, a felfújószelep beszerelése nyomatékkal történik, és a varratsávok illesztése történik.</li>
+    <li><strong>Statikus tesztek</strong> — Mielőtt a medencét feltöltik, átesik: szerkezeti ellenőrzésen (teljes vízterhelés + 30% tartalék), kamrai nyomástartási teszten, szelep-tömítetlenségi teszten, fogantyú- és rögzítő húzóteszten.</li>
+    <li><strong>Vízi próbaprogram</strong> — 20 óra vízben végzett tesztelés, részleteiben alább.</li>
+    <li><strong>Prototípus-felülvizsgálat</strong> — Formális jóváhagyási értekezlet zajlik a mérnöki, gyártási és minőségi csapatokkal. Minden szükséges tervezési módosítást dokumentálnak és beépítenek a gyártási kiadásba.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-Hour Water Trial Programme — Test Schedule</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20 órás vízi próbaprogram — Tesztütemterv</p>
     <div class="space-y-2 text-sm">
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">First fill — inflation check, wall alignment, and top-edge rigidity check</span>
+        <span class="w-12 text-xs font-bold text-blue-600">2 ó</span>
+        <span class="flex-1">Első feltöltés — felfújás-ellenőrzés, falszíntérés-ellenőrzés és felső perem merevségi ellenőrzése</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">4 h</span>
-        <span class="flex-1">Pressure trial — full-pressure hold, top-edge firmness, and sustained rigidity at 3 checkpoints</span>
+        <span class="w-12 text-xs font-bold text-blue-600">4 ó</span>
+        <span class="flex-1">Nyomáspróba — teljes nyomáson tartás, felső perem keménysége és tartós merevség 3 ellenőrzési ponton</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Stability test — wall rigidity, floor firmness, and seating comfort under full load</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 ó</span>
+        <span class="flex-1">Stabilitási teszt — falmerevség, padlókeménység és ülési kényelem teljes terhelés alatt</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Edge-load test — seated load at four points along the top edge; deflection measured at the wall</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 ó</span>
+        <span class="flex-1">Peremterhelési teszt — ülő terhelés négy ponton a felső perem mentén; a falon mért hajlás</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Uneven-load test — offset load with 4 occupants of varying weight at the wall edge</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 ó</span>
+        <span class="flex-1">Egyenlőtlen terhelési teszt — offszett terhelés 4 eltérő súlyú utassal a falperemen</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Endurance run — 3 h continuous filtration cycle; monitoring of chamber pressure, wall temperature, and seam condition</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 ó</span>
+        <span class="flex-1">Kitartási futás — 3 órás folyamatos szűrési ciklus; kamranyomás, falhőmérséklet és varratállapot figyelése</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">Final inspection — post-trial inspection of all components, tighten/check all fasteners, document findings</span>
+        <span class="w-12 text-xs font-bold text-blue-600">2 ó</span>
+        <span class="flex-1">Végellenőrzés — próbautáni ellenőrzés az összes alkatrészen, minden gyorsító meghúzása/ellenőrzése, megállapítások dokumentálása</span>
       </div>
     </div>
   </div>
 
-  <h2>Custom prototyping for unique applications</h2>
-  <p>The Prototype Workshop is where we solve the problems that standard production pools cannot address. Recent examples include:</p>
+  <h2>Egyedi prototípusgyártás egyedülálló alkalmazásokhoz</h2>
+  <p>A Prototípus-műhely az a hely, ahol megoldjuk azokat a problémákat, amelyeket a standard gyártási medencék nem tudnak kezelni. Friss példák:</p>
   <ul>
-    <li>A rapid-deploy training pool for a fire-and-rescue academy, requiring integrated grab handles, reinforced entry points, and a heavy-duty floor for daily training drills — all prototyped, fitted, and tested at our facility.</li>
-    <li>A mobile therapy pool for a sports rehabilitation clinic, with a chiller-compatible circulation system, sealed equipment ports, and an insulated double-layer wall designed to hold temperature.</li>
-    <li>A compact family pool for a resort chain, where the prototype was used to validate stability, seating comfort, and durability under daily guest use before the client committed to a fleet of twelve.</li>
+    <li>Gyorsan telepíthető gyakorlómedence egy tűzoltó- és mentőakadémiának, integrált fogantyúkkal, megerősített belépési pontokkal és strapabíró padlóval a napi gyakorlathoz — mindezt a létesítményünkben prototipizáltuk, felszereltük és teszteltük.</li>
+    <li>Mobil terápia-medence egy sportrehabilitációs klinikának, hűtőkompatibilis keringető rendszerrel, tömített szerelvényi csatlakozókkal és hőmegtartásra tervezett szigetelt kétrétegű fallal.</li>
+    <li>Kompakt családi medence egy üdülőláncnak, ahol a prototípust a stabilitás, az ülési kényelem és a tartósság validálására használták a napi vendég használat alatt, mielőtt az ügyfél elkötelezte magát egy tizenkét egységes flotta mellett.</li>
   </ul>
 
-  <h2>Our prototyping team</h2>
-  <p>The workshop is staffed by eight multi-skilled fabrication technicians, each cross-trained in at least two of the three core disciplines (walls, chambers, fittings). The team lead is a master fabricator with 16 years of experience spanning custom one-off builds to production series. Every prototype is assigned a dedicated project engineer who serves as the single point of contact for the client throughout the build and trial process.</p>
+  <h2>Prototípus-készítő csapatunk</h2>
+  <p>A műhelyben nyolc többoldalú gyártótechnikus dolgozik, mindegyik legalább két alapdisciplínában (falak, kamrák, szerelvények) képzett. A csapatvezető mester gyártó 16 év tapasztalattal az egyedi építésektől a gyártási sorozatokig. Minden prototípushoz dedikált projektmérnök tartozik, aki egyetlen kapcsolattartási pontként szolgál az ügyfél számára az építés és a próba folyamán.</p>
 
-  <h2>Client involvement</h2>
-  <p>We actively encourage our clients to attend key milestones during the prototype build — particularly the initial fit-out review and the water trial. Your operational feedback during these stages is invaluable in fine-tuning the pool before it enters production. We do not build in a vacuum; we build in partnership with you.</p>
-  <p>The 20-hour water trial is also an opportunity for your team to familiarise themselves with the pool's operation, layout, and maintenance requirements, ensuring a smooth transition to service when the production pools are delivered.</p>
+  <h2>Ügyfél-részvétel</h2>
+  <p>Aktívan bátorítjuk ügyfeleinket, hogy részt vegyenek a prototípus-építés kulcsfontosságú mérföldkövein — különösen a kezdeti felszerelési felülvizsgálaton és a vízi próbán. Az e szakaszokban adott működési visszajelzésük felbecsülhetetlen a medence finomhangolásához, mielőtt gyártásba kerül. Nem vákuumban építünk; Önnel partnerségben építünk.</p>
+  <p>A 20 órás vízi próba arra is lehetőség, hogy csapata megismerkedjen a medence működtetésével, elrendezésével és karbantartási követelményeivel, biztosítva a zökkenőmentes átállást a szolgálatba, amikor a gyártási medencék megérkeznek.</p>
 
 cta:
-  title: 'Start your prototype project'
-  subtitle: 'Tell us about the pool you need and we will propose a prototype development plan.'
-  button_text: 'Contact our prototyping team'
+  title: 'Kezdje el prototípus-projektjét'
+  subtitle: 'Mesélje el, milyen medencére van szüksége, és javaslatot teszünk egy prototípus-fejlesztési tervre.'
+  button_text: 'Vegye fel a kapcsolatot prototípus-csapatunkkal'
   button_link: /contact/

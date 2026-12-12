@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'Az OLagoon márka — Medencemérnökség és partnerség | {SITE}'
+  description: 'OLagoon: felfújható medence márka, amely szabadidős márkákkal, forgalmazókkal, úszóklubokkal és vállalatokkal működik együtt közös márkájú kollekciókon, saját márkán és országos disztribúciós programokon keresztül.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'OLagoon márka'
+    - 'felfújható medencék márkája'
+    - 'kínai medencegyártó'
 hero:
-  tagline: Brand
+  tagline: Márka
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Óceáni teljesítmény minden szörfösnek
+  cta: Fedezze fel a felszerelést →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Fedezze fel a medencéket
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Pozíció
+  subtitle: Óceáni teljesítmény minden szörfösnek
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Termékek
+  cta: Összes termék →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: Globális
+  title: Elérhető {count} régióban
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: Közösség
+  title: Mit olvasnak a szörfösök
+  read_guide: Útmutató elolvasása →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Kezdje el óceáni útját
+  subtitle: Minden termék CE-tanúsítással. Garanciával hátterében. Valódi kertekre tervezve.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: Az {BRAND}ról

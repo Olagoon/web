@@ -1,98 +1,99 @@
 meta:
-  title: 'Request a Quotation — OEM pool Manufacturing | {SITE}'
-  description: 'Request a detailed quotation for your inflatable pools project. OEM/ODM manufacturing, private label, or custom fleets — we respond within 2 business days.'
+  title: 'Ajánlatkérés — OEM medencegyártás | {SITE}'
+  description: 'Kérjen részletes ajánlatot felfújható medence-projektjéhez. OEM/ODM gyártás, saját márka vagy egyedi flották — 2 munkanapon belül válaszolunk.'
   keywords:
-    - 'request pool quote'
-    - 'oem inflatable pool quote'
-    - 'pool factory quotation'
-    - 'inflatable pools price'
+    - 'medence ajánlatkérés'
+    - 'oem felfújható medence ajánlat'
+    - 'medencegyári árajánlat'
+    - 'felfújható medence ár'
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Project'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Ajánlatkérés
+  title: 'Kérjen árajánlatot<br />projektjéhez'
+  subtitle: 'Írja meg igényeit, és csapatunk 2 munkanapon belül részletes ajánlattal válaszol.'
+
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Hogyan működik
+  subtitle: 'Négy egyszerű lépés a megkereséstől az ajánlatig.'
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your product type, quantity, and specifications. The more detail you provide, the more accurate your quotation.'
+    - title: '1. lépés: Igényei elküldése'
+      description: 'Töltse ki az alábbi űrlapot terméktípusával, mennyiségével és specifikációival. Minél több részletet ad meg, annál pontosabb lesz az ajánlat.'
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our engineering team reviews your requirements and may contact you for clarification. We provide recommendations on product configuration and options.'
+    - title: '2. lépés: Átnézzük és tanácsot adunk'
+      description: 'Mérnöki csapatunk átnézi igényeit, és felveheti Önnel a kapcsolatot tisztázás céljából. Javaslatokat adunk a termékkonfigurációra és a lehetőségekre.'
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, MOQ, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: '3. lépés: Megkapja ajánlatát'
+      description: 'Részletes ajánlatot kap egységárral, MOQ-val, átfutási idővel, fizetési feltételekkel és szállítási lehetőségekkel. Általában 48 órán belül.'
       icon: tabler:currency-dollar
-    - title: 'Step 4: Sample & Production'
-      description: 'After quote acceptance, we proceed to sample production (if applicable) or directly to mass production. Regular updates throughout the process.'
+    - title: '4. lépés: Minta és gyártás'
+      description: 'Az ajánlat elfogadása után mintagyártásra (ha alkalmazható) vagy közvetlenül sorozatgyártásra kerül sor. A folyamat során rendszeres tájékoztatást kap.'
       icon: tabler:building-factory
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us About Your Project'
-  subtitle: 'All fields with * are required.'
+  tagline: Ajánlatkérő űrlap
+  title: 'Meséljen projektjéről'
+  subtitle: 'A *-gal jelölt mezők kötelezőek.'
   contact_fields:
-    firstName: First Name
-    lastName: Last Name
-    companyName: Company Name
-    email: E-mail
+    firstName: Keresztnév
+    lastName: Vezetéknév
+    companyName: Cégnév
+    email: E-mail-cím
   fields:
-    - name: Product Category
+    - name: Termékkategória
       type: select
       options:
-        - Inflatable Pools
-        - Portable Hot Tubs
-        - Thermal Cover
-        - Pool Accessory
-        - Custom OEM/ODM
-    - name: Application
+        - Felfújható medencék
+        - Hordozható pezsgőfürdők
+        - Hőszigetelt fedő
+        - Medence-kiegészítő
+        - Egyedi OEM/ODM
+    - name: Alkalmazás
       type: select
       options:
-        - Backyard / Family
-        - Resort & Hospitality
-        - Therapy & Rehabilitation
-        - Fire & Rescue Training
-        - Municipal / Institutional
-        - OEM / Private Label
-        - Personal / Recreational
-        - Other
-    - name: Quantity
+        - Hátsó kert / Család
+        - Üdülő és vendéglátás
+        - Terápia és rehabilitáció
+        - Tűzoltó- és mentőkiképzés
+        - Önkormányzati / Intézményi
+        - OEM / Saját márka
+        - Személyes / Szabadidős
+        - Egyéb
+    - name: Mennyiség
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: pl. 50 egység
+    - name: Célpiac
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: pl. Európa, Észak-Amerika, Közel-Kelet
+    - name: Szállítási ország
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Material Preference
+      placeholder: pl. Olaszország, EAE, USA, Ausztrália
+    - name: Anyagpreferencia
       type: select
       options:
-        - No Preference
-        - Marine-Grade PVC (1100 dtex)
-        - Drop-Stitch Core
-        - EVA Foam Padding
-    - name: Filtration & Pump Requirement
+        - Nincs preferencia
+        - Tengeri minőségű PVC (1100 dtex)
+        - Drop-stitch mag
+        - EVA hab párnázat
+    - name: Szűrési és szivattyú-igény
       type: text
-      placeholder: e.g. standard filtration package, electric pump, custom colors
-    - name: Customization Required
+      placeholder: pl. standard szűrőcsomag, elektromos szivattyú, egyedi színek
+    - name: Igényelt testreszabás
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: pl. egyedi színek, branding/logó, csomagolás, különleges szerelvények
+    - name: Ütemterv
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: pl. kézbesítés 90 napon belül
+    - name: További követelmények
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements — include reference drawings, specifications, or links if available
-    - name: Upload Specification
+      placeholder: Írja le alkalmazását, műszaki specifikációit vagy bármilyen különleges követelményét — csatoljon referencia rajzokat, specifikációkat vagy linkeket, ha vannak
+    - name: Specifikáció feltöltése
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, DWG, DXF)
-    - name: Upload Logo / Artwork
+      placeholder: Töltse fel műszaki adatlapját, rajzát vagy referenciadokumentumát (PDF, DWG, DXF)
+    - name: Logó / grafika feltöltése
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
+      placeholder: Töltse fel logóját vagy grafikáját egyedi brandinghez (AI, EPS, PNG)
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our sales team and we will respond within 24 hours.'
+  title: 'Inkább e-mailben beszélne?'
+  subtitle: 'Küldje el megkeresését közvetlenül értékesítési csapatunknak, és 24 órán belül válaszolunk.'
   actions:
     - variant: primary
-      text: Email us directly
+      text: Írjon nekünk közvetlenül
       href: /contact/
