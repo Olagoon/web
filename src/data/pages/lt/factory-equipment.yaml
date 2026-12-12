@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'Gamyklos įranga — pjaustymas, RF suvirinimas ir spausdinimas | {SITE}'
+  description: 'Pramoninės klasės OLagoon gamybos įranga: PVC pjaustymas, RF suvirinimas, skaitmeninis spausdinimas, surinkimas ir bandymai pripučiamiems baseinams.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'baseinų gamybos įranga'
+    - 'pripučiamų baseinų gamykla'
+    - 'RF PVC suvirinimas'
+    - 'pripučiamų baseinų gamyba'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: Įranga
+  title: Gamybos įranga ir mašinos
+  subtitle: Pramoninės klasės įranga pjaustymui, suvirinimui, spausdinimui ir surinkimui
+  back_label: Atgal į gamyklą
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: Pjaustymas ir medžiagų paruošimas
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+      - name: Automatinė PVC pjaustymo mašina
+        spec: CNC valdoma, 6,5 m × 2,5 m, 0,1 mm tikslumas
+        desc: Kompiuteriu valdoma automatinė pjaustymo mašina PVC ir drop-stitch audiniams. Išdėstymo programinė įranga optimizuoja medžiagų panaudojimą iki mažiau nei 5 % atliekų.
+      - name: Audinių klojimo mašina
+        spec: iki 3 m plotis, įtempimu valdomas padavimas
+        desc: Kloja audinį vienu ar keliais sluoksniais su valdomu įtempimu, kad prieš pjaustymą jis nesideformuotų.
 
-  - title: Chamber Welding & Bonding
+  - title: Kamerų suvirinimas ir sukibimas
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+      - name: Terminio sandarinimo mašina
+        spec: karšto oro suvirinimas, reguliuojama 200–600 °C, 0,5–5 m/min
+        desc: Karšto oro terminio sandarinimo mašina PVC ir siūlių juostų jungčių suvirinimui. Naudojama preliminariam tvirtinimui, sandarinimui ir sienų kamerų bei dugno jungčių lydymui.
+      - name: Dielektrinis RF presas
+        spec: 15 kW, plokštė 2000 × 600 mm
+        desc: Radijo dažnio suvirinimo presas pagrindinėms išilginėms siūlėms, siūlių juostoms ir didelių kamerų gamybai.
+      - name: CNC valdomas RF suvirintuvas
+        spec: 8 kW, XY stalas 2500 × 1200 mm
+        desc: Programuojamas kreivų siūlių suvirinimas sudėtingoms geometrijoms, logotipų reljefui ir precizinėms lopoms.
 
-  - title: pools Manufacturing
+  - title: Baseinų gamyba
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+      - name: Drop-stitch branduolio laminavimo presas
+        spec: Didelio formato presas iki 5 m ilgio drop-stitch branduoliams
+        desc: Precizinis drop-stitch branduolių laminavimas su išoriniais PVC laminatais. Kiekvienas sluoksnis sukibdomas slėgiu vientisai kokybei ir stipriui.
+      - name: CNC frezavimo staklės (5 ašės)
+        spec: 3 m × 2 m × 1 m darbo zona, vandens aušinamas velenas
+        desc: Vožtuvų angų, rankenų išpjovų ir individualių baseino komponentų apdorojimas.
 
-  - title: Pool Printing & Decoration
+  - title: Baseinų spausdinimas ir dekoravimas
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+      - name: Skaitmeninis spausdintuvas
+        spec: Didelės raiškos rašalinis spausdinimas, iki 2 m pločio
+        desc: Tiesioginis ant audinio skaitmeninis spausdinimas visaspalvei baseino sienų grafikai. Spausdina individualius raštus, perėjimus ir fotokokybės vaizdus su UV atspariais vandens pagrindo rašalais.
+      - name: Šilkografijos mašina
+        spec: Rankinis ir pusiau automatinis, daugiaspalvis derinimas
+        desc: Šilkografija baseinų logotipams, prekės ženklų ženklams ir pasikartojantiems raštams. Suteikia patvarius, nepermatomus atspaudus su ryškiu spalvų sotumu.
 
-  - title: Assembly & Fitting
+  - title: Surinkimas ir įrengimas
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+      - name: Baseinų surinkimo stotis
+        spec: Modulinė reguliuojama, daugiastotė išdėstymas
+        desc: Rankenų, D žiedų, vožtuvų, nuleidimo jungčių ir priedų surinkimas ant baseino korpusų.
+      - name: Vožtuvų montavimo presas
+        spec: Pneumatinis, reguliuojamas slėgis
+        desc: Precizinis Halkey-Roberts ir Leafield vožtuvų montavimas ir sandarinimas.
+      - name: Priedų sukibimo presas
+        spec: 3 m × 1,5 m, temperatūros valdymas
+        desc: Rankenų, D žiedų ir tvirtinimo lopų terminis suvirinimas prie baseino sienų vientisam atplėšimo stipriui.
 
-  - title: Testing & Quality Control
+  - title: Bandymai ir kokybės kontrolė
     items:
-      - name: Universal Tensile Tester
+      - name: Universalioji tempimo bandymų mašina
         spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+        desc: Lūžio jėgos, trūkimo tempimo ir plyšimo plitimo bandymai audinių partijoms.
+      - name: Oro sulaikymo bandymų stendas
+        spec: Programuojamas, 30 min. slėgio išlaikymas
+        desc: Automatizuotas slėgio išlaikymo bandymas kiekvienai sienų kamerai prieš surinkimą.
+      - name: Siūlių atplėšimo bandymų prietaisas
+        spec: Mechaninis 180° atplėšimas 100 mm/min
+        desc: Suvirintų ir klijuotų siūlių atplėšimo stiprio bandymai pagal ASTM D751.
+      - name: Ksenono lanko atmosferos kamera
+        spec: 2000 val. poveikis
+        desc: UV atsparumo bandymai dėl spalvos pokyčio ir stiprumo išlaikymo.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: Domina gamyklos apžiūra?
+  desc: Sveikiname lankytojus mūsų Čingdao įmonėje. Pamatykite mūsų įrangą ir procesus asmeniškai.
+  label: Suplanuoti apsilankymą →
   link: /contact/

@@ -1,105 +1,110 @@
 meta:
-  title: 'Co-Brand With OLagoon — Limited Co-Branded Pool Collections | {SITE}'
-  description: 'OLagoon creates limited co-branded inflatable pool collections with qualified clubs, resorts, events, communities, and country partners. Co-branded products remain OLagoon products — designed, engineered, and backed by the OLagoon brand.'
+  title: 'Bendras prekės ženklas su OLagoon — ribotos bendro prekės ženklo baseinų kolekcijos | {SITE}'
+  description: 'OLagoon kuria ribotas bendro prekės ženklo pripučiamų baseinų kolekcijas su kvalifikuotais klubais, kurortais, renginiais, bendruomenėmis ir šalių partneriais. Bendro prekės ženklo produktai lieka OLagoon produktais — suprojektuoti, sukurti ir patvirtinti OLagoon prekės ženklo.'
   keywords:
-    - 'co-brand inflatable pools'
-    - 'pool co-branded collection'
-    - 'inflatable pool partnership'
-    - 'pool for clubs and resorts'
-    - 'pool brand collaboration'
-    - 'OLagoon co-branding'
+    - 'bendro prekės ženklo pripučiami baseinai'
+    - 'bendro prekės ženklo baseinų kolekcija'
+    - 'pripučiamų baseinų partnerystė'
+    - 'baseinai klubams ir kurortams'
+    - 'baseinų prekės ženklų bendradarbiavimas'
+    - 'OLagoon bendras prekės ženklas'
 hero:
-  tagline: 'Co-Brand With OLagoon'
-  title: 'Create a<br />Co-Branded Collection'
-  subtitle: 'OLagoon is a global inflatable pool brand building exclusive country partnerships and limited co-branded collections with qualified pool and leisure businesses. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand.'
+  tagline: 'Bendras prekės ženklas su OLagoon'
+  title: 'Sukurkite bendro<br />prekės ženklo kolekciją'
+  subtitle: 'OLagoon yra pasaulinis pripučiamų baseinų prekės ženklas, kuriantis išskirtines šalių partnerystes ir ribotas bendro prekės ženklo kolekcijas su kvalifikuotomis baseinų ir laisvalaikio įmonėmis. Bendro prekės ženklo produktai lieka OLagoon produktais — suprojektuoti, sukurti, patikrinti ir patvirtinti OLagoon prekės ženklo.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Pradėkite bendro prekės ženklo projektą'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Request the Co-Brand Pack'
+    - text: 'Užsisakykite bendro prekės ženklo paketą'
       href: /contact/?subject=Co-Brand Pack
       variant: secondary
-    - text: 'Explore the Country Partnership'
+    - text: 'Sužinokite daugiau apie šalies partnerystę'
       href: /distributor-program/
       variant: secondary
 stats:
   - value: '1'
-    label: 'Country call / market for each distributor'
+    label: 'Viena šalis / rinka kiekvienam platintojui'
   - value: '50+'
-    label: 'Countries served with partners'
+    label: 'Šalys, aptarnaujamos su partneriais'
   - value: '12–15'
-    label: 'PSI drop-stitch rigidity, collection standard'
+    label: 'PSI drop-stitch standumas, kolekcijos standartas'
   - value: '100%'
-    label: 'Pressure-tested unit by unit before shipping'
+    label: 'Slėgiu patikrinta po vieną prieš siuntimą'
 features:
-  title: 'What Co-Branding Means at OLagoon'
-  subtitle: 'Co-branding is our design-partnership program — built around the OLagoon brand, territory protection, and limited collections, not unbranded production.'
+  title: 'Ką reiškia bendras prekės ženklas OLagoon'
+  subtitle: 'Bendras prekės ženklas yra mūsų dizaino partnerystės programa — sukurta aplink OLagoon prekės ženklą, teritorijos apsaugą ir ribotas kolekcijas, o ne gaminimą be prekės ženklo.'
   columns: 3
   items:
-    - title: 'OLagoon Products Stay OLagoon Products'
-      description: 'A co-branded collection is a limited edition of OLagoon pools with your identity woven in. It is never unbranded, never a third-party brand, and never an open private-label program.'
+    - title: 'OLagoon produktai lieka OLagoon produktais'
+      description: 'Bendro prekės ženklo kolekcija yra ribota OLagoon baseinų serija su įausta jūsų tapatybe. Ji niekada nėra be prekės ženklo, niekada trečiosios šalies prekės ženklas ir niekada atvira nuosavo prekės ženklo programa.'
       icon: 'tabler:trademark'
-    - title: 'Designed With You'
-      description: 'Your colors, naming, and story shape the collection. Our design and engineering team handles layouts, graphics, packaging, and documentation from brief to delivery.'
+    - title: 'Sukurta su jumis'
+      description: 'Jūsų spalvos, pavadinimai ir istorija formuoja kolekciją. Mūsų dizaino ir inžinerijos komanda prižiūri maketus, grafiką, pakuotę ir dokumentaciją nuo užduoties iki pristatymo.'
       icon: 'tabler:pencil'
-    - title: 'For Clubs, Resorts, Events & Communities'
-      description: 'Fleet collections for swim schools and resorts, event editions for festivals and community series — all carrying the OLagoon quality and warranty.'
+    - title: 'Klubams, kurortams, renginiams ir bendruomenėms'
+      description: 'Flotilės kolekcijos plaukimo mokykloms ir kurortams, renginių leidimai festivaliams ir bendruomenių serijoms — visos su OLagoon kokybe ir garantija.'
       icon: 'tabler:users'
-    - title: 'Protects Country Partners'
-      description: 'Co-branding runs alongside our one-country-one-distributor model. National partners keep their territory; co-brand collections do not open the door to parallel brands in their market.'
+    - title: 'Apsaugo šalių partnerius'
+      description: 'Bendras prekės ženklas veikia kartu su mūsų vienos šalies — vieno platintojo modeliu. Nacionaliniai partneriai išlaiko savo teritoriją; bendro prekės ženklo kolekcijos neatveria durų lygiagretiems prekės ženklams jų rinkoje.'
       icon: 'tabler:shield-check'
-    - title: 'Engineering & Quality Standards'
-      description: 'Every collection ships from our certified supply chain with CE and ISO 9001 documentation, pressure-testing, and the same QC checkpoints as our core range.'
+    - title: 'Inžinerija ir kokybės standartai'
+      description: 'Kiekviena kolekcija išsiunčiama iš mūsų sertifikuotos tiekimo grandinės su CE ir ISO 9001 dokumentacija, slėgio bandymais ir tais pačiais QC kontroliniais taškais kaip mūsų pagrindinis asortimentas.'
       icon: 'tabler:certificate'
-    - title: 'Becomes a Brand Asset'
-      description: 'A limited co-branded collection builds your own story — sell-through margin, media content, and a reason for members to come back season after season.'
+    - title: 'Tampa prekės ženklo turtu'
+      description: 'Ribota bendro prekės ženklo kolekcija kuria jūsų pačių istoriją — pardavimo iki galo marža, medijų turinys ir priežastis nariams sugrįžti sezoną po sezono.'
       icon: 'tabler:star'
 table:
-  title: 'Co-Brand Collection Tiers'
-  subtitle: 'Typical co-brand collection terms. Prices in USD, FOB Qingdao. Custom print designs add 15–20 working days for development; new molds are quoted per project.'
-  caption: 'All co-branded products remain OLagoon products and carry the OLagoon brand identity. Project scope, exclusivity window, and final terms are agreed in the Co-Brand Project Agreement.'
+  title: 'Bendro prekės ženklo kolekcijų lygmenys'
+  subtitle: 'Tipinės bendro prekės ženklo kolekcijos sąlygos. Kainos USD, FOB Čingdao. Individualiai spausdinami dizainai prideda 15–20 darbo dienų kūrimui; naujos formos įkainojamos pagal projektą.'
+  caption: 'Visi bendro prekės ženklo produktai lieka OLagoon produktais ir turi OLagoon prekės ženklo tapatybę. Projekto apimtis, išskirtinumo laikotarpis ir galutinės sąlygos suderintos Bendro prekės ženklo projekto sutartyje.'
   head:
-    - Co-Brand Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Bendro prekės ženklo lygmuo
+    - Minimalus užsakymas (vnt.)
+    - Gamybos terminas
+    - Apmokėjimas
   rows:
-    - [Pilot Collection, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Standard Co-Branded Collection, 50–100, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Large / Multi-Region Collection, 100+, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [New Mold or Deep Localization, 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
+    - [Pilotinė kolekcija, 30–50, 12–16 savaičių, '30 % avansas / 70 % prieš siuntimą']
+    - [Standartinė bendro prekės ženklo kolekcija, 50–100, 12–16 savaičių, '30 % avansas / 70 % prieš siuntimą']
+    - [Didelė / kelių regionų kolekcija, 100+, 10–14 savaičių, '30 % avansas / 70 % prieš siuntimą']
+    - [
+        Nauja forma arba gili lokalizacija,
+        200+,
+        '12–16 savaičių + 15–20 dienų įrankių paruošimas',
+        '30 % avansas / 70 % prieš siuntimą',
+      ]
 faqs:
-  title: 'Co-Brand — FAQ'
-  subtitle: 'How OLagoon co-branding works, and how it differs from OEM and private label.'
+  title: 'Bendras prekės ženklas — DUK'
+  subtitle: 'Kaip veikia OLagoon bendro prekės ženklo programa ir kuo ji skiriasi nuo OEM ir nuosavo prekės ženklo.'
   items:
-    - title: 'Is co-branding the same as OEM or private label?'
-      description: 'No. OLagoon no longer runs an open OEM/private-label program. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand. Your identity appears as a co-brand, not as an unbranded third-party product.'
-    - title: 'Who can start a co-brand project?'
-      description: 'Qualified pool and leisure businesses: existing country partners, swim schools, resorts and hotels, event organizers, and communities. Send us a project brief and we confirm applicability before design work begins.'
-    - title: 'Will co-branding conflict with my country distributor?'
-      description: 'No. The one-country-one-distributor model takes priority. Co-brand collections are coordinated with the local country partner where one exists, so no parallel or competing brand appears inside a protected territory.'
-    - title: 'What is the minimum order for a co-brand collection?'
-      description: 'Pilot collections start at 30–50 units. Standard collections are 50–100 units; large or multi-region editions are 100+ units. Custom development timelines are agreed per project.'
-    - title: 'What amounts to OLagoon quality versus partner input?'
-      description: 'OLagoon owns product design, engineering, materials, construction, QC, and warranty. Partners contribute collection concept, naming, colors, graphics input, and go-to-market. This keeps one quality standard across every collection.'
-    - title: 'How do I apply?'
-      description: 'Complete the co-brand inquiry form with your business, market, and collection idea. We review fit, then respond within 3 business days with a proposal and the Co-Brand Project Agreement.'
+    - title: 'Ar bendras prekės ženklas yra tas pats kaip OEM ar nuosavas prekės ženklas?'
+      description: 'Ne. OLagoon nebevykdo atviros OEM ir nuosavo prekės ženklo programos. Bendro prekės ženklo produktai lieka OLagoon produktais — suprojektuoti, sukurti, patikrinti ir patvirtinti OLagoon prekės ženklo. Jūsų tapatybė atsiranda kaip bendras prekės ženklas, o ne kaip gaminys be prekės ženklo ar trečiosios šalies produktas.'
+    - title: 'Kas gali pradėti bendro prekės ženklo projektą?'
+      description: 'Kvalifikuotos baseinų ir laisvalaikio įmonės: esami šalių partneriai, plaukimo mokyklos, kurortai ir viešbučiai, renginių organizatoriai ir bendruomenės. Atsiųskite mums projekto aprašymą, o mes patvirtinsime tinkamumą prieš pradedant dizaino darbus.'
+    - title: 'Ar bendras prekės ženklas konfliktuos su mano šalies platintoju?'
+      description: 'Ne. Vienos šalies — vieno platintojo modelis turi pirmenybę. Bendro prekės ženklo kolekcijos suderinamos su vietiniu šalies partneriu, jei toks yra, todėl apsaugotoje teritorijoje neatsiranda joks lygiagretus ar konkuruojantis prekės ženklas.'
+    - title: 'Koks yra minimalus bendro prekės ženklo kolekcijos užsakymas?'
+      description: 'Pilotinės kolekcijos prasideda nuo 30–50 vienetų. Standartinės kolekcijos — 50–100 vienetų; didelės ar kelių regionų leidimai — 100+ vienetų. Individualios plėtros terminai suderinami pagal projektą.'
+    - title: 'Kas yra OLagoon kokybė, o kas — partnerio indėlis?'
+      description: 'OLagoon valdo produkto dizainą, inžineriją, medžiagas, konstrukciją, kokybės kontrolę ir garantiją. Partneriai prisideda prie kolekcijos koncepcijos, pavadinimų, spalvų, grafikos ir rinkos paleidimo. Taip kiekvienoje kolekcijoje išlaikomas vienas kokybės standartas.'
+    - title: 'Kaip kreiptis?'
+      description: 'Užpildykite bendro prekės ženklo užklausos formą su savo įmone, rinka ir kolekcijos idėja. Peržiūrime tinkamumą ir atsakome per 3 darbo dienas su pasiūlymu ir Bendro prekės ženklo projekto sutartimi.'
 cta:
-  title: 'Build a limited collection your members will remember.'
-  subtitle: 'Start a co-brand project with OLagoon and turn your club, resort, or community into a season-long attraction — backed by OLagoon engineering and warranty.'
+  title: 'Sukurkite ribotą kolekciją, kurią jūsų nariai prisimins.'
+  subtitle: 'Pradėkite bendro prekės ženklo projektą su OLagoon ir paverskite savo klubą, kurortą ar bendruomenę visą sezoną traukiančiu objektu — su OLagoon inžinerija ir garantija.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Pradėkite bendro prekės ženklo projektą'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Explore Country Partnership'
+    - text: 'Sužinokite daugiau apie šalies partnerystę'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Co-Brand With'
-  sentence: 'OLagoon co-brands with established pool and leisure businesses — country partners, swim schools, resorts and hotels, event organizers, and community programs — that want a distinctive, limited collection built on a reliable global brand.'
+  tagline: 'Su kuo kuriame bendrus prekės ženklus'
+  sentence: 'OLagoon kuria bendrus prekės ženklus su įsitvirtinusiomis baseinų ir laisvalaikio įmonėmis — šalių partneriais, plaukimo mokyklomis, kurortais ir viešbučiais, renginių organizatoriais ir bendruomenės programomis — kurios nori išskirtinės, ribotos kolekcijos, sukurtos patikimo pasaulinio prekės ženklo pagrindu.'
   audiences:
-    - 'Country Distributors'
-    - 'Swim & Aquatic Clubs'
-    - 'Resorts & Hotels'
-    - 'Event & Festival Organizers'
-    - 'Community Programs'
+    - 'Šalių platintojai'
+    - 'Plaukimo ir vandens sporto klubai'
+    - 'Kurortai ir viešbučiai'
+    - 'Renginių ir festivalių organizatoriai'
+    - 'Bendruomenės programos'

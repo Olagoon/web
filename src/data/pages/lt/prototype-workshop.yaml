@@ -1,95 +1,95 @@
 meta:
-  title: 'Prototype Workshop — Full-Scale Pool Prototyping & Water Testing | {SITE}'
-  description: 'From CAD to backyard-ready pool in 8-12 weeks. Our Prototype Workshop builds, fits, and water-tests custom inflatable pools. Start your prototype project today.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Prototipų dirbtuvės — visavertis baseinų prototipavimas ir vandens bandymai | {SITE}'
+  description: 'Nuo CAD modelio iki kiemo baseino per 8–12 savaičių. Mūsų prototipų dirbtuvės stato, įrengia ir vandenyje bando individualius pripučiamus baseinus. Pradėkite savo prototipo projektą jau šiandien.'
+back_text: 'Atgal į M&S centrą'
+home_label: 'Pradžia'
 
 hero:
-  tagline: 'Lab 05'
-  title: 'Prototype Workshop'
-  subtitle: 'From CAD model to water-ready pool — built, fitted, and proven'
+  tagline: '05 laboratorija'
+  title: 'Prototipų dirbtuvės'
+  subtitle: 'Nuo CAD modelio iki vandeniui paruošto baseino — pastatytas, įrengtas ir patikrintas'
   image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-  image_alt: 'OLagoon prototype workshop pool fabrication'
+  image_alt: 'OLagoon prototipų dirbtuvių baseinų gamyba'
 
-intro: 'A CAD model, no matter how detailed, cannot reveal how a pool will actually perform until it meets the water. That is why our Prototype Workshop is designed to translate engineering data into a physical, water-ready pool as quickly and accurately as possible. Every new OLagoon model — and every significant custom build — passes through this workshop before the production tooling is committed.'
+intro: 'Koks išsamus bebūtų CAD modelis, jis negali parodyti, kaip baseinas iš tikrųjų veiks, kol nesutinka vandens. Todėl mūsų prototipų dirbtuvės sukurtos taip, kad inžinerijos duomenis kuo greičiau ir tiksliau paverstų fiziniu, vandeniui paruoštu baseinu. Kiekvienas naujas OLagoon modelis — ir kiekvienas reikšmingas individualus gaminys — praeina šias dirbtuves, kol įsipareigojama gamybos įrangai.'
 
 content_html: |
-  <h2>Where design becomes reality</h2>
-  <p>The workshop is fully equipped for simultaneous fabrication of walls, floor, and fittings. This parallel-workflow approach cuts prototype lead time to 8-12 weeks from engineering release, compared to the industry norm of 16-20 weeks. When your application demands a specialised solution, we can move from concept to full-water validation in under three months.</p>
+  <h2>Kur dizainas tampa realybe</h2>
+  <p>Dirbtuvės pilnai įrengtos vienalaikiam sienų, dugno ir furnitūros gaminimui. Toks lygiagretus darbo eigos būdas sutrumpina prototipo gamybos terminą iki 8–12 savaičių nuo inžinerinio paleidimo, palyginti su pramonės standartu 16–20 savaičių. Kai jūsų taikymui reikalingas specializuotas sprendimas, nuo koncepcijos iki pilno vandens patvirtinimo galime pereiti per mažiau nei tris mėnesius.</p>
 
-  <h2>Workshop capabilities</h2>
+  <h2>Dirbtuvių galimybės</h2>
   <table>
-    <thead><tr><th>Workstation</th><th>Equipment</th><th>Purpose</th></tr></thead>
+    <thead><tr><th>Darbo vieta</th><th>Įranga</th><th>Paskirtis</th></tr></thead>
     <tbody>
-      <tr><td>Wall &amp; floor fabrication</td><td>CNC fabric cutter, heat-lamination press, drop-stitch core preparation station</td><td>Full-scale wall and floor production in all three construction types</td></tr>
-      <tr><td>Seam band &amp; chamber assembly</td><td>RF welding press, hot-air tacking station, inflation test jig</td><td>Fabrication of full-size seam band and chamber assemblies with all baffles and valves</td></tr>
-      <tr><td>Fitting &amp; assembly</td><td>Handle and D-ring welding fixtures, valve installation jigs, accessory bonding station</td><td>Complete outfitting: handles, D-rings, valves, drain fittings, accessories</td></tr>
-      <tr><td>Instrumentation bay</td><td>GPS speed sensor, pressure transducers, accelerometers, thermocouple array, data-logger</td><td>Water-test instrumentation installation and calibration</td></tr>
+      <tr><td>Sienų ir dugno gamyba</td><td>CNC audinio pjaustymo mašina, terminio laminavimo presas, drop-stitch šerdies paruošimo stotis</td><td>Visavertė sienų ir dugno gamyba visuose trijuose konstrukcijos tipuose</td></tr>
+      <tr><td>Siūlių juostų ir kamerų surinkimas</td><td>RF suvirinimo presas, karšto oro preliminaraus tvirtinimo stotis, pripūtimo bandymo stovas</td><td>Viso dydžio siūlių juostų ir kamerų blokų gamyba su visomis pertvaromis ir vožtuvais</td></tr>
+      <tr><td>Įranga ir surinkimas</td><td>Rankenų ir D žiedų suvirinimo įtaisai, vožtuvų montavimo kondūktorai, priedų sukibimo stotis</td><td>Visiškas įrengimas: rankenos, D žiedai, vožtuvai, nuleidimo jungtys, priedai</td></tr>
+      <tr><td>Instrumentų įlanka</td><td>GPS greičio daviklis, slėgio keitikliai, akselerometrai, termoporų matrica, duomenų registratorius</td><td>Vandens bandymų instrumentų montavimas ir kalibravimas</td></tr>
     </tbody>
   </table>
 
-  <h2>The prototype journey — step by step</h2>
+  <h2>Prototipo kelionė — žingsnis po žingsnio</h2>
   <ol>
-    <li><strong>Engineering handover</strong> — The design package (3D model, FEA report, bill of materials, layup schedule) is formally reviewed by the workshop lead and the project engineer. Any manufacturing concerns are flagged and resolved before cutting begins.</li>
-    <li><strong>Wall &amp; floor production</strong> — The walls and floor are built according to the engineering specification. For single-layer construction: the drop-stitch core is laminated with the specified PVC skin. For double-layer construction: the additional skin is applied over the base laminate before the pattern is cut. For fused construction: the lamination parameters are loaded from the approved process sheet and verified on a first-off coupon.</li>
-    <li><strong>Seam band fabrication</strong> — Fabric is cut using CNC-pattern templates, then RF-welded into full-size seam bands and chambers. Each chamber is inflated to test pressure and left for 24 h for initial stabilisation.</li>
-    <li><strong>Assembly &amp; fitting</strong> — Walls and floor are mated. Handles and D-rings are fitted, drain fittings and carry handles are installed, the inflation valve is torqued in, and the seam bands are aligned.</li>
-    <li><strong>Static tests</strong> — Before the pool is filled, it undergoes: structural check (full water load + 30 % reserve), chamber pressure-hold test, valve leak-down test, handle and mount pull-test.</li>
-    <li><strong>Water trial programme</strong> — 20 hours of in-water testing, detailed below.</li>
-    <li><strong>Prototype review</strong> — A formal sign-off meeting is held with engineering, production, and quality teams. Any required design changes are documented and incorporated into the production release.</li>
+    <li><strong>Inžinerinis perdavimas</strong> — Dizaino paketą (3D modelis, MKE ataskaita, medžiagų sąrašas, sluoksnių klojimo grafikas) formaliai peržiūri dirbtuvių vadovas ir projekto inžinierius. Visos gamybos abejonės pažymimos ir išsprendžiamos iki pjaustymo pradžios.</li>
+    <li><strong>Sienų ir dugno gamyba</strong> — Sienos ir dugnas statomi pagal inžinerinę specifikaciją. Vieno sluoksnio konstrukcijai: drop-stitch šerdis laminuojama su nurodytu PVC lukštu. Dviejų sluoksnių konstrukcijai: papildomas lukštas uždedamas ant bazinio laminato prieš pjaunant raštą. Sulietai konstrukcijai: laminavimo parametrai įkeliami iš patvirtinto proceso lapo ir tikrinami pirmuoju bandiniu.</li>
+    <li><strong>Siūlių juostų gamyba</strong> — Audinys pjaunamas pagal CNC raštų šablonus, tada RF suvirinamas į viso dydžio siūlių juostas ir kameras. Kiekviena kamera pripučiama iki bandomojo slėgio ir paliekama 24 valandoms pradiniam stabilizavimui.</li>
+    <li><strong>Surinkimas ir įrengimas</strong> — Sienos ir dugnas sujungiami. Montuojamos rankenos ir D žiedai, nuleidimo jungtys ir nešiojimo rankenos, pripūtimo vožtuvas įsukamas su momentu, siūlių juostos suderintos.</li>
+    <li><strong>Statikos bandymai</strong> — Prieš baseino pildymą atliekama: konstrukcinė patikra (pilna vandens apkrova + 30 % atsarga), kamerų slėgio išlaikymo bandymas, vožtuvų nuotėkio bandymas, rankenų ir tvirtinimų plėšimo bandymas.</li>
+    <li><strong>Vandens bandymų programa</strong> — 20 valandų bandymų vandenyje, išsamiai aprašyta toliau.</li>
+    <li><strong>Prototipo peržiūra</strong> — Suvedamas formalaus patvirtinimo susirinkimas su inžinerijos, gamybos ir kokybės komandomis. Visi reikalingi dizaino pakeitimai dokumentuojami ir įtraukiami į gamybos paleidimą.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-Hour Water Trial Programme — Test Schedule</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20 valandų vandens bandymų programa — tvarkaraštis</p>
     <div class="space-y-2 text-sm">
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">First fill — inflation check, wall alignment, and top-edge rigidity check</span>
+        <span class="w-12 text-xs font-bold text-blue-600">2 val.</span>
+        <span class="flex-1">Pirmasis pildymas — pripūtimo patikra, sienų suderinimas ir viršutinio krašto standumo kontrolė</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">4 h</span>
-        <span class="flex-1">Pressure trial — full-pressure hold, top-edge firmness, and sustained rigidity at 3 checkpoints</span>
+        <span class="w-12 text-xs font-bold text-blue-600">4 val.</span>
+        <span class="flex-1">Slėgio bandymas — pilno slėgio išlaikymas, viršutinio krašto tvirtumas ir pastovus standumas 3 kontrolės taškuose</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Stability test — wall rigidity, floor firmness, and seating comfort under full load</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 val.</span>
+        <span class="flex-1">Stabilumo bandymas — sienų standumas, dugno tvirtumas ir sėdėjimo komfortas esant pilnai apkrovai</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Edge-load test — seated load at four points along the top edge; deflection measured at the wall</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 val.</span>
+        <span class="flex-1">Krašto apkrovos bandymas — sėdimoji apkrova keturiuose taškuose išilgai viršutinio krašto; sienos plyšimas matuojamas</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Uneven-load test — offset load with 4 occupants of varying weight at the wall edge</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 val.</span>
+        <span class="flex-1">Nelygios apkrovos bandymas — poslinkio apkrova su 4 įvairaus svorio baseiną naudojančiais prie sienos krašto</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Endurance run — 3 h continuous filtration cycle; monitoring of chamber pressure, wall temperature, and seam condition</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 val.</span>
+        <span class="flex-1">Ištvermės užsisukimas — 3 val. nuolatinis filtravimo ciklas; stebima kameros slėgis, sienų temperatūra ir siūlių būklė</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">Final inspection — post-trial inspection of all components, tighten/check all fasteners, document findings</span>
+        <span class="w-12 text-xs font-bold text-blue-600">2 val.</span>
+        <span class="flex-1">Galutinė apžiūra — povandeninė visų komponentų apžiūra po bandymų, visų tvirtinimų priveržimas/patikra, išvadų dokumentavimas</span>
       </div>
     </div>
   </div>
 
-  <h2>Custom prototyping for unique applications</h2>
-  <p>The Prototype Workshop is where we solve the problems that standard production pools cannot address. Recent examples include:</p>
+  <h2>Individualus prototipavimas unikaliems taikymams</h2>
+  <p>Prototipų dirbtuvėse sprendžiame problemas, kurių standartinės gamybos baseinai neįveikia. Naujausi pavyzdžiai:</p>
   <ul>
-    <li>A rapid-deploy training pool for a fire-and-rescue academy, requiring integrated grab handles, reinforced entry points, and a heavy-duty floor for daily training drills — all prototyped, fitted, and tested at our facility.</li>
-    <li>A mobile therapy pool for a sports rehabilitation clinic, with a chiller-compatible circulation system, sealed equipment ports, and an insulated double-layer wall designed to hold temperature.</li>
-    <li>A compact family pool for a resort chain, where the prototype was used to validate stability, seating comfort, and durability under daily guest use before the client committed to a fleet of twelve.</li>
+    <li>Greitai išskleidžiamas mokomasis baseinas priešgaisrinei ir gelbėjimo akademijai — su integruotomis rankenomis, sustiprintais įėjimo taškais ir tvirtu dugnu kasdienėms treniruotėms. Visas prototipas pastatytas, įrengtas ir išbandytas mūsų įmonėje.</li>
+    <li>Mobilus terapijos baseinas sporto reabilitacijos klinikoje — su šaldymui pritaikyta cirkuliacine sistema, hermetiškais įrangos prievadais ir izoliuota dviejų sluoksnių siena, sukurta laikyti temperatūrą.</li>
+    <li>Kompaktiškas šeimos baseinas kurortų tinklui — prototipas buvo naudojamas patvirtinti stabilumą, sėdėjimo komfortą ir ilgamžiškumą kasdieniame svečių naudojime, kol klientas įsipareigojo dvylikos flotilei.</li>
   </ul>
 
-  <h2>Our prototyping team</h2>
-  <p>The workshop is staffed by eight multi-skilled fabrication technicians, each cross-trained in at least two of the three core disciplines (walls, chambers, fittings). The team lead is a master fabricator with 16 years of experience spanning custom one-off builds to production series. Every prototype is assigned a dedicated project engineer who serves as the single point of contact for the client throughout the build and trial process.</p>
+  <h2>Mūsų prototipavimo komanda</h2>
+  <p>Dirbtuvėse dirba aštuoni daugiaplaniai gamybos technikai, kiekvienas parengtas bent dviejose iš trijų pagrindinių sričių (sienos, kameros, furnitūra). Komandos vadovas — meistras gamintojas su 16 metų patirtimi nuo individualių iki serijinių gaminių. Kiekvienam prototipui skiriamas atskiras projekto inžinierius — vienintelis kontaktinis asmuo klientui viso gaminio ir bandymų proceso metu.</p>
 
-  <h2>Client involvement</h2>
-  <p>We actively encourage our clients to attend key milestones during the prototype build — particularly the initial fit-out review and the water trial. Your operational feedback during these stages is invaluable in fine-tuning the pool before it enters production. We do not build in a vacuum; we build in partnership with you.</p>
-  <p>The 20-hour water trial is also an opportunity for your team to familiarise themselves with the pool's operation, layout, and maintenance requirements, ensuring a smooth transition to service when the production pools are delivered.</p>
+  <h2>Kliento dalyvavimas</h2>
+  <p>Skatiname klientus dalyvauti svarbiausiuose prototipo gamybos etapuose — ypač pradinės įrangos peržiūroje ir vandens bandymuose. Jūsų operacinis grįžtamasis ryšys šiose stadijose neįkainojamas tobulinant baseiną prieš jo įėjimą į gamybą. Mes negaminame atsiskyrę — gaminame partnerystėje su jumis.</p>
+  <p>20 valandų vandens bandymai taip pat galimybė jūsų komandai susipažinti su baseino eksploatacija, išdėstymu ir priežiūros reikalavimais — tai užtikrins sklandų perėjimą prie tarnybos, kai pristatomi gamybos baseinai.</p>
 
 cta:
-  title: 'Start your prototype project'
-  subtitle: 'Tell us about the pool you need and we will propose a prototype development plan.'
-  button_text: 'Contact our prototyping team'
+  title: 'Pradėkite savo prototipo projektą'
+  subtitle: 'Papasakokite apie reikalingą baseiną, o mes pasiūlysime prototipo kūrimo planą.'
+  button_text: 'Susisiekite su mūsų prototipavimo komanda'
   button_link: /contact/

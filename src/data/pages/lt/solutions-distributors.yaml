@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'Baseinų didmeninės prekybos platinimo partnerių programa | {SITE}'
+  description: 'Prisijunkite prie OLagoon pasaulinio baseinų didmeninės prekybos platinimo tinklo. Išskirtinės teritorijos, visas pripučiamų baseinų produktų portfelis, konkurencingos didmeninės prekybos kainos ir nuolatinė klientų vadyba 50+ šalių.'
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: 'Platintojai'
+  title: 'Prisijunkite prie mūsų pasaulinio<br />platinimo tinklo'
+  subtitle: 'Baseinų didmeninės prekybos platinimo partnerių programa su išskirtinėmis teritorijomis, visu pripučiamų baseinų produktų portfeliu ir pasaulinio lygio palaikymu. OLagoon siunčia į 50+ šalių — ieškome patyrusių lauko poilsio ir laisvalaikio platintojų.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: 'OLagoon baseinų dizaino ir inžinerijos komandos susirinkimas'
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: 'Ką gauna platintojai'
+  subtitle: 'Viskas, ko jums reikia sėkmei savo rinkoje.'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'Išskirtinės teritorijos teisės'
+    - 'Visas produktų katalogas (baseinai, priedai, dalys)'
+    - 'Konkurencingos didmeninės prekybos kainos'
+    - 'Rinkodaros ir pardavimų medžiagos (išverstos)'
+    - 'Mokymų programa (produktai, pardavimai, priežiūra)'
+    - 'Mugės palaikymas'
+    - 'Mėginių programa'
+    - 'Tiesioginio siuntimo galimybė'
+    - 'Atskiras platintojų klientų vadybininkas'
+    - '45–60 dienų mokėjimo sąlygos'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: 'Dabartinis platinimas'
+  subtitle: 'OLagoon šiuo metu tiesiogiai aptarnauja šias rinkas.'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
-    - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
-    - name: Oceania
-      countries: 'Australia, New Zealand'
-    - name: Africa
-      countries: 'South Africa, Morocco'
+    - name: Europa
+      countries: 'Prancūzija, Vokietija, Jungtinė Karalystė, Ispanija, Italija, Nyderlandai, Švedija, Norvegija, Lenkija, Graikija'
+    - name: Azija
+      countries: 'Japonija, Pietų Korėja, Kinija, Tailandas, Singapūras'
+    - name: Artimieji Rytai
+      countries: 'JAE, Saudo Arabija'
+    - name: Amerika
+      countries: 'JAV, Kanada, Brazilija, Meksika'
+    - name: Okeanija
+      countries: 'Australija, Naujoji Zelandija'
+    - name: Afrika
+      countries: 'Pietų Afrika, Marokas'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'Pasirengę tapti platintoju?'
+  subtitle: 'Pateikite paraišką į mūsų platintojų programą arba atsisiųskite platintojų informacinį rinkinį.'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'Pateikti paraišką į platintojų programą'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'Atsisiųsti platintojų rinkinį'
       href: '/resources/download-catalog/'
       variant: 'secondary'

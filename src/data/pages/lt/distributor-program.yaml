@@ -1,117 +1,128 @@
 meta:
-  title: 'Country Partners — One Country, One Official OLagoon Distributor | {SITE}'
-  description: 'Apply to become the official OLagoon distributor for your country. One authorized partner per market, territory protection, direct-factory margins, annual rebates, and a 10-module country partner support program for global pool distributors.'
+  title: 'Šalies partneriai — viena šalis, vienas oficialus OLagoon platintojas | {SITE}'
+  description: 'Teikite paraišką tapti oficialiu OLagoon platintoju savo šalyje. Vienas įgaliotas partneris kiekvienai rinkai, teritorijos apsauga, tiesioginės gamyklos maržos, metinės premijos ir 10 modulių šalies partnerių palaikymo programa pasaulio baseinų platintojams.'
   keywords:
-    - 'country partnership program'
-    - 'become a distributor'
-    - 'pool distributorship'
-    - 'one country one distributor'
-    - 'inflatable pool distributor'
-    - 'pool distribution'
-    - 'country partnership application'
+    - 'šalių partnerystės programa'
+    - 'tapti platintoju'
+    - 'baseinų platintojavimas'
+    - 'viena šalis vienas platintojas'
+    - 'pripučiamų baseinų platintojas'
+    - 'baseinų platinimas'
+    - 'šalies partnerystės paraiška'
 hero:
-  tagline: 'Country Partnership'
-  title: 'One Country.<br />One Official OLagoon Distributor.'
-  subtitle: 'OLagoon appoints a single authorized country distributor for each approved market. Exclusive territory, dealer pricing with annual rebates, and a full distributor support program — in exchange for a signed agreement and a real commitment to build the market.'
+  tagline: 'Šalies partnerystė'
+  title: 'Viena šalis.<br />Vienas oficialus OLagoon platintojas.'
+  subtitle: 'OLagoon skiria vieną įgaliotą šalies platintoją kiekvienai patvirtintai rinkai. Išskirtinė teritorija, dealerių kainos su metinėmis premijomis ir visa platintojų palaikymo programa — mainais už pasirašytą sutartį ir realų įsipareigojimą kurti rinką.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Teikite paraišką dėl šalies partnerystės'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Find Your Local Distributor'
+    - text: 'Raskite savo vietinį platintoją'
       href: /distributor-program/
       variant: secondary
-    - text: 'Request Dealer Price List'
+    - text: 'Užsisakykite dealerių kainų sąrašą'
       href: /contact/?subject=Dealer Price List
       variant: secondary
 stats:
   - value: '1'
-    label: 'Official distributor per country or region'
+    label: 'Oficialus platintojas kiekvienai šaliai ar regionui'
   - value: '100–300'
-    label: 'Minimum first order (Country / Regional)'
+    label: 'Minimalus pirmasis užsakymas (šalies / regioninis)'
   - value: '50+'
-    label: 'Countries served globally'
+    label: 'Šalys, aptarnaujamos visame pasaulyje'
   - value: '12–16'
-    label: 'Weeks standard lead time (FOB Qingdao)'
+    label: 'Savaičių standartinis gamybos terminas (FOB Čingdao)'
 features:
-  title: 'Why Partner With OLagoon'
-  subtitle: 'A one-country-one-distributor model with the support structure to make the territory pay. Exclusivity is earned and maintained — not a permanent right.'
+  title: 'Kodėl verta bendradarbiauti su OLagoon'
+  subtitle: 'Vienos šalies — vieno platintojo modelis su palaikymo struktūra, padedančia teritorijai atsipirkti. Išskirtinumas užsitarnaujamas ir palaikomas — tai nėra nuolatinė teisė.'
   columns: 3
   items:
-    - title: 'Territory Exclusivity'
-      description: 'One authorized distributor per country or region. No parallel imports, no internal competition. Your investment builds your own moat.'
+    - title: 'Teritorijos išskirtinumas'
+      description: 'Vienas įgaliotas platintojas kiekvienai šaliai ar regionui. Jokių lygiagrečių importų, jokios vidaus konkurencijos. Jūsų investicija stato jūsų pačių gynybinį pranašumą.'
       icon: 'tabler:shield-check'
-    - title: 'Channel Conflict Protection'
-      description: 'Direct orders from your region are routed through you, and pricing protects your margin. OLagoon does not sell around its country partners.'
+    - title: 'Apsauga nuo kanalų konfliktų'
+      description: 'Tiesioginiai užsakymai iš jūsų regiono nukreipiami per jus, o kainodara apsaugo jūsų maržą. OLagoon neaplenkia savo šalių partnerių.'
       icon: 'tabler:users'
-    - title: 'Direct-Factory Margins & Rebates'
-      description: 'Dealer price list with rebates on committed volumes. No middlemen. FOB Qingdao shipping with full export documentation.'
+    - title: 'Tiesioginės gamyklos maržos ir premijos'
+      description: 'Dealerių kainų sąrašas su premijomis už įsipareigotus kiekius. Jokių tarpininkų. FOB Čingdao siuntimas su visą eksporto dokumentacija.'
       icon: 'tabler:coins'
-    - title: '10-Module Partner Support Program'
-      description: 'Onboarding, go-to-market, training, marketing and joint market funding, spare parts and after-sales, warranty, ordering tools, and a partner portal — covered in your Distribution Agreement.'
+    - title: '10 modulių partnerių palaikymo programa'
+      description: 'Įvedimas, rinkos paleidimas, mokymai, rinkodara ir bendras rinkos finansavimas, atsarginės dalys ir pokontrolinis aptarnavimas, garantija, užsakymo įrankiai ir partnerių portalas — visa tai numatyta jūsų Platinimo sutartyje.'
       icon: 'tabler:rocket'
-    - title: 'Marketing & Joint Market Funds'
-      description: 'Localized campaign assets, dealer POS materials, event kits, digital content in multiple languages, and co-marketing support for launch seasons.'
+    - title: 'Rinkodara ir bendri rinkos fondai'
+      description: 'Lokalizuotos kampanijų priemonės, dealerių POS medžiagos, renginių rinkiniai, skaitmeninis turinys keliomis kalbomis ir bendros rinkodaros parama paleidimo sezonams.'
       icon: 'tabler:mood-smile'
-    - title: 'Product, Sales & Technical Training'
-      description: 'Structured onboarding sessions on product, sales, and technical knowledge, with updated materials as the range evolves.'
+    - title: 'Produktų, pardavimų ir techniniai mokymai'
+      description: 'Struktūruoti įvedimo mokymai apie produktus, pardavimus ir technines žinias, su atnaujinama medžiaga, besivystant asortimentui.'
       icon: 'tabler:presentation'
-    - title: 'Spare Parts & After-Sales Support'
-      description: 'Spare parts supply, warranty registration and claims handling, and product datasheets and manuals for your local service team.'
+    - title: 'Atsarginės dalys ir pokontrolinis aptarnavimas'
+      description: 'Atsarginių dalių tiekimas, garantijos registravimas ir reikalavimų tvarkymas bei produkto duomenų lapai ir instrukcijos jūsų vietinei aptarnavimo komandai.'
       icon: 'tabler:settings'
-    - title: 'Dedicated Account Manager & Partner Portal'
-      description: 'A personal distributor manager plus access to price lists, order status, and marketing resources through the OLagoon partner portal.'
+    - title: 'Skirtas klientų vadybininkas ir partnerių portalas'
+      description: 'Asmeninis platintojų vadybininkas bei prieiga prie kainų sąrašų, užsakymų būsenos ir rinkodaros išteklių per OLagoon partnerių portalą.'
       icon: 'tabler:user-check'
 table:
-  title: 'Partnership Tiers, MOQ & Order Terms'
-  subtitle: 'Choose the tier that matches your market potential. All prices in USD, FOB Qingdao.'
-  caption: 'Sample and trial orders (5–30 units) carry no territorial protection. Country exclusivity applies only to signed Country / Regional Distributor agreements — it is maintained by first-order completion, annual purchase targets, local stock, after-sales capability, and continued market investment, and is not a permanent or perpetual right.'
+  title: 'Partnerystės lygmenys, MOQ ir užsakymų sąlygos'
+  subtitle: 'Pasirinkite lygmenį, atitinkantį jūsų rinkos potencialą. Visos kainos USD, FOB Čingdao.'
+  caption: 'Pavyzdžių ir bandomieji užsakymai (5–30 vnt.) neturi teritorijos apsaugos. Šalies išskirtinumas taikomas tik pasirašytoms šalies / regioninio platintojo sutartims — jis palaikomas pirmojo užsakymo įvykdymu, metiniais pirkimo tikslais, vietinėmis atsargomis, pokontrolinio aptarnavimo galimybėmis ir nuolatine rinkos investicija ir nėra nuolatinė ar amžina teisė.'
   head:
-    - Program Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Programos lygmuo
+    - Minimalus užsakymas (vnt.)
+    - Gamybos terminas
+    - Apmokėjimas
   rows:
-    - [Sample / Product Evaluation, 5–10, 15–20 working days, 100% prepaid]
-    - [Trial Order, 10–30, 15–20 working days, 100% prepaid]
-    - [Authorized Dealer, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Country / Regional Distributor, 100–300, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [Custom & Private Label (standard), 50+, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Deep Custom (new molds, packaging), 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
-    - [Full Product Line Rights, '300–1,000', 10–14 weeks, 30% deposit / 70% before shipment]
+    - [Pavyzdys / produkto įvertinimas, 5–10, 15–20 darbo dienų, 100 % išankstinis apmokėjimas]
+    - [Bandomasis užsakymas, 10–30, 15–20 darbo dienų, 100 % išankstinis apmokėjimas]
+    - [Įgaliotas dealeris, 30–50, 12–16 savaičių, '30 % avansas / 70 % prieš siuntimą']
+    - [Šalies / regioninis platintojas, 100–300, 10–14 savaičių, '30 % avansas / 70 % prieš siuntimą']
+    - [
+        Individualus ir nuosavas prekės ženklas (standartinis),
+        50+,
+        12–16 savaičių,
+        '30 % avansas / 70 % prieš siuntimą',
+      ]
+    - [
+        Gilus individualizavimas (naujos formos,
+        pakuotė),
+        200+,
+        '12–16 savaičių + 15–20 dienų įrankių paruošimas',
+        '30 % avansas / 70 % prieš siuntimą',
+      ]
+    - [Visos produktų linijos teisės, '300–1 000', 10–14 savaičių, '30 % avansas / 70 % prieš siuntimą']
 faqs:
-  title: 'Country Partnership — FAQ'
-  subtitle: 'The questions serious country partners ask before applying.'
+  title: 'Šalies partnerystė — DUK'
+  subtitle: 'Klausimai, kurių klausia rimti šalies partneriai prieš pateikdami paraišką.'
   items:
-    - title: 'What does one-country-one-distributor really mean?'
-      description: 'OLagoon appoints a single authorized distributor with exclusive rights for a defined territory. We do not sell from our global or regional channels into a protected country. Your territory ownership holds for as long as the Distribution Agreement is met.'
-    - title: 'Is the territory exclusive forever?'
-      description: 'No. Exclusivity is conditional, not perpetual. It is maintained through a signed Distribution Agreement, completion of your first order, annual purchase targets, local stock, after-sales capability, and continued market investment. If these are not met, the territory can be renegotiated or reassigned.'
-    - title: 'What is the minimum first order?'
-      description: 'Country and regional distributors start at 100–300 units; authorized dealers at 30–50 units; trial orders from 10–30 units let you validate the market first (trial and sample orders carry no territory protection). Custom and private-label programs follow separate MOQs listed in the tiers above.'
-    - title: 'What support is included in the 10-module support program?'
-      description: 'Tiers and qualification, territory protection, MOQ / pricing / annual rebates, inventory and order execution, marketing assets and joint market funds, product / sales / technical training, spare parts and after-sales, warranty registration, the partner portal, and product datasheets, marketing asset library, annual rebate schedule, and shipping and packing lists.'
-    - title: 'How does OLagoon protect me from channel conflict?'
-      description: 'Each territory has exactly one authorized distributor. Inquiries and direct orders from your region are routed through you, website forms are forwarded toward the local partner where one exists, and the global team only escalates when a partner does not respond.'
-    - title: 'What are the shipping and payment terms?'
-      description: 'Orders ship FOB Qingdao with full export documentation. Production orders are 30% deposit with 70% before shipment; trial and sample orders are prepaid. Production runs take 12–16 weeks at 50–100 units, 10–14 weeks at 300–1,000 units, and 8–12 weeks above 1,000 units; sample runs ship in 15–20 working days.'
-    - title: 'How do I apply?'
-      description: 'Send your application via the contact form with market details. We review market fit, retail presence, and logistics capability, then respond within 3 business days with next steps and a sample Distribution Agreement.'
+    - title: 'Ką iš tiesų reiškia viena šalis — vienas platintojas?'
+      description: 'OLagoon skiria vieną įgaliotą platintoją su išskirtinėmis teisėmis apibrėžtai teritorijai. Mes neparduodame iš savo pasaulinių ar regioninių kanalų į apsaugotą šalį. Jūsų teritorijos nuosavybė galioja tiek, kiek laikomasi Platinimo sutarties.'
+    - title: 'Ar teritorija išskirtinė visam laikui?'
+      description: 'Ne. Išskirtinumas yra sąlyginis, o ne amžinas. Jis palaikomas pasirašyta Platinimo sutartimi, pirmojo užsakymo įvykdymu, metiniais pirkimo tikslais, vietinėmis atsargomis, pokontrolinio aptarnavimo galimybėmis ir nuolatine rinkos investicija. Jei šios sąlygos nėra vykdomos, teritorija gali būti peržiūrėta arba perduota kitam.'
+    - title: 'Koks yra minimalus pirmasis užsakymas?'
+      description: 'Šalies ir regioniniai platintojai pradeda nuo 100–300 vienetų; įgalioti dealeriai — nuo 30–50 vienetų; bandomieji užsakymai nuo 10–30 vienetų leidžia pirma patikrinti rinką (bandomieji ir pavyzdžių užsakymai neturi teritorijos apsaugos). Individualios ir nuosavo prekės ženklo programos seka atskirus MOQ, nurodytus aukščiau esančiuose lygmenyse.'
+    - title: 'Koks palaikymas įtrauktas į 10 modulių palaikymo programą?'
+      description: 'Lygmenys ir kvalifikacija, teritorijos apsauga, MOQ / kainodara / metinės premijos, atsargos ir užsakymų vykdymas, rinkodaros priemonės ir bendri rinkos fondai, produktų / pardavimų / techniniai mokymai, atsarginės dalys ir pokontrolinis aptarnavimas, garantijos registravimas, partnerių portalas bei produkto duomenų lapai, rinkodaros priemonių biblioteka, metinis premijų grafikas ir siuntimo bei pakavimo sąrašai.'
+    - title: 'Kaip OLagoon apsaugo mane nuo kanalų konfliktų?'
+      description: 'Kiekvienoje teritorijoje yra būtent vienas įgaliotas platintojas. Užklausos ir tiesioginiai užsakymai iš jūsų regiono nukreipiami per jus, svetainės formos persiunčiamos vietiniam partneriui, jei toks yra, o pasaulinė komanda eskaluoja tik tada, kai partneris neatsako.'
+    - title: 'Kokios yra siuntimo ir apmokėjimo sąlygos?'
+      description: 'Užsakymai siunčiami FOB Čingdao su visą eksporto dokumentacija. Gamybos užsakymai — 30 % avansas, 70 % prieš siuntimą; bandomieji ir pavyzdžių užsakymai apmokami iš anksto. Gamyba trunka 12–16 savaičių 50–100 vienetų atveju, 10–14 savaičių 300–1 000 vienetų ir 8–12 savaičių virš 1 000 vienetų; pavyzdžiai išsiunčiami per 15–20 darbo dienų.'
+    - title: 'Kaip kreiptis?'
+      description: 'Atsiųskite paraišką per kontaktų formą su rinkos informacija. Peržiūrime rinkos tinkamumą, mažmeninį buvimą ir logistikos galimybes, tada atsakome per 3 darbo dienas su tolesniais žingsniais ir pavyzdine Platinimo sutartimi.'
 cta:
-  title: 'Own your market.'
-  subtitle: 'Apply for the OLagoon Country Partnership and get a response within 3 business days.'
+  title: 'Valdykite savo rinką.'
+  subtitle: 'Teikite paraišką dėl OLagoon šalies partnerystės ir gaukite atsakymą per 3 darbo dienas.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Teikite paraišką dėl šalies partnerystės'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Download the Program Overview'
+    - text: 'Atsisiųskite programos apžvalgą'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Partner With'
-  sentence: 'OLagoon partners with established outdoor, garden, and leisure distributors who serve retail chains, rental operators, swim schools, resorts, and residential buyers with premium drop-stitch inflatable pools — and who commit to building the OLagoon brand in their country.'
+  tagline: 'Su kuo bendradarbiaujame'
+  sentence: 'OLagoon bendradarbiauja su įsitvirtinusiais lauko, sodo ir laisvalaikio platintojais, aptarnaujančiais mažmeninės prekybos tinklus, nuomos operatorius, plaukimo mokyklas, kurortus ir privačius pirkėjus aukščiausios klasės drop-stitch pripučiamais baseinais — ir įsipareigojančiais kurti OLagoon prekės ženklą savo šalyje.'
   audiences:
-    - 'Pool & Outdoor Leisure Distributors'
-    - 'Outdoor & Sports Retail'
-    - 'Rental & Resort Operators'
-    - 'Swim & Aquatic Schools'
-    - 'Backyard Leisure Communities'
+    - 'Baseinų ir lauko poilsio platintojai'
+    - 'Lauko prekių ir sporto mažmeninė prekyba'
+    - 'Nuomos ir kurortų operatoriai'
+    - 'Plaukimo ir vandens sporto mokyklos'
+    - 'Kiemo poilsio bendruomenės'

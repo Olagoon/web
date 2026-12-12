@@ -1,98 +1,98 @@
 meta:
-  title: 'Request a Quotation — OEM pool Manufacturing | {SITE}'
-  description: 'Request a detailed quotation for your inflatable pools project. OEM/ODM manufacturing, private label, or custom fleets — we respond within 2 business days.'
+  title: 'Komercinio pasiūlymo užklausa — OEM baseinų gamyba | {SITE}'
+  description: 'Pateikite išsamios užklausos dėl savo pripučiamų baseinų projekto komerciniam pasiūlymui. OEM/ODM gamyba, nuosavas prekės ženklas ar individualios flotilės — atsakome per 2 darbo dienas.'
   keywords:
-    - 'request pool quote'
-    - 'oem inflatable pool quote'
-    - 'pool factory quotation'
-    - 'inflatable pools price'
+    - 'baseinų komercinio pasiūlymo užklausa'
+    - 'oem pripučiamų baseinų pasiūlymas'
+    - 'baseinų gamyklos komercinis pasiūlymas'
+    - 'pripučiamų baseinų kaina'
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Project'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Gaukite pasiūlymą
+  title: 'Komercinio pasiūlymo užklausa<br />jūsų projektui'
+  subtitle: 'Papasakokite apie savo reikalavimus, o mūsų komanda per 2 darbo dienas pateiks išsamų komercinį pasiūlymą.'
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Kaip tai veikia
+  subtitle: 'Keturi paprasti žingsniai nuo užklausos iki pasiūlymo.'
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your product type, quantity, and specifications. The more detail you provide, the more accurate your quotation.'
+    - title: '1 žingsnis: pateikite savo reikalavimus'
+      description: 'Užpildykite toliau pateiktą formą su produkto tipu, kiekiu ir specifikacijomis. Kuo daugiau detalių pateiksite, tuo tikslesnis bus pasiūlymas.'
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our engineering team reviews your requirements and may contact you for clarification. We provide recommendations on product configuration and options.'
+    - title: '2 žingsnis: peržiūrime ir patariame'
+      description: 'Mūsų inžinerijos komanda peržiūri jūsų reikalavimus ir gali susisiekti dėl patikslinimų. Teikiame rekomendacijas dėl produkto konfigūracijos ir parinkčių.'
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, MOQ, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: '3 žingsnis: gaukite pasiūlymą'
+      description: 'Gaunate išsamų komercinį pasiūlymą su vieneto kaina, MOQ, gamybos terminu, mokėjimo sąlygomis ir siuntimo parinktimis. Paprastai per 48 valandas.'
       icon: tabler:currency-dollar
-    - title: 'Step 4: Sample & Production'
-      description: 'After quote acceptance, we proceed to sample production (if applicable) or directly to mass production. Regular updates throughout the process.'
+    - title: '4 žingsnis: pavyzdys ir gamyba'
+      description: 'Priėmus pasiūlymą pereiname prie pavyzdžio gamybos (jei taikytina) arba tiesiai prie serijinės gamybos. Reguliarus informavimas viso proceso metu.'
       icon: tabler:building-factory
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us About Your Project'
-  subtitle: 'All fields with * are required.'
+  tagline: Pasiūlymo forma
+  title: 'Papasakokite apie savo projektą'
+  subtitle: 'Visi laukai su * yra privalomi.'
   contact_fields:
-    firstName: First Name
-    lastName: Last Name
-    companyName: Company Name
-    email: E-mail
+    firstName: Vardas
+    lastName: Pavardė
+    companyName: Įmonės pavadinimas
+    email: El. paštas
   fields:
-    - name: Product Category
+    - name: Produkto kategorija
       type: select
       options:
-        - Inflatable Pools
-        - Portable Hot Tubs
-        - Thermal Cover
-        - Pool Accessory
-        - Custom OEM/ODM
-    - name: Application
+        - Pripučiami baseinai
+        - Perkeliamos karštos vonios
+        - Terminė danga
+        - Baseino priedas
+        - Individualus OEM/ODM
+    - name: Taikymas
       type: select
       options:
-        - Backyard / Family
-        - Resort & Hospitality
-        - Therapy & Rehabilitation
-        - Fire & Rescue Training
-        - Municipal / Institutional
-        - OEM / Private Label
-        - Personal / Recreational
-        - Other
-    - name: Quantity
+        - Kiemas / Šeima
+        - Kurortai ir svetingumas
+        - Terapija ir reabilitacija
+        - Priešgaisrinis ir gelbėjimo mokymas
+        - Savivaldybė / Institucija
+        - OEM / Nuosavas prekės ženklas
+        - Asmeninis / Poilsis
+        - Kita
+    - name: Kiekis
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: pvz. 50 vienetų
+    - name: Tikslinė rinka
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: pvz. Europa, Šiaurės Amerika, Artimieji Rytai
+    - name: Pristatymo šalis
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Material Preference
+      placeholder: pvz. Italija, JAE, JAV, Australija
+    - name: Medžiagų pageidavimas
       type: select
       options:
-        - No Preference
-        - Marine-Grade PVC (1100 dtex)
-        - Drop-Stitch Core
-        - EVA Foam Padding
-    - name: Filtration & Pump Requirement
+        - Be pageidavimų
+        - Jūrinės klasės PVC (1100 dtex)
+        - Drop-stitch šerdis
+        - EVA putplasčio pamušalas
+    - name: Filtravimo ir siurblio reikalavimas
       type: text
-      placeholder: e.g. standard filtration package, electric pump, custom colors
-    - name: Customization Required
+      placeholder: pvz. standartinis filtravimo paketas, elektrinis siurblys, individualios spalvos
+    - name: Reikalingas individualizavimas
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: pvz. individualios spalvos, prekės ženklo logotipas, pakavimas, specialios jungtys
+    - name: Laiko planas
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: pvz. pristatymas per 90 dienų
+    - name: Papildomi reikalavimai
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements — include reference drawings, specifications, or links if available
-    - name: Upload Specification
+      placeholder: Aprašykite savo taikymą, technines specifikacijas ar specialius reikalavimus — pridėkite nuorodinius brėžinius, specifikacijas ar nuorodas, jei yra
+    - name: Įkelkite specifikaciją
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, DWG, DXF)
-    - name: Upload Logo / Artwork
+      placeholder: Įkelkite savo specifikacijos lapą, brėžinį arba dokumentą (PDF, DWG, DXF)
+    - name: Įkelkite logotipą / grafiką
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
+      placeholder: Įkelkite savo logotipą ar grafiką individualiam apipavidalinimui (AI, EPS, PNG)
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our sales team and we will respond within 24 hours.'
+  title: 'Verčiau aptartumėte el. paštu?'
+  subtitle: 'Siųskite savo užklausą tiesiogiai mūsų pardavimų komandai, o mes atsakysime per 24 valandas.'
   actions:
     - variant: primary
-      text: Email us directly
+      text: Rašykite mums el. paštu
       href: /contact/

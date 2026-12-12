@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'OLagoon prekės ženklas — baseinų inžinerija ir partnerystė | {SITE}'
+  description: 'OLagoon: pripučiamų baseinų prekės ženklas, bendradarbiaujantis su laisvalaikio prekės ženklais, platintojais, plaukimo klubais ir įmonėmis per bendro prekės ženklo kolekcijas, nuosavus prekės ženklus ir šalių platinimo programas.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'OLagoon prekės ženklas'
+    - 'pripučiamų baseinų prekės ženklas'
+    - 'baseinų gamintojas Kinijoje'
 hero:
-  tagline: Brand
+  tagline: Prekės ženklas
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Vandenyno našumas kiekvienam banglentininkui
+  cta: Atraskite įrangą →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Atraskite baseinus
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Pozicija
+  subtitle: Vandenyno našumas kiekvienam banglentininkui
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Produktai
+  cta: Visi produktai →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: Pasaulinis
+  title: 'Prieinama {count} regionuose'
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: Socialiniai tinklai
+  title: Ką skaito banglentininkai
+  read_guide: Skaityti vadovą →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Pradėkite savo vandenyno kelionę
+  subtitle: 'Kiekvienas produktas su CE sertifikatu. Su garantija. Sukurtas tikriems kiemams.'
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: Apie {BRAND}

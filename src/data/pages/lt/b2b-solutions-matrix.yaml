@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'B2B klientų sprendimų matrica | {SITE}'
+  description: 'Išsami OLagoon B2B klientų sprendimų matrica, apimanti 12 klientų tipų — nuo lauko įmonių steigėjų iki vasaros stovyklų operatorių.'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: B2B klientų sprendimai
+  title: '12 B2B sprendimų,<br />pritaikytų jūsų verslui'
+  subtitle: 'Nuo įmonių steigėjų iki pasaulinių platintojų — raskite tiksliai jūsų verslo modeliui, pramonei ir tikslams sukurtą OLagoon sprendimą.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: OLagoon gamykla ir gamybos įmonė
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: Klientų sprendimų matrica
+  subtitle: 'Kiekvienas kliento tipas, jo pagrindinis poreikis ir jam skirtas OLagoon sprendimo puslapis.'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: Lauko įmonės steigėjas
+      need: Prekės ženklo kūrimas
+      solutionPage: Sukurkite savo baseinų prekės ženklą
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: Esamo lauko prekės ženklo vadovas
+      need: Lauko prekės ženklo plėtra
+      solutionPage: Plėskite lauko prekės ženklo portfelį
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: El. prekybos verslininkas
+      need: El. prekybos augimas
+      solutionPage: El. prekybos baseinų prekės ženklo plėtra
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: Sveikatingumo ir SPA operatorius
+      need: Sveikatingumo programos
+      solutionPage: Sveikatingumo ir SPA baseinų programa
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: Nuomos ir renginių operatorius
+      need: Nuomos operacijos
+      solutionPage: Ilgaamžė baseinų nuomos flotilė
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: Kurortų ir viešbučių operatorius
+      need: Svečių patogumai
+      solutionPage: Kurortų baseinų paketas
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: Plaukimo mokyklos ir vandens sporto programos
+      need: Mokymai ir edukacija
+      solutionPage: Plaukimo mokyklos baseinų programa
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: Prabangių vilų ir atostogų nuomos operatorius
+      need: Aukščiausio lygio svečių patirtis
+      solutionPage: Prabangių vilų baseinų paketas
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: Mažmeninės prekybos tinklo pirkėjas
+      need: Mažmeninės prekybos kanalas
+      solutionPage: Mažmeninės prekybos nuosavo prekės ženklo programa
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: Regioninis platintojas ir tiekimo grandinės partneris
+      need: Regioninis platinimas
+      solutionPage: Regioninis OEM ir tiekimo grandinės partneris
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: Korporacinių renginių ir aktyvacijų agentūra
+      need: Korporaciniai renginiai
+      solutionPage: Korporacinių renginių baseinų paketas
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: Vasaros stovyklų ir jaunimo programų operatorius
+      need: Jaunimo programos
+      solutionPage: Vasaros stovyklos baseinų paketas
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: 'Nežinote, kuris sprendimas tinka jūsų verslui?'
+  subtitle: 'Aprašykite savo projektą mūsų B2B komandai, ir mes rekomenduosime tinkamą konfigūraciją bei kainas.'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: Pasikalbėkite su mūsų B2B komanda
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: Atsisiųsti katalogą
       href: /resources/download-catalog/

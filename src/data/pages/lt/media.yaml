@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Medijų centras — spauda ir OLagoon ištekliai | {SITE}'
+  description: 'OLagoon medijų centras: pranešimai spaudai, prekės ženklo medžiaga ir ištekliai iš mūsų pripučiamų baseinų gamybos įmonės.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'OLagoon spauda'
+    - 'baseinų gamintojo medijos'
+    - 'pripučiamų baseinų spaudos rinkinys'
+    - 'baseinų įmonės naujienos'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: Ištekliai
+  title: Medijų centras
+  subtitle: Atsisiųskite prekės ženklo medžiagą, produktų vaizdus, katalogus ir vaizdo įrašus
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: Produktų nuotraukos
+    desc: Didelės raiškos produktų nuotraukos žiniatinkliui, spaudai ir mažmeninei prekybai.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - Baseinų galerija
+      - Drop-stitch baseinų galerija
+      - pripučiamų baseinų galerija
+      - Priedai ir saugos įranga
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: Logotipas ir prekės ženklo rinkinys
+    desc: Oficialūs OLagoon logotipo failai, spalvų paletė, tipografija ir prekės ženklo gairės.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - Pagrindinis logotipas (PNG/SVG/EPS)
+      - Ženklelis
+      - Spalvų paletė
+      - Tipografijos specifikacijos
+      - Prekės ženklo gairių PDF
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: PDF katalogai
+    desc: Produktų katalogai, specifikacijų lapai ir techninė dokumentacija parsisiuntimui.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - 2026 m. produktų katalogas
+      - OEM/ODM galimybių pristatymas
+      - Baseinų serijos brošiūra
+      - Techninės specifikacijos
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: Vaizdo įrašai
+    desc: Produktų demonstracijos, gamyklos apžiūros, prekės ženklo filmai ir klientų atsiliepimai.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - Produktų demonstracijos
+      - Gamyklos apžiūra
+      - Prekės ženklo filmas
+      - Klientų istorijos
+      - Naudojimo vadovai
 
-request_access: Request access →
+request_access: 'Prašyti prieigos →'
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: Reikia pagalbos ieškant medžiagos?
+  desc: Susisiekite su mūsų prekės ženklo komanda dėl individualių medžiagų užklausų, žiniasklaidos partnerysčių ar spaudos užklausų.
   links:
-    - label: Visit our factory
+    - label: Aplankykite mūsų gamyklą
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: Pamatykite mūsų 12 000 m² gamybos įmonę
+    - label: Prekės ženklo gairės
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: Sužinokite apie OLagoon prekės ženklą
+    - label: Tapkite mūsų partneriu
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: OEM, ODM ir platinimo užklausos
