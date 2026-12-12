@@ -1,89 +1,89 @@
 meta:
-  title: 'RF Welding Center — Dielectric Bonding for Airtight Seams | {SITE}'
-  description: 'Radio-frequency welding technology delivering compliant airtight seams. Peel testing, air-retention validation, and custom seam specifications.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'מרכז ריתוך RF — חיבור דיאלקטרי לתפרים אטומים | {SITE}'
+  description: 'טכנולוגיית ריתוך בתדר רדיו המספקת תפרים אטומים תואמי תקנים. בדיקות קילוף, אימות החזקת אוויר ומפרטי תפרים מותאמים.'
+back_text: 'חזרה למרכז המו״פ'
+home_label: 'בית'
 
 hero:
   tagline: 'Lab 03'
-  title: 'RF Welding Center'
-  subtitle: 'Dielectric bonding technology for welds that hold under pressure'
+  title: 'מרכז ריתוך RF'
+  subtitle: 'טכנולוגיית חיבור דיאלקטרי לריתוכים שמחזיקים תחת לחץ'
   image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-  image_alt: 'OLagoon RF welding dielectric bonding process'
+  image_alt: 'תהליך החיבור הדיאלקטרי בריתוך RF של OLagoon'
 
-intro: 'An inflatable pool is only as reliable as its seams. A single weak weld can compromise an entire chamber — and in a filled pool, a chamber failure is not an inconvenience; it is a safety hazard. At OLagoon, we have invested in a dedicated Radio-Frequency (RF) Welding Center that combines industrial-grade dielectric welding presses with rigorous process control and post-weld testing. Every seam we produce is documented, traceable, and certified to meet or exceed the requirements of EN 16582-1 and EN 16582-3 — the European standards for domestic above-ground swimming pools.'
+intro: 'בריכה מתנפחת אמינה רק כמו התפרים שלה.ריתוך חלש אחד יכול לפגוע בתא שלם — ובבריכה מלאה, כשל של תא אינו אי-נוחות; הוא סיכון בטיחותי. ב-OLagoon השקנו במרכז ייעודי לריתוך בתדר רדיו (RF) המשלב מכבשי ריתוך דיאלקטרי בדרגה תעשייתית עם בקרת תהליכים קפדנית ובדיקות לאחר ריתוך. כל תפר שאנו מייצרים מתועד, ניתן לאפיון ומוסמך לעמוד בדרישות EN 16582-1 ו-EN 16582-3 או לחרוג מהן — התקנים האירופיים לבריכות שחייה ביתיות מעל הקרקע.'
 
 content_html: |
-  <h2>The science behind the seam</h2>
-  <p>RF welding uses high-frequency electromagnetic energy (typically 27.12 MHz) to excite the polar molecules within PVC-coated fabric, generating heat precisely at the material interface. Unlike hot-air or hot-wedge welding, RF welding creates a true molecular bond — the two fabric layers fuse into a single homogeneous material at the weld zone, producing a joint that is as strong as the parent material itself.</p>
+  <h2>המדע שמאחורי התפר</h2>
+  <p>ריתוך RF משתמש באנרגיה אלקטרומגנטית בתדירות גבוהה (בדרך כלל 27.12 MHz) כדי לעורר את המולקולות הקוטביות בתוך בד מצופה PVC, ולייצר חום בדיוק בממשק החומר. בניגוד לריתוך באוויר חם או בטריז חם, ריתוך RF יוצר קשר מולקולרי אמיתי — שתי שכבות הבד מתמזגות לחומר אחד הומוגני באזור הריתוך, ומפיקות חיבור חזק לא פחות מהחומר המקורי עצמו.</p>
 
-  <h2>Welding equipment and process control</h2>
-  <p>Our welding centre is equipped with:</p>
+  <h2>ציוד ריתוך ובקרת תהליכים</h2>
+  <p>מרכז הריתוך שלנו מצויד ב:</p>
   <table>
-    <thead><tr><th>Machine</th><th>Power / Capacity</th><th>Application</th></tr></thead>
+    <thead><tr><th>מכונה</th><th>הספק / כושר</th><th>יישום</th></tr></thead>
     <tbody>
-      <tr><td>Dielectric RF press 1</td><td>15 kW, platen 2000 × 600 mm</td><td>Main longitudinal seams, seam-band-to-wall joints</td></tr>
-      <tr><td>Dielectric RF press 2</td><td>10 kW, platen 1500 × 500 mm</td><td>Baffle welds, seam-band closure joints, valve patches</td></tr>
-      <tr><td>CNC controlled RF welder</td><td>8 kW, XY table 2500 × 1200 mm</td><td>Curved seams, logo/panel embossing, precision patchwork</td></tr>
-      <tr><td>Hot-wedge automatic welder</td><td>Variable temperature, 1.2 m/min max</td><td>Backup method for thick PVC seam-band fabric and repair work</td></tr>
+      <tr><td>מכבש RF דיאלקטרי 1</td><td>15 kW, משטח 2000 × 600 מ״מ</td><td>תפרים אורכיים ראשיים, חיבורי רצועת-תפר-לקיר</td></tr>
+      <tr><td>מכבש RF דיאלקטרי 2</td><td>10 kW, משטח 1500 × 500 מ״מ</td><td>ריתוכי מחיצות, חיבורי סגירת רצועות תפר, טלאי שסתומים</td></tr>
+      <tr><td>מרתך RF מבוקר CNC</td><td>8 kW, שולחן XY בגודל 2500 × 1200 מ״מ</td><td>תפרים מעוקלים, טבעת לוגו/פאנל, עבודת טלאים מדויקת</td></tr>
+      <tr><td>מרתך אוטומטי בטריז חם</td><td>טמפרטורה משתנה, עד 1.2 מ׳/דקה</td><td>שיטת גיבוי לבד רצועות תפר PVC עבה ולעבודות תיקון</td></tr>
     </tbody>
   </table>
-  <p>Every RF press is equipped with closed-loop temperature and pressure monitoring. Weld parameters — power, press time, cooling time, electrode pressure — are programmed per material type and recorded in our Manufacturing Execution System (MES) for full traceability.</p>
+  <p>כל מכבש RF מצויד בניטור טמפרטורה ולחץ במעגל סגור. פרמטרי הריתוך — הספק, זמן לחיצה, זמן קירור, לחץ אלקטרודה — מתוכנתים לפי סוג החומר ונרשמים במערכת ניהול הייצור (MES) שלנו לאפיון מלא.</p>
 
-  <h2>Weld quality tests — every seam, every pool</h2>
-  <p>Weld integrity is verified through a mandatory four-test protocol:</p>
+  <h2>בדיקות איכות ריתוך — כל תפר, כל בריכה</h2>
+  <p>שלמות הריתוך מאומתת באמצעות פרוטוקול בדיקות חובה בן ארבעה שלבים:</p>
   <ol>
-    <li><strong>Visual inspection</strong> — 100 % of seams are visually inspected for burn-through, misalignment, contamination, or incomplete fusion. Reject rate threshold: 0.5 % of linear metres.</li>
-    <li><strong>Peel test</strong> — A 25 mm wide strip is cut from a test coupon welded with each production batch. Minimum peel force: 120 N/25 mm for PVC 1100 dtex.</li>
-    <li><strong>Air-retention test</strong> — Every completed chamber is pressurised to 1.5 × working pressure and held for 30 minutes. Pressure drop must not exceed 2 %.</li>
-    <li><strong>Thermal cycling test</strong> — Sample coupons are cycled from -20 °C to +60 °C for 50 cycles, then peel-tested again. Acceptable strength loss: &lt; 10 %.</li>
+    <li><strong>בדיקה חזותית</strong> — 100% מהתפרים נבדקים חזותית לאיתור כוויות חוררות, חוסר יישור, זיהום או היתוך חלקי. סף שיעור דחייה: 0.5% מהמטרים הליניאריים.</li>
+    <li><strong>בדיקת קילוף</strong> — רצועה ברוחב 25 מ״מ נחתכת מדגימת ביקורת שרותכה עם כל מנת ייצור. כוח קילוף מינימלי: 120 N/25 מ״מ ל-PVC 1100 dtex.</li>
+    <li><strong>בדיקת החזקת אוויר</strong> — כל תא מוגמר מלחץ ל-1.5 × לחץ העבודה ומוחזק 30 דקות. ירידת הלחץ לא תעלה על 2%.</li>
+    <li><strong>בדיקת מחזורי חום</strong> — דגימות ביקורת עוברות 50 מחזורים מ--20 °C עד +60 °C ואז נבדקות שוב בקילוף. אובדן חוזק מקובל: פחות מ-10%.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Peel Strength Comparison — RF vs Hot-Air Welding (PVC 1100 dtex)</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">השוואת חוזק קילוף — ריתוך RF מול ריתוך באוויר חם (PVC 1100 dtex)</p>
     <div class="space-y-3">
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">RF Weld</span>
+        <span class="w-24 text-xs font-medium">ריתוך RF</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">184 N</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Hot-Air</span>
+        <span class="w-24 text-xs font-medium">אוויר חם</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">130 N</span>
       </div>
       <div class="flex items-center gap-3">
-        <span class="w-24 text-xs font-medium">Min</span>
+        <span class="w-24 text-xs font-medium">מינימום</span>
         <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
           <div class="h-full bg-green-500 rounded" style="width:48%"></div>
         </div>
         <span class="text-xs font-bold w-12 text-right">96 N</span>
       </div>
     </div>
-    <p class="text-xs text-gray-400 mt-2">RF welding consistently achieves 90-95 % of parent-material strength, well above the minimum.</p>
+    <p class="text-xs text-gray-400 mt-2">ריתוך RF משיג בעקביות 90-95% מחוזק החומר המקורי, הרבה מעל המינימום.</p>
   </div>
 
-  <h2>Professional expertise</h2>
-  <p>Our welding team is led by a senior process engineer with 11 years of experience in dielectric welding of coated textiles. Each operator completes a 6-month in-house certification programme before being allowed to work on production seams. Recertification is required annually, including a practical weld test evaluated against our internal Grade-A standard (peel strength ≥ 160 N/25 mm).</p>
+  <h2>מומחיות מקצועית</h2>
+  <p>צוות הריתוך שלנו בראשות מהנדס תהליכים בכיר עם 11 שנות ניסיון בריתוך דיאלקטרי של טקסטילים מצופים. כל מפעיל משלים תוכנית הסמכה פנימית של 6 חודשים לפני שמתאפשר לו לעבוד על תפרי ייצור. נדרשת הסמכה מחדש מדי שנה, הכוללת מבחן ריתוך מעשי המוערך מול הסטנדרט הפנימי שלנו בדרגה A (חוזק קילוף של 160 N/25 מ״מ לפחות).</p>
 
-  <h2>Custom welding solutions for unique requirements</h2>
-  <p>We understand that one welding specification does not fit every application. Our RF Welding Center routinely develops custom seam configurations for clients with special requirements:</p>
+  <h2>פתרונות ריתוך מותאמים לדרישות ייחודיות</h2>
+  <p>אנו מבינים שמפרט ריתוך אחד לא מתאים לכל יישום.מרכז הריתוך RF שלנו מפתח באופן שגרתי תצורות תפר מותאמות ללקוחות עם דרישות מיוחדות:</p>
   <ul>
-    <li><strong>Multi-layer reinforcement patches</strong> — for high-wear areas such as the wall corners and entry points, we develop multi-pass RF welds that integrate a wear-resistant outer layer without compromising flexibility.</li>
-    <li><strong>Conductive or RF-opaque seams</strong> — for specialty applications requiring electromagnetic shielding, we weld in conductive mesh layers within the seam stack-up.</li>
-    <li><strong>Colour-change panel welding</strong> — dual-colour fabric panels (e.g. orange wall + grey floor) welded with a concealed overlap to maintain brand aesthetics without a visible join line.</li>
+    <li><strong>טלאי חיזוק רב-שכבתיים</strong> — לאזורי בלאי גבוה כמו פינות קירות ונקודות כניסה, אנו מפתחים ריתוכי RF רב-מעברים המשלבים שכבה חיצונית עמידה לשחיקה בלי לפגוע בגמישות.</li>
+    <li><strong>תפרים מוליכים או אטומים ל-RF</strong> — ליישומים מיוחדים הדורשים מיסוך אלקטרומגנטי, אנו מרתכים שכבות רשת מוליכה בתוך מחסנית התפר.</li>
+    <li><strong>ריתוך פאנלים בשינוי צבע</strong> — פאנלי בד דו-צבעוניים (למשל קיר כתום + רצפה אפורה) המרותכים בחפיפה מוסתרת לשמירה על אסתטיקת המותג בלי קו חיבור נראה לעין.</li>
   </ul>
 
-  <h2>Our commitment to you</h2>
-  <p>Every pool we deliver carries our weld-quality guarantee: if any seam fails in normal service within the warranty period, we repair or replace the affected chamber at no cost, and a root-cause investigation is performed to prevent recurrence. This is not simply a warranty — it is a commitment to continuous improvement driven by real-world operational data.</p>
-  <p>When you choose OLagoon, you are choosing seams that are engineered, tested, and documented — not just welded. That is the difference between a pool that holds water and a pool that holds up season after season.</p>
+  <h2>המחויבות שלנו כלפיכם</h2>
+  <p>כל בריכה שאנו מוסרים נושאת את ערבון איכות הריתוכים שלנו: אם תפר כלשהו נכשל בשירות רגיל בתוך תקופת האחריות, אנו מתקנים או מחליפים את התא הפגועה ללא עלות, ומבוצעת חקירת שורש כדי למנוע הישנות. זו לא סתם אחריות — זו מחויבות לשיפור מתמיד המונע נתונים תפעוליים אמיתיים.</p>
+  <p>כשאתם בוחרים ב-OLagoon, אתם בוחרים בתפרים שתוכננו, נבדקו ותועדו — לא סתם רותכו. זה ההבדל בין בריכה שמחזיקה מים לבריכה שמחזיקה מעמד עונה אחרי עונה.</p>
 
 cta:
-  title: 'Discuss your welding requirements'
-  subtitle: 'Custom seam specifications, material compatibility, or process validation.'
-  button_text: 'Contact our welding team'
+  title: 'דנו בדרישות הריתוך שלכם'
+  subtitle: 'מפרטי תפרים מותאמים, תאימות חומרים או אימות תהליכים.'
+  button_text: 'צרו קשר עם צוות הריתוך שלנו'
   button_link: /contact/

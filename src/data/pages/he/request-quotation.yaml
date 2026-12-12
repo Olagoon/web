@@ -1,98 +1,98 @@
 meta:
-  title: 'Request a Quotation — OEM pool Manufacturing | {SITE}'
-  description: 'Request a detailed quotation for your inflatable pools project. OEM/ODM manufacturing, private label, or custom fleets — we respond within 2 business days.'
+  title: 'בקשת הצעת מחיר — ייצור בריכות OEM | {SITE}'
+  description: 'בקשו הצעת מחיר מפורטת לפרויקט הבריכות המתנפחות שלכם. ייצור OEM/ODM, מותג פרטי או צי מותאם — אנו מגיבים בתוך 2 ימי עסקים.'
   keywords:
-    - 'request pool quote'
-    - 'oem inflatable pool quote'
-    - 'pool factory quotation'
-    - 'inflatable pools price'
+    - 'בקשת הצעת מחיר לבריכות'
+    - 'הצעת מחיר לבריכה מתנפחת OEM'
+    - 'הצעת מחיר ממפעל בריכות'
+    - 'מחיר בריכות מתנפחות'
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Project'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: קבלו הצעת מחיר
+  title: 'בקשת הצעת מחיר<br />לפרויקט שלכם'
+  subtitle: 'ספרו לנו על הדרישות שלכם והצוות שלנו יגיב עם הצעת מחיר מפורטת בתוך 2 ימי עסקים.'
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: איך זה עובד
+  subtitle: 'ארבעה שלבים פשוטים מהפנייה ועד ההצעה.'
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your product type, quantity, and specifications. The more detail you provide, the more accurate your quotation.'
+    - title: 'שלב 1: הגישו את הדרישות שלכם'
+      description: 'מלאו את הטופס למטה עם סוג המוצר, הכמות והמפרטים שלכם. ככל שתספקו יותר פרטים, ההצעה שלכם תהיה מדויקת יותר.'
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our engineering team reviews your requirements and may contact you for clarification. We provide recommendations on product configuration and options.'
+    - title: 'שלב 2: אנחנו בודקים ומייעצים'
+      description: 'צוות ההנדסה שלנו בודק את הדרישות שלכם ועשוי ליצור איתכם קשר לצורך הבהרות. אנו מספקים המלצות על תצורת המוצר והאפשרויות.'
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, MOQ, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'שלב 3: קבלו את ההצעה שלכם'
+      description: 'אתם מקבלים הצעת מחיר מפורטת הכוללת תמחור ליחידה, MOQ, זמן אספקה, תנאי תשלום ואפשרויות משלוח. בדרך כלל בתוך 48 שעות.'
       icon: tabler:currency-dollar
-    - title: 'Step 4: Sample & Production'
-      description: 'After quote acceptance, we proceed to sample production (if applicable) or directly to mass production. Regular updates throughout the process.'
+    - title: 'שלב 4: דגימה וייצור'
+      description: 'לאחר קבלת ההצעה, אנו עוברים לייצור דגימה (אם רלוונטי) או ישירות לייצור סדרתי. עדכונים קבועים לאורך כל התהליך.'
       icon: tabler:building-factory
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us About Your Project'
-  subtitle: 'All fields with * are required.'
+  tagline: טופס הצעת מחיר
+  title: 'ספרו לנו על הפרויקט שלכם'
+  subtitle: 'כל השדות המסומנים ב-* הם שדות חובה.'
   contact_fields:
-    firstName: First Name
-    lastName: Last Name
-    companyName: Company Name
-    email: E-mail
+    firstName: שם פרטי
+    lastName: שם משפחה
+    companyName: שם החברה
+    email: דוא״ל
   fields:
-    - name: Product Category
+    - name: קטגוריית מוצר
       type: select
       options:
-        - Inflatable Pools
-        - Portable Hot Tubs
-        - Thermal Cover
-        - Pool Accessory
-        - Custom OEM/ODM
-    - name: Application
+        - בריכות מתנפחות
+        - ג׳קוזי נייד
+        - כיסוי תרמי
+        - אביזר לבריכה
+        - OEM/ODM מותאם
+    - name: יישום
       type: select
       options:
-        - Backyard / Family
-        - Resort & Hospitality
-        - Therapy & Rehabilitation
-        - Fire & Rescue Training
-        - Municipal / Institutional
-        - OEM / Private Label
-        - Personal / Recreational
-        - Other
-    - name: Quantity
+        - חצר / משפחה
+        - אתרי נופש ואירוח
+        - טיפול ושיקום
+        - הדרכת כיבוי וחילוץ
+        - עירוני / מוסדי
+        - OEM / מותג פרטי
+        - אישי / פנאי
+        - אחר
+    - name: כמות
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: למשל 50 יחידות
+    - name: שוק יעד
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: למשל אירופה, צפון אמריקה, המזרח התיכון
+    - name: מדינת מסירה
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Material Preference
+      placeholder: למשל איטליה, איחוד האמירויות, ארה״ב, אוסטרליה
+    - name: העדפת חומר
       type: select
       options:
-        - No Preference
-        - Marine-Grade PVC (1100 dtex)
-        - Drop-Stitch Core
-        - EVA Foam Padding
-    - name: Filtration & Pump Requirement
+        - בלי העדפה
+        - PVC בדרגה ימית (1100 dtex)
+        - ליבת drop-stitch
+        - ריפוד קצף EVA
+    - name: דרישת סינון ומשאבה
       type: text
-      placeholder: e.g. standard filtration package, electric pump, custom colors
-    - name: Customization Required
+      placeholder: למשל ערכת סינון סטנדרטית, משאבה חשמלית, צבעים מותאמים
+    - name: התאמה אישית נדרשת
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: למשל צבעים מותאמים, מיתוג/לוגו, אריזה, חיבורים מיוחדים
+    - name: לוח זמנים
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: למשל מסירה בתוך 90 יום
+    - name: דרישות נוספות
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements — include reference drawings, specifications, or links if available
-    - name: Upload Specification
+      placeholder: תארו את היישום, המפרטים הטכניים או כל דרישה מיוחדת — צרפו שרטוטי ייחוס, מפרטים או קישורים אם ישנם
+    - name: העלאת מפרט
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, DWG, DXF)
-    - name: Upload Logo / Artwork
+      placeholder: העלו את גיליון המפרט, השרטוט או מסמך ייחוס (PDF, DWG, DXF)
+    - name: העלאת לוגו / גרפיקה
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
+      placeholder: העלו את הלוגו או הגרפיקה שלכם למיתוג מותאם (AI, EPS, PNG)
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our sales team and we will respond within 24 hours.'
+  title: 'מעדיפים לדון בדוא״ל?'
+  subtitle: 'שלחו את הפנייה שלכם ישירות לצוות המכירות שלנו ונגיב בתוך 24 שעות.'
   actions:
     - variant: primary
-      text: Email us directly
+      text: שלחו לנו דוא״ל ישירות
       href: /contact/

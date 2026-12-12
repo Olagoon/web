@@ -1,146 +1,146 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'יצירת קשר — פניות שותפות ומוצרים | {SITE}'
+  description: 'צרו קשר עם OLagoon לפניות שותפות, מיתוג משותף ומותג פרטי, או לציים מקצועיים. מותג בריכות מתנפחות, אנו מגיבים בתוך יומי עסקיםיים.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'הצעת מחיר למפיץ בריכות'
+    - 'ספק בריכות מקצועי'
+    - 'יצירת קשר עם יצרן בריכות'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: יצירת קשר
+  title: דברו איתנו
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: שלחו לנו הודעה
+  subtitle: להצעות מחיר, לשאלות טכניות או לפניות שותפות, כתבו לנו שורה. אנו מגיבים בתוך יום עסקים אחד.
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: שלחו פנייה ← קבלו הצעת מחיר
+  success_message: תודה! ההודעה שלכם הגיעה לתיבת הדואר שלנו. נגיב בתוך יום עסקים אחד.
+  error_message: משהו השתבש בשליחת ההודעה שלכם. נסו שוב או שלחו לנו דוא״ל ישירות.
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'אנטי-ספאם: אנא פתרו את הבא'
   fields:
     - name: country
-      label: Country
+      label: מדינה
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: היקף הזמנה משוער
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: בחרו את ההיקף המשוער שלכם...
         - value: sample
-          label: Samples / Prototypes only
+          label: דגימות / אבות-טיפוס בלבד
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 יחידות (דגימות / ניסיון)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 יחידות
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 יחידות
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ יחידות (תמחור נפח)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: האם נדרשת התאמה אישית?
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: בחרו סוג התאמה אישית...
         - value: none
-          label: Standard product (no customization)
+          label: מוצר סטנדרטי (בלי התאמה אישית)
         - value: logo
-          label: Custom Logo / Branding only
+          label: לוגו / מיתוג מותאם בלבד
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: מיתוג משותף מלא (גודל, צבע, גרפיקה, אריזה)
         - value: consultation
-          label: Not sure — need consultation
+          label: לא בטוחים — נדרשת התייעצות
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: קטגוריות מוצרים מעניינות
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: בחרו קטגוריית מוצר...
         - value: all
-          label: All products / Full catalog
+          label: כל המוצרים / הקטלוג המלא
         - value: pool
-          label: pools / inflatable pool
+          label: בריכות / בריכה מתנפחת
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: אביזרי בריכה וחלקי חילוף
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: אביזרים (משאבות, משוטים, תיקים)
       step: 1
     - name: firstName
-      label: First Name
+      label: שם פרטי
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: שם משפחה
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: שם החברה
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: דוא״ל
       row: 3
       type: email
       step: 2
     - name: tel
-      label: TEL
+      label: טלפון
       row: 3
       type: tel
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: כתובת
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: מיקוד
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: נושא
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: הודעה
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: דרכים נוספות ליצור איתנו קשר
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: פניות מכירה
+      description: הצעות מחיר, תצורות, בקשות סוכנים והזמנות בכמות גדולה.
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: תמיכה טכנית
+      description: אחריות, תיקונים, חלקי חילוף ושאלות הפעלה.
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: עיתונות ושותפויות
+      description: ערכות מדיה, חסות ושיתוף פעולה ענפי.
       icon: tabler:news
-    - title: Phone
+    - title: טלפון
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: דוא״ל
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
+    - title: מטה
       description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
+  title: המיקום שלנו
+  subtitle: בקרו אותנו במטה שלנו
   address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
   zoom: 15

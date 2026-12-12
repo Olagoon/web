@@ -1,95 +1,95 @@
 meta:
-  title: 'Prototype Workshop — Full-Scale Pool Prototyping & Water Testing | {SITE}'
-  description: 'From CAD to backyard-ready pool in 8-12 weeks. Our Prototype Workshop builds, fits, and water-tests custom inflatable pools. Start your prototype project today.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'סדנת אב-טיפוס — יצירת אבות-טיפוס בקנה מידה מלא ובדיקות מים | {SITE}'
+  description: 'מ-CAD לבריכה מוכנה לחצר בתוך 8-12 שבועות. סדנת האב-טיפוס שלנו בונה, מרכיבה ובודקת במים בריכות מתנפחות מותאמות. התחילו את פרויקט האב-טיפוס שלכם היום.'
+back_text: 'חזרה למרכז המו״פ'
+home_label: 'בית'
 
 hero:
   tagline: 'Lab 05'
-  title: 'Prototype Workshop'
-  subtitle: 'From CAD model to water-ready pool — built, fitted, and proven'
+  title: 'סדנת אב-טיפוס'
+  subtitle: 'מדגם CAD לבריכה מוכנה למים — נבנית, מורכבת ומוכחת'
   image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-  image_alt: 'OLagoon prototype workshop pool fabrication'
+  image_alt: 'בניית בריכה בסדנת האב-טיפוס של OLagoon'
 
-intro: 'A CAD model, no matter how detailed, cannot reveal how a pool will actually perform until it meets the water. That is why our Prototype Workshop is designed to translate engineering data into a physical, water-ready pool as quickly and accurately as possible. Every new OLagoon model — and every significant custom build — passes through this workshop before the production tooling is committed.'
+intro: 'דגם CAD, לא משנה כמה מפורט הוא, אינו יכול לחשוף איך בריכה תתפקד בפועל עד שהיא פוגשת את המים. לכן סדנת האב-טיפוס שלנו נועדה לתרגם נתוני הנדסה לבריכה פיזית מוכנה למים במהירות ובדיוק המרבי. כל דגם חדש של OLagoon — וכל בנייה מותאמת משמעותית — עובר דרך הסדנה הזו לפני שמתחייבים לכלי הייצור.'
 
 content_html: |
-  <h2>Where design becomes reality</h2>
-  <p>The workshop is fully equipped for simultaneous fabrication of walls, floor, and fittings. This parallel-workflow approach cuts prototype lead time to 8-12 weeks from engineering release, compared to the industry norm of 16-20 weeks. When your application demands a specialised solution, we can move from concept to full-water validation in under three months.</p>
+  <h2>המקום שבו עיצוב הופך למציאות</h2>
+  <p>הסדנה מצוידת במלואה לייצור בו-זמני של קירות, רצפה וחיבורים. גישת עבודה מקבילית זו מקצרת את זמן האספקה של אב-הטיפוס ל-8-12 שבועות משחרור ההנדסה, בהשוואה לנורמה בענף של 16-20 שבועות. כשהיישום שלכם דורש פתרון מיוחד, אנו יכולים לעבור מהקונספט לאימות מלא במים בתוך פחות משלושה חודשים.</p>
 
-  <h2>Workshop capabilities</h2>
+  <h2>יכולות הסדנה</h2>
   <table>
-    <thead><tr><th>Workstation</th><th>Equipment</th><th>Purpose</th></tr></thead>
+    <thead><tr><th>תחנת עבודה</th><th>ציוד</th><th>מטרה</th></tr></thead>
     <tbody>
-      <tr><td>Wall &amp; floor fabrication</td><td>CNC fabric cutter, heat-lamination press, drop-stitch core preparation station</td><td>Full-scale wall and floor production in all three construction types</td></tr>
-      <tr><td>Seam band &amp; chamber assembly</td><td>RF welding press, hot-air tacking station, inflation test jig</td><td>Fabrication of full-size seam band and chamber assemblies with all baffles and valves</td></tr>
-      <tr><td>Fitting &amp; assembly</td><td>Handle and D-ring welding fixtures, valve installation jigs, accessory bonding station</td><td>Complete outfitting: handles, D-rings, valves, drain fittings, accessories</td></tr>
-      <tr><td>Instrumentation bay</td><td>GPS speed sensor, pressure transducers, accelerometers, thermocouple array, data-logger</td><td>Water-test instrumentation installation and calibration</td></tr>
+      <tr><td>ייצור קירות ורצפה</td><td>חותך בד CNC, מכבש למינציה בחום, תחנת הכנת ליבת drop-stitch</td><td>ייצור קירות ורצפה בקנה מידה מלא בכל שלוש שיטות הבנייה</td></tr>
+      <tr><td>הרכבת רצועות תפר ותאים</td><td>מכבש ריתוך RF, תחנת הלחמה באוויר חם, ג׳יג בדיקת ניפוח</td><td>ייצור רצועות תפר והרכבות תאים בגודל מלא עם כל המחיצות והשסתומים</td></tr>
+      <tr><td>התקנה והרכבה</td><td>תבניות ריתוך ידיות וטבעות D, ג׳יגים להתקנת שסתומים, תחנת הדבקת אביזרים</td><td>ציוד מלא: ידיות, טבעות D, שסתומים,חיבורי ניקוז, אביזרים</td></tr>
+      <tr><td>מפרץ מכשור</td><td>חיישן מהירות GPS, ממירי לחץ, מדי תאוצה, מערך תרמו-צמדים, רושם נתונים</td><td>התקנה וכיול של מכשור בדיקות מים</td></tr>
     </tbody>
   </table>
 
-  <h2>The prototype journey — step by step</h2>
+  <h2>מסע אב-הטיפוס — שלב אחר שלב</h2>
   <ol>
-    <li><strong>Engineering handover</strong> — The design package (3D model, FEA report, bill of materials, layup schedule) is formally reviewed by the workshop lead and the project engineer. Any manufacturing concerns are flagged and resolved before cutting begins.</li>
-    <li><strong>Wall &amp; floor production</strong> — The walls and floor are built according to the engineering specification. For single-layer construction: the drop-stitch core is laminated with the specified PVC skin. For double-layer construction: the additional skin is applied over the base laminate before the pattern is cut. For fused construction: the lamination parameters are loaded from the approved process sheet and verified on a first-off coupon.</li>
-    <li><strong>Seam band fabrication</strong> — Fabric is cut using CNC-pattern templates, then RF-welded into full-size seam bands and chambers. Each chamber is inflated to test pressure and left for 24 h for initial stabilisation.</li>
-    <li><strong>Assembly &amp; fitting</strong> — Walls and floor are mated. Handles and D-rings are fitted, drain fittings and carry handles are installed, the inflation valve is torqued in, and the seam bands are aligned.</li>
-    <li><strong>Static tests</strong> — Before the pool is filled, it undergoes: structural check (full water load + 30 % reserve), chamber pressure-hold test, valve leak-down test, handle and mount pull-test.</li>
-    <li><strong>Water trial programme</strong> — 20 hours of in-water testing, detailed below.</li>
-    <li><strong>Prototype review</strong> — A formal sign-off meeting is held with engineering, production, and quality teams. Any required design changes are documented and incorporated into the production release.</li>
+    <li><strong>מסירת הנדסה</strong> — חבילת העיצוב (דגם תלת-ממדי, דוח FEA, רשימת חומרים, לוח שכבות) נבדקת רשמית על ידי ראש הסדנה ומהנדס הפרויקט. כל חשש ייצורי מסומן ונפתר לפני תחילת החיתוך.</li>
+    <li><strong>ייצור קירות ורצפה</strong> — הקירות והרצפה נבנים לפי מפרט ההנדסה. לבניית שכבה בודדת: ליבת ה-drop-stitch מולמינה בעור PVC שצוין. לבניית שתי שכבות: העור הנוסף מוחל על הלמינט הבסיסי לפני חיתוך התבנית. לבנייה מותכת: פרמטרי הלמינציה נטענים מגיליון התהליך המאושר ומאומתים על דגימת ביקורת ראשונה.</li>
+    <li><strong>ייצור רצועות תפר</strong> — הבד נחתך באמצעות תבניות CNC, ואז מרותך ב-RF לרצועות תפר ותאים בגודל מלא. כל תא מנופח ללחץ בדיקה ומושאר ל-24 שעות לייצוב ראשוני.</li>
+    <li><strong>הרכבה והתקנה</strong> — קירות ורצפה מחוברים. ידיות וטבעות D מותקנות, חיבורי ניקוז וידיות נשיאה מורכבים, שסתום הניפוח מהודק ורצועות התפר מיושרות.</li>
+    <li><strong>בדיקות סטטיות</strong> — לפני מילוי הבריכה היא עוברת: בדיקה מבנית (עומס מים מלא + 30% עתודה), בדיקת החזקת לחץ בתאים, בדיקת דליפת שסתום, בדיקת מתיחה לידיות ולמגשים.</li>
+    <li><strong>תוכנית ניסוי מים</strong> — 20 שעות של בדיקות במים, מפורטות להלן.</li>
+    <li><strong>סקירת אב-טיפוס</strong> — נערכת פגישת אישור רשמית עם צוותי ההנדסה, הייצור והאיכות. שינויי עיצוב נדרשים מתועדים ומשולבים בשחרור הייצור.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-Hour Water Trial Programme — Test Schedule</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">תוכנית ניסוי מים של 20 שעות — לוח בדיקות</p>
     <div class="space-y-2 text-sm">
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">First fill — inflation check, wall alignment, and top-edge rigidity check</span>
+        <span class="w-12 text-xs font-bold text-blue-600">2 שע׳</span>
+        <span class="flex-1">מילוי ראשון — בדיקת ניפוח, יישור קירות ובדיקת קשיחות השפה העליונה</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">4 h</span>
-        <span class="flex-1">Pressure trial — full-pressure hold, top-edge firmness, and sustained rigidity at 3 checkpoints</span>
+        <span class="w-12 text-xs font-bold text-blue-600">4 שע׳</span>
+        <span class="flex-1">ניסוי לחץ — החזקה בלחץ מלא, מוצקות השפה העליונה וקשיחות מתמשכת ב-3 נקודות ביקורת</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Stability test — wall rigidity, floor firmness, and seating comfort under full load</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 שע׳</span>
+        <span class="flex-1">בדיקת יציבות — קשיחות קירות, מוצקות רצפה ונוחות ישיבה תחת עומס מלא</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Edge-load test — seated load at four points along the top edge; deflection measured at the wall</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 שע׳</span>
+        <span class="flex-1">בדיקת עומס שפה — עומס ישיבה בארבע נקודות לאורך השפה העליונה; השקיעה נמדדת בקיר</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Uneven-load test — offset load with 4 occupants of varying weight at the wall edge</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 שע׳</span>
+        <span class="flex-1">בדיקת עומס לא אחיד — עומס מוסט עם 4 שוהים במשקל משתנה בשפת הקיר</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Endurance run — 3 h continuous filtration cycle; monitoring of chamber pressure, wall temperature, and seam condition</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 שע׳</span>
+        <span class="flex-1">ריצת סיבולת — 3 שעות של מחזור סינון רציף; ניטור לחץ תאים, טמפרטורת קירות ומצב תפרים</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">Final inspection — post-trial inspection of all components, tighten/check all fasteners, document findings</span>
+        <span class="w-12 text-xs font-bold text-blue-600">2 שע׳</span>
+        <span class="flex-1">בדיקה סופית — בדיקת כל הרכיבים לאחר הניסוי, הידוק/בדיקת כל המהדקים, תיעוד ממצאים</span>
       </div>
     </div>
   </div>
 
-  <h2>Custom prototyping for unique applications</h2>
-  <p>The Prototype Workshop is where we solve the problems that standard production pools cannot address. Recent examples include:</p>
+  <h2>אבות-טיפוס מותאמים ליישומים ייחודיים</h2>
+  <p>סדנת האב-טיפוס היא המקום שבו אנו פותרים את הבעיות שבריכות ייצור סטנדרטיות אינן יכולות לטפל בהן. דוגמאות אחרונות כוללות:</p>
   <ul>
-    <li>A rapid-deploy training pool for a fire-and-rescue academy, requiring integrated grab handles, reinforced entry points, and a heavy-duty floor for daily training drills — all prototyped, fitted, and tested at our facility.</li>
-    <li>A mobile therapy pool for a sports rehabilitation clinic, with a chiller-compatible circulation system, sealed equipment ports, and an insulated double-layer wall designed to hold temperature.</li>
-    <li>A compact family pool for a resort chain, where the prototype was used to validate stability, seating comfort, and durability under daily guest use before the client committed to a fleet of twelve.</li>
+    <li>בריכת אימון לפריסה מהירה לאקדמיית כיבוי וחילוץ, שדרשה ידיות אחיזה משולבות, נקודות כניסה מחוזקות ורצפה כבדה לתרגולי אימון יומיים — הכול נבנה כאב-טיפוס, הותקן ונבדק במתקן שלנו.</li>
+    <li>בריכת טיפול ניידת למרפאת שיקום ספורטיבי, עם מערכת סירקולציה תואמת קירור, פתחי ציוד אטומים וקיר כפול שכבה מבודד שנועד לשמור על טמפרטורה.</li>
+    <li>בריכה משפחתית קומפקטית לרשת אתרי נופש, שבה אב-הטיפוס שימש לאימות יציבות, נוחות ישיבה ועמידות תחת שימוש יומיומי של אורחים לפני שהלקוח התחייב לצי של שתים עשרה בריכות.</li>
   </ul>
 
-  <h2>Our prototyping team</h2>
-  <p>The workshop is staffed by eight multi-skilled fabrication technicians, each cross-trained in at least two of the three core disciplines (walls, chambers, fittings). The team lead is a master fabricator with 16 years of experience spanning custom one-off builds to production series. Every prototype is assigned a dedicated project engineer who serves as the single point of contact for the client throughout the build and trial process.</p>
+  <h2>צוות בניית האבות-טיפוס שלנו</h2>
+  <p>הסדנה מאוישת בשמונה טכנאי ייצור רב-מיומנים, שכל אחד מהם מוכשר בהצלבה לפחות בשתיים מתוך שלוש הדיסציפלינות המרכזיות (קירות, תאים, חיבורים). ראש הצוות הוא בעל מלאכה אמן עם 16 שנות ניסיון, מבניות יחידניות מותאמות ועד סדרות ייצור. לכל אב-טיפוס מוקצה מהנדס פרויקט ייעודי שמשמש כנקודת הקשר היחידה של הלקוח לאורך תהליך הבנייה והניסוי.</p>
 
-  <h2>Client involvement</h2>
-  <p>We actively encourage our clients to attend key milestones during the prototype build — particularly the initial fit-out review and the water trial. Your operational feedback during these stages is invaluable in fine-tuning the pool before it enters production. We do not build in a vacuum; we build in partnership with you.</p>
-  <p>The 20-hour water trial is also an opportunity for your team to familiarise themselves with the pool's operation, layout, and maintenance requirements, ensuring a smooth transition to service when the production pools are delivered.</p>
+  <h2>מעורבות הלקוח</h2>
+  <p>אנו מעודדים בהחלט את הלקוחות שלנו להשתתף באבני דרך מרכזיות במהלך בניית אב-הטיפוס — במיוחד סקירת ההתקנה הראשונית וניסוי המים. המשוב התפעולי שלכם בשלבים אלה יקר ערך לכיוונון הבריכה לפני שהיא נכנסת לייצור. אנחנו לא בונים בחלל ריק; אנחנו בונים בשותפות אתכם.</p>
+  <p>ניסוי המים של 20 השעות הוא גם הזדמנות לצוות שלכם להתוודע להפעלת הבריכה, לפריסתה ולדרישות התחזוקה שלה, מה שמבטיח מעבר חלק לשירות כשבריכות הייצור נמסרות.</p>
 
 cta:
-  title: 'Start your prototype project'
-  subtitle: 'Tell us about the pool you need and we will propose a prototype development plan.'
-  button_text: 'Contact our prototyping team'
+  title: 'התחילו את פרויקט אב-הטיפוס שלכם'
+  subtitle: 'ספרו לנו על הבריכה שאתם צריכים ונציע תוכנית פיתוח אב-טיפוס.'
+  button_text: 'צרו קשר עם צוות האבות-טיפוס שלנו'
   button_link: /contact/

@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'מטריצת פתרונות ללקוחות עסקיים | {SITE}'
+  description: 'מטריצת פתרונות הלקוחות העסקיים המלאה של OLagoon, המכסה 12 סוגי לקוחות — ממייסדי סטארטאפים בתחום האוויר הפתוח ועד מפעילי מחנות קיץ.'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: פתרונות ללקוחות עסקיים
+  title: '12 פתרונות B2B<br />מותאמים לעסק שלכם'
+  subtitle: 'ממייסדי סטארטאפים ועד מפיצים גלובליים — מצאו את פתרון OLagoon המדויק שתוכנן עבור מודל העסקי, הענף והיעדים שלכם.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: מפעל ומתקן הייצור של OLagoon
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: מטריצת פתרונות ללקוחות
+  subtitle: 'כל סוג לקוח, הצורך המרכזי שלו ועמוד פתרון OLagoon שתוכנן עבורו.'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: מייסד סטארטאפ בתחום האוויר הפתוח
+      need: יצירת מותג
+      solutionPage: בנו את מותג הבריכות שלכם
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: מנהל מותג קיים בתחום האוויר הפתוח
+      need: הרחבת מותג בתחום האוויר הפתוח
+      solutionPage: הרחיבו תיק מותג בתחום האוויר הפתוח
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: יזם מסחר אלקטרוני
+      need: צמיחה במסחר אלקטרוני
+      solutionPage: פיתוח מותג בריכות למסחר אלקטרוני
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: מפעיל מרכזי ספא ובריאות
+      need: תוכניות רווחה
+      solutionPage: תוכנית בריכות לספא ובריאות
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: מפעיל השכרה ואירועים
+      need: פעילות השכרה
+      solutionPage: צי בריכות השכרה עמיד
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: מפעיל אתרי נופש ומלונות
+      need: שירותים לאורחים
+      solutionPage: חבילת בריכות לאתרי נופש
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: בית ספר לשחייה ותוכנית ימית
+      need: הדרכה וחינוך
+      solutionPage: תוכנית בריכות לבתי ספר לשחייה
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: מפעיל וילות יוקרה והשכרת נופש
+      need: חוויית אורח פרימיום
+      solutionPage: חבילת בריכות לווילות יוקרה
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: קונה של רשת קמעונאית
+      need: ערוץ קמעונאי
+      solutionPage: תוכנית מותג פרטי לקמעונאות
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: מפיץ אזורי ושותף שרשרת אספקה
+      need: הפצה אזורית
+      solutionPage: שותף OEM ושרשרת אספקה אזורי
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: סוכנות אירועים עסקיים והפעלות
+      need: אירועים עסקיים
+      solutionPage: חבילת בריכות לאירועים עסקיים
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: מפעיל מחנות קיץ ותוכניות נוער
+      need: תוכניות נוער
+      solutionPage: חבילת בריכות למחנות קיץ
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: 'לא בטוחים איזה פתרון מתאים לעסק שלכם?'
+  subtitle: 'תארו את הפרויקט שלכם לצוות ה-B2B שלנו ונמליץ על התצורה והתמחור הנכונים.'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: דברו עם צוות ה-B2B שלנו
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: הורידו קטלוג
       href: /resources/download-catalog/

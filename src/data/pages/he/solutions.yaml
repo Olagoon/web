@@ -1,63 +1,63 @@
 meta:
-  title: 'Business Solutions — A Pool Program for Every Business | {SITE}'
-  description: 'OLagoon business solutions: drop-stitch pool programs for resorts, swim schools, rentals, retail, distribution, and private labels. Professional inflatable pool manufacturer for B2B.'
+  title: 'פתרונות עסקיים — תוכנית בריכות לכל עסק | {SITE}'
+  description: 'פתרונות עסקיים של OLagoon: תוכניות בריכות drop-stitch לאתרי נופש, בתי ספר לשחייה, השכרות, קמעונאות, הפצה ומותגים פרטיים. יצרן בריכות מתנפחות מקצועי ל-B2B.'
   keywords:
-    - 'pool business solutions'
-    - 'inflatable pool supplier'
-    - 'commercial inflatable pools'
-    - 'inflatable pool manufacturer'
+    - 'פתרונות עסקיים לבריכות'
+    - 'ספק בריכות מתנפחות'
+    - 'בריכות מתנפחות מסחריות'
+    - 'יצרן בריכות מתנפחות'
 hero:
-  tagline: Business Solutions
-  title: 'Pool Solutions<br />For Every Business'
-  subtitle: 'From resorts to retail, rental operators to global distributors — OLagoon provides complete drop-stitch pool programs tailored to your business model.'
+  tagline: פתרונות עסקיים
+  title: 'פתרונות בריכות<br />לכל עסק'
+  subtitle: 'מאתרי נופש ועד קמעונאות, ממפעילי השכרה ועד מפיצים גלובליים — OLagoon מספקת תוכניות בריכות drop-stitch מלאות המותאמות למודל העסקי שלכם.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools for business and professional applications
+    alt: בריכות OLagoon לעסקים וליישומים מקצועיים
 stats:
-  title: OLagoon at a Glance
+  title: OLagoon במבט אחד
   stats:
-    - title: Years Experience
-      amount: Since 2012
-    - title: Custom Solutions
+    - title: שנות ניסיון
+      amount: מאז 2012
+    - title: פתרונות מותאמים
       amount: 100+
-    - title: Markets Served
+    - title: שווקים מושרתים
       amount: '50+'
-    - title: Pools Delivered
+    - title: בריכות שנמסרו
       amount: 15,000+
 features3_solutions:
-  tagline: Solutions By Business Type
-  title: 'Purpose-Built Pools<br />For Your Business'
+  tagline: פתרונות לפי סוג עסק
+  title: 'בריכות שנבנו במיוחד<br />לעסק שלכם'
   isBeforeContent: false
   columns: 2
   items:
-    - title: Resorts & Hotels
-      description: 'Complete resort pool programs for hospitality properties — durable drop-stitch pools, custom branding, and staff training support.'
+    - title: אתרי נופש ומלונות
+      description: 'תוכניות בריכות מלאות לנכסי אירוח — בריכות drop-stitch עמידות, מיתוג מותאם ותמיכה בהכשרת צוות.'
       icon: tabler:building
       link: /solutions/resorts-hotels/
-    - title: Swim Schools & Clubs
-      description: 'Shallow, controllable water for lessons and training — commercial-grade pools with supervised-program pricing.'
+    - title: בתי ספר לשחייה ומועדונים
+      description: 'מים רדודים ונשלטים לשיעורים ולאימונים — בריכות בדרגה מסחרית עם תמחור לתוכניות מפוקחות.'
       icon: tabler:users
       link: /solutions/swim-school-pool-program/
-    - title: Rental & Events Operators
-      description: 'High-rotation pools engineered for repeated rentals. UV-resistant, quick-dry, compact — designed for the rental grind.'
+    - title: מפעילי השכרה ואירועים
+      description: 'בריכות בסבב גבוה שהונדסו להשכרות חוזרות. עמידות ל-UV, מתייבשות מהר, קומפקטיות — מתוכננות לתלאות ההשכרה.'
       icon: tabler:currency-dollar
       link: /solutions/rental-operators/
-    - title: Retail Partners
-      description: 'Sell the fastest-growing inflatable pool brand in your market. Full product line, marketing materials, dropshipping, and competitive margins.'
+    - title: שותפים קמעונאים
+      description: 'מכרו את מותג הבריכות המתנפחות שצומח הכי מהר בשוק שלכם. קו מוצרים מלא, חומרי שיווק, dropshipping ושולי רווח תחרותיים.'
       icon: tabler:shopping-cart
       link: /solutions/retail-partners/
-    - title: Distributors
-      description: 'Exclusive territories, complete product portfolio, dedicated account management. Join our global distribution network in 50+ countries.'
+    - title: מפיצים
+      description: 'טריטוריות בלעדיות, תיק מוצרים מלא וניהול חשבון ייעודי. הצטרפו לרשת ההפצה הגלובלית שלנו בלמעלה מ-50 מדינות.'
       icon: tabler:world
       link: /solutions/distributors/
-    - title: Build Your Own Brand
-      description: 'End-to-end OEM/ODM pool manufacturing — design, prototyping, mass production, and logistics. Launch your brand with OLagoon.'
+    - title: בנו את המותג שלכם
+      description: 'ייצור בריכות OEM/ODM מקצה לקצה — עיצוב, אבות-טיפוס, ייצור סדרתי ולוגיסטיקה. השיקו את המותג שלכם עם OLagoon.'
       icon: tabler:package
       link: /solutions/build-your-own-brand/
 cta:
-  title: 'Not sure which solution fits your needs?'
-  subtitle: 'Describe your application to our team and we will recommend the right configuration.'
+  title: 'לא בטוחים איזה פתרון מתאים לצרכים שלכם?'
+  subtitle: 'תארו את היישום שלכם לצוות שלנו ונמליץ על התצורה הנכונה.'
   actions:
     - variant: primary
-      text: Get a recommendation
+      text: קבלו המלצה
       href: /contact/

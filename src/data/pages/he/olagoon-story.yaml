@@ -1,158 +1,158 @@
 meta:
-  title: 'Our Story — Inflatable Pool Manufacturer | {SITE}'
-  description: 'From a coastal workshop to a global pool manufacturer: the OLagoon story of engineering freedom on water with a 12,000 m² certified factory.'
+  title: 'הסיפור שלנו — יצרן בריכות מתנפחות | {SITE}'
+  description: 'מסדנה חופית ועד יצרן בריכות גלובלי: סיפור OLagoon של הנדסת חופש על המים עם מפעל מוסמך בשטח 12,000 מ״ר.'
   keywords:
-    - 'OLagoon history'
-    - 'OLagoon brand'
-    - 'inflatable pools manufacturer'
-    - 'inflatable pool factory'
+    - 'ההיסטוריה של OLagoon'
+    - 'מותג OLagoon'
+    - 'יצרן בריכות מתנפחות'
+    - 'מפעל בריכות מתנפחות'
 hero:
-  tagline: Our Story
-  title: 'OLagoon — Engineering Freedom On Water'
-  subtitle: 'From a coastal workshop to a global pool manufacturer — our journey is built on a stubborn belief: pools should be engineered like they matter, because they do.'
+  tagline: הסיפור שלנו
+  title: 'OLagoon — מהנדסים חופש על המים'
+  subtitle: 'מסדנה חופית ועד יצרן בריכות גלובלי — המסע שלנו בנוי על אמונה עקשנית: בריכות צריך לתכנן כאילו זה חשוב, כי זה באמת חשוב.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon factory and pool manufacturing facility in Qingdao
+    alt: מפעל OLagoon ומתקן ייצור הבריכות בצ׳ינגדאו
 
 stats:
-  title: OLagoon by the Numbers
+  title: OLagoon במספרים
   stats:
-    - title: Founded
+    - title: שנת הקמה
       amount: 2012
-    - title: Facility
-      amount: '12,000 m²'
-    - title: Countries Served
+    - title: מתקן
+      amount: '12,000 מ״ר'
+    - title: מדינות מושרתות
       amount: '50+'
-    - title: Annual Capacity
-      amount: '15,000+ units'
-    - title: Employees
+    - title: תפוקה שנתית
+      amount: '15,000+ יחידות'
+    - title: עובדים
       amount: '200+'
-    - title: R&D Engineers
+    - title: מהנדסי מו״פ
       amount: '14+'
 
 timeline:
   - year: '2012'
-    title: 'Marine Manufacturing Foundation'
-    body: 'OLagoon began as a specialized watercraft workshop in Qingdao, China, committed to marine craftsmanship and watercraft manufacturing. The early focus was building reliable inflatable products through practical engineering experience and manufacturing discipline.'
+    title: 'יסודות ייצור ימי'
+    body: 'OLagoon החלה כסדנה מתמחה לכלי שיט בצ׳ינגדאו שבסין, מחויבת לאומנות ימית וייצור כלי שיט. המיקוד המוקדם היה בניית מוצרים מתנפחים אמינים באמצעות ניסיון הנדסי מעשי ומשמעת ייצור.'
   - year: '2015'
-    title: 'First Export & CE Certification'
-    body: "Initial export orders reached Japan and Korea. CE certification was achieved for core product lines, marking OLagoon's entry into international markets. The company began serving commercial and recreational users beyond China."
+    title: 'יצוא ראשון והסמכת CE'
+    body: 'הזמנות יצוא ראשונות הגיעו ליפן ולקוריאה. הושגה הסמכת CE לקווי מוצר מרכזיים, מה שסימן את כניסתה של OLagoon לשווקים בינלאומיים. החברה החלה לשרת משתמשים מסחריים ופנאי מחוץ לסין.'
   - year: '2018'
-    title: 'Factory Expansion'
-    body: 'Relocated to a 12,000 m² production facility. Added RF welding lines and drop-stitch production capacity, enabling larger-scale manufacturing and improved quality control systems.'
+    title: 'הרחבת המפעל'
+    body: 'המעבר למתקן ייצור בשטח 12,000 מ״ר. נוספו קווי ריתוך RF וכושר ייצור drop-stitch, שאפשרו ייצור בהיקף גדול יותר ושיפור מערכות בקרת האיכות.'
   - year: '2020'
-    title: 'R&D Center Established'
-    body: 'Opened a dedicated R&D center with PVC fabric lab, hydrodynamic test tank, and CAD/FEA simulation studio. Product development expanded to focus on lightweight construction, improved durability, and user-centered design.'
+    title: 'הקמת מרכז המו״פ'
+    body: 'נפתח מרכז מו״פ ייעודי עם מעבדת בדי PVC, מכל ניסויים הידרודינמי וסטודיו לסימולציית CAD/FEA. פיתוח המוצרים התרחב להתמקדות בבנייה קלת משקל, עמידות משופרת ועיצוב ממוקד משתמש.'
   - year: '2022'
-    title: 'Certification & Global Growth'
-    body: 'Achieved ISO 9001 certification. Expanded to 14 R&D engineers and 200+ workers. Products reached customers across Europe, Americas, and Asia-Pacific through distributor and co-brand partnerships.'
+    title: 'הסמכה וצמיחה גלובלית'
+    body: 'הושגה הסמכת ISO 9001. התרחבות ל-14 מהנדסי מו״פ ולמעלה מ-200 עובדים. המוצרים הגיעו ללקוחות ברחבי אירופה, האמריקות ואסיה-פסיפיק באמצעות שותפויות הפצה ומותג משותף.'
   - year: '2024'
-    title: 'Innovation & Design Studio'
-    body: 'Launched full-service design and innovation studio for custom co-brand projects, from concept to production. Strengthened professional marine applications including rescue, commercial, and government contracts.'
+    title: 'סטודיו לחדשנות ועיצוב'
+    body: 'הושק סטודיו מלא לעיצוב וחדשנות לפרויקטים מותאמים של מותג משותף, מהקונספט ועד לייצור. חוזקו יישומים ימיים מקצועיים כולל חילוץ, מסחר וחוזים ממשלתיים.'
   - year: '2026'
-    title: 'Building The Future Of Water Exploration'
-    body: "Today, OLagoon continues to develop pool systems and accessories — connecting people and organizations with the world's waters. 50+ countries served, 15,000+ units annual capacity."
+    title: 'בונים את עתיד חקר המים'
+    body: 'היום OLagoon ממשיכה לפתח מערכות בריכות ואביזרים — מחברת בין אנשים וארגונים למימות העולם. למעלה מ-50 מדינות מושרתות, תפוקה שנתית של 15,000+ יחידות.'
 
 content_founding:
-  tagline: The Beginning
-  title: 'Born on the Waterfront'
-  subtitle: 'OLagoon started in a Qingdao workshop in 2012 with one pool and a vision: to build inflatable pools that could handle real family use, season after season.'
+  tagline: ההתחלה
+  title: 'נולדנו על קו המים'
+  subtitle: 'OLagoon החלה בסדנה בצ׳ינגדאו ב-2012 עם בריכה אחת וחזון: לבנות בריכות מתנפחות שיעמדו בשימוש משפחתי אמיתי, עונה אחרי עונה.'
   paragraphs:
-    - 'In 2012, our founders saw a gap in the market — most inflatable watercraft were either affordable but unreliable, or high-quality but prohibitively expensive. They believed there was room for a manufacturer that delivered both quality and value.'
-    - 'The first hull was built by hand, tested in local waters, and refined based on real feedback from fishermen and small commercial operators. That feedback loop — build, test, listen, improve — remains at the core of our engineering philosophy today.'
-    - 'By 2015, word had spread beyond Qingdao. International distributors began requesting samples. What started as a local workshop was becoming a global supplier.'
+    - 'ב-2012 המייסדים שלנו זיהו פער בשוק — רוב כלי השיט המתנפחים היו או זולים אך לא אמינים, או באיכות גבוהה אם במחיר מחיר אסטרונומי. הם האמינו שיש מקום ליצרן שמספק גם איכות וגם תמורה.'
+    - 'הגוף הראשון נבנה ביד, נוסה במים מקומיים ושופר על בסיס משוב אמיתי מדייגים ומפעילים מסחריים קטנים. לולאת המשוב הזו — לבנות, לנסות, להקשיב, לשפר — נמצאת עד היום בלב הפילוסופיה ההנדסית שלנו.'
+    - 'עד 2015 השמועה עברה את גבולות צ׳ינגדאו. מפיצים בינלאומיים החלו לבקש דגימות. מה שהתחיל כסדנה מקומית הפך לספק גלובלי.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-    alt: OLagoon early production workshop and manufacturing
+    alt: סדנת הייצור המוקדמת של OLagoon והייצור
 
 content_growth:
-  tagline: Growth & Innovation
-  title: 'From Workshop to 12,000 m² Facility'
-  subtitle: 'Continuous investment in people, equipment, and process has transformed OLagoon into a modern pool manufacturing facility.'
+  tagline: צמיחה וחדשנות
+  title: 'מסדנה למתקן בשטח 12,000 מ״ר'
+  subtitle: 'השקעה מתמדת באנשים, בציוד ובתהליכים הפכה את OLagoon למתקן ייצור בריכות מודרני.'
   paragraphs:
-    - 'As demand grew, so did our facility. We expanded from a small workshop to a 12,000 m² factory with dedicated production lines for pools and accessories.'
-    - 'We invested in CNC cutting machines, high-frequency welding equipment, drop stitch production lines, and comprehensive testing rigs — allowing us to control every aspect of production quality.'
-    - 'Today, our team of 200+ includes design engineers, material scientists, quality control specialists, and skilled craftspeople — many of whom have been with OLagoon since the early days.'
+    - 'ככל שהביקוש גדל, כך גדל המתקן שלנו. התרחבנו מסדנה קטנה למפעל בשטח 12,000 מ״ר עם קווי ייצור ייעודיים לבריכות ולאביזרים.'
+    - 'השקענו במכונות חיתוך CNC, ציוד ריתוך בתדירות גבוהה, קווי ייצור drop-stitch ומערכות בדיקה מקיפות — מה שמאפשר לנו לשלוט בכל היבט של איכות הייצור.'
+    - 'היום הצוות שלנו, הכולל למעלה מ-200 איש, כולל מהנדסי עיצוב, מדעני חומרים, מומחי בקרת איכות ובעלי מלאכה מיומנים — רבים מהם עם OLagoon מאז הימים הראשונים.'
 
 philosophy:
-  tagline: 'Brand Philosophy'
-  title: 'Engineering Freedom On Water'
-  body: 'Freedom on water is not only about movement. It represents discovering new places, creating outdoor experiences, connecting people with nature, and enabling professional missions. Engineering makes that freedom possible.'
+  tagline: 'פילוסופיית המותג'
+  title: 'מהנדסים חופש על המים'
+  body: 'חופש על המים אינו רק עניין של תנועה. הוא מייצג גילוי של מקומות חדשים, יצירת חוויות בחוץ, חיבור בין אנשים לטבע ואפשור משימות מקצועיות. ההנדסה היא שהופכת את החופש הזה לאפשרי.'
   pillars:
-    - title: 'Reliability First'
-      body: 'Water environments demand trust. OLagoon products are designed around stability, durability, safety, and consistent performance.'
-    - title: 'Human-Centered Design'
-      body: 'Products should serve people, not technology. Every design decision begins with understanding how people use our pools, where they use them, and what challenges they face.'
-    - title: 'Accessible Exploration'
-      body: 'Water should not belong only to experts. OLagoon creates equipment that allows more people to safely experience rivers, lakes, oceans, and coastal environments.'
-    - title: 'Continuous Innovation'
-      body: 'Innovation is not only creating new products. It is improving every detail — materials, structures, manufacturing, and user experience.'
+    - title: 'אמינות קודם הכול'
+      body: 'סביבות מים דורשות אמון. מוצרי OLagoon מתוכננים סביב יציבות, עמידות, בטיחות וביצועים עקביים.'
+    - title: 'עיצוב ממוקד אדם'
+      body: 'מוצרים צריכים לשרת אנשים, לא טכנולוגיה. כל החלטת עיצוב מתחילה בהבנה איך אנשים משתמשים בבריכות שלנו, היכן הם משתמשים בהן ואילו אתגרים הם מתמודדים איתם.'
+    - title: 'חקר נגיש'
+      body: 'המים לא אמורים להשתייך רק למומחים. OLagoon יוצרת ציוד שמאפשר ליותר אנשים לחוות בבטחה נהרות, אגמים, אוקיינוסים וסביבות חוף.'
+    - title: 'חדשנות מתמדת'
+      body: 'חדשנות היא לא רק יצירת מוצרים חדשים. היא שיפור של כל פרט — חומרים, מבנים, ייצור וחוויית משתמש.'
 
 engineeringDna:
-  tagline: 'Engineering DNA'
-  title: 'How OLagoon Creates Products'
+  tagline: 'DNA הנדסי'
+  title: 'איך OLagoon יוצרת מוצרים'
   areas:
-    - title: 'Material Science'
-      body: 'OLagoon focuses on selecting appropriate materials for different pool environments and climates. Key considerations include abrasion resistance, UV resistance, pressure stability, and long-term durability.'
-      items: ['Abrasion Resistance', 'UV Resistance', 'Pressure Stability', 'Long-Term Durability']
-    - title: 'Structural Engineering'
-      body: 'Inflatable pools require precise balance between rigidity, weight, portability, and stability. OLagoon engineering focuses on optimizing these factors through drop-stitch core technology and advanced seam construction.'
-      items: ['Rigidity', 'Weight Optimization', 'Portability', 'Stability']
-    - title: 'Manufacturing Precision'
-      body: 'Every product goes through controlled processes: material preparation, precision cutting, welding and bonding, assembly, quality inspection, and performance verification.'
-      items: ['Material Prep', 'Precision Cutting', 'Welding & Bonding', 'Assembly & QC']
-    - title: 'User Scenario Engineering'
-      body: 'Products are developed around real applications — recreation, adventure, and professional use — ensuring each design meets the specific demands of its intended environment.'
-      items: ['Recreation', 'Adventure', 'Professional', 'Commercial']
+    - title: 'מדע החומרים'
+      body: 'OLagoon מתמקדת בבחירת חומרים מתאימים לסביבות ולאקלימי בריכה שונים. שיקולים מרכזיים כוללים עמידות לשחיקה, עמידות ל-UV, יציבות בלחץ ועמידות לטווח ארוך.'
+      items: ['עמידות לשחיקה', 'עמידות ל-UV', 'יציבות בלחץ', 'עמידות לטווח ארוך']
+    - title: 'הנדסה מבנית'
+      body: 'בריכות מתנפחות דורשות איזון מדויק בין קשיחות, משקל, ניידות ויציבות. ההנדסה של OLagoon מתמקדת במיטוב גורמים אלה באמצעות טכנולוגיית ליבת drop-stitch ובניית תפרים מתקדמת.'
+      items: ['קשיחות', 'מיטוב משקל', 'ניידות', 'יציבות']
+    - title: 'דיוק ייצורי'
+      body: 'כל מוצר עובר תהליכים מבוקרים: הכנת חומרים, חיתוך מדויק, ריתוך והדבקה, הרכבה, בדיקת איכות ואימות ביצועים.'
+      items: ['הכנת חומרים', 'חיתוך מדויק', 'ריתוך והדבקה', 'הרכבה ובקרת איכות']
+    - title: 'הנדסת תרחישי משתמש'
+      body: 'מוצרים מפותחים סביב יישומים אמיתיים — פנאי, הרפתקאות ושימוש מקצועי — תוך הבטחה שכל עיצוב עומד בדרישות הספציפיות של הסביבה שלו.'
+      items: ['פנאי', 'הרפתקאות', 'מקצועי', 'מסחרי']
 
 trustSignals:
-  tagline: 'Trust Signals'
-  title: 'Why OLagoon Is A Reliable Partner'
+  tagline: 'אותות אמון'
+  title: 'למה OLagoon היא שותפה אמינה'
   manufacturing:
-    title: 'Manufacturing Capability'
-    body: '12,000 m² production facility with 200+ skilled workers and 14+ R&D engineers. ISO 9001 certified quality management system. Annual output of 15,000+ pool units serving 50+ countries.'
+    title: 'כושר ייצור'
+    body: 'מתקן ייצור בשטח 12,000 מ״ר עם למעלה מ-200 עובדים מיומנים ו-14+ מהנדסי מו״פ. מערכת ניהול איכות מוסמכת ISO 9001. תפוקה שנתית של 15,000+ יחידות בריכה המשרתות למעלה מ-50 מדינות.'
     stats:
-      - label: 'Facility Size'
-        value: '12,000 m²'
-      - label: 'Workforce'
+      - label: 'שטח המתקן'
+        value: '12,000 מ״ר'
+      - label: 'כוח אדם'
         value: '200+'
-      - label: 'R&D Engineers'
+      - label: 'מהנדסי מו״פ'
         value: '14+'
-      - label: 'Annual Capacity'
+      - label: 'תפוקה שנתית'
         value: '15,000+'
   quality:
-    title: 'Quality Commitment'
-    body: 'From material inspection to final testing, OLagoon maintains systematic quality processes to deliver dependable pool products. Every unit undergoes pressure testing, seam inspection, and performance verification before shipping.'
+    title: 'מחויבות לאיכות'
+    body: 'מבדיקת חומרים ועד בדיקות סופיות, OLagoon מקפידה על תהליכי איכות שיטתיים כדי לספק מוצרי בריכה אמינים. כל יחידה עוברת בדיקת לחץ, בדיקת תפרים ואימות ביצועים לפני משלוח.'
     items:
-      - 'CE Certified — All products meet European safety standards'
-      - 'ISO 9001:2015 — Quality management system certified'
-      - 'UKCA Marked — UK market conformity'
-      - 'FCC Compliant — US electronic component compliance'
+      - 'מוסמך CE — כל המוצרים עומדים בתקני בטיחות אירופיים'
+      - 'ISO 9001:2015 — מערכת ניהול איכות מוסמכת'
+      - 'מסומן UKCA — תאימות לשוק הבריטי'
+      - 'עומד ב-FCC — תאימות רכיבים אלקטרוניים לארה״ב'
   global:
-    title: 'Global Presence'
-    body: 'OLagoon serves customers across multiple global markets, supporting distributors, outdoor brands, and commercial pool buyers in 50+ countries across Europe, Asia-Pacific, Americas, Middle East, and Africa.'
+    title: 'נוכחות גלובלית'
+    body: 'OLagoon משרתת לקוחות בשווקים גלובליים רבים, ותומכת במפיצים, מותגי חוץ וקוני בריכות מסחריים בלמעלה מ-50 מדינות ברחבי אירופה, אסיה-פסיפיק, האמריקות, המזרח התיכון ואפריקה.'
 
 comparison:
-  tagline: 'Brand Positioning'
-  title: 'OLagoon in the Market'
-  position: 'Engineering-focused pool brand combining inflatable manufacturing expertise with co-branded collections, custom solutions, and deep manufacturing experience.'
+  tagline: 'מיצוב המותג'
+  title: 'OLagoon בשוק'
+  position: 'מותג בריכות בעל מיקוד הנדסי המשלב מומחיות ייצור מתנפח עם אוספי מותג משותף, פתרונות מותאמים וניסיון ייצור עמוק.'
   strengths:
-    - 'Inflatable pool engineering expertise'
-    - 'Full co-brand and private-label capability'
-    - 'Custom product development and design'
-    - '12,000 m² ISO 9001 certified production facility'
+    - 'מומחיות הנדסית בבריכות מתנפחות'
+    - 'יכולת מלאה למותג משותף ולמותג פרטי'
+    - 'פיתוח ועיצוב מוצרים מותאמים'
+    - 'מתקן ייצור מוסמך ISO 9001 בשטח 12,000 מ״ר'
   bestFor:
-    - 'Outdoor recreation users seeking reliable inflatable pools'
-    - 'Resort and commercial operators requiring commercial-grade pool equipment'
-    - 'Brand partners seeking co-branded collections'
-    - 'Professional rescue and training organizations'
+    - 'משתמשי פנאי בחוץ המחפשים בריכות מתנפחות אמינות'
+    - 'מפעילי אתרי נופש ומפעילים מסחריים הדורשים ציוד בריכה בדרגה מסחרית'
+    - 'שותפי מותג המחפשים אוספים ממותגים משותפים'
+    - 'ארגוני חילוץ והדרכה מקצועיים'
 
 cta:
-  title: 'Ready to partner with a manufacturer<br />that cares about quality?'
-  subtitle: 'Contact our team to discuss your co-brand or private-label project — no minimum order pressure, just honest advice.'
+  title: 'מוכנים לשתף פעולה עם יצרן<br />שאכפת לו מאיכות?'
+  subtitle: 'צרו קשר עם הצוות שלנו כדי לדון בפרויקט המותג המשותף או המותג הפרטי שלכם — בלי לחץ של כמות הזמנה מינימלית, רק ייעוץ הוגן.'
   actions:
     - variant: primary
-      text: Start a conversation
+      text: נתחיל בשיחה
       href: /contact/
-    - text: Explore our products
+    - text: גלו את המוצרים שלנו
       href: /products/

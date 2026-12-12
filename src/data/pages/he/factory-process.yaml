@@ -1,52 +1,52 @@
 meta:
-  title: 'Manufacturing Process — From Raw Material to Pool | {SITE}'
-  description: 'From raw material to backyard-ready pool: every step of the OLagoon manufacturing process under our control, from cutting and welding to testing.'
+  title: 'תהליך ייצור — מחומר גלם ועד בריכה | {SITE}'
+  description: 'מחומר גלם ועד בריכה מוכנה לחצר: כל שלב בתהליך הייצור של OLagoon תחת שליטתנו, מחיתוך וריתוך ועד בדיקות.'
   keywords:
-    - 'pool manufacturing process'
-    - 'inflatable pools factory'
-    - 'inflatable pool production steps'
-    - 'pvc welding pool'
+    - 'תהליך ייצור בריכות'
+    - 'מפעל בריכות מתנפחות'
+    - 'שלבי ייצור בריכה מתנפחת'
+    - 'ריתוך PVC לבריכה'
 hero:
-  tagline: Process
-  title: Manufacturing Process
-  subtitle: From raw material to backyard-ready pool — every step under our control
-  back_label: Back to Factory
+  tagline: תהליך
+  title: תהליך ייצור
+  subtitle: מחומר גלם ועד בריכה מוכנה לחצר — כל שלב תחת שליטתנו
+  back_label: חזרה למפעל
   back_link: /factory/
 
-intro: Unlike brands that outsource production to third-party factories, OLagoon owns and operates its entire manufacturing chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom requirements, and deliver consistent product quality batch after batch. Here is how a pool is built in our facility.
+intro: בניגוד למותגים שמעבירים את הייצור למפעלי צד שלישי, OLagoon מחזיקה ומפעילה את כל שרשרת הייצור שלה. אינטגרציה אנכית זו מאפשרת לנו לשמור על בקרת איכות קפדנית בכל שלב, להגיב מהר לדרישות מותאמות ולספק איכות מוצר עקבית אצווה אחרי אצווה. כך נבנית בריכה במתקן שלנו.
 
 steps:
   - step: '01'
-    title: Material Receipt & Inspection
-    description: Every incoming batch of PVC fabric, drop-stitch material, EVA foam, and hardware is inspected against specification. Fabric samples are tested for tensile strength, thickness uniformity, and UV resistance before release to production. Non-conforming materials are quarantined and returned.
-    duration: 1–2 days
+    title: קבלת חומרים ובדיקה
+    description: כל אצווה נכנסת של בד PVC, חומר drop-stitch, קצף EVA וחומרה נבדקת מול המפרט. דגימות בד נבדקות לחוזק מתיחה, אחידות עובי ועמידות UV לפני שחרור לייצור. חומרים שאינם עומדים בדרישות מוכנסים להסגר ומוחזרים.
+    duration: 1–2 ימים
   - step: '02'
-    title: Automatic PVC Cutting
-    description: Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by pool model and chamber, then bundled for transfer to the welding workshop.
-    duration: 2–4 hours per pool kit
+    title: חיתוך PVC אוטומטי
+    description: בדים מאושרים מונחים על מכונת החיתוך האוטומטית CNC ונחתכים בדיוק תת-מילימטרי. קינון ממוחשב מסדר פאנלים למזעור בזבוע — בדרך כלל מתחת ל-5%. פאנלים חתוכים מתויגים לפי דגם בריכה ותא, ואז מאוגדים להעברה לסדנת הריתוך.
+    duration: 2–4 שעות לקיט בריכה
   - step: '03'
-    title: Chamber Heat Sealing & Welding
-    description: Panels are tacked and bonded using heat sealing machines with hot-air welding at controlled temperatures of 200–300 °C. Main seams are reinforced with RF dielectric welding for airtight, high-strength joints. Completed chambers are inflated to 1.5× working pressure for 30-minute air-retention validation.
-    duration: 1–2 days per pool
+    title: איטום חום וריתוך תאים
+    description: פאנלים מוצמדים ומחוברים במכונות איטום חום עם ריתוך באוויר חם בטמפרטורות מבוקרות של 200–300 °C. תפרים ראשיים מחוזקים בריתוך RF דיאלקטרי לחיבורים אטומים בחוזק גבוה. תאים מוגמרים מנופחים ל-1.5× לחץ עבודה לאימות אחזקת אוויר של 30 דקות.
+    duration: 1–2 ימים לבריכה
   - step: '04'
-    title: Pool Printing & Decoration
-    description: Pool wall graphics are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and sealed for UV and abrasion resistance.
-    duration: 1–2 days
+    title: הדפסה ועיטור בריכה
+    description: גרפיקת קיר הבריכה מוחלת בהדפסה דיגיטלית לעיצובים מלאי צבע באיכות צילום, ובהדפסת מסך ללוגואים עמידים ותבניות חוזרות. הדפסים מקובעים ומאוטמים לעמידות UV ושחיקה.
+    duration: 1–2 ימים
   - step: '05'
-    title: Final Assembly & Fitting
-    description: Pools are fitted on the assembly line with valves, fittings, and accessories. Each unit follows a 100-point assembly checklist with mandatory sign-off at each stage.
-    duration: 2–4 days
+    title: הרכבה והתקנה סופית
+    description: בריכות מצטיידות בקו ההרכבה בשסתומים, מחברים ואביזרים. כל יחידה עוקבת אחר רשימת בדיקה של 100 נקודות עם חתימה חובה בכל שלב.
+    duration: 2–4 ימים
   - step: '06'
-    title: Quality Testing & Inspection
-    description: 'Every completed pool undergoes mandatory quality gate: chamber air-retention test, hardware function check, fastener torque verification, and cosmetic inspection. Custom and prototype builds also receive full-water trials covering stability and structural integrity.'
-    duration: 1–2 days
+    title: בדיקות איכות ופיקוח
+    description: 'כל בריכה מוגמרת עוברת שער איכות חובה: בדיקת אחזקת אוויר של תאים, בדיקת תפקוד חומרה, אימות מומנט מהדקים ופיקוח קוסמטי. מבנים מותאמים ואבות-טיפוס מקבלים גם ניסויי מים מלאים המכסים יציבות ושלמות מבנית.'
+    duration: 1–2 ימים
   - step: '07'
-    title: Packing & Shipping
-    description: Pools are deflated, folded per procedure, packed in heavy-duty woven bags or plywood crates, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.
-    duration: 1 day
+    title: אריזה ומשלוח
+    description: בריכות מרוקנות מאוויר, מקופלות לפי נוהל, נארזות בשקי בד עמידים או בארגזי עץ לבוד ונטענות למשלוח. כל חבילה מתויגת בדגם, מספר סידורי ויעד. אנו מתאמים עם מובילי מטענים למשלוחי מכולות FCL ו-LCL לכל העולם.
+    duration: יום אחד
 
 cta:
-  title: See our equipment and machinery
-  desc: Explore the industrial-grade equipment behind every OLagoon pool.
-  label: View equipment →
+  title: ראו את הציוד והמכונות שלנו
+  desc: גלו את הציוד בדרגה תעשייתית שמאחורי כל בריכת OLagoon.
+  label: צפו בציוד →
   link: /factory/equipment/

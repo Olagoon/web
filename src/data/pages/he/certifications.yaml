@@ -1,68 +1,68 @@
 meta:
-  title: 'Certifications — CE, ISO 9001 & Compliance | {SITE}'
-  description: 'OLagoon quality certifications: CE (EN 16582-1/-3), ISO 9001:2015, BSCI. Compliance and safety for an inflatable pool manufacturer.'
+  title: 'הסמכות — CE, ISO 9001 ותאימות | {SITE}'
+  description: 'הסמכות האיכות של OLagoon: CE (EN 16582-1/-3), ISO 9001:2015, BSCI. תאימות ובטיחות ליצרן בריכות מתנפחות.'
   keywords:
-    - 'ce certification pool'
-    - 'iso 9001 pool'
-    - 'pool compliance'
-    - 'inflatable pool certification'
+    - 'הסמכת CE לבריכה'
+    - 'ISO 9001 בריכה'
+    - 'תאימות בריכות'
+    - 'הסמכת בריכה מתנפחת'
 hero:
-  tagline: Certifications & Standards
-  title: 'Quality Certifications<br />& Compliance Standards'
-  subtitle: 'OLagoon pool manufacturing is certified to international pool safety standards, quality management systems, and environmental regulations — CE, ISO 9001, UKCA, BSCI, and REACH.'
+  tagline: הסמכות ותקנים
+  title: 'הסמכות איכות<br />ותקני תאימות'
+  subtitle: 'ייצור הבריכות של OLagoon מוסמך לתקני בטיחות בריכות בינלאומיים, למערכות ניהול איכות ולרגולציות סביבתיות — CE, ISO 9001, UKCA, BSCI ו-REACH.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-    alt: OLagoon quality certifications and compliance documentation
+    alt: הסמכות האיכות ותיעוד התאימות של OLagoon
 content_certifications:
-  tagline: Our Certifications
-  title: 'Certified Quality,<br />Globally Recognized'
-  subtitle: 'Every OLagoon product is backed by certifications that demonstrate our commitment to quality, safety, and environmental responsibility.'
+  tagline: ההסמכות שלנו
+  title: 'איכות מוסמכת,<br />מוכרת בעולם'
+  subtitle: 'כל מוצר OLagoon נתמך בהסמכות המעידות על מחויבותנו לאיכות, לבטיחות ולאחריות סביבתית.'
   items:
-    - title: 'CE Certified'
-      description: 'All OLagoon products comply with European CE marking requirements for residential swimming pools, ensuring safety, health, and environmental protection standards are met.'
+    - title: 'מוסמך CE'
+      description: 'כל מוצרי OLagoon עומדים בדרישות סימון CE האירופי לבריכות שחייה ביתיות, ומבטיחים עמידה בתקני בטיחות, בריאות והגנת הסביבה.'
       icon: tabler:certificate
     - title: 'ISO 9001:2015'
-      description: 'Our quality management system is ISO 9001:2015 certified, covering design, manufacturing, and distribution of inflatable pools and accessories.'
+      description: 'מערכת ניהול האיכות שלנו מוסמכת ISO 9001:2015 ומכסה עיצוב, ייצור והפצה של בריכות מתנפחות ואביזרים.'
       icon: tabler:clipboard-check
-    - title: 'UKCA Marked'
-      description: 'Products sold in the UK market carry UKCA marking, confirming compliance with UK regulations for residential swimming pools and related products.'
+    - title: 'מסומן UKCA'
+      description: 'מוצרים הנמכרים בשוק הבריטי נושאים סימון UKCO, המאשר תאימות לרגולציות הממלכה המאוחדת לבריכות שחייה ביתיות ולמוצרים נלווים.'
       icon: tabler:shield
-    - title: 'BSCI Compliant'
-      description: 'OLagoon is BSCI (Business Social Compliance Initiative) audited, demonstrating ethical manufacturing practices, fair labor conditions, and supply chain responsibility.'
+    - title: 'תואם BSCI'
+      description: 'OLagoon עברה ביקורת BSCI (יוזמת התאימות החברתית העסקית), המעידה על נוהלי ייצור אתיים, תנאי עבודה הוגנים ואחריות לשרשרת האספקה.'
       icon: tabler:heart-handshake
-    - title: 'REACH Compliant'
-      description: 'All materials used in OLagoon products comply with EU REACH regulations for chemical safety, ensuring no restricted substances in our PVC, EVA, or components.'
+    - title: 'תואם REACH'
+      description: 'כל החומרים המשמשים במוצרי OLagoon עומדים ברגולציית REACH של האיחוד האירופי לבטיחות כימית, המבטיחה היעדר חומרים מוגבלים ב-PVC, ב-EVA או ברכיבים שלנו.'
       icon: tabler:flask
-    - title: 'Material Testing'
-      description: 'Fabrics are tested for tensile strength, tear resistance, UV degradation, and cold-crack performance. Every production batch is sampled and verified.'
+    - title: 'בדיקות חומרים'
+      description: 'הבדים נבדקים לחוזק מתיחה, לעמידות בקריעה, להתדרדרות UV ולביצועים בסדקי קור. כל סדרת ייצור נדגמת ומאומתת.'
       icon: tabler:test-pipe
 content_factory:
-  tagline: Factory Standards
-  title: 'Manufacturing Excellence<br />— Built to Specification'
-  subtitle: 'Our 12,000 m² facility operates under strict quality control protocols at every stage of production.'
+  tagline: תקני מפעל
+  title: 'מצוינות ייצור<br />— נבנה לפי מפרט'
+  subtitle: 'המתקן שלנו בשטח 12,000 m² פועל תחת פרוטוקולים נוקשים של בקרת איכות בכל שלבי הייצור.'
   list:
-    - 'Incoming Material Inspection: All raw materials — PVC fabric, EVA foam, adhesives, hardware — are tested against specifications before entering production.'
-    - 'In-Process Quality Control: Every production stage has documented QC checkpoints. Weld strength, seam alignment, valve installation, and fitting torque are verified inline.'
-    - 'Pressure Testing: Every inflatable chamber is pressure-tested at full rated pressure for 24–48 hours. Pressure drop must stay below 5% for a passing grade.'
-    - 'Final Inspection: Completed products are inspected for dimensional accuracy, cosmetic finish, accessory completeness, and packaging integrity before shipping.'
-    - 'Batch Traceability: Every product carries a serial number linked to production batch records, enabling full traceability from raw material to finished goods.'
+    - 'בדיקת חומרים נכנסים: כל חומרי הגלם — בד PVC, קצף EVA, דבקים, חומרה — נבדקים מול מפרטים לפני כניסתם לייצור.'
+    - 'בקרת איכות בתהליך: לכל שלב ייצור יש נקודות ביקורת QC מתועדות. חוזק ריתוך, יישור תפרים, התקנת שסתומים ומומנט הידוק נבדקים בקו.'
+    - 'בדיקות לחץ: כל תא מתנפח עובר בדיקת לחץ בלחץ המדורג המלא למשך 24–48 שעות. ירידת לחץ חייבת להישאר מתחת ל-5% כדי לעבור.'
+    - 'בדיקה סופית: מוצרים מוגמרים נבדקים לדיוק מימדי, לגימור אסתטי, לשלמות אביזרים ולשלמות אריזה לפני משלוח.'
+    - 'עקיבות סדרות: כל מוצר נושא מספר סידורי המקושר לרישומי סדרת הייצור, המאפשר עקיבות מלאה מחומר הגלם ועד המוצר המוגמר.'
 content_safety:
-  tagline: Pool Safety Standards
-  title: 'Safety First<br />— Designed for Reliable Operation'
-  subtitle: 'OLagoon products are designed and tested to meet international pool safety standards for residential and commercial use.'
+  tagline: תקני בטיחות בבריכה
+  title: 'בטיחות קודם הכול<br />— מתוכנן להפעלה אמינה'
+  subtitle: 'מוצרי OLagoon מתוכננים ונבדקים כך שיעמדו בתקני בטיחות בריכות בינלאומיים לשימוש ביתי ומסחרי.'
   items:
     - title: 'EN 16582-1 / EN 16582-3'
-      description: 'Inflatable pools comply with EN 16582-1 and EN 16582-3 standards for construction, stability, safety, and load capacity.'
+      description: 'בריכות מתנפחות עומדות בתקני EN 16582-1 ו-EN 16582-3 לבנייה, יציבות, בטיחות וקיבולת עומס.'
       icon: tabler:shield-check
-    - title: 'US Standards Compliance'
-      description: 'Pools for the US market meet ASTM F2666-26 and ANSI/PHTA/ICC-4 (2025) requirements for residential above-ground swimming pools.'
+    - title: 'תאימות לתקני ארה״ב'
+      description: 'בריכות לשוק האמריקאי עומדות בדרישות ASTM F2666-26 ו-ANSI/PHTA/ICC-4 (2025) לבריכות שחייה ביתיות מעל הקרקע.'
       icon: tabler:certificate
 cta:
-  title: 'Need certified products for your project?'
-  subtitle: 'Contact our team to discuss certification requirements, documentation, and compliance for your market.'
+  title: 'זקוקים למוצרים מוסמכים לפרויקט שלכם?'
+  subtitle: 'צרו קשר עם הצוות שלנו לדיון בדרישות ההסמכה, בתיעוד ובתאימות לשוק שלכם.'
   actions:
     - variant: primary
-      text: Request certification docs
+      text: בקשו מסמכי הסמכה
       href: /contact/
-    - text: View our quality page
+    - text: צפו בעמוד האיכות שלנו
       href: /quality/

@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'ציוד מפעל — חיתוך, ריתוך RF והדפסה | {SITE}'
+  description: 'ציוד ייצור תעשייתי של OLagoon: חיתוך PVC, ריתוך RF, הדפסה דיגיטלית, הרכבה ובדיקות לבריכות מתנפחות.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'ציוד ייצור בריכות'
+    - 'מפעל בריכות מתנפחות'
+    - 'ריתוך RF ל-PVC'
+    - 'ייצור בריכות מתנפחות'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: ציוד
+  title: ציוד ומכונות ייצור
+  subtitle: ציוד בדרגה תעשייתית לחיתוך, ריתוך, הדפסה והרכבה
+  back_label: חזרה למפעל
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: חיתוך והכנת חומרים
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+      - name: מכונת חיתוך PVC אוטומטית
+        spec: בבקרת CNC, 6.5 m × 2.5 m, דיוק 0.1 mm
+        desc: מכונת חיתוך אוטומטית ממוחשבת לבדי PVC ו-drop-stitch. תוכנת קינון מייעלת את ניצולת החומר לבזבוז מתחת ל-5%.
+      - name: מפזר בדים
+        spec: רוחב מקסימלי 3 m, הזנה בבקרת מתיחה
+        desc: פורס בדים בשכבה בודדת או מרובה במתיחה מבוקרת למניעת עיוות לפני חיתוך.
 
-  - title: Chamber Welding & Bonding
+  - title: ריתוך וחיבור תאים
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+      - name: מכונת איטום חום
+        spec: ריתוך באוויר חם, משתנה 200–600 °C, 0.5–5 m/דקה
+        desc: מכונת איטום חום באוויר חם לחיבור וריתוך PVC ולחיבורי רצועות תפר. משמשת להצמדה, איטום והתכה של תאי קיר וחיבורי רצפה.
+      - name: מכבש RF דיאלקטרי
+        spec: 15 kW, משטח 2000 × 600 mm
+        desc: מכבש ריתוך בתדר רדיו לתפרים אורכיים ראשיים, רצועות תפר וייצור תאים גדולים.
+      - name: ריתמך RF בבקרת CNC
+        spec: 8 kW, שולחן XY 2500 × 1200 mm
+        desc: ריתוך תפרים מעוקלים מתוכנת לגאומטריות מורכבות, טבעת לוגו וטלאים מדויקים.
 
-  - title: pools Manufacturing
+  - title: ייצור בריכות
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+      - name: מכבש למינציה לליבות drop-stitch
+        spec: מכבש פורמט גדול לליבות drop-stitch עד אורך 5 m
+        desc: למינציה מדויקת של ליבות drop-stitch ללמינציית PVC חיצונית. כל שכבה מודבקת בלחץ לאיכות וחוזק עקביים.
+      - name: נתב CNC (5 צירים)
+        spec: נפח עבודה 3 m × 2 m × 1 m, ציר מקורר מים
+        desc: עיבוד של פתחי שסתומים, חיתוכי ידיות ורכיבי בריכה מותאמים.
 
-  - title: Pool Printing & Decoration
+  - title: הדפסה ועיטור בריכות
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+      - name: מדפסת דיגיטלית
+        spec: התזת דיו ברזולוציה גבוהה, עד רוחב הדפסה 2 m
+        desc: הדפסה דיגיטלית ישירות על בד לגרפיקת קיר בריכה בצבע מלא. מדפיסה תבניות מותאמות, מדרגים ותמונות באיכות צילום עם דיו מימי עמיד UV.
+      - name: מכונת הדפסת מסך
+        spec: ידנית וחצי-אוטומטית, רישום מרובה צבעים
+        desc: הדפסת מסך ללוגואים, סימני מותג ותבניות חוזרות על בריכות. מספקת הדפסים עמידים ואטומים ברוויית צבע חיה.
 
-  - title: Assembly & Fitting
+  - title: הרכבה והתקנה
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+      - name: עמדת הרכבת בריכות
+        spec: מודולרית מתכווננת, פריסה מרובת עמדות
+        desc: הרכבה של ידיות, טבעות D, שסתומים, מחברי ניקוז ואביזרים על גופי בריכות.
+      - name: מכבש התקנת שסתומים
+        spec: פנאומטי, לחץ מתכוונן
+        desc: התקנה ואיטום מדויקים של שסתומי Halkey-Roberts ו-Leafield.
+      - name: מכבש הדבקת אביזרים
+        spec: 3 m × 1.5 m, בבקרת טמפרטורה
+        desc: ריתוך חום של ידיות, טבעות D וטלאי הרכבה לקירות הבריכה בחוזק קילוף עקבי.
 
-  - title: Testing & Quality Control
+  - title: בדיקות ובקרת איכות
     items:
-      - name: Universal Tensile Tester
+      - name: מכשיר מתיחה אוניברסלי
         spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+        desc: בדיקות כוח שבירה, התארכות בשבירה והתפשטות קריעה לאצוות בדים.
+      - name: עמדת בדיקת אחזקת אוויר
+        spec: מתוכנת, החזקת לחץ 30 דקות
+        desc: בדיקת החזקת לחץ אוטומטית לכל תא קיר לפני הרכבה.
+      - name: בודק קילוף תפרים
+        spec: קילוף ממונע 180° ב-100 mm/דקה
+        desc: בדיקת חוזק קילוף של תפרים מולחמים ומודבקים לפי ASTM D751.
+      - name: תא בליית קסנון-קשת
+        spec: חשיפה 2000 שעות
+        desc: בדיקת עמידות UV לשינוי צבע ולשימור חוזק.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: מעוניינים בסיור במפעל?
+  desc: אנו מקבלים בברכה מבקרים במתקן שלנו בצ׳ינגדאו. ראו את הציוד והתהליכים שלנו מקרוב.
+  label: קבעו ביקור →
   link: /contact/

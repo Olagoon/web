@@ -1,32 +1,32 @@
 meta:
-  title: 'Safety — Standards & Certifications | {SITE}'
-  description: 'OLagoon product safety: CE certified inflatable pools, rigorous testing, and compliance with international safety standards.'
+  title: 'בטיחות — תקנים והסמכות | {SITE}'
+  description: 'בטיחות מוצרי OLagoon: בריכות מתנפחות מוסמכות CE, בדיקות קפדניות ועמידה בתקני בטיחות בינלאומיים.'
   keywords:
-    - 'pool safety standards'
-    - 'ce certified inflatable pool'
-    - 'inflatable pools safety'
-    - 'backyard pool compliance'
+    - 'תקני בטיחות לבריכות'
+    - 'בריכה מתנפחת מוסמכת CE'
+    - 'בטיחות בריכות מתנפחות'
+    - 'עמידה בתקנים לבריכת חצר'
 hero:
-  tagline: Safety
-  title: Safety Standards & Certification
-  subtitle: Every OLagoon product undergoes rigorous testing and meets international safety standards for family and professional use.
+  tagline: בטיחות
+  title: תקני בטיחות והסמכה
+  subtitle: כל מוצר של OLagoon עובר בדיקות קפדניות ועומד בתקני בטיחות בינלאומיים לשימוש משפחתי ומקצועי.
 
 certifications:
-  - title: CE Certification
-    description: All OLagoon pools comply with CE marking requirements under applicable European regulations for domestic inflatable swimming pools, including material safety and structural integrity testing.
-  - title: EN 71-8 Testing
-    description: Inflatable pools intended for domestic use are tested against EN 71-8 requirements for inflatable activity equipment — material strength, entrapment hazards, and structural integrity under load.
-  - title: REACH & RoHS Compliance
-    description: All pool materials — PVC fabrics, adhesives, and valve components — comply with EU REACH and RoHS regulations. No restricted substances, no compromises.
+  - title: הסמכת CE
+    description: כל בריכות OLagoon עומדות בדרישות סימון CE על פי התקנות האירופיות החלות על בריכות שחייה מתנפחות ביתיות, לרבות בדיקות בטיחות חומרים ושלמות מבנית.
+  - title: בדיקות EN 71-8
+    description: בריכות מתנפחות המיועדות לשימוש ביתי נבדקות מול דרישות EN 71-8 לציוד פעילות מתנפח — חוזק חומרים, מפגעי לכידה ושלמות מבנית תחת עומס.
+  - title: עמידה ב-REACH וב-RoHS
+    description: כל חומרי הבריכה — בדי PVC, דבקים ורכיבי שסתומים — עומדים בתקנות REACH ו-RoHS של האיחוד האירופי. בלי חומרים מוגבלים, בלי פשרות.
 
 related:
-  title: Related
+  title: קישורים קשורים
   links:
-    - text: Pool Safety Essentials Guide
+    - text: מדריך יסודות בטיחות בבריכה
       url: /guides/pool-safety-essentials
-    - text: Technology
+    - text: טכנולוגיה
       url: /technology
-    - text: All Products
+    - text: כל המוצרים
       url: /products
-    - text: Guides
+    - text: מדריכים
       url: /guides

@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'מרכז מדיה — עיתונות ומשאבי OLagoon | {SITE}'
+  description: 'מרכז המדיה של OLagoon: הודעות לעיתונות, נכסי מותג ומשאבים מחברת ייצור הבריכות המתנפחות שלנו.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'עיתונות OLagoon'
+    - 'מדיה של יצרן בריכות'
+    - 'ערכת עיתונות לבריכות מתנפחות'
+    - 'חדשות חברת בריכות'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: משאבים
+  title: מרכז מדיה
+  subtitle: הורידו נכסי מותג, תמונות מוצר, קטלוגים וסרטונים
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: תמונות מוצר
+    desc: תמונות מוצר ברזולוציה גבוהה לשימוש באינטרנט, בדפוס ובקמעונאות.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - גלריית בריכות
+      - גלריית בריכות drop-stitch
+      - גלריית בריכות מתנפחות
+      - אביזרים וציוד בטיחות
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: לוגו וערכת מותג
+    desc: קובצי הלוגו הרשמיים של OLagoon, לוח צבעים, טיפוגרפיה וקווים מנחים למותג.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - לוגו ראשי (PNG/SVG/EPS)
+      - סמל אייקון
+      - לוח צבעים
+      - מפרטי טיפוגרפיה
+      - PDF קווים מנחים למותג
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: קטלוגי PDF
+    desc: קטלוגי מוצרים, גיליונות מפרט ותיעוד טכני להורדה.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - קטלוג מוצרים 2026
+      - מצג יכולות OEM/ODM
+      - חוברת סדרת בריכות
+      - מפרטים טכניים
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: סרטונים
+    desc: הדגמות מוצר, סיורי מפעל, סרטי מותג והמלצות לקוחות.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - הדגמות מוצר
+      - סיור במפעל
+      - סרט מותג
+      - סיפורי לקוחות
+      - מדריכים מעשיים
 
-request_access: Request access →
+request_access: בקשו גישה ←
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: צריכים עזרה במציאת נכסים?
+  desc: צרו קשר עם צוות המותג שלנו לבקשות נכסים מותאמות, שותפויות מדיה או פניות עיתונות.
   links:
-    - label: Visit our factory
+    - label: בקרו במפעל שלנו
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: ראו את מתקן הייצור שלנו בשטח 12,000 מ״ר
+    - label: קווים מנחים למותג
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: למדו על מותג OLagoon
+    - label: היו שותפים שלנו
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: פניות OEM, ODM והפצה
