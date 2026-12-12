@@ -1,98 +1,98 @@
 meta:
-  title: 'Request a Quotation — OEM pool Manufacturing | {SITE}'
-  description: 'Request a detailed quotation for your inflatable pools project. OEM/ODM manufacturing, private label, or custom fleets — we respond within 2 business days.'
+  title: 'Minta Penawaran — Manufaktur Kolam OEM | {SITE}'
+  description: 'Minta penawaran terperinci untuk proyek kolam tiup Anda. Manufaktur OEM/ODM, private label, atau armada kustom — kami merespons dalam 2 hari kerja.'
   keywords:
-    - 'request pool quote'
-    - 'oem inflatable pool quote'
-    - 'pool factory quotation'
-    - 'inflatable pools price'
+    - 'minta penawaran kolam'
+    - 'penawaran kolam tiup oem'
+    - 'penawaran pabrik kolam'
+    - 'harga kolam tiup'
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Project'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Dapatkan Penawaran
+  title: 'Minta Penawaran<br />untuk Proyek Anda'
+  subtitle: 'Ceritakan kebutuhan Anda dan tim kami akan merespons dengan penawaran terperinci dalam 2 hari kerja.'
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Cara Kerjanya
+  subtitle: 'Empat langkah sederhana dari pertanyaan ke penawaran.'
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your product type, quantity, and specifications. The more detail you provide, the more accurate your quotation.'
+    - title: 'Langkah 1: Kirim Kebutuhan Anda'
+      description: 'Lengkapi formulir di bawah dengan jenis produk, kuantitas, dan spesifikasi Anda. Semakin detail informasi yang Anda berikan, semakin akurat penawaran Anda.'
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our engineering team reviews your requirements and may contact you for clarification. We provide recommendations on product configuration and options.'
+    - title: 'Langkah 2: Kami Meninjau & Menyarankan'
+      description: 'Tim rekayasa kami meninjau kebutuhan Anda dan mungkin menghubungi Anda untuk klarifikasi. Kami memberikan rekomendasi tentang konfigurasi dan opsi produk.'
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, MOQ, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'Langkah 3: Terima Penawaran Anda'
+      description: 'Anda menerima penawaran terperinci termasuk harga per unit, MOQ, waktu tunggu, syarat pembayaran, dan opsi pengiriman. Biasanya dalam 48 jam.'
       icon: tabler:currency-dollar
-    - title: 'Step 4: Sample & Production'
-      description: 'After quote acceptance, we proceed to sample production (if applicable) or directly to mass production. Regular updates throughout the process.'
+    - title: 'Langkah 4: Sampel & Produksi'
+      description: 'Setelah penawaran diterima, kami melanjutkan ke produksi sampel (bila berlaku) atau langsung ke produksi massal. Informasi terbaru berkala sepanjang proses.'
       icon: tabler:building-factory
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us About Your Project'
-  subtitle: 'All fields with * are required.'
+  tagline: Formulir Penawaran
+  title: 'Ceritakan Proyek Anda'
+  subtitle: 'Semua kolom bertanda * wajib diisi.'
   contact_fields:
-    firstName: First Name
-    lastName: Last Name
-    companyName: Company Name
-    email: E-mail
+    firstName: Nama Depan
+    lastName: Nama Belakang
+    companyName: Nama Perusahaan
+    email: Surel
   fields:
-    - name: Product Category
+    - name: Kategori Produk
       type: select
       options:
-        - Inflatable Pools
-        - Portable Hot Tubs
-        - Thermal Cover
-        - Pool Accessory
-        - Custom OEM/ODM
-    - name: Application
+        - Kolam Tiup
+        - Bak Mandi Air Panas Portabel
+        - Penutup Termal
+        - Aksesori Kolam
+        - OEM/ODM Kustom
+    - name: Aplikasi
       type: select
       options:
-        - Backyard / Family
-        - Resort & Hospitality
-        - Therapy & Rehabilitation
-        - Fire & Rescue Training
-        - Municipal / Institutional
-        - OEM / Private Label
-        - Personal / Recreational
-        - Other
-    - name: Quantity
+        - Halaman Belakang / Keluarga
+        - Resor & Perhotelan
+        - Terapi & Rehabilitasi
+        - Pelatihan Pemadam & Penyelamat
+        - Kota / Institusi
+        - OEM / Private label
+        - Pribadi / Rekreasi
+        - Lainnya
+    - name: Kuantitas
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: mis. 50 unit
+    - name: Pasar Target
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: mis. Eropa, Amerika Utara, Timur Tengah
+    - name: Negara Pengiriman
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Material Preference
+      placeholder: mis. Italia, UEA, AS, Australia
+    - name: Preferensi Material
       type: select
       options:
-        - No Preference
-        - Marine-Grade PVC (1100 dtex)
-        - Drop-Stitch Core
-        - EVA Foam Padding
-    - name: Filtration & Pump Requirement
+        - Tanpa Preferensi
+        - PVC Kelas Marin (1100 dtex)
+        - Inti Drop-Stitch
+        - Bantalan Busa EVA
+    - name: Kebutuhan Filtrasi & Pompa
       type: text
-      placeholder: e.g. standard filtration package, electric pump, custom colors
-    - name: Customization Required
+      placeholder: mis. paket filtrasi standar, pompa listrik, warna kustom
+    - name: Kustomisasi yang Dibutuhkan
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: mis. warna kustom, branding/logo, kemasan, fitting khusus
+    - name: Lini Masa
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: mis. pengiriman dalam 90 hari
+    - name: Kebutuhan Tambahan
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements — include reference drawings, specifications, or links if available
-    - name: Upload Specification
+      placeholder: Jelaskan aplikasi Anda, spesifikasi teknis, atau persyaratan khusus apa pun — sertakan gambar referensi, spesifikasi, atau tautan bila tersedia
+    - name: Unggah Spesifikasi
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, DWG, DXF)
-    - name: Upload Logo / Artwork
+      placeholder: Unggah lembar spesifikasi, gambar, atau dokumen referensi Anda (PDF, DWG, DXF)
+    - name: Unggah Logo / Artwork
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
+      placeholder: Unggah logo atau artwork Anda untuk branding kustom (AI, EPS, PNG)
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our sales team and we will respond within 24 hours.'
+  title: 'Lebih suka membahas via surel?'
+  subtitle: 'Kirim pertanyaan Anda langsung ke tim penjualan kami dan kami akan merespons dalam 24 jam.'
   actions:
     - variant: primary
-      text: Email us directly
+      text: Surel kami langsung
       href: /contact/

@@ -1,95 +1,95 @@
 meta:
-  title: 'Prototype Workshop — Full-Scale Pool Prototyping & Water Testing | {SITE}'
-  description: 'From CAD to backyard-ready pool in 8-12 weeks. Our Prototype Workshop builds, fits, and water-tests custom inflatable pools. Start your prototype project today.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Bengkel Prototipe — Pembuatan Prototipe Kolam Skala Penuh & Uji Air | {SITE}'
+  description: 'Dari CAD menjadi kolam siap halaman belakang dalam 8-12 minggu. Bengkel Prototipe kami membangun, memasang, dan menguji air kolam tiup kustom. Mulailah proyek prototipe Anda hari ini.'
+back_text: 'Kembali ke Pusat R&D'
+home_label: 'Beranda'
 
 hero:
   tagline: 'Lab 05'
-  title: 'Prototype Workshop'
-  subtitle: 'From CAD model to water-ready pool — built, fitted, and proven'
+  title: 'Bengkel Prototipe'
+  subtitle: 'Dari model CAD menjadi kolam siap air — dibangun, dipasang, dan dibuktikan'
   image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-  image_alt: 'OLagoon prototype workshop pool fabrication'
+  image_alt: 'Fabrikasi kolam bengkel prototipe OLagoon'
 
-intro: 'A CAD model, no matter how detailed, cannot reveal how a pool will actually perform until it meets the water. That is why our Prototype Workshop is designed to translate engineering data into a physical, water-ready pool as quickly and accurately as possible. Every new OLagoon model — and every significant custom build — passes through this workshop before the production tooling is committed.'
+intro: 'Model CAD, seberapa detail pun, tidak dapat mengungkapkan bagaimana sebuah kolam benar-benar berperforma sampai bertemu air. Itulah mengapa Bengkel Prototipe kami dirancang untuk menerjemahkan data rekayasa menjadi kolam siap air secara fisik secepat dan seakurat mungkin. Setiap model OLagoon baru — dan setiap pembuatan kustom signifikan — melewati bengkel ini sebelum perkakas produksi dikomitmenkan.'
 
 content_html: |
-  <h2>Where design becomes reality</h2>
-  <p>The workshop is fully equipped for simultaneous fabrication of walls, floor, and fittings. This parallel-workflow approach cuts prototype lead time to 8-12 weeks from engineering release, compared to the industry norm of 16-20 weeks. When your application demands a specialised solution, we can move from concept to full-water validation in under three months.</p>
+  <h2>Tempat desain menjadi kenyataan</h2>
+  <p>Bengkel ini dilengkapi penuh untuk fabrikasi simultan dinding, lantai, dan fitting. Pendekatan alur kerja paralel ini memangkas waktu tunggu prototipe menjadi 8-12 minggu sejak rilis rekayasa, dibandingkan norma industri 16-20 minggu. Ketika aplikasi Anda menuntut solusi khusus, kami dapat bergerak dari konsep ke validasi air penuh dalam kurang dari tiga bulan.</p>
 
-  <h2>Workshop capabilities</h2>
+  <h2>Kapabilitas bengkel</h2>
   <table>
-    <thead><tr><th>Workstation</th><th>Equipment</th><th>Purpose</th></tr></thead>
+    <thead><tr><th>Stasiun Kerja</th><th>Peralatan</th><th>Tujuan</th></tr></thead>
     <tbody>
-      <tr><td>Wall &amp; floor fabrication</td><td>CNC fabric cutter, heat-lamination press, drop-stitch core preparation station</td><td>Full-scale wall and floor production in all three construction types</td></tr>
-      <tr><td>Seam band &amp; chamber assembly</td><td>RF welding press, hot-air tacking station, inflation test jig</td><td>Fabrication of full-size seam band and chamber assemblies with all baffles and valves</td></tr>
-      <tr><td>Fitting &amp; assembly</td><td>Handle and D-ring welding fixtures, valve installation jigs, accessory bonding station</td><td>Complete outfitting: handles, D-rings, valves, drain fittings, accessories</td></tr>
-      <tr><td>Instrumentation bay</td><td>GPS speed sensor, pressure transducers, accelerometers, thermocouple array, data-logger</td><td>Water-test instrumentation installation and calibration</td></tr>
+      <tr><td>Fabrikasi dinding &amp; lantai</td><td>Pemotong kain CNC, press laminasi panas, stasiun penyiapan inti drop-stitch</td><td>Produksi dinding dan lantai skala penuh dalam ketiga jenis konstruksi</td></tr>
+      <tr><td>Perakitan pita sambungan &amp; kamara</td><td>Press pengelasan RF, stasiun penacking udara panas, jig uji penggelembungan</td><td>Fabrikasi pita sambungan dan rakitan kamara ukuran penuh dengan semua sekat dan katup</td></tr>
+      <tr><td>Pemasangan &amp; perakitan</td><td>Fixtur pengelasan pegangan dan D-ring, jig pemasangan katup, stasiun pengelempengan aksesori</td><td>Kelengkapan penuh: pegangan, D-ring, katup, fitting pengeringan, aksesori</td></tr>
+      <tr><td>Bays instrumentasi</td><td>Sensor kecepatan GPS, transduser tekanan, akselerometer, array termokopel, pencatat data</td><td>Pemasangan dan kalibrasi instrumentasi uji air</td></tr>
     </tbody>
   </table>
 
-  <h2>The prototype journey — step by step</h2>
+  <h2>Perjalanan prototipe — langkah demi langkah</h2>
   <ol>
-    <li><strong>Engineering handover</strong> — The design package (3D model, FEA report, bill of materials, layup schedule) is formally reviewed by the workshop lead and the project engineer. Any manufacturing concerns are flagged and resolved before cutting begins.</li>
-    <li><strong>Wall &amp; floor production</strong> — The walls and floor are built according to the engineering specification. For single-layer construction: the drop-stitch core is laminated with the specified PVC skin. For double-layer construction: the additional skin is applied over the base laminate before the pattern is cut. For fused construction: the lamination parameters are loaded from the approved process sheet and verified on a first-off coupon.</li>
-    <li><strong>Seam band fabrication</strong> — Fabric is cut using CNC-pattern templates, then RF-welded into full-size seam bands and chambers. Each chamber is inflated to test pressure and left for 24 h for initial stabilisation.</li>
-    <li><strong>Assembly &amp; fitting</strong> — Walls and floor are mated. Handles and D-rings are fitted, drain fittings and carry handles are installed, the inflation valve is torqued in, and the seam bands are aligned.</li>
-    <li><strong>Static tests</strong> — Before the pool is filled, it undergoes: structural check (full water load + 30 % reserve), chamber pressure-hold test, valve leak-down test, handle and mount pull-test.</li>
-    <li><strong>Water trial programme</strong> — 20 hours of in-water testing, detailed below.</li>
-    <li><strong>Prototype review</strong> — A formal sign-off meeting is held with engineering, production, and quality teams. Any required design changes are documented and incorporated into the production release.</li>
+    <li><strong>Serah terima rekayasa</strong> — Paket desain (model 3D, laporan FEA, daftar material, jadwal layup) ditinjau secara formal oleh pimpinan bengkel dan insinyur proyek. Setiap kekhawatiran manufaktur ditandai dan diselesaikan sebelum pemotongan dimulai.</li>
+    <li><strong>Produksi dinding &amp; lantai</strong> — Dinding dan lantai dibangun sesuai spesifikasi rekayasa. Untuk konstruksi satu lapis: inti drop-stitch dilaminasi dengan kulit PVC yang dispesifikasikan. Untuk konstruksi dua lapis: kulit tambahan diterapkan di atas laminat dasar sebelum pola dipotong. Untuk konstruksi fusi: parameter laminasi dimuat dari lembar proses yang disetujui dan diverifikasi pada kupon uji perdana.</li>
+    <li><strong>Fabrikasi pita sambungan</strong> — Kain dipotong menggunakan templat pola CNC, lalu dilas-RF menjadi pita sambungan dan kamara ukuran penuh. Setiap kamara digelembungkan hingga tekanan uji dan dibiarkan 24 jam untuk stabilisasi awal.</li>
+    <li><strong>Perakitan &amp; pemasangan</strong> — Dinding dan lantai disatukan. Pegangan dan D-ring dipasang, fitting pengeringan dan pegangan bawa dipasang, katup penggelembungan dipasang dengan torsi, dan pita sambungan disejajarkan.</li>
+    <li><strong>Uji statis</strong> — Sebelum kolam diisi, ia menjalani: pemeriksaan struktural (beban air penuh + 30 % cadangan), uji tahan tekanan kamara, uji kebocoran katup, uji tarik pegangan dan dudukan.</li>
+    <li><strong>Program uji coba air</strong> — 20 jam pengujian dalam air, dirinci di bawah.</li>
+    <li><strong>Tinjauan prototipe</strong> — Rapat persetujuan formal diadakan dengan tim rekayasa, produksi, dan kualitas. Setiap perubahan desain yang diperlukan didokumentasikan dan dimasukkan ke dalam rilis produksi.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-Hour Water Trial Programme — Test Schedule</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Program Uji Coba Air 20 Jam — Jadwal Pengujian</p>
     <div class="space-y-2 text-sm">
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">First fill — inflation check, wall alignment, and top-edge rigidity check</span>
+        <span class="w-12 text-xs font-bold text-blue-600">2 j</span>
+        <span class="flex-1">Pengisian pertama — pemeriksaan penggelembungan, penyejajaran dinding, dan pemeriksaan kekakuan tepi atas</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">4 h</span>
-        <span class="flex-1">Pressure trial — full-pressure hold, top-edge firmness, and sustained rigidity at 3 checkpoints</span>
+        <span class="w-12 text-xs font-bold text-blue-600">4 j</span>
+        <span class="flex-1">Uji tekanan — penahanan tekanan penuh, kekerasan tepi atas, dan kekakuan berkelanjutan di 3 titik pemeriksaan</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Stability test — wall rigidity, floor firmness, and seating comfort under full load</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 j</span>
+        <span class="flex-1">Uji stabilitas — kekakuan dinding, kekerasan lantai, dan kenyamanan dudukan di bawah beban penuh</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Edge-load test — seated load at four points along the top edge; deflection measured at the wall</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 j</span>
+        <span class="flex-1">Uji beban tepi — beban dudukan di empat titik sepanjang tepi atas; defleksi diukur pada dinding</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Uneven-load test — offset load with 4 occupants of varying weight at the wall edge</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 j</span>
+        <span class="flex-1">Uji beban tidak merata — beban offset dengan 4 penumpang berbobot beragam di tepi dinding</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Endurance run — 3 h continuous filtration cycle; monitoring of chamber pressure, wall temperature, and seam condition</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 j</span>
+        <span class="flex-1">Uji ketahanan — siklus filtrasi kontinu 3 jam; pemantauan tekanan kamara, suhu dinding, dan kondisi sambungan</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">Final inspection — post-trial inspection of all components, tighten/check all fasteners, document findings</span>
+        <span class="w-12 text-xs font-bold text-blue-600">2 j</span>
+        <span class="flex-1">Inspeksi akhir — inspeksi pasca-uji coba semua komponen, kencangkan/periksa semua pengencang, dokumentasikan temuan</span>
       </div>
     </div>
   </div>
 
-  <h2>Custom prototyping for unique applications</h2>
-  <p>The Prototype Workshop is where we solve the problems that standard production pools cannot address. Recent examples include:</p>
+  <h2>Prototyping kustom untuk aplikasi unik</h2>
+  <p>Bengkel Prototipe adalah tempat kami menyelesaikan masalah yang tidak dapat diatasi oleh kolam produksi standar. Contoh terkini meliputi:</p>
   <ul>
-    <li>A rapid-deploy training pool for a fire-and-rescue academy, requiring integrated grab handles, reinforced entry points, and a heavy-duty floor for daily training drills — all prototyped, fitted, and tested at our facility.</li>
-    <li>A mobile therapy pool for a sports rehabilitation clinic, with a chiller-compatible circulation system, sealed equipment ports, and an insulated double-layer wall designed to hold temperature.</li>
-    <li>A compact family pool for a resort chain, where the prototype was used to validate stability, seating comfort, and durability under daily guest use before the client committed to a fleet of twelve.</li>
+    <li>Kolam pelatihan cepat pasang untuk akademi pemadam dan penyelamat, yang membutuhkan pegangan cengkeram terintegrasi, titik masuk yang diperkuat, dan lantai tugas berat untuk latihan harian — semuanya dibuat prototipe, dipasang, dan diuji di fasilitas kami.</li>
+    <li>Kolam terapi mobil untuk klinik rehabilitasi olahraga, dengan sistem sirkulasi kompatibel-chiller, port peralatan tersegel, dan dinding dua lapis berinsulasi yang dirancang menahan suhu.</li>
+    <li>Kolam keluarga kompak untuk jaringan resor, di mana prototipe digunakan untuk memvalidasi stabilitas, kenyamanan dudukan, dan daya tahan di bawah penggunaan tamu harian sebelum klien berkomitmen pada armada dua belas unit.</li>
   </ul>
 
-  <h2>Our prototyping team</h2>
-  <p>The workshop is staffed by eight multi-skilled fabrication technicians, each cross-trained in at least two of the three core disciplines (walls, chambers, fittings). The team lead is a master fabricator with 16 years of experience spanning custom one-off builds to production series. Every prototype is assigned a dedicated project engineer who serves as the single point of contact for the client throughout the build and trial process.</p>
+  <h2>Tim prototyping kami</h2>
+  <p>Bengkel ini dikelola oleh delapan teknisi fabrikasi multiketerampilan, masing-masing dilatih silang dalam minimal dua dari tiga disiplin inti (dinding, kamara, fitting). Pimpinan tim adalah fabrikator ulung dengan pengalaman 16 tahun mulai dari pembuatan tunggal kustom hingga seri produksi. Setiap prototipe ditugaskan kepada seorang insinyur proyek khusus yang menjadi titik kontak tunggal bagi klien sepanjang proses pembangunan dan uji coba.</p>
 
-  <h2>Client involvement</h2>
-  <p>We actively encourage our clients to attend key milestones during the prototype build — particularly the initial fit-out review and the water trial. Your operational feedback during these stages is invaluable in fine-tuning the pool before it enters production. We do not build in a vacuum; we build in partnership with you.</p>
-  <p>The 20-hour water trial is also an opportunity for your team to familiarise themselves with the pool's operation, layout, and maintenance requirements, ensuring a smooth transition to service when the production pools are delivered.</p>
+  <h2>Keterlibatan klien</h2>
+  <p>Kami aktif mendorong klien kami hadir pada tonggak penting selama pembangunan prototipe — terutama tinjauan pemasangan awal dan uji coba air. Umpan balik operasional Anda pada tahap ini sangat berharga untuk menyempurnakan kolam sebelum memasuki produksi. Kami tidak membangun dalam kehampaan; kami membangun dalam kemitraan dengan Anda.</p>
+  <p>Uji coba air 20 jam juga merupakan kesempatan bagi tim Anda untuk membiasakan diri dengan pengoperasian, tata letak, dan kebutuhan perawatan kolam, memastikan transisi mulus ke layanan saat kolam produksi dikirimkan.</p>
 
 cta:
-  title: 'Start your prototype project'
-  subtitle: 'Tell us about the pool you need and we will propose a prototype development plan.'
-  button_text: 'Contact our prototyping team'
+  title: 'Mulailah proyek prototipe Anda'
+  subtitle: 'Ceritakan kolam yang Anda butuhkan dan kami akan mengusulkan rencana pengembangan prototipe.'
+  button_text: 'Hubungi tim prototyping kami'
   button_link: /contact/

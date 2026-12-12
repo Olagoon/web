@@ -1,105 +1,110 @@
 meta:
-  title: 'Co-Brand With OLagoon — Limited Co-Branded Pool Collections | {SITE}'
-  description: 'OLagoon creates limited co-branded inflatable pool collections with qualified clubs, resorts, events, communities, and country partners. Co-branded products remain OLagoon products — designed, engineered, and backed by the OLagoon brand.'
+  title: 'Co-Brand Bersama OLagoon — Koleksi Kolam Co-Branded Terbatas | {SITE}'
+  description: 'OLagoon menciptakan koleksi kolam tiup co-branded terbatas dengan klub, resor, acara, komunitas, dan mitra negara yang memenuhi syarat. Produk co-branded tetap merupakan produk OLagoon — dirancang, direkayasa, dan didukung oleh merk OLagoon.'
   keywords:
-    - 'co-brand inflatable pools'
-    - 'pool co-branded collection'
-    - 'inflatable pool partnership'
-    - 'pool for clubs and resorts'
-    - 'pool brand collaboration'
-    - 'OLagoon co-branding'
+    - 'co-brand kolam tiup'
+    - 'koleksi kolam co-branded'
+    - 'kemitraan kolam tiup'
+    - 'kolam untuk klub dan resor'
+    - 'kolaborasi merk kolam'
+    - 'kolaborasi co-brand OLagoon'
 hero:
-  tagline: 'Co-Brand With OLagoon'
-  title: 'Create a<br />Co-Branded Collection'
-  subtitle: 'OLagoon is a global inflatable pool brand building exclusive country partnerships and limited co-branded collections with qualified pool and leisure businesses. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand.'
+  tagline: 'Co-Brand Bersama OLagoon'
+  title: 'Ciptakan<br />Koleksi Co-Branded'
+  subtitle: 'OLagoon adalah merk kolam tiup global yang membangun kemitraan negara eksklusif dan koleksi co-branded terbatas dengan bisnis kolam dan rekreasi yang memenuhi syarat. Produk co-branded tetap merupakan produk OLagoon — dirancang, direkayasa, diperiksa kualitasnya, dan didukung oleh merk OLagoon.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Mulai Proyek Co-Brand'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Request the Co-Brand Pack'
+    - text: 'Minta Paket Co-Brand'
       href: /contact/?subject=Co-Brand Pack
       variant: secondary
-    - text: 'Explore the Country Partnership'
+    - text: 'Jelajahi Kemitraan Negara'
       href: /distributor-program/
       variant: secondary
 stats:
   - value: '1'
-    label: 'Country call / market for each distributor'
+    label: 'Hak panggilan negara / pasar untuk setiap distributor'
   - value: '50+'
-    label: 'Countries served with partners'
+    label: 'Negara dilayani bersama mitra'
   - value: '12–15'
-    label: 'PSI drop-stitch rigidity, collection standard'
+    label: 'PSI kekakuan drop-stitch, standar koleksi'
   - value: '100%'
-    label: 'Pressure-tested unit by unit before shipping'
+    label: 'Diuji tekanan unit demi unit sebelum dikirim'
 features:
-  title: 'What Co-Branding Means at OLagoon'
-  subtitle: 'Co-branding is our design-partnership program — built around the OLagoon brand, territory protection, and limited collections, not unbranded production.'
+  title: 'Apa Arti Co-Branding di OLagoon'
+  subtitle: 'Co-branding adalah program kemitraan desain kami — dibangun di sekitar merk OLagoon, perlindungan wilayah, dan koleksi terbatas, bukan produksi tanpa merk.'
   columns: 3
   items:
-    - title: 'OLagoon Products Stay OLagoon Products'
-      description: 'A co-branded collection is a limited edition of OLagoon pools with your identity woven in. It is never unbranded, never a third-party brand, and never an open private-label program.'
+    - title: 'Produk OLagoon Tetap Produk OLagoon'
+      description: 'Koleksi co-branded adalah edisi terbatas kolam OLagoon dengan identitas Anda terjalin di dalamnya. Ini tidak pernah tanpa merk, tidak pernah merk pihak ketiga, dan bukan program private-label terbuka.'
       icon: 'tabler:trademark'
-    - title: 'Designed With You'
-      description: 'Your colors, naming, and story shape the collection. Our design and engineering team handles layouts, graphics, packaging, and documentation from brief to delivery.'
+    - title: 'Dirancang Bersama Anda'
+      description: 'Warna, penamaan, dan cerita Anda membentuk koleksi. Tim desain dan rekayasa kami menangani tata letak, grafis, pengemasan, dan dokumentasi dari brief hingga pengiriman.'
       icon: 'tabler:pencil'
-    - title: 'For Clubs, Resorts, Events & Communities'
-      description: 'Fleet collections for swim schools and resorts, event editions for festivals and community series — all carrying the OLagoon quality and warranty.'
+    - title: 'Untuk Klub, Resor, Acara & Komunitas'
+      description: 'Koleksi armada untuk sekolah renang dan resor, edisi acara untuk festival dan seri komunitas — semuanya membawa kualitas dan garansi OLagoon.'
       icon: 'tabler:users'
-    - title: 'Protects Country Partners'
-      description: 'Co-branding runs alongside our one-country-one-distributor model. National partners keep their territory; co-brand collections do not open the door to parallel brands in their market.'
+    - title: 'Melindungi Mitra Negara'
+      description: 'Co-branding berjalan berdampingan dengan model satu-negara-satu-distributor kami. Mitra nasional mempertahankan wilayah mereka; koleksi co-brand tidak membuka pintu bagi merk paralel di pasar mereka.'
       icon: 'tabler:shield-check'
-    - title: 'Engineering & Quality Standards'
-      description: 'Every collection ships from our certified supply chain with CE and ISO 9001 documentation, pressure-testing, and the same QC checkpoints as our core range.'
+    - title: 'Standar Rekayasa & Kualitas'
+      description: 'Setiap koleksi dikirim dari rantai pasok tersertifikasi kami dengan dokumentasi CE dan ISO 9001, pengujian tekanan, dan titik pemeriksaan QC yang sama dengan rentang inti kami.'
       icon: 'tabler:certificate'
-    - title: 'Becomes a Brand Asset'
-      description: 'A limited co-branded collection builds your own story — sell-through margin, media content, and a reason for members to come back season after season.'
+    - title: 'Menjadi Aset Merk'
+      description: 'Koleksi co-branded terbatas membangun cerita Anda sendiri — margin penjualan, konten media, dan alasan bagi anggota untuk kembali musim demi musim.'
       icon: 'tabler:star'
 table:
-  title: 'Co-Brand Collection Tiers'
-  subtitle: 'Typical co-brand collection terms. Prices in USD, FOB Qingdao. Custom print designs add 15–20 working days for development; new molds are quoted per project.'
-  caption: 'All co-branded products remain OLagoon products and carry the OLagoon brand identity. Project scope, exclusivity window, and final terms are agreed in the Co-Brand Project Agreement.'
+  title: 'Tingkatan Koleksi Co-Brand'
+  subtitle: 'Ketentuan koleksi co-brand yang tipikal. Harga dalam USD, FOB Qingdao. Desain cetak kustom menambah 15–20 hari kerja untuk pengembangan; cetakan baru dihitung per proyek.'
+  caption: 'Semua produk co-branded tetap merupakan produk OLagoon dan membawa identitas merk OLagoon. Lingkup proyek, jendela eksklusivitas, dan ketentuan akhir disepakati dalam Perjanjian Proyek Co-Brand.'
   head:
-    - Co-Brand Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Tingkat Co-Brand
+    - Pesanan Minimum (unit)
+    - Waktu Penyelesaian
+    - Pembayaran
   rows:
-    - [Pilot Collection, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Standard Co-Branded Collection, 50–100, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Large / Multi-Region Collection, 100+, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [New Mold or Deep Localization, 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
+    - [Koleksi Pilot, 30–50, 12–16 minggu, Deposit 30% / 70% sebelum pengiriman]
+    - [Koleksi Co-Branded Standar, 50–100, 12–16 minggu, Deposit 30% / 70% sebelum pengiriman]
+    - [Koleksi Besar / Multi-Wilayah, 100+, 10–14 minggu, Deposit 30% / 70% sebelum pengiriman]
+    - [
+        Cetakan Baru atau Lokalisasi Mendalam,
+        200+,
+        12–16 minggu + 15–20 hari perkakas,
+        Deposit 30% / 70% sebelum pengiriman,
+      ]
 faqs:
-  title: 'Co-Brand — FAQ'
-  subtitle: 'How OLagoon co-branding works, and how it differs from OEM and private label.'
+  title: 'Co-Brand — Pertanyaan Umum'
+  subtitle: 'Bagaimana co-branding OLagoon bekerja, dan bagaimana perbedaannya dengan OEM dan private label.'
   items:
-    - title: 'Is co-branding the same as OEM or private label?'
-      description: 'No. OLagoon no longer runs an open OEM/private-label program. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand. Your identity appears as a co-brand, not as an unbranded third-party product.'
-    - title: 'Who can start a co-brand project?'
-      description: 'Qualified pool and leisure businesses: existing country partners, swim schools, resorts and hotels, event organizers, and communities. Send us a project brief and we confirm applicability before design work begins.'
-    - title: 'Will co-branding conflict with my country distributor?'
-      description: 'No. The one-country-one-distributor model takes priority. Co-brand collections are coordinated with the local country partner where one exists, so no parallel or competing brand appears inside a protected territory.'
-    - title: 'What is the minimum order for a co-brand collection?'
-      description: 'Pilot collections start at 30–50 units. Standard collections are 50–100 units; large or multi-region editions are 100+ units. Custom development timelines are agreed per project.'
-    - title: 'What amounts to OLagoon quality versus partner input?'
-      description: 'OLagoon owns product design, engineering, materials, construction, QC, and warranty. Partners contribute collection concept, naming, colors, graphics input, and go-to-market. This keeps one quality standard across every collection.'
-    - title: 'How do I apply?'
-      description: 'Complete the co-brand inquiry form with your business, market, and collection idea. We review fit, then respond within 3 business days with a proposal and the Co-Brand Project Agreement.'
+    - title: 'Apakah co-branding sama dengan OEM atau private label?'
+      description: 'Tidak. OLagoon tidak lagi menjalankan program OEM/private-label terbuka. Produk co-branded tetap merupakan produk OLagoon — dirancang, direkayasa, diperiksa kualitasnya, dan didukung oleh merk OLagoon. Identitas Anda muncul sebagai co-brand, bukan sebagai produk pihak ketiga tanpa merk.'
+    - title: 'Siapa yang dapat memulai proyek co-brand?'
+      description: 'Bisnis kolam dan rekreasi yang memenuhi syarat: mitra negara yang sudah ada, sekolah renang, resor dan hotel, penyelenggara acara, dan komunitas. Kirimkan brief proyek kepada kami dan kami mengonfirmasi penerapannya sebelum pekerjaan desain dimulai.'
+    - title: 'Apakah co-branding akan bertentangan dengan distributor negara saya?'
+      description: 'Tidak. Model satu-negara-satu-distributor lebih diutamakan. Koleksi co-brand dikoordinasikan dengan mitra negara setempat jika ada, sehingga tidak ada merk paralel atau pesaing yang muncul di dalam wilayah yang dilindungi.'
+    - title: 'Berapa pesanan minimum untuk koleksi co-brand?'
+      description: 'Koleksi pilot dimulai dari 30–50 unit. Koleksi standar 50–100 unit; edisi besar atau multi-wilayah 100+ unit. Jadwal pengembangan kustom disepakati per proyek.'
+    - title: 'Apa yang menjadi kualitas OLagoon versus masukan mitra?'
+      description: 'OLagoon memiliki desain produk, rekayasa, material, konstruksi, QC, dan garansi. Mitra berkontribusi pada konsep koleksi, penamaan, warna, masukan grafis, dan go-to-market. Ini menjaga satu standar kualitas di setiap koleksi.'
+    - title: 'Bagaimana cara mendaftar?'
+      description: 'Lengkapi formulir pertanyaan co-brand dengan bisnis, pasar, dan ide koleksi Anda. Kami meninjau kesesuaiannya, lalu merespons dalam 3 hari kerja dengan proposal dan Perjanjian Proyek Co-Brand.'
 cta:
-  title: 'Build a limited collection your members will remember.'
-  subtitle: 'Start a co-brand project with OLagoon and turn your club, resort, or community into a season-long attraction — backed by OLagoon engineering and warranty.'
+  title: 'Bangun koleksi terbatas yang akan diingat anggota Anda.'
+  subtitle: 'Mulai proyek co-brand dengan OLagoon dan ubah klub, resor, atau komunitas Anda menjadi daya tarik sepanjang musim — didukung oleh rekayasa dan garansi OLagoon.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Mulai Proyek Co-Brand'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Explore Country Partnership'
+    - text: 'Jelajahi Kemitraan Negara'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Co-Brand With'
-  sentence: 'OLagoon co-brands with established pool and leisure businesses — country partners, swim schools, resorts and hotels, event organizers, and community programs — that want a distinctive, limited collection built on a reliable global brand.'
+  tagline: 'Dengan Siapa Kami Co-Brand'
+  sentence: 'OLagoon co-brand dengan bisnis kolam dan rekreasi yang mapan — mitra negara, sekolah renang, resor dan hotel, penyelenggara acara, dan program komunitas — yang menginginkan koleksi khas dan terbatas yang dibangun di atas merk global yang andal.'
   audiences:
-    - 'Country Distributors'
-    - 'Swim & Aquatic Clubs'
-    - 'Resorts & Hotels'
-    - 'Event & Festival Organizers'
-    - 'Community Programs'
+    - 'Distributor Negara'
+    - 'Klub Renang & Akuatik'
+    - 'Resor & Hotel'
+    - 'Penyelenggara Acara & Festival'
+    - 'Program Komunitas'

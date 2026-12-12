@@ -1,117 +1,123 @@
 meta:
-  title: 'Country Partners — One Country, One Official OLagoon Distributor | {SITE}'
-  description: 'Apply to become the official OLagoon distributor for your country. One authorized partner per market, territory protection, direct-factory margins, annual rebates, and a 10-module country partner support program for global pool distributors.'
+  title: 'Mitra Negara — Satu Negara, Satu Distributor Resmi OLagoon | {SITE}'
+  description: 'Ajukan diri untuk menjadi distributor resmi OLagoon di negara Anda. Satu mitra resmi per pasar, perlindungan wilayah, margin langsung dari pabrik, rabat tahunan, dan program dukungan mitra negara 10 modul untuk distributor kolam global.'
   keywords:
-    - 'country partnership program'
-    - 'become a distributor'
-    - 'pool distributorship'
-    - 'one country one distributor'
-    - 'inflatable pool distributor'
-    - 'pool distribution'
-    - 'country partnership application'
+    - 'program kemitraan negara'
+    - 'menjadi distributor'
+    - 'distributorship kolam'
+    - 'satu negara satu distributor'
+    - 'distributor kolam tiup'
+    - 'distribusi kolam'
+    - 'pendaftaran kemitraan negara'
 hero:
-  tagline: 'Country Partnership'
-  title: 'One Country.<br />One Official OLagoon Distributor.'
-  subtitle: 'OLagoon appoints a single authorized country distributor for each approved market. Exclusive territory, dealer pricing with annual rebates, and a full distributor support program — in exchange for a signed agreement and a real commitment to build the market.'
+  tagline: 'Kemitraan Negara'
+  title: 'Satu Negara.<br />Satu Distributor Resmi OLagoon.'
+  subtitle: 'OLagoon menunjuk satu distributor negara resmi untuk setiap pasar yang disetujui. Wilayah eksklusif, harga dealer dengan rabat tahunan, dan program dukungan distributor lengkap — sebagai gantinya, perjanjian yang ditandatangani dan komitmen nyata untuk membangun pasar.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Ajukan Kemitraan Negara'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Find Your Local Distributor'
+    - text: 'Temukan Distributor Lokal Anda'
       href: /distributor-program/
       variant: secondary
-    - text: 'Request Dealer Price List'
+    - text: 'Minta Daftar Harga Dealer'
       href: /contact/?subject=Dealer Price List
       variant: secondary
 stats:
   - value: '1'
-    label: 'Official distributor per country or region'
+    label: 'Distributor resmi per negara atau wilayah'
   - value: '100–300'
-    label: 'Minimum first order (Country / Regional)'
+    label: 'Pesanan pertama minimum (Negara / Regional)'
   - value: '50+'
-    label: 'Countries served globally'
+    label: 'Negara dilayani secara global'
   - value: '12–16'
-    label: 'Weeks standard lead time (FOB Qingdao)'
+    label: 'Minggu waktu penyelesaian standar (FOB Qingdao)'
 features:
-  title: 'Why Partner With OLagoon'
-  subtitle: 'A one-country-one-distributor model with the support structure to make the territory pay. Exclusivity is earned and maintained — not a permanent right.'
+  title: 'Mengapa Bermitra dengan OLagoon'
+  subtitle: 'Model satu-negara-satu-distributor dengan struktur dukungan yang membuat wilayah menguntungkan. Eksklusivitas diperoleh dan dipertahankan — bukan hak permanen.'
   columns: 3
   items:
-    - title: 'Territory Exclusivity'
-      description: 'One authorized distributor per country or region. No parallel imports, no internal competition. Your investment builds your own moat.'
+    - title: 'Eksklusivitas Wilayah'
+      description: 'Satu distributor resmi per negara atau wilayah. Tanpa impor paralel, tanpa persaingan internal. Investasi Anda membangun benteng pertahanan Anda sendiri.'
       icon: 'tabler:shield-check'
-    - title: 'Channel Conflict Protection'
-      description: 'Direct orders from your region are routed through you, and pricing protects your margin. OLagoon does not sell around its country partners.'
+    - title: 'Perlindungan Konflik Saluran'
+      description: 'Pesanan langsung dari wilayah Anda diarahkan melalui Anda, dan harga melindungi margin Anda. OLagoon tidak menjual di belakang mitra negaranya.'
       icon: 'tabler:users'
-    - title: 'Direct-Factory Margins & Rebates'
-      description: 'Dealer price list with rebates on committed volumes. No middlemen. FOB Qingdao shipping with full export documentation.'
+    - title: 'Margin Langsung Pabrik & Rabat'
+      description: 'Daftar harga dealer dengan rabat atas volume yang dijanjikan. Tanpa perantara. Pengiriman FOB Qingdao dengan dokumentasi ekspor lengkap.'
       icon: 'tabler:coins'
-    - title: '10-Module Partner Support Program'
-      description: 'Onboarding, go-to-market, training, marketing and joint market funding, spare parts and after-sales, warranty, ordering tools, and a partner portal — covered in your Distribution Agreement.'
+    - title: 'Program Dukungan Mitra 10 Modul'
+      description: 'Onboarding, go-to-market, pelatihan, pemasaran dan pendanaan pasar bersama, suku cadang dan purna jual, garansi, alat pemesanan, dan portal mitra — tercakup dalam Perjanjian Distribusi Anda.'
       icon: 'tabler:rocket'
-    - title: 'Marketing & Joint Market Funds'
-      description: 'Localized campaign assets, dealer POS materials, event kits, digital content in multiple languages, and co-marketing support for launch seasons.'
+    - title: 'Pemasaran & Dana Pasar Bersama'
+      description: 'Aset kampanye yang dilokalkan, materi POS dealer, kit acara, konten digital dalam berbagai bahasa, dan dukungan co-marketing untuk musim peluncuran.'
       icon: 'tabler:mood-smile'
-    - title: 'Product, Sales & Technical Training'
-      description: 'Structured onboarding sessions on product, sales, and technical knowledge, with updated materials as the range evolves.'
+    - title: 'Pelatihan Produk, Penjualan & Teknis'
+      description: 'Sesi onboarding terstruktur tentang produk, penjualan, dan pengetahuan teknis, dengan materi yang diperbarui seiring perkembangan rentang produk.'
       icon: 'tabler:presentation'
-    - title: 'Spare Parts & After-Sales Support'
-      description: 'Spare parts supply, warranty registration and claims handling, and product datasheets and manuals for your local service team.'
+    - title: 'Suku Cadang & Dukungan Purna Jual'
+      description: 'Pasokan suku cadang, pendaftaran dan penanganan klaim garansi, serta lembar data produk dan manual untuk tim layanan lokal Anda.'
       icon: 'tabler:settings'
-    - title: 'Dedicated Account Manager & Partner Portal'
-      description: 'A personal distributor manager plus access to price lists, order status, and marketing resources through the OLagoon partner portal.'
+    - title: 'Manajer Akun Khusus & Portal Mitra'
+      description: 'Manajer distributor personal ditambah akses ke daftar harga, status pesanan, dan sumber daya pemasaran melalui portal mitra OLagoon.'
       icon: 'tabler:user-check'
 table:
-  title: 'Partnership Tiers, MOQ & Order Terms'
-  subtitle: 'Choose the tier that matches your market potential. All prices in USD, FOB Qingdao.'
-  caption: 'Sample and trial orders (5–30 units) carry no territorial protection. Country exclusivity applies only to signed Country / Regional Distributor agreements — it is maintained by first-order completion, annual purchase targets, local stock, after-sales capability, and continued market investment, and is not a permanent or perpetual right.'
+  title: 'Tingkatan Kemitraan, MOQ & Ketentuan Pesanan'
+  subtitle: 'Pilih tingkatan yang sesuai dengan potensi pasar Anda. Semua harga dalam USD, FOB Qingdao.'
+  caption: 'Pesanan sampel dan uji coba (5–30 unit) tidak membawa perlindungan wilayah. Eksklusivitas negara hanya berlaku untuk perjanjian Distributor Negara / Regional yang ditandatangani — dipertahankan melalui penyelesaian pesanan pertama, target pembelian tahunan, stok lokal, kapabilitas purna jual, dan investasi pasar berkelanjutan, dan bukan hak permanen atau abadi.'
   head:
-    - Program Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Tingkat Program
+    - Pesanan Minimum (unit)
+    - Waktu Penyelesaian
+    - Pembayaran
   rows:
-    - [Sample / Product Evaluation, 5–10, 15–20 working days, 100% prepaid]
-    - [Trial Order, 10–30, 15–20 working days, 100% prepaid]
-    - [Authorized Dealer, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Country / Regional Distributor, 100–300, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [Custom & Private Label (standard), 50+, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Deep Custom (new molds, packaging), 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
-    - [Full Product Line Rights, '300–1,000', 10–14 weeks, 30% deposit / 70% before shipment]
+    - [Sampel / Evaluasi Produk, 5–10, 15–20 hari kerja, 100% dibayar di muka]
+    - [Pesanan Uji Coba, 10–30, 15–20 hari kerja, 100% dibayar di muka]
+    - [Dealer Resmi, 30–50, 12–16 minggu, Deposit 30% / 70% sebelum pengiriman]
+    - [Distributor Negara / Regional, 100–300, 10–14 minggu, Deposit 30% / 70% sebelum pengiriman]
+    - [Kustom & Private Label (standar), 50+, 12–16 minggu, Deposit 30% / 70% sebelum pengiriman]
+    - [
+        Kustom Mendalam (cetakan baru,
+        pengemasan),
+        200+,
+        12–16 minggu + 15–20 hari perkakas,
+        Deposit 30% / 70% sebelum pengiriman,
+      ]
+    - [Hak Lini Produk Penuh, '300–1.000', 10–14 minggu, Deposit 30% / 70% sebelum pengiriman]
 faqs:
-  title: 'Country Partnership — FAQ'
-  subtitle: 'The questions serious country partners ask before applying.'
+  title: 'Kemitraan Negara — FAQ'
+  subtitle: 'Pertanyaan yang diajukan mitra negara serius sebelum mendaftar.'
   items:
-    - title: 'What does one-country-one-distributor really mean?'
-      description: 'OLagoon appoints a single authorized distributor with exclusive rights for a defined territory. We do not sell from our global or regional channels into a protected country. Your territory ownership holds for as long as the Distribution Agreement is met.'
-    - title: 'Is the territory exclusive forever?'
-      description: 'No. Exclusivity is conditional, not perpetual. It is maintained through a signed Distribution Agreement, completion of your first order, annual purchase targets, local stock, after-sales capability, and continued market investment. If these are not met, the territory can be renegotiated or reassigned.'
-    - title: 'What is the minimum first order?'
-      description: 'Country and regional distributors start at 100–300 units; authorized dealers at 30–50 units; trial orders from 10–30 units let you validate the market first (trial and sample orders carry no territory protection). Custom and private-label programs follow separate MOQs listed in the tiers above.'
-    - title: 'What support is included in the 10-module support program?'
-      description: 'Tiers and qualification, territory protection, MOQ / pricing / annual rebates, inventory and order execution, marketing assets and joint market funds, product / sales / technical training, spare parts and after-sales, warranty registration, the partner portal, and product datasheets, marketing asset library, annual rebate schedule, and shipping and packing lists.'
-    - title: 'How does OLagoon protect me from channel conflict?'
-      description: 'Each territory has exactly one authorized distributor. Inquiries and direct orders from your region are routed through you, website forms are forwarded toward the local partner where one exists, and the global team only escalates when a partner does not respond.'
-    - title: 'What are the shipping and payment terms?'
-      description: 'Orders ship FOB Qingdao with full export documentation. Production orders are 30% deposit with 70% before shipment; trial and sample orders are prepaid. Production runs take 12–16 weeks at 50–100 units, 10–14 weeks at 300–1,000 units, and 8–12 weeks above 1,000 units; sample runs ship in 15–20 working days.'
-    - title: 'How do I apply?'
-      description: 'Send your application via the contact form with market details. We review market fit, retail presence, and logistics capability, then respond within 3 business days with next steps and a sample Distribution Agreement.'
+    - title: 'Apa arti sebenarnya dari satu-negara-satu-distributor?'
+      description: 'OLagoon menunjuk satu distributor resmi dengan hak eksklusif untuk wilayah yang ditetapkan. Kami tidak menjual dari saluran global atau regional kami ke negara yang dilindungi. Kepemilikan wilayah Anda berlaku selama Perjanjian Distribusi dipenuhi.'
+    - title: 'Apakah wilayahnya eksklusif selamanya?'
+      description: 'Tidak. Eksklusivitas bersyarat, tidak abadi. Dipertahankan melalui Perjanjian Distribusi yang ditandatangani, penyelesaian pesanan pertama Anda, target pembelian tahunan, stok lokal, kapabilitas purna jual, dan investasi pasar berkelanjutan. Jika tidak terpenuhi, wilayah dapat dinegosiasikan ulang atau dialihkan.'
+    - title: 'Berapa pesanan pertama minimum?'
+      description: 'Distributor negara dan regional dimulai dari 100–300 unit; dealer resmi dari 30–50 unit; pesanan uji coba dari 10–30 unit memungkinkan Anda memvalidasi pasar terlebih dahulu (pesanan uji coba dan sampel tanpa perlindungan wilayah). Program kustom dan private-label mengikuti MOQ terpisah yang tercantum dalam tingkatan di atas.'
+    - title: 'Dukungan apa yang termasuk dalam program dukungan 10 modul?'
+      description: 'Tingkatan dan kualifikasi, perlindungan wilayah, MOQ / harga / rabat tahunan, inventori dan eksekusi pesanan, aset pemasaran dan dana pasar bersama, pelatihan produk / penjualan / teknis, suku cadang dan purna jual, pendaftaran garansi, portal mitra, serta lembar data produk, pustaka aset pemasaran, jadwal rabat tahunan, dan daftar pengiriman dan pengemasan.'
+    - title: 'Bagaimana OLagoon melindungi saya dari konflik saluran?'
+      description: 'Setiap wilayah memiliki tepat satu distributor resmi. Pertanyaan dan pesanan langsung dari wilayah Anda diarahkan melalui Anda, formulir situs web diteruskan ke mitra lokal jika ada, dan tim global hanya meningkatkan ketika mitra tidak merespons.'
+    - title: 'Apa ketentuan pengiriman dan pembayarannya?'
+      description: 'Pesanan dikirim FOB Qingdao dengan dokumentasi ekspor lengkap. Pesanan produksi 30% deposit dengan 70% sebelum pengiriman; pesanan uji coba dan sampel dibayar di muka. Produksi memakan 12–16 minggu untuk 50–100 unit, 10–14 minggu untuk 300–1.000 unit, dan 8–12 minggu di atas 1.000 unit; batch sampel dikirim dalam 15–20 hari kerja.'
+    - title: 'Bagaimana cara mendaftar?'
+      description: 'Kirim lamaran Anda melalui formulir kontak dengan detail pasar. Kami meninjau kesesuaian pasar, kehadiran ritel, dan kapabilitas logistik, lalu merespons dalam 3 hari kerja dengan langkah selanjutnya dan contoh Perjanjian Distribusi.'
 cta:
-  title: 'Own your market.'
-  subtitle: 'Apply for the OLagoon Country Partnership and get a response within 3 business days.'
+  title: 'Miliki pasar Anda.'
+  subtitle: 'Ajukan Kemitraan Negara OLagoon dan dapatkan respons dalam 3 hari kerja.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Ajukan Kemitraan Negara'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Download the Program Overview'
+    - text: 'Unduh Ringkasan Program'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Partner With'
-  sentence: 'OLagoon partners with established outdoor, garden, and leisure distributors who serve retail chains, rental operators, swim schools, resorts, and residential buyers with premium drop-stitch inflatable pools — and who commit to building the OLagoon brand in their country.'
+  tagline: 'Dengan Siapa Kami Bermitra'
+  sentence: 'OLagoon bermitra dengan distributor outdoor, taman, dan rekreasi mapan yang melayani jaringan ritel, operator penyewaan, sekolah renang, resor, dan pembeli residensial dengan kolam tiup drop-stitch premium — dan yang berkomitmen membangun merk OLagoon di negara mereka.'
   audiences:
-    - 'Pool & Outdoor Leisure Distributors'
-    - 'Outdoor & Sports Retail'
-    - 'Rental & Resort Operators'
-    - 'Swim & Aquatic Schools'
-    - 'Backyard Leisure Communities'
+    - 'Distributor Kolam & Rekreasi Outdoor'
+    - 'Ritel Outdoor & Olahraga'
+    - 'Operator Sewa & Resor'
+    - 'Sekolah Renang & Akuatik'
+    - 'Komunitas Rekreasi Halaman Belakang'

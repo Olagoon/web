@@ -1,116 +1,116 @@
 meta:
-  title: 'Resort & Hotel Pool Supplier | Resort Pool Programs | {SITE}'
-  description: 'Resort pool supplier for hotels and resorts worldwide. Commercial-grade drop-stitch pool packages, custom branding, staff training, and guest-ready installation in a single day.'
+  title: 'Pemasok Kolam Resor & Hotel | Program Kolam Resor | {SITE}'
+  description: 'Pemasok kolam resor untuk hotel dan resor di seluruh dunia. Paket kolam drop-stitch kelas komersial, branding kustom, pelatihan staf, dan pemasangan siap tamu dalam satu hari.'
 
 hero:
-  tagline: Resorts & Hotels
-  title: 'Turn Your Lawn Into a Guest Magnet<br />With Premium Pool Programs'
-  subtitle: 'OLagoon equips resorts worldwide with commercial-grade drop-stitch pools — from 2-pool boutique packages to 6+ pool flagship programs. Custom branding, staff training, and replacement parts included.'
+  tagline: Resor & Hotel
+  title: 'Jadikan Halaman Rumput Anda Magnet Tamu<br />Dengan Program Kolam Premium'
+  subtitle: 'OLagoon memperlengkapi resor di seluruh dunia dengan kolam drop-stitch kelas komersial — dari paket butik 2 kolam hingga program andalan 6+ kolam. Branding kustom, pelatihan staf, dan suku cadang pengganti disertakan.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Resort guests enjoying a drop-stitch pool on the lawn
+    alt: Tamu resor menikmati kolam drop-stitch di halaman rumput
 
 roi_section:
-  title: 'The Resort Pool Amenity Model'
-  subtitle: 'How resorts add guest-ready pool experiences in a single season — without permanent construction.'
+  title: 'Model Amenitas Kolam Resor'
+  subtitle: 'Bagaimana resor menambah pengalaman kolam siap tamu dalam satu musim — tanpa konstruksi permanen.'
   metrics:
-    - metric: '1 Day'
-      label: Installation Time
-      detail: A complete pool zone set up in a day — no construction; permits vary by jurisdiction
-    - metric: '90% Less'
-      label: vs In-Ground Construction
-      detail: Typical investment compared with a permanent pool build
+    - metric: '1 Hari'
+      label: Waktu Pemasangan
+      detail: Zona kolam lengkap terpasang dalam sehari — tanpa konstruksi; izin bervariasi menurut yurisdiksi
+    - metric: 'Hemat 90%'
+      label: vs Konstruksi Dalam Tanah
+      detail: Investasi tipikal dibandingkan dengan pembangunan kolam permanen
     - metric: '20 cm'
-      label: Sit-On Walls
-      detail: Shallow, supervision-friendly water depth for families
-    - metric: '48h'
-      label: Parts Dispatch
-      detail: Replacement parts shipped worldwide within 48 hours
+      label: Dinding Untuk Duduk
+      detail: Kedalaman air dangkal yang ramah pengawasan untuk keluarga
+    - metric: '48 jam'
+      label: Pengiriman Suku Cadang
+      detail: Suku cadang pengganti dikirim ke seluruh dunia dalam 48 jam
 
 packages:
-  title: Resort Package System
-  subtitle: 'Choose the package that fits your guest capacity and season length. All packages include a 2-year warranty and CE certification.'
+  title: Sistem Paket Resor
+  subtitle: 'Pilih paket yang sesuai dengan kapasitas tamu dan panjang musim Anda. Semua paket menyertakan garansi 2 tahun dan sertifikasi CE.'
   items:
-    - name: Starter Package
-      tagline: 'For boutique resorts and cabin parks'
+    - name: Paket Pemula
+      tagline: 'Untuk resor butik dan taman kabin'
       features:
-        - '2 pools (Family Oasis 3 m × 2 m)'
-        - '2 sand-filter pump systems'
-        - 'Thermal covers + ground mats'
-        - 'Entry steps for easy access'
-        - 'Custom logo print on every pool'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $30K–$45K per season'
-      cta_text: 'Get Starter Package'
-    - name: Premium Package
-      tagline: 'For family resorts, 50-100 guests/day'
+        - '2 kolam (Family Oasis 3 m × 2 m)'
+        - '2 sistem pompa filter pasir'
+        - 'Penutup termal + matras tanah'
+        - 'Tangga masuk untuk akses mudah'
+        - 'Cetakan logo kustom di setiap kolam'
+        - 'Garansi 2 tahun + tersertifikasi CE'
+      revenue: 'Program lengkap mulai US$30.000–45.000 per musim'
+      cta_text: 'Dapatkan Paket Pemula'
+    - name: Paket Premium
+      tagline: 'Untuk resor keluarga, 50-100 tamu/hari'
       features:
-        - '4 pools (Family Oasis + Grand Lagoon flagship)'
-        - '4 sand-filter pump systems'
-        - 'Complete accessory sets (covers, mats, steps)'
-        - 'Full custom branding on every pool'
-        - 'Staff training session (online)'
-        - '48-hour replacement parts dispatch'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $45K–$70K per season'
+        - '4 kolam (Family Oasis + andalan Grand Lagoon)'
+        - '4 sistem pompa filter pasir'
+        - 'Set aksesori lengkap (penutup, matras, tangga)'
+        - 'Branding kustom penuh di setiap kolam'
+        - 'Sesi pelatihan staf (daring)'
+        - 'Pengiriman suku cadang pengganti dalam 48 jam'
+        - 'Garansi 2 tahun + tersertifikasi CE'
+      revenue: 'Program lengkap mulai US$45.000–70.000 per musim'
       popular: true
-      cta_text: 'Get Premium Package'
-    - name: Flagship Package
-      tagline: 'For large resorts & resort groups'
+      cta_text: 'Dapatkan Paket Premium'
+    - name: Paket Andalan
+      tagline: 'Untuk resor besar & grup resor'
       features:
-        - '6+ pools including the Grand Lagoon flagship'
-        - 'Complete accessory sets (pumps, covers, mats, steps)'
-        - 'On-site staff training (2 days)'
-        - 'Dedicated account manager'
-        - 'Priority replacement parts (24h dispatch)'
-        - 'Full custom branding across the fleet'
-        - 'Marketing photo & video package'
-        - '2-year warranty + CE certified'
-      revenue: 'Custom programs from $70K per season'
-      cta_text: 'Get Flagship Package'
+        - '6+ kolam termasuk andalan Grand Lagoon'
+        - 'Set aksesori lengkap (pompa, penutup, matras, tangga)'
+        - 'Pelatihan staf di lokasi (2 hari)'
+        - 'Manajer akun khusus'
+        - 'Prioritas suku cadang pengganti (pengiriman 24 jam)'
+        - 'Branding kustom penuh di seluruh armada'
+        - 'Paket foto & video pemasaran'
+        - 'Garansi 2 tahun + tersertifikasi CE'
+      revenue: 'Program kustom mulai US$70.000 per musim'
+      cta_text: 'Dapatkan Paket Andalan'
 
 case_study:
-  quote: 'Two pools, one morning of setup, zero construction permits. By the first weekend our lawn had become the most photographed spot at the resort.'
-  author: 'General Manager'
-  location: 'Lakeside family resort, Minnesota, USA'
+  quote: 'Dua kolam, satu pagi pemasangan, nol izin konstruksi. Pada akhir pekan pertama halaman rumput kami telah menjadi spot paling banyak difoto di resor.'
+  author: 'Manajer Umum'
+  location: 'Resor keluarga tepi danau, Minnesota, AS'
   results:
-    - label: 'Setup Time'
-      value: '1 Morning'
-    - label: 'Investment vs In-Ground'
+    - label: 'Waktu Pemasangan'
+      value: '1 Pagi'
+    - label: 'Investasi vs Dalam Tanah'
       value: '-90%'
-    - label: 'Warranty'
-      value: '2 Years'
+    - label: 'Garansi'
+      value: '2 Tahun'
 
 features:
-  title: Why Resorts Choose OLagoon
-  subtitle: 'Commercial-grade durability, global logistics, and a partner who understands hospitality.'
+  title: Mengapa Resor Memilih OLagoon
+  subtitle: 'Ketahanan kelas komersial, logistik global, dan mitra yang memahami perhotelan.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Every pool is cycle-tested to survive season after season of daily guest use.'
+    - title: '500+ Siklus Sewa'
+      description: 'Setiap kolam diuji siklus untuk bertahan musim demi musim penggunaan tamu harian.'
       icon: 'tabler:shield-check'
-    - title: '48h Parts Dispatch'
-      description: 'Replacement parts shipped within 48 hours — your guest experience never waits.'
+    - title: 'Pengiriman Suku Cadang 48 Jam'
+      description: 'Suku cadang pengganti dikirim dalam 48 jam — pengalaman tamu Anda tidak pernah menunggu.'
       icon: 'tabler:truck-delivery'
-    - title: 'Custom Branding'
-      description: 'Match your resort identity with custom colors and logo on every pool.'
+    - title: 'Branding Kustom'
+      description: 'Cocokkan identitas resor Anda dengan warna dan logo kustom di setiap kolam.'
       icon: 'tabler:palette'
-    - title: 'Staff Training'
-      description: 'Online and on-site training on setup, water care, and supervision for your activities team.'
+    - title: 'Pelatihan Staf'
+      description: 'Pelatihan daring dan di lokasi tentang pemasangan, perawatan air, dan pengawasan untuk tim aktivitas Anda.'
       icon: 'tabler:school'
-    - title: 'Global Logistics'
-      description: 'Shipping to 50+ countries with consolidated freight options.'
+    - title: 'Logistik Global'
+      description: 'Pengiriman ke 50+ negara dengan opsi angkutan terkonsolidasi.'
       icon: 'tabler:world'
-    - title: 'CE Certified'
-      description: 'Every pool CE-marked, REACH-compliant, and built in an ISO 9001:2015 factory.'
+    - title: 'Tersertifikasi CE'
+      description: 'Setiap kolam bertanda CE, patuh REACH, dan dibangun di pabrik ISO 9001:2015.'
       icon: 'tabler:certificate'
 
 cta:
-  title: 'Ready to turn your lawn into a guest magnet?'
-  subtitle: 'Get your resort package quote or download our complete resort catalog.'
+  title: 'Siap menjadikan halaman rumput Anda magnet tamu?'
+  subtitle: 'Dapatkan penawaran paket resor Anda atau unduh katalog resor lengkap kami.'
   actions:
-    - text: 'Get Resort Package'
+    - text: 'Dapatkan Paket Resor'
       href: '/contact/?package=resort'
       variant: 'primary'
-    - text: 'Download Resort Catalog'
+    - text: 'Unduh Katalog Resor'
       href: '/resources/download-catalog/'
       variant: 'secondary'
