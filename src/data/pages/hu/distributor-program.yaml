@@ -1,117 +1,123 @@
 meta:
-  title: 'Country Partners — One Country, One Official OLagoon Distributor | {SITE}'
-  description: 'Apply to become the official OLagoon distributor for your country. One authorized partner per market, territory protection, direct-factory margins, annual rebates, and a 10-module country partner support program for global pool distributors.'
+  title: 'Országos partnerek — Egy ország, egy hivatalos OLagoon forgalmazó | {SITE}'
+  description: 'Jelentkezzen, hogy az OLagoon hivatalos forgalmazója legyen az országában. Egy felhatalmazott partner piacanként, területvédelem, közvetlen gyári árrések, éves visszatérítések és egy 10 modulos országos partner támogatási program globális medence-forgalmazóknak.'
   keywords:
-    - 'country partnership program'
-    - 'become a distributor'
-    - 'pool distributorship'
-    - 'one country one distributor'
-    - 'inflatable pool distributor'
-    - 'pool distribution'
-    - 'country partnership application'
+    - 'országos partnerségi program'
+    - 'legyen forgalmazó'
+    - 'medence-forgalmazói jog'
+    - 'egy ország egy forgalmazó'
+    - 'felfújható medence forgalmazó'
+    - 'medence-disztribúció'
+    - 'országos partnerségi jelentkezés'
 hero:
-  tagline: 'Country Partnership'
-  title: 'One Country.<br />One Official OLagoon Distributor.'
-  subtitle: 'OLagoon appoints a single authorized country distributor for each approved market. Exclusive territory, dealer pricing with annual rebates, and a full distributor support program — in exchange for a signed agreement and a real commitment to build the market.'
+  tagline: 'Országos partnerség'
+  title: 'Egy ország.<br />Egy hivatalos OLagoon forgalmazó.'
+  subtitle: 'Az OLagoon egyetlen felhatalmazott országos forgalmazót nevez ki minden jóváhagyott piacra. Kizárólagos terület, éves visszatérítésekkel kiegészített kereskedői árazás és teljes körű forgalmazói támogatási program — aláírt megállapodás és a piac felépítéséhez való valódi elkötelezettség fejében.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Jelentkezés országos partnerségre'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Find Your Local Distributor'
+    - text: 'Keresse meg a helyi forgalmazóját'
       href: /distributor-program/
       variant: secondary
-    - text: 'Request Dealer Price List'
+    - text: 'Kereskedői árlista kérése'
       href: /contact/?subject=Dealer Price List
       variant: secondary
 stats:
   - value: '1'
-    label: 'Official distributor per country or region'
+    label: 'Hivatalos forgalmazó országonként vagy régiónként'
   - value: '100–300'
-    label: 'Minimum first order (Country / Regional)'
+    label: 'Minimális első rendelés (országos / regionális)'
   - value: '50+'
-    label: 'Countries served globally'
+    label: 'Globálisan kiszolgált országok'
   - value: '12–16'
-    label: 'Weeks standard lead time (FOB Qingdao)'
+    label: 'Hét standard átfutási idő (FOB Qingdao)'
 features:
-  title: 'Why Partner With OLagoon'
-  subtitle: 'A one-country-one-distributor model with the support structure to make the territory pay. Exclusivity is earned and maintained — not a permanent right.'
+  title: 'Miért legyen az OLagoon partnere'
+  subtitle: 'Egy ország — egy forgalmazó modell, azzal a támogatási struktúrával, amely a területet nyereségessé teszi. A kizárólagosságot meg kell szerezni és fenntartani — nem örök jog.'
   columns: 3
   items:
-    - title: 'Territory Exclusivity'
-      description: 'One authorized distributor per country or region. No parallel imports, no internal competition. Your investment builds your own moat.'
+    - title: 'Területi kizárólagosság'
+      description: 'Országonként vagy régiónként egyetlen felhatalmazott forgalmazó. Nincsenek párhuzamos importok, nincs belső verseny. Az Ön befektetése a saját vizesárkját építi.'
       icon: 'tabler:shield-check'
-    - title: 'Channel Conflict Protection'
-      description: 'Direct orders from your region are routed through you, and pricing protects your margin. OLagoon does not sell around its country partners.'
+    - title: 'Csatornakonfliktus-védelem'
+      description: 'Az Ön régiójából érkező közvetlen megrendelések Önhöz kerülnek, az árazás pedig védi az árrését. Az OLagoon nem kerüli meg az országos partnereit.'
       icon: 'tabler:users'
-    - title: 'Direct-Factory Margins & Rebates'
-      description: 'Dealer price list with rebates on committed volumes. No middlemen. FOB Qingdao shipping with full export documentation.'
+    - title: 'Közvetlen gyári árrések és visszatérítések'
+      description: 'Kereskedői árlista vállalt mennyiségekre járó visszatérítésekkel. Közvetítők nélkül. FOB Qingdao szállítás teljes exportdokumentációval.'
       icon: 'tabler:coins'
-    - title: '10-Module Partner Support Program'
-      description: 'Onboarding, go-to-market, training, marketing and joint market funding, spare parts and after-sales, warranty, ordering tools, and a partner portal — covered in your Distribution Agreement.'
+    - title: '10 modulos partner támogatási program'
+      description: 'Bevezetés, piacra lépés, képzés, marketing és közös piaci finanszírozás, alkatrészek és értékesítés utáni támogatás, garancia, rendelési eszközök és partnerportál — mindez a Disztribúciós Megállapodásban rögzítve.'
       icon: 'tabler:rocket'
-    - title: 'Marketing & Joint Market Funds'
-      description: 'Localized campaign assets, dealer POS materials, event kits, digital content in multiple languages, and co-marketing support for launch seasons.'
+    - title: 'Marketing és közös piaci alapok'
+      description: 'Lokalizált kampányanyagok, kereskedői POS-anyagok, rendezvénycsomagok, több nyelvű digitális tartalmak és közös marketingtámogatás a bevezetési szezonokhoz.'
       icon: 'tabler:mood-smile'
-    - title: 'Product, Sales & Technical Training'
-      description: 'Structured onboarding sessions on product, sales, and technical knowledge, with updated materials as the range evolves.'
+    - title: 'Termék-, értékesítési és műszaki képzés'
+      description: 'Strukturált bevezetési ülések termék-, értékesítési és műszaki ismeretekből, frissített anyagokkal, ahogy a választék fejlődik.'
       icon: 'tabler:presentation'
-    - title: 'Spare Parts & After-Sales Support'
-      description: 'Spare parts supply, warranty registration and claims handling, and product datasheets and manuals for your local service team.'
+    - title: 'Alkatrészek és értékesítés utáni támogatás'
+      description: 'Alkatrész-ellátás, garanciaregisztráció és kárrendezés, valamint termékműlapok és kézikönyvek a helyi szervizcsapatának.'
       icon: 'tabler:settings'
-    - title: 'Dedicated Account Manager & Partner Portal'
-      description: 'A personal distributor manager plus access to price lists, order status, and marketing resources through the OLagoon partner portal.'
+    - title: 'Dedikált ügyfélmenedzser és partnerportál'
+      description: 'Személyes forgalmazói menedzser, valamint hozzáférés az árlistákhoz, rendelésállapotokhoz és marketinganyagokhoz az OLagoon partnerportálon keresztül.'
       icon: 'tabler:user-check'
 table:
-  title: 'Partnership Tiers, MOQ & Order Terms'
-  subtitle: 'Choose the tier that matches your market potential. All prices in USD, FOB Qingdao.'
-  caption: 'Sample and trial orders (5–30 units) carry no territorial protection. Country exclusivity applies only to signed Country / Regional Distributor agreements — it is maintained by first-order completion, annual purchase targets, local stock, after-sales capability, and continued market investment, and is not a permanent or perpetual right.'
+  title: 'Partnerségi szintek, MOQ és rendelési feltételek'
+  subtitle: 'Válassza azt a szintet, amely megfelel a piaci potenciáljának. Minden ár USD-ben, FOB Qingdao.'
+  caption: 'A minta- és próbarendelések (5–30 egység) nem járnak területvédelemmel. Az országos kizárólagosság kizárólag aláírt Országos / Regionális Forgalmazói megállapodásokra vonatkozik — fenntartása az első rendelés teljesítésével, éves beszerzési célokkal, helyi készlettel, értékesítés utáni képességgel és folyamatos piaci befektetéssel történik, és nem örök vagy végleges jog.'
   head:
-    - Program Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Programszint
+    - Minimális rendelés (egység)
+    - Átfutási idő
+    - Fizetés
   rows:
-    - [Sample / Product Evaluation, 5–10, 15–20 working days, 100% prepaid]
-    - [Trial Order, 10–30, 15–20 working days, 100% prepaid]
-    - [Authorized Dealer, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Country / Regional Distributor, 100–300, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [Custom & Private Label (standard), 50+, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Deep Custom (new molds, packaging), 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
-    - [Full Product Line Rights, '300–1,000', 10–14 weeks, 30% deposit / 70% before shipment]
+    - [Minta / termékbírálat, 5–10, 15–20 munkanap, 100% előrefizetés]
+    - [Próbarendelés, 10–30, 15–20 munkanap, 100% előrefizetés]
+    - [Felhatalmazott kereskedő, 30–50, 12–16 hét, 30% előleg / 70% szállítás előtt]
+    - [Országos / regionális forgalmazó, 100–300, 10–14 hét, 30% előleg / 70% szállítás előtt]
+    - [Egyedi és saját márka (standard), 50+, 12–16 hét, 30% előleg / 70% szállítás előtt]
+    - [
+        Mély testreszabás (új formák,
+        csomagolás),
+        200+,
+        12–16 hét + 15–20 nap szerszámozás,
+        30% előleg / 70% szállítás előtt,
+      ]
+    - [Teljes termékcsalád-jogok, '300–1,000', 10–14 hét, 30% előleg / 70% szállítás előtt]
 faqs:
-  title: 'Country Partnership — FAQ'
-  subtitle: 'The questions serious country partners ask before applying.'
+  title: 'Országos partnerség — GYIK'
+  subtitle: 'A kérdések, amelyeket komoly országos partnerek tesznek fel a jelentkezés előtt.'
   items:
-    - title: 'What does one-country-one-distributor really mean?'
-      description: 'OLagoon appoints a single authorized distributor with exclusive rights for a defined territory. We do not sell from our global or regional channels into a protected country. Your territory ownership holds for as long as the Distribution Agreement is met.'
-    - title: 'Is the territory exclusive forever?'
-      description: 'No. Exclusivity is conditional, not perpetual. It is maintained through a signed Distribution Agreement, completion of your first order, annual purchase targets, local stock, after-sales capability, and continued market investment. If these are not met, the territory can be renegotiated or reassigned.'
-    - title: 'What is the minimum first order?'
-      description: 'Country and regional distributors start at 100–300 units; authorized dealers at 30–50 units; trial orders from 10–30 units let you validate the market first (trial and sample orders carry no territory protection). Custom and private-label programs follow separate MOQs listed in the tiers above.'
-    - title: 'What support is included in the 10-module support program?'
-      description: 'Tiers and qualification, territory protection, MOQ / pricing / annual rebates, inventory and order execution, marketing assets and joint market funds, product / sales / technical training, spare parts and after-sales, warranty registration, the partner portal, and product datasheets, marketing asset library, annual rebate schedule, and shipping and packing lists.'
-    - title: 'How does OLagoon protect me from channel conflict?'
-      description: 'Each territory has exactly one authorized distributor. Inquiries and direct orders from your region are routed through you, website forms are forwarded toward the local partner where one exists, and the global team only escalates when a partner does not respond.'
-    - title: 'What are the shipping and payment terms?'
-      description: 'Orders ship FOB Qingdao with full export documentation. Production orders are 30% deposit with 70% before shipment; trial and sample orders are prepaid. Production runs take 12–16 weeks at 50–100 units, 10–14 weeks at 300–1,000 units, and 8–12 weeks above 1,000 units; sample runs ship in 15–20 working days.'
-    - title: 'How do I apply?'
-      description: 'Send your application via the contact form with market details. We review market fit, retail presence, and logistics capability, then respond within 3 business days with next steps and a sample Distribution Agreement.'
+    - title: 'Mit jelent valójában az egy ország — egy forgalmazó?'
+      description: 'Az OLagoon egyetlen felhatalmazott forgalmazót nevez ki kizárólagos jogokkal egy meghatározott területre. Nem értékesítünk a globális vagy regionális csatornáinkból védett országba. A terület tulajdonjoga addig áll fenn, amíg a Disztribúciós Megállapodás feltételei teljesülnek.'
+    - title: 'A terület örökre kizárólagos?'
+      description: 'Nem. A kizárólagosság feltételes, nem örökös. Aláírt Disztribúciós Megállapodással, az első rendelés teljesítésével, éves beszerzési célokkal, helyi készlettel, értékesítés utáni képességgel és folyamatos piaci befektetéssel fenntartott. Ha ezek nem teljesülnek, a terület újratárgyalható vagy újraosztható.'
+    - title: 'Mennyi a minimális első rendelés?'
+      description: 'Az országos és regionális forgalmazók 100–300 egységgel indulnak; a felhatalmazott kereskedők 30–50 egységgel; a 10–30 egységes próbarendelések lehetővé teszik a piac előzetes validálását (a próba- és mintarendelések nem járnak területvédelemmel). Az egyedi és saját márka programok a fenti szintekben felsorolt külön MOQ-kat követik.'
+    - title: 'Milyen támogatás tartozik a 10 modulos támogatási programba?'
+      description: 'Szintek és minősítés, területvédelem, MOQ / árazás / éves visszatérítések, készlet- és rendeléskezelés, marketinganyagok és közös piaci alapok, termék- / értékesítési / műszaki képzés, alkatrészek és értékesítés utáni támogatás, garanciaregisztráció, a partnerportál, valamint termékműlapok, marketinganyag-könyvtár, éves visszatérítési ütemterv és szállítási és csomagolási listák.'
+    - title: 'Hogyan véd meg az OLagoon a csatornakonfliktustól?'
+      description: 'Minden területen pontosan egy felhatalmazott forgalmazó van. Az Ön régiójából érkező érdeklődések és közvetlen megrendelések Önhöz kerülnek, a weboldal űrlapjai a helyi partnerhez továbbítódnak, ahol ilyen létezik, és a globális csapat csak akkor lép közbe, ha egy partner nem válaszol.'
+    - title: 'Mik a szállítási és fizetési feltételek?'
+      description: 'A rendelések FOB Qingdao feltételekkel indulnak teljes exportdokumentációval. A termelési rendeléseknél 30% előleg és 70% szállítás előtt jár; a próba- és mintarendelések előrefizetésesek. A gyártási sorok 50–100 egységnél 12–16 hét, 300–1 000 egységnél 10–14 hét, 1 000 egység felett 8–12 hét; a mintaegyedek 15–20 munkanapon belül szállítanak.'
+    - title: 'Hogyan jelentkezhetek?'
+      description: 'Küldje el jelentkezését a kapcsolatfelvételi űrlapon keresztül piaci részletekkel. Felmérjük a piaci illeszkedést, a kiskereskedelmi jelenlétet és a logisztikai képességeket, majd 3 munkanapon belül válaszolunk a következő lépésekkel és egy minta Disztribúciós Megállapodással.'
 cta:
-  title: 'Own your market.'
-  subtitle: 'Apply for the OLagoon Country Partnership and get a response within 3 business days.'
+  title: 'Legyen öné a piaca.'
+  subtitle: 'Jelentkezzen az OLagoon országos partnerségre, és 3 munkanapon belül választ kap.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Jelentkezés országos partnerségre'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Download the Program Overview'
+    - text: 'A program áttekintésének letöltése'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Partner With'
-  sentence: 'OLagoon partners with established outdoor, garden, and leisure distributors who serve retail chains, rental operators, swim schools, resorts, and residential buyers with premium drop-stitch inflatable pools — and who commit to building the OLagoon brand in their country.'
+  tagline: 'Kikkel működünk együtt'
+  sentence: 'Az OLagoon bevált outdoor, kerti és szabadidős forgalmazókkal működik együtt, akik kiskereskedelmi láncokat, bérlési üzemeltetőket, úszóiskolákat, üdülőket és lakossági vásárlókat szolgálnak prémium drop-stitch felfújható medencékkel — és akik elkötelezettek az OLagoon márka felépítése mellett az országukban.'
   audiences:
-    - 'Pool & Outdoor Leisure Distributors'
-    - 'Outdoor & Sports Retail'
-    - 'Rental & Resort Operators'
-    - 'Swim & Aquatic Schools'
-    - 'Backyard Leisure Communities'
+    - 'Medence- és outdoor szabadidős forgalmazók'
+    - 'Outdoor és sport kiskereskedelem'
+    - 'Bérlési és üdülőüzemeltetők'
+    - 'Úszó- és vízisport iskolák'
+    - 'Kerti szabadidős közösségek'

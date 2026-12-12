@@ -1,85 +1,85 @@
 meta:
-  title: 'Our Team — Engineers & Builders | {SITE}'
-  description: 'Founded in 2012 in Qingdao, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts. Meet the team behind the factory.'
+  title: 'Csapatunk — Mérnökök és építők | {SITE}'
+  description: '2012-ben alapítva Qingdaóban, az OLagoont tengerészeti mérnökök, anyagtudósok és vízisport-rajongók építették. Ismerje meg a gyár mögött álló csapatot.'
   keywords:
-    - 'OLagoon team'
-    - 'OLagoon engineers'
-    - 'inflatable pools manufacturer'
-    - 'pool factory team'
+    - 'OLagoon csapat'
+    - 'OLagoon mérnökök'
+    - 'felfújható medencék gyártója'
+    - 'medencegyár csapat'
 hero:
-  tagline: Our Team
-  title: 'The People Behind OLagoon<br />— Engineering Freedom on Water'
-  subtitle: 'Founded in 2012 in Qingdao, China, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts who believed in making professional-grade inflatable watercraft accessible worldwide.'
+  tagline: Csapatunk
+  title: 'Az OLagoon mögött álló emberek<br />— mérnöki szabadság a vízen'
+  subtitle: '2012-ben alapítva Qingdaóban, Kínában, az OLagoont tengerészeti mérnökök, anyagtudósok és vízisport-rajongók építették, akik abban hittek, hogy a professzionális minőségű felfújható vízijárműveket világszerte elérhetővé kell tenni.'
   image:
     src: /images/team-all.webp
-    alt: OLagoon full team photo — engineering, production, and leadership
+    alt: Az OLagoon teljes csapatfotója — mérnökség, gyártás és vezetés
 founding:
-  tagline: Our Founding
-  title: 'From a Coastal Workshop<br />to a 12,000 m² Facility'
-  subtitle: 'OLagoon was founded by a team of marine engineers with decades of combined experience in inflatable pools design, PVC fabrication, and global marine equipment manufacturing.'
+  tagline: Alapításunk
+  title: 'Egy tengerparti műhelyből<br />12 000 m²-es üzemig'
+  subtitle: 'Az OLagoont tengerészeti mérnökök csapata alapította évtizedek összesített tapasztalatával felfújható medencetervezésben, PVC-feldolgozásban és globális tengerészeti berendezésgyártásban.'
   items:
-    - title: 'Founded: 2012'
-      description: 'Established in Qingdao, China — a major maritime hub with deep shipbuilding heritage.'
+    - title: 'Alapítva: 2012'
+      description: 'Qingdaóban alapították, Kínában — jelentős tengerészeti központ, mély hajóépítési örökséggel.'
       icon: tabler:calendar
-    - title: '200+ Employees'
-      description: 'Including 50+ R&D engineers, quality control specialists, and production technicians.'
+    - title: '200+ munkatárs'
+      description: 'Beleértve 50+ K+F mérnököt, minőségellenőrzési szakembereket és gyártási technikusokat.'
       icon: tabler:users
-    - title: '12,000 m² Facility'
-      description: 'Dedicated manufacturing plant with 6 production lines for inflatable pools.'
+    - title: '12 000 m²-es üzem'
+      description: 'Kifejezetten felfújható medencéknek szentelt gyártóüzem 6 termelési vonallal.'
       icon: tabler:building-factory
-    - title: '50+ Countries Served'
-      description: 'Exporting to Europe, Americas, Middle East, Asia-Pacific, and Africa.'
+    - title: '50+ kiszolgált ország'
+      description: 'Export Európába, Amerikákba, a Közel-Keletre, az Ázsia-Csendes-óceáni régióba és Afrikába.'
       icon: tabler:globe
 leadership:
-  tagline: Leadership
-  title: 'Management & Engineering Leadership'
-  subtitle: 'Our leadership team brings together deep expertise in inflatable pool engineering, international trade, and quality management.'
+  tagline: Vezetés
+  title: 'Vezetőségi és mérnöki vezetés'
+  subtitle: 'Vezetői csapatunk mély szakértelemmel rendelkezik felfújható medence-mérnökségben, nemzetközi kereskedelemben és minőségirányításban.'
   columns: 3
   items:
-    - title: 'Founder & CEO'
+    - title: 'Alapító és vezérigazgató'
       name: 'Toby Liu'
-      description: '15+ years in marine manufacturing. Previously led R&D at a major Chinese inflatable products manufacturer. Holds multiple patents in inflatable pools design.'
+      description: '15+ év tengerészeti gyártásban. Korábban egy nagy kínai felfújható termékgyártó K+F-jét vezette. Több szabadalom tulajdonosa felfújható medencetervezésben.'
       icon: tabler:crown
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-toby-liu-team.webp
-    - title: 'Chief Engineer'
+    - title: 'Főmérnök'
       name: 'Zhang Wei'
-      description: '20+ years in PVC fabrication and drop-stitch design. Former technical director at a European inflatable products brand.'
+      description: '20+ év PVC-feldolgozásban és drop-stitch tervezésben. Korábban technikai igazgató egy európai felfújható termékmárkánál.'
       icon: tabler:engine
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Head of R&D'
+    - title: 'K+F vezető'
       name: 'Chen Ming'
-      description: 'PhD in Materials Science. Specializes in drop-stitch technology and high-frequency welding processes. 10+ years in textile composites.'
+      description: 'PhD anyagtudományból. Drop-stitch technológiára és nagyfrekvenciás hegesztési folyamtokra specializálódott. 10+ év textilkompozitokban.'
       icon: tabler:flask
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Production Director'
+    - title: 'Gyártási igazgató'
       name: 'Liu Qiang'
-      description: '18+ years in lean manufacturing and production line optimization. Six Sigma Black Belt. Implemented ISO 9001 quality systems.'
+      description: '18+ év lean gyártásban és termelési vonal optimalizálásában. Six Sigma Fekete Öv. ISO 9001 minőségrendszereket vezetett be.'
       icon: tabler:settings
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Quality Manager'
+    - title: 'Minőségi menedzser'
       name: 'Wang Fang'
-      description: '12+ years in marine quality control. Certified CE and ISO auditor. Oversees testing for every production batch.'
+      description: '12+ év tengerészeti minőségellenőrzésben. Tanúsított CE- és ISO-auditor. Minden gyártási tétel tesztelésének felügyelője.'
       icon: tabler:shield-check
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Sales & Operations Director'
+    - title: 'Értékesítési és üzemi igazgató'
       name: 'Helen Lee'
-      description: '15+ years in international B2B trade. Managed co-brand and distribution partnerships across 30+ countries. Fluent in 4 languages.'
+      description: '15+ év nemzetközi B2B kereskedelemben. Közös márkájú és disztribúciós partnerségeket kezelt 30+ országban. 4 nyelven beszél folyékonyan.'
       icon: tabler:briefcase
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-helen-contact-sales.webp
 philosophy:
-  tagline: Design Philosophy
-  title: 'Engineering-Led Design<br />— Every Detail Matters'
-  subtitle: 'Our engineering philosophy centers on three principles that guide every product we build.'
+  tagline: Tervezési filozófia
+  title: 'Mérnöki vezetésű tervezés<br />— minden részlet számít'
+  subtitle: 'Mérnöki filozófiánk három elvre épül, amelyek minden általunk épített terméket vezérlik.'
   list:
-    - 'Reliability First: Every OLagoon product is tested to withstand real-world conditions — from cold-climate installations to tropical resort rentals. We over-engineer where it matters most.'
-    - 'Manufacturing Precision: Our facilities use CNC cutting, high-frequency welding, and automated pressure testing. Every seam, every valve, every fitting meets documented specifications.'
-    - 'Continuous Innovation: Our R&D team evaluates new materials, production methods, and design improvements continuously. We do not wait for problems — we anticipate them.'
+    - 'Megbízhatóság először: Minden OLagoon terméket valós körülmények közötti kitartásra tesztelünk — a hideg éghajlatú telepítésektől a trópusi üdülői bérlésig. Ott túlméretezünk, ahol a legfontosabb.'
+    - 'Gyártási precizitás: Üzemeink CNC vágást, nagyfrekvenciás hegesztést és automatizált nyomástesztelést használnak. Minden varrat, minden szelep, minden csatlakozás megfelel a dokumentált előírásoknak.'
+    - 'Folyamatos innováció: K+F csapatunk folyamatosan értékeli az új anyagokat, gyártási módszereket és tervezési fejlesztéseket. Nem várunk a problémákra — megelőzzük őket.'
 cta:
-  title: 'Want to discuss a project with our team?'
-  subtitle: 'Our engineers are ready to advise on product selection, customization, and co-branded collections.'
+  title: 'Projektet szeretne megbeszélni csapatunkkal?'
+  subtitle: 'Mérnökeink készen állnak tanácsot adni termékkiválasztásban, testreszabásban és közös márkájú kollekciókban.'
   actions:
     - variant: primary
-      text: Contact our team
+      text: Vegye fel a kapcsolatot csapatunkkal
       href: /contact/
-    - text: View our products
+    - text: Tekintse meg termékeinket
       href: /products/

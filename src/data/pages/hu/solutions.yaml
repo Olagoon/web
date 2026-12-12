@@ -1,63 +1,63 @@
 meta:
-  title: 'Business Solutions — A Pool Program for Every Business | {SITE}'
-  description: 'OLagoon business solutions: drop-stitch pool programs for resorts, swim schools, rentals, retail, distribution, and private labels. Professional inflatable pool manufacturer for B2B.'
+  title: 'Üzleti megoldások — Minden vállalkozásnak megfelelő medenceprogram | {SITE}'
+  description: 'OLagoon üzleti megoldások: drop-stitch medenceprogramok üdülőknek, úszóiskoláknak, bérbeadóknak, kiskereskedőknek, disztribútoroknak és saját márkákhoz. Professzionális felfújható medencegyártó B2B részére.'
   keywords:
-    - 'pool business solutions'
-    - 'inflatable pool supplier'
-    - 'commercial inflatable pools'
-    - 'inflatable pool manufacturer'
+    - 'medence üzleti megoldások'
+    - 'felfújható medence beszállító'
+    - 'kereskedelmi felfújható medencék'
+    - 'felfújható medence gyártó'
 hero:
-  tagline: Business Solutions
-  title: 'Pool Solutions<br />For Every Business'
-  subtitle: 'From resorts to retail, rental operators to global distributors — OLagoon provides complete drop-stitch pool programs tailored to your business model.'
+  tagline: Üzleti megoldások
+  title: 'Medencemegoldások<br />minden vállalkozásnak'
+  subtitle: 'Üdülőktől a kiskereskedelemig, bérbeadóktól a globális disztribútorokig — az OLagoon teljes drop-stitch medenceprogramokat kínál az Ön üzleti modelljére szabva.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools for business and professional applications
+    alt: OLagoon medencék üzleti és professzionális alkalmazásokhoz
 stats:
-  title: OLagoon at a Glance
+  title: Az OLagoon röviden
   stats:
-    - title: Years Experience
-      amount: Since 2012
-    - title: Custom Solutions
+    - title: Év tapasztalat
+      amount: 2012 óta
+    - title: Egyedi megoldások
       amount: 100+
-    - title: Markets Served
+    - title: Kiszolgált piacok
       amount: '50+'
-    - title: Pools Delivered
-      amount: 15,000+
+    - title: Leszállított medencék
+      amount: 15 000+
 features3_solutions:
-  tagline: Solutions By Business Type
-  title: 'Purpose-Built Pools<br />For Your Business'
+  tagline: Megoldások vállalkozástípus szerint
+  title: 'Célra épített medencék<br />az Ön vállalkozásának'
   isBeforeContent: false
   columns: 2
   items:
-    - title: Resorts & Hotels
-      description: 'Complete resort pool programs for hospitality properties — durable drop-stitch pools, custom branding, and staff training support.'
+    - title: Üdülők és szállodák
+      description: 'Teljes üdülői medenceprogramok vendéglátó létesítményeknek — tartós drop-stitch medencék, egyedi branding és munkatárs-képzési támogatás.'
       icon: tabler:building
       link: /solutions/resorts-hotels/
-    - title: Swim Schools & Clubs
-      description: 'Shallow, controllable water for lessons and training — commercial-grade pools with supervised-program pricing.'
+    - title: Úszóiskolák és klubok
+      description: 'Sekély, szabályozható víz órákhoz és edzésekhez — kereskedelmi minőségű medencék felügyelt programárazással.'
       icon: tabler:users
       link: /solutions/swim-school-pool-program/
-    - title: Rental & Events Operators
-      description: 'High-rotation pools engineered for repeated rentals. UV-resistant, quick-dry, compact — designed for the rental grind.'
+    - title: Bérbeadó és rendezvényszervezők
+      description: 'Nagy forgalmú, ismételt bérlésre tervezett medencék. UV-álló, gyorsan száradó, kompakt — a bérlési mindennapokra tervezve.'
       icon: tabler:currency-dollar
       link: /solutions/rental-operators/
-    - title: Retail Partners
-      description: 'Sell the fastest-growing inflatable pool brand in your market. Full product line, marketing materials, dropshipping, and competitive margins.'
+    - title: Kiskereskedelmi partnerek
+      description: 'Értékesítse a leggyorsabban növekvő felfújható medencemárkát piacán. Teljes termékvonal, marketinganyagok, dropshipping és versenyképes árrések.'
       icon: tabler:shopping-cart
       link: /solutions/retail-partners/
-    - title: Distributors
-      description: 'Exclusive territories, complete product portfolio, dedicated account management. Join our global distribution network in 50+ countries.'
+    - title: Disztribútorok
+      description: 'Exkluzív területek, teljes termékportfólió, dedikált ügyfélkezelés. Csatlakozzon globális disztribúciós hálózatunkhoz 50+ országban.'
       icon: tabler:world
       link: /solutions/distributors/
-    - title: Build Your Own Brand
-      description: 'End-to-end OEM/ODM pool manufacturing — design, prototyping, mass production, and logistics. Launch your brand with OLagoon.'
+    - title: Építse meg saját márkáját
+      description: 'Komplett OEM/ODM medencegyártás — tervezés, prototípusgyártás, sorozatgyártás és logisztika. Indítsa el márkáját az OLagoonnal.'
       icon: tabler:package
       link: /solutions/build-your-own-brand/
 cta:
-  title: 'Not sure which solution fits your needs?'
-  subtitle: 'Describe your application to our team and we will recommend the right configuration.'
+  title: 'Nem biztos benne, melyik megoldás illik igényeihez?'
+  subtitle: 'Írja le alkalmazását csapatunknak, és ajánljuk a megfelelő konfigurációt.'
   actions:
     - variant: primary
-      text: Get a recommendation
+      text: Ajánlás kérése
       href: /contact/

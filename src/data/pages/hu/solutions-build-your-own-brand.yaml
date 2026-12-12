@@ -1,115 +1,115 @@
 meta:
-  title: 'Private Label Pool Manufacturing & Custom Brand Launch | {SITE}'
-  description: 'Private label pool manufacturer for new inflatable pool brands. Launch your own pool brand with OLagoon — full OEM/ODM service including design, prototyping, custom branding, production, and global logistics.'
+  title: 'Saját márkás medencegyártás és egyedi márkaindítás | {SITE}'
+  description: 'Saját márkás medencegyártó új felfújható medencemárkák számára. Indítsa el saját medencemárkáját az OLagoonnal — teljes OEM/ODM szolgáltatás tervezéssel, prototípusgyártással, egyedi brandinggel, gyártással és globális logisztikával.'
 
 hero:
-  tagline: Build Your Own Brand
-  title: 'Launch Your Own<br />Pool Brand'
-  subtitle: "You have the vision. We have the factory, the expertise, and the supply chain. Private label pool manufacturing and custom pool brand development — together, we'll build a brand that stands out."
+  tagline: Építse meg saját márkáját
+  title: 'Indítsa el saját<br />medencemárkáját'
+  subtitle: 'Önnél a vízió. Nálunk a gyár, a szakértelem és az ellátási lánc. Saját márkás medencegyártás és egyedi medencemárka-fejlesztés — együtt olyan márkát építünk, amely kitűnik.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: Custom branded OLagoon pools ready for a new brand launch
+    alt: Egyedi márkájú OLagoon medencék készen egy új márkaindításra
 
 process:
-  title: Your Brand Journey
-  subtitle: 'From idea to market in 5 phases.'
+  title: Az Ön márkaútja
+  subtitle: 'Az ötlettől a piacig 5 fázisban.'
   steps:
-    - phase: 'Phase 1'
-      title: 'Idea'
-      period: 'Week 1-2'
+    - phase: '1. fázis'
+      title: 'Ötlet'
+      period: '1-2. hét'
       items:
-        - 'Market research & competitor analysis'
-        - 'Target customer definition'
-        - 'Brand positioning workshop'
-        - 'Product line strategy'
-    - phase: 'Phase 2'
-      title: 'Design'
-      period: 'Week 3-6'
+        - 'Piackutatás és versenytárselemzés'
+        - 'Célügyfél meghatározása'
+        - 'Márkapozicionálási workshop'
+        - 'Termékvonal-stratégia'
+    - phase: '2. fázis'
+      title: 'Tervezés'
+      period: '3-6. hét'
       items:
-        - 'Pool shape & graphic design'
-        - 'Color matching & material selection'
-        - 'Accessory specification'
-        - 'Packaging & label design'
-    - phase: 'Phase 3'
-      title: 'Prototype'
-      period: 'Week 7-10'
+        - 'Medenceforma és grafikai tervezés'
+        - 'Színillesztés és anyagválasztás'
+        - 'Kiegészítő-specifikáció'
+        - 'Csomagolás- és címke tervezés'
+    - phase: '3. fázis'
+      title: 'Prototípus'
+      period: '7-10. hét'
       items:
-        - 'Sample production'
-        - 'Quality testing (pressure, seams, UV)'
-        - 'Design adjustments'
-        - 'Final approval'
-    - phase: 'Phase 4'
-      title: 'Production'
-      period: 'Week 11-14'
+        - 'Mintagyártás'
+        - 'Minőségi tesztelés (nyomás, varratok, UV)'
+        - 'Tervezési módosítások'
+        - 'Végső jóváhagyás'
+    - phase: '4. fázis'
+      title: 'Gyártás'
+      period: '11-14. hét'
       items:
-        - 'Bulk manufacturing'
-        - 'QC inspection (per unit)'
-        - 'Sea freight / air freight'
-        - 'Customs clearance documents'
-    - phase: 'Phase 5'
-      title: 'Launch'
-      period: 'Week 15-16'
+        - 'Sorozatgyártás'
+        - 'QC-ellenőrzés (egységenként)'
+        - 'Tengeri / légi szállítás'
+        - 'Vámkezelési dokumentumok'
+    - phase: '5. fázis'
+      title: 'Indítás'
+      period: '15-16. hét'
       items:
-        - 'Product photography'
-        - 'Website product feed'
-        - 'Marketing materials'
-        - 'Launch support'
+        - 'Termékfotózás'
+        - 'Weboldali termékfeed'
+        - 'Marketinganyagok'
+        - 'Indítási támogatás'
 
 packages:
-  title: Startup Packages
-  subtitle: 'Packages designed for every stage of brand growth.'
+  title: Induló csomagok
+  subtitle: 'A márkanövekedés minden szakaszára tervezett csomagok.'
   items:
-    - name: Starter Brand
-      tagline: 'From 100 units · 2 pool models'
+    - name: Kezdő márka
+      tagline: '100 egységtől · 2 medencemodell'
       features:
-        - 'Basic logo printing'
-        - 'Standard packaging'
-        - 'Email support'
-    - name: Growing Brand
-      tagline: '300-1,000 units · 3-5 pool models'
+        - 'Alapszintű logónyomtatás'
+        - 'Standard csomagolás'
+        - 'E-mail-támogatás'
+    - name: Növekvő márka
+      tagline: '300-1 000 egység · 3-5 medencemodell'
       features:
-        - 'Custom color + logo'
-        - 'Custom packaging'
-        - 'Product photos'
-        - 'Dedicated manager'
-    - name: Established Brand
-      tagline: '1,000+ units · Full product line'
+        - 'Egyedi szín + logó'
+        - 'Egyedi csomagolás'
+        - 'Termékfotók'
+        - 'Dedikált ügyintéző'
+    - name: Megalapozott márka
+      tagline: '1 000+ egység · Teljes termékvonal'
       features:
-        - 'Full customization'
-        - 'Premium packaging'
-        - 'Marketing collateral'
-        - 'Priority production'
+        - 'Teljes testreszabás'
+        - 'Prémium csomagolás'
+        - 'Marketinganyagok'
+        - 'Elsőbbségi gyártás'
 
 features:
-  title: Why Brands Choose OLagoon
-  subtitle: '10+ years of OEM experience, full certification, and flexible startup MOQs.'
+  title: Miért választják a márkák az OLagoont
+  subtitle: '10+ év OEM-tapasztalat, teljes tanúsítás és rugalmas induló MOQ-k.'
   items:
-    - title: '10+ Years OEM Experience'
-      description: 'Pools delivered to brands in 50+ countries since 2012.'
+    - title: '10+ év OEM-tapasztalat'
+      description: '2012 óta szállítottunk medencéket márkáknak 50+ országba.'
       icon: 'tabler:clock'
-    - title: 'Full Certification'
-      description: 'CE / ISO / UKCA / BSCI / REACH — all certified.'
+    - title: 'Teljes tanúsítás'
+      description: 'CE / ISO / UKCA / BSCI / REACH — mind tanúsított.'
       icon: 'tabler:certificate'
-    - title: 'Tiered Lead Times'
-      description: 'Samples in 15–20 days; production in 8–16 weeks by volume.'
+    - title: 'Szintezett átfutási idők'
+      description: 'Minták 15–20 nap alatt; gyártás 8–16 hét alatt volumentől függően.'
       icon: 'tabler:truck-delivery'
-    - title: 'Low MOQ'
-      description: 'From 100 units — flexible startup volumes.'
+    - title: 'Alacsony MOQ'
+      description: '100 egységtől — rugalmas induló volumenek.'
       icon: 'tabler:package'
-    - title: 'In-House Design'
-      description: 'Full design support from concept to final artwork.'
+    - title: 'Házon belüli tervezés'
+      description: 'Teljes tervezési támogatás a koncepciótól a végső grafikáig.'
       icon: 'tabler:palette'
-    - title: 'Global Logistics'
-      description: 'Sea freight, air freight, and customs clearance support.'
+    - title: 'Globális logisztika'
+      description: 'Tengeri szállítás, légi szállítás és vámkezelési támogatás.'
       icon: 'tabler:world'
 
 cta:
-  title: 'Ready to launch your brand?'
-  subtitle: 'Start your brand journey or download our OEM guide.'
+  title: 'Készen áll márkája indítására?'
+  subtitle: 'Kezdje el márkaútját vagy töltse le OEM-útmutatónkat.'
   actions:
-    - text: 'Start Your Brand Journey'
+    - text: 'Kezdje el márkaútját'
       href: '/contact/?package=oem'
       variant: 'primary'
-    - text: 'Download OEM Guide'
+    - text: 'OEM-útmutató letöltése'
       href: '/resources/download-catalog/'
       variant: 'secondary'

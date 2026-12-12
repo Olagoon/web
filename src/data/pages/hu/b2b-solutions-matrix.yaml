@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'B2B ügyfél-megoldási mátrix | {SITE}'
+  description: 'Teljes OLagoon B2B ügyfél-megoldási mátrix 12 ügyféltípust lefedve — a szabadtéri startup alapítóktól a nyári táborüzemeltetőkig.'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: B2B ügyfélmegoldások
+  title: '12 B2B megoldás<br />az Ön üzletmodelljéhez'
+  subtitle: 'Startup alapítóktól globális forgalmazókig — keresse meg az Ön üzletmodelljéhez, iparágához és céljaihoz tervezett pontos OLagoon megoldást.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: OLagoon gyár és gyártóüzem
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: Ügyfélmegoldási mátrix
+  subtitle: 'Minden ügyféltípus, az alapvető igényük és a számukra tervezett OLagoon megoldási oldal.'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: Szabadtéri startup alapító
+      need: Márka létrehozása
+      solutionPage: Építse fel medencemárkját
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: Meglévő szabadtéri márka menedzser
+      need: Szabadtéri márka bővítése
+      solutionPage: Szabadtéri márkaportfólió bővítése
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: E-kereskedelmi vállalkozó
+      need: E-kereskedelmi növekedés
+      solutionPage: E-kereskedelmi medencemárka-fejlesztés
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: Wellness és spa üzemeltető
+      need: Wellness programok
+      solutionPage: Wellness és spa medenceprogram
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: Bérlési és rendezvényüzemeltető
+      need: Bérlési üzemeltetés
+      solutionPage: Tartós medencébérlési flotta
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: Üdülő- és szállodaüzemeltető
+      need: Vendégkényelmi szolgáltatások
+      solutionPage: Üdülői medencecsomag
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: Úszóiskola és vízi program
+      need: Képzés és oktatás
+      solutionPage: Úszóiskolai medenceprogram
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: Luxusvilla és nyaralásbérlési üzemeltető
+      need: Prémium vendégélmény
+      solutionPage: Luxusvilla medencecsomag
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: Kiskereskedelmi lánc beszerző
+      need: Kiskereskedelmi csatorna
+      solutionPage: Kiskereskedelmi saját márkás program
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: Regionális forgalmazó és ellátási lánc partner
+      need: Regionális disztribúció
+      solutionPage: Regionális OEM és ellátási lánc partner
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: Céges rendezvény- és aktivációs ügynökség
+      need: Céges rendezvények
+      solutionPage: Céges rendezvényi medencecsomag
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: Nyári tábor és ifjúsági program üzemeltető
+      need: Ifjúsági programok
+      solutionPage: Nyári tábori medencecsomag
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: 'Nem biztos benne, melyik megoldás illik az üzletéhez?'
+  subtitle: 'Írja le projektjét B2B csapatunknak, és ajánljuk a megfelelő konfigurációt és árazást.'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: Beszéljen B2B csapatunkkal
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: Katalógus letöltése
       href: /resources/download-catalog/

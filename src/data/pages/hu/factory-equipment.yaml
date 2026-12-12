@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'Gyári felszerelés — Vágás, RF-hegesztés és nyomtatás | {SITE}'
+  description: 'Ipari minőségű OLagoon gyártóberendezések: PVC-vágás, RF-hegesztés, digitális nyomtatás, összeszerelés és tesztelés felfújható medencékhez.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'medencegyártó felszerelés'
+    - 'felfújható medencék gyára'
+    - 'RF-hegesztés PVC'
+    - 'felfújható medence gyártás'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: Felszerelés
+  title: Gyártóberendezések és gépark
+  subtitle: Ipari minőségű felszerelés a vágás, hegesztés, nyomtatás és összeszerelés területén
+  back_label: Vissza a gyárhoz
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: Vágás és anyagelőkészítés
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+      - name: Automatikus PVC-vágógép
+        spec: CNC-vezérelt, 6,5 m × 2,5 m, 0,1 mm pontosság
+        desc: Számítógép-vezérelt automatikus vágógép PVC- és drop-stitch szövetekhez. A fektető szoftver 5% alá optimalizálja az anyagkihasználtságot.
+      - name: Szövetterítő gép
+        spec: 3 m max szélesség, feszültségszabályozott adagolás
+        desc: Egy vagy több rétegben fekteti a szövetet szabályozott feszültséggel a vágás előtti torzulás megelőzésére.
 
-  - title: Chamber Welding & Bonding
+  - title: Kamrahegesztés és kötés
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+      - name: Hőzáró gép
+        spec: Forró levegős hegesztés, változtatható 200–600 °C, 0,5–5 m/perc
+        desc: Forró levegős hőzáró gép PVC- és varratsáv-illesztések kötéséhez és hegesztéséhez. Rögzítéshez, tömítéshez és falkamrák valamint padló-illesztések összeolvasztásához használatos.
+      - name: Dielektromos RF-sajtó
+        spec: 15 kW, présasztal 2000 × 600 mm
+        desc: Rádiófrekvenciás hegesztő sajtó fő hosszanti varratokhoz, varratsávokhoz és nagykamrás szerkezetekhez.
+      - name: CNC-vezérelt RF-hegesztő
+        spec: 8 kW, XY asztal 2500 × 1200 mm
+        desc: Programozható ívelt varrathegesztés komplex geometriákhoz, logódomborításhoz és precíz foltozómunkákhoz.
 
-  - title: pools Manufacturing
+  - title: Medencegyártás
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+      - name: Drop-stitch mag lamináló sajtó
+        spec: Nagyformátumú sajtó 5 m hosszú drop-stitch magokig
+        desc: A drop-stitch magok precíz laminálása külső PVC laminátumokhoz. Minden réteg nyomással kötött a következetes minőség és szilárdság érdekében.
+      - name: CNC-marógép (5 tengelyes)
+        spec: 3 m × 2 m × 1 m munkatér, vízhűtéses orsó
+        desc: Szelepnyílások, fogantyú-kivágások és egyedi medencealkatrészek megmunkálása.
 
-  - title: Pool Printing & Decoration
+  - title: Medencenyomtatás és dekoráció
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+      - name: Digitális nyomtató
+        spec: Nagy felbontású tintasugaras, 2 m nyomtatási szélességig
+        desc: Közvetlen szövetre nyomtatott digitális nyomtatás teljes színű medencefal-grafikákhoz. Egyedi mintákat, színátmeneteket és fotóminőségű képeket nyomtat UV-álló, vízalapú festékekkel.
+      - name: Szitanyomtató gép
+        spec: Kézi és félig automatikus, több színű pontigazítás
+        desc: Szitanyomtatás medencelogókhoz, márkajelzésekhez és ismétlődő mintákhoz. Tartós, fedő nyomatokat biztosít élénk színtelítettséggel.
 
-  - title: Assembly & Fitting
+  - title: Összeszerelés és szerelvények
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+      - name: Medence-összeszerelő állomás
+        spec: Moduláris állítható, több állomásos elrendezés
+        desc: Fogantyúk, D-gyűrűk, szelepek, leeresztő szerelvények és kiegészítők felszerelése medencetestekre.
+      - name: Szelepbeszerelő sajtó
+        spec: Pneumatikus, állítható nyomás
+        desc: Halkey-Roberts és Leafield szelepek precíz beszerelése és tömítése.
+      - name: Kiegészítőkötő sajtó
+        spec: 3 m × 1,5 m, hőmérséklet-szabályozott
+        desc: Fogantyúk, D-gyűrűk és rögzítőfoltok hőhegesztése medencefalakra következetes hámozási szilárdsággal.
 
-  - title: Testing & Quality Control
+  - title: Tesztelés és minőség-ellenőrzés
     items:
-      - name: Universal Tensile Tester
+      - name: Univerzális húzóerő-mérő
         spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+        desc: Törőerő, törési nyúlás és szakadástercsatlás tesztelése szövettektelekhez.
+      - name: Légtartóssági tesztberendezés
+        spec: Programozható, 30 perces nyomástartás
+        desc: Automatizált nyomástartási teszt minden falkamrához összeszerelés előtt.
+      - name: Varrathámozó-mérő
+        spec: Motoros 180°-os hámozás 100 mm/perc
+        desc: Hegesztett és ragasztott varratok hámozási szilárdságának tesztelése ASTM D751 szerint.
+      - name: Xenoníves időjárási kamra
+        spec: 2000 óra expozíció
+        desc: UV-állósági tesztelés színváltozásra és szilárdságmegmaradásra.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: Érdekli egy gyárlátogatás?
+  desc: Szívesen látjuk a látogatókat qingdaói létesítményünkben. Tekintse meg felszereléseinket és folyamatainkat a helyszínen.
+  label: Időpont egyeztetése →
   link: /contact/
