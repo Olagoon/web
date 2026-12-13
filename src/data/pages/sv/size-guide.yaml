@@ -1,60 +1,60 @@
 meta:
-  title: Size & Specs Guide — Drop-Stitch Inflatable Pools | {SITE}
-  description: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory. Find the right inflatable pool size for your backyard.
+  title: Storleks- och specifikationsguide — uppblåsbara drop-stitch-pooler | {SITE}
+  description: Dimensioner, kapaciteter och rekommenderade användningsområden för alla OLagoon-pooler och tillbehör. Hitta rätt storlek på uppblåsbar pool för din trädgård.
   keywords:
-    - inflatable pool size guide
-    - drop-stitch pool dimensions
-    - inflatable pool specs
-    - pool size chart
+    - storleksguide för uppblåsbara pooler
+    - drop-stitch-pool dimensioner
+    - specifikationer för uppblåsbar pool
+    - storlekstabell för pooler
 hero:
-  title: Size & Specs Guide
-  subtitle: Dimensions, capacities, and recommended uses for every OLagoon pool and accessory.
+  title: Storleks- och specifikationsguide
+  subtitle: Dimensioner, kapaciteter och rekommenderade användningsområden för alla OLagoon-pooler och tillbehör.
 categories:
-  pool: Drop-stitch inflatable pools with rigid 20 cm sit-on walls. Choose by backyard size, household, and how many people will swim.
-  accessory: Accessories and maintenance equipment to complement your OLagoon pool. Universal fit across all three pool models.
+  pool: Uppblåsbara drop-stitch-pooler med styva 20 cm-sittväggar. Välj utifrån trädgårdens storlek, hushållet och hur många som ska bada.
+  accessory: Tillbehör och underhållsutrustning som kompletterar din OLagoon-pool. Passar universellt till alla tre poolmodellerna.
 table:
   headers:
-    product: Product
-    length: Length
-    width: Width
-    weight: Weight
-    max_load: Capacity
-    best_for: Best For
+    product: Produkt
+    length: Längd
+    width: Bredd
+    weight: Vikt
+    max_load: Kapacitet
+    best_for: Bäst för
 how_to_choose:
-  title: How to Choose the Right Size
+  title: Så väljer du rätt storlek
   cards:
-    - title: Measure Your Space
-      description: Allow at least 60 cm of clear walkway around the pool. The Compact Plunge fits most patios and decks; the Family Oasis needs a small lawn; the Grand Lagoon suits a large backyard.
-    - title: Count Your Swimmers
-      description: Two adults? The Compact Plunge. A family of four to six? The Family Oasis. Regular pool parties of eight or more? The Grand Lagoon.
-    - title: Check Your Ground
-      description: Any firm, level surface works — lawn, pavers, or a concrete pad. Lay the protective ground mat first and confirm decks are rated for a filled pool.
+    - title: Mät din yta
+      description: Räkna med minst 60 cm fri gångväg runt poolen. Compact Plunge passar på de flesta uteplatser och däck; Family Oasis kräver en liten gräsmatta; Grand Lagoon passar en stor trädgård.
+    - title: Räkna dina badande
+      description: Två vuxna? Compact Plunge. En familj på fyra till sex? Family Oasis. Regelbundna poolfester med åtta eller fler? Grand Lagoon.
+    - title: Kontrollera ditt underlag
+      description: Varje fast, jämn yta fungerar — gräsmatta, plattor eller en betongplatta. Lägg det skyddande underlaget först och bekräfta att däck är dimensionerade för en fylld pool.
 finder:
-  title: Find Your Pool
-  subtitle: Answer three quick questions and we will match you with the right pool.
-  q_experience: Who will use it?
-  exp_beginner: Adults only
-  exp_beginner_hint: Plunge, soak, and recovery
-  exp_intermediate: Family with kids
-  exp_intermediate_hint: Play and swim together
-  exp_advanced: Entertaining crowds
-  exp_advanced_hint: Parties and gatherings
-  q_use: How will you use your pool?
-  use_allaround: Cold plunge & recovery
-  use_touring: Family fun & kids play
-  use_yoga: Soaking & relaxation
-  use_fishing: Pool parties
-  use_performance: Fitness & exercise
-  use_family: Family & multi-person
-  use_kids: Kids & teens
-  q_weight: Backyard size
-  w_lt140: Small patio or deck
-  w_140_180: Small to mid lawn
-  w_180_230: Mid to large lawn
-  w_gt230: Large backyard
-  results_title: Your matches
-  results_hint: Select your swimmers, planned use, and backyard size to see your pool matches.
-  badge_best: Best Match
-  view_details: View details
-  start_over: Start over
-  compare_all: Compare all pools
+  title: Hitta din pool
+  subtitle: Svara på tre snabba frågor så matchar vi rätt pool till dig.
+  q_experience: Vem ska använda den?
+  exp_beginner: Endast vuxna
+  exp_beginner_hint: Kallbad, svalka och återhämtning
+  exp_intermediate: Familj med barn
+  exp_intermediate_hint: Leka och bada tillsammans
+  exp_advanced: Underhållning av gäster
+  exp_advanced_hint: Fester och sammankomster
+  q_use: Hur ska du använda din pool?
+  use_allaround: Kallbad och återhämtning
+  use_touring: Familjekul och barnlek
+  use_yoga: Bad och avslappning
+  use_fishing: Poolfester
+  use_performance: Träning och motion
+  use_family: Familj och flera personer
+  use_kids: Barn och tonåringar
+  q_weight: Trädgårdens storlek
+  w_lt140: Liten uteplats eller däck
+  w_140_180: Liten till medelstor gräsmatta
+  w_180_230: Medelstor till stor gräsmatta
+  w_gt230: Stor trädgård
+  results_title: Dina matchningar
+  results_hint: Välj dina badande, planerad användning och trädgårdens storlek för att se dina poolmatchningar.
+  badge_best: Bäst matchning
+  view_details: Se detaljer
+  start_over: Börja om
+  compare_all: Jämför alla pooler

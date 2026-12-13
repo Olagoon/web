@@ -1,85 +1,85 @@
 meta:
-  title: 'Our Team — Engineers & Builders | {SITE}'
-  description: 'Founded in 2012 in Qingdao, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts. Meet the team behind the factory.'
+  title: 'Vårt team — ingenjörer och byggare | {SITE}'
+  description: 'Grundat 2012 i Qingdao byggdes OLagoon av mariningenjörer, materialforskare och vattensportsentusiaster. Möt teamet bakom fabriken.'
   keywords:
-    - 'OLagoon team'
-    - 'OLagoon engineers'
-    - 'inflatable pools manufacturer'
-    - 'pool factory team'
+    - 'OLagoon-teamet'
+    - 'OLagoon ingenjörer'
+    - 'tillverkare av uppblåsbara pooler'
+    - 'teamet bakom poolfabriken'
 hero:
-  tagline: Our Team
-  title: 'The People Behind OLagoon<br />— Engineering Freedom on Water'
-  subtitle: 'Founded in 2012 in Qingdao, China, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts who believed in making professional-grade inflatable watercraft accessible worldwide.'
+  tagline: Vårt team
+  title: 'Människorna bakom OLagoon<br />— ingenjörskonstens frihet på vattnet'
+  subtitle: 'Grundat 2012 i Qingdao, Kina, byggdes OLagoon av mariningenjörer, materialforskare och vattensportsentusiaster som trodde på att göra uppblåsbara farkoster i professionell kvalitet tillgängliga i hela världen.'
   image:
     src: /images/team-all.webp
-    alt: OLagoon full team photo — engineering, production, and leadership
+    alt: Foto av hela OLagoon-teamet — ingenjörskonst, produktion och ledning
 founding:
-  tagline: Our Founding
-  title: 'From a Coastal Workshop<br />to a 12,000 m² Facility'
-  subtitle: 'OLagoon was founded by a team of marine engineers with decades of combined experience in inflatable pools design, PVC fabrication, and global marine equipment manufacturing.'
+  tagline: Vår grundläggning
+  title: 'Från en verkstad vid kusten<br />till en anläggning på 12 000 m²'
+  subtitle: 'OLagoon grundades av ett team mariningenjörer med årtionden av samlad erfarenhet inom design av uppblåsbara pooler, PVC-tillverkning och global tillverkning av marin utrustning.'
   items:
-    - title: 'Founded: 2012'
-      description: 'Established in Qingdao, China — a major maritime hub with deep shipbuilding heritage.'
+    - title: 'Grundat: 2012'
+      description: 'Etablerat i Qingdao, Kina — en stor sjöfartsknutpunkt med djup skeppsbyggnadstradition.'
       icon: tabler:calendar
-    - title: '200+ Employees'
-      description: 'Including 50+ R&D engineers, quality control specialists, and production technicians.'
+    - title: '200+ anställda'
+      description: 'Däribland 50+ FoU-ingenjörer, specialister på kvalitetskontroll och produktionstekniker.'
       icon: tabler:users
-    - title: '12,000 m² Facility'
-      description: 'Dedicated manufacturing plant with 6 production lines for inflatable pools.'
+    - title: 'Anläggning på 12 000 m²'
+      description: 'Dedikerad tillverkningsanläggning med 6 produktionslinjer för uppblåsbara pooler.'
       icon: tabler:building-factory
-    - title: '50+ Countries Served'
-      description: 'Exporting to Europe, Americas, Middle East, Asia-Pacific, and Africa.'
+    - title: '50+ betjänade länder'
+      description: 'Export till Europa, Amerika, Mellanöstern, Asien-Stillahavsregionen och Afrika.'
       icon: tabler:globe
 leadership:
-  tagline: Leadership
-  title: 'Management & Engineering Leadership'
-  subtitle: 'Our leadership team brings together deep expertise in inflatable pool engineering, international trade, and quality management.'
+  tagline: Ledning
+  title: 'Företags- och ingenjörsledning'
+  subtitle: 'Vårt ledningsteam förenar djup expertis inom uppblåsbar pool-ingenjörskonst, internationell handel och kvalitetsstyrning.'
   columns: 3
   items:
-    - title: 'Founder & CEO'
+    - title: 'Grundare och VD'
       name: 'Toby Liu'
-      description: '15+ years in marine manufacturing. Previously led R&D at a major Chinese inflatable products manufacturer. Holds multiple patents in inflatable pools design.'
+      description: '15+ år inom marin tillverkning. Tidigare chef för FoU hos en stor kinesisk tillverkare av uppblåsbara produkter. Innehavare av flera patent inom design av uppblåsbara pooler.'
       icon: tabler:crown
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-toby-liu-team.webp
-    - title: 'Chief Engineer'
+    - title: 'Chefingenjör'
       name: 'Zhang Wei'
-      description: '20+ years in PVC fabrication and drop-stitch design. Former technical director at a European inflatable products brand.'
+      description: '20+ år inom PVC-tillverkning och drop-stitch-design. Tidigare teknisk direktör hos ett europeiskt varumärke för uppblåsbara produkter.'
       icon: tabler:engine
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Head of R&D'
+    - title: 'FoU-chef'
       name: 'Chen Ming'
-      description: 'PhD in Materials Science. Specializes in drop-stitch technology and high-frequency welding processes. 10+ years in textile composites.'
+      description: 'PhD i materialvetenskap. Specialiserad på drop-stitch-teknik och högfrekvenssvetsningsprocesser. 10+ år inom textila kompositer.'
       icon: tabler:flask
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Production Director'
+    - title: 'Produktionschef'
       name: 'Liu Qiang'
-      description: '18+ years in lean manufacturing and production line optimization. Six Sigma Black Belt. Implemented ISO 9001 quality systems.'
+      description: '18+ år inom lean production och optimering av produktionslinjer. Six Sigma Black Belt. Implementerade ISO 9001-kvalitetssystem.'
       icon: tabler:settings
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Quality Manager'
+    - title: 'Kvalitetschef'
       name: 'Wang Fang'
-      description: '12+ years in marine quality control. Certified CE and ISO auditor. Oversees testing for every production batch.'
+      description: '12+ år inom marin kvalitetskontroll. Certifierad CE- och ISO-revisor. Ansvarar för testning av varje produktionsserie.'
       icon: tabler:shield-check
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Sales & Operations Director'
+    - title: 'Försäljnings- och driftschef'
       name: 'Helen Lee'
-      description: '15+ years in international B2B trade. Managed co-brand and distribution partnerships across 30+ countries. Fluent in 4 languages.'
+      description: '15+ år inom internationell B2B-handel. Har ansvarat för co-brand- och distributionspartnerskap i över 30 länder. Behärskar 4 språk.'
       icon: tabler:briefcase
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-helen-contact-sales.webp
 philosophy:
-  tagline: Design Philosophy
-  title: 'Engineering-Led Design<br />— Every Detail Matters'
-  subtitle: 'Our engineering philosophy centers on three principles that guide every product we build.'
+  tagline: Designfilosofi
+  title: 'Ingenjörsdriven design<br />— varje detalje spelar roll'
+  subtitle: 'Vår ingenjörsfilosofi vilar på tre principer som styr varje produkt vi bygger.'
   list:
-    - 'Reliability First: Every OLagoon product is tested to withstand real-world conditions — from cold-climate installations to tropical resort rentals. We over-engineer where it matters most.'
-    - 'Manufacturing Precision: Our facilities use CNC cutting, high-frequency welding, and automated pressure testing. Every seam, every valve, every fitting meets documented specifications.'
-    - 'Continuous Innovation: Our R&D team evaluates new materials, production methods, and design improvements continuously. We do not wait for problems — we anticipate them.'
+    - 'Tillförlitlighet först: Varje OLagoon-produkt är testad för att hålla i verkliga förhållanden — från installationer i kallt klimat till uthyrning på tropiska resorter. Vi överdimensionerar där det spelar störst roll.'
+    - 'Tillverkningsprecision: Våra anläggningar använder CNC-kapning, högfrekvenssvetsning och automatiserad tryckprovning. Varje söm, varje ventil och varje koppling uppfyller dokumenterade specifikationer.'
+    - 'Kontinuerlig innovation: Vårt FoU-team utvärderar löpande nya material, tillverkningsmetoder och designförbättringar. Vi väntar inte på problem — vi förutser dem.'
 cta:
-  title: 'Want to discuss a project with our team?'
-  subtitle: 'Our engineers are ready to advise on product selection, customization, and co-branded collections.'
+  title: 'Vill du diskutera ett projekt med vårt team?'
+  subtitle: 'Våra ingenjörer står redo att ge råd om produktval, anpassning och sambrandade kollektioner.'
   actions:
     - variant: primary
-      text: Contact our team
+      text: Kontakta vårt team
       href: /contact/
-    - text: View our products
+    - text: Se våra produkter
       href: /products/

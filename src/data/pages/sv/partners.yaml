@@ -1,72 +1,72 @@
 meta:
-  title: 'Partners — Distribution & Wholesale | {SITE}'
-  description: 'Become an OLagoon partner: distribution networks, wholesale pricing, OEM/private label programs, and support for inflatable pool businesses worldwide.'
+  title: 'Partners — distribution och partihandel | {SITE}'
+  description: 'Bli OLagoon-partner: distributionsnätverk, partipriser, OEM/private label-program och support för företag med uppblåsbara pooler i hela världen.'
   keywords:
-    - 'pool distribution partner'
-    - 'inflatable pool wholesale'
-    - 'inflatable pools distributor'
-    - 'pool partnership'
+    - 'pool-distributionspartner'
+    - 'partihandel med uppblåsbara pooler'
+    - 'distributör av uppblåsbara pooler'
+    - 'poolpartnerskap'
 hero:
-  tagline: Partners & Distribution
-  title: 'Become an OLagoon Partner<br />— Global Distribution Network'
-  subtitle: "Join OLagoon's global partner network. We work with pool and outdoor distributors, specialty retailers, equipment dealers, and brand partners in 50+ countries."
+  tagline: Partners och distribution
+  title: 'Bli OLagoon-partner<br />— globalt distributionsnätverk'
+  subtitle: 'Gå med i OLagoons globala partnernätverk. Vi samarbetar med pool- och outdoordistributörer, specialiserade detaljhandlare, utrustningsåterförsäljare och varumärkespartners i 50+ länder.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global partner and distributor network
+    alt: OLagoons globala partner- och distributörsnätverk
 content_programs:
-  tagline: Partner Programs
-  title: 'Partner Programs<br />Built for Growth'
-  subtitle: 'Whether you are a distributor, dealer, or brand partner, OLagoon offers programs designed to support your business.'
+  tagline: Partnerprogram
+  title: 'Partnerprogram<br />byggda för tillväxt'
+  subtitle: 'Oavsett om du är distributör, återförsäljare eller varumärkespartner erbjuder OLagoon program som är utformade för att stödja din verksamhet.'
   columns: 3
   items:
-    - title: 'Distributor Program'
-      description: 'Exclusive territory distribution with volume pricing, marketing support, and direct factory access. Minimum commitment required based on territory size.'
+    - title: 'Distributörsprogram'
+      description: 'Exklusiv områdesdistribution med volympriser, marknadsstöd och direkt tillgång till fabriken. Minimiåtagande beroende på områdets storlek.'
       icon: tabler:world
-    - title: 'Dealer Program'
-      description: 'Direct dealer pricing, product training, marketing materials, and warranty support for retail locations and online stores.'
+    - title: 'Återförsäljarprogram'
+      description: 'Direkta återförsäljarpriser, produktutbildning, marknadsmaterial och garantistöd för fysiska butiker och näthandlar.'
       icon: tabler:building-store
-    - title: 'OEM/ODM Partnership'
-      description: 'Full-service OEM and ODM manufacturing with custom branding, packaging, and product specifications. From concept to container.'
+    - title: 'OEM/ODM-partnerskap'
+      description: 'Komplett OEM- och ODM-tillverkning med custom-branding, förpackning och produktspecifikationer. Från koncept till container.'
       icon: tabler:certificate
-    - title: 'Brand Partnership'
-      description: 'Co-branding, private label, and exclusive model programs for established brands in the pool and outdoor recreation space.'
+    - title: 'Varumärkespartnerskap'
+      description: 'Sambrandning, private label och exklusiva modellprogram för etablerade varumärken inom pool- och outdoorfritid.'
       icon: tabler:stars
-    - title: 'Government & Institutional'
-      description: 'Preferred supplier programs for government agencies, municipalities, and humanitarian organizations. Tender-ready documentation.'
+    - title: 'Offentligt och institutionellt'
+      description: 'Föredragna leverantörsprogram för offentliga myndigheter, kommuner och humanitära organisationer. Upphandlingsklar dokumentation.'
       icon: tabler:building-community
-    - title: 'Resort & Rental Partner'
-      description: 'Fleet pricing, consistent quality, and custom branding for resorts, hotels, and rental operations worldwide.'
+    - title: 'Resort- och uthyrningspartner'
+      description: 'Flottpriser, enhetlig kvalitet och custom-branding för resorter, hotell och uthyrningsverksamheter i hela världen.'
       icon: tabler:sun
 content_benefits:
-  tagline: Why Partner With Us
-  title: 'Why Partners Choose OLagoon'
-  subtitle: 'Our partners benefit from real manufacturing capability, consistent quality, and responsive support.'
+  tagline: Därför ska du bli vår partner
+  title: 'Därför väljer partners OLagoon'
+  subtitle: 'Våra partners får nytta av verklig tillverkningskapacitet, enhetlig kvalitet och responsivt stöd.'
   list:
-    - 'Direct Factory Access: Work directly with our manufacturing team — no middlemen. Get faster responses, better pricing, and full visibility into production.'
-    - 'Customization Ready: Brand your products with custom colors, logos, packaging, and specifications. Minimum order quantities tailored to your market.'
-    - 'Quality Guaranteed: ISO 9001 certified production with CE, UKCA, and BSCI compliance. Every product tested before shipping.'
-    - 'Global Logistics: Shipping from Qingdao, China with FOB, CIF, and DDP options. US warehouse in Montclair, CA for North American distribution.'
-    - 'Marketing Support: Product catalogs, photography, technical documentation, and digital assets to support your sales efforts.'
-    - 'Training & Support: Product training for your sales team, technical support for your customers, and warranty service coordination.'
+    - 'Direkt tillgång till fabriken: Arbeta direkt med vårt tillverkningsteam — inga mellanhänder. Få snabbare svar, bättre priser och full insyn i produktionen.'
+    - 'Klar för anpassning: Profilera dina produkter med custom-färger, logotyper, förpackning och specifikationer. Minimiorderkvantiteter anpassade efter din marknad.'
+    - 'Kvalitet garanterad: ISO 9001-certifierad produktion med CE-, UKCA- och BSCI-efterlevnad. Varje produkt testas före försändelse.'
+    - 'Global logistik: Försändelse från Qingdao, Kina med FOB-, CIF- och DDP-alternativ. Amerikanskt lager i Montclair, CA för distribution i Nordamerika.'
+    - 'Marknadsstöd: Produktkataloger, fotografi, teknisk dokumentation och digitala material som stödjer din försäljning.'
+    - 'Utbildning och support: Produktutbildning för ditt säljteam, teknisk support för dina kunder och samordning av garantiservice.'
 content_process:
-  tagline: How to Become a Partner
-  title: 'Simple Partnership Process'
-  subtitle: 'Our partnership process is straightforward — designed to get you selling OLagoon products quickly.'
+  tagline: Så blir du partner
+  title: 'Enkel partnerprocess'
+  subtitle: 'Vår partnerprocess är okomplicerad — utformad för att du snabbt ska komma igång med att sälja OLagoon-produkter.'
   items:
-    - title: 'Step 1: Submit Application'
-      description: 'Complete our partner application form with your company profile, target market, and product interests.'
-    - title: 'Step 2: Qualification Review'
-      description: 'Our partnership team reviews your application and contacts you within 3 business days to discuss opportunities.'
-    - title: 'Step 3: Agreement & Setup'
-      description: 'Sign a partnership agreement, set up your account, and receive partner pricing, marketing materials, and product samples.'
-    - title: 'Step 4: Training & Launch'
-      description: 'Product training, sales support, and marketing collateral provided. You are ready to start selling.'
+    - title: 'Steg 1: Skicka in ansökan'
+      description: 'Fyll i vår partneransökan med din företagsprofil, målmarknad och produktintressen.'
+    - title: 'Steg 2: Kvalificeringsgranskning'
+      description: 'Vårt partnerteam granskar din ansökan och kontaktar dig inom 3 arbetsdagar för att diskutera möjligheterna.'
+    - title: 'Steg 3: Avtal och upplägg'
+      description: 'Teckna ett partneravtal, få ditt konto upplagt och ta emot partnerpriser, marknadsmaterial och produktprover.'
+    - title: 'Steg 4: Utbildning och lansering'
+      description: 'Produktutbildning, säljstöd och marknadsmaterial levereras. Sedan är du redo att börja sälja.'
 cta:
-  title: 'Ready to become an OLagoon partner?'
-  subtitle: 'Apply for partnership and our team will respond within 3 business days.'
+  title: 'Redo att bli OLagoon-partner?'
+  subtitle: 'Ansök om partnerskap så svarar vårt team inom 3 arbetsdagar.'
   actions:
     - variant: primary
-      text: Apply for partnership
+      text: Ansök om partnerskap
       href: /contact/
-    - text: View our products
+    - text: Se våra produkter
       href: /products/

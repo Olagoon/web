@@ -1,26 +1,26 @@
 meta:
-  title: 'pool Guides — Buy, Choose, Practice | {SITE}'
-  description: 'OLagoon pool guides: how to buy, choose, and set up inflatable pools. Sizing, materials, and expert tips for beginners and pros.'
+  title: 'Poolguider — köp, val och användning | {SITE}'
+  description: 'OLagoons poolguider: hur du köper, väljer och installerar uppblåsbara pooler. Storlekar, materialer och experttips för nybörjare och erfarna.'
   keywords:
-    - 'pool buying guide'
-    - 'how to choose pool'
-    - 'pool sizing guide'
-    - 'inflatable pool tips'
+    - 'köpguide för pooler'
+    - 'hur väljer man pool'
+    - 'storleksguide för pooler'
+    - 'tips om uppblåsbara pooler'
 hero:
-  tagline: Guides
-  title: New to pool?
-  subtitle: Practical guides to help you choose, use, and enjoy inflatable pools.
+  tagline: Guider
+  title: Ny till pool?
+  subtitle: Praktiska guider som hjälper dig att välja, använda och njuta av uppblåsbara pooler.
 
 size_guide:
-  tagline: Size & Specs
-  title: Find the Right Size for Your Needs
-  desc: Compare pool dimensions, water capacity, and recommended uses. Whether you need a compact plunge, a family pool, or a grand swim lounge — our size guide helps you choose the right fit.
-  link_label: 'Full size guide with product specs →'
+  tagline: Storlek och specifikationer
+  title: Hitta rätt storlek för dina behov
+  desc: Jämför pooldimensioner, vattenkapacitet och rekommenderade användningsområden. Oavsett om du behöver en kompakt plunge, en familjepool eller en stor swim-lounge — vår storleksguide hjälper dig att välja rätt.
+  link_label: 'Fullständig storleksguide med produktspecifikationer →'
   link: /size-guide/
   cards:
-    - title: pools
-      desc: Choose size based on your household and intended use. Larger pools (3 m+) fit the whole family. Compact models (2 m) fit patios and small gardens.
-    - title: Large Family Pools
-      desc: Grand Lagoon (5 m × 2.5 m) for real lap swimming and full-family use. Always check your available space and water capacity.
-    - title: All-Around pools
-      desc: Choose size by household and use. Family Oasis (3 m × 2 m) balances play space and backyard footprint. Versatile for recreation and fitness.
+    - title: Pooler
+      desc: Välj storlek utifrån ditt hushåll och din avsedda användning. Större pooler (3 m+) rymmer hela familjen. Kompakta modeller (2 m) passar uteplatser och små trädgårdar.
+    - title: Stora familjepooler
+      desc: Grand Lagoon (5 m × 2,5 m) för riktig ban simning och användning för hela familjen. Kontrollera alltid din tillgängliga yta och vattenkapaciteten.
+    - title: Allround-pooler
+      desc: Välj storlek efter hushåll och användning. Family Oasis (3 m × 2 m) balanserar lekyta och platsbehov i trädgården. Mångsidig för både fritid och träning.

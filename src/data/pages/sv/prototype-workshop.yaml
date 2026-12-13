@@ -1,95 +1,95 @@
 meta:
-  title: 'Prototype Workshop — Full-Scale Pool Prototyping & Water Testing | {SITE}'
-  description: 'From CAD to backyard-ready pool in 8-12 weeks. Our Prototype Workshop builds, fits, and water-tests custom inflatable pools. Start your prototype project today.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'Prototypverkstad — fullskaleprototyper av pooler och vattentester | {SITE}'
+  description: 'Från CAD till pool som är klar för trädgården på 8–12 veckor. Vår prototypverkstad bygger, utrustar och vattentestar skräddarsydda uppblåsbara pooler. Starta ditt prototypprojekt i dag.'
+back_text: 'Tillbaka till FoU-centret'
+home_label: 'Hem'
 
 hero:
   tagline: 'Lab 05'
-  title: 'Prototype Workshop'
-  subtitle: 'From CAD model to water-ready pool — built, fitted, and proven'
+  title: 'Prototypverkstad'
+  subtitle: 'Från CAD-modell till pool som är klar för vattnet — byggd, utrustad och beprövad'
   image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-  image_alt: 'OLagoon prototype workshop pool fabrication'
+  image_alt: 'OLagoons prototypverkstad för pooltillverkning'
 
-intro: 'A CAD model, no matter how detailed, cannot reveal how a pool will actually perform until it meets the water. That is why our Prototype Workshop is designed to translate engineering data into a physical, water-ready pool as quickly and accurately as possible. Every new OLagoon model — and every significant custom build — passes through this workshop before the production tooling is committed.'
+intro: 'En CAD-modell, oavsett hur detaljerad, kan inte avslöja hur en pool faktiskt presterar förrän den möter vattnet. Därför är vår prototypverkstad utformad för att översätta ingenjörsdata till en fysisk pool som är klar för vattnet, så snabbt och exakt som möjligt. Varje ny OLagoon-modell — och varje betydande custom-bygge — passerar genom denna verkstad innan produktionsverktygen fastställs.'
 
 content_html: |
-  <h2>Where design becomes reality</h2>
-  <p>The workshop is fully equipped for simultaneous fabrication of walls, floor, and fittings. This parallel-workflow approach cuts prototype lead time to 8-12 weeks from engineering release, compared to the industry norm of 16-20 weeks. When your application demands a specialised solution, we can move from concept to full-water validation in under three months.</p>
+  <h2>Här blir design till verklighet</h2>
+  <p>Verkstaden är fullt utrustad för samtidig tillverkning av väggar, golv och kopplingar. Detta parallella arbetssätt förkortar prototypens ledtid till 8–12 veckor från ingenjörsfrigivning, mot branschens norm på 16–20 veckor. När din tillämpning kräver en specialiserad lösning kan vi gå från koncept till full vattenvalidering på under tre månader.</p>
 
-  <h2>Workshop capabilities</h2>
+  <h2>Verkstadens kapaciteter</h2>
   <table>
-    <thead><tr><th>Workstation</th><th>Equipment</th><th>Purpose</th></tr></thead>
+    <thead><tr><th>Arbetsstation</th><th>Utrustning</th><th>Syfte</th></tr></thead>
     <tbody>
-      <tr><td>Wall &amp; floor fabrication</td><td>CNC fabric cutter, heat-lamination press, drop-stitch core preparation station</td><td>Full-scale wall and floor production in all three construction types</td></tr>
-      <tr><td>Seam band &amp; chamber assembly</td><td>RF welding press, hot-air tacking station, inflation test jig</td><td>Fabrication of full-size seam band and chamber assemblies with all baffles and valves</td></tr>
-      <tr><td>Fitting &amp; assembly</td><td>Handle and D-ring welding fixtures, valve installation jigs, accessory bonding station</td><td>Complete outfitting: handles, D-rings, valves, drain fittings, accessories</td></tr>
-      <tr><td>Instrumentation bay</td><td>GPS speed sensor, pressure transducers, accelerometers, thermocouple array, data-logger</td><td>Water-test instrumentation installation and calibration</td></tr>
+      <tr><td>Vägg- och golvtillverkning</td><td>CNC-tygkapare, värmelamineringspress, beredningsstation för drop-stitch-kärnor</td><td>Fullskaleproduktion av väggar och golv i alla tre konstruktionstyper</td></tr>
+      <tr><td>Sömbands- och kammarmontering</td><td>RF-svetspress, varmluftshäftstation, uppblåsningstestjigg</td><td>Tillverkning av sömband och kammare i full storlek med alla skott och ventiler</td></tr>
+      <tr><td>Koppling och montering</td><td>Svetsfixtures för handtag och D-ringar, ventilinstallationsjiggar, sammanfogningsstation för tillbehör</td><td>Komplett utrustning: handtag, D-ringar, ventiler, tömningskopplingar, tillbehör</td></tr>
+      <tr><td>Instrumenteringsbås</td><td>GPS-hastighetssensor, tryckgivare, accelerometrar, termoelement-array, datalogger</td><td>Installation och kalibrering av vattentestinstrumentering</td></tr>
     </tbody>
   </table>
 
-  <h2>The prototype journey — step by step</h2>
+  <h2>Prototypresan — steg för steg</h2>
   <ol>
-    <li><strong>Engineering handover</strong> — The design package (3D model, FEA report, bill of materials, layup schedule) is formally reviewed by the workshop lead and the project engineer. Any manufacturing concerns are flagged and resolved before cutting begins.</li>
-    <li><strong>Wall &amp; floor production</strong> — The walls and floor are built according to the engineering specification. For single-layer construction: the drop-stitch core is laminated with the specified PVC skin. For double-layer construction: the additional skin is applied over the base laminate before the pattern is cut. For fused construction: the lamination parameters are loaded from the approved process sheet and verified on a first-off coupon.</li>
-    <li><strong>Seam band fabrication</strong> — Fabric is cut using CNC-pattern templates, then RF-welded into full-size seam bands and chambers. Each chamber is inflated to test pressure and left for 24 h for initial stabilisation.</li>
-    <li><strong>Assembly &amp; fitting</strong> — Walls and floor are mated. Handles and D-rings are fitted, drain fittings and carry handles are installed, the inflation valve is torqued in, and the seam bands are aligned.</li>
-    <li><strong>Static tests</strong> — Before the pool is filled, it undergoes: structural check (full water load + 30 % reserve), chamber pressure-hold test, valve leak-down test, handle and mount pull-test.</li>
-    <li><strong>Water trial programme</strong> — 20 hours of in-water testing, detailed below.</li>
-    <li><strong>Prototype review</strong> — A formal sign-off meeting is held with engineering, production, and quality teams. Any required design changes are documented and incorporated into the production release.</li>
+    <li><strong>Ingenjörsoverlämning</strong> — Designpaketet (3D-modell, FEA-rapport, materialförteckning, layup-plan) granskas formellt av verkstadsledaren och projektets ingenjör. Eventuella tillverkningsproblem flaggas och löses innan kapningen börjar.</li>
+    <li><strong>Vägg- och golvproduktion</strong> — Väggarna och golvet byggs enligt ingenjörsspecifikationen. För enkelskiktskonstruktion: drop-stitch-kärnan lamineras med den specificerade PVC-huden. För dubbelskiktskonstruktion: den extra huden appliceras över baslaminatet innan mönstret kapas. För fusionerad konstruktion: lamineringsparametrarna läses in från det godkända processbladet och verifieras på en förstaprovv.</li>
+    <li><strong>Sömbandstillverkning</strong> — Tyg kapas med CNC-mönstermallar och RF-svetsas därefter till sömband och kammare i full storlek. Varje kammare blåses upp till testtryck och lämnas i 24 h för initial stabilisering.</li>
+    <li><strong>Montering och utrustning</strong> — Väggar och golv fogas samman. Handtag och D-ringar monteras, tömningskopplingar och bärhandtag installeras, uppblåsningsventilen dras åt med moment och sömbanden justeras in.</li>
+    <li><strong>Statiska tester</strong> — Innan poolen fylls genomgår den: strukturkontroll (full vattenlast + 30 % reserv), tryckhållningstest av kammare, läckagetest av ventiler och dragtest av handtag och fästen.</li>
+    <li><strong>Vattenprogram</strong> — 20 timmars testning i vattnet, detaljerat nedan.</li>
+    <li><strong>Prototypgranskning</strong> — Ett formellt godkännandemöte hålls med ingenjörs-, produktions- och kvalitetsteamen. Eventuella nödvändiga designändringar dokumenteras och inkorporeras i produktionsfrigivningen.</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-Hour Water Trial Programme — Test Schedule</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-timmars vattenprogram — testplan</p>
     <div class="space-y-2 text-sm">
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">First fill — inflation check, wall alignment, and top-edge rigidity check</span>
+        <span class="flex-1">Första påfyllningen — kontroll av uppblåsning, väggjustering och styvhet i överkanten</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">4 h</span>
-        <span class="flex-1">Pressure trial — full-pressure hold, top-edge firmness, and sustained rigidity at 3 checkpoints</span>
+        <span class="flex-1">Tryckprov — full tryckhållning, fasthet i överkanten och bestående styvhet vid 3 kontrollpunkter</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Stability test — wall rigidity, floor firmness, and seating comfort under full load</span>
+        <span class="flex-1">Stabilitetstest — väggstyvhet, golvfasthet och sittkomfort vid full last</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Edge-load test — seated load at four points along the top edge; deflection measured at the wall</span>
+        <span class="flex-1">Kantlasttest — sittande last vid fyra punkter längs överkanten; nedböjning mätt på väggen</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Uneven-load test — offset load with 4 occupants of varying weight at the wall edge</span>
+        <span class="flex-1">Ojämn lasttest — förskjuten last med 4 personer av varierande vikt vid väggkanten</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Endurance run — 3 h continuous filtration cycle; monitoring of chamber pressure, wall temperature, and seam condition</span>
+        <span class="flex-1">Uthållighetskörning — 3 h kontinuerlig filtreringscykel; övervakning av kammartryck, väggtemperatur och sömmarnas skick</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
         <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">Final inspection — post-trial inspection of all components, tighten/check all fasteners, document findings</span>
+        <span class="flex-1">Slutinspektion — eftertest-inspektion av alla komponenter, dra åt/kontrollera alla fästelement, dokumentera fynd</span>
       </div>
     </div>
   </div>
 
-  <h2>Custom prototyping for unique applications</h2>
-  <p>The Prototype Workshop is where we solve the problems that standard production pools cannot address. Recent examples include:</p>
+  <h2>Custom-prototyper för unika tillämpningar</h2>
+  <p>I prototypverkstaden löser vi de problem som standardproduktionspooler inte kan hantera. Senaste exempel inkluderar:</p>
   <ul>
-    <li>A rapid-deploy training pool for a fire-and-rescue academy, requiring integrated grab handles, reinforced entry points, and a heavy-duty floor for daily training drills — all prototyped, fitted, and tested at our facility.</li>
-    <li>A mobile therapy pool for a sports rehabilitation clinic, with a chiller-compatible circulation system, sealed equipment ports, and an insulated double-layer wall designed to hold temperature.</li>
-    <li>A compact family pool for a resort chain, where the prototype was used to validate stability, seating comfort, and durability under daily guest use before the client committed to a fleet of twelve.</li>
+    <li>En snabbt uppsättningsbar träningspool för en brand- och räddningsakademi med integrerade grepphandtag, förstärkta entréer och ett golv i tung kvalitet för dagliga träningsövningar — allt prototypat, utrustat och testat i vår anläggning.</li>
+    <li>En mobil terapipool för en sportrehabiliteringsklinik med ett cirkulationssystem som är kompatibelt med kylning, förseglade utrustningsportar och en isolerad dubbelskiktsvägg designad för att hålla temperaturen.</li>
+    <li>En kompakt familjepool för en resortkedja, där prototypen användes för att validera stabilitet, sittkomfort och hållbarhet under daglig gästanvändning innan kunden åtog sig en flotta på tolv.</li>
   </ul>
 
-  <h2>Our prototyping team</h2>
-  <p>The workshop is staffed by eight multi-skilled fabrication technicians, each cross-trained in at least two of the three core disciplines (walls, chambers, fittings). The team lead is a master fabricator with 16 years of experience spanning custom one-off builds to production series. Every prototype is assigned a dedicated project engineer who serves as the single point of contact for the client throughout the build and trial process.</p>
+  <h2>Vårt prototypteam</h2>
+  <p>Verkstaden bemannas av åtta multibegåvade tillverkningstekniker, som alla är korsutbildade i minst två av de tre kärndisciplinerna (väggar, kammare, kopplingar). Teamledaren är en mästare inom tillverkning med 16 års erfarenhet från custom-engångsbyggen till produktionsserier. Varje prototyp tilldelas en dedikerad projektingenjör som är den enda kontaktpunkten för kunden genom hela bygge- och testprocessen.</p>
 
-  <h2>Client involvement</h2>
-  <p>We actively encourage our clients to attend key milestones during the prototype build — particularly the initial fit-out review and the water trial. Your operational feedback during these stages is invaluable in fine-tuning the pool before it enters production. We do not build in a vacuum; we build in partnership with you.</p>
-  <p>The 20-hour water trial is also an opportunity for your team to familiarise themselves with the pool's operation, layout, and maintenance requirements, ensuring a smooth transition to service when the production pools are delivered.</p>
+  <h2>Kundmedverkan</h2>
+  <p>Vi uppmuntrar aktivt våra kunder att delta vid viktiga milstolpar under prototypbygget — särskilt den första utrustningsgranskningen och vattentestet. Din operativa återkoppling under dessa faser är ovärderlig för att finjustera poolen innan den går i produktion. Vi bygger inte i ett vakuum; vi bygger i partnerskap med dig.</p>
+  <p>20-timmars vattentestet är också ett tillfälle för ditt team att bekanta sig med poolens drift, layout och underhållskrav, vilket säkerställer en smidig övergång till drift när produktionspoolerna levereras.</p>
 
 cta:
-  title: 'Start your prototype project'
-  subtitle: 'Tell us about the pool you need and we will propose a prototype development plan.'
-  button_text: 'Contact our prototyping team'
+  title: 'Starta ditt prototypprojekt'
+  subtitle: 'Berätta om poolen du behöver så föreslår vi en utvecklingsplan för prototypen.'
+  button_text: 'Kontakta vårt prototypteam'
   button_link: /contact/

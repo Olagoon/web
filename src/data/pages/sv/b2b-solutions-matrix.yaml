@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'B2B-kundlösningsmatris | {SITE}'
+  description: 'Komplett OLagoon B2B-kundlösningsmatris som täcker 12 kundtyper — från grundare av outdoor-startups till operatörer av sommarläger.'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: B2B-kundlösningar
+  title: '12 B2B-lösningar<br />matchade till ditt företag'
+  subtitle: 'Från startup-grundare till globala distributörer — hitta den exakta OLagoon-lösning som är designad för din affärsmodell, bransch och mål.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: OLagoon-fabrik och tillverkningsanläggning
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: Kundlösningsmatris
+  subtitle: 'Varje kundtyp, deras kärnbehov och den OLagoon-lösningssida som är designad för dem.'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: Grundare av outdoor-startup
+      need: Varumärkeskapande
+      solutionPage: Bygg ditt pool-varumärke
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: Varumärkeschef för befintligt outdoor-märke
+      need: Utvidgning av outdoor-märke
+      solutionPage: Utvidga en outdoor-varumärkesportfölj
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: E-handelsentreprenör
+      need: E-handelstillväxt
+      solutionPage: Utveckling av e-handels-poolvarumärke
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: Wellness- och spaoperatör
+      need: Wellness-program
+      solutionPage: Wellness- och spa-poolprogram
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: Uthyrnings- och eventoperatör
+      need: Uthyrningsdrift
+      solutionPage: Hållbar pool-uthyrningsflotta
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: Resort- och hotelloperatör
+      need: Gästfaciliteter
+      solutionPage: Resort-poolpaket
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: Simskola och vattenaktivitetsprogram
+      need: Träning och utbildning
+      solutionPage: Simskole-poolprogram
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: Operatör av lyxvillor och semesteruthyrning
+      need: Premium-gästupplevelse
+      solutionPage: Lyxvilla-poolpaket
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: Inköpare i detaljhandelskedja
+      need: Detaljhandelskanal
+      solutionPage: Detaljhandels-private label-program
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: Regional distributör och leveranskedjepartner
+      need: Regional distribution
+      solutionPage: Regional OEM- och leveranskedjepartner
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: Byrå för företagsevent och aktiveringar
+      need: Företagsevent
+      solutionPage: Företagsevent-poolpaket
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: Operatör av sommarläger och ungdomsprogram
+      need: Ungdomsprogram
+      solutionPage: Sommarläger-poolpaket
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: 'Osäker på vilken lösning som passar ditt företag?'
+  subtitle: 'Beskriv ditt projekt för vårt B2B-team så rekommenderar vi rätt konfiguration och prissättning.'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: Prata med vårt B2B-team
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: Hämta katalogen
       href: /resources/download-catalog/

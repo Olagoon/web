@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Mediecenter — press och OLagoon-resurser | {SITE}'
+  description: 'OLagoons mediecenter: pressmeddelanden, varumärkesmaterial och resurser från vår tillverkare av uppblåsbara pooler.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'OLagoon pressrum'
+    - 'pooltillverkare medier'
+    - 'pressmapp för uppblåsbara pooler'
+    - 'nyheter från poolbolag'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: Resurser
+  title: Mediecenter
+  subtitle: Ladda ner varumärkesmaterial, produktbilder, kataloger och videor
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: Produktbilder
+    desc: Högupplösta produktfoton för webb, tryck och detaljhandel.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - Poolgalleri
+      - Drop-stitch-poolgalleri
+      - Galleri med uppblåsbara pooler
+      - Tillbehör och säkerhetsutrustning
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: Logo- och varumärkeskit
+    desc: Officiella OLagoon-logotypfiler, färgpalett, typografi och varumärkesriktlinjer.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - Primär logotyp (PNG/SVG/EPS)
+      - Ikonmärke
+      - Färgpalett
+      - Typografispecifikationer
+      - Varumärkesriktlinjer (PDF)
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: PDF-kataloger
+    desc: Produktkataloger, specifikationsblad och teknisk dokumentation för nedladdning.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - Produktkatalog 2026
+      - OEM/ODM-capability-deck
+      - Poolserie-broschyr
+      - Tekniska specifikationer
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: Videor
+    desc: Produktdemos, fabriksturer, varumärkesfilmer och kundberättelser.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - Produktdemos
+      - Rundvisning på fabriken
+      - Varumärkesfilm
+      - Kundberättelser
+      - Gör-det-själv-guider
 
-request_access: Request access →
+request_access: Begär åtkomst →
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: Behöver du hjälp att hitta material?
+  desc: Kontakta vårt varumärkesteam för custom-förfrågningar, mediepartnerskap eller pressfrågor.
   links:
-    - label: Visit our factory
+    - label: Besök vår fabrik
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: Se vår tillverkningsanläggning på 12 000 m²
+    - label: Varumärkesriktlinjer
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: Lär dig om varumärket OLagoon
+    - label: Bli partner
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: Förfrågningar om OEM, ODM och distribution

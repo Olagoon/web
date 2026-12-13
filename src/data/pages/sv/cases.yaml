@@ -1,96 +1,96 @@
 meta:
-  title: 'Case Studies — Pool Partnership & OEM Projects | {SITE}'
-  description: 'Real projects, real results: resort pool programs, private label lines, dealer distribution, and community pools. See how OLagoon supports its partners.'
+  title: 'Casestudier — poolpartnerskap och OEM-projekt | {SITE}'
+  description: 'Verkliga projekt, verkliga resultat: resortpoolprogram, private label-serier, distributörsförsäljning och samfundspooler. Se hur OLagoon stödjer sina partners.'
   keywords:
-    - 'pool case studies'
-    - 'inflatable pool partnership projects'
-    - 'drop stitch pool brand references'
-    - 'OEM pool project examples'
+    - 'pool-casestudier'
+    - 'partnerskapsprojekt med uppblåsbara pooler'
+    - 'referenser för drop-stitch pool-varumärken'
+    - 'exempel på OEM-poolprojekt'
 hero:
-  tagline: Case Studies
-  title: 'Real Projects, Real Results<br />— OLagoon in Action'
-  subtitle: 'See how OLagoon partners with dealers, brands, and operators worldwide to deliver drop-stitch pool solutions for every application.'
+  tagline: Casestudier
+  title: 'Verkliga projekt, verkliga resultat<br />— OLagoon i aktion'
+  subtitle: 'Se hur OLagoon ingår partnerskap med återförsäljare, varumärken och operatörer i hela världen för att leverera drop-stitch-poollösningar för alla användningsområden.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon case studies — custom pool manufacturing projects
+    alt: OLagoon-casestudier — projekt med custom-pooltillverkning
 features3_cases:
-  tagline: Featured Cases
-  title: 'Custom Solutions<br />For Real Challenges'
+  tagline: Utvalda case
+  title: 'Skräddarsydda lösningar<br />för verkliga utmaningar'
   isBeforeContent: false
   columns: 3
   items:
-    - title: Caribbean Resort Pool Program
+    - title: Karibiskt resortpoolprogram
       customer: Paradise Island Resorts Ltd
-      country: Bahamas
-      industry: Hospitality & Resort Operations
-      challenge: 'Luxury resort wanted to add guest swimming capacity without a construction project. Needed 12 pools across three properties, custom resort branding, matched filtration, and delivery before peak season — all within 60 days.'
-      solution: 'Produced 12 Family Oasis pools with custom resort graphics, 8 sand filter pumps, thermal covers, and entry steps. Each pool was pressure-tested and branded with the customer livery. All units shipped from Qingdao within 55 days.'
-      product: Family Oasis Resort Package
-      results: 'All 12 pools delivered on time for peak season. Pools have been in daily operation for 18+ months with zero material failures. The resort ordered 6 additional units in year two.'
+      country: Bahamasöarna
+      industry: Hospitality och resortdrift
+      challenge: 'Ett lyxresort ville utöka gästernas simkapacitet utan ett byggprojekt. Behov av 12 pooler på tre anläggningar, custom-resortbranding, anpassad filtrering och leverans före högsäsongen — allt inom 60 dagar.'
+      solution: 'Tillverkade 12 Family Oasis-pooler med custom-resortgrafik, 8 sandfilterpumpar, termiska lock och entrétrappor. Varje pool tryckprovades och försågs med kundens design. Alla enheter skeppades från Qingdao inom 55 dagar.'
+      product: Family Oasis Resort-paket
+      results: 'Alla 12 pooler levererades i tid till högsäsongen. Poolerna har varit i daglig drift i 18+ månader utan materialfel. Resortet beställde 6 extra enheter i år två.'
       image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-      quote: 'The Family Oasis pools became our most requested guest amenity. Setup took minutes, water care is simple, and the resort branding looks fantastic.'
+      quote: 'Family Oasis-poolerna blev vår mest efterfrågade gästfacilitet. Uppsättningen tog minuter, vattenvården är enkel och resort-brandingen ser fantastisk ut.'
       icon: tabler:beach
-    - title: Australian Distributor Private-Label Program
+    - title: Australskt private label-program hos distributör
       customer: Pacific Leisure Pty Ltd
-      country: Australia
-      industry: Private Label & Distribution
-      challenge: 'Australian distributor needed a private-label pool range at competitive pricing to compete with direct-to-consumer imports. Required models covering plunge, family, and lounge segments, with custom graphics, retail packaging, and drop-ship fulfillment.'
-      solution: 'Developed a 3-model private-label line (2 m plunge, 3 m family, 5 m lounge) with exclusive Australian graphics package. Custom retail packaging with QR codes linking to setup videos. Drop-ship logistics configured from Qingdao direct to Australian retail stores.'
-      product: Custom Pool Line (3 models)
-      results: 'Concept to first shipment in 90 days. Retail sell-through rate of 85% in first season. Distributor expanded the partnership with accessory SKUs in year two.'
+      country: Australien
+      industry: Private label och distribution
+      challenge: 'En australisk distributör behövde en private label-poolserie till konkurrenskraftiga priser för att konkurrera med direktimport till konsumenter. Modeller som täckte plunge-, familje- och lounge-segmenten krävdes, med custom-grafik, detaljhandelsförpackning och drop-ship-expedition.'
+      solution: 'Utvecklade en private label-serie med 3 modeller (2 m plunge, 3 m familj, 5 m lounge) med ett exklusivt australiskt grafikpaket. Custom-detaljhandelsförpackning med QR-koder som länkar till uppsättningsvideor. Drop-ship-logistik konfigurerad från Qingdao direkt till australiska detaljhandelsbutiker.'
+      product: Custom-poolserie (3 modeller)
+      results: 'Från koncept till första försändelse på 90 dagar. Detaljhandelsförsäljning på 85 % under första säsongen. Distributören utvidgade partnerskapet med tillbehörs-SKU:er i år två.'
       image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-      quote: 'OLagoon delivered a complete pool line in 90 days — from initial design to retail floor. The quality matches brands selling at twice the price point.'
+      quote: 'OLagoon levererade en komplett poolserie på 90 dagar — från första design till butiksgolv. Kvaliteten matchar varumärken som säljs till dubbla prisläget.'
       icon: tabler:currency-dollar
-    - title: US Community Pool Program
+    - title: Amerikanskt samfundspoolprogram
       customer: Riverside Parks & Recreation
-      country: United States
-      industry: Municipal & Community Programs
-      challenge: 'City parks department needed seasonal swimming capacity for three neighborhood parks without permanent pool construction budgets. Required durable pools, easy staff setup, and ADA-considerate entry options for public programs.'
-      solution: 'Supplied 6 Grand Lagoon pools with sand filter pumps, ground mats, entry steps, and thermal covers. High-visibility safety graphics, reinforced construction, and staff training materials were included with each unit.'
-      product: Grand Lagoon Community Package
-      results: 'Pools deployed across 3 parks for two seasons. Operating in sustained heat and heavy public use with no degradation. Summer program attendance doubled.'
+      country: USA
+      industry: Kommunala och samfundsprogram
+      challenge: 'En kommunal parkförvaltning behövde säsongsbaserad simkapacitet för tre stadsdelar utan budgetar för permanent poolbygge. Hållbara pooler, enkel uppsättning för personalen och ADA-anpassade entréer för offentliga program krävdes.'
+      solution: 'Levererade 6 Grand Lagoon-pooler med sandfilterpumpar, grundmattor, entrétrappor och termiska lock. Säkerhetsgrafik med hög synlighet, förstärkt konstruktion och utbildningsmaterial för personalen ingick med varje enhet.'
+      product: Grand Lagoon samfundspaket
+      results: 'Pooler utplacerade i 3 parker över två säsonger. I drift i ihållande värme och intensiv offentlig användning utan försämring. Deltagandet i sommarprogrammet fördubblades.'
       image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-      quote: 'The Grand Lagoon pools survived two summers of daily public use with only routine water care. Our staff can set one up in under 30 minutes.'
+      quote: 'Grand Lagoon-poolerna överlevde två somrar med daglig offentlig användning med enbart vanlig vattenvård. Vår personal kan sätta upp en på under 30 minuter.'
       icon: tabler:building-community
-    - title: European White-Label Partnership
+    - title: Europeiskt white-label-partnerskap
       customer: NordPool Equipment BV
-      country: Netherlands
-      industry: White Label & Brand Licensing
-      challenge: 'Established European outdoor brand wanted to enter the backyard pool market without investing in manufacturing. Needed a white-label partner capable of producing a 3-model pool line with private branding, CE documentation, and exclusive EU distribution rights.'
-      solution: 'Established white-label manufacturing agreement for a 3-model line. Each model branded with customer logos and color scheme. CE certification documentation prepared per model. Exclusive EU distribution rights granted with minimum order commitments.'
-      product: Custom Pool Line (3 models)
-      results: 'Multi-year agreement signed. First production run of 50 units shipped within 75 days. Brand launched at a major trade show with positive dealer reception.'
+      country: Nederländerna
+      industry: White label och varumärkeslicenser
+      challenge: 'Ett etablerat europeiskt outdoor-varumärke ville ta sig in på trädgårdspoolmarknaden utan att investera i tillverkning. En white-label-partner som kunde producera en poolserie med 3 modeller med private branding, CE-dokumentation och exklusiva EU-distributionsrättigheter behövdes.'
+      solution: 'Etablerade ett white-label-tillverkningsavtal för en serie med 3 modeller. Varje modell brandades med kundens logotyper och färgschema. CE-certifieringsdokumentation upprättades per modell. Exklusiva EU-distributionsrättigheter beviljades med minimiorderåtaganden.'
+      product: Custom-poolserie (3 modeller)
+      results: 'Flerårigt avtal undertecknat. Första produktionsserie på 50 enheter avsänd inom 75 dagar. Varumärket lanserades på en stor mässa med positivt mottagande hos återförsäljare.'
       image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-      quote: 'Working with OLagoon allowed us to enter the pool market without building a factory — they delivered a complete turnkey solution with CE documentation and dealer support.'
+      quote: 'Samarbetet med OLagoon gjorde det möjligt för oss att ta oss in på poolmarknaden utan att bygga en fabrik — de levererade en komplett turnkey-lösning med CE-dokumentation och återförsäljarstöd.'
       icon: tabler:building
-    - title: Holiday Park Rental Fleet
+    - title: Uthyrningsflotta till semesterpark
       customer: SunnyFields Holiday Parks
-      country: France
-      industry: Tourism & Rental Operations
-      challenge: 'Chain of 5 holiday parks wanted to offer pool rentals to guests at campsites without permanent infrastructure. Needed a durable fleet with fast turnover, simple water care, and compact off-season storage.'
-      solution: 'Produced a 15-pool fleet of Compact Plunge and Family Oasis models with matched filtration, quick-drain valve configurations, and shared spare-parts kits. Staff training covered setup, water care, and turnover procedures.'
-      product: Rental Fleet (15 units)
-      results: 'Fleet launched across 5 parks in spring. Rental utilization reached 70% in the first season. Pools stack in a storage room over winter with zero winterization cost.'
+      country: Frankrike
+      industry: Turism och uthyrningsdrift
+      challenge: 'En kedja med 5 semesterparker ville erbjuda pooluthyrning till gäster på campingplatser utan permanent infrastruktur. En hållbar flotta med snabb omsättning, enkel vattenvård och kompakt förvaring utanför säsongen behövdes.'
+      solution: 'Tillverkade en flotta på 15 pooler av modellerna Compact Plunge och Family Oasis med anpassad filtrering, konfigurationer med snabba tömventiler och gemensamma reservdelsatir. Personalens utbildning täckte uppsättning, vattenvård och omsättningsprocedurer.'
+      product: Uthyrningsflotta (15 enheter)
+      results: 'Flottan lanserades på 5 parker under våren. Uthyrningsutnyttjande nådde 70 % under första säsongen. Pooler staplas i ett förrådsrum under vintern utan vinterisoleringskostnader.'
       image: 'https://assets.olagoon.com/images/olagoon/products/compact-plunge.webp'
-      quote: 'The complete package approach meant we received everything we needed in one shipment — pools, filters, and spares, all branded and ready for guests.'
+      quote: 'Det samlade paketgreppet betydde att vi fick allt vi behövde i en enda försändelse — pooler, filter och reservdelar, allt brandat och klart för gäster.'
       icon: tabler:sun
-    - title: US Retail Chain Rollout
+    - title: Utrullning hos amerikansk detaljhandelskedja
       customer: GreatOutdoors Retail Co.
-      country: United States
-      industry: Retail & Distribution
-      challenge: 'National outdoor retailer wanted a premium inflatable pool program for the spring season across 40 stores. Required reliable supply of 800 units, retail-ready packaging, in-store display materials, and a warranty support process.'
-      solution: 'Built a 3-SKU retail program (Compact Plunge, Family Oasis, sand filter pump) with shelf-ready packaging, planogram displays, and a dedicated warranty line. Production scheduled across two runs with QA sampling at each stage. 800 units delivered to regional DCs in phases.'
-      product: Retail Pool Program (800 units)
-      results: 'Program sold through 92% by mid-summer. Warranty claims below 0.5%. Retailer renewed the program for the following season with expanded accessory SKUs.'
+      country: USA
+      industry: Detaljhandel och distribution
+      challenge: 'En nationell outdoor-detaljhandlare ville ha ett premiumprogram med uppblåsbara pooler för vårsäsongen i 40 butiker. Pålitlig leverans av 800 enheter, detaljhandelsklar förpackning, butiksutställningsmaterial och en garanticentral krävdes.'
+      solution: 'Byggde ett detaljhandelsprogram med 3 SKU:er (Compact Plunge, Family Oasis, sandfilterpump) med hyllklar förpackning, planogram-utställningar och en dedikerad garantilinje. Produktion planerad över två omgångar med QA-provtagning på varje steg. 800 enheter levererade till regionala distributionscenter i faser.'
+      product: Detaljhandels-poolprogram (800 enheter)
+      results: 'Programmet sålde 92 % ut innan mitten av sommaren. Garantianspråk under 0,5 %. Detaljhandlaren förnyade programmet för följande säsong med utökade tillbehörs-SKU:er.'
       image: 'https://assets.olagoon.com/images/olagoon/products/sand-filter-pump.webp'
-      quote: 'OLagoon gave us a turnkey seasonal program — the pools sold through fast, and their warranty handling kept our customer service team out of trouble.'
+      quote: 'OLagoon gav oss ett komplett turnkey-säsongsprogram — poolerna såldes snabbt och deras garanthantering höll vårt kundserviceteam borta från problem.'
       icon: tabler:shield
 cta:
-  title: 'Have a project you want to discuss?'
-  subtitle: 'Every OLagoon partnership starts with a conversation. Tell us about your requirements and we will develop a solution.'
+  title: 'Har du ett projekt du vill diskutera?'
+  subtitle: 'Varje OLagoon-partnerskap börjar med ett samtal. Berätta om dina krav så utvecklar vi en lösning.'
   actions:
     - variant: primary
-      text: Start your project
+      text: Starta ditt projekt
       href: /contact/
-    - text: View our capabilities
+    - text: Se våra kapaciteter
       href: /factory/

@@ -1,98 +1,98 @@
 meta:
-  title: 'Request a Quotation — OEM pool Manufacturing | {SITE}'
-  description: 'Request a detailed quotation for your inflatable pools project. OEM/ODM manufacturing, private label, or custom fleets — we respond within 2 business days.'
+  title: 'Begär en offert — OEM-poolproduktion | {SITE}'
+  description: 'Begär en detaljerad offert för ditt projekt med uppblåsbara pooler. OEM/ODM-tillverkning, private label eller skräddarsydda flottor — vi svarar inom 2 arbetsdagar.'
   keywords:
-    - 'request pool quote'
-    - 'oem inflatable pool quote'
-    - 'pool factory quotation'
-    - 'inflatable pools price'
+    - 'begär pooloffert'
+    - 'offert på uppblåsbar OEM-pool'
+    - 'offert från poolfabrik'
+    - 'pris på uppblåsbara pooler'
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Project'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Få en offert
+  title: 'Begär en offert<br />för ditt projekt'
+  subtitle: 'Berätta om dina krav så svarar vårt team med en detaljerad offert inom 2 arbetsdagar.'
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Så fungerar det
+  subtitle: 'Fyra enkla steg från förfrågan till offert.'
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your product type, quantity, and specifications. The more detail you provide, the more accurate your quotation.'
+    - title: 'Steg 1: Skicka in dina krav'
+      description: 'Fyll i formuläret nedan med din produkttyp, kvantitet och specifikationer. Ju fler detaljer du ger, desto mer exakt blir din offert.'
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our engineering team reviews your requirements and may contact you for clarification. We provide recommendations on product configuration and options.'
+    - title: 'Steg 2: Vi granskar och ger råd'
+      description: 'Vårt ingenjörsteam granskar dina krav och kan kontakta dig för förtydliganden. Vi ger rekommendationer om produktkonfiguration och alternativ.'
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, MOQ, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'Steg 3: Ta emot din offert'
+      description: 'Du får en detaljerad offert med styckpris, MOQ, ledtid, betalningsvillkor och fraktalternativ. Vanligtvis inom 48 timmar.'
       icon: tabler:currency-dollar
-    - title: 'Step 4: Sample & Production'
-      description: 'After quote acceptance, we proceed to sample production (if applicable) or directly to mass production. Regular updates throughout the process.'
+    - title: 'Steg 4: Prov och produktion'
+      description: 'Efter accept av offerten går vi vidare till provproduktion (om tillämpligt) eller direkt till serieproduktion. Löpande uppdateringar genom hela processen.'
       icon: tabler:building-factory
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us About Your Project'
-  subtitle: 'All fields with * are required.'
+  tagline: Offertformulär
+  title: 'Berätta om ditt projekt'
+  subtitle: 'Alla fält med * är obligatoriska.'
   contact_fields:
-    firstName: First Name
-    lastName: Last Name
-    companyName: Company Name
-    email: E-mail
+    firstName: Förnamn
+    lastName: Efternamn
+    companyName: Företagsnamn
+    email: E-post
   fields:
-    - name: Product Category
+    - name: Produktkategori
       type: select
       options:
-        - Inflatable Pools
-        - Portable Hot Tubs
-        - Thermal Cover
-        - Pool Accessory
-        - Custom OEM/ODM
-    - name: Application
+        - Uppblåsbara pooler
+        - Flyttbara spabad
+        - Termomarkis
+        - Pooltillbehör
+        - Skräddarsydd OEM/ODM
+    - name: Tillämpning
       type: select
       options:
-        - Backyard / Family
-        - Resort & Hospitality
-        - Therapy & Rehabilitation
-        - Fire & Rescue Training
-        - Municipal / Institutional
-        - OEM / Private Label
-        - Personal / Recreational
-        - Other
-    - name: Quantity
+        - Trädgård / Familj
+        - Resort och hotell
+        - Terapi och rehabilitering
+        - Brand- och räddningsträning
+        - Kommunalt / Institutionellt
+        - OEM / Private label
+        - Personligt / Fritid
+        - Annat
+    - name: Antal
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: t.ex. 50 enheter
+    - name: Målmarknad
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: t.ex. Europa, Nordamerika, Mellanöstern
+    - name: Leveransland
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Material Preference
+      placeholder: t.ex. Italien, Förenade Arabemiraten, USA, Australien
+    - name: Materialpreferens
       type: select
       options:
-        - No Preference
-        - Marine-Grade PVC (1100 dtex)
-        - Drop-Stitch Core
-        - EVA Foam Padding
-    - name: Filtration & Pump Requirement
+        - Ingen preferens
+        - PVC i marinkvalitet (1100 dtex)
+        - Drop-stitch-kärna
+        - EVA-skuminlägg
+    - name: Filtrerings- och pumpbehov
       type: text
-      placeholder: e.g. standard filtration package, electric pump, custom colors
-    - name: Customization Required
+      placeholder: t.ex. standardfilterpaket, elektrisk pump, custom-färger
+    - name: Önskad anpassning
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: t.ex. custom-färger, branding/logotyp, förpackning, speciella kopplingar
+    - name: Tidsplan
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: t.ex. leverans inom 90 dagar
+    - name: Ytterligare krav
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements — include reference drawings, specifications, or links if available
-    - name: Upload Specification
+      placeholder: Beskriv din tillämpning, tekniska specifikationer eller andra särskilda krav — bifoga gärna referensritningar, specifikationer eller länkar
+    - name: Ladda upp specifikation
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, DWG, DXF)
-    - name: Upload Logo / Artwork
+      placeholder: Ladda upp ditt specifikationsblad, ritning eller referensdokument (PDF, DWG, DXF)
+    - name: Ladda upp logotyp / artwork
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
+      placeholder: Ladda upp din logotyp eller artwork för custom-branding (AI, EPS, PNG)
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our sales team and we will respond within 24 hours.'
+  title: 'Föredrar du att diskutera via e-post?'
+  subtitle: 'Skicka din förfrågan direkt till vårt säljteam så svarar vi inom 24 timmar.'
   actions:
     - variant: primary
-      text: Email us directly
+      text: Mejla oss direkt
       href: /contact/

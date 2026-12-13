@@ -1,86 +1,86 @@
 meta:
-  title: 'Global Presence — pool Manufacturer Serving 50+ Countries | {SITE}'
-  description: 'OLagoon exports inflatable pools to 50+ countries across every continent. Professional manufacturer and supplier for brands, distributors, and fleets.'
+  title: 'Global närvaro — pooltillverkare med leverans till 50+ länder | {SITE}'
+  description: 'OLagoon exporterar uppblåsbara pooler till 50+ länder på alla kontinenter. Professionell tillverkare och leverantör för varumärken, distributörer och flottor.'
   keywords:
-    - 'global pool manufacturer'
-    - 'inflatable pool exporter'
-    - 'pool factory china'
-    - 'professional pool supplier'
+    - 'global pooltillverkare'
+    - 'exportör av uppblåsbara pooler'
+    - 'poolfabrik i Kina'
+    - 'professionell poolleverantör'
 hero:
-  tagline: Global Presence
-  title: 'Serving 50+ Countries<br />Across Every Continent'
-  subtitle: 'From European resort operators to Australian outdoor retailers to Middle East hospitality groups — OLagoon pools are in backyards worldwide.'
+  tagline: Global närvaro
+  title: 'Leverans till 50+ länder<br />på alla kontinenter'
+  subtitle: 'Från europeiska resortoperatörer till australiska outdoor-återförsäljare till hospitality-grupper i Mellanöstern — OLagoon-pooler finns i trädgårdar hela världen.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global pool manufacturing and distribution
+    alt: OLagoons globala pooltillverkning och distribution
 stats:
-  title: Global Reach
+  title: Global räckvidd
   stats:
-    - title: Countries
-      amount: '50+'
-    - title: Export Markets
-      amount: Europe, Americas, Asia, Middle East, Oceania
-    - title: Production
-      amount: Qingdao, China
-    - title: US Warehouse
+    - title: Länder
+      amount: '+50'
+    - title: Exportmarknader
+      amount: Europa, Amerika, Asien, Mellanöstern, Oceanien
+    - title: Produktion
+      amount: Qingdao, Kina
+    - title: Amerikanskt lager
       amount: Montclair, CA
 features3_markets:
-  tagline: Key Markets
-  title: 'Regional Expertise<br />for Local Requirements'
-  subtitle: 'We understand that different markets have different regulatory requirements, preferences, and use cases.'
+  tagline: Nyckelmarknader
+  title: 'Regional expertis<br />för lokala krav'
+  subtitle: 'Vi förstår att olika marknader har olika regulatoriska krav, preferenser och användningsfall.'
   isBeforeContent: false
   columns: 4
   items:
-    - title: Europe & UK
-      description: 'CE-certified products. Strong demand for pools across EU markets. UK distributors appreciate our quick turnaround.'
+    - title: Europa och Storbritannien
+      description: 'CE-certifierade produkter. Stark efterfrågan på pooler på EU-marknaderna. Brittiska distributörer uppskattar vår snabba leverans.'
       icon: tabler:map-pin
-    - title: North America
-      description: 'ASTM F2666 compliant manufacturing. US warehouse in Montclair, CA for fast West Coast delivery. Growing demand for family, resort, and recreational pools.'
+    - title: Nordamerika
+      description: 'Tillverkning i enlighet med ASTM F2666. Amerikanskt lager i Montclair, CA för snabb leverans på västkusten. Växande efterfrågan på familje-, resort- och fritidspooler.'
       icon: tabler:map-pin
-    - title: Australia & Oceania
-      description: 'Strong market for pools and pool accessories. Australian distributors value our UV-resistant PVC construction in harsh sun conditions. Quick shipping from our Asia facility.'
+    - title: Australien och Oceanien
+      description: 'Stark marknad för pooler och pooltillbehör. Australiska distributörer uppskattar vår UV-resistenta PVC-konstruktion i hårt solsken. Snabb leverans från vår anläggning i Asien.'
       icon: tabler:map-pin
-    - title: Middle East
-      description: 'Growing demand for premium backyard pools. Our commercial-grade pools are popular with resorts, schools, and rental centers. Custom configurations for high-temperature environments.'
+    - title: Mellanöstern
+      description: 'Växande efterfrågan på premium-trädgårdspooler. Våra kommersiella pooler är populära hos resorter, skolor och uthyrningscenter. Skräddarsydda konfigurationer för högtemperaturmiljöer.'
       icon: tabler:map-pin
 features3_distribution:
-  tagline: Distribution Network
-  title: 'Partnering with Distributors<br />Worldwide'
-  subtitle: 'We work with established pool equipment distributors, leisure brands, and institutional procurement agencies.'
+  tagline: Distributionsnätverk
+  title: 'Partnerskap med distributörer<br />i hela världen'
+  subtitle: 'Vi samarbetar med etablerade distributörer av poolutrustning, fritidsmärken och institutionella upphandlingsorganisationer.'
   isBeforeContent: false
   columns: 3
   items:
-    - title: Co-Brand Programs
-      description: 'Private label manufacturing for global leisure brands. We handle everything from design to production to drop-shipping.'
+    - title: Co-brand-program
+      description: 'Private label-tillverkning för globala fritidsmärken. Vi hanterar allt från design till produktion till drop-shipping.'
       icon: tabler:building
-    - title: Distributor Network
-      description: 'Authorized distributors in 20+ countries carry stock and provide local support. New distributor inquiries welcome.'
+    - title: Distributörsnätverk
+      description: 'Auktoriserade distributörer i 20+ länder för lager och lokal support. Förfrågningar från nya distributörer är välkomna.'
       icon: tabler:users
-    - title: Government & Institutional
-      description: 'Direct supply to resorts, training academies, and institutional procurement programs. Compliance with institutional procurement requirements.'
+    - title: Offentlig sektor och institutioner
+      description: 'Direkt leverans till resorter, träningsakademier och institutionella upphandlingsprogram. Efterlevnad av institutionella upphandlingskrav.'
       icon: tabler:building-community
 steps2_logistics:
-  title: 'Global Logistics & Support'
-  subtitle: 'From factory to destination — we manage the entire supply chain.'
+  title: 'Global logistik och support'
+  subtitle: 'Från fabrik till destination — vi hanterar hela leveranskedjan.'
   items:
-    - title: Shipping Options
-      description: 'Sea freight (FOB Qingdao), air freight for urgent orders, and express courier for samples and spare parts.'
+    - title: Leveransalternativ
+      description: 'Sjöfrakt (FOB Qingdao), luftfrakt för brådskande order och expressleverans för prover och reservdelar.'
       icon: tabler:truck-delivery
-    - title: US Warehouse
-      description: 'Stock held in Montclair, CA for fast delivery across North America. West Coast: 2-3 days, Central: 3-4 days, East Coast: 4-5 days.'
+    - title: Amerikanskt lager
+      description: 'Lager i Montclair, CA för snabb leverans i hela Nordamerika. Västkusten: 2-3 dagar, centrala delen: 3-4 dagar, östkusten: 4-5 dagar.'
       icon: tabler:building-warehouse
-    - title: Spare Parts
-      description: 'Genuine OLagoon spare parts and consumables stocked year-round. Common parts ship within 24 hours.'
+    - title: Reservdelar
+      description: 'Äkta OLagoon-reservdelar och förbrukningsmaterial i lager hela året. Vanliga delar skickas inom 24 timmar.'
       icon: tabler:package
-    - title: Technical Support
-      description: 'Direct line to our engineering team for technical questions, repair advice, and replacement-part support. We support every pool generation we have built.'
+    - title: Teknisk support
+      description: 'Direktlinje till vårt ingenjörsteam för tekniska frågor, reparationsrådgivning och stöd för bytesdelar. Vi stödjer varje poolgeneration vi har byggt.'
       icon: tabler:headset
 cta:
-  title: 'Want to become a distributor?'
-  subtitle: 'We are actively expanding our distribution network. Contact our export team to discuss partnership opportunities.'
+  title: 'Vill du bli distributör?'
+  subtitle: 'Vi utökar aktivt vårt distributionsnätverk. Kontakta vårt exportteam för att diskutera partnerskapsmöjligheter.'
   actions:
     - variant: primary
-      text: Partnership inquiry
+      text: Partnerskapsförfrågan
       href: /contact/
-    - text: View our product range
+    - text: Se vårt produktsortiment
       href: /products/

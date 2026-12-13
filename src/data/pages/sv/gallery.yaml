@@ -1,25 +1,25 @@
 meta:
-  title: 'Gallery — inflatable pools | {SITE}'
-  description: 'Browse the OLagoon gallery: inflatable pools, factory, and production photos from our professional inflatable pool factory.'
+  title: 'Galleri — uppblåsbara pooler | {SITE}'
+  description: 'Se OLagoons galleri: bilder av uppblåsbara pooler, fabrik och produktion från vår professionella fabrik för uppblåsbara pooler.'
   keywords:
-    - 'pool photos'
-    - 'inflatable pools gallery'
-    - 'inflatable pool pictures'
-    - 'inflatable pools photos'
+    - 'poolbilder'
+    - 'galleri med uppblåsbara pooler'
+    - 'bilder av uppblåsbara pooler'
+    - 'foton av uppblåsbara pooler'
 hero:
-  tagline: Gallery
-  title: Gallery
-  subtitle: Product shots, factory floor, and adventures on the water
+  tagline: Galleri
+  title: Galleri
+  subtitle: Produktbilder, fabriksgolv och äventyr på vattnet
 
 albums:
-  - title: pools
-    desc: Drop-stitch inflatable pools for families, swim training, and backyard fun.
+  - title: Pooler
+    desc: Uppblåsbara drop-stitch-pooler för familjer, simträning och trädgårdskul.
     images:
       - https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
       - https://assets.olagoon.com/images/olagoon/hero/tech-meeting-small.webp
       - https://assets.olagoon.com/images/olagoon/hero/olagoon-hero-design-concept.webp
-  - title: Factory & Workshop
-    desc: Our 12,000 m² manufacturing facility in Qingdao, China.
+  - title: Fabrik och verkstad
+    desc: Vår tillverkningsanläggning på 12 000 m² i Qingdao, Kina.
     images:
       - https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
       - https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
@@ -27,7 +27,7 @@ albums:
       - https://assets.olagoon.com/images/olagoon/factory/olagoon-pressure-testing.webp
 
 cta:
-  title: Want to see more?
-  desc: Follow us on social media for the latest product releases, factory updates, and customer adventures.
+  title: Vill du se mer?
+  desc: Följ oss i sociala medier för de senaste produktlanseringarna, fabriksuppdateringarna och kundäventyren.
   instagram: Instagram
   youtube: YouTube

@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'Leverantör av pooluthyrningsutrustning och flottlösningar | {SITE}'
+  description: 'Leverantör av pooluthyrningsutrustning för uthyrningsaktörer inom fest och event. Kommersiella drop-stitch-pooler för hög omsättning, konstruerade för upprepad uthyrning — UV-beständigt PVC, förstärkta sömmar och snabbtorkande ytor. Skala din uthyrningsverksamhet med OLagoon.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: Uthyrningsaktörer
+  title: 'Skala din uthyrningsverksamhet<br />med trygghet'
+  subtitle: 'Leverantör av pooluthyrningsutrustning för uthyrningsaktörer inom fest och event. Pooler för hög omsättning, konstruerade för uthyrning helg efter helg, hela säsongen. Din kalender står aldrig still.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: Uthyrningsflotta av OLagoon-pooler klar för helgbokningar
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: Byggda för uthyrningens vardag
+  subtitle: 'Varje pool är konstruerad för 500+ uthyrningscykler med minimalt underhåll.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: '500+ uthyrningscykler'
+      description: 'Ventiler och sömmar cykeltestade för mer än 500 uppställningar, nedtagningar och inrullningar.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'UV-beständigt tyg'
+      description: 'Ingen blekning eller nedbrytning efter en hel säsong utomhus.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Drop-stitch 2.0-kärna'
+      description: '16 000 trådar/m² — styva väggar vid 5–6 PSI, långt tåligare än generiska uppblåsbara produkter.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Snabbtorkande ytor'
+      description: 'Pooler torkas av och rullas ihop för nästa bokning på under 30 minuter.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Kompakt förvaring'
+      description: 'Pooler viks ihop i förvaringsväskor — en hel uthyrningsflotta får plats i en skåpbil.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Färgkodade storlekar'
+      description: 'Personalen tar rätt pool direkt med färgkodade storlekar.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: Driftsnyckeltal
   stats:
-    - title: Pool Setup
+    - title: Pooluppställning
       amount: '< 30 min'
-    - title: Daily Care
+    - title: Daglig skötsel
       amount: '~15 min'
-    - title: Parts Dispatch
-      amount: '48h'
-    - title: Defect Rate
-      amount: '< 0.5%'
+    - title: Reservdelsförsändelse
+      amount: '48 h'
+    - title: Felkvot
+      amount: '< 0,5 %'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: Guide för flottstorlek
+  subtitle: 'Uppskatta flottstorlek och omsättningspotential för din uthyrningsverksamhet.'
   tiers:
-    - label: Starter Fleet
+    - label: Startflotta
       pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
+      revenue: '25 000–45 000 $/år'
+    - label: Växande verksamhet
       pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
+      revenue: '45 000–90 000 $/år'
+    - label: Verksamhet med flera team
       pools: '8-12'
-      revenue: '$90K-$150K/yr'
+      revenue: '90 000–150 000 $/år'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Redo att skala din uthyrningsverksamhet?'
+  subtitle: 'Få uthyrningspriser eller jämför poolmodeller för din verksamhet.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Få uthyrningspriser'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Jämför poolmodeller'
       href: '/compare/'
       variant: 'secondary'

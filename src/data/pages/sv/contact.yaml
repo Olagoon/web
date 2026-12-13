@@ -1,95 +1,95 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'Kontakt — partnerskap och produktförfrågningar | {SITE}'
+  description: 'Kontakta OLagoon gällande partnerskap, co-brand och private label-förfrågningar eller professionella flottor. Varumärke för uppblåsbara pooler — vi svarar inom 2 arbetsdagar.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'pool-distributör offert'
+    - 'professionell poolleverantör'
+    - 'kontakta pooltillverkare'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: Kontakt
+  title: KONTAKTA OSS
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: Skicka ett meddelande till oss
+  subtitle: För offerter, tekniska frågor eller partnerskapsförfrågningar — höj av oss. Vi svarar inom en arbetsdag.
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: Skicka förfrågan → Få en offert
+  success_message: Tack! Ditt meddelande har landat i vår inkorg. Vi svarar inom en arbetsdag.
+  error_message: Något gick fel vid sändningen. Försök igen eller mejla oss direkt.
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'Anti-spam: lös följande'
   fields:
     - name: country
-      label: Country
+      label: Land
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: Uppskattad ordervolym
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: Välj din uppskattade volym...
         - value: sample
-          label: Samples / Prototypes only
+          label: Endast prover / prototyper
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 enheter (prover / test)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 enheter
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 enheter
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ enheter (volympriser)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: Behöver du anpassning?
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: Välj anpassningstyp...
         - value: none
-          label: Standard product (no customization)
+          label: Standardprodukt (ingen anpassning)
         - value: logo
-          label: Custom Logo / Branding only
+          label: Endast custom-logotyp / branding
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: Fullt co-brand (storlek, färg, grafik, förpackning)
         - value: consultation
-          label: Not sure — need consultation
+          label: Osäker — behöver rådgivning
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: Intressanta produktkategorier
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: Välj produktkategori...
         - value: all
-          label: All products / Full catalog
+          label: Alla produkter / hela katalogen
         - value: pool
-          label: pools / inflatable pool
+          label: Pooler / uppblåsbar pool
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: Pooltillbehör och reservdelar
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: Tillbehör (pumpar, åror, väskor)
       step: 1
     - name: firstName
-      label: First Name
+      label: Förnamn
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: Efternamn
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: Företagsnamn
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: E-post
       row: 3
       type: email
       step: 2
@@ -100,47 +100,47 @@ contact_form:
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: Adress
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: Postnummer
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: Ämne
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: Meddelande
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: Andra sätt att nå oss
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: Säljförfrågningar
+      description: Offerter, konfigurationer, återförsäljaransökningar och större order.
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: Teknisk support
+      description: Garanti, reparationer, reservdelar och driftsfrågor.
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: Press och partnerskap
+      description: Mediepaket, sponsring och branschsamarbeten.
       icon: tabler:news
-    - title: Phone
+    - title: Telefon
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: E-post
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
+    - title: Huvudkontor
       description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
+  title: Vår placering
+  subtitle: Besök oss i vårt huvudkontor
   address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
   zoom: 15
