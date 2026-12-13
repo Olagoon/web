@@ -1,52 +1,52 @@
 meta:
-  title: 'Manufacturing Process — From Raw Material to Pool | {SITE}'
-  description: 'From raw material to backyard-ready pool: every step of the OLagoon manufacturing process under our control, from cutting and welding to testing.'
+  title: 'Proseso ng Pagmamanupaktura — Mula Hilaw na Materyal hanggang sa Pool | {SITE}'
+  description: 'Mula hilaw na materyal hanggang sa pool na handa na sa backyard: bawat hakbang ng proseso ng pagmamanupaktura ng OLagoon sa ilalim ng aming kontrol, mula pagputol at welding hanggang sa pagsubok.'
   keywords:
-    - 'pool manufacturing process'
-    - 'inflatable pools factory'
-    - 'inflatable pool production steps'
-    - 'pvc welding pool'
+    - 'proseso ng pagmamanupaktura ng pool'
+    - 'pabrika ng mga inflatable pool'
+    - 'mga hakbang ng produksyon ng inflatable pool'
+    - 'pvc welding ng pool'
 hero:
-  tagline: Process
-  title: Manufacturing Process
-  subtitle: From raw material to backyard-ready pool — every step under our control
-  back_label: Back to Factory
+  tagline: Proseso
+  title: Proseso ng Pagmamanupaktura
+  subtitle: Mula hilaw na materyal hanggang sa pool na handa na sa backyard — bawat hakbang sa ilalim ng aming kontrol
+  back_label: Bumalik sa Pabrika
   back_link: /factory/
 
-intro: Unlike brands that outsource production to third-party factories, OLagoon owns and operates its entire manufacturing chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom requirements, and deliver consistent product quality batch after batch. Here is how a pool is built in our facility.
+intro: Hindi tulad ng mga brand na naga-alsa sa produksyon sa mga third-party na pabrika, ang OLagoon ay nag-aari at nagpapatakbo ng buong kadena nito ng pagmamanupaktura. Ang patayong integrasyon na ito ay nagpapahintulot sa amin na panatiliin ang mahigpit na kontrol ng kalidad sa bawat yugto, tumugon nang mabilis sa mga custom na kinakailangan, at maihatid ang konsistent na kalidad ng produkto batch matapos ang batch. Ganito ang paggawa ng isang pool sa aming pasilidad.
 
 steps:
   - step: '01'
-    title: Material Receipt & Inspection
-    description: Every incoming batch of PVC fabric, drop-stitch material, EVA foam, and hardware is inspected against specification. Fabric samples are tested for tensile strength, thickness uniformity, and UV resistance before release to production. Non-conforming materials are quarantined and returned.
-    duration: 1–2 days
+    title: Pagtanggap at Pagsusuri ng Materyal
+    description: Bawat papasok na batch ng telang PVC, materyales na drop-stitch, EVA foam, at hardware ay sinisiyasat laban sa espesipikasyon. Sinusubok ang mga sample ng tela para sa tensile strength, pagkakapareho ng kapal, at paglaban sa UV bago palayain sa produksyon. Ang mga materyales na hindi tumutugon ay naka-quarantine at ibinabalik.
+    duration: 1–2 araw
   - step: '02'
-    title: Automatic PVC Cutting
-    description: Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by pool model and chamber, then bundled for transfer to the welding workshop.
-    duration: 2–4 hours per pool kit
+    title: Automatikong Pagputol ng PVC
+    description: Ang mga aprubadong tela ay inilalatag sa automatikong CNC cutting machine at pinuputol nang mas tumpak pa sa isang milimetro. Ang computer-optimized na nesting ay nag-aayos ng mga panel upang mabawasan ang pagkasayang — karaniwang mas mababa sa 5%. Ang mga putol na panel ay nilalagyan ng label ayon sa modelo ng pool at chamber, pagkatapos ay tinatali para sa paglilipat sa workshop ng welding.
+    duration: 2–4 oras bawat kit ng pool
   - step: '03'
-    title: Chamber Heat Sealing & Welding
-    description: Panels are tacked and bonded using heat sealing machines with hot-air welding at controlled temperatures of 200–300 °C. Main seams are reinforced with RF dielectric welding for airtight, high-strength joints. Completed chambers are inflated to 1.5× working pressure for 30-minute air-retention validation.
-    duration: 1–2 days per pool
+    title: Heat Sealing at Welding ng Chamber
+    description: Ang mga panel ay tinatack at dinudugtong gamit ang mga heat sealing machine na may hot-air welding sa kontroladong temperatura na 200–300 °C. Ang mga pangunahing tahi ay pinalalakas ng RF dielectric welding para sa airtight at mataas na lakas na kasukasuan. Ang mga tapos na chamber ay iniinflar sa 1.5× ng working pressure para sa 30-minutong beripikasyon ng paghawak ng hangin.
+    duration: 1–2 araw bawat pool
   - step: '04'
-    title: Pool Printing & Decoration
-    description: Pool wall graphics are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and sealed for UV and abrasion resistance.
-    duration: 1–2 days
+    title: Pag-print at Dekorasyon ng Pool
+    description: Ang mga graphics ng pader ng pool ay inilalapat gamit ang digital printing para sa full-colour na disenyo na katulad ng kalidad ng litrato, at screen printing para sa matibay na mga logo at paulit-ulit na pattern. Ang mga print ay pinapatuyo at pinapaderetsa para sa paglaban sa UV at pagkaskas.
+    duration: 1–2 araw
   - step: '05'
-    title: Final Assembly & Fitting
-    description: Pools are fitted on the assembly line with valves, fittings, and accessories. Each unit follows a 100-point assembly checklist with mandatory sign-off at each stage.
-    duration: 2–4 days
+    title: Panghuling Assembly at Fitting
+    description: Ang mga pool ay dinadalan ng mga balbula, fitting, at accessory sa linya ng assembly. Sumusunod ang bawat unit sa 100-point na checklist ng assembly na may sapilitang pag-pirma sa bawat yugto.
+    duration: 2–4 na araw
   - step: '06'
-    title: Quality Testing & Inspection
-    description: 'Every completed pool undergoes mandatory quality gate: chamber air-retention test, hardware function check, fastener torque verification, and cosmetic inspection. Custom and prototype builds also receive full-water trials covering stability and structural integrity.'
-    duration: 1–2 days
+    title: Pagsusuri at Pagsisiyasat ng Kalidad
+    description: 'Bawat tapos na pool ay dumaan sa sapilitang quality gate: pagsubok sa paghawak ng hangin ng chamber, pagsusuri ng gamit ng hardware, beripikasyon ng torque ng fastener, at kosmetikong pagsisiyasat. Ang mga custom at prototype na gawa ay nakakatanggap din ng buong pagsubok sa tubig na sumasaklaw sa katatagan at integridad ng estruktura.'
+    duration: 1–2 araw
   - step: '07'
-    title: Packing & Shipping
-    description: Pools are deflated, folded per procedure, packed in heavy-duty woven bags or plywood crates, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.
-    duration: 1 day
+    title: Pagpakete at Pagpapadala
+    description: Ang mga pool ay dinideflate, tinutupi ayon sa proseso, isinasama sa matibay na hinabing bag o plywood na crate, at ikinalarga para sa pagpapadala. Bawat package ay may label ng modelo, serial number, at patutunguhan. Ugnay namin ang mga freight forwarder para sa mga pagpapadalang FCL at LCL container sa buong mundo.
+    duration: 1 araw
 
 cta:
-  title: See our equipment and machinery
-  desc: Explore the industrial-grade equipment behind every OLagoon pool.
-  label: View equipment →
+  title: Tingnan ang aming mga kagamitan at makina
+  desc: Tuklasin ang mga kagamitang industrial-grade sa likod ng bawat pool ng OLagoon.
+  label: Tingnan ang mga kagamitan →
   link: /factory/equipment/

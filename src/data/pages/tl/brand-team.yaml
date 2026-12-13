@@ -1,85 +1,85 @@
 meta:
-  title: 'Our Team — Engineers & Builders | {SITE}'
-  description: 'Founded in 2012 in Qingdao, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts. Meet the team behind the factory.'
+  title: 'Ang Aming Team — Mga Engineer at Builder | {SITE}'
+  description: 'Itinatag noong 2012 sa Qingdao, itinayo ang OLagoon ng mga marine engineer, material scientist, at mahihilig sa water sports. Makilala ang team sa likod ng pabrika.'
   keywords:
-    - 'OLagoon team'
-    - 'OLagoon engineers'
-    - 'inflatable pools manufacturer'
-    - 'pool factory team'
+    - 'team ng OLagoon'
+    - 'mga engineer ng OLagoon'
+    - 'tagagawa ng mga inflatable pool'
+    - 'team ng pabrika ng pool'
 hero:
-  tagline: Our Team
-  title: 'The People Behind OLagoon<br />— Engineering Freedom on Water'
-  subtitle: 'Founded in 2012 in Qingdao, China, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts who believed in making professional-grade inflatable watercraft accessible worldwide.'
+  tagline: Ang Aming Team
+  title: 'Ang mga Tao sa Likod ng OLagoon<br />— Engineering Freedom sa Tubig'
+  subtitle: 'Itinatag noong 2012 sa Qingdao, Tsina, itinayo ang OLagoon ng mga marine engineer, material scientist, at mahihilig sa water sports na naniniwala na gawing abot-kaya sa buong mundo ang professional-grade na inflatable watercraft.'
   image:
     src: /images/team-all.webp
-    alt: OLagoon full team photo — engineering, production, and leadership
+    alt: Kumpletong larawan ng team ng OLagoon — engineering, produksyon, at pamumuno
 founding:
-  tagline: Our Founding
-  title: 'From a Coastal Workshop<br />to a 12,000 m² Facility'
-  subtitle: 'OLagoon was founded by a team of marine engineers with decades of combined experience in inflatable pools design, PVC fabrication, and global marine equipment manufacturing.'
+  tagline: Aming Pagsisimula
+  title: 'Mula sa isang Workshop sa Tabing-dagat<br />Patas sa isang Pasilidad na 12,000 m²'
+  subtitle: 'Itinatag ang OLagoon ng isang team ng mga marine engineer na may pinagsamang mga dekada ng karanasan sa disenyo ng inflatable pool, PVC fabrication, at pang-global na pagmamanupaktura ng kagamitang pandagat.'
   items:
-    - title: 'Founded: 2012'
-      description: 'Established in Qingdao, China — a major maritime hub with deep shipbuilding heritage.'
+    - title: 'Itinatag: 2012'
+      description: 'Natatag sa Qingdao, Tsina — isang pangunahing maritime hub na may malalim na mana sa paggawa ng barko.'
       icon: tabler:calendar
-    - title: '200+ Employees'
-      description: 'Including 50+ R&D engineers, quality control specialists, and production technicians.'
+    - title: '200+ Empleyado'
+      description: 'Kabilang ang 50+ R&D engineer, espesyalista sa kontrol ng kalidad, at technician sa produksyon.'
       icon: tabler:users
-    - title: '12,000 m² Facility'
-      description: 'Dedicated manufacturing plant with 6 production lines for inflatable pools.'
+    - title: 'Pasilidad na 12,000 m²'
+      description: 'Nakalaang planta ng pagmamanupaktura na may 6 linya ng produksyon para sa mga inflatable pool.'
       icon: tabler:building-factory
-    - title: '50+ Countries Served'
-      description: 'Exporting to Europe, Americas, Middle East, Asia-Pacific, and Africa.'
+    - title: '50+ Bansang Pinaglilingkuran'
+      description: 'Nag-eexport sa Europa, Americas, Middle East, Asia-Pacific, at Africa.'
       icon: tabler:globe
 leadership:
-  tagline: Leadership
-  title: 'Management & Engineering Leadership'
-  subtitle: 'Our leadership team brings together deep expertise in inflatable pool engineering, international trade, and quality management.'
+  tagline: Pamumuno
+  title: 'Pamumuno sa Pamamahala at Engineering'
+  subtitle: 'Pinagsasama ng aming leadership team ang malalim na kaalaman sa engineering ng inflatable pool, international trade, at pamamahala ng kalidad.'
   columns: 3
   items:
-    - title: 'Founder & CEO'
+    - title: 'Founder at CEO'
       name: 'Toby Liu'
-      description: '15+ years in marine manufacturing. Previously led R&D at a major Chinese inflatable products manufacturer. Holds multiple patents in inflatable pools design.'
+      description: '15+ taon sa pagmamanupaktura pang-dagat. Dati ay namuno sa R&D sa isang pangunahing tagagawa ng inflatable na produkto sa Tsina. May hawak na maraming patent sa disenyo ng inflatable pool.'
       icon: tabler:crown
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-toby-liu-team.webp
-    - title: 'Chief Engineer'
+    - title: 'Punong Engineer'
       name: 'Zhang Wei'
-      description: '20+ years in PVC fabrication and drop-stitch design. Former technical director at a European inflatable products brand.'
+      description: '20+ taon sa PVC fabrication at disenyo ng drop-stitch. Dating technical director sa isang European brand ng inflatable na produkto.'
       icon: tabler:engine
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Head of R&D'
+    - title: 'Pangulo ng R&D'
       name: 'Chen Ming'
-      description: 'PhD in Materials Science. Specializes in drop-stitch technology and high-frequency welding processes. 10+ years in textile composites.'
+      description: 'PhD sa Materials Science. Espesyalista sa drop-stitch technology at proseso ng high-frequency welding. 10+ taon sa textile composites.'
       icon: tabler:flask
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Production Director'
+    - title: 'Director ng Produksyon'
       name: 'Liu Qiang'
-      description: '18+ years in lean manufacturing and production line optimization. Six Sigma Black Belt. Implemented ISO 9001 quality systems.'
+      description: '18+ taon sa lean manufacturing at pag-optimize ng linya ng produksyon. Six Sigma Black Belt. Nagpatupad ng mga quality system na ISO 9001.'
       icon: tabler:settings
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Quality Manager'
+    - title: 'Manager ng Kalidad'
       name: 'Wang Fang'
-      description: '12+ years in marine quality control. Certified CE and ISO auditor. Oversees testing for every production batch.'
+      description: '12+ taon sa kontrol ng kalidad pang-dagat. Certified na CE at ISO auditor. Namamahala sa pagsubok ng bawat production batch.'
       icon: tabler:shield-check
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Sales & Operations Director'
+    - title: 'Director ng Sales at Operations'
       name: 'Helen Lee'
-      description: '15+ years in international B2B trade. Managed co-brand and distribution partnerships across 30+ countries. Fluent in 4 languages.'
+      description: '15+ taon sa international B2B trade. Namahala sa mga co-brand at distribution partnership sa 30+ bansa. Marunong sa 4 na wika.'
       icon: tabler:briefcase
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-helen-contact-sales.webp
 philosophy:
-  tagline: Design Philosophy
-  title: 'Engineering-Led Design<br />— Every Detail Matters'
-  subtitle: 'Our engineering philosophy centers on three principles that guide every product we build.'
+  tagline: Pilosopiya sa Disenyo
+  title: 'Disenyong Pinangungunahan ng Engineering<br />— Bawat Detalye ay Mahalaga'
+  subtitle: 'Nakatuon ang aming pilosopiya sa engineering sa tatlong prinsipyong gumagabay sa bawat produktong ginagawa namin.'
   list:
-    - 'Reliability First: Every OLagoon product is tested to withstand real-world conditions — from cold-climate installations to tropical resort rentals. We over-engineer where it matters most.'
-    - 'Manufacturing Precision: Our facilities use CNC cutting, high-frequency welding, and automated pressure testing. Every seam, every valve, every fitting meets documented specifications.'
-    - 'Continuous Innovation: Our R&D team evaluates new materials, production methods, and design improvements continuously. We do not wait for problems — we anticipate them.'
+    - 'Kaalalahan ang Una: Bawat produktong OLagoon ay sinusubok upang makayanan ang mga tunay na kondisyon — mula sa mga instalasyon sa malamig na klima hanggang sa mga rental sa tropical resort. Lagpas-lagpas naming ina-engineer kung saan ito pinakamahalaga.'
+    - 'Precision sa Pagmamanupaktura: Gumagamit ang aming mga pasilidad ng CNC cutting, high-frequency welding, at automated na pressure testing. Bawat tahi, bawat balbula, bawat fitting ay sumusunod sa nakasulat na espesipikasyon.'
+    - 'Tuloy-tuloy na Inobasyon: Patuloy na sinusuri ng aming R&D team ang mga bagong materyal, paraan ng produksyon, at pagpapabuti sa disenyo. Hindi namin hinihintay ang mga problema — inaanticipate namin ang mga ito.'
 cta:
-  title: 'Want to discuss a project with our team?'
-  subtitle: 'Our engineers are ready to advise on product selection, customization, and co-branded collections.'
+  title: 'Gustong pag-usapan ang isang proyekto kasama ang aming team?'
+  subtitle: 'Handa na ang aming mga engineer na magpayo tungkol sa pagpili ng produkto, customization, at mga co-branded na koleksyon.'
   actions:
     - variant: primary
-      text: Contact our team
+      text: Makipag-ugnayan sa aming team
       href: /contact/
-    - text: View our products
+    - text: Tingnan ang aming mga produkto
       href: /products/

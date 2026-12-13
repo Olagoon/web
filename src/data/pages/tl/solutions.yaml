@@ -1,63 +1,63 @@
 meta:
-  title: 'Business Solutions — A Pool Program for Every Business | {SITE}'
-  description: 'OLagoon business solutions: drop-stitch pool programs for resorts, swim schools, rentals, retail, distribution, and private labels. Professional inflatable pool manufacturer for B2B.'
+  title: 'Mga Solusyong Pang-negosyo — Isang Programa ng Pool para sa Bawat Negosyo | {SITE}'
+  description: 'Mga solusyong pang-negosyo ng OLagoon: mga programa ng drop-stitch pool para sa mga resort, paaralan ng paglalangoy, rental, retail, distribusyon, at mga private label. Propesyonal na tagagawa ng inflatable pool para sa B2B.'
   keywords:
-    - 'pool business solutions'
-    - 'inflatable pool supplier'
-    - 'commercial inflatable pools'
-    - 'inflatable pool manufacturer'
+    - 'mga solusyong pang-negosyo ng pool'
+    - 'tagapagtustos ng inflatable pool'
+    - 'mga komersyal na inflatable pool'
+    - 'tagagawa ng inflatable pool'
 hero:
-  tagline: Business Solutions
-  title: 'Pool Solutions<br />For Every Business'
-  subtitle: 'From resorts to retail, rental operators to global distributors — OLagoon provides complete drop-stitch pool programs tailored to your business model.'
+  tagline: Mga Solusyong Pang-negosyo
+  title: 'Mga Solusyon ng Pool<br />para sa Bawat Negosyo'
+  subtitle: 'Mula resort hanggang retail, operator ng rental hanggang pang-global na distributor — nagbibigay ang OLagoon ng kumpletong mga programa ng drop-stitch pool na iniakma sa iyong modelo ng negosyo.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools for business and professional applications
+    alt: Mga pool ng OLagoon para sa negosyo at propesyonal na aplikasyon
 stats:
-  title: OLagoon at a Glance
+  title: Ang OLagoon sa Isang Tingin
   stats:
-    - title: Years Experience
-      amount: Since 2012
-    - title: Custom Solutions
+    - title: Taon ng Karanasan
+      amount: Mula pa noong 2012
+    - title: Mga Custom na Solusyon
       amount: 100+
-    - title: Markets Served
+    - title: Mga Merkadong Pinaglilingkuran
       amount: '50+'
-    - title: Pools Delivered
+    - title: Mga Pool na Naihatid
       amount: 15,000+
 features3_solutions:
-  tagline: Solutions By Business Type
-  title: 'Purpose-Built Pools<br />For Your Business'
+  tagline: Mga Solusyon ayon sa Uri ng Negosyo
+  title: 'Mga Pool na Layuning-Binuo<br />para sa Iyong Negosyo'
   isBeforeContent: false
   columns: 2
   items:
-    - title: Resorts & Hotels
-      description: 'Complete resort pool programs for hospitality properties — durable drop-stitch pools, custom branding, and staff training support.'
+    - title: Mga Resort at Hotel
+      description: 'Kumpletong mga programa ng resort pool para sa mga pasilidad ng hospitality — matitibay na drop-stitch pool, custom na branding, at suporta sa pagsasanay ng kawani.'
       icon: tabler:building
       link: /solutions/resorts-hotels/
-    - title: Swim Schools & Clubs
-      description: 'Shallow, controllable water for lessons and training — commercial-grade pools with supervised-program pricing.'
+    - title: Mga Paaralan at Klab ng Paglalangoy
+      description: 'Mababaw at makokontrol na tubig para sa mga aralin at pagsasanay — mga komersyal-grade na pool na may presyo para sa superbisadong programa.'
       icon: tabler:users
       link: /solutions/swim-school-pool-program/
-    - title: Rental & Events Operators
-      description: 'High-rotation pools engineered for repeated rentals. UV-resistant, quick-dry, compact — designed for the rental grind.'
+    - title: Mga Operator ng Rental at Evento
+      description: 'Mga pool na high-rotation na ininyenyerong mabuti para sa paulit-ulit na rental. Lumalaban sa UV, mabilis matuyo, compact — dinisenyo para sa hirap ng rental.'
       icon: tabler:currency-dollar
       link: /solutions/rental-operators/
-    - title: Retail Partners
-      description: 'Sell the fastest-growing inflatable pool brand in your market. Full product line, marketing materials, dropshipping, and competitive margins.'
+    - title: Mga Kapartner sa Retail
+      description: 'Ibenta ang pinakamabilis na lumalagong tatak ng inflatable pool sa iyong merkado. Buong linya ng produkto, mga materyal sa marketing, dropshipping, at mapagkumpitensyang margin.'
       icon: tabler:shopping-cart
       link: /solutions/retail-partners/
-    - title: Distributors
-      description: 'Exclusive territories, complete product portfolio, dedicated account management. Join our global distribution network in 50+ countries.'
+    - title: Mga Distributor
+      description: 'Mga eksklusibong teritoryo, kumpletong portfolio ng produkto, nakalaang pamamahala ng account. Sumali sa aming pang-global na network ng distribusyon sa 50+ bansa.'
       icon: tabler:world
       link: /solutions/distributors/
-    - title: Build Your Own Brand
-      description: 'End-to-end OEM/ODM pool manufacturing — design, prototyping, mass production, and logistics. Launch your brand with OLagoon.'
+    - title: Bumuo ng Sariling Mong Tatak
+      description: 'End-to-end na pagmamanupakturang OEM/ODM ng pool — disenyo, prototyping, malaking produksyon, at logistik. Ilunsad ang iyong tatak kasama ang OLagoon.'
       icon: tabler:package
       link: /solutions/build-your-own-brand/
 cta:
-  title: 'Not sure which solution fits your needs?'
-  subtitle: 'Describe your application to our team and we will recommend the right configuration.'
+  title: 'Hindi sigurado kung aling solusyon ang angkop sa iyong pangangailangan?'
+  subtitle: 'Ilarawan ang iyong aplikasyon sa aming team at irerekomenda namin ang tamang konpigurasyon.'
   actions:
     - variant: primary
-      text: Get a recommendation
+      text: Humingi ng rekomendasyon
       href: /contact/

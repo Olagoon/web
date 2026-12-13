@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'Tagapagtustos ng Kagamitang Rental Pool at mga Solusyon sa Fleet | {SITE}'
+  description: 'Tagapagtustos ng kagamitang rental pool para sa mga operator ng party at event rental. Mga komersyal na high-rotation na drop-stitch pool na ininyenyerong para sa paulit-ulit na rental — UV-resistant na PVC, pinalakas na mga tahi, mabilis-matuyong ibabaw. Palakihin ang iyong negosyong rental kasama ang OLagoon.'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: Mga Operator ng Rental
+  title: 'Palakihin ang Iyong Negosyong Rental<br />nang may Kumpiyansa'
+  subtitle: 'Tagapagtustos ng kagamitang rental pool para sa mga operator ng party at event rental. Mga high-rotation na pool na ininyenyerong para sa weekend-linggo-linggong rental, buong season. Ang iyong kalendaryo ay hindi kailanman natutulog.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: Fleet ng mga pool ng OLagoon na handa na para sa weekend booking
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: Binuo para sa Hirap ng Rental
+  subtitle: 'Bawat pool ay ininyenyerong para sa 500+ siklo ng rental na may minimal na pagpapanatili.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: '500+ Siklo ng Rental'
+      description: 'Mga balbula at tahi ay sinusubok sa siklo lampas sa 500 pag-setup, pagbaba, at pag-ikot muli.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'Telang UV-Resistant'
+      description: 'Walang kumukupas o bumabagsak kahit matapos ang buong season ng panlabas na gamit.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Core na Drop-Stitch 2.0'
+      description: '16,000 thread/m² — matitigas na dingding sa 5-6 PSI, mas matibay nang malayo kaysa mga ordinaryong inflatable.'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Mabilis-Matuyong Ibabaw'
+      description: 'Mga pool na pinupunasan at ikinikilos muli para sa susunod na booking sa ilalim ng 30 minuto.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Compact na Pag-iimbak'
+      description: 'Mga pool na natitiklop papasok sa storage bag — isang kumpletong rental fleet ay kasya sa isang cargo van.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Mga Sukat na May Kulay'
+      description: 'Agad nakukuha ng kawani ang tamang pool sa mga sukat na may code ng kulay.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: Mga Metrik ng Operasyon
   stats:
-    - title: Pool Setup
+    - title: Pag-setup ng Pool
       amount: '< 30 min'
-    - title: Daily Care
+    - title: Pang-araw-araw na Pag-aalaga
       amount: '~15 min'
-    - title: Parts Dispatch
+    - title: Pagpapadala ng mga Piyesa
       amount: '48h'
-    - title: Defect Rate
+    - title: Rate ng Depekto
       amount: '< 0.5%'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: Gabay sa Pagsukat ng Fleet
+  subtitle: 'Tantyahin ang laki ng fleet at potensyal na kita ng iyong operasyong rental.'
   tiers:
-    - label: Starter Fleet
+    - label: Simulang Fleet
       pools: '2-3'
       revenue: '$25K-$45K/yr'
-    - label: Growing Operation
+    - label: Lumalagong Operasyon
       pools: '4-6'
       revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
+    - label: Operasyong Multi-Crew
       pools: '8-12'
       revenue: '$90K-$150K/yr'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Handa nang palakihin ang iyong negosyong rental?'
+  subtitle: 'Kumuha ng presyo ng rental o ihambing ang mga modelo ng pool para sa iyong operasyon.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Kumuha ng Presyo ng Rental'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Ihambing ang mga Modelo ng Pool'
       href: '/compare/'
       variant: 'secondary'

@@ -1,117 +1,123 @@
 meta:
-  title: 'Country Partners — One Country, One Official OLagoon Distributor | {SITE}'
-  description: 'Apply to become the official OLagoon distributor for your country. One authorized partner per market, territory protection, direct-factory margins, annual rebates, and a 10-module country partner support program for global pool distributors.'
+  title: 'Mga Country Partner — Isang Bansa, Isang Opisyal na Distributor ng OLagoon | {SITE}'
+  description: 'Mag-apply upang maging opisyal na distributor ng OLagoon sa iyong bansa. Isang awtorisadong partner bawat merkado, proteksyon ng teritoryo, margin direkta mula sa pabrika, taunang rebate, at 10-modul na programa ng suporta sa country partner para sa mga pandaigdigang distributor ng pool.'
   keywords:
-    - 'country partnership program'
-    - 'become a distributor'
-    - 'pool distributorship'
-    - 'one country one distributor'
-    - 'inflatable pool distributor'
-    - 'pool distribution'
-    - 'country partnership application'
+    - 'programa ng country partnership'
+    - 'maging isang distributor'
+    - 'distributorship ng pool'
+    - 'isang bansa isang distributor'
+    - 'distributor ng inflatable pool'
+    - 'distribusyon ng pool'
+    - 'aplikasyon sa country partnership'
 hero:
-  tagline: 'Country Partnership'
-  title: 'One Country.<br />One Official OLagoon Distributor.'
-  subtitle: 'OLagoon appoints a single authorized country distributor for each approved market. Exclusive territory, dealer pricing with annual rebates, and a full distributor support program — in exchange for a signed agreement and a real commitment to build the market.'
+  tagline: 'Partnership ng Bansa'
+  title: 'Isang Bansa.<br />Isang Opisyal na Distributor ng OLagoon.'
+  subtitle: 'Nagtatalaga ang OLagoon ng iisang awtorisadong country distributor para sa bawat aprubadong merkado. Eksklusibong teritoryo, presyo ng dealer na may taunang rebate, at kumpletong programa ng suporta sa distributor — kapalit ng napirmahang kasunduan at tunay na pangako na buuin ang merkado.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Mag-apply para sa Country Partnership'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Find Your Local Distributor'
+    - text: 'Hanapin ang Iyong Lokal na Distributor'
       href: /distributor-program/
       variant: secondary
-    - text: 'Request Dealer Price List'
+    - text: 'Humingi ng Listahan ng Presyo ng Dealer'
       href: /contact/?subject=Dealer Price List
       variant: secondary
 stats:
   - value: '1'
-    label: 'Official distributor per country or region'
+    label: 'Opisyal na distributor bawat bansa o rehiyon'
   - value: '100–300'
-    label: 'Minimum first order (Country / Regional)'
+    label: 'Minimum unang order (Country / Regional)'
   - value: '50+'
-    label: 'Countries served globally'
+    label: 'Mga bansang pinaglilingkuran sa buong mundo'
   - value: '12–16'
-    label: 'Weeks standard lead time (FOB Qingdao)'
+    label: 'Linggong standard na lead time (FOB Qingdao)'
 features:
-  title: 'Why Partner With OLagoon'
-  subtitle: 'A one-country-one-distributor model with the support structure to make the territory pay. Exclusivity is earned and maintained — not a permanent right.'
+  title: 'Bakit Makipag-partner sa OLagoon'
+  subtitle: 'Modelong isang-bansa-isang-distributor na may estruktura ng suporta upang kumita ang teritoryo. Kinita at pinananatili ang eksklusibidad — hindi itong permanente ring karapatan.'
   columns: 3
   items:
-    - title: 'Territory Exclusivity'
-      description: 'One authorized distributor per country or region. No parallel imports, no internal competition. Your investment builds your own moat.'
+    - title: 'Eksklusibidad ng Teritoryo'
+      description: 'Isang awtorisadong distributor bawat bansa o rehiyon. Walang kalahok na import, walang panloob na kompetisyon. Ang iyong pamumuhunan ay bumubuo ng iyong sariling moat.'
       icon: 'tabler:shield-check'
-    - title: 'Channel Conflict Protection'
-      description: 'Direct orders from your region are routed through you, and pricing protects your margin. OLagoon does not sell around its country partners.'
+    - title: 'Proteksyon laban sa Channel Conflict'
+      description: 'Ang mga direktang order mula sa iyong rehiyon ay dumadaan sa iyo, at ang pagpepresyo ay nagpoprotekta sa iyong margin. Hindi nagbebenta ang OLagoon sa paligid ng mga country partner nito.'
       icon: 'tabler:users'
-    - title: 'Direct-Factory Margins & Rebates'
-      description: 'Dealer price list with rebates on committed volumes. No middlemen. FOB Qingdao shipping with full export documentation.'
+    - title: 'Margin Direkta mula sa Pabrika at Rebate'
+      description: 'Listahan ng presyo ng dealer na may rebate sa ipinangakong dami. Walang middleman. Pagpapadala na FOB Qingdao na may kumpletong dokumentasyon ng export.'
       icon: 'tabler:coins'
-    - title: '10-Module Partner Support Program'
-      description: 'Onboarding, go-to-market, training, marketing and joint market funding, spare parts and after-sales, warranty, ordering tools, and a partner portal — covered in your Distribution Agreement.'
+    - title: '10-Modul na Programa ng Suporta sa Partner'
+      description: 'Onboarding, go-to-market, pagsasanay, marketing at pinagsamang pondo sa merkado, mga piyesa at after-sales, garantiya, mga tool sa pag-order, at partner portal — nakasama sa iyong Distribution Agreement.'
       icon: 'tabler:rocket'
-    - title: 'Marketing & Joint Market Funds'
-      description: 'Localized campaign assets, dealer POS materials, event kits, digital content in multiple languages, and co-marketing support for launch seasons.'
+    - title: 'Marketing at Pinagsamang Pondo sa Merkado'
+      description: 'Mga asset ng kampanyang lokalizado, materyales na POS ng dealer, kit para sa event, digital na nilalaman sa maraming wika, at suporta sa co-marketing para sa mga season ng paglulunsad.'
       icon: 'tabler:mood-smile'
-    - title: 'Product, Sales & Technical Training'
-      description: 'Structured onboarding sessions on product, sales, and technical knowledge, with updated materials as the range evolves.'
+    - title: 'Pagsasanay sa Produkto, Benta at Teknikal'
+      description: 'May estrukturang sesyon ng onboarding tungkol sa produkto, benta, at teknikal na kaalaman, na may na-update na mga materyales habang lumalawak ang linya.'
       icon: 'tabler:presentation'
-    - title: 'Spare Parts & After-Sales Support'
-      description: 'Spare parts supply, warranty registration and claims handling, and product datasheets and manuals for your local service team.'
+    - title: 'Mga Piyesa at Suporta sa After-Sales'
+      description: 'Suplay ng mga piyesa, pagrehistro ng garantiya at paghawak ng claim, at mga datasheet at manual ng produkto para sa iyong lokal na service team.'
       icon: 'tabler:settings'
-    - title: 'Dedicated Account Manager & Partner Portal'
-      description: 'A personal distributor manager plus access to price lists, order status, and marketing resources through the OLagoon partner portal.'
+    - title: 'Nakalaang Account Manager at Partner Portal'
+      description: 'Isang personal na manager ng distributor plus access sa mga listahan ng presyo, status ng order, at mga sanggunian ng marketing sa pamamagitan ng partner portal ng OLagoon.'
       icon: 'tabler:user-check'
 table:
-  title: 'Partnership Tiers, MOQ & Order Terms'
-  subtitle: 'Choose the tier that matches your market potential. All prices in USD, FOB Qingdao.'
-  caption: 'Sample and trial orders (5–30 units) carry no territorial protection. Country exclusivity applies only to signed Country / Regional Distributor agreements — it is maintained by first-order completion, annual purchase targets, local stock, after-sales capability, and continued market investment, and is not a permanent or perpetual right.'
+  title: 'Mga Antas ng Partnership, MOQ at mga Tuntunin ng Order'
+  subtitle: 'Piliin ang antas na tumutugma sa potensyal ng iyong merkado. Lahat ng presyo sa USD, FOB Qingdao.'
+  caption: 'Ang mga order ng sample at trial (5–30 unit) ay walang proteksyon ng teritoryo. Ang eksklusibidad sa bansa ay naaangkop lamang sa napirmahang kasunduan ng Country / Regional Distributor — ito ay pinananatili sa pamamagitan ng pagkumpleto ng unang order, taunang target ng pagbili, lokal na stock, kakayahang after-sales, at tuloy-tuloy na pamumuhunan sa merkado, at hindi itong permanente o walang-hanggang karapatan.'
   head:
-    - Program Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Antas ng Programa
+    - Minimum Order (unit)
+    - Lead Time ng Produksyon
+    - Pagbabayad
   rows:
-    - [Sample / Product Evaluation, 5–10, 15–20 working days, 100% prepaid]
-    - [Trial Order, 10–30, 15–20 working days, 100% prepaid]
-    - [Authorized Dealer, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Country / Regional Distributor, 100–300, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [Custom & Private Label (standard), 50+, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Deep Custom (new molds, packaging), 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
-    - [Full Product Line Rights, '300–1,000', 10–14 weeks, 30% deposit / 70% before shipment]
+    - [Sample / Pagsusuri ng Produkto, 5–10, 15–20 working day, 100% paunang bayad]
+    - [Trial na Order, 10–30, 15–20 working day, 100% paunang bayad]
+    - [Awtorisadong Dealer, 30–50, 12–16 linggo, 30% deposito / 70% bago ang pagpapadala]
+    - [Distributor ng Bansa / Rehiyon, 100–300, 10–14 na linggo, 30% deposito / 70% bago ang pagpapadala]
+    - [Custom at Private Label (standard), 50+, 12–16 linggo, 30% deposito / 70% bago ang pagpapadala]
+    - [
+        Malalimang Custom (bagong molde,
+        pagpakete),
+        200+,
+        12–16 na linggo + 15–20 araw na tooling,
+        30% deposito / 70% bago ang pagpapadala,
+      ]
+    - [Buong Karapatan sa Linya ng Produkto, '300–1,000', 10–14 na linggo, 30% deposito / 70% bago ang pagpapadala]
 faqs:
-  title: 'Country Partnership — FAQ'
-  subtitle: 'The questions serious country partners ask before applying.'
+  title: 'Partnership ng Bansa — mga FAQ'
+  subtitle: 'Mga tanong ng mga seryosong country partner bago mag-apply.'
   items:
-    - title: 'What does one-country-one-distributor really mean?'
-      description: 'OLagoon appoints a single authorized distributor with exclusive rights for a defined territory. We do not sell from our global or regional channels into a protected country. Your territory ownership holds for as long as the Distribution Agreement is met.'
-    - title: 'Is the territory exclusive forever?'
-      description: 'No. Exclusivity is conditional, not perpetual. It is maintained through a signed Distribution Agreement, completion of your first order, annual purchase targets, local stock, after-sales capability, and continued market investment. If these are not met, the territory can be renegotiated or reassigned.'
-    - title: 'What is the minimum first order?'
-      description: 'Country and regional distributors start at 100–300 units; authorized dealers at 30–50 units; trial orders from 10–30 units let you validate the market first (trial and sample orders carry no territory protection). Custom and private-label programs follow separate MOQs listed in the tiers above.'
-    - title: 'What support is included in the 10-module support program?'
-      description: 'Tiers and qualification, territory protection, MOQ / pricing / annual rebates, inventory and order execution, marketing assets and joint market funds, product / sales / technical training, spare parts and after-sales, warranty registration, the partner portal, and product datasheets, marketing asset library, annual rebate schedule, and shipping and packing lists.'
-    - title: 'How does OLagoon protect me from channel conflict?'
-      description: 'Each territory has exactly one authorized distributor. Inquiries and direct orders from your region are routed through you, website forms are forwarded toward the local partner where one exists, and the global team only escalates when a partner does not respond.'
-    - title: 'What are the shipping and payment terms?'
-      description: 'Orders ship FOB Qingdao with full export documentation. Production orders are 30% deposit with 70% before shipment; trial and sample orders are prepaid. Production runs take 12–16 weeks at 50–100 units, 10–14 weeks at 300–1,000 units, and 8–12 weeks above 1,000 units; sample runs ship in 15–20 working days.'
-    - title: 'How do I apply?'
-      description: 'Send your application via the contact form with market details. We review market fit, retail presence, and logistics capability, then respond within 3 business days with next steps and a sample Distribution Agreement.'
+    - title: 'Ano talaga ang ibig sabihin ng isang-bansa-isang-distributor?'
+      description: 'Nagtatalaga ang OLagoon ng iisang awtorisadong distributor na may eksklusibong karapatan para sa isang natukoy na teritoryo. Hindi kami nagbebenta mula sa aming global o rehiyonal na channel papasok sa isang protektadong bansa. Ang iyong pagmamay-ari ng teritoryo ay may bisa habang natutugunan ang Distribution Agreement.'
+    - title: 'Eksklusibo ba ang teritoryo magpakailanman?'
+      description: 'Hindi. May kondisyon ang eksklusibidad, hindi walang-hanggan. Ito ay pinananatili sa pamamagitan ng napirmahang Distribution Agreement, pagkumpleto ng iyong unang order, taunang target ng pagbili, lokal na stock, kakayahang after-sales, at tuloy-tuloy na pamumuhunan sa merkado. Kung hindi natutugunan ang mga ito, maaaring ipagkasundo muli o ilipat ang teritoryo.'
+    - title: 'Ano ang minimum unang order?'
+      description: 'Nagsisimula ang mga country at regional distributor sa 100–300 unit; ang mga awtorisadong dealer sa 30–50 unit; ang mga trial order mula 10–30 unit ay nagpapahintulot sa iyo na i-validate muna ang merkado (walang proteksyon ng teritoryo ang mga trial at sample order). Ang mga programang custom at private-label ay sumusunod sa hiwalay na MOQ na nakalista sa mga antas sa itaas.'
+    - title: 'Anong suporta ang kasama sa 10-modul na programa ng suporta?'
+      description: 'Mga antas at kwalipikasyon, proteksyon ng teritoryo, MOQ / pagpepresyo / taunang rebate, imbentaryo at pagpapatupad ng order, mga asset ng marketing at pinagsamang pondo sa merkado, pagsasanay sa produkto / benta / teknikal, mga piyesa at after-sales, pagrehistro ng garantiya, partner portal, at mga datasheet ng produkto, aklatan ng asset ng marketing, iskedyul ng taunang rebate, at mga listahan ng pagpapadala at pagpakete.'
+    - title: 'Paano ako pinoprotektahan ng OLagoon laban sa channel conflict?'
+      description: 'May eksaktong isang awtorisadong distributor ang bawat teritoryo. Ang mga inquiry at direktang order mula sa iyong rehiyon ay dumadaan sa iyo, ipinapasa ang mga form sa website papunta sa lokal na partner kung saan mayroon nito, at ang global team ay umaakyat lamang kapag hindi tumutugon ang isang partner.'
+    - title: 'Ano ang mga tuntunin sa pagpapadala at pagbabayad?'
+      description: 'Ang mga order ay ipinapadala nang FOB Qingdao na may kumpletong dokumentasyon ng export. Ang mga production order ay 30% deposito na may 70% bago ang pagpapadala; paunang bayad ang mga trial at sample order. Tagal ng production run na 12–16 linggo sa 50–100 unit, 10–14 na linggo sa 300–1,000 unit, at 8–12 linggo lampas sa 1,000 unit; ang mga sample run ay naipapadala sa loob ng 15–20 working day.'
+    - title: 'Paano ako mag-aaplay?'
+      description: 'Ipadala ang iyong aplikasyon sa pamamagitan ng contact form na may mga detalye ng merkado. Sinusuri namin ang angkop sa merkado, presensya sa retail, at kakayahang logistics, pagkatapos tumutugon sa loob ng 3 business day na may susunod na hakbang at halimbawa ng Distribution Agreement.'
 cta:
-  title: 'Own your market.'
-  subtitle: 'Apply for the OLagoon Country Partnership and get a response within 3 business days.'
+  title: 'Pagmay-ari ng iyong merkado.'
+  subtitle: 'Mag-apply para sa OLagoon Country Partnership at makakatanggap ng tugon sa loob ng 3 business day.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Mag-apply para sa Country Partnership'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Download the Program Overview'
+    - text: 'I-download ang Pangkalahatang-tanaw ng Programa'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Partner With'
-  sentence: 'OLagoon partners with established outdoor, garden, and leisure distributors who serve retail chains, rental operators, swim schools, resorts, and residential buyers with premium drop-stitch inflatable pools — and who commit to building the OLagoon brand in their country.'
+  tagline: 'Sino ang Aming Kinakasama'
+  sentence: 'Nakikipagtulungan ang OLagoon sa mga matatag na distributor ng outdoor, hardin, at leisure na naglilingkod sa mga retail chain, operator ng rental, swim school, resort, at mamimiling residential na may mga premium na drop-stitch inflatable pool — at nakakompromiso na buuin ang tatak na OLagoon sa kanilang bansa.'
   audiences:
-    - 'Pool & Outdoor Leisure Distributors'
-    - 'Outdoor & Sports Retail'
-    - 'Rental & Resort Operators'
-    - 'Swim & Aquatic Schools'
-    - 'Backyard Leisure Communities'
+    - 'Mga Distributor ng Pool at Outdoor Leisure'
+    - 'Retail ng Outdoor at Sports'
+    - 'Mga Operator ng Rental at Resort'
+    - 'Mga Swim at Aquatic School'
+    - 'Mga Komunidad ng Backyard Leisure'

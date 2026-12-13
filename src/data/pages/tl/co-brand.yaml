@@ -1,105 +1,110 @@
 meta:
-  title: 'Co-Brand With OLagoon — Limited Co-Branded Pool Collections | {SITE}'
-  description: 'OLagoon creates limited co-branded inflatable pool collections with qualified clubs, resorts, events, communities, and country partners. Co-branded products remain OLagoon products — designed, engineered, and backed by the OLagoon brand.'
+  title: 'Co-Brand Kasama ang OLagoon — Limitadong mga Koleksyong Co-Branded na Pool | {SITE}'
+  description: 'Bumubuo ang OLagoon ng limitadong mga koleksyon ng co-branded na inflatable pool kasama ang mga kwalipikadong kapisanan, resort, event, komunidad, at country partner. Ang mga produktong co-branded ay nananatiling produkto ng OLagoon — idinisenyo, in-engineer, at sinusuportahan ng tatak na OLagoon.'
   keywords:
-    - 'co-brand inflatable pools'
-    - 'pool co-branded collection'
-    - 'inflatable pool partnership'
-    - 'pool for clubs and resorts'
-    - 'pool brand collaboration'
-    - 'OLagoon co-branding'
+    - 'co-brand na inflatable pool'
+    - 'co-branded na koleksyon ng pool'
+    - 'partnership ng inflatable pool'
+    - 'pool para sa mga kapisanan at resort'
+    - 'kolaborasyon ng pool brand'
+    - 'co-branding ng OLagoon'
 hero:
-  tagline: 'Co-Brand With OLagoon'
-  title: 'Create a<br />Co-Branded Collection'
-  subtitle: 'OLagoon is a global inflatable pool brand building exclusive country partnerships and limited co-branded collections with qualified pool and leisure businesses. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand.'
+  tagline: 'Co-Brand Kasama ang OLagoon'
+  title: 'Gumawa ng<br />Co-Branded na Koleksyon'
+  subtitle: 'Ang OLagoon ay isang global na tatak ng inflatable pool na nagtatayo ng mga eksklusibong country partnership at limitadong mga koleksyong co-branded kasama ang mga kwalipikadong negosyong pool at leisure. Ang mga produktong co-branded ay nananatiling produkto ng OLagoon — idinisenyo, in-engineer, sinusuri sa kalidad, at sinusuportahan ng tatak na OLagoon.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Magsimula ng Co-Brand Project'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Request the Co-Brand Pack'
+    - text: 'Humingi ng Co-Brand Pack'
       href: /contact/?subject=Co-Brand Pack
       variant: secondary
-    - text: 'Explore the Country Partnership'
+    - text: 'Tuklasin ang Country Partnership'
       href: /distributor-program/
       variant: secondary
 stats:
   - value: '1'
-    label: 'Country call / market for each distributor'
+    label: 'Isang country call / merkado para sa bawat distributor'
   - value: '50+'
-    label: 'Countries served with partners'
+    label: 'Mga bansang pinaglilingkuran kasama ang mga partner'
   - value: '12–15'
-    label: 'PSI drop-stitch rigidity, collection standard'
+    label: 'Tigas ng drop-stitch sa PSI, pamantayan ng koleksyon'
   - value: '100%'
-    label: 'Pressure-tested unit by unit before shipping'
+    label: 'Sinusuri sa presyon bawat unit bago ipadala'
 features:
-  title: 'What Co-Branding Means at OLagoon'
-  subtitle: 'Co-branding is our design-partnership program — built around the OLagoon brand, territory protection, and limited collections, not unbranded production.'
+  title: 'Ano ang Ibig Sabihin ng Co-Branding sa OLagoon'
+  subtitle: 'Ang co-branding ay aming programa ng design-partnership — nakatuon sa tatak na OLagoon, proteksyon ng teritoryo, at mga limitadong koleksyon, hindi sa hindi-binrandang produksyon.'
   columns: 3
   items:
-    - title: 'OLagoon Products Stay OLagoon Products'
-      description: 'A co-branded collection is a limited edition of OLagoon pools with your identity woven in. It is never unbranded, never a third-party brand, and never an open private-label program.'
+    - title: 'Ang mga Produkto ng OLagoon ay Nananatiling Produkto ng OLagoon'
+      description: 'Ang co-branded na koleksyon ay isang limitadong edisyon ng mga pool ng OLagoon na may hinabi mong identidad. Hindi ito kailanman walang brand, hindi kailanman third-party na brand, at hindi kailanman bukas na private-label na programa.'
       icon: 'tabler:trademark'
-    - title: 'Designed With You'
-      description: 'Your colors, naming, and story shape the collection. Our design and engineering team handles layouts, graphics, packaging, and documentation from brief to delivery.'
+    - title: 'Idinisenyo Kasama Mo'
+      description: 'Ang iyong mga kulay, pagpapangalan, at kuwento ang humuhubog sa koleksyon. Hawak ng aming design at engineering team ang mga layout, graphics, packaging, at dokumentasyon mula brief hanggang delivery.'
       icon: 'tabler:pencil'
-    - title: 'For Clubs, Resorts, Events & Communities'
-      description: 'Fleet collections for swim schools and resorts, event editions for festivals and community series — all carrying the OLagoon quality and warranty.'
+    - title: 'Para sa mga Kapisanan, Resort, Event at Komunidad'
+      description: 'Mga koleksyong pampleet para sa swim school at resort, mga edisyong pang-event para sa festival at serye ng komunidad — lahat may dalang kalidad at garantiya ng OLagoon.'
       icon: 'tabler:users'
-    - title: 'Protects Country Partners'
-      description: 'Co-branding runs alongside our one-country-one-distributor model. National partners keep their territory; co-brand collections do not open the door to parallel brands in their market.'
+    - title: 'Pinoprotektahan ang mga Country Partner'
+      description: 'Tumatakbo ang co-branding sa tabi ng aming modelong isang-bansa-isang-distributor. Pananatilihin ng mga pambansang partner ang kanilang teritoryo; hindi magbubukas ng pinto sa mga kalahok na brand sa kanilang merkado.'
       icon: 'tabler:shield-check'
-    - title: 'Engineering & Quality Standards'
-      description: 'Every collection ships from our certified supply chain with CE and ISO 9001 documentation, pressure-testing, and the same QC checkpoints as our core range.'
+    - title: 'Engineering at mga Pamantayan ng Kalidad'
+      description: 'Ipinapadala ang bawat koleksyon mula sa aming sertipikadong supply chain na may dokumentasyon ng CE at ISO 9001, pressure testing, at parehong QC checkpoint ng aming pangunahing linya.'
       icon: 'tabler:certificate'
-    - title: 'Becomes a Brand Asset'
-      description: 'A limited co-branded collection builds your own story — sell-through margin, media content, and a reason for members to come back season after season.'
+    - title: 'Naging Asset ng Brand'
+      description: 'Ang limitadong co-branded na koleksyon ay bumubuo ng iyong sariling kuwento — margin mula sa mga naibenta, nilalaman para sa media, at dahilan upang bumalik ang mga miyembro season matapos ang season.'
       icon: 'tabler:star'
 table:
-  title: 'Co-Brand Collection Tiers'
-  subtitle: 'Typical co-brand collection terms. Prices in USD, FOB Qingdao. Custom print designs add 15–20 working days for development; new molds are quoted per project.'
-  caption: 'All co-branded products remain OLagoon products and carry the OLagoon brand identity. Project scope, exclusivity window, and final terms are agreed in the Co-Brand Project Agreement.'
+  title: 'Mga Antas ng Co-Brand Collection'
+  subtitle: 'Mga karaniwang tuntunin ng co-brand collection. Presyo sa USD, FOB Qingdao. Dagdag na 15–20 working day ang mga custom na disenyo ng print para sa pagpapaunlad; ang mga bagong molde ay kinukotasyon bawat proyekto.'
+  caption: 'Lahat ng produktong co-branded ay nananatiling produkto ng OLagoon at may dalang identidad ng tatak na OLagoon. Ang saklaw ng proyekto, window ng eksklusibidad, at panghuling mga tuntunin ay pinagkasunduan sa Co-Brand Project Agreement.'
   head:
-    - Co-Brand Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Antas ng Co-Brand
+    - Minimum Order (unit)
+    - Lead Time ng Produksyon
+    - Pagbabayad
   rows:
-    - [Pilot Collection, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Standard Co-Branded Collection, 50–100, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Large / Multi-Region Collection, 100+, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [New Mold or Deep Localization, 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
+    - [Pilot na Koleksyon, 30–50, 12–16 linggo, 30% deposito / 70% bago ang pagpapadala]
+    - [Standard na Co-Branded Collection, 50–100, 12–16 linggo, 30% deposito / 70% bago ang pagpapadala]
+    - [Malaki / Multi-Region Collection, 100+, 10–14 na linggo, 30% deposito / 70% bago ang pagpapadala]
+    - [
+        Bagong Molde o Malalim na Lokalisasyon,
+        200+,
+        12–16 na linggo + 15–20 araw na tooling,
+        30% deposito / 70% bago ang pagpapadala,
+      ]
 faqs:
-  title: 'Co-Brand — FAQ'
-  subtitle: 'How OLagoon co-branding works, and how it differs from OEM and private label.'
+  title: 'Mga FAQ tungkol sa Co-Brand'
+  subtitle: 'Kung paano gumagana ang co-branding ng OLagoon, at kung paano ito nagkakaiba sa OEM at private label.'
   items:
-    - title: 'Is co-branding the same as OEM or private label?'
-      description: 'No. OLagoon no longer runs an open OEM/private-label program. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand. Your identity appears as a co-brand, not as an unbranded third-party product.'
-    - title: 'Who can start a co-brand project?'
-      description: 'Qualified pool and leisure businesses: existing country partners, swim schools, resorts and hotels, event organizers, and communities. Send us a project brief and we confirm applicability before design work begins.'
-    - title: 'Will co-branding conflict with my country distributor?'
-      description: 'No. The one-country-one-distributor model takes priority. Co-brand collections are coordinated with the local country partner where one exists, so no parallel or competing brand appears inside a protected territory.'
-    - title: 'What is the minimum order for a co-brand collection?'
-      description: 'Pilot collections start at 30–50 units. Standard collections are 50–100 units; large or multi-region editions are 100+ units. Custom development timelines are agreed per project.'
-    - title: 'What amounts to OLagoon quality versus partner input?'
-      description: 'OLagoon owns product design, engineering, materials, construction, QC, and warranty. Partners contribute collection concept, naming, colors, graphics input, and go-to-market. This keeps one quality standard across every collection.'
-    - title: 'How do I apply?'
-      description: 'Complete the co-brand inquiry form with your business, market, and collection idea. We review fit, then respond within 3 business days with a proposal and the Co-Brand Project Agreement.'
+    - title: 'Pareho ba ang co-branding sa OEM o private label?'
+      description: 'Hindi. Hindi na pinapatakbo ng OLagoon ang bukas na programa ng OEM/private-label. Ang mga produktong co-branded ay nananatiling produkto ng OLagoon — idinisenyo, in-engineer, sinusuri sa kalidad, at sinusuportahan ng tatak na OLagoon. Lumilitaw ang iyong identidad bilang co-brand, hindi bilang hindi-binrandang third-party na produkto.'
+    - title: 'Sino ang maaaring magsimula ng co-brand project?'
+      description: 'Mga kwalipikadong negosyong pool at leisure: mga umiiral na country partner, swim school, resort at hotel, taga-organisa ng event, at komunidad. Magpadala sa amin ng project brief at kinukumpirma namin ang pagkamakatuwiran bago magsimula ang trabaho sa disenyo.'
+    - title: 'Makakasalungat ba ang co-branding sa aking country distributor?'
+      description: 'Hindi. Ang modelong isang-bansa-isang-distributor ang may priyoridad. Pinamamahalaan ang mga koleksyong co-brand kasama ng lokal na country partner kung saan mayroon nito, kaya walang kalahok o kalaban na brand na lilitaw sa loob ng protektadong teritoryo.'
+    - title: 'Ano ang minimum order para sa co-brand collection?'
+      description: 'Nagsisimula ang mga pilot collection sa 30–50 unit. Ang mga standard na koleksyon ay 50–100 unit; ang malalaki o multi-region na edisyon ay 100+ unit. Ang mga timeline ng custom na pagpapaunlad ay pinagkasunduan bawat proyekto.'
+    - title: 'Ano ang bumubuo sa kalidad ng OLagoon kumpara sa ambag ng partner?'
+      description: 'Pag-aari ng OLagoon ang disenyo ng produkto, engineering, materyales, konstruksyon, QC, at garantiya. Nag-aambag ang mga partner sa konsepto ng koleksyon, pagpapangalan, mga kulay, input sa graphics, at go-to-market. Nakatitiyak ito ng iisang pamantayan ng kalidad sa bawat koleksyon.'
+    - title: 'Paano ako mag-aaplay?'
+      description: 'Punan ang co-brand inquiry form na may iyong negosyo, merkado, at ideya ng koleksyon. Sinusuri namin ang angkop, pagkatapos tumugon sa loob ng 3 business day na may panukala at ang Co-Brand Project Agreement.'
 cta:
-  title: 'Build a limited collection your members will remember.'
-  subtitle: 'Start a co-brand project with OLagoon and turn your club, resort, or community into a season-long attraction — backed by OLagoon engineering and warranty.'
+  title: 'Bumuo ng limitadong koleksyon na matatandaan ng iyong mga miyembro.'
+  subtitle: 'Magsimula ng co-brand project sa OLagoon at gawing atraksiyon sa buong season ang iyong kapisanan, resort, o komunidad — sinusuportahan ng engineering at garantiya ng OLagoon.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Magsimula ng Co-Brand Project'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Explore Country Partnership'
+    - text: 'Tuklasin ang Country Partnership'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Co-Brand With'
-  sentence: 'OLagoon co-brands with established pool and leisure businesses — country partners, swim schools, resorts and hotels, event organizers, and community programs — that want a distinctive, limited collection built on a reliable global brand.'
+  tagline: 'Sino ang Aming Kinaka-Co-Brand'
+  sentence: 'Nagko-co-brand ang OLagoon kasama ang mga matatag na negosyong pool at leisure — country partner, swim school, resort at hotel, taga-organisa ng event, at community program — na nais ng natatangi at limitadong koleksyong nakabuo sa maaasahang global na brand.'
   audiences:
-    - 'Country Distributors'
-    - 'Swim & Aquatic Clubs'
-    - 'Resorts & Hotels'
-    - 'Event & Festival Organizers'
-    - 'Community Programs'
+    - 'Mga Country Distributor'
+    - 'Mga Swim at Aquatic Club'
+    - 'Mga Resort at Hotel'
+    - 'Mga Taga-organisa ng Event at Festival'
+    - 'Mga Community Program'

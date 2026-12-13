@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'Mga Kagamitan ng Pabrika — Cutting, RF Welding at Printing | {SITE}'
+  description: 'Kagamitang industrial-grade ng OLagoon sa pagmamanupaktura: pagputol ng PVC, RF welding, digital printing, assembly, at pagsubok para sa mga inflatable pool.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'kagamitan sa pagmamanupaktura ng pool'
+    - 'pabrika ng mga inflatable pool'
+    - 'rf welding ng pvc'
+    - 'produksyon ng inflatable pool'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: Mga Kagamitan
+  title: Mga Kagamitan at Makina sa Pagmamanupaktura
+  subtitle: Kagamitang industrial-grade sa pagputol, welding, printing, at assembly
+  back_label: Bumalik sa Pabrika
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: Pagputol at Paghahanda ng Materyal
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
+      - name: Automatikong PVC Cutting Machine
+        spec: CNC-controlled, 6.5 m × 2.5 m, katumpakan na 0.1 mm
+        desc: Computer-controlled na automatikong pagputol ng PVC at mga telang drop-stitch. Ang nesting software ay ino-optimize ang paggamit ng materyal upang bumaba sa 5% ang pagkasayang.
       - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+        spec: Pinakamalapad na 3 m, tension-controlled na pagpapakain
+        desc: Naglalatag ng tela sa iisang o maraming layer na may kontroladong tension upang maiwasan ang pagkabaluktot bago ang pagputol.
 
-  - title: Chamber Welding & Bonding
+  - title: Welding at Pagdurugtong ng Chamber
     items:
       - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
+        spec: Hot-air welding, nababago na 200–600 °C, 0.5–5 m/min
+        desc: Hot-air heat sealing machine para sa pagdurugtong at welding ng PVC at mga kasukasuan ng seam band. Ginagamit sa pag-tack, pag-seal, at pagsasama ng mga pader ng chamber at kasukasuan ng sahig.
       - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+        spec: 15 kW, platen na 2000 × 600 mm
+        desc: Radio-frequency welding press para sa pangunahing habang tahi, seam band, at paggawa ng malaking chamber.
+      - name: CNC-Controlled na RF Welder
+        spec: 8 kW, XY table na 2500 × 1200 mm
+        desc: Programmable na welding ng kurbadang tahi para sa masalimuot na geometry, embossing ng logo, at precision na patchwork.
 
-  - title: pools Manufacturing
+  - title: Pagmamanupaktura ng mga pool
     items:
       - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
+        spec: Large-format na press para sa mga drop-stitch core hanggang 5 m ang haba
+        desc: Precision na lamination ng mga drop-stitch core sa panlabas na PVC laminate. Bawat layer ay pressure-bonded para sa konsistent na kalidad at lakas.
       - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+        spec: 3 m × 2 m × 1 m na envelope, water-cooled na spindle
+        desc: Pagpapagawa ng valve port, cutout ng hawakan, at mga komponent ng custom na pool.
 
-  - title: Pool Printing & Decoration
+  - title: Pag-print at Dekorasyon ng Pool
     items:
       - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
+        spec: High-resolution na inkjet, hanggang 2 m ang lapad ng print
+        desc: Direct-to-fabric na digital printing para sa full-colour na graphics ng pader ng pool. Nagpi-print ng custom na pattern, gradient, at litratong-kalidad na larawan gamit ang UV-resistant na water-based na tinta.
       - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+        spec: Manual at semi-automatiko, multi-colour na rehistrasyon
+        desc: Screen printing para sa mga logo ng pool, tatak ng brand, at paulit-ulit na pattern. Nagbibigay ng matibay at di-makikitaan na print na may matingkad na saturation ng kulay.
 
-  - title: Assembly & Fitting
+  - title: Assembly at Fitting
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
+      - name: Istasyon ng Pool Assembly
+        spec: Modular na nababago, multi-station na layout
+        desc: Assembly ng mga hawakan, D-ring, balbula, drain fitting, at accessory sa katawan ng pool.
       - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
+        spec: Pneumatic, nababagong presyon
+        desc: Precision na instalasyon at pag-seal ng mga balbulang Halkey-Roberts at Leafield.
       - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+        spec: 3 m × 1.5 m, kontrolado ang temperatura
+        desc: Heat welding ng mga hawakan, D-ring, at mounting patch sa mga pader ng pool na may konsistent na lakas ng peel.
 
-  - title: Testing & Quality Control
+  - title: Pagsubok at Kontrol ng Kalidad
     items:
       - name: Universal Tensile Tester
         spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
+        desc: Pagsubok sa puwersa ng pagkagiba, haba sa pagkagiba, at tear propagation para sa mga batch ng tela.
       - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
+        spec: Programmable, 30-min na paghawak ng presyon
+        desc: Awtomatikong pagsubok sa paghawak ng presyon para sa bawat pader ng chamber bago ang assembly.
       - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
+        spec: Motorized na 180° peel sa 100 mm/min
+        desc: Pagsubok sa lakas ng peel ng weld at dinikit na tahi ayon sa ASTM D751.
       - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+        spec: 2000 h na pagkakalantad
+        desc: Pagsubok sa paglaban sa UV para sa pagbabago ng kulay at pagpapanatili ng lakas.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: Interesado sa ikot ng pabrika?
+  desc: Tinatanggap namin ang mga bisita sa aming pasilidad sa Qingdao. Makita nang personal ang aming mga kagamitan at proseso.
+  label: Mag-iskedyul ng pagbisita →
   link: /contact/

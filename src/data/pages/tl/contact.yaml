@@ -1,95 +1,95 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'Makipag-ugnayan — mga Inquiry sa Partnership at Produkto | {SITE}'
+  description: 'Makipag-ugnayan sa OLagoon para sa mga inquiry sa partnership, co-brand, at private label, o mga propesyonal na fleet. tatak ng mga inflatable pool, tumutugon kami sa loob ng 2 business day.'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'kotasyon ng pool distributor'
+    - 'propesyonal na supplier ng pool'
+    - 'makipag-ugnayan sa tagagawa ng pool'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: Makipag-ugnayan
+  title: MAKIPAGKONEKTA
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: Magpadala sa amin ng mensahe
+  subtitle: Para sa mga kotasyon, teknikal na tanong o inquiry sa partnership, mag-iwan ng mensahe. Tumutugon kami sa loob ng isang business day.
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: Magpadala ng Inquiry → Humingi ng Kotasyon
+  success_message: Salamat! Naipadala na ang iyong mensahe sa aming inbox. Tumutugon kami sa loob ng isang business day.
+  error_message: May naging problema sa pagpapadala ng iyong mensahe. Subukan muli o i-email kami nang direkta.
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'Laban sa spam: pakisagot ang sumusunod'
   fields:
     - name: country
-      label: Country
+      label: Bansang
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: Tinatayang Dami ng Order
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: Piliin ang iyong tinatayang dami...
         - value: sample
-          label: Samples / Prototypes only
+          label: Mga sample / prototype lamang
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 unit (Mga sample / Trial)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 unit
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 unit
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ unit (Presyo bulto)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: Kailangan ng Customization?
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: Piliin ang uri ng customization...
         - value: none
-          label: Standard product (no customization)
+          label: Standard na produkto (walang customization)
         - value: logo
-          label: Custom Logo / Branding only
+          label: Custom na Logo / Branding lamang
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: Buong Co-Brand (laki, kulay, graphics, packaging)
         - value: consultation
-          label: Not sure — need consultation
+          label: Hindi sigurado — kailangan ng konsultasyon
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: Mga Kategorya ng Produkto na Interesado
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: Piliin ang kategorya ng produkto...
         - value: all
-          label: All products / Full catalog
+          label: Lahat ng produkto / Buong katalogo
         - value: pool
-          label: pools / inflatable pool
+          label: mga pool / inflatable pool
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: Mga Accessory at Piyesa ng Pool
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: Mga Accessory (mga pump, sagwan, bag)
       step: 1
     - name: firstName
-      label: First Name
+      label: Pangalan
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: Apelyido
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: Pangalan ng Kompanya
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: E-mail Address
       row: 3
       type: email
       step: 2
@@ -100,47 +100,47 @@ contact_form:
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: Tirahan
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: Kodigong Postal
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: Paksa
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: Mensahe
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: Iba pang paraan upang makausap kami
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: Mga inquiry sa benta
+      description: Mga kotasyon, configuration, aplikasyon sa dealer at order nang maramihan.
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: Teknikal na suporta
+      description: Garantiya, reparasyon, mga piyesa at tanong sa pagpapatakbo.
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: Press at partnership
+      description: Media kit, sponsorship at kolaborasyon sa industriya.
       icon: tabler:news
-    - title: Phone
+    - title: Telepono
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: E-mail
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
+    - title: Punong-tanggapan
       description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
+  title: Aming Lokasyon
+  subtitle: Bisitahin kami sa aming punong-tanggapan
   address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
   zoom: 15

@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'Ang Tatak na OLagoon — Pool Engineering at Partnership | {SITE}'
+  description: 'OLagoon: isang tatak ng inflatable pool na nakikipagtulungan sa mga leisure brand, distributor, swim club, at enterprise sa pamamagitan ng co-branded na koleksyon, private label, at mga programa ng distribusyon bawat bansa.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'tatak ng OLagoon'
+    - 'tatak ng mga inflatable pool'
+    - 'tagagawa ng pool sa Tsina'
 hero:
-  tagline: Brand
+  tagline: Tatak
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Ocean Performance para sa Bawat Surfer
+  cta: Tuklasin ang Gear →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Tuklasin ang mga Pool
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Posisyon
+  subtitle: Ocean Performance para sa Bawat Surfer
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Mga Produkto
+  cta: Lahat ng Produkto →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: Pandaigdig
+  title: Makukuha sa {count} na Rehiyon
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: Sosyal
+  title: Ang binabasa ng mga surfer
+  read_guide: Basahin ang gabay →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Simulan ang iyong paglalakbay sa karagatan
+  subtitle: Bawat produkto ay CE certified. May kasamang garantiya. In-engineer para sa tunay na mga backyard.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: Tungkol sa {BRAND}

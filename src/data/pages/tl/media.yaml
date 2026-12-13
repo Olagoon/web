@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Media Center — Press at mga Sanggunian ng OLagoon | {SITE}'
+  description: 'Ang media center ng OLagoon: mga press release, brand asset, at mga sanggunian mula sa aming kumpanya ng pagmamanupaktura ng mga inflatable pool.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'press ng OLagoon'
+    - 'media ng tagagawa ng pool'
+    - 'press kit ng inflatable pool'
+    - 'balita ng kumpanya ng pool'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: Mga Sanggunian
+  title: Sentro ng Media
+  subtitle: I-download ang mga brand asset, larawan ng produkto, katalogo, at video
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: Mga Larawan ng Produkto
+    desc: Mga litrato ng produkto na high-resolution para sa web, print, at paggamit sa retail.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - Gallery ng mga pool
+      - Gallery ng mga Drop-Stitch pool
+      - Gallery ng mga inflatable pool
+      - Mga Accessory at Kagamitan sa Kaligtasan
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: Logo at Brand Kit
+    desc: Mga opisyal na file ng logo ng OLagoon, colour palette, typography, at mga alituntunin ng brand.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - Pangunahing Logo (PNG/SVG/EPS)
+      - Markang Icon
+      - Palette ng mga Kulay
+      - mga Espesipikasyon ng Typography
+      - PDF ng mga Alituntunin ng Brand
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: Mga Katalogong PDF
+    desc: Mga katalogo ng produkto, spec sheet, at teknikal na dokumentasyon para sa pag-download.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - Katalogo ng Produkto 2026
+      - Deck ng Kakayahang OEM/ODM
+      - Brochure ng serye ng pool
+      - Mga Teknikal na Espesipikasyon
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: Mga Video
+    desc: Mga demo ng produkto, paglilibot sa pabrika, mga brand film, at testimonya ng mga customer.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - Mga Demo ng Produkto
+      - Paglilibot sa Pabrika
+      - Film ng Tatak
+      - Mga Kuwento ng Customer
+      - Mga Gabay na Paano-Gawin
 
-request_access: Request access →
+request_access: Hilingin ang access →
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: Kailangan ng tulong sa paghahanap ng asset?
+  desc: Makipag-ugnayan sa aming brand team para sa mga custom na kahilingan sa asset, media partnership, o mga tanong ng press.
   links:
-    - label: Visit our factory
+    - label: Bisitahin ang aming pabrika
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: Makita ang aming pasilidad ng pagmamanupaktura na 12,000 sqm
+    - label: Mga alituntunin ng brand
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: Alamin ang tungkol sa brand ng OLagoon
+    - label: Maging kapartner namin
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: Mga tanong tungkol sa OEM, ODM, at distribusyon

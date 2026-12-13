@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'Programang Pang-kapartner sa Wholesale Distribusyon ng Pool | {SITE}'
+  description: 'Sumali sa pang-global na network ng wholesale distribusyon ng pool ng OLagoon. Mga eksklusibong teritoryo, kumpletong portfolio ng mga produktong inflatable pool, mapagkumpitensyang presyong wholesale, at nakalaang pamamahala ng account sa 50+ bansa.'
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: Mga Distributor
+  title: 'Sumali sa Aming Pang-global na<br />Network ng Distribusyon'
+  subtitle: 'Programang pang-kapartner sa wholesale distribusyon ng pool na may mga eksklusibong teritoryo, kumpletong portfolio ng mga produktong inflatable pool, at suportang pang-world-class. Nagpapadala ang OLagoon sa 50+ bansa — naghahanap kami ng mga matatag na distributor ng outdoor at libangan.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: Pagpupulong ng team ng disenyo at engineering ng pool ng OLagoon
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: Ano ang Matatanggap ng mga Distributor
+  subtitle: 'Lahat ng kailangan mo upang magtagumpay sa iyong merkado.'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'Mga karapatang eksklusibo sa teritoryo'
+    - 'Kumpletong katalogo ng produkto (pool, mga accessory, mga piyesa)'
+    - 'Mapagkumpitensyang presyong wholesale'
+    - 'Mga materyal sa marketing at pagbebenta (isinalin)'
+    - 'Programa ng pagsasanay (produkto, pagbebenta, pagpapanatili)'
+    - 'Suporta sa trade show'
+    - 'Programa ng sample'
+    - 'Kakayahang drop-ship'
+    - 'Nakalaang account manager ng distributor'
+    - 'Mga tuntunin ng pagbabayad na 45-60 araw'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: Kasalukuyang Distribusyon
+  subtitle: 'Kasalukuyang pinaglilingkuran ng OLagoon ang mga merkado na ito nang direkta.'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
-    - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
+    - name: Europa
+      countries: 'Pransiya, Alemanya, UK, Espanya, Italya, Olanda, Suwesya, Noruwega, Polonya, Gresya'
+    - name: Asya
+      countries: 'Hapon, Timog Korea, Tsina, Thailand, Singapore'
+    - name: Gitnang Silangan
+      countries: 'UAE, Saudi Arabya'
+    - name: Amerika
+      countries: 'USA, Canada, Brazil, Mehiko'
     - name: Oceania
-      countries: 'Australia, New Zealand'
-    - name: Africa
-      countries: 'South Africa, Morocco'
+      countries: 'Australia, Bagong Zealand'
+    - name: Aprika
+      countries: 'Timog Aprika, Morocco'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'Handa na bang maging distributor?'
+  subtitle: 'Mag-apply para sa aming programang pang-distributor o i-download ang aming information kit para sa distributor.'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'Mag-apply para sa Programang Pang-distributor'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'I-download ang Distributor Kit'
       href: '/resources/download-catalog/'
       variant: 'secondary'
