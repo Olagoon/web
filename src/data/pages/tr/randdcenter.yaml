@@ -1,130 +1,130 @@
 meta:
-  title: 'R&D Center | {SITE}'
-  description: 'Research & Development — PVC fabric testing, drop-stitch engineering, RF welding, pressure and load testing, and quality control. Custom R&D services available.'
+  title: 'Ar-Ge Merkezi | {SITE}'
+  description: 'Araştırma ve Geliştirme — PVC kumaş testi, drop-stitch mühendisliği, RF kaynak, basınç ve yük testleri ile kalite kontrol. Özel Ar-Ge hizmetleri mevcuttur.'
 
 hero:
-  tagline: R&D Center
-  title: R & D Center
-  subtitle: Focused on Progress
+  tagline: Ar-Ge Merkezi
+  title: Ar-Ge Merkezi
+  subtitle: İlerlemeye Odaklı
 
 intro:
-  - OLagoon's Research and Development (R&D) Center is the driving force behind our mission to revolutionize backyard pools. We empower families globally with safer, more comfortable, and more enjoyable products through relentless innovation in inflatable drop-stitch pools. Our dedicated team of engineers, designers, and passionate product experts are shaping the future of the industry, consistently raising the bar for quality, performance, and sustainability.
-  - Our R&D facility brings together material scientists, design engineers, and production engineers under one roof. From fabric formulation and structural simulation to welding process development and full-scale water testing, every stage of product development is driven by data and validated by testing.
+  - OLagoon''un Araştırma ve Geliştirme (Ar-Ge) Merkezi, arka bahçe havuzlarında devrim yapma misyonumuzun itici gücüdür. Şişme drop-stitch havuzlarında durmak bilmeyen yenilikçilikle, dünya genelindeki ailelere daha güvenli, daha konforlu ve daha keyifli ürünler sunuyoruz. Mühendislerimizden, tasarımcılarımızdan ve ürün tutkunusu uzmanlarımızdan oluşan adanmış ekibimiz, sektörün geleceğini şekillendiriyor; kalite, performans ve sürdürülebilirlik çıtasını sürekli yükseltiyor.
+  - Ar-Ge tesisimiz, malzeme bilimcilerini, tasarım mühendislerini ve üretim mühendislerini aynı çatı altında bir araya getiriyor. Kumaş formülasyonundan yapısal simülasyona, kaynak prosesi geliştirmeden tam ölçekli su testlerine kadar ürün geliştirmenin her aşaması veriyle yürütülür ve testlerle doğrulanır.
 
 mission:
-  tagline: Our Mission
-  title: Innovating the Future of Inflatable Pools
+  tagline: Misyonumuz
+  title: Şişme Havuzların Geleceğinde Yenilik
   pillars:
     - icon: lightning
-      title: Technological Advancement
-      desc: Pioneering new materials, designs, and manufacturing for superior product performance and longevity.
+      title: Teknolojik İlerleme
+      desc: Üstün ürün performansı ve uzun ömür için yeni malzemeler, tasarımlar ve üretim yöntemlerinde öncülük.
     - icon: design
-      title: User-Centric Design
-      desc: Deeply understanding and exceeding user needs through ergonomic and intuitive product design.
+      title: Kullanıcı Odaklı Tasarım
+      desc: Ergonomik ve sezgisel ürün tasarımı yoluyla kullanıcı ihtiyaçlarını derinden anlamak ve aşmak.
     - icon: globe
-      title: Sustainable Practices
-      desc: Minimizing our environmental footprint by utilizing eco-friendly materials and processes.
+      title: Sürdürülebilir Uygulamalar
+      desc: Çevre dostu malzeme ve prosesler kullanarak çevresel ayak izimizi en aza indirmek.
     - icon: shield
-      title: Uncompromising Safety
-      desc: Ensuring the highest safety standards through rigorous testing and certification.
+      title: Ödünsüz Güvenlik
+      desc: Titiz test ve sertifikalandırmayla en yüksek güvenlik standartlarını sağlamak.
 
 pillars:
-  - title: Technological Advancement
-    desc: Pioneering new materials, designs, and manufacturing processes to deliver superior product performance and longevity.
+  - title: Teknolojik İlerleme
+    desc: Üstün ürün performansı ve uzun ömür sunmak için yeni malzeme, tasarım ve üretim proseslerinde öncülük ediyoruz.
     icon: tech
-  - title: Advanced Materials
-    desc: Investigating cutting-edge PVC, composites, and sustainable alternatives for enhanced product characteristics.
+  - title: İleri Malzemeler
+    desc: Gelişmiş ürün özellikleri için uç noktadaki PVC''leri, kompozitleri ve sürdürülebilir alternatifleri araştırıyoruz.
     icon: materials
-  - title: Sustainability
-    desc: 'A Core Commitment: We are dedicated to environmental stewardship through sustainable manufacturing and recyclable materials.'
+  - title: Sürdürülebilirlik
+    desc: 'Temel Bir Taahhüt: Sürdürülebilir üretim ve geri dönüştürülebilir malzemelerle çevresel sorumluluğa adanmış durumdayız.'
     icon: sustainability
 
 capabilities:
-  tagline: Capabilities
-  title: R&D Capabilities
-  subtitle: Four core disciplines that give us end-to-end control over product development — from raw material research to final certification.
+  tagline: Yetenekler
+  title: Ar-Ge Yeteneklerimiz
+  subtitle: Ham malzeme araştırmasından nihai sertifikalandırmaya kadar ürün geliştirmenin uçtan uca kontrolünü bize sağlayan dört temel disiplin.
   groups:
-    - title: Material Science & Fabric Technology
+    - title: Malzeme Bilimi ve Kumaş Teknolojisi
       items:
-        - PVC formulation analysis and optimisation
-        - UV stabilisation, flame retardancy, and anti-microbial additive development
-        - Multi-layer fabric lamination and adhesion engineering
-        - Accelerated ageing testing (UV, thermal, humidity, salt spray)
-    - title: Structural Engineering & Performance
+        - PVC formülasyon analizi ve optimizasyonu
+        - UV stabilizasyonu, alev geciktiricilik ve antimikrobiyel katkı geliştirme
+        - Çok katmanlı kumaş laminasyonu ve yapışma mühendisliği
+        - Hızlandırılmış yaşlandırma testleri (UV, ısıl, nem, tuz püskürtme)
+    - title: Yapısal Mühendislik ve Performans
       items:
-        - Parametric 3D pool design and FEA-driven shape optimisation
-        - Finite element analysis for structural and impact loads
-        - Scale-model prototyping and performance validation
-        - Custom pool development for special applications
-    - title: Welding & Joining Technology
+        - Parametrik 3B havuz tasarımı ve FEA destekli şekil optimizasyonu
+        - Yapısal ve darbe yükleri için sonlu elemanlar analizi
+        - Ölçekli model prototipleme ve performans doğrulaması
+        - Özel uygulamalar için özel havuz geliştirme
+    - title: Kaynak ve Birleştirme Teknolojisi
       items:
-        - RF dielectric welding process development and optimisation
-        - Hot-air, hot-wedge, and ultrasonic welding methods
-        - Adhesive bonding and seam tape qualification
-        - Weld strength modelling and lifetime prediction
-    - title: Testing, Certification & Compliance
+        - RF dielektrik kaynak prosesi geliştirme ve optimizasyonu
+        - Sıcak hava, sıcak kama ve ultrasonik kaynak yöntemleri
+        - Yapıştırıcı bağlama ve dikiş bandı niteliklendirme
+        - Kaynak dayanımı modelleme ve ömür tahmini
+    - title: Test, Sertifikalandırma ve Uyum
       items:
-        - Quality management and CE compliance testing
-        - Independent third-party testing and certification support
-        - Custom test protocol development for procurement qualification
-        - In-service failure analysis and root-cause investigation
+        - Kalite yönetimi ve CE uyum testleri
+        - Bağımsız üçüncü taraf test ve sertifikalandırma desteği
+        - Tedarik niteliklendirmesi için özel test protokolü geliştirme
+        - Hizmet içi arıza analizi ve kök neden incelemesi
 
 rd_numbers:
-  tagline: Innovation
-  title: R&D by the Numbers
+  tagline: Yenilik
+  title: Ar-Ge Rakamlarla
   stats:
     - value: '14'
-      label: R&D engineers & scientists
+      label: Ar-Ge mühendisi ve bilim insanı
     - value: '8'
-      label: Active patents & filings
+      label: Aktif patent ve başvuru
     - value: '6'
-      label: Specialised labs
-    - value: 12 yr
-      label: Average team experience
+      label: Uzmanlık laboratuvarı
+    - value: 12 yıl
+      label: Ortalama ekip deneyimi
 
 rd_services:
-  tagline: Custom R&D
-  title: R&D Services for Partners
+  tagline: Özel Ar-Ge
+  title: Ortaklar için Ar-Ge Hizmetleri
   services:
-    - title: Custom Material Development
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: OEM / ODM Product Engineering
-      desc: We develop custom fabric formulations, laminate stacks, and adhesive systems tailored to your operating environment and performance targets.
-    - title: Third-Party Testing & Certification
-      desc: Use our ISO-compliant test facilities for independent material testing, product validation, and certification support.
-  cta: Discuss your R&D requirements →
+    - title: Özel Malzeme Geliştirme
+      desc: Çalışma ortamınıza ve performans hedeflerinize uyarlanmış özel kumaş formülasyonları, laminat yapıları ve yapıştırıcı sistemleri geliştiriyoruz.
+    - title: OEM / ODM Ürün Mühendisliği
+      desc: Çalışma ortamınıza ve performans hedeflerinize uyarlanmış özel kumaş formülasyonları, laminat yapıları ve yapıştırıcı sistemleri geliştiriyoruz.
+    - title: Üçüncü Taraf Test ve Sertifikalandırma
+      desc: Bağımsız malzeme testi, ürün doğrulaması ve sertifikalandırma desteği için ISO uyumlu test tesislerimizi kullanın.
+  cta: Ar-Ge gereksinimlerinizi görüşün →
   cta_link: /contact/
 
 vision:
-  tagline: Our Vision
-  title: Shaping the Future of Backyard Swimming
-  body: OLagoon strives to lead the inflatable pool industry through continuous innovation, unwavering quality, and a steadfast commitment to safety and sustainability — ultimately enriching backyard summers for families worldwide. The OLagoon R&D Center is where passion meets innovation, setting new standards for the backyard pool industry.
+  tagline: Vizyonumuz
+  title: Arka Bahçe Yüzmenin Geleceğini Şekillendirmek
+  body: OLagoon; sürekli yenilikçilik, tavizsiz kalite ve güvenlik ile sürdürülebilirliğe sağlam bağlılıkla şişme havuz sektörüne öncülük etmeyi hedefler — sonuçta dünya genelindeki ailelerin arka bahçe yazlarını zenginleştirir. OLagoon Ar-Ge Merkezi, tutkunusun yenilikçilikle buluştuğu ve arka bahçe havuzu sektörüne yeni standartlar koyduğu yerdir.
 
 labs_section:
-  tagline: Labs
-  title: Our Laboratories
+  tagline: Laboratuvarlar
+  title: Laboratuvarlarımız
   labs:
     - image: https://assets.olagoon.com/images/olagoon/randd/olagoon-pvc-material-lab.webp
-      title: PVC Fabric Lab
-      description: Continuous research and testing of PVC fabrics for tensile strength, UV resistance, abrasion, and low-temperature flexibility to ensure long-term reliability in marine environments.
+      title: PVC Kumaş Laboratuvarı
+      description: Deniz ortamlarında uzun vadeli güvenilirliği güvence altına almak için PVC kumaşların çekme dayanımı, UV direnci, aşınma ve düşük sıcaklık esnekliği açısından sürekli araştırma ve test edilmesi.
       href: /randdcenter/pvc-fabric-lab/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-      title: Design & Engineering Studio
-      description: CAD-driven design and finite element analysis of drop-stitch structures and PVC laminates. Every pool is digitally simulated for stress distribution and impact resistance before the first prototype is built.
+      title: Tasarım ve Mühendislik Stüdyosu
+      description: Drop-stitch yapıların ve PVC laminatların CAD destekli tasarımı ve sonlu elemanlar analizi. İlk prototip üretilmeden önce her havuz, gerilim dağılımı ve darbe direnci açısından sayısal olarak simüle edilir.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
-      title: RF Welding Center
-      description: Dedicated radio-frequency welding facility with precision temperature and pressure control, producing high-strength, airtight seams that meet international standards for inflatable pools.
+      title: RF Kaynak Merkezi
+      description: Hassas sıcaklık ve basınç kontrollü, adanmış radyo frekansı kaynak tesisi; şişme havuzlar için uluslararası standartları karşılayan yüksek dayanımlı, hava sızdırmaz dikişler üretir.
       href: /randdcenter/rf-welding/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-original.webp
-      title: Water Test Tank
-      description: Scale-model and full-size testing in our in-house water tank to verify wall rigidity, seam strength, stability, and load safety margins across a range of conditions.
+      title: Su Testi Tankı
+      description: Duvar rijitliğini, dikiş dayanımını, stabiliteyi ve yük güvenliği marjlarını çeşitli koşullar altında doğrulamak için tesis içi su tankımızda ölçekli model ve tam boy testler.
       href: /technology/
     - image: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-      title: Prototype Workshop
-      description: Full-scale prototyping and fitting facility where new models are built, fitted, and water-tested. Every prototype undergoes a minimum 20-hour in-water test programme before production approval.
+      title: Prototip Atölyesi
+      description: Yeni modellerin inşa edildiği, donatıldığı ve su testinden geçirildiği tam ölçekli prototipleme ve donanım tesisi. Her prototip, üretim onayından önce en az 20 saatlik suda test programından geçer.
       href: /randdcenter/prototype-workshop/
     - image: https://assets.olagoon.com/images/olagoon/factory/olagoon-uv-resistance-testing.webp
-      title: Quality & Inspection Lab
-      description: Dedicated quality assurance lab performing tensile testing, air-retention cycling, seam peel tests, and material certification to ensure every pool leaving the workshop meets our published specifications.
+      title: Kalite ve Denetim Laboratuvarı
+      description: Atölyeden çıkan her havuzun yayımlanan şartnamelerimize uymasını sağlamak için çekme testi, hava tutma döngüsü testi, dikiş soyulma testi ve malzeme sertifikalandırması yapan adanmış kalite güvence laboratuvarı.
       href: /randdcenter/quality-inspection-lab/

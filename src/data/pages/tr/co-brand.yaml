@@ -1,105 +1,105 @@
 meta:
-  title: 'Co-Brand With OLagoon — Limited Co-Branded Pool Collections | {SITE}'
-  description: 'OLagoon creates limited co-branded inflatable pool collections with qualified clubs, resorts, events, communities, and country partners. Co-branded products remain OLagoon products — designed, engineered, and backed by the OLagoon brand.'
+  title: 'OLagoon ile Ortak Markalaşma — Sınırlı Ortak Markalı Havuz Koleksiyonları | {SITE}'
+  description: 'OLagoon, nitelikli kulüpler, resortlar, etkinlikler, topluluklar ve ülke ortaklarıyla sınırlı ortak markalı şişme havuz koleksiyonları oluşturur. Ortak markalı ürünler OLagoon ürünü olarak kalır — OLagoon markası tarafından tasarlanır, mühendislik uygulanır ve garanti altına alınır.'
   keywords:
-    - 'co-brand inflatable pools'
-    - 'pool co-branded collection'
-    - 'inflatable pool partnership'
-    - 'pool for clubs and resorts'
-    - 'pool brand collaboration'
-    - 'OLagoon co-branding'
+    - 'ortak markalı şişme havuzlar'
+    - 'ortak markalı havuz koleksiyonu'
+    - 'şişme havuz ortaklığı'
+    - 'kulüpler ve resortlar için havuz'
+    - 'havuz marka iş birliği'
+    - 'OLagoon ortak markalaşma'
 hero:
-  tagline: 'Co-Brand With OLagoon'
-  title: 'Create a<br />Co-Branded Collection'
-  subtitle: 'OLagoon is a global inflatable pool brand building exclusive country partnerships and limited co-branded collections with qualified pool and leisure businesses. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand.'
+  tagline: 'OLagoon ile Ortak Markalaşma'
+  title: 'Ortak Markalı Bir<br />Koleksiyon Oluşturun'
+  subtitle: 'OLagoon, nitelikli havuz ve dinlence işletmeleriyle münhasır ülke ortaklıkları ve sınırlı ortak markalı koleksiyonlar kuran küresel bir şişme havuz markasıdır. Ortak markalı ürünler OLagoon ürünü olarak kalır — OLagoon markası tarafından tasarlanır, mühendislik uygulanır, kalite kontrolünden geçirilir ve garanti altına alınır.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Ortak Marka Projesi Başlatın'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Request the Co-Brand Pack'
+    - text: 'Ortak Marka Paketini Talep Edin'
       href: /contact/?subject=Co-Brand Pack
       variant: secondary
-    - text: 'Explore the Country Partnership'
+    - text: 'Ülke Ortaklığını Keşfedin'
       href: /distributor-program/
       variant: secondary
 stats:
   - value: '1'
-    label: 'Country call / market for each distributor'
+    label: 'Her distribütör için bir ülke çağrısı / pazar'
   - value: '50+'
-    label: 'Countries served with partners'
+    label: 'Ortaklarla hizmet verilen ülke'
   - value: '12–15'
-    label: 'PSI drop-stitch rigidity, collection standard'
-  - value: '100%'
-    label: 'Pressure-tested unit by unit before shipping'
+    label: 'PSI drop-stitch rijitliği, koleksiyon standardı'
+  - value: '%100'
+    label: 'Gönderim öncesi her ünite basınç testinden geçer'
 features:
-  title: 'What Co-Branding Means at OLagoon'
-  subtitle: 'Co-branding is our design-partnership program — built around the OLagoon brand, territory protection, and limited collections, not unbranded production.'
+  title: "OLagoon'da Ortak Markalaşma Ne Anlama Gelir"
+  subtitle: 'Ortak markalaşma, tasarım ortaklığı programımızdır — OLagoon markası, bölge koruması ve sınırlı koleksiyonlar etrafında kuruludur; markasız üretim değildir.'
   columns: 3
   items:
-    - title: 'OLagoon Products Stay OLagoon Products'
-      description: 'A co-branded collection is a limited edition of OLagoon pools with your identity woven in. It is never unbranded, never a third-party brand, and never an open private-label program.'
+    - title: 'OLagoon Ürünleri OLagoon Ürünü Olarak Kalır'
+      description: 'Ortak markalı bir koleksiyon, kimliğinizin işlendiği sınırlı sayıda üretilmiş OLagoon havuzlarıdır. Asla markasız değildir, asla üçüncü taraf markası değildir ve asla açık bir private-label programı değildir.'
       icon: 'tabler:trademark'
-    - title: 'Designed With You'
-      description: 'Your colors, naming, and story shape the collection. Our design and engineering team handles layouts, graphics, packaging, and documentation from brief to delivery.'
+    - title: 'Sizinle Birlikte Tasarlanır'
+      description: 'Renkleriniz, adlandırmanız ve hikâyeniz koleksiyonu şekillendirir. Tasarım ve mühendislik ekibimiz, briften teslimata kadar düzenleri, grafikleri, ambalajı ve belgeleri yönetir.'
       icon: 'tabler:pencil'
-    - title: 'For Clubs, Resorts, Events & Communities'
-      description: 'Fleet collections for swim schools and resorts, event editions for festivals and community series — all carrying the OLagoon quality and warranty.'
+    - title: 'Kulüpler, Resortlar, Etkinlikler ve Topluluklar için'
+      description: 'Yüzme okulları ve resortlar için filo koleksiyonları, festivaller ve topluluk serileri için etkinlik sürümleri — hepsi OLagoon kalitesini ve garantisini taşır.'
       icon: 'tabler:users'
-    - title: 'Protects Country Partners'
-      description: 'Co-branding runs alongside our one-country-one-distributor model. National partners keep their territory; co-brand collections do not open the door to parallel brands in their market.'
+    - title: 'Ülke Ortaklarını Korur'
+      description: 'Ortak markalaşma, tek ülke-tek distribütör modelimizin yanında yürür. Ulusal ortaklar bölgelerini korur; ortak markalı koleksiyonlar pazarlarında paralel markalara kapı açmaz.'
       icon: 'tabler:shield-check'
-    - title: 'Engineering & Quality Standards'
-      description: 'Every collection ships from our certified supply chain with CE and ISO 9001 documentation, pressure-testing, and the same QC checkpoints as our core range.'
+    - title: 'Mühendislik ve Kalite Standartları'
+      description: 'Her koleksiyon, CE ve ISO 9001 belgeleriyle, basınç testiyle ve çekirdek serimizle aynı QC kontrol noktalarıyla sertifikalı tedarik zincirimizden gönderilir.'
       icon: 'tabler:certificate'
-    - title: 'Becomes a Brand Asset'
-      description: 'A limited co-branded collection builds your own story — sell-through margin, media content, and a reason for members to come back season after season.'
+    - title: 'Bir Marka Varlığına Dönüşür'
+      description: 'Sınırlı bir ortak markalı koleksiyon kendi hikâyenizi inşa eder — satış marjı, medya içeriği ve üyelerin her sezon geri dönmesi için bir neden.'
       icon: 'tabler:star'
 table:
-  title: 'Co-Brand Collection Tiers'
-  subtitle: 'Typical co-brand collection terms. Prices in USD, FOB Qingdao. Custom print designs add 15–20 working days for development; new molds are quoted per project.'
-  caption: 'All co-branded products remain OLagoon products and carry the OLagoon brand identity. Project scope, exclusivity window, and final terms are agreed in the Co-Brand Project Agreement.'
+  title: 'Ortak Marka Koleksiyonu Kademeleri'
+  subtitle: 'Tipik ortak marka koleksiyonu koşulları. Fiyatlar USD cinsindendir, FOB Qingdao. Özel baskı tasarımları geliştirme için 15-20 iş günü ekler; yeni kalıplar proje başına teklif edilir.'
+  caption: "Tüm ortak markalı ürünler OLagoon ürünü olarak kalır ve OLagoon marka kimliğini taşır. Proje kapsamı, münhasırlık penceresi ve nihai koşullar Ortak Marka Proje Anlaşması'nda karara bağlanır."
   head:
-    - Co-Brand Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Ortak Marka Kademesi
+    - Minimum Sipariş (adet)
+    - Teslim Süresi
+    - Ödeme
   rows:
-    - [Pilot Collection, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Standard Co-Branded Collection, 50–100, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Large / Multi-Region Collection, 100+, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [New Mold or Deep Localization, 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
+    - [Pilot Koleksiyon, 30–50, 12–16 hafta, '%30 depozito / %70 gönderim öncesi']
+    - [Standart Ortak Markalı Koleksiyon, 50–100, 12–16 hafta, '%30 depozito / %70 gönderim öncesi']
+    - [Büyük / Çok Bölgeli Koleksiyon, 100+, 10–14 hafta, '%30 depozito / %70 gönderim öncesi']
+    - [Yeni Kalıp veya Derin Yerelleştirme, 200+, 12–16 hafta + 15–20 gün kalıp, '%30 depozito / %70 gönderim öncesi']
 faqs:
-  title: 'Co-Brand — FAQ'
-  subtitle: 'How OLagoon co-branding works, and how it differs from OEM and private label.'
+  title: 'Ortak Marka — SSS'
+  subtitle: "OLagoon ortak markalaşması nasıl çalışır ve OEM'den ile private label'dan nasıl ayrılır."
   items:
-    - title: 'Is co-branding the same as OEM or private label?'
-      description: 'No. OLagoon no longer runs an open OEM/private-label program. Co-branded products remain OLagoon products — designed, engineered, quality-checked, and backed by the OLagoon brand. Your identity appears as a co-brand, not as an unbranded third-party product.'
-    - title: 'Who can start a co-brand project?'
-      description: 'Qualified pool and leisure businesses: existing country partners, swim schools, resorts and hotels, event organizers, and communities. Send us a project brief and we confirm applicability before design work begins.'
-    - title: 'Will co-branding conflict with my country distributor?'
-      description: 'No. The one-country-one-distributor model takes priority. Co-brand collections are coordinated with the local country partner where one exists, so no parallel or competing brand appears inside a protected territory.'
-    - title: 'What is the minimum order for a co-brand collection?'
-      description: 'Pilot collections start at 30–50 units. Standard collections are 50–100 units; large or multi-region editions are 100+ units. Custom development timelines are agreed per project.'
-    - title: 'What amounts to OLagoon quality versus partner input?'
-      description: 'OLagoon owns product design, engineering, materials, construction, QC, and warranty. Partners contribute collection concept, naming, colors, graphics input, and go-to-market. This keeps one quality standard across every collection.'
-    - title: 'How do I apply?'
-      description: 'Complete the co-brand inquiry form with your business, market, and collection idea. We review fit, then respond within 3 business days with a proposal and the Co-Brand Project Agreement.'
+    - title: 'Ortak markalaşma, OEM veya private label ile aynı mı?'
+      description: 'Hayır. OLagoon artık açık bir OEM/private-label programı yürütmüyor. Ortak markalı ürünler OLagoon ürünü olarak kalır — OLagoon markası tarafından tasarlanır, mühendislik uygulanır, kalite kontrolünden geçirilir ve garanti altına alınır. Kimliğiniz ortak marka olarak görünür; markasız bir üçüncü taraf ürünü olarak değil.'
+    - title: 'Ortak marka projesine kim başlayabilir?'
+      description: 'Nitelikli havuz ve dinlence işletmeleri: mevcut ülke ortakları, yüzme okulları, resortlar ve oteller, etkinlik düzenleyicileri ve topluluklar. Bize bir proje brifi gönderin, tasarım çalışması başlamadan önce uygulanabilirliği onaylayalım.'
+    - title: 'Ortak markalaşma, benim ülke distribütörümle çakışır mı?'
+      description: 'Hayır. Tek ülke-tek distribütör modeli önceliklidir. Ortak markalı koleksiyonlar, yerel ülke ortağı varsa onunla koordineli yürütülür; böylece korunan bir bölgede paralel veya rakip marka ortaya çıkmaz.'
+    - title: 'Ortak markalı bir koleksiyon için minimum sipariş nedir?'
+      description: 'Pilot koleksiyonlar 30-50 üniteyle başlar. Standart koleksiyonlar 50-100 ünitedir; büyük veya çok bölgeli sürümler 100+ ünitedir. Özel geliştirme zaman çizelgeleri proje başına kararlaştırılır.'
+    - title: 'OLagoon kalitesi ile ortak katkısı neleri kapsar?'
+      description: "OLagoon; ürün tasarımını, mühendisliği, malzemeleri, konstrüksiyonu, QC'yi ve garantiyi üstlenir. Ortaklar; koleksiyon konsepti, adlandırma, renkler, grafik katkısı ve pazara girişi sağlar. Bu, her koleksiyonda tek bir kalite standardı tutar."
+    - title: 'Nasıl başvururum?'
+      description: "İşletmeniz, pazarınız ve koleksiyon fikrinizle ortak marka talep formunu doldurun. Uygunluğu değerlendirir, ardından 3 iş günü içinde bir teklif ve Ortak Marka Proje Anlaşması'yla yanıt veririz."
 cta:
-  title: 'Build a limited collection your members will remember.'
-  subtitle: 'Start a co-brand project with OLagoon and turn your club, resort, or community into a season-long attraction — backed by OLagoon engineering and warranty.'
+  title: 'Üyelerinizin hatırlayacağı sınırlı bir koleksiyon inşa edin.'
+  subtitle: 'OLagoon ile bir ortak marka projesi başlatın ve kulübünüzü, resortunuzu veya topluluğunuzu — OLagoon mühendisliği ve garantisiyle desteklenen — sezon boyu süren bir cazibe merkezine dönüştürün.'
   actions:
-    - text: 'Start a Co-Brand Project'
+    - text: 'Ortak Marka Projesi Başlatın'
       href: /contact/?subject=Co-Brand Project
       variant: primary
-    - text: 'Explore Country Partnership'
+    - text: 'Ülke Ortaklığını Keşfedin'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Co-Brand With'
-  sentence: 'OLagoon co-brands with established pool and leisure businesses — country partners, swim schools, resorts and hotels, event organizers, and community programs — that want a distinctive, limited collection built on a reliable global brand.'
+  tagline: 'Kiminle Ortak Markalaşıyoruz'
+  sentence: 'OLagoon, güvenilir bir küresel marka üzerine kurulu, ayırt edici ve sınırlı bir koleksiyon isteyen köklü havuz ve dinlence işletmeleriyle — ülke ortakları, yüzme okulları, resortlar ve oteller, etkinlik düzenleyicileri ve topluluk programlarıyla — ortak markalaşır.'
   audiences:
-    - 'Country Distributors'
-    - 'Swim & Aquatic Clubs'
-    - 'Resorts & Hotels'
-    - 'Event & Festival Organizers'
-    - 'Community Programs'
+    - 'Ülke Distribütörleri'
+    - 'Yüzme ve Su Sporları Kulüpleri'
+    - 'Resortlar ve Oteller'
+    - 'Etkinlik ve Festival Düzenleyicileri'
+    - 'Topluluk Programları'

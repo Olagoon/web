@@ -1,98 +1,98 @@
 meta:
-  title: 'Request a Quotation — OEM pool Manufacturing | {SITE}'
-  description: 'Request a detailed quotation for your inflatable pools project. OEM/ODM manufacturing, private label, or custom fleets — we respond within 2 business days.'
+  title: 'Teklif Talebi — OEM havuz Üretimi | {SITE}'
+  description: 'Şişme havuz projeniz için ayrıntılı bir teklif isteyin. OEM/ODM üretimi, private label veya özel filolar — 2 iş günü içinde yanıt veriyoruz.'
   keywords:
-    - 'request pool quote'
-    - 'oem inflatable pool quote'
-    - 'pool factory quotation'
-    - 'inflatable pools price'
+    - 'havuz teklifi talep et'
+    - 'oem şişme havuz teklifi'
+    - 'havuz fabrikası fiyat teklifi'
+    - 'şişme havuz fiyatı'
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Project'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Teklif Alın
+  title: 'Projeniz İçin<br />Teklif Talep Edin'
+  subtitle: 'Gereksinimlerinizi bize anlatın, ekibimiz 2 iş günü içinde ayrıntılı bir teklifle yanıt verecek.'
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Nasıl Çalışır
+  subtitle: 'Sorudan teklife dört basit adım.'
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your product type, quantity, and specifications. The more detail you provide, the more accurate your quotation.'
+    - title: 'Adım 1: Gereksinimlerinizi Gönderin'
+      description: 'Aşağıdaki formu ürün türü, miktar ve şartnamelerinizle doldurun. Ne kadar ayrıntı verirseniz teklifiniz o kadar isabetli olur.'
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our engineering team reviews your requirements and may contact you for clarification. We provide recommendations on product configuration and options.'
+    - title: 'Adım 2: İnceleme ve Danışmanlık'
+      description: 'Mühendislik ekibimiz gereksinimlerinizi inceler ve açıklığa kavuşturmak için sizinle iletişime geçebilir. Ürün yapılandırması ve seçenekleri konusunda öneriler sunarız.'
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, MOQ, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'Adım 3: Teklifinizi Alın'
+      description: 'Birim fiyatlandırma, MOQ, teslim süresi, ödeme koşulları ve sevkiyat seçeneklerini içeren ayrıntılı bir teklif alırsınız. Genellikle 48 saat içinde.'
       icon: tabler:currency-dollar
-    - title: 'Step 4: Sample & Production'
-      description: 'After quote acceptance, we proceed to sample production (if applicable) or directly to mass production. Regular updates throughout the process.'
+    - title: 'Adım 4: Numune ve Üretim'
+      description: 'Teklifin kabulünden sonra numune üretimine (geçerliyse) veya doğrudan seri üretime geçeriz. Süreç boyunca düzenli bilgilendirme yapılır.'
       icon: tabler:building-factory
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us About Your Project'
-  subtitle: 'All fields with * are required.'
+  tagline: Teklif Formu
+  title: 'Projenizi Anlatın'
+  subtitle: '* ile işaretli tüm alanlar zorunludur.'
   contact_fields:
-    firstName: First Name
-    lastName: Last Name
-    companyName: Company Name
-    email: E-mail
+    firstName: Ad
+    lastName: Soyad
+    companyName: Şirket Adı
+    email: E-posta
   fields:
-    - name: Product Category
+    - name: Ürün Kategorisi
       type: select
       options:
-        - Inflatable Pools
-        - Portable Hot Tubs
-        - Thermal Cover
-        - Pool Accessory
-        - Custom OEM/ODM
-    - name: Application
+        - Şişme Havuzlar
+        - Taşınabilir Jakuzi
+        - Isı Yalıtımlı Kapak
+        - Havuz Aksesuarı
+        - Özel OEM/ODM
+    - name: Uygulama Alanı
       type: select
       options:
-        - Backyard / Family
-        - Resort & Hospitality
-        - Therapy & Rehabilitation
-        - Fire & Rescue Training
-        - Municipal / Institutional
-        - OEM / Private Label
-        - Personal / Recreational
-        - Other
-    - name: Quantity
+        - Arka Bahçe / Aile
+        - Resort ve Konukseverlik
+        - Terapi ve Rehabilitasyon
+        - İtfaiye ve Kurtarma Eğitimi
+        - Belediye / Kurumsal
+        - OEM / Özel Marka (Private Label)
+        - Kişisel / Rekreasyonel
+        - Diğer
+    - name: Miktar
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: örn. 50 adet
+    - name: Hedef Pazar
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: örn. Avrupa, Kuzey Amerika, Orta Doğu
+    - name: Teslimat Ülkesi
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Material Preference
+      placeholder: örn. İtalya, BAE, ABD, Avustralya
+    - name: Malzeme Tercihi
       type: select
       options:
-        - No Preference
-        - Marine-Grade PVC (1100 dtex)
-        - Drop-Stitch Core
-        - EVA Foam Padding
-    - name: Filtration & Pump Requirement
+        - Tercih Yok
+        - Denizcilik Sınıfı PVC (1100 dtex)
+        - Drop-Stitch Çekirdek
+        - EVA Köpük Dolgu
+    - name: Filtrasyon ve Pompası Gereksinimi
       type: text
-      placeholder: e.g. standard filtration package, electric pump, custom colors
-    - name: Customization Required
+      placeholder: örn. standart filtrasyon paketi, elektrikli pompa, özel renkler
+    - name: Gerekli Özelleştirme
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: örn. özel renkler, marka/logo, ambalaj, özel fittings
+    - name: Zaman Çizelgesi
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: örn. 90 gün içinde teslimat
+    - name: Ek Gereksinimler
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements — include reference drawings, specifications, or links if available
-    - name: Upload Specification
+      placeholder: Uygulama alanınızı, teknik şartnamelerinizi veya özel gereksinimlerinizi açıklayın — varsa referans çizimleri, şartnameleri veya bağlantıları ekleyin
+    - name: Şartname Yükle
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, DWG, DXF)
-    - name: Upload Logo / Artwork
+      placeholder: Şartname sayfanızı, çiziminizi veya referans belgenizi yükleyin (PDF, DWG, DXF)
+    - name: Logo / Grafik Yükle
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
+      placeholder: Özel markalama için logonuzu veya grafik çalışmanızı yükleyin (AI, EPS, PNG)
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our sales team and we will respond within 24 hours.'
+  title: 'E-postayla görüşmeyi mi tercih edersiniz?'
+  subtitle: 'Sorunuzu doğrudan satış ekibimize gönderin, 24 saat içinde yanıt vereceğiz.'
   actions:
     - variant: primary
-      text: Email us directly
+      text: Bize doğrudan e-posta gönderin
       href: /contact/

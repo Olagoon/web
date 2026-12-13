@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'Havuz Kiralama Ekipman Tedarikçisi ve Filo Çözümleri | {SITE}'
+  description: "Parti ve etkinlik kiralama işletmecileri için havuz kiralama ekipman tedarikçisi. Tekrarlayan kiralamalar için mühendislikle geliştirilmiş yüksek devir hızlı ticari drop-stitch havuzlar — UV'ye dayanıklı PVC, takviyeli dikişler, hızlı kuruyan yüzeyler. Kiralama işletmenizi OLagoon'la büyütün."
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: Kiralama İşletmecileri
+  title: 'Kiralama İşletmenizi<br />Güvenle Büyütün'
+  subtitle: 'Parti ve etkinlik kiralama işletmecileri için havuz kiralama ekipman tedarikçisi. Sezon boyunca hafta sonu üstüne hafta sonu kiralamalar için mühendislikle geliştirilmiş yüksek devir hızlı havuzlar. Takviminiz hiç boş kalmaz.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: Hafta sonu rezervasyonlarına hazır OLagoon havuzlarından oluşan kiralama filosu
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: Kiralama Zorluğuna Göre İnşa Edildi
+  subtitle: 'Her havuz, minimum bakımla 500+ kiralama döngüsü için mühendislikle geliştirilmiştir.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: '500+ Kiralama Döngüsü'
+      description: 'Vanalar ve dikişler, 500 kurulum, sökme ve yeniden rulo işleminin ötesinde döngü testine tabi tutuldu.'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: "UV'ye Dayanıklı Kumaş"
+      description: 'Tam bir sezon açık hava kullanımından sonra solma veya bozulma yok.'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'Drop-Stitch 2.0 Çekirdek'
+      description: "16.000 iplik/m² — 5-6 PSI'da rijit duvarlar, jenerik şişme ürünlerden çok daha sağlam."
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'Hızlı Kuruyan Yüzeyler'
+      description: 'Havuzlar silinir ve sonraki rezervasyon için 30 dakikadan kısa sürede yeniden rulo yapılır.'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'Kompakt Depolama'
+      description: 'Havuzlar depolama çantalarına katlanır — tam bir kiralama filosu tek bir kargo vanına sığar.'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'Renk Kodlu Boyutlar'
+      description: 'Personel, renk kodlu boyutlandırma sayesinde doğru havuzu anında kapar.'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: Operasyon Metrikleri
   stats:
-    - title: Pool Setup
-      amount: '< 30 min'
-    - title: Daily Care
-      amount: '~15 min'
-    - title: Parts Dispatch
-      amount: '48h'
-    - title: Defect Rate
-      amount: '< 0.5%'
+    - title: Havuz Kurulumu
+      amount: '< 30 dk'
+    - title: Günlük Bakım
+      amount: '~15 dk'
+    - title: Yedek Parça Gönderimi
+      amount: '48 sa'
+    - title: Kusur Oranı
+      amount: '< %0,5'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: Filo Boyutlandırma Rehberi
+  subtitle: 'Kiralama operasyonunuz için filo boyutunu ve gelir potansiyelini tahmin edin.'
   tiers:
-    - label: Starter Fleet
+    - label: Başlangıç Filosu
       pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
+      revenue: '$25K-$45K/yıl'
+    - label: Büyüyen Operasyon
       pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
+      revenue: '$45K-$90K/yıl'
+    - label: Çok Ekipli Operasyon
       pools: '8-12'
-      revenue: '$90K-$150K/yr'
+      revenue: '$90K-$150K/yıl'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'Kiralama işletmenizi büyütmeye hazır mısınız?'
+  subtitle: 'Kiralama fiyatlarını alın veya operasyonunuz için havuz modellerini karşılaştırın.'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'Kiralama Fiyatlarını Alın'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'Havuz Modellerini Karşılaştırın'
       href: '/compare/'
       variant: 'secondary'

@@ -1,85 +1,85 @@
 meta:
-  title: 'Our Team — Engineers & Builders | {SITE}'
-  description: 'Founded in 2012 in Qingdao, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts. Meet the team behind the factory.'
+  title: 'Ekibimiz — Mühendisler ve Üreticiler | {SITE}'
+  description: "2012'de Qingdao'da kurulan OLagoon, deniz mühendisleri, malzeme bilimcileri ve su sporları tutkunları tarafından inşa edildi. Fabrikanın ardındaki ekiple tanışın."
   keywords:
-    - 'OLagoon team'
-    - 'OLagoon engineers'
-    - 'inflatable pools manufacturer'
-    - 'pool factory team'
+    - 'OLagoon ekibi'
+    - 'OLagoon mühendisleri'
+    - 'şişme havuzlar üreticisi'
+    - 'havuz fabrikası ekibi'
 hero:
-  tagline: Our Team
-  title: 'The People Behind OLagoon<br />— Engineering Freedom on Water'
-  subtitle: 'Founded in 2012 in Qingdao, China, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts who believed in making professional-grade inflatable watercraft accessible worldwide.'
+  tagline: Ekibimiz
+  title: "OLagoon'un Ardındaki İnsanlar<br />— Suyun Üzerinde Mühendislik Özgürlüğü"
+  subtitle: "2012'de Çin'in Qingdao kentinde kurulan OLagoon, profesyonel sınıf şişme su araçlarını dünya genelinde erişilebilir kılmaya inanan deniz mühendisleri, malzeme bilimcileri ve su sporları tutkunları tarafından inşa edildi."
   image:
     src: /images/team-all.webp
-    alt: OLagoon full team photo — engineering, production, and leadership
+    alt: OLagoon tam ekip fotoğrafı — mühendislik, üretim ve liderlik
 founding:
-  tagline: Our Founding
-  title: 'From a Coastal Workshop<br />to a 12,000 m² Facility'
-  subtitle: 'OLagoon was founded by a team of marine engineers with decades of combined experience in inflatable pools design, PVC fabrication, and global marine equipment manufacturing.'
+  tagline: Kuruluşumuz
+  title: "Sahil Atölyesinden<br />12.000 m²'lik Tesise"
+  subtitle: 'OLagoon, şişme havuz tasarımı, PVC üretimi ve küresel deniz ekipmanı imalatında on yılların birikmiş deneyimine sahip bir deniz mühendisleri ekibi tarafından kuruldu.'
   items:
-    - title: 'Founded: 2012'
-      description: 'Established in Qingdao, China — a major maritime hub with deep shipbuilding heritage.'
+    - title: 'Kuruluş: 2012'
+      description: "Çin'in Qingdao kentinde kuruldu — derin gemi inşa mirasına sahip büyük bir denizcilik merkezi."
       icon: tabler:calendar
-    - title: '200+ Employees'
-      description: 'Including 50+ R&D engineers, quality control specialists, and production technicians.'
+    - title: '200+ Çalışan'
+      description: "50'den fazla Ar-Ge mühendisi, kalite kontrol uzmanı ve üretim teknisyeni dahil."
       icon: tabler:users
-    - title: '12,000 m² Facility'
-      description: 'Dedicated manufacturing plant with 6 production lines for inflatable pools.'
+    - title: '12.000 m² Tesis'
+      description: 'Şişme havuzlar için 6 üretim hattına sahip adanmış üretim tesisi.'
       icon: tabler:building-factory
-    - title: '50+ Countries Served'
-      description: 'Exporting to Europe, Americas, Middle East, Asia-Pacific, and Africa.'
+    - title: '50+ Ülkeye Hizmet'
+      description: "Avrupa, Amerika, Orta Doğu, Asya-Pasifik ve Afrika'ya ihracat."
       icon: tabler:globe
 leadership:
-  tagline: Leadership
-  title: 'Management & Engineering Leadership'
-  subtitle: 'Our leadership team brings together deep expertise in inflatable pool engineering, international trade, and quality management.'
+  tagline: Liderlik
+  title: 'Yönetim ve Mühendislik Liderliği'
+  subtitle: 'Liderlik ekibimiz şişme havuz mühendisliği, uluslararası ticaret ve kalite yönetimi alanlarında derin uzmanlığı bir araya getirir.'
   columns: 3
   items:
-    - title: 'Founder & CEO'
+    - title: 'Kurucu ve CEO'
       name: 'Toby Liu'
-      description: '15+ years in marine manufacturing. Previously led R&D at a major Chinese inflatable products manufacturer. Holds multiple patents in inflatable pools design.'
+      description: "Deniz imalatında 15 yıldan fazla deneyim. Önceden büyük bir Çinli şişme ürünler üreticisinde Ar-Ge'ye liderlik etti. Şişme havuz tasarımında birden fazla patente sahip."
       icon: tabler:crown
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-toby-liu-team.webp
-    - title: 'Chief Engineer'
+    - title: 'Baş Mühendis'
       name: 'Zhang Wei'
-      description: '20+ years in PVC fabrication and drop-stitch design. Former technical director at a European inflatable products brand.'
+      description: 'PVC üretimi ve drop-stitch tasarımında 20 yıldan fazla deneyim. Bir Avrupa şişme ürünler markasında eski teknik direktör.'
       icon: tabler:engine
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Head of R&D'
+    - title: 'Ar-Ge Başkanı'
       name: 'Chen Ming'
-      description: 'PhD in Materials Science. Specializes in drop-stitch technology and high-frequency welding processes. 10+ years in textile composites.'
+      description: 'Malzeme Bilimi doktorası. Drop-stitch teknolojisi ve yüksek frekanslı kaynak süreçlerinde uzmanlaşmıştır. Tekstil kompozitlerinde 10 yıldan fazla deneyim.'
       icon: tabler:flask
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Production Director'
+    - title: 'Üretim Direktörü'
       name: 'Liu Qiang'
-      description: '18+ years in lean manufacturing and production line optimization. Six Sigma Black Belt. Implemented ISO 9001 quality systems.'
+      description: 'Yalın üretim ve üretim hattı optimizasyonunda 18 yıldan fazla deneyim. Six Sigma Kara Kuşak. ISO 9001 kalite sistemlerini uygulamaya koydu.'
       icon: tabler:settings
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Quality Manager'
+    - title: 'Kalite Yöneticisi'
       name: 'Wang Fang'
-      description: '12+ years in marine quality control. Certified CE and ISO auditor. Oversees testing for every production batch.'
+      description: 'Deniz kalite kontrolünde 12 yıldan fazla deneyim. Sertifikalı CE ve ISO denetçisi. Her üretim partisinin testlerini denetler.'
       icon: tabler:shield-check
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Sales & Operations Director'
+    - title: 'Satış ve Operasyon Direktörü'
       name: 'Helen Lee'
-      description: '15+ years in international B2B trade. Managed co-brand and distribution partnerships across 30+ countries. Fluent in 4 languages.'
+      description: "Uluslararası B2B ticaretinde 15 yıldan fazla deneyim. 30'dan fazla ülkede ortak marka ve dağıtım ortaklıkları yönetti. 4 dilde akıcı."
       icon: tabler:briefcase
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-helen-contact-sales.webp
 philosophy:
-  tagline: Design Philosophy
-  title: 'Engineering-Led Design<br />— Every Detail Matters'
-  subtitle: 'Our engineering philosophy centers on three principles that guide every product we build.'
+  tagline: Tasarım Felsefesi
+  title: 'Mühendislik Öncüllü Tasarım<br />— Her Detay Önemlidir'
+  subtitle: 'Mühendislik felsefemiz, ürettiğimiz her ürünü yönlendiren üç ilke üzerine kuruludur.'
   list:
-    - 'Reliability First: Every OLagoon product is tested to withstand real-world conditions — from cold-climate installations to tropical resort rentals. We over-engineer where it matters most.'
-    - 'Manufacturing Precision: Our facilities use CNC cutting, high-frequency welding, and automated pressure testing. Every seam, every valve, every fitting meets documented specifications.'
-    - 'Continuous Innovation: Our R&D team evaluates new materials, production methods, and design improvements continuously. We do not wait for problems — we anticipate them.'
+    - 'Güvenilirlik Önce Gelir: Her OLagoon ürünü, soğuk iklim kurulumlarından tropik resort kiralamalarına kadar gerçek dünya koşullarına dayanacak şekilde test edilir. En çok önemli olan yerlerde aşırı mühendislik yaparız.'
+    - 'Üretim Hassasiyeti: Tesislerimiz CNC kesim, yüksek frekanslı kaynak ve otomatik basınç testi kullanır. Her dikiş, her vana, her bağlantı parçası belgelenmiş şartnameye uyar.'
+    - 'Sürekli İnovasyon: Ar-Ge ekibimiz sürekli olarak yeni malzemeleri, üretim yöntemlerini ve tasarım iyileştirmelerini değerlendirir. Sorunları beklemeyiz — öngörürüz.'
 cta:
-  title: 'Want to discuss a project with our team?'
-  subtitle: 'Our engineers are ready to advise on product selection, customization, and co-branded collections.'
+  title: 'Ekibimizle bir projeyi görüşmek ister misiniz?'
+  subtitle: 'Mühendislerimiz ürün seçimi, özelleştirme ve ortak markalı koleksiyonlar konusunda danışmanlığa hazır.'
   actions:
     - variant: primary
-      text: Contact our team
+      text: Ekibimizle iletişime geçin
       href: /contact/
-    - text: View our products
+    - text: Ürünlerimizi görün
       href: /products/

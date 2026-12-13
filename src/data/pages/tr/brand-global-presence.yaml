@@ -1,86 +1,86 @@
 meta:
-  title: 'Global Presence — pool Manufacturer Serving 50+ Countries | {SITE}'
-  description: 'OLagoon exports inflatable pools to 50+ countries across every continent. Professional manufacturer and supplier for brands, distributors, and fleets.'
+  title: 'Küresel Varlık — 50+ Ülkeye Hizmet Veren Havuz Üreticisi | {SITE}'
+  description: "OLagoon, her kıtada 50'den fazla ülkeye şişme havuz ihraç eder. Markalar, distribütörler ve filolar için profesyonel üretici ve tedarikçi."
   keywords:
-    - 'global pool manufacturer'
-    - 'inflatable pool exporter'
-    - 'pool factory china'
-    - 'professional pool supplier'
+    - 'küresel havuz üreticisi'
+    - 'şişme havuz ihracatçısı'
+    - 'çin havuz fabrikası'
+    - 'profesyonel havuz tedarikçisi'
 hero:
-  tagline: Global Presence
-  title: 'Serving 50+ Countries<br />Across Every Continent'
-  subtitle: 'From European resort operators to Australian outdoor retailers to Middle East hospitality groups — OLagoon pools are in backyards worldwide.'
+  tagline: Küresel Varlık
+  title: "Her Kıtada<br />50'den Fazla Ülkeye Hizmet"
+  subtitle: 'Avrupa resort işletmecilerinden Avustralyalı outdoor perakendecilerine, Orta Doğu konaklama gruplarına — OLagoon havuzları dünyanın her yerindeki arka bahçelerde.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global pool manufacturing and distribution
+    alt: OLagoon küresel havuz üretimi ve dağıtımı
 stats:
-  title: Global Reach
+  title: Küresel Erişim
   stats:
-    - title: Countries
+    - title: Ülke
       amount: '50+'
-    - title: Export Markets
-      amount: Europe, Americas, Asia, Middle East, Oceania
-    - title: Production
-      amount: Qingdao, China
-    - title: US Warehouse
+    - title: İhracat Pazarları
+      amount: Avrupa, Amerika, Asya, Orta Doğu, Okyanusya
+    - title: Üretim
+      amount: Qingdao, Çin
+    - title: ABD Deposu
       amount: Montclair, CA
 features3_markets:
-  tagline: Key Markets
-  title: 'Regional Expertise<br />for Local Requirements'
-  subtitle: 'We understand that different markets have different regulatory requirements, preferences, and use cases.'
+  tagline: Ana Pazarlar
+  title: 'Yerel Gereklilikler için<br />Bölgesel Uzmanlık'
+  subtitle: 'Farklı pazarların farklı mevzuat gereklilikleri, tercihleri ve kullanım senaryoları olduğunu biliyoruz.'
   isBeforeContent: false
   columns: 4
   items:
-    - title: Europe & UK
-      description: 'CE-certified products. Strong demand for pools across EU markets. UK distributors appreciate our quick turnaround.'
+    - title: Avrupa ve İngiltere
+      description: 'CE sertifikalı ürünler. AB pazarlarında güçlü havuz talebi. İngiltere distribütörleri hızlı teslimatımızı takdir ediyor.'
       icon: tabler:map-pin
-    - title: North America
-      description: 'ASTM F2666 compliant manufacturing. US warehouse in Montclair, CA for fast West Coast delivery. Growing demand for family, resort, and recreational pools.'
+    - title: Kuzey Amerika
+      description: "ASTM F2666 uyumlu üretim. Hızlı Batı Kıyısı teslimatı için Montclair, CA'daki ABD depomuz. Aile, resort ve dinlence havuzlarına artan talep."
       icon: tabler:map-pin
-    - title: Australia & Oceania
-      description: 'Strong market for pools and pool accessories. Australian distributors value our UV-resistant PVC construction in harsh sun conditions. Quick shipping from our Asia facility.'
+    - title: Avustralya ve Okyanusya
+      description: "Havuz ve havuz aksesuarları için güçlü pazar. Avustralyalı distribütörler sert güneş koşullarında UV'ye dayanıklı PVC konstrüksiyonumuza değer veriyor. Asya tesisimizden hızlı gönderi."
       icon: tabler:map-pin
-    - title: Middle East
-      description: 'Growing demand for premium backyard pools. Our commercial-grade pools are popular with resorts, schools, and rental centers. Custom configurations for high-temperature environments.'
+    - title: Orta Doğu
+      description: 'Premium arka bahçe havuzlarına artan talep. Ticari sınıf havuzlarımız resortlar, okullar ve kiralama merkezlerinde popüler. Yüksek sıcaklık ortamları için özel konfigürasyonlar.'
       icon: tabler:map-pin
 features3_distribution:
-  tagline: Distribution Network
-  title: 'Partnering with Distributors<br />Worldwide'
-  subtitle: 'We work with established pool equipment distributors, leisure brands, and institutional procurement agencies.'
+  tagline: Dağıtım Ağı
+  title: 'Dünyanın Her Yerinde<br />Distribütörlerle Ortaklık'
+  subtitle: 'Köklü havuz ekipmanı distribütörleri, dinlence markaları ve kurumsal satın alma ajanslarıyla çalışıyoruz.'
   isBeforeContent: false
   columns: 3
   items:
-    - title: Co-Brand Programs
-      description: 'Private label manufacturing for global leisure brands. We handle everything from design to production to drop-shipping.'
+    - title: Ortak Marka Programları
+      description: "Küresel dinlence markaları için private label üretimi. Tasarımdan üretime, drop-shipping'e kadar her şeyi biz yönetiyoruz."
       icon: tabler:building
-    - title: Distributor Network
-      description: 'Authorized distributors in 20+ countries carry stock and provide local support. New distributor inquiries welcome.'
+    - title: Distribütör Ağı
+      description: "20'den fazla ülkede yetkili distribütörler stok tutuyor ve yerel destek sağlıyor. Yeni distribütör başvuruları memnuniyetle karşılanır."
       icon: tabler:users
-    - title: Government & Institutional
-      description: 'Direct supply to resorts, training academies, and institutional procurement programs. Compliance with institutional procurement requirements.'
+    - title: Kamu ve Kurumsal
+      description: 'Resortlara, eğitim akademilerine ve kurumsal satın alma programlarına doğrudan tedarik. Kurumsal satın alma gerekliliklerine uyum.'
       icon: tabler:building-community
 steps2_logistics:
-  title: 'Global Logistics & Support'
-  subtitle: 'From factory to destination — we manage the entire supply chain.'
+  title: 'Küresel Lojistik ve Destek'
+  subtitle: 'Fabrikadan varış noktasına — tedarik zincirinin tamamını biz yönetiyoruz.'
   items:
-    - title: Shipping Options
-      description: 'Sea freight (FOB Qingdao), air freight for urgent orders, and express courier for samples and spare parts.'
+    - title: Gönderi Seçenekleri
+      description: 'Deniz yolu taşımacılığı (FOB Qingdao), acil siparişler için hava yolu ve numune ile yedek parçalar için ekspres kurye.'
       icon: tabler:truck-delivery
-    - title: US Warehouse
-      description: 'Stock held in Montclair, CA for fast delivery across North America. West Coast: 2-3 days, Central: 3-4 days, East Coast: 4-5 days.'
+    - title: ABD Deposu
+      description: "Kuzey Amerika genelinde hızlı teslimat için Montclair, CA'da stok. Batı Kıyısı: 2-3 gün, Orta Bölge: 3-4 gün, Doğu Kıyısı: 4-5 gün."
       icon: tabler:building-warehouse
-    - title: Spare Parts
-      description: 'Genuine OLagoon spare parts and consumables stocked year-round. Common parts ship within 24 hours.'
+    - title: Yedek Parçalar
+      description: 'Orijinal OLagoon yedek parçaları ve sarf malzemeleri yıl boyunca stokta. yaygın parçalar 24 saat içinde gönderilir.'
       icon: tabler:package
-    - title: Technical Support
-      description: 'Direct line to our engineering team for technical questions, repair advice, and replacement-part support. We support every pool generation we have built.'
+    - title: Teknik Destek
+      description: 'Teknik sorular, onarım tavsiyeleri ve yedek parça desteği için mühendislik ekibimize doğrudan hat. Ürettiğimiz her havuz neslini destekliyoruz.'
       icon: tabler:headset
 cta:
-  title: 'Want to become a distributor?'
-  subtitle: 'We are actively expanding our distribution network. Contact our export team to discuss partnership opportunities.'
+  title: 'Distribütör olmak ister misiniz?'
+  subtitle: 'Dağıtım ağımızı aktif olarak genişletiyoruz. Ortaklık fırsatlarını görüşmek için ihracat ekibimizle iletişime geçin.'
   actions:
     - variant: primary
-      text: Partnership inquiry
+      text: Ortaklık talebi
       href: /contact/
-    - text: View our product range
+    - text: Ürün yelpazemizi görün
       href: /products/

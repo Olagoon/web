@@ -1,91 +1,91 @@
 meta:
-  title: 'Community — Pool Owners & Family Stories | {SITE}'
-  description: 'The OLagoon community: pool owners, family fun, backyard transformations, and stories from inflatable pool enthusiasts.'
+  title: 'Topluluk — Havuz Sahipleri ve Aile Hikâyeleri | {SITE}'
+  description: 'OLagoon topluluğu: havuz sahipleri, aile eğlencesi, arka bahçe dönüşümleri ve şişme havuz tutkunlarından hikâyeler.'
   keywords:
-    - 'pool owner community'
-    - 'backyard pool club'
-    - 'pool meetups'
-    - 'backyard pool adventures'
+    - 'havuz sahibi topluluğu'
+    - 'arka bahçe havuz kulübü'
+    - 'havuz buluşmaları'
+    - 'arka bahçe havuz maceraları'
 hero:
-  tagline: 'Community'
-  title: 'The OLagoon Community'
+  tagline: 'Topluluk'
+  title: 'OLagoon Topluluğu'
   subtitle: |
-    Real people, real backyards, real summers. From first-time owners to<br />
-    hospitality operators — discover how our community makes the most of their pools.
+    Gerçek insanlar, gerçek arka bahçeler, gerçek yazlar. İlk kez sahip olanlardan<br />
+    konaklama işletmecilerine — topluluğumuzun havuzlarından en iyi şekilde yararlanışını keşfedin.
   image: 'https://assets.olagoon.com/images/olagoon/team/olagoon-helen-contact-sales.webp'
-  imageAlt: 'OLagoon community enjoying a backyard pool'
+  imageAlt: 'Arka bahçe havuzunun tadını çıkaran OLagoon topluluğu'
 
 stats:
-  title: 'Community by the numbers'
+  title: 'Rakamlarla topluluk'
   stats:
     - title: '50+'
-      description: 'Countries with OLagoon customers'
+      description: 'OLagoon müşterisi olan ülkeler'
     - title: '12+'
-      description: 'Years of backyard fun'
-    - title: '10,000+'
-      description: 'Happy families worldwide'
-    - title: '98%'
-      description: 'Would recommend OLagoon'
+      description: 'Yıllarca süren arka bahçe eğlencesi'
+    - title: '10.000+'
+      description: 'Dünya genelinde mutlu aile'
+    - title: '%98'
+      description: "OLagoon'u tavsiye eder"
 
 stories:
-  tagline: 'Owner Stories'
-  title: 'Real backyards from real people'
-  subtitle: 'Hear from families, swimmers, and operators who use OLagoon pools every summer.'
+  tagline: 'Sahip Hikâyeleri'
+  title: 'Gerçek insanlardan gerçek arka bahçeler'
+  subtitle: 'Her yaz OLagoon havuzlarını kullanan ailelerden, yüzücülerden ve işletmecilerden dinleyin.'
   items:
-    - name: 'Sarah & Mike'
-      title: 'Family Oasis owners, Canada'
-      content: 'We set up our Family Oasis at the lake cabin for a week. The kids swam every single day. The drop-stitch construction meant the 20 cm walls stayed rock-solid at full fill — a real pool experience from a box that fits in the trunk.'
+    - name: 'Sarah ve Mike'
+      title: 'Family Oasis sahipleri, Kanada'
+      content: "Family Oasis'ımızı bir haftalığına göl kenarındaki kulübemize kurduk. Çocuklar her gün yüzdü. Drop-stitch konstrüksiyon sayesinde 20 cm'lik duvarlar tam dolu halde sapasağlam kaldı — bagaja sığan bir kutudan gerçek bir havuz deneyimi."
       image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-      location: 'Algonquin Park, Canada'
+      location: 'Algonquin Park, Kanada'
     - name: 'Carlos R.'
-      title: 'Family Oasis owner, Spain'
-      content: 'The Family Oasis is our go-to for hot summers. The integrated seating is perfect for relaxing while the kids play, and the included sand-filter pump keeps the water crystal clear with barely any maintenance.'
+      title: 'Family Oasis sahibi, İspanya'
+      content: 'Family Oasis, sıcak yazlarımızın vazgeçilmezidir. Entegre oturma alanı çocuklar oynarken dinlenmek için mükemmel ve dahili kum filtreli pompa, neredeyse hiç bakım gerektirmeden suyu berrak tutuyor.'
       image: 'https://assets.olagoon.com/images/olagoon/products/family-oasis.webp'
-      location: 'Costa Brava, Spain'
-    - name: 'Lina & family'
-      title: 'Compact Plunge owners, Sweden'
-      content: 'Weekend fun in our small garden. The Compact Plunge fits our terrace perfectly and still fits the whole family for a cool-down. Sets up in about 30 minutes — no construction needed, just pure family fun all summer.'
+      location: 'Costa Brava, İspanya'
+    - name: 'Lina ve ailesi'
+      title: 'Compact Plunge sahipleri, İsveç'
+      content: 'Küçük bahçemizde hafta sonu eğlencesi. Compact Plunge terasımıza mükemmel oturuyor ve serinlemek için yine de tüm aileye yetiyor. Yaklaşık 30 dakikada kuruluyor — inşaat gerekmez, tüm yaz boyunca saf aile eğlencesi.'
       image: 'https://assets.olagoon.com/images/olagoon/products/compact-plunge.webp'
-      location: 'Stockholm, Sweden'
-    - name: 'Marco & Ana'
-      title: 'Grand Lagoon owners, Philippines'
-      content: 'We use our Grand Lagoon for daily swimming and weekend gatherings. After months of daily use in tropical conditions, the pool still performs like new. The 5 m length is enough for real laps — that would be impossible with lesser pools.'
+      location: 'Stockholm, İsveç'
+    - name: 'Marco ve Ana'
+      title: 'Grand Lagoon sahipleri, Filipinler'
+      content: "Grand Lagoon'ımızı günlük yüzme ve hafta sonu buluşmaları için kullanıyoruz. Tropik koşullarda aylarca günlük kullanımdan sonra havuz hâlâ yeni gibi performans gösteriyor. 5 metrelik uzunluk gerçek kulaçlar için yeterli — bu, daha vasat havuzlarla imkânsız olurdu."
       image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-      location: 'Palawan, Philippines'
+      location: 'Palawan, Filipinler'
     - name: 'Emma T.'
-      title: 'Compact Plunge owner, Australia'
-      content: 'I had never owned a pool before. The Compact Plunge is so easy to set up that I felt confident on my first try. Now I soak every evening after work. The learning curve is basically zero — and the pool looks amazing on the deck.'
+      title: 'Compact Plunge sahibi, Avustralya'
+      content: 'Daha önce hiç havuzum olmamıştı. Compact Plunge o kadar kolay kuruluyor ki ilk denememde kendime güvendim. Artık her akşam işten sonra suda dinleniyorum. Öğrenme eğrisi fiilen sıfır — ve havuz teras üzerinde harika görünüyor.'
       image: 'https://assets.olagoon.com/images/olagoon/products/compact-plunge.webp'
-      location: 'Gold Coast, Australia'
+      location: 'Gold Coast, Avustralya'
 
 adventures_cta:
-  tagline: 'Share Your Backyard'
-  title: 'Your story could be here'
-  subtitle: 'Follow OLagoon on Facebook or YouTube and tag your setup with #MyOlagoon for a chance to be featured.'
-  instagram: 'Join on Facebook'
-  youtube: 'Subscribe on YouTube'
-  facebook: 'Join on Facebook'
+  tagline: 'Arka Bahçenizi Paylaşın'
+  title: 'Sizin hikâyeniz burada olabilir'
+  subtitle: "OLagoon'u Facebook veya YouTube'ta takip edin ve öne çıkarılmak için kurulumunuzu #MyOlagoon etiketiyle paylaşın."
+  instagram: "Facebook'a katılın"
+  youtube: "YouTube'da abone olun"
+  facebook: "Facebook'a katılın"
 
 locations:
-  tagline: 'Global Community'
-  title: 'Where OLagoon lives'
-  subtitle: 'Follow OLagoon on Facebook or YouTube and tag your setup with #MyOlagoon for a chance to be featured.'
+  tagline: 'Küresel Topluluk'
+  title: "OLagoon'un yaşadığı yerler"
+  subtitle: "OLagoon'u Facebook veya YouTube'ta takip edin ve öne çıkarılmak için kurulumunuzu #MyOlagoon etiketiyle paylaşın."
   regions:
-    - title: 'Europe'
-      description: 'Stockholm · Lisbon · Costa Brava · Lake Como · Scottish Highlands'
-    - title: 'Asia Pacific'
+    - title: 'Avrupa'
+      description: 'Stockholm · Lizbon · Costa Brava · Como Gölü · İskoç Yaylaları'
+    - title: 'Asya Pasifik'
       description: 'Palawan · Gold Coast · Bali · Auckland · Okinawa'
-    - title: 'Americas'
-      description: 'Austin · Toronto · Florida Keys · Lake Tahoe · New Mexico'
-    - title: 'Middle East & Africa'
-      description: 'Dubai · Cape Town · Nairobi · Red Sea Coast · Amman'
+    - title: 'Amerika'
+      description: 'Austin · Toronto · Florida Keys · Tahoe Gölü · New Mexico'
+    - title: 'Orta Doğu ve Afrika'
+      description: 'Dubai · Cape Town · Nairobi · Kızıldeniz Kıyısı · Amman'
 
 cta:
-  title: 'Ready to join the community?'
-  subtitle: 'Every OLagoon pool is CE certified, backed by a 2-year warranty, and designed for real families. Find yours today.'
+  title: 'Topluluğa katılmaya hazır mısınız?'
+  subtitle: 'Her OLagoon havuzu CE sertifikalıdır, 2 yıllık garantiyle desteklenir ve gerçek aileler için tasarlanmıştır. Kendinizinkini bugün bulun.'
   actions:
     - variant: primary
-      text: 'Explore products'
+      text: 'Ürünleri keşfedin'
       href: '/products/'
-    - text: 'Share your story'
+    - text: 'Hikâyenizi paylaşın'
       href: '/contact/'

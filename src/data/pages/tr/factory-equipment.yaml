@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'Fabrika Ekipmanı — Kesim, RF Kaynak ve Baskı | {SITE}'
+  description: 'Endüstriyel sınıf OLagoon üretim ekipmanı: şişme havuzlar için PVC kesim, RF kaynak, dijital baskı, montaj ve test.'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'havuz imalat ekipmanı'
+    - 'şişme havuzlar fabrikası'
+    - 'rf kaynak pvc'
+    - 'şişme havuz üretimi'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: Ekipman
+  title: Üretim Ekipmanı ve Makineleri
+  subtitle: Kesim, kaynak, baskı ve montaj genelinde endüstriyel sınıf ekipman
+  back_label: Fabrikaya dön
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: Kesim ve Malzeme Hazırlığı
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+      - name: Otomatik PVC Kesim Makinesi
+        spec: CNC kontrollü, 6,5 m × 2,5 m, 0,1 mm hassasiyet
+        desc: PVC ve drop-stitch kumaşlar için bilgisayar kontrollü otomatik kesim makinesi. Yerleşim yazılımı malzeme kullanımını optimize ederek israfı %5''in altına indirir.
+      - name: Kumaş Serme Makinesi
+        spec: 3 m maksimum genişlik, gerginlik kontrollü besleme
+        desc: Kesim öncesi bozulmayı önlemek için kumaşı kontrollü gerginlikle tek veya çok katmanlı serer.
 
-  - title: Chamber Welding & Bonding
+  - title: Hazne Kaynağı ve Bağlama
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+      - name: Isı Sızdırmazlık Makinesi
+        spec: Sıcak hava kaynağı, değişken 200–600 °C, 0,5–5 m/dk
+        desc: PVC ve dikiş bandı birleştirmelerini bağlamak ve kaynaklamak için sıcak hava ısı sızdırmazlık makinesi. Duvar haznelerinin ve zemin birleştirmelerinin geçici tutturulması, sızdırmazlaştırılması ve kaynaştırılması için kullanılır.
+      - name: Dielektrik RF Presi
+        spec: 15 kW, tabla 2000 × 600 mm
+        desc: Ana boyuna dikişler, dikiş bantları ve büyük hazne imalatı için radyo frekanslı kaynak presi.
+      - name: CNC Kontrollü RF Kaynak Makinesi
+        spec: 8 kW, XY tabla 2500 × 1200 mm
+        desc: Karmaşık geometriler, logo kabartması ve hassas yama işleri için programlanabilir kavisli dikiş kaynağı.
 
-  - title: pools Manufacturing
+  - title: Havuz İmalatı
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+      - name: Drop-Stitch Çekirdek Laminasyon Presi
+        spec: 5 m uzunluğa kadar drop-stitch çekirdekler için büyük format pres
+        desc: Drop-stitch çekirdeklerin dış PVC laminatlara hassas laminasyonu. Her katman, tutarlı kalite ve dayanım için basınçla bağlanır.
+      - name: CNC Router (5 eksenli)
+        spec: 3 m × 2 m × 1 m çalışma alanı, su soğutmalı mil
+        desc: Vana portlarının, tutamaç kesiklerinin ve özel havuz bileşenlerinin işlenmesi.
 
-  - title: Pool Printing & Decoration
+  - title: Havuz Baskı ve Dekorasyon
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+      - name: Dijital Yazıcı
+        spec: Yüksek çözünürlüklü mürekkep püskürtmeli, 2 m''ye kadar baskı genişliği
+        desc: Tam renkli havuz duvarı grafikleri için kumaşa doğrudan dijital baskı. UV''ye dayanıklı su bazlı mürekkeplerle özel desenler, geçişler ve fotoğraf kalitesinde görüntüler basar.
+      - name: Serigrafi Makinesi
+        spec: Manuel ve yarı otomatik, çok renkli hizalama
+        desc: Havuz logoları, marka işaretleri ve tekrarlayan desenler için serigrafi. Canlı renk doygunluğuyla dayanıklı, opak baskılar sağlar.
 
-  - title: Assembly & Fitting
+  - title: Montaj ve Donanım
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+      - name: Havuz Montaj İstasyonu
+        spec: Modüler ayarlanabilir, çok istasyonlu düzen
+        desc: Tutamaçların, D-halkaların, vanaların, tahliye bağlantılarının ve aksesuarların havuz gövdelerine montajı.
+      - name: Vana Montaj Presi
+        spec: Pnömatik, ayarlanabilir basınç
+        desc: Halkey-Roberts ve Leafield vanalarının hassas montajı ve sızdırmazlaştırılması.
+      - name: Aksesuar Bağlama Presi
+        spec: 3 m × 1,5 m, sıcaklık kontrollü
+        desc: Tutamaçların, D-halkaların ve montaj yamalarının tutarlı soyulma dayanımıyla havuz duvarlarına ısı kaynağıyla bağlanması.
 
-  - title: Testing & Quality Control
+  - title: Test ve Kalite Kontrol
     items:
-      - name: Universal Tensile Tester
+      - name: Evrensel Çekme Test Cihazı
         spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+        desc: Kumaş partileri için kopma kuvveti, kopmadaki uzama ve yırtılma yayılımı testi.
+      - name: Hava Tutma Test Düzeni
+        spec: Programlanabilir, 30 dakikalık basınç tutma
+        desc: Montajdan önce her duvar haznesi için otomatik basınç tutma testi.
+      - name: Dikiş Soyulma Test Cihazı
+        spec: Motorlu 180° soyulma, 100 mm/dk
+        desc: ASTM D751''e göre kaynak ve yapıştırılmış dikiş soyulma dayanımı testi.
+      - name: Xenon Arkı Yaşlandırma Kabini
+        spec: 2000 saat maruziyet
+        desc: Renk değişimi ve dayanım korunumu için UV direnci testi.
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: Fabrika turu ile ilgileniyor musunuz?
+  desc: Qingdao tesisimize ziyaretçileri memnuniyetle ağırlarız. Ekipmanımızı ve süreçlerimizi yerinde görün.
+  label: Ziyaret planlayın →
   link: /contact/

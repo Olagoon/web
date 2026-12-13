@@ -1,63 +1,63 @@
 meta:
-  title: 'Business Solutions — A Pool Program for Every Business | {SITE}'
-  description: 'OLagoon business solutions: drop-stitch pool programs for resorts, swim schools, rentals, retail, distribution, and private labels. Professional inflatable pool manufacturer for B2B.'
+  title: 'İş Çözümleri — Her İşletmeye Uygun Bir Havuz Programı | {SITE}'
+  description: 'OLagoon iş çözümleri: resortlar, yüzme okulları, kiralama, perakende, distribütörlük ve private label için drop-stitch havuz programları. B2B için profesyonel şişme havuz üreticisi.'
   keywords:
-    - 'pool business solutions'
-    - 'inflatable pool supplier'
-    - 'commercial inflatable pools'
-    - 'inflatable pool manufacturer'
+    - 'havuz iş çözümleri'
+    - 'şişme havuz tedarikçisi'
+    - 'ticari şişme havuzlar'
+    - 'şişme havuz üreticisi'
 hero:
-  tagline: Business Solutions
-  title: 'Pool Solutions<br />For Every Business'
-  subtitle: 'From resorts to retail, rental operators to global distributors — OLagoon provides complete drop-stitch pool programs tailored to your business model.'
+  tagline: İş Çözümleri
+  title: 'Her İşletme İçin<br />Havuz Çözümleri'
+  subtitle: 'Resortlardan perakendeye, kiralama işletmecilerinden küresel distribütörlere — OLagoon, iş modelinize uyarlanmış eksiksiz drop-stitch havuz programları sunar.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools for business and professional applications
+    alt: İş ve profesyonel uygulamalar için OLagoon havuzları
 stats:
-  title: OLagoon at a Glance
+  title: OLagoon Bir Bakışta
   stats:
-    - title: Years Experience
-      amount: Since 2012
-    - title: Custom Solutions
+    - title: Yıllık Deneyim
+      amount: 2012''den beri
+    - title: Özel Çözümler
       amount: 100+
-    - title: Markets Served
+    - title: Hizmet Verilen Pazar
       amount: '50+'
-    - title: Pools Delivered
-      amount: 15,000+
+    - title: Teslim Edilen Havuz
+      amount: 15.000+
 features3_solutions:
-  tagline: Solutions By Business Type
-  title: 'Purpose-Built Pools<br />For Your Business'
+  tagline: İşletme Türüne Göre Çözümler
+  title: 'İşletmeniz İçin<br />Amaca Yönelik Havuzlar'
   isBeforeContent: false
   columns: 2
   items:
-    - title: Resorts & Hotels
-      description: 'Complete resort pool programs for hospitality properties — durable drop-stitch pools, custom branding, and staff training support.'
+    - title: Resortlar ve Oteller
+      description: 'Konaklama tesisleri için eksiksiz resort havuzu programları — dayanıklı drop-stitch havuzlar, özel markalama ve personel eğitimi desteği.'
       icon: tabler:building
       link: /solutions/resorts-hotels/
-    - title: Swim Schools & Clubs
-      description: 'Shallow, controllable water for lessons and training — commercial-grade pools with supervised-program pricing.'
+    - title: Yüzme Okulları ve Kulüpler
+      description: 'Dersler ve antrenman için sığ, kontrol edilebilir su — denetimli program fiyatlandırmasıyla ticari sınıf havuzlar.'
       icon: tabler:users
       link: /solutions/swim-school-pool-program/
-    - title: Rental & Events Operators
-      description: 'High-rotation pools engineered for repeated rentals. UV-resistant, quick-dry, compact — designed for the rental grind.'
+    - title: Kiralama ve Etkinlik İşletmecileri
+      description: "Tekrarlayan kiralamalar için mühendislikle geliştirilmiş yüksek devir hızlı havuzlar. UV'ye dayanıklı, hızlı kuruyan, kompakt — kiralama zorluğuna göre tasarlandı."
       icon: tabler:currency-dollar
       link: /solutions/rental-operators/
-    - title: Retail Partners
-      description: 'Sell the fastest-growing inflatable pool brand in your market. Full product line, marketing materials, dropshipping, and competitive margins.'
+    - title: Perakende Ortakları
+      description: 'Pazarınızın en hızlı büyüyen şişme havuz markasını satın. Eksiksiz ürün hattı, pazarlama materyalleri, dropshipping ve rekabetçi marjlar.'
       icon: tabler:shopping-cart
       link: /solutions/retail-partners/
-    - title: Distributors
-      description: 'Exclusive territories, complete product portfolio, dedicated account management. Join our global distribution network in 50+ countries.'
+    - title: Distribütörler
+      description: 'Münhasır bölgeler, eksiksiz ürün portföyü, adanmış hesap yönetimi. 50+ ülkedeki küresel distribütörlük ağımıza katılın.'
       icon: tabler:world
       link: /solutions/distributors/
-    - title: Build Your Own Brand
-      description: 'End-to-end OEM/ODM pool manufacturing — design, prototyping, mass production, and logistics. Launch your brand with OLagoon.'
+    - title: Kendi Markanızı Kurun
+      description: "Uçtan uca OEM/ODM havuz üretimi — tasarım, prototipleme, seri üretim ve lojistik. Markanızı OLagoon'la başlatın."
       icon: tabler:package
       link: /solutions/build-your-own-brand/
 cta:
-  title: 'Not sure which solution fits your needs?'
-  subtitle: 'Describe your application to our team and we will recommend the right configuration.'
+  title: 'Hangi çözümün ihtiyaçlarınıza uygun olduğundan emin değil misiniz?'
+  subtitle: 'Uygulama alanınızı ekibimize anlatın, size doğru yapılandırmayı önerelim.'
   actions:
     - variant: primary
-      text: Get a recommendation
+      text: Öneri alın
       href: /contact/

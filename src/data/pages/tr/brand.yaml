@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'OLagoon Markası — Havuz Mühendisliği ve Ortaklık | {SITE}'
+  description: 'OLagoon: ortak markalı koleksiyonlar, private label ve ülke dağıtım programları yoluyla dinlence markaları, distribütörler, yüzme kulüpleri ve kuruluşlarla ortaklık kuran bir şişme havuz markası.'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'OLagoon markası'
+    - 'şişme havuzlar markası'
+    - 'çin havuz üreticisi'
 hero:
-  tagline: Brand
+  tagline: Marka
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: Her Sörfçü için Okyanus Performansı
+  cta: Ürünleri Keşfet →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: Havuzları Keşfedin
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: Konumlandırma
+  subtitle: Her Sörfçü için Okyanus Performansı
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: Ürünler
+  cta: Tüm Ürünler →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: Küresel
+  title: '{count} Bölgede Mevcut'
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: Sosyal
+  title: Sörfçülerin okuduğu içerikler
+  read_guide: Rehberi oku →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: Okyanus yolculuğunuza başlayın
+  subtitle: Her ürün CE sertifikalı. Garanti destekli. Gerçek arka bahçeler için mühendislikle tasarlandı.
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: '{BRAND} Hakkında'

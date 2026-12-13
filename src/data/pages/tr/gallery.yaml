@@ -1,25 +1,25 @@
 meta:
-  title: 'Gallery — inflatable pools | {SITE}'
-  description: 'Browse the OLagoon gallery: inflatable pools, factory, and production photos from our professional inflatable pool factory.'
+  title: 'Galeri — şişme havuzlar | {SITE}'
+  description: 'OLagoon galerisine göz atın: profesyonel şişme havuz fabrikamızdan şişme havuzlar, fabrika ve üretim fotoğrafları.'
   keywords:
-    - 'pool photos'
-    - 'inflatable pools gallery'
-    - 'inflatable pool pictures'
-    - 'inflatable pools photos'
+    - 'havuz fotoğrafları'
+    - 'şişme havuzlar galerisi'
+    - 'şişme havuz resimleri'
+    - 'şişme havuzlar görselleri'
 hero:
-  tagline: Gallery
-  title: Gallery
-  subtitle: Product shots, factory floor, and adventures on the water
+  tagline: Galeri
+  title: Galeri
+  subtitle: Ürün çekimleri, fabrika katı ve su üstü maceraları
 
 albums:
-  - title: pools
-    desc: Drop-stitch inflatable pools for families, swim training, and backyard fun.
+  - title: Havuzlar
+    desc: Aileler, yüzme eğitimi ve arka bahçe eğlencesi için drop-stitch şişme havuzlar.
     images:
       - https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
       - https://assets.olagoon.com/images/olagoon/hero/tech-meeting-small.webp
       - https://assets.olagoon.com/images/olagoon/hero/olagoon-hero-design-concept.webp
-  - title: Factory & Workshop
-    desc: Our 12,000 m² manufacturing facility in Qingdao, China.
+  - title: Fabrika ve Atölye
+    desc: Çin''in Qingdao kentindeki 12.000 m²''lik üretim tesisimiz.
     images:
       - https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
       - https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
@@ -27,7 +27,7 @@ albums:
       - https://assets.olagoon.com/images/olagoon/factory/olagoon-pressure-testing.webp
 
 cta:
-  title: Want to see more?
-  desc: Follow us on social media for the latest product releases, factory updates, and customer adventures.
+  title: Daha fazlasını görmek ister misiniz?
+  desc: En yeni ürün lansmanları, fabrika güncellemeleri ve müşteri maceraları için bizi sosyal medyada takip edin.
   instagram: Instagram
   youtube: YouTube

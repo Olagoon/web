@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'Havuz Toptan Satış Distribütörlük Ortak Programı | {SITE}'
+  description: "OLagoon'un küresel havuz toptan satış distribütörlük ağına katılın. Münhasır bölgeler, eksiksiz şişme havuz ürün portföyü, rekabetçi toptan fiyatlar ve 50+ ülkede adanmış hesap yönetimi."
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: Distribütörler
+  title: 'Küresel Distribütörlük<br />Ağımıza Katılın'
+  subtitle: 'Münhasır bölgeler, eksiksiz şişme havuz ürün portföyü ve dünya standartlarında destek içeren havuz toptan satış distribütörlük ortak programı. OLagoon 50+ ülkeye sevkiyat yapıyor — köklü açık hava ve leisure distribütörleri arıyoruz.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: OLagoon havuz tasarım ve mühendislik ekibi toplantısı
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: Distribütörlere Sunulanlar
+  subtitle: 'Pazarınızda başarılı olmanız için gereken her şey.'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'Münhasır bölge hakları'
+    - 'Eksiksiz ürün kataloğu (havuz, aksesuarlar, yedek parçalar)'
+    - 'Rekabetçi toptan satış fiyatları'
+    - 'Pazarlama ve satış materyalleri (çevrilmiş)'
+    - 'Eğitim programı (ürün, satış, bakım)'
+    - 'Fuar desteği'
+    - 'Numune programı'
+    - 'Drop-ship kabiliyeti'
+    - 'Adanmış distribütör hesap yöneticisi'
+    - '45-60 günlük ödeme koşulları'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: Mevcut Distribütörlük
+  subtitle: 'OLagoon halihazırda bu pazarlara doğrudan hizmet veriyor.'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
-    - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
-    - name: Oceania
-      countries: 'Australia, New Zealand'
-    - name: Africa
-      countries: 'South Africa, Morocco'
+    - name: Avrupa
+      countries: 'Fransa, Almanya, Birleşik Krallık, İspanya, İtalya, Hollanda, İsveç, Norveç, Polonya, Yunanistan'
+    - name: Asya
+      countries: 'Japonya, Güney Kore, Çin, Tayland, Singapur'
+    - name: Orta Doğu
+      countries: 'BAE, Suudi Arabistan'
+    - name: Amerika
+      countries: 'ABD, Kanada, Brezilya, Meksika'
+    - name: Okyanusya
+      countries: 'Avustralya, Yeni Zelanda'
+    - name: Afrika
+      countries: 'Güney Afrika, Fas'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'Distribütör olmaya hazır mısınız?'
+  subtitle: 'Distribütör programımıza başvurun veya distribütör bilgi setimizi indirin.'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'Distribütör Programına Başvurun'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'Distribütör Setini İndirin'
       href: '/resources/download-catalog/'
       variant: 'secondary'

@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'B2B Müşteri Çözümleri Matrisi | {SITE}'
+  description: 'Outdoor girişimi kurucularından yaz kampı işletmecilerine kadar 12 müşteri türünü kapsayan eksiksiz OLagoon B2B müşteri çözümleri matrisi.'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: B2B Müşteri Çözümleri
+  title: 'İşletmenize Uygun<br />12 B2B Çözümü'
+  subtitle: 'Girişim kurucularından küresel distribütörlere — iş modeliniz, sektörünüz ve hedefleriniz için tasarlanmış tam OLagoon çözümünü bulun.'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: OLagoon fabrikası ve üretim tesisi
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: Müşteri Çözümleri Matrisi
+  subtitle: 'Her müşteri türü, temel ihtiyacı ve onlar için tasarlanmış OLagoon çözüm sayfası.'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: Outdoor Girişimi Kurucusu
+      need: Marka Yaratma
+      solutionPage: Havuz Markanızı Kurun
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: Mevcut Outdoor Marka Yöneticisi
+      need: Outdoor Marka Genişlemesi
+      solutionPage: Outdoor Marka Portföyünü Genişletin
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: E-ticaret Girişimcisi
+      need: E-ticaret Büyümesi
+      solutionPage: E-ticaret Havuz Markası Geliştirme
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: Wellness ve Spa İşletmecisi
+      need: Wellness Programlama
+      solutionPage: Wellness ve Spa Havuz Programı
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: Kiralama ve Etkinlik İşletmecisi
+      need: Kiralama Operasyonları
+      solutionPage: Dayanıklı Havuz Kiralama Filosu
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: Resort ve Otel İşletmecisi
+      need: Konuk Olanakları
+      solutionPage: Resort Havuz Paketi
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: Yüzme Okulu ve Su Sporları Programı
+      need: Eğitim ve Öğretim
+      solutionPage: Yüzme Okulu Havuz Programı
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: Lüks Villa ve Tatil Kiralama İşletmecisi
+      need: Premium Konuk Deneyimi
+      solutionPage: Lüks Villa Havuz Paketi
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: Perakende Zinciri Alıcısı
+      need: Perakende Kanalı
+      solutionPage: Perakende Private Label Programı
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: Bölgesel Distribütör ve Tedarik Zinciri Ortağı
+      need: Bölgesel Dağıtım
+      solutionPage: Bölgesel OEM ve Tedarik Zinciri Ortağı
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: Kurumsal Etkinlik ve Aktivasyon Ajansı
+      need: Kurumsal Etkinlikler
+      solutionPage: Kurumsal Etkinlik Havuz Paketi
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: Yaz Kampı ve Gençlik Programı İşletmecisi
+      need: Gençlik Programları
+      solutionPage: Yaz Kampı Havuz Paketi
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: 'Hangi çözümün işletmenize uygun olduğundan emin değil misiniz?'
+  subtitle: 'Projenizi B2B ekibimize anlatın; doğru konfigürasyonu ve fiyatlandırmayı önerelim.'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: B2B Ekibimizle Görüşün
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: Katalog İndirin
       href: /resources/download-catalog/

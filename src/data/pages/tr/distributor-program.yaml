@@ -1,117 +1,123 @@
 meta:
-  title: 'Country Partners — One Country, One Official OLagoon Distributor | {SITE}'
-  description: 'Apply to become the official OLagoon distributor for your country. One authorized partner per market, territory protection, direct-factory margins, annual rebates, and a 10-module country partner support program for global pool distributors.'
+  title: 'Ülke Ortakları — Tek Ülke, Tek Resmi OLagoon Distribütörü | {SITE}'
+  description: 'Ülkenizin resmi OLagoon distribütörü olmak için başvurun. Pazar başına bir yetkili ortak, bölge koruması, doğrudan fabrika marjları, yıllık primler ve küresel havuz distribütörleri için 10 modüllü ülke ortağı destek programı.'
   keywords:
-    - 'country partnership program'
-    - 'become a distributor'
-    - 'pool distributorship'
-    - 'one country one distributor'
-    - 'inflatable pool distributor'
-    - 'pool distribution'
-    - 'country partnership application'
+    - 'ülke ortaklığı programı'
+    - 'distribütör olun'
+    - 'havuz distribütörlüğü'
+    - 'tek ülke tek distribütör'
+    - 'şişme havuz distribütörü'
+    - 'havuz dağıtımı'
+    - 'ülke ortaklığı başvurusu'
 hero:
-  tagline: 'Country Partnership'
-  title: 'One Country.<br />One Official OLagoon Distributor.'
-  subtitle: 'OLagoon appoints a single authorized country distributor for each approved market. Exclusive territory, dealer pricing with annual rebates, and a full distributor support program — in exchange for a signed agreement and a real commitment to build the market.'
+  tagline: 'Ülke Ortaklığı'
+  title: 'Tek Ülke.<br />Tek Resmi OLagoon Distribütörü.'
+  subtitle: 'OLagoon, onaylanan her pazar için tek bir yetkili ülke distribütörü atar. Münhasır bölge, yıllık primli distribütör fiyatları ve eksiksiz bir distribütör destek programı — karşılığında imzalı bir anlaşma ve pazarı inşa etmeye gerçek bir bağlılık.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Ülke Ortaklığına Başvurun'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Find Your Local Distributor'
+    - text: 'Yerel Distribütörünüzü Bulun'
       href: /distributor-program/
       variant: secondary
-    - text: 'Request Dealer Price List'
+    - text: 'Distribütör Fiyat Listesini Talep Edin'
       href: /contact/?subject=Dealer Price List
       variant: secondary
 stats:
   - value: '1'
-    label: 'Official distributor per country or region'
+    label: 'Ülke veya bölge başına resmi distribütör'
   - value: '100–300'
-    label: 'Minimum first order (Country / Regional)'
+    label: 'Minimum ilk sipariş (Ülke / Bölgesel)'
   - value: '50+'
-    label: 'Countries served globally'
+    label: 'Küresel ölçekte hizmet verilen ülke'
   - value: '12–16'
-    label: 'Weeks standard lead time (FOB Qingdao)'
+    label: 'Hafta standart teslim süresi (FOB Qingdao)'
 features:
-  title: 'Why Partner With OLagoon'
-  subtitle: 'A one-country-one-distributor model with the support structure to make the territory pay. Exclusivity is earned and maintained — not a permanent right.'
+  title: 'Neden OLagoon ile Ortak Olunmalı'
+  subtitle: 'Bölgenin kâr etmesini sağlayacak destek yapısıyla, tek ülke-tek distribütör modeli. Münhasırlık kazanılır ve korunur — kalıcı bir hak değildir.'
   columns: 3
   items:
-    - title: 'Territory Exclusivity'
-      description: 'One authorized distributor per country or region. No parallel imports, no internal competition. Your investment builds your own moat.'
+    - title: 'Bölge Münhasırlığı'
+      description: 'Ülke veya bölge başına tek yetkili distribütör. Paralel ithalat yok, iç rekabet yok. Yatırımınız kendi hendeğinizi inşa eder.'
       icon: 'tabler:shield-check'
-    - title: 'Channel Conflict Protection'
-      description: 'Direct orders from your region are routed through you, and pricing protects your margin. OLagoon does not sell around its country partners.'
+    - title: 'Kanal Çatışması Koruması'
+      description: 'Bölgenizden gelen doğrudan siparişler sizin üzerinizden yönlendirilir ve fiyatlandırma marjınızı korur. OLagoon, ülke ortaklarının yanından satış yapmaz.'
       icon: 'tabler:users'
-    - title: 'Direct-Factory Margins & Rebates'
-      description: 'Dealer price list with rebates on committed volumes. No middlemen. FOB Qingdao shipping with full export documentation.'
+    - title: 'Doğrudan Fabrika Marjları ve Primler'
+      description: 'Taahhüt edilen hacimler üzerinden primli distribütör fiyat listesi. Aracı yok. Tam ihracat belgeleriyle FOB Qingdao gönderimi.'
       icon: 'tabler:coins'
-    - title: '10-Module Partner Support Program'
-      description: 'Onboarding, go-to-market, training, marketing and joint market funding, spare parts and after-sales, warranty, ordering tools, and a partner portal — covered in your Distribution Agreement.'
+    - title: '10 Modüllü Ortak Destek Programı'
+      description: 'Oryantasyon, pazara giriş, eğitim, pazarlama ve ortak pazar fonu, yedek parçalar ve satış sonrası, garanti, sipariş araçları ve ortak portalı — Dağıtım Anlaşmanızda yer alır.'
       icon: 'tabler:rocket'
-    - title: 'Marketing & Joint Market Funds'
-      description: 'Localized campaign assets, dealer POS materials, event kits, digital content in multiple languages, and co-marketing support for launch seasons.'
+    - title: 'Pazarlama ve Ortak Pazar Fonları'
+      description: 'Yerelleştirilmiş kampanya varlıkları, distribütör POS materyalleri, etkinlik kitleri, çok dilli dijital içerik ve lansman sezonları için ortak pazarlama desteği.'
       icon: 'tabler:mood-smile'
-    - title: 'Product, Sales & Technical Training'
-      description: 'Structured onboarding sessions on product, sales, and technical knowledge, with updated materials as the range evolves.'
+    - title: 'Ürün, Satış ve Teknik Eğitim'
+      description: 'Ürün, satış ve teknik bilgi üzerine yapılandırılmış oryantasyon oturumları; seri genişledikçe güncellenen materyallerle.'
       icon: 'tabler:presentation'
-    - title: 'Spare Parts & After-Sales Support'
-      description: 'Spare parts supply, warranty registration and claims handling, and product datasheets and manuals for your local service team.'
+    - title: 'Yedek Parça ve Satış Sonrası Destek'
+      description: 'Yedek parça tedariki, garanti kaydı ve talep yönetimi ile yerel servis ekibiniz için ürün veri sayfaları ve kılavuzlar.'
       icon: 'tabler:settings'
-    - title: 'Dedicated Account Manager & Partner Portal'
-      description: 'A personal distributor manager plus access to price lists, order status, and marketing resources through the OLagoon partner portal.'
+    - title: 'Adanmış Hesap Yöneticisi ve Ortak Portalı'
+      description: 'Kişisel bir distribütör yöneticisi, ayrıca OLagoon ortak portalı üzerinden fiyat listelerine, sipariş durumuna ve pazarlama kaynaklarına erişim.'
       icon: 'tabler:user-check'
 table:
-  title: 'Partnership Tiers, MOQ & Order Terms'
-  subtitle: 'Choose the tier that matches your market potential. All prices in USD, FOB Qingdao.'
-  caption: 'Sample and trial orders (5–30 units) carry no territorial protection. Country exclusivity applies only to signed Country / Regional Distributor agreements — it is maintained by first-order completion, annual purchase targets, local stock, after-sales capability, and continued market investment, and is not a permanent or perpetual right.'
+  title: 'Ortaklık Kademeleri, MOQ ve Sipariş Koşulları'
+  subtitle: 'Pazar potansiyelinize uyan kademeyi seçin. Tüm fiyatlar USD cinsinden, FOB Qingdao.'
+  caption: 'Numune ve deneme siparişleri (5–30 ünite) bölge koruması taşımaz. Ülke münhasırlığı yalnızca imzalı Ülke / Bölgesel Distribütör anlaşmalarına uygulanır — ilk siparişin tamamlanması, yıllık satın alma hedefleri, yerel stok, satış sonrası yetenek ve süregiden pazar yatırımıyla korunur; kalıcı veya ebedi bir hak değildir.'
   head:
-    - Program Tier
-    - Minimum Order (units)
-    - Lead Time
-    - Payment
+    - Program Kademesi
+    - Minimum Sipariş (adet)
+    - Teslim Süresi
+    - Ödeme
   rows:
-    - [Sample / Product Evaluation, 5–10, 15–20 working days, 100% prepaid]
-    - [Trial Order, 10–30, 15–20 working days, 100% prepaid]
-    - [Authorized Dealer, 30–50, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Country / Regional Distributor, 100–300, 10–14 weeks, 30% deposit / 70% before shipment]
-    - [Custom & Private Label (standard), 50+, 12–16 weeks, 30% deposit / 70% before shipment]
-    - [Deep Custom (new molds, packaging), 200+, 12–16 weeks + 15–20 days tooling, 30% deposit / 70% before shipment]
-    - [Full Product Line Rights, '300–1,000', 10–14 weeks, 30% deposit / 70% before shipment]
+    - [Numune / Ürün Değerlendirmesi, 5–10, 15–20 iş günü, '%100 peşin']
+    - [Deneme Siparişi, 10–30, 15–20 iş günü, '%100 peşin']
+    - [Yetkili Distribütör, 30–50, 12–16 hafta, '%30 depozito / %70 gönderim öncesi']
+    - [Ülke / Bölgesel Distribütör, 100–300, 10–14 hafta, '%30 depozito / %70 gönderim öncesi']
+    - [Özel ve Private Label (standart), 50+, 12–16 hafta, '%30 depozito / %70 gönderim öncesi']
+    - [
+        Derin Özelleştirme (yeni kalıplar,
+        ambalaj),
+        200+,
+        12–16 hafta + 15–20 gün kalıp,
+        '%30 depozito / %70 gönderim öncesi',
+      ]
+    - [Tam Ürün Serisi Hakları, '300–1.000', 10–14 hafta, '%30 depozito / %70 gönderim öncesi']
 faqs:
-  title: 'Country Partnership — FAQ'
-  subtitle: 'The questions serious country partners ask before applying.'
+  title: 'Ülke Ortaklığı — SSS'
+  subtitle: 'Ciddi ülke ortaklarının başvurmadan önce sorduğu sorular.'
   items:
-    - title: 'What does one-country-one-distributor really mean?'
-      description: 'OLagoon appoints a single authorized distributor with exclusive rights for a defined territory. We do not sell from our global or regional channels into a protected country. Your territory ownership holds for as long as the Distribution Agreement is met.'
-    - title: 'Is the territory exclusive forever?'
-      description: 'No. Exclusivity is conditional, not perpetual. It is maintained through a signed Distribution Agreement, completion of your first order, annual purchase targets, local stock, after-sales capability, and continued market investment. If these are not met, the territory can be renegotiated or reassigned.'
-    - title: 'What is the minimum first order?'
-      description: 'Country and regional distributors start at 100–300 units; authorized dealers at 30–50 units; trial orders from 10–30 units let you validate the market first (trial and sample orders carry no territory protection). Custom and private-label programs follow separate MOQs listed in the tiers above.'
-    - title: 'What support is included in the 10-module support program?'
-      description: 'Tiers and qualification, territory protection, MOQ / pricing / annual rebates, inventory and order execution, marketing assets and joint market funds, product / sales / technical training, spare parts and after-sales, warranty registration, the partner portal, and product datasheets, marketing asset library, annual rebate schedule, and shipping and packing lists.'
-    - title: 'How does OLagoon protect me from channel conflict?'
-      description: 'Each territory has exactly one authorized distributor. Inquiries and direct orders from your region are routed through you, website forms are forwarded toward the local partner where one exists, and the global team only escalates when a partner does not respond.'
-    - title: 'What are the shipping and payment terms?'
-      description: 'Orders ship FOB Qingdao with full export documentation. Production orders are 30% deposit with 70% before shipment; trial and sample orders are prepaid. Production runs take 12–16 weeks at 50–100 units, 10–14 weeks at 300–1,000 units, and 8–12 weeks above 1,000 units; sample runs ship in 15–20 working days.'
-    - title: 'How do I apply?'
-      description: 'Send your application via the contact form with market details. We review market fit, retail presence, and logistics capability, then respond within 3 business days with next steps and a sample Distribution Agreement.'
+    - title: 'Tek ülke-tek distribütör gerçekte ne anlama geliyor?'
+      description: 'OLagoon, tanımlı bir bölge için münhasır haklarla tek bir yetkili distribütör atar. Korunan bir ülkeye küresel veya bölgesel kanallarımızdan satış yapmayız. Bölge sahipliğiniz, Dağıtım Anlaşması karşılandığı sürece geçerlidir.'
+    - title: 'Bölge sonsuza dek münhasır mı?'
+      description: 'Hayır. Münhasırlık koşulludur, ebedi değildir. İmzalı bir Dağıtım Anlaşması, ilk siparişinizin tamamlanması, yıllık satın alma hedefleri, yerel stok, satış sonrası yetenek ve süregiden pazar yatırımı ile korunur. Bunlar karşılanmazsa bölge yeniden müzakere edilebilir veya yeniden atanabilir.'
+    - title: 'Minimum ilk sipariş nedir?'
+      description: "Ülke ve bölgesel distribütörler 100–300 üniteyle başlar; yetkili distribütörler 30–50 üniteyle; 10–30 ünitelik deneme siparişleri pazarı önce doğrulamanızı sağlar (deneme ve numune siparişleri bölge koruması taşımaz). Özel ve private-label programları, yukarıdaki kademelerde listelenen ayrı MOQ'lara uyar."
+    - title: '10 modüllü destek programında hangi destekler var?'
+      description: 'Kademeler ve nitelik, bölge koruması, MOQ / fiyatlandırma / yıllık primler, stok ve sipariş yürütme, pazarlama varlıkları ve ortak pazar fonları, ürün / satış / teknik eğitim, yedek parçalar ve satış sonrası, garanti kaydı, ortak portalı ile ürün veri sayfaları, pazarlama varlık kütüphanesi, yıllık prim çizelgesi ve gönderim ve paket listeleri.'
+    - title: 'OLagoon beni kanal çatışmasından nasıl korur?'
+      description: 'Her bölgede tam olarak bir yetkili distribütör vardır. Bölgenizden gelen talepler ve doğrudan siparişler sizin üzerinizden yönlendirilir, web sitesi formları yerel ortak varsa ona iletilir ve küresel ekip yalnızca bir ortak yanıt vermediğinde devreye girer.'
+    - title: 'Gönderim ve ödeme koşulları nedir?'
+      description: 'Siparişler tam ihracat belgeleriyle FOB Qingdao gönderilir. Üretim siparişleri %30 depozito, %70 gönderim öncesi; deneme ve numune siparişleri peşindir. Üretim partileri 50–100 ünitede 12–16 hafta, 300–1.000 ünitede 10–14 hafta, 1.000 ünite üzerinde 8–12 hafta sürer; numune partileri 15–20 iş gününde gönderilir.'
+    - title: 'Nasıl başvururum?'
+      description: 'Pazar detaylarınızla birlikte iletişim formu üzerinden başvurunuzu gönderin. Pazar uyumunu, perakende varlığını ve lojistik yeteneği değerlendirir, ardından 3 iş günü içinde sonraki adımlar ve bir numune Dağıtım Anlaşması ile yanıt veririz.'
 cta:
-  title: 'Own your market.'
-  subtitle: 'Apply for the OLagoon Country Partnership and get a response within 3 business days.'
+  title: 'Pazarınıza sahip çıkın.'
+  subtitle: 'OLagoon Ülke Ortaklığına başvurun ve 3 iş günü içinde yanıt alın.'
   actions:
-    - text: 'Apply for Country Partnership'
+    - text: 'Ülke Ortaklığına Başvurun'
       href: /contact/?subject=Country Partnership Application
       variant: primary
-    - text: 'Download the Program Overview'
+    - text: 'Program Genel Görünümünü İndirin'
       href: /distributor-program/
       variant: secondary
 geo:
-  tagline: 'Who We Partner With'
-  sentence: 'OLagoon partners with established outdoor, garden, and leisure distributors who serve retail chains, rental operators, swim schools, resorts, and residential buyers with premium drop-stitch inflatable pools — and who commit to building the OLagoon brand in their country.'
+  tagline: 'Kiminle Ortak Oluyoruz'
+  sentence: 'OLagoon; perakende zincirlerine, kiralama işletmecilerine, yüzme okullarına, resortlara ve konut alıcılarına premium drop-stitch şişme havuzlar sunan, ülkelerinde OLagoon markasını inşa etmeyi taahhüt eden köklü outdoor, bahçe ve dinlence distribütörleriyle ortak olur.'
   audiences:
-    - 'Pool & Outdoor Leisure Distributors'
-    - 'Outdoor & Sports Retail'
-    - 'Rental & Resort Operators'
-    - 'Swim & Aquatic Schools'
-    - 'Backyard Leisure Communities'
+    - 'Havuz ve Outdoor Dinlence Distribütörleri'
+    - 'Outdoor ve Spor Perakendesi'
+    - 'Kiralama ve Resort İşletmecileri'
+    - 'Yüzme ve Su Sporları Okulları'
+    - 'Arka Bahçe Dinlence Toplulukları'

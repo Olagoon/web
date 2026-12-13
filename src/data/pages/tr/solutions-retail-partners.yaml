@@ -1,103 +1,103 @@
 meta:
-  title: 'Pool Wholesale & Retail Partner Program | {SITE}'
-  description: 'Pool wholesale partner program for retailers and garden centres. Full product line, dropshipping options, competitive wholesale margins from 20–35%, and low MOQ to start.'
+  title: 'Havuz Toptan Satış ve Perakende Ortak Programı | {SITE}'
+  description: "Perakendeciler ve bahçe merkezleri için havuz toptan satış ortak programı. Eksiksiz ürün hattı, dropshipping seçenekleri, %20–35'ten başlayan rekabetçi toptan marjlar ve düşük başlangıç MOQ'su."
 
 hero:
-  tagline: Retail Partners
-  title: 'Sell Premium Inflatable Pools<br />With Margins That Work'
-  subtitle: 'Become an OLagoon retail partner — carry the fastest-growing inflatable pool brand in your market with full wholesale pricing, dropshipping, professional marketing materials, and dedicated support.'
+  tagline: Perakende Ortakları
+  title: 'Premium Şişme Havuzlar Satın<br />İşleyen Marjlarla'
+  subtitle: 'OLagoon perakende ortağı olun — pazarınızın en hızlı büyüyen şişme havuz markasını, tam toptan fiyatlandırma, dropshipping, profesyonel pazarlama materyalleri ve adanmış destekle satın.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools displayed in a retail store
+    alt: Perakende mağazasında sergilenen OLagoon havuzları
 
 margin_section:
-  title: 'Retail Margins & MOQ'
-  subtitle: 'Wholesale pricing tiers designed for retail profitability.'
+  title: 'Perakende Marjları ve MOQ'
+  subtitle: 'Perakende kârlılığı için tasarlanmış toptan fiyat kademeleri.'
   items:
-    - tier: 'Basic Partner'
-      discount: '20%'
-      moq: '500 units/yr'
-      margin_note: '~$200–350 profit per pool'
+    - tier: 'Temel Ortak'
+      discount: '%20'
+      moq: '500 adet/yl'
+      margin_note: 'Havuz başına ~200–350 $ kâr'
       features:
-        - 'Access to full product line'
-        - 'Marketing materials package'
-        - 'Email support'
-        - 'Product catalog access'
-    - tier: 'Premium Partner'
-      discount: '30%'
-      moq: '2,000+ units/yr'
-      margin_note: '~$350–650 profit per pool'
+        - 'Eksiksiz ürün hattına erişim'
+        - 'Pazarlama materyalleri paketi'
+        - 'E-posta desteği'
+        - 'Ürün kataloğu erişimi'
+    - tier: 'Premium Ortak'
+      discount: '%30'
+      moq: '2.000+ adet/yl'
+      margin_note: 'Havuz başına ~350–650 $ kâr'
       features:
-        - 'Dedicated account manager'
-        - 'Exclusive territory protection'
-        - 'Custom marketing support'
-        - 'First access to new products'
-        - 'Staff training sessions'
-    - tier: 'Flagship Partner'
-      discount: '35%+'
-      moq: '5,000+ units/yr'
-      margin_note: '~$650–1,200+ profit per pool'
+        - 'Adanmış hesap yöneticisi'
+        - 'Münhasır bölge koruması'
+        - 'Özel pazarlama desteği'
+        - 'Yeni ürünlere ilk erişim'
+        - 'Personel eğitim oturumları'
+    - tier: 'Amiral Ortak'
+      discount: '%35+'
+      moq: '5.000+ adet/yl'
+      margin_note: 'Havuz başına ~650–1.200+ $ kâr'
       features:
-        - 'Co-branded marketing campaigns'
-        - 'In-store display support'
-        - 'On-site staff training'
-        - 'Joint social media promotions'
-        - 'Priority production allocation'
+        - 'Ortak markalı pazarlama kampanyaları'
+        - 'Mağaza içi sergileme desteği'
+        - 'Yerinde personel eğitimi'
+        - 'Ortak sosyal medya promosyonları'
+        - 'Öncelikli üretim tahsisi'
 
 product_line:
-  title: Complete Product Line
-  subtitle: 'A pool for every customer who walks through your door.'
+  title: Eksiksiz Ürün Hattı
+  subtitle: 'Kapınızdan giren her müşteri için bir havuz.'
   items:
-    - name: The Compact Plunge
-      description: 'Entry price point — small patios and couples'
-    - name: The Family Oasis
-      description: 'Best seller — the volume driver for most stores'
-    - name: The Grand Lagoon
-      description: 'Premium statement piece — higher margin'
-    - name: Sand-Filter Pumps
-      description: 'Essential attachment — bundles with every pool'
-    - name: Covers & Ground Mats
-      description: 'Care add-ons with high attach rates'
-    - name: Entry Steps
-      description: 'Family safety upsell with strong margins'
+    - name: Compact Plunge
+      description: 'Giriş fiyat noktası — küçük teraslar ve çiftler'
+    - name: Family Oasis
+      description: 'En çok satan — çoğu mağazanın hacim çeken ürünü'
+    - name: Grand Lagoon
+      description: 'Premium gösteriş parçası — daha yüksek marj'
+    - name: Kum Filtreli Pomplar
+      description: 'Temel ek — her havuzla paketlenir'
+    - name: Kapaklar ve Zemin Matları
+      description: 'Yüksekekleme oranlı bakım ekleri'
+    - name: Giriş Basamakları
+      description: 'Güçlü marjlı aile güvenliği ek satışı'
 
 catalog:
-  title: Retail Partner Resources
-  subtitle: 'Download our comprehensive retail partner kit.'
+  title: Perakende Ortak Kaynakları
+  subtitle: 'Kapsamlı perakende ortak setimizi indirin.'
   items:
-    - name: '2026 Product Catalog'
-      desc: 'Full lineup with specs, pricing, and ordering information'
+    - name: '2026 Ürün Kataloğu'
+      desc: 'Şartname, fiyat ve sipariş bilgileriyle eksiksiz ürün serisi'
       icon: 'tabler:file-text'
       link: '/resources/download-catalog/'
-    - name: 'Retail Partner Guide'
-      desc: 'Margin calculator, merchandising tips, and best practices'
+    - name: 'Perakende Ortak Rehberi'
+      desc: 'Marj hesaplayıcı, sergileme ipuçları ve iyi uygulama örnekleri'
       icon: 'tabler:book'
       link: '/resources/download-catalog/'
-    - name: 'Marketing Asset Pack'
-      desc: 'Hi-res product photos, lifestyle images, and POS materials'
+    - name: 'Pazarlama Varlık Paketi'
+      desc: 'Yüksek çözünürlüklü ürün fotoğrafları, yaşam tarzı görselleri ve POS materyalleri'
       icon: 'tabler:photo'
       link: '/media/'
 
 support:
-  title: Retail Partner Support
-  subtitle: 'Everything you need to sell confidently.'
+  title: Perakende Ortak Desteği
+  subtitle: 'Güvenle satış yapmanız için gereken her şey.'
   items:
-    - 'High-res product images (professional photography)'
-    - 'Lifestyle photos for social media, website, and catalog'
-    - 'Marketing materials — posters, shelf talkers, banners'
-    - 'Product training videos for staff education'
-    - 'Social media content pack (weekly posts)'
-    - 'SEO-optimized product descriptions'
-    - 'Dropshipping option available — no inventory risk'
-    - 'Net 30 payment terms'
+    - 'Yüksek çözünürlüklü ürün görselleri (profesyonel fotoğrafçılık)'
+    - 'Sosyal medya, web sitesi ve katalog için yaşam tarzı fotoğrafları'
+    - 'Pazarlama materyalleri — posterler, raf etiketleri, bannerlar'
+    - 'Personel eğitimi için ürün eğitim videoları'
+    - 'Sosyal medya içerik paketi (haftalık gönderiler)'
+    - "SEO'ya optimize edilmiş ürün açıklamaları"
+    - 'Dropshipping seçeneği mevcut — stok riski yok'
+    - 'Net 30 ödeme koşulları'
 
 cta:
-  title: 'Ready to become an OLagoon retail partner?'
-  subtitle: 'Apply for partnership or download our retail catalog to get started.'
+  title: 'OLagoon perakende ortağı olmaya hazır mısınız?'
+  subtitle: 'Ortaklığa başvurun veya başlamak için perakende kataloğumuzu indirin.'
   actions:
-    - text: 'Apply for Partnership'
+    - text: 'Ortaklık Başvurusu Yapın'
       href: '/contact/?partner=retail'
       variant: 'primary'
-    - text: 'Download Retail Catalog'
+    - text: 'Perakende Kataloğunu İndirin'
       href: '/resources/download-catalog/'
       variant: 'secondary'

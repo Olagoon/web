@@ -1,115 +1,115 @@
 meta:
-  title: 'Private Label Pool Manufacturing & Custom Brand Launch | {SITE}'
-  description: 'Private label pool manufacturer for new inflatable pool brands. Launch your own pool brand with OLagoon — full OEM/ODM service including design, prototyping, custom branding, production, and global logistics.'
+  title: 'Private Label Havuz Üretimi ve Özel Marka Lansmanı | {SITE}'
+  description: "Yeni şişme havuz markaları için private label havuz üreticisi. Kendi havuz markanızı OLagoon'la başlatın — tasarım, prototipleme, özel markalama, üretim ve küresel lojistik dahil tam OEM/ODM hizmeti."
 
 hero:
-  tagline: Build Your Own Brand
-  title: 'Launch Your Own<br />Pool Brand'
-  subtitle: "You have the vision. We have the factory, the expertise, and the supply chain. Private label pool manufacturing and custom pool brand development — together, we'll build a brand that stands out."
+  tagline: Kendi Markanızı Kurun
+  title: 'Kendi Havuz<br />Markanızı Başlatın'
+  subtitle: 'Vizyon sizde. Fabrika, uzmanlık ve tedarik zinciri bizde. Private label havuz üretimi ve özel havuz markası geliştirme — birlikte öne çıkan bir marka inşa edeceğiz.'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: Custom branded OLagoon pools ready for a new brand launch
+    alt: Yeni bir marka lansmanına hazır özel markalı OLagoon havuzları
 
 process:
-  title: Your Brand Journey
-  subtitle: 'From idea to market in 5 phases.'
+  title: Marka Yolculuğunuz
+  subtitle: 'Fikirden pazara 5 aşamada.'
   steps:
-    - phase: 'Phase 1'
-      title: 'Idea'
-      period: 'Week 1-2'
+    - phase: 'Aşama 1'
+      title: 'Fikir'
+      period: 'Hafta 1-2'
       items:
-        - 'Market research & competitor analysis'
-        - 'Target customer definition'
-        - 'Brand positioning workshop'
-        - 'Product line strategy'
-    - phase: 'Phase 2'
-      title: 'Design'
-      period: 'Week 3-6'
+        - 'Pazar araştırması ve rakip analizi'
+        - 'Hedef müşteri tanımı'
+        - 'Marka konumlandırma çalıştayı'
+        - 'Ürün hattı stratejisi'
+    - phase: 'Aşama 2'
+      title: 'Tasarım'
+      period: 'Hafta 3-6'
       items:
-        - 'Pool shape & graphic design'
-        - 'Color matching & material selection'
-        - 'Accessory specification'
-        - 'Packaging & label design'
-    - phase: 'Phase 3'
-      title: 'Prototype'
-      period: 'Week 7-10'
+        - 'Havuz şekli ve grafik tasarımı'
+        - 'Renk eşleştirme ve malzeme seçimi'
+        - 'Aksesuar şartnamesi'
+        - 'Ambalaj ve etiket tasarımı'
+    - phase: 'Aşama 3'
+      title: 'Prototip'
+      period: 'Hafta 7-10'
       items:
-        - 'Sample production'
-        - 'Quality testing (pressure, seams, UV)'
-        - 'Design adjustments'
-        - 'Final approval'
-    - phase: 'Phase 4'
-      title: 'Production'
-      period: 'Week 11-14'
+        - 'Numune üretimi'
+        - 'Kalite testleri (basınç, dikişler, UV)'
+        - 'Tasarım ayarlamaları'
+        - 'Nihai onay'
+    - phase: 'Aşama 4'
+      title: 'Üretim'
+      period: 'Hafta 11-14'
       items:
-        - 'Bulk manufacturing'
-        - 'QC inspection (per unit)'
-        - 'Sea freight / air freight'
-        - 'Customs clearance documents'
-    - phase: 'Phase 5'
-      title: 'Launch'
-      period: 'Week 15-16'
+        - 'Seri üretim'
+        - 'QC denetimi (ünite başına)'
+        - 'Deniz yolu / hava yolu taşımacılığı'
+        - 'Gümrük clearance belgeleri'
+    - phase: 'Aşama 5'
+      title: 'Lansman'
+      period: 'Hafta 15-16'
       items:
-        - 'Product photography'
-        - 'Website product feed'
-        - 'Marketing materials'
-        - 'Launch support'
+        - 'Ürün fotoğrafçılığı'
+        - 'Web sitesi ürün akışı'
+        - 'Pazarlama materyalleri'
+        - 'Lansman desteği'
 
 packages:
-  title: Startup Packages
-  subtitle: 'Packages designed for every stage of brand growth.'
+  title: Giriş Paketleri
+  subtitle: 'Marka büyümesinin her aşaması için tasarlanmış paketler.'
   items:
-    - name: Starter Brand
-      tagline: 'From 100 units · 2 pool models'
+    - name: Starter Marka
+      tagline: '100 üniteden itibaren · 2 havuz modeli'
       features:
-        - 'Basic logo printing'
-        - 'Standard packaging'
-        - 'Email support'
-    - name: Growing Brand
-      tagline: '300-1,000 units · 3-5 pool models'
+        - 'Temel logo baskısı'
+        - 'Standart ambalaj'
+        - 'E-posta desteği'
+    - name: Büyüyen Marka
+      tagline: '300-1.000 ünite · 3-5 havuz modeli'
       features:
-        - 'Custom color + logo'
-        - 'Custom packaging'
-        - 'Product photos'
-        - 'Dedicated manager'
-    - name: Established Brand
-      tagline: '1,000+ units · Full product line'
+        - 'Özel renk + logo'
+        - 'Özel ambalaj'
+        - 'Ürün fotoğrafları'
+        - 'Adanmış yönetici'
+    - name: Yerleşmiş Marka
+      tagline: '1.000+ ünite · Eksiksiz ürün hattı'
       features:
-        - 'Full customization'
-        - 'Premium packaging'
-        - 'Marketing collateral'
-        - 'Priority production'
+        - 'Tam özelleştirme'
+        - 'Premium ambalaj'
+        - 'Pazarlama materyalleri'
+        - 'Öncelikli üretim'
 
 features:
-  title: Why Brands Choose OLagoon
-  subtitle: '10+ years of OEM experience, full certification, and flexible startup MOQs.'
+  title: Markalar Neden OLagoon''u Seçiyor
+  subtitle: "10+ yıl OEM deneyimi, eksiksiz sertifikalandırma ve esnek başlangıç MOQ'ları."
   items:
-    - title: '10+ Years OEM Experience'
-      description: 'Pools delivered to brands in 50+ countries since 2012.'
+    - title: '10+ Yıl OEM Deneyimi'
+      description: "2012'den beri 50+ ülkedeki markalara teslim edilen havuzlar."
       icon: 'tabler:clock'
-    - title: 'Full Certification'
-      description: 'CE / ISO / UKCA / BSCI / REACH — all certified.'
+    - title: 'Eksiksiz Sertifikalandırma'
+      description: 'CE / ISO / UKCA / BSCI / REACH — tümü sertifikalı.'
       icon: 'tabler:certificate'
-    - title: 'Tiered Lead Times'
-      description: 'Samples in 15–20 days; production in 8–16 weeks by volume.'
+    - title: 'Kademeli Teslim Süreleri'
+      description: 'Numuneler 15–20 günde; üretim hacme göre 8–16 haftada.'
       icon: 'tabler:truck-delivery'
-    - title: 'Low MOQ'
-      description: 'From 100 units — flexible startup volumes.'
+    - title: 'Düşük MOQ'
+      description: '100 üniteden itibaren — esnek başlangıç hacimleri.'
       icon: 'tabler:package'
-    - title: 'In-House Design'
-      description: 'Full design support from concept to final artwork.'
+    - title: 'Tesis İçi Tasarım'
+      description: 'Kavramdan nihai grafik çalışmasına kadar tam tasarım desteği.'
       icon: 'tabler:palette'
-    - title: 'Global Logistics'
-      description: 'Sea freight, air freight, and customs clearance support.'
+    - title: 'Küresel Lojistik'
+      description: 'Deniz yolu, hava yolu ve gümrük clearance desteği.'
       icon: 'tabler:world'
 
 cta:
-  title: 'Ready to launch your brand?'
-  subtitle: 'Start your brand journey or download our OEM guide.'
+  title: 'Markanızı başlatmaya hazır mısınız?'
+  subtitle: 'Marka yolculuğunuza başlayın veya OEM rehberimizi indirin.'
   actions:
-    - text: 'Start Your Brand Journey'
+    - text: 'Marka Yolculuğunuza Başlayın'
       href: '/contact/?package=oem'
       variant: 'primary'
-    - text: 'Download OEM Guide'
+    - text: 'OEM Rehberini İndirin'
       href: '/resources/download-catalog/'
       variant: 'secondary'

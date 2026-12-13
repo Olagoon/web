@@ -1,52 +1,52 @@
 meta:
-  title: 'Manufacturing Process — From Raw Material to Pool | {SITE}'
-  description: 'From raw material to backyard-ready pool: every step of the OLagoon manufacturing process under our control, from cutting and welding to testing.'
+  title: 'Üretim Süreci — Hammaddeden Havuza | {SITE}'
+  description: 'Hammaddeden arka bahçeye hazır havuza: kesim ve kaynaktan teste kadar OLagoon üretim sürecinin her adımı kontrolümüz altında.'
   keywords:
-    - 'pool manufacturing process'
-    - 'inflatable pools factory'
-    - 'inflatable pool production steps'
-    - 'pvc welding pool'
+    - 'havuz imalat süreci'
+    - 'şişme havuzlar fabrikası'
+    - 'şişme havuz üretim adımları'
+    - 'pvc kaynak havuz'
 hero:
-  tagline: Process
-  title: Manufacturing Process
-  subtitle: From raw material to backyard-ready pool — every step under our control
-  back_label: Back to Factory
+  tagline: Süreç
+  title: Üretim Süreci
+  subtitle: Hammaddeden arka bahçeye hazır havuza — her adım kontrolümüz altında
+  back_label: Fabrikaya dön
   back_link: /factory/
 
-intro: Unlike brands that outsource production to third-party factories, OLagoon owns and operates its entire manufacturing chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom requirements, and deliver consistent product quality batch after batch. Here is how a pool is built in our facility.
+intro: Üretimi üçüncü taraf fabrikalara yaptıran markaların aksine OLagoon, tüm üretim zincirinin sahibidir ve onu işletir. Bu dikey entegrasyon, her aşamada sıkı kalite kontrolünü korumamızı, özel gereksinimlere hızlı yanıt vermemizi ve parti partisi tutarlı ürün kalitesi teslim etmemizi sağlar. İşte tesisimizde bir havuz nasıl inşa edilir.
 
 steps:
   - step: '01'
-    title: Material Receipt & Inspection
-    description: Every incoming batch of PVC fabric, drop-stitch material, EVA foam, and hardware is inspected against specification. Fabric samples are tested for tensile strength, thickness uniformity, and UV resistance before release to production. Non-conforming materials are quarantined and returned.
-    duration: 1–2 days
+    title: Malzeme Kabul ve Denetim
+    description: Gelen her PVC kumaş, drop-stitch malzeme, EVA köpük ve donanım partisi şartnameye göre denetlenir. Kumaş numuneleri, üretime verilmeden önce çekme dayanımı, kalınlık tekdüzeliği ve UV direnci açısından test edilir. Uygunsuz malzemeler karantinaya alınır ve iade edilir.
+    duration: 1–2 gün
   - step: '02'
-    title: Automatic PVC Cutting
-    description: Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by pool model and chamber, then bundled for transfer to the welding workshop.
-    duration: 2–4 hours per pool kit
+    title: Otomatik PVC Kesim
+    description: Onaylanan kumaşlar otomatik CNC kesim makinesine serilir ve milimetre altı hassasiyetle kesilir. Bilgisayarla optimize edilen yerleşim, panelleri israfı en aza indirecek (genellikle %5''in altına) şekilde dizer. Kesilen paneller havuz modeli ve haznesine göre etiketlenir, ardından kaynak atölyesine aktarılmak üzere demetlenir.
+    duration: havuz kiti başına 2–4 saat
   - step: '03'
-    title: Chamber Heat Sealing & Welding
-    description: Panels are tacked and bonded using heat sealing machines with hot-air welding at controlled temperatures of 200–300 °C. Main seams are reinforced with RF dielectric welding for airtight, high-strength joints. Completed chambers are inflated to 1.5× working pressure for 30-minute air-retention validation.
-    duration: 1–2 days per pool
+    title: Hazne Isı Sızdırmazlığı ve Kaynak
+    description: Paneller, kontrollü 200–300 °C sıcaklıklarda sıcak hava kaynağıyla ısı sızdırmazlık makinelerinde tutturulur ve bağlanır. Ana dikişler, hava sızdırmaz ve yüksek dayanımlı birleştirmeler için RF dielektrik kaynağıyla güçlendirilir. Tamamlanan hazneler, 30 dakikalık hava tutma doğrulaması için çalışma basıncının 1,5 katına şişirilir.
+    duration: havuz başına 1–2 gün
   - step: '04'
-    title: Pool Printing & Decoration
-    description: Pool wall graphics are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and sealed for UV and abrasion resistance.
-    duration: 1–2 days
+    title: Havuz Baskı ve Dekorasyon
+    description: Havuz duvar grafikleri, tam renkli fotoğraf kalitesinde tasarımlar için dijital baskı ile, dayanıklı logolar ve tekrarlayan desenler için serigrafi ile uygulanır. Baskılar UV ve aşınma direnci için kurutulur ve sızdırmazlaştırılır.
+    duration: 1–2 gün
   - step: '05'
-    title: Final Assembly & Fitting
-    description: Pools are fitted on the assembly line with valves, fittings, and accessories. Each unit follows a 100-point assembly checklist with mandatory sign-off at each stage.
-    duration: 2–4 days
+    title: Son Montaj ve Donanım
+    description: Havuzlar, montaj hattında vanalar, bağlantı parçaları ve aksesuarlarla donatılır. Her ünite, her aşamada zorunlu onay içeren 100 maddelik bir montaj kontrol listesini izler.
+    duration: 2–4 gün
   - step: '06'
-    title: Quality Testing & Inspection
-    description: 'Every completed pool undergoes mandatory quality gate: chamber air-retention test, hardware function check, fastener torque verification, and cosmetic inspection. Custom and prototype builds also receive full-water trials covering stability and structural integrity.'
-    duration: 1–2 days
+    title: Kalite Testi ve Denetim
+    description: 'Tamamlanan her havuz zorunlu kalite kapısından geçer: hazne hava tutma testi, donanım fonksiyon kontrolü, bağlantı sıkılık doğrulaması ve kozmetik denetim. Özel ve prototip yapılar ayrıca stabilite ve yapısal bütünlüğü kapsayan tam su denemelerinden geçer.'
+    duration: 1–2 gün
   - step: '07'
-    title: Packing & Shipping
-    description: Pools are deflated, folded per procedure, packed in heavy-duty woven bags or plywood crates, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.
-    duration: 1 day
+    title: Paketleme ve Gönderim
+    description: Havuzlar sökülür, prosedüre göre katlanır, ağır hizmet tipi dokuma çantalara veya kontrplak sandıklara paketlenir ve gönderim için yüklenir. Her paket model, seri numarası ve varış yeri ile etiketlenir. Dünya genelinde FCL ve LCL konteyner gönderimleri için yük taşıyıcılarla koordinasyon sağlarız.
+    duration: 1 gün
 
 cta:
-  title: See our equipment and machinery
-  desc: Explore the industrial-grade equipment behind every OLagoon pool.
-  label: View equipment →
+  title: Ekipman ve makinelerimizi görün
+  desc: Her OLagoon havuzunun ardındaki endüstriyel sınıf ekipmanı keşfedin.
+  label: Ekipmanı görün →
   link: /factory/equipment/

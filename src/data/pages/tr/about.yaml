@@ -1,122 +1,122 @@
 meta:
-  title: 'About OLagoon — Inflatable Pool Brand & Manufacturer | {SITE}'
-  description: 'OLagoon is a global inflatable pool brand, operated by Olagoon LLC and built by our Qingdao Operation Team. Discover our story, engineering, certified quality, and country partner programs.'
+  title: 'OLagoon Hakkında — Şişme Havuz Markası ve Üreticisi | {SITE}'
+  description: 'OLagoon, Olagoon LLC tarafından işletilen ve Qingdao Operasyon Ekibimiz tarafından kurulan küresel bir şişme havuz markasıdır. Hikâyemizi, mühendisliğimizi, sertifikalı kalitemizi ve ülke ortaklığı programlarımızı keşfedin.'
   keywords:
-    - 'inflatable pools brand'
-    - 'inflatable pool brand'
-    - 'country pool distributor'
-    - 'co-branded pool collections'
+    - 'şişme havuz markası'
+    - 'şişme havuzlar markası'
+    - 'ülke havuz distribütörü'
+    - 'ortak markalı havuz koleksiyonları'
 hero:
-  tagline: About us
+  tagline: Hakkımızda
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/round-drop-stitch-wall-rings.webp
-    alt: OLagoon round drop-stitch pool wall rings
+    alt: OLagoon yuvarlak drop-stitch havuz duvar halkaları
   title: |
-    Pool engineering, <br />
-    built the <span class="text-accent dark:text-white">OLagoon</span> way
-  subtitle: 'We started in a Qingdao workshop with one pool and a stubborn belief: backyard products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every pool still passes through the same hands that started the company.'
+    Havuz mühendisliği, <br />
+    <span class="text-accent dark:text-white">OLagoon</span> tarzıyla inşa edildi
+  subtitle: "Qingdao'daki bir atölyede tek bir havuz ve inatçı bir inançla başladık: arka bahçe ürünleri önemseniyormuş gibi mühendislikle tasarlanmalıdır — çünkü önemseniyorlar. Bugün 50'den fazla ülkeye gönderi yapıyoruz, ancak her havuz hâlâ şirketi kuran aynı ellerden geçiyor."
 
 stats:
-  title: By the numbers
+  title: Rakamlarla
   columns: 4
   stats:
-    - title: Pools delivered
-      amount: '2,400+'
-    - title: Countries shipped
+    - title: Teslim edilen havuz
+      amount: '2.400+'
+    - title: Gönderi yapılan ülke
       amount: '40'
-    - title: Years of combined experience
+    - title: Toplam deneyim yılı
       amount: '60'
-    - title: Average warranty response (hours)
+    - title: Ortalama garanti yanıtı (saat)
       amount: '24'
 
 features3_what_we_build:
-  title: What we build
-  subtitle: 'We started in a Qingdao workshop with one pool and a stubborn belief: backyard products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every pool still passes through the same hands that started the company.'
+  title: Ne üretiyoruz
+  subtitle: "Qingdao'daki bir atölyede tek bir havuz ve inatçı bir inançla başladık: arka bahçe ürünleri önemseniyormuş gibi mühendislikle tasarlanmalıdır — çünkü önemseniyorlar. Bugün 50'den fazla ülkeye gönderi yapıyoruz, ancak her havuz hâlâ şirketi kuran aynı ellerden geçiyor."
   columns: 3
   isBeforeContent: true
   items:
-    - title: Inflatable Pools
-      description: Family inflatable pools from 9 ft to 12 ft with rigid drop-stitch walls for full-size backyard swimming.
+    - title: Şişme Havuzlar
+      description: Tam boy arka bahçe yüzmesi için rijit drop-stitch duvarlara sahip 2,7 ila 3,7 metre arası aile şişme havuzları.
       icon: tabler:pool
-    - title: Portable Hot Tubs
-      description: Portable hot tubs that heat, filter, and inflate in minutes — spa comfort without plumbing or wiring.
+    - title: Taşınabilir Jakuziler
+      description: Dakikalar içinde ısınan, filtreleyen ve şişen taşınabilir jakuziler — tesisat veya kablo çekmeden spa konforu.
       icon: tabler:ripple
-    - title: Premium Pool Packages
-      description: Complete pool packages with covers, filtration, and entry steps — everything a backyard needs, in one delivery.
+    - title: Premium Havuz Paketleri
+      description: Örtüler, filtrasyon ve giriş basamakları içeren eksiksiz havuz paketleri — arka bahçenin ihtiyaç duyduğu her şey, tek teslimatta.
       icon: tabler:crown
 
 features3_more:
   columns: 3
   isAfterContent: true
   items:
-    - title: Accessories
-      description: Filters, pumps, covers, and accessories. All matched to our pools.
+    - title: Aksesuarlar
+      description: Filtreler, pompalar, örtüler ve aksesuarlar. Tümü havuzlarımıza uyumludur.
       icon: tabler:package
-    - title: Repair & service
-      description: In-house pool repair, liner replacement and accessory upgrades.
+    - title: Onarım ve servis
+      description: Kurum içi havuz onarımı, astar değişimi ve aksesuar yükseltmeleri.
       icon: tabler:tool
-    - title: Custom builds
-      description: Project-by-project design for commercial, resort, and institutional customers.
+    - title: Özel üretim
+      description: Ticari, resort ve kurumsal müşteriler için proje bazlı tasarım.
       icon: tabler:hammer
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-    alt: Pool design and engineering discussion
+    alt: Havuz tasarımı ve mühendislik görüşmesi
 
 steps2_values:
-  title: Our values
-  subtitle: Three principles that have shaped every product since day one.
+  title: Değerlerimiz
+  subtitle: İlk günden itibaren her ürünü şekillendiren üç ilke.
   items:
-    - title: Build like it carries your family
-      description: Every pool, weld and fastener is treated as if our own families will use it.
+    - title: Ailenizi taşıyormuş gibi üretin
+      description: Her havuz, kaynak ve bağlantı elemanı kendi ailemizin kullanacakmışı gibi ele alınır.
       icon: tabler:heart
-    - title: Engineer before we sell
-      description: Every design is prototyped, pressure-tested, and certified before a single unit goes on sale.
+    - title: Satmadan önce mühendislik
+      description: Her tasarım, tek bir ünite satışa çıkmadan önce prototiplenir, basınç testinden geçirilir ve sertifikalandırılır.
       icon: tabler:settings
-    - title: Support that outlasts the warranty
-      description: Twenty-year-old pools still call us for spare parts, and we still pick up.
+    - title: Garantiden uzun süren destek
+      description: Yirmi yaşındaki havuzlar hâlâ yedek parça için bizi arıyor ve biz hâlâ telefona bakıyoruz.
       icon: tabler:headset
 
 steps2_milestones:
-  title: Milestones
-  subtitle: A short version of the OLagoon story.
+  title: Kilometre taşları
+  subtitle: OLagoon hikâyesinin kısa bir özeti.
   isReversed: true
   items:
-    - title: Founded in a coastal workshop
-      description: Started by two marine engineers with a CNC mill and a stubborn idea.
+    - title: Sahil atölyesinde kuruldu
+      description: İki deniz mühendisi, bir CNC işleme tezgâhı ve inatçı bir fikirle başladı.
       icon: tabler:building-factory
-    - title: First 1,000 pools delivered
-      description: Reached in our seventh year, mostly through word of mouth and repeat customers.
+    - title: İlk 1.000 havuz teslim edildi
+      description: Yedinci yılımızda, büyük ölçüde ağızdan ağza tanıtım ve tekrar eden müşterilerle ulaşıldı.
       icon: tabler:circle-check
-    - title: International export programme
-      description: Now shipping to 40+ countries with localised support partners on five continents.
+    - title: Uluslararası ihracat programı
+      description: Bugün beş kıtada yerelleştirilmiş destek ortaklarıyla 40''tan fazla ülkeye gönderi yapıyoruz.
       icon: tabler:world
 
 features2_locations:
-  title: Our locations
-  tagline: Find us
+  title: Konumlarımız
+  tagline: Bizi bulun
   columns: 3
   items:
-    - title: Headquarters & workshop
-      description: Qingdao, China — our design studio, factory, and main workshop under one roof.
-    - title: EU service centre
-      description: European warehouse and service centre handling spares, warranty claims, and fast local delivery.
-    - title: APAC partner network
-      description: Authorised service partners in Australia, Japan, Singapore and Hong Kong.
+    - title: Merkez ve atölye
+      description: 'Qingdao, Çin — tasarım stüdyomuz, fabrikamız ve ana atölyemiz tek çatı altında.'
+    - title: AB servis merkezi
+      description: Yedek parçaları, garanti taleplerini ve hızlı yerel teslimatı üstlenen Avrupa deposu ve servis merkezi.
+    - title: APAC ortak ağı
+      description: "Avustralya, Japonya, Singapur ve Hong Kong'da yetkili servis ortakları."
 
-brand_hub_tagline: Brand
-brand_hub_title: Explore Our Brand
-brand_hub_subtitle: Dive deeper into our pool engineering expertise, global presence, and the principles that drive us.
+brand_hub_tagline: Marka
+brand_hub_title: Markamızı Keşfedin
+brand_hub_subtitle: Havuz mühendisliği uzmanlığımıza, küresel varlığımıza ve bizi yönlendiren ilkelere daha derinlemesine bir bakış.
 
 brand_hub_cards:
-  - title: Engineering Expertise
-    desc: Decades of material science, precision manufacturing, and real-world testing — from PVC fabrication to drop-stitch technology.
+  - title: Mühendislik Uzmanlığı
+    desc: Onlarca yıllık malzeme bilimi, hassas üretim ve gerçek dünya testleri — PVC üretiminden drop-stitch teknolojisine.
     link: /brand-marine-expertise/
-    link_label: 'Learn more →'
-  - title: Global Presence
-    desc: Shipping to 50+ countries from our Qingdao facility with authorized service partners across Europe, Asia-Pacific, and the Americas.
+    link_label: 'Daha fazla bilgi →'
+  - title: Küresel Varlık
+    desc: "Qingdao tesisimizden 50'den fazla ülkeye gönderi; Avrupa, Asya-Pasifik ve Amerika'larda yetkili servis ortaklarıyla."
     link: /brand-global-presence/
-    link_label: 'Learn more →'
-  - title: Why OLagoon
-    desc: A brand built on verified quality — dual certification (ISO 9001 + BSCI), CE compliance, and exclusive country partnerships with limited co-branded collections for pool and leisure businesses.
+    link_label: 'Daha fazla bilgi →'
+  - title: Neden OLagoon
+    desc: Doğrulanmış kalite üzerine kurulu bir marka — çift sertifikasyon (ISO 9001 + BSCI), CE uyumluluğu ve havuz ile dinlence işletmeleri için sınırlı sayıda ortak markalı koleksiyonla eksklusif ülke ortaklıkları.
     link: /brand-why-olagoon/
-    link_label: 'Learn more →'
+    link_label: 'Daha fazla bilgi →'

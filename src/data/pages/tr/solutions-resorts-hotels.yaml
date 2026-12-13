@@ -1,116 +1,116 @@
 meta:
-  title: 'Resort & Hotel Pool Supplier | Resort Pool Programs | {SITE}'
-  description: 'Resort pool supplier for hotels and resorts worldwide. Commercial-grade drop-stitch pool packages, custom branding, staff training, and guest-ready installation in a single day.'
+  title: 'Resort ve Otel Havuz Tedarikçisi | Resort Havuz Programları | {SITE}'
+  description: 'Dünya genelindeki oteller ve resortlar için resort havuzu tedarikçisi. Ticari sınıf drop-stitch havuz paketleri, özel markalama, personel eğitimi ve tek günde konuklara hazır kurulum.'
 
 hero:
-  tagline: Resorts & Hotels
-  title: 'Turn Your Lawn Into a Guest Magnet<br />With Premium Pool Programs'
-  subtitle: 'OLagoon equips resorts worldwide with commercial-grade drop-stitch pools — from 2-pool boutique packages to 6+ pool flagship programs. Custom branding, staff training, and replacement parts included.'
+  tagline: Resortlar ve Oteller
+  title: 'Çimen Alanınızı Konuk Mıknatısına Dönüştürün<br />Premium Havuz Programlarıyla'
+  subtitle: 'OLagoon, dünya genelindeki resortları ticari sınıf drop-stitch havuzlarla donatır — 2 havuzlu butik paketlerden 6+ havuzlu amiral programlarına. Özel markalama, personel eğitimi ve yedek parçalar dahildir.'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Resort guests enjoying a drop-stitch pool on the lawn
+    alt: Çimende drop-stitch havuzun keyfini çıkaran resort konukları
 
 roi_section:
-  title: 'The Resort Pool Amenity Model'
-  subtitle: 'How resorts add guest-ready pool experiences in a single season — without permanent construction.'
+  title: 'Resort Havuz Olanak Modeli'
+  subtitle: 'Resortlar tek bir sezonda, kalıcı inşaat yapmadan konuklara hazır havuz deneyimleri nasıl kazandırır.'
   metrics:
-    - metric: '1 Day'
-      label: Installation Time
-      detail: A complete pool zone set up in a day — no construction; permits vary by jurisdiction
-    - metric: '90% Less'
-      label: vs In-Ground Construction
-      detail: Typical investment compared with a permanent pool build
+    - metric: '1 Gün'
+      label: Kurulum Süresi
+      detail: Tam bir havuz bölgesi bir günde kurulur — inşaat yok; izinler yargı yetkisine göre değişir
+    - metric: '%90 Daha Az'
+      label: Yer İçi İnşaatla Karşılaştırıldığında
+      detail: Kalıcı bir havuz inşasıyla karşılaştırıldığında tipik yatırım
     - metric: '20 cm'
-      label: Sit-On Walls
-      detail: Shallow, supervision-friendly water depth for families
-    - metric: '48h'
-      label: Parts Dispatch
-      detail: Replacement parts shipped worldwide within 48 hours
+      label: Üzerine Oturulabilen Duvarlar
+      detail: Aileler için sığ, denetimi kolay su derinliği
+    - metric: '48 sa'
+      label: Yedek Parça Gönderimi
+      detail: Yedek parçalar 48 saat içinde dünya geneline gönderilir
 
 packages:
-  title: Resort Package System
-  subtitle: 'Choose the package that fits your guest capacity and season length. All packages include a 2-year warranty and CE certification.'
+  title: Resort Paket Sistemi
+  subtitle: 'Konuk kapasitenize ve sezon uzunluğuna uygun paketi seçin. Tüm paketler 2 yıllık garanti ve CE sertifikası içerir.'
   items:
-    - name: Starter Package
-      tagline: 'For boutique resorts and cabin parks'
+    - name: Başlangıç Paketi
+      tagline: 'Butik resortlar ve kulübe parkları için'
       features:
-        - '2 pools (Family Oasis 3 m × 2 m)'
-        - '2 sand-filter pump systems'
-        - 'Thermal covers + ground mats'
-        - 'Entry steps for easy access'
-        - 'Custom logo print on every pool'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $30K–$45K per season'
-      cta_text: 'Get Starter Package'
-    - name: Premium Package
-      tagline: 'For family resorts, 50-100 guests/day'
+        - '2 havuz (Family Oasis 3 m × 2 m)'
+        - '2 kum filtreli pompa sistemi'
+        - 'Isı yalıtımlı kapaklar + zemin matları'
+        - 'Kolay giriş için basamaklar'
+        - 'Her havuzda özel logo baskısı'
+        - '2 yıllık garanti + CE sertifikalı'
+      revenue: "Sezon başına 30.000–45.000 $'dan başlayan eksiksiz program"
+      cta_text: 'Başlangıç Paketini Alın'
+    - name: Premium Paket
+      tagline: 'Aile resortları için, günlük 50-100 konuk'
       features:
-        - '4 pools (Family Oasis + Grand Lagoon flagship)'
-        - '4 sand-filter pump systems'
-        - 'Complete accessory sets (covers, mats, steps)'
-        - 'Full custom branding on every pool'
-        - 'Staff training session (online)'
-        - '48-hour replacement parts dispatch'
-        - '2-year warranty + CE certified'
-      revenue: 'Complete program from $45K–$70K per season'
+        - '4 havuz (Family Oasis + Grand Lagoon amiral model)'
+        - '4 kum filtreli pompa sistemi'
+        - 'Eksiksiz aksesuar setleri (kapaklar, matlar, basamaklar)'
+        - 'Her havuzda tam özel markalama'
+        - 'Personel eğitim oturumu (çevrimiçi)'
+        - '48 saatlik yedek parça gönderimi'
+        - '2 yıllık garanti + CE sertifikalı'
+      revenue: "Sezon başına 45.000–70.000 $'dan başlayan eksiksiz program"
       popular: true
-      cta_text: 'Get Premium Package'
-    - name: Flagship Package
-      tagline: 'For large resorts & resort groups'
+      cta_text: 'Premium Paketi Alın'
+    - name: Amiral Paketi
+      tagline: 'Büyük resortlar ve resort grupları için'
       features:
-        - '6+ pools including the Grand Lagoon flagship'
-        - 'Complete accessory sets (pumps, covers, mats, steps)'
-        - 'On-site staff training (2 days)'
-        - 'Dedicated account manager'
-        - 'Priority replacement parts (24h dispatch)'
-        - 'Full custom branding across the fleet'
-        - 'Marketing photo & video package'
-        - '2-year warranty + CE certified'
-      revenue: 'Custom programs from $70K per season'
-      cta_text: 'Get Flagship Package'
+        - 'Grand Lagoon amiral model dahil 6+ havuz'
+        - 'Eksiksiz aksesuar setleri (pomplar, kapaklar, matlar, basamaklar)'
+        - 'Yerinde personel eğitimi (2 gün)'
+        - 'Adanmış hesap yöneticisi'
+        - 'Öncelikli yedek parçalar (24 saatlik gönderim)'
+        - 'Filo genelinde tam özel markalama'
+        - 'Pazarlama fotoğraf ve video paketi'
+        - '2 yıllık garanti + CE sertifikalı'
+      revenue: "Sezon başına 70.000 $'dan başlayan özel programlar"
+      cta_text: 'Amiral Paketini Alın'
 
 case_study:
-  quote: 'Two pools, one morning of setup, zero construction permits. By the first weekend our lawn had become the most photographed spot at the resort.'
-  author: 'General Manager'
-  location: 'Lakeside family resort, Minnesota, USA'
+  quote: 'İki havuz, tek sabah kurulum, sıfır inşaat izni. İlk hafta sonuna kadar çimen alanımız resortun en çok fotoğraflanan yeri haline geldi.'
+  author: 'Genel Müdür'
+  location: 'Gölkıyı aile resortu, Minnesota, ABD'
   results:
-    - label: 'Setup Time'
-      value: '1 Morning'
-    - label: 'Investment vs In-Ground'
-      value: '-90%'
-    - label: 'Warranty'
-      value: '2 Years'
+    - label: 'Kurulum Süresi'
+      value: '1 Sabah'
+    - label: 'Yer İçi İnşata Göre Yatırım'
+      value: '-%90'
+    - label: 'Garanti'
+      value: '2 Yıl'
 
 features:
-  title: Why Resorts Choose OLagoon
-  subtitle: 'Commercial-grade durability, global logistics, and a partner who understands hospitality.'
+  title: Resortlar Neden OLagoon''u Seçiyor
+  subtitle: 'Ticari sınıf dayanıklılık, küresel lojistik ve konakseverliği anlayan bir ortak.'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Every pool is cycle-tested to survive season after season of daily guest use.'
+    - title: '500+ Kiralama Döngüsü'
+      description: 'Her havuz, günlük konuk kullanımının sezon üstüne sezon hayatta kalması için döngü testine tabi tutulur.'
       icon: 'tabler:shield-check'
-    - title: '48h Parts Dispatch'
-      description: 'Replacement parts shipped within 48 hours — your guest experience never waits.'
+    - title: '48 sa Yedek Parça Gönderimi'
+      description: 'Yedek parçalar 48 saat içinde gönderilir — konuk deneyimi asla beklemez.'
       icon: 'tabler:truck-delivery'
-    - title: 'Custom Branding'
-      description: 'Match your resort identity with custom colors and logo on every pool.'
+    - title: 'Özel Markalama'
+      description: 'Her havuzda özel renkler ve logoyla resort kimliğinize uyun.'
       icon: 'tabler:palette'
-    - title: 'Staff Training'
-      description: 'Online and on-site training on setup, water care, and supervision for your activities team.'
+    - title: 'Personel Eğitimi'
+      description: 'Aktivite ekibiniz için kurulum, su bakımı ve denetim konusunda çevrimiçi ve yerinde eğitim.'
       icon: 'tabler:school'
-    - title: 'Global Logistics'
-      description: 'Shipping to 50+ countries with consolidated freight options.'
+    - title: 'Küresel Lojistik'
+      description: 'Konsolide navlun seçenekleriyle 50+ ülkeye sevkiyat.'
       icon: 'tabler:world'
-    - title: 'CE Certified'
-      description: 'Every pool CE-marked, REACH-compliant, and built in an ISO 9001:2015 factory.'
+    - title: 'CE Sertifikalı'
+      description: 'Her havuz CE işaretli, REACH uyumlu ve ISO 9001:2015 sertifikalı bir fabrikada üretilir.'
       icon: 'tabler:certificate'
 
 cta:
-  title: 'Ready to turn your lawn into a guest magnet?'
-  subtitle: 'Get your resort package quote or download our complete resort catalog.'
+  title: 'Çimen alanınızı konuk mıknatısına dönüştürmeye hazır mısınız?'
+  subtitle: 'Resort paketi teklifinizi alın veya eksiksiz resort kataloğumuzu indirin.'
   actions:
-    - text: 'Get Resort Package'
+    - text: 'Resort Paketi Alın'
       href: '/contact/?package=resort'
       variant: 'primary'
-    - text: 'Download Resort Catalog'
+    - text: 'Resort Kataloğunu İndirin'
       href: '/resources/download-catalog/'
       variant: 'secondary'

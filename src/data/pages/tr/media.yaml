@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'Medya Merkezi — Basın ve OLagoon Kaynakları | {SITE}'
+  description: 'OLagoon medya merkezi: şişme havuzlar imalat şirketimizden basın bültenleri, marka varlıkları ve kaynaklar.'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'OLagoon basın'
+    - 'havuz üreticisi medya'
+    - 'şişme havuz basın kiti'
+    - 'havuz şirketi haberleri'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: Kaynaklar
+  title: Medya Merkezi
+  subtitle: Marka varlıklarını, ürün görsellerini, katalogları ve videoları indirin
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: Ürün Görselleri
+    desc: Web, baskı ve perakende kullanımı için yüksek çözünürlüklü ürün fotoğrafları.
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - Havuz Galerisi
+      - Drop-Stitch Havuzlar Galerisi
+      - Şişme Havuzlar Galerisi
+      - Aksesuarlar ve Güvenlik Ekipmanı
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: Logo ve Marka Kiti
+    desc: Resmi OLagoon logo dosyaları, renk paleti, tipografi ve marka yönergeleri.
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - Birincil Logo (PNG/SVG/EPS)
+      - İkon İşareti
+      - Renk Paleti
+      - Tipografi Özellikleri
+      - Marka Yönergeleri PDF
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: PDF Kataloglar
+    desc: İndirme için ürün katalogları, teknik özellik sayfaları ve teknik belgeler.
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - 2026 Ürün Kataloğu
+      - OEM/ODM Yetenek Sunumu
+      - Havuz Serisi Broşürü
+      - Teknik Özellikler
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: Videolar
+    desc: Ürün tanıtımları, fabrika turları, marka filmleri ve müşteri referansları.
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - Ürün Tanıtımları
+      - Fabrika Turu
+      - Marka Filmi
+      - Müşteri Hikâyeleri
+      - Nasıl Yapılır Rehberleri
 
-request_access: Request access →
+request_access: Erişim talep edin →
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: Varlıkları bulmakta yardım mı gerekiyor?
+  desc: Özel varlık talepleri, medya ortaklıkları veya basın sorguları için marka ekibimizle iletişime geçin.
   links:
-    - label: Visit our factory
+    - label: Fabrikamızı ziyaret edin
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: 12.000 m²''lik üretim tesisimizi görün
+    - label: Marka yönergeleri
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: OLagoon markasını öğrenin
+    - label: Bizimle ortak olun
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: OEM, ODM ve dağıtım sorguları

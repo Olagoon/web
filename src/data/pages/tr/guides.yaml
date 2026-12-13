@@ -1,26 +1,26 @@
 meta:
-  title: 'pool Guides — Buy, Choose, Practice | {SITE}'
-  description: 'OLagoon pool guides: how to buy, choose, and set up inflatable pools. Sizing, materials, and expert tips for beginners and pros.'
+  title: 'Havuz Rehberleri — Satın Alma, Seçim, Kullanım | {SITE}'
+  description: 'OLagoon havuz rehberleri: şişme havuzlar nasıl satın alınır, seçilir ve kurulur. Boyutlandırma, malzemeler ve yeni başlayanlardan profesyonellere uzman ipuçları.'
   keywords:
-    - 'pool buying guide'
-    - 'how to choose pool'
-    - 'pool sizing guide'
-    - 'inflatable pool tips'
+    - 'havuz satın alma rehberi'
+    - 'havuz nasıl seçilir'
+    - 'havuz boyutlandırma rehberi'
+    - 'şişme havuz ipuçları'
 hero:
-  tagline: Guides
-  title: New to pool?
-  subtitle: Practical guides to help you choose, use, and enjoy inflatable pools.
+  tagline: Rehberler
+  title: Havuzlarda yeni misiniz?
+  subtitle: Şişme havuzları seçmenize, kullanmanıza ve keyfini çıkarmasına yardımcı olacak pratik rehberler.
 
 size_guide:
-  tagline: Size & Specs
-  title: Find the Right Size for Your Needs
-  desc: Compare pool dimensions, water capacity, and recommended uses. Whether you need a compact plunge, a family pool, or a grand swim lounge — our size guide helps you choose the right fit.
-  link_label: 'Full size guide with product specs →'
+  tagline: Boyut ve Özellikler
+  title: İhtiyaçlarınıza Uygun Doğru Boyutu Bulun
+  desc: Havuz boyutlarını, su kapasitesini ve önerilen kullanımları karşılaştırın. Kompakt bir plunge, bir aile havuzu ya da büyük bir yüzme lounge''u arıyorsanız — boyut rehberimiz doğru seçimi yapmanıza yardımcı olur.
+  link_label: 'Ürün özellikleriyle birlikte tam boyut rehberi →'
   link: /size-guide/
   cards:
-    - title: pools
-      desc: Choose size based on your household and intended use. Larger pools (3 m+) fit the whole family. Compact models (2 m) fit patios and small gardens.
-    - title: Large Family Pools
-      desc: Grand Lagoon (5 m × 2.5 m) for real lap swimming and full-family use. Always check your available space and water capacity.
-    - title: All-Around pools
-      desc: Choose size by household and use. Family Oasis (3 m × 2 m) balances play space and backyard footprint. Versatile for recreation and fitness.
+    - title: Havuzlar
+      desc: Boyutu hane büyüklüğünüze ve kullanım amacınıza göre seçin. Daha büyük havuzlar (3 m+) tüm aileye sığar. Kompakt modeller (2 m) teraslara ve küçük bahçelere uyar.
+    - title: Büyük Aile Havuzları
+      desc: Gerçek kulaç yüzme ve tüm aile kullanımı için Grand Lagoon (5 m × 2,5 m). Her zaman mevcut alanınızı ve su kapasitenizi kontrol edin.
+    - title: Çok Yönlü Havuzlar
+      desc: Boyutu hane büyüklüğüne ve kullanıma göre seçin. Family Oasis (3 m × 2 m) oyun alanı ile arka bahçe ayak izini dengeler. Dinlence ve fitness için çok yönlü.
