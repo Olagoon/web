@@ -1,87 +1,87 @@
 meta:
-  title: 'Factory Equipment — Cutting, RF Welding & Printing | {SITE}'
-  description: 'Industrial-grade OLagoon manufacturing equipment: PVC cutting, RF welding, digital printing, assembly, and testing for inflatable pools.'
+  title: 'อุปกรณ์โรงงาน — การตัด เชื่อม RF & การพิมพ์ | {SITE}'
+  description: 'อุปกรณ์การผลิตระดับอุตสาหกรรมของ OLagoon: การตัด PVC การเชื่อม RF การพิมพ์ดิจิทัล การประกอบ และการทดสอบสำหรับสระเป่าลม'
   keywords:
-    - 'pool manufacturing equipment'
-    - 'inflatable pools factory'
-    - 'rf welding pvc'
-    - 'inflatable pool production'
+    - 'อุปกรณ์ผลิตสระ'
+    - 'โรงงานสระเป่าลม'
+    - 'การเชื่อม rf pvc'
+    - 'การผลิตสระเป่าลม'
 hero:
-  tagline: Equipment
-  title: Manufacturing Equipment & Machinery
-  subtitle: Industrial-grade equipment across cutting, welding, printing, and assembly
-  back_label: Back to Factory
+  tagline: อุปกรณ์
+  title: อุปกรณ์ & เครื่องจักรการผลิต
+  subtitle: อุปกรณ์ระดับอุตสาหกรรมครอบคลุมการตัด การเชื่อม การพิมพ์ และการประกอบ
+  back_label: กลับไปหน้าโรงงาน
   back_link: /factory/
 
 categories:
-  - title: Cutting & Material Preparation
+  - title: การตัด & การเตรียมวัสดุ
     items:
-      - name: Automatic PVC Cutting Machine
-        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy
-        desc: Computer-controlled automatic cutting machine for PVC and drop-stitch fabrics. Nesting software optimises material utilisation to below 5% waste.
-      - name: Fabric Spreader
-        spec: 3 m max width, tension-controlled feed
-        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+      - name: เครื่องตัด PVC อัตโนมัติ
+        spec: ควบคุม CNC, 6.5 ม. × 2.5 ม., ความแม่นยำ 0.1 มม.
+        desc: เครื่องตัดอัตโนมัติควบคุมด้วยคอมพิวเตอร์สำหรับผ้า PVC และ drop-stitch ซอฟต์แวร์จัดวางแบบปรับให้เหมาะสมทำให้ใช้วัสดุคุ้มค่า เหลือของเสียต่ำกว่า 5%
+      - name: เครื่องกางผ้า
+        spec: ความกว้างสูงสุด 3 ม. ป้อนแบบควบคุมแรงตึง
+        desc: กางผ้าเป็นชั้นเดี่ยวหรือหลายชั้นด้วยแรงตึงที่ควบคุม เพื่อป้องกันการบิดเบี้ยวก่อนการตัด
 
-  - title: Chamber Welding & Bonding
+  - title: การเชื่อมห้องลม & การยึด
     items:
-      - name: Heat Sealing Machine
-        spec: Hot-air welding, variable 200–600 °C, 0.5–5 m/min
-        desc: Hot-air heat sealing machine for bonding and welding PVC and seam-band joints. Used for tacking, sealing, and fusing wall chambers and floor joints.
-      - name: Dielectric RF Press
-        spec: 15 kW, platen 2000 × 600 mm
-        desc: Radio-frequency welding press for main longitudinal seams, seam bands, and large-chamber fabrication.
-      - name: CNC-Controlled RF Welder
-        spec: 8 kW, XY table 2500 × 1200 mm
-        desc: Programmable curved-seam welding for complex geometries, logo embossing, and precision patchwork.
+      - name: เครื่องปิดผนึกความร้อน
+        spec: เชื่อมลมร้อน ปรับได้ 200–600 °C, 0.5–5 ม./นาที
+        desc: เครื่องปิดผนึกความร้อนลมร้อนสำหรับยึดและเชื่อม PVC และรอยต่อแถบรอยเชื่อม ใช้สำหรับจุดตรึง การปิดผนึก และการหลอมห้องลมผนังและรอยต่อพื้น
+      - name: เครื่องอัด RF ไดอิเล็กทริก
+        spec: 15 kW แผ่นอัด 2000 × 600 มม.
+        desc: เครื่องอัดเชื่อมความถี่วิทยุสำหรับรอยเชื่อมตามยาวหลัก แถบรอยเชื่อม และการประกอบห้องลมขนาดใหญ่
+      - name: เครื่องเชื่อม RF ควบคุม CNC
+        spec: 8 kW โต๊ะ XY 2500 × 1200 มม.
+        desc: การเชื่อมรอยโค้งแบบตั้งโปรแกรมได้สำหรับเรขาคณิตที่ซับซ้อน การปั๊มนูนโลโก้ และงานปะชิ้นส่วนความแม่นยำสูง
 
-  - title: pools Manufacturing
+  - title: การผลิตสระ
     items:
-      - name: Drop-Stitch Core Lamination Press
-        spec: Large-format press for drop-stitch cores up to 5 m length
-        desc: Precision lamination of drop-stitch cores to outer PVC laminates. Each layer is pressure-bonded for consistent quality and strength.
-      - name: CNC Router (5-axis)
-        spec: 3 m × 2 m × 1 m envelope, water-cooled spindle
-        desc: Machining of valve ports, handle cutouts, and custom pool components.
+      - name: เครื่องอัดเคลือบแกน Drop-Stitch
+        spec: เครื่องอัดขนาดใหญ่สำหรับแกน drop-stitch ยาวถึง 5 ม.
+        desc: การเคลือบแกน drop-stitch กับแผ่นเคลือบ PVC ภายนอกด้วยความแม่นยำสูง แต่ละชั้นถูกยึดด้วยแรงกดเพื่อคุณภาพและความแข็งแรงสม่ำเสมอ
+      - name: เครื่องกัด CNC (5 แกน)
+        spec: พื้นที่ทำงาน 3 ม. × 2 ม. × 1 ม. ปลายกัดระบายน้ำเย็น
+        desc: การกัดช่องวาล์ว ช่องมือจับ และชิ้นส่วนสระพิเศษ
 
-  - title: Pool Printing & Decoration
+  - title: การพิมพ์ & การตกแต่งสระ
     items:
-      - name: Digital Printer
-        spec: High-resolution inkjet, up to 2 m print width
-        desc: Direct-to-fabric digital printing for full-colour pool wall graphics. Prints custom patterns, gradients, and photo-quality images with UV-resistant water-based inks.
-      - name: Screen Printing Machine
-        spec: Manual and semi-automatic, multi-colour registration
-        desc: Screen printing for pool logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+      - name: เครื่องพิมพ์ดิจิทัล
+        spec: อิงค์เจ็ทความละเอียดสูง ความกว้างพิมพ์ถึง 2 ม.
+        desc: การพิมพ์ดิจิทัลลงผ้าโดยตรงสำหรับกราฟิกผนังสระเต็มสี พิมพ์ลวดลายพิเศษ การไล่เฉด และภาพคุณภาพระดับภาพถ่ายด้วยหมึกน้ำทน UV
+      - name: เครื่องพิมพ์สกรีน
+        spec: แมนนวลและกึ่งอัตโนมัติ จัดตำแหน่งหลายสี
+        desc: การพิมพ์สกรีนสำหรับโลโก้สระ เครื่องหมายแบรนด์ และลวดลายซ้ำ ให้ผลพิมพ์ทนทาน ทึบแสง สีสดใส
 
-  - title: Assembly & Fitting
+  - title: การประกอบ & ติดตั้งอุปกรณ์
     items:
-      - name: Pool Assembly Station
-        spec: Modular adjustable, multi-station layout
-        desc: Assembly of handles, D-rings, valves, drain fittings, and accessories onto pool bodies.
-      - name: Valve Installation Press
-        spec: Pneumatic, adjustable pressure
-        desc: Precision installation and sealing of Halkey-Roberts and Leafield valves.
-      - name: Accessory Bonding Press
-        spec: 3 m × 1.5 m, temperature-controlled
-        desc: Heat welding of handles, D-rings, and mounting patches to pool walls with consistent peel strength.
+      - name: สถานีประกอบสระ
+        spec: ปรับรูปแบบได้ จัดวางหลายสถานี
+        desc: การประกอบมือจับ ที่แหวน D วาล์ว ข้อต่อระบายน้ำ และอุปกรณ์เสริมลงบนตัวสระ
+      - name: เครื่องอัดติดตั้งวาล์ว
+        spec: ระบบนิวเมติก ปรับความดันได้
+        desc: การติดตั้งและปิดผนึกวาล์ว Halkey-Roberts และ Leafield ด้วยความแม่นยำสูง
+      - name: เครื่องอัดยึดอุปกรณ์เสริม
+        spec: 3 ม. × 1.5 ม. ควบคุมอุณหภูมิ
+        desc: การเชื่อมความร้อนของมือจับ ที่แหวน D และแผ่นยึดติดผนังสระด้วยความแข็งแรงลอกสม่ำเสมอ
 
-  - title: Testing & Quality Control
+  - title: การทดสอบ & การควบคุมคุณภาพ
     items:
-      - name: Universal Tensile Tester
+      - name: เครื่องทดสอบแรงดึงอเนกประสงค์
         spec: 50 kN, ASTM D751
-        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
-      - name: Air Retention Test Rig
-        spec: Programmable, 30-min pressure-hold
-        desc: Automated pressure-hold test for every wall chamber before assembly.
-      - name: Seam Peel Tester
-        spec: Motorised 180° peel at 100 mm/min
-        desc: Weld and glued-seam peel strength testing per ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
-        spec: 2000 h exposure
-        desc: UV resistance testing for colour change and strength retention.
+        desc: ทดสอบแรงทำลาย การยืดตัวเมื่อขาด และการแผ่ขยายของรอยฉีกสำหรับล็อตผ้า
+      - name: ชุดทดสอบการกักเก็บอากาศ
+        spec: ตั้งโปรแกรมได้ ทดสอบความดันค้าง 30 นาที
+        desc: การทดสอบความดันค้างอัตโนมัติสำหรับห้องลมผนังทุกห้องก่อนประกอบ
+      - name: เครื่องทดสอบการลอกรอยต่อ
+        spec: ลอกแบบมอเตอร์ 180° ที่ 100 มม./นาที
+        desc: ทดสอบความแข็งแรงลอกรอยเชื่อมและรอยติดกาวตาม ASTM D751
+      - name: ห้องทดสอบสภาพอากาศซีนอนอาร์ค
+        spec: ทดสอบการสัมผัสแสง 2000 ชม.
+        desc: ทดสอบความต้านทาน UV สำหรับการเปลี่ยนสีและการคงความแข็งแรง
 
 cta:
-  title: Interested in a factory tour?
-  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
-  label: Schedule a visit →
+  title: สนใจเยี่ยมชมโรงงาน?
+  desc: เรายินดีต้อนรับผู้เยี่ยมชมที่สถานประกอบการชิงเต่าของเรา มาชมอุปกรณ์และกระบวนการของเราด้วยตัวเอง
+  label: นัดหมายเยี่ยมชม →
   link: /contact/

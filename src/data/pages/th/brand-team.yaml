@@ -1,85 +1,85 @@
 meta:
-  title: 'Our Team — Engineers & Builders | {SITE}'
-  description: 'Founded in 2012 in Qingdao, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts. Meet the team behind the factory.'
+  title: 'ทีมของเรา — วิศวกร & ผู้สร้าง | {SITE}'
+  description: 'ก่อตั้งในปี 2012 ที่ชิงเต่า OLagoon ถูกสร้างโดยวิศวกรทางทะเล นักวิทยาศาสตร์วัสดุ และผู้ชื่นชอบกีฬาทางน้ำ พบกับทีมเบื้องหลังโรงงาน'
   keywords:
-    - 'OLagoon team'
-    - 'OLagoon engineers'
-    - 'inflatable pools manufacturer'
-    - 'pool factory team'
+    - 'ทีม OLagoon'
+    - 'วิศวกร OLagoon'
+    - 'ผู้ผลิตสระน้ำเป่าลม'
+    - 'ทีมโรงงานสระ'
 hero:
-  tagline: Our Team
-  title: 'The People Behind OLagoon<br />— Engineering Freedom on Water'
-  subtitle: 'Founded in 2012 in Qingdao, China, OLagoon was built by marine engineers, material scientists, and water sports enthusiasts who believed in making professional-grade inflatable watercraft accessible worldwide.'
+  tagline: ทีมของเรา
+  title: 'ผู้คนเบื้องหลัง OLagoon<br />— วิศวกรรมเพื่ออิสรภาพบนน้ำ'
+  subtitle: 'ก่อตั้งในปี 2012 ที่ชิงเต่า ประเทศจีน OLagoon ถูกสร้างโดยวิศวกรทางทะเล นักวิทยาศาสตร์วัสดุ และผู้ชื่นชอบกีฬาทางน้ำ ผู้เชื่อว่ายานน้ำเป่าลมระดับมืออาชีพควรเข้าถึงได้ทั่วโลก'
   image:
     src: /images/team-all.webp
-    alt: OLagoon full team photo — engineering, production, and leadership
+    alt: ภาพถ่ายทีม OLagoon ทั้งหมด — วิศวกรรม การผลิต และผู้บริหาร
 founding:
-  tagline: Our Founding
-  title: 'From a Coastal Workshop<br />to a 12,000 m² Facility'
-  subtitle: 'OLagoon was founded by a team of marine engineers with decades of combined experience in inflatable pools design, PVC fabrication, and global marine equipment manufacturing.'
+  tagline: การก่อตั้ง
+  title: 'จากโรงฝึกงานริมทะเล<br />สู่สถานประกอบการ 12,000 ตร.ม.'
+  subtitle: 'OLagoon ก่อตั้งโดยทีมวิศวกรทางทะเลที่มีประสบการณ์รวมหลายทศวรรษในการออกแบบสระน้ำเป่าลม การขึ้นรูป PVC และการผลิตอุปกรณ์ทางทะเลระดับโลก'
   items:
-    - title: 'Founded: 2012'
-      description: 'Established in Qingdao, China — a major maritime hub with deep shipbuilding heritage.'
+    - title: 'ก่อตั้ง: 2012'
+      description: 'ก่อตั้งขึ้นในชิงเต่า ประเทศจีน — ศูนย์กลางทางทะเลสำคัญที่มีมรดกต่อเรืออันลึกซึ้ง'
       icon: tabler:calendar
-    - title: '200+ Employees'
-      description: 'Including 50+ R&D engineers, quality control specialists, and production technicians.'
+    - title: 'พนักงาน 200+ คน'
+      description: 'รวมวิศวกร R&D กว่า 50 คน ผู้เชี่ยวชาญควบคุมคุณภาพ และช่างเทคนิคการผลิต'
       icon: tabler:users
-    - title: '12,000 m² Facility'
-      description: 'Dedicated manufacturing plant with 6 production lines for inflatable pools.'
+    - title: 'สถานประกอบการ 12,000 ตร.ม.'
+      description: 'โรงงานผลิตเฉพาะทางพร้อมไลน์การผลิตสระน้ำเป่าลม 6 ไลน์'
       icon: tabler:building-factory
-    - title: '50+ Countries Served'
-      description: 'Exporting to Europe, Americas, Middle East, Asia-Pacific, and Africa.'
+    - title: 'ให้บริการกว่า 50 ประเทศ'
+      description: 'ส่งออกไปยุโรป อเมริกา ตะวันออกกลาง เอเชียแปซิฟิก และแอฟริกา'
       icon: tabler:globe
 leadership:
-  tagline: Leadership
-  title: 'Management & Engineering Leadership'
-  subtitle: 'Our leadership team brings together deep expertise in inflatable pool engineering, international trade, and quality management.'
+  tagline: ผู้นำองค์กร
+  title: 'ผู้บริหาร & ผู้นำทางวิศวกรรม'
+  subtitle: 'ทีมผู้นำของเรารวมความเชี่ยวชาญเชิงลึกด้านวิศวกรรมสระเป่าลม การค้าระหว่างประเทศ และการบริหารคุณภาพ'
   columns: 3
   items:
-    - title: 'Founder & CEO'
+    - title: 'ผู้ก่อตั้ง & CEO'
       name: 'Toby Liu'
-      description: '15+ years in marine manufacturing. Previously led R&D at a major Chinese inflatable products manufacturer. Holds multiple patents in inflatable pools design.'
+      description: 'อยู่ในวงการผลิตทางทะเลมากว่า 15 ปี เคยนำฝ่าย R&D ที่ผู้ผลิตผลิตภัณฑ์เป่าลมรายใหญ่ของจีน ถือสิทธิบัตรหลายฉบับด้านการออกแบบสระเป่าลม'
       icon: tabler:crown
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-toby-liu-team.webp
-    - title: 'Chief Engineer'
+    - title: 'หัวหน้าวิศวกร'
       name: 'Zhang Wei'
-      description: '20+ years in PVC fabrication and drop-stitch design. Former technical director at a European inflatable products brand.'
+      description: 'ประสบการณ์กว่า 20 ปีด้านการขึ้นรูป PVC และการออกแบบ drop-stitch อดีตผู้อำนวยการฝ่ายเทคนิคของแบรนด์ผลิตภัณฑ์เป่าลมในยุโรป'
       icon: tabler:engine
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Head of R&D'
+    - title: 'หัวหน้าฝ่าย R&D'
       name: 'Chen Ming'
-      description: 'PhD in Materials Science. Specializes in drop-stitch technology and high-frequency welding processes. 10+ years in textile composites.'
+      description: 'ปริญญาเอกสาขาวิทยาศาสตร์วัสดุ เชี่ยวชาญเทคโนโลยี drop-stitch และกระบวนการเชื่อมความถี่สูง ประสบการณ์กว่า 10 ปีด้านวัสดุผสมสิ่งทอ'
       icon: tabler:flask
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Production Director'
+    - title: 'ผู้อำนวยการฝ่ายผลิต'
       name: 'Liu Qiang'
-      description: '18+ years in lean manufacturing and production line optimization. Six Sigma Black Belt. Implemented ISO 9001 quality systems.'
+      description: 'ประสบการณ์กว่า 18 ปีด้านการผลิตแบบลีนและการเพิ่มประสิทธิภาพไลน์ผลิต Six Sigma Black Belt นำระบบคุณภาพ ISO 9001 มาใช้'
       icon: tabler:settings
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Quality Manager'
+    - title: 'ผู้จัดการคุณภาพ'
       name: 'Wang Fang'
-      description: '12+ years in marine quality control. Certified CE and ISO auditor. Oversees testing for every production batch.'
+      description: 'ประสบการณ์กว่า 12 ปีด้านการควบคุมคุณภาพทางทะเล ผู้ตรวจสอบ CE และ ISO ที่ได้รับการรับรอง ดูแลการทดสอบทุกล็อตการผลิต'
       icon: tabler:shield-check
       image: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E'
-    - title: 'Sales & Operations Director'
+    - title: 'ผู้อำนวยการฝ่ายขาย & ปฏิบัติการ'
       name: 'Helen Lee'
-      description: '15+ years in international B2B trade. Managed co-brand and distribution partnerships across 30+ countries. Fluent in 4 languages.'
+      description: 'ประสบการณ์กว่า 15 ปีด้านการค้า B2B ระหว่างประเทศ บริหารความร่วมมือโคแบรนด์และจัดจำหน่ายครอบคลุมกว่า 30 ประเทศ สื่อสารได้ 4 ภาษา'
       icon: tabler:briefcase
       image: https://assets.olagoon.com/images/olagoon/team/olagoon-helen-contact-sales.webp
 philosophy:
-  tagline: Design Philosophy
-  title: 'Engineering-Led Design<br />— Every Detail Matters'
-  subtitle: 'Our engineering philosophy centers on three principles that guide every product we build.'
+  tagline: ปรัชญาการออกแบบ
+  title: 'ออกแบบนำโดยวิศวกรรม<br />— ทุกรายละเอียดสำคัญ'
+  subtitle: 'ปรัชญาวิศวกรรมของเรายึดหลักการสามข้อที่กำกับทุกผลิตภัณฑ์ที่เราสร้าง'
   list:
-    - 'Reliability First: Every OLagoon product is tested to withstand real-world conditions — from cold-climate installations to tropical resort rentals. We over-engineer where it matters most.'
-    - 'Manufacturing Precision: Our facilities use CNC cutting, high-frequency welding, and automated pressure testing. Every seam, every valve, every fitting meets documented specifications.'
-    - 'Continuous Innovation: Our R&D team evaluates new materials, production methods, and design improvements continuously. We do not wait for problems — we anticipate them.'
+    - 'ความน่าเชื่อถือมาก่อน: ผลิตภัณฑ์ OLagoon ทุกชิ้นถูกทดสอบให้ทนสภาวะจริง — ตั้งแต่การติดตั้งในเขตหนาวจนถึงการให้เช่าในรีสอร์ตเขตร้อน เราออกแบบเกินมาตรฐานในจุดที่สำคัญที่สุด'
+    - 'ความแม่นยำในการผลิต: สถานประกอบการของเราใช้การตัด CNC การเชื่อมความถี่สูง และการทดสอบความดันอัตโนมัติ รอยต่อทุกจุด วาล์วทุกตัว ข้อต่อทุกชิ้นเป็นไปตามข้อกำหนดที่บันทึกไว้'
+    - 'นวัตกรรมต่อเนื่อง: ทีม R&D ของเราประเมินวัสดุใหม่ วิธีการผลิต และการปรับปรุงการออกแบบอยู่เสมอ เราไม่รอให้เกิดปัญหา — เราคาดการณ์ล่วงหน้า'
 cta:
-  title: 'Want to discuss a project with our team?'
-  subtitle: 'Our engineers are ready to advise on product selection, customization, and co-branded collections.'
+  title: 'อยากหารือเรื่องโครงการกับทีมของเรา?'
+  subtitle: 'วิศวกรของเราพร้อมให้คำแนะนำเรื่องการเลือกผลิตภัณฑ์ การปรับแต่ง และคอลเลกชันโคแบรนด์'
   actions:
     - variant: primary
-      text: Contact our team
+      text: ติดต่อทีมของเรา
       href: /contact/
-    - text: View our products
+    - text: ดูผลิตภัณฑ์ของเรา
       href: /products/

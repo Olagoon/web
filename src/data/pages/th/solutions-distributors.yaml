@@ -1,54 +1,54 @@
 meta:
-  title: 'Pool Wholesale Distribution Partner Program | {SITE}'
-  description: "Join OLagoon's global pool wholesale distribution network. Exclusive territories, complete inflatable pools product portfolio, competitive wholesale pricing, and dedicated account management in 50+ countries."
+  title: 'โปรแกรมพันธมิตรจัดจำหน่ายสระแบบขายส่ง | {SITE}'
+  description: 'ร่วมเครือข่ายจัดจำหน่ายสระขายส่งทั่วโลกของ OLagoon เขตการขายแบบเอกสิทธิ์ พอร์ตโฟลิโอผลิตภัณฑ์สระเป่าลมครบถ้วน ราคาขายส่งที่แข่งขันได้ และการบริหารบัญชีเฉพาะทางในกว่า 50 ประเทศ'
 
 hero:
-  tagline: Distributors
-  title: 'Join Our Global<br />Distribution Network'
-  subtitle: "Pool wholesale distribution partner program with exclusive territories, complete inflatable pools product portfolio, and world-class support. OLagoon ships to 50+ countries — we're looking for established outdoor and leisure distributors."
+  tagline: ผู้จัดจำหน่าย
+  title: 'ร่วมเครือข่ายจัดจำหน่าย<br />ทั่วโลกของเรา'
+  subtitle: 'โปรแกรมพันธมิตรจัดจำหน่ายสระขายส่งพร้อมเขตการขายแบบเอกสิทธิ์ พอร์ตโฟลิโอผลิตภัณฑ์สระเป่าลมครบถ้วน และการสนับสนุนระดับโลก OLagoon จัดส่งถึงกว่า 50 ประเทศ — เรากำลังมองหาผู้จัดจำหน่ายกลางแจ้งและสันทนาการที่มั่นคง'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-pool-design-meeting.webp
-    alt: OLagoon pool design and engineering team meeting
+    alt: ทีมออกแบบและวิศวกรรมสระ OLagoon ประชุมร่วมกัน
 
 benefits:
-  title: What Distributors Get
-  subtitle: 'Everything you need to succeed in your market.'
+  title: ผู้จัดจำหน่ายได้รับอะไร
+  subtitle: 'ทุกสิ่งที่คุณต้องการเพื่อประสบความสำเร็จในตลาดของคุณ'
   items:
-    - 'Exclusive territory rights'
-    - 'Complete product catalog (pool, accessories, parts)'
-    - 'Competitive wholesale pricing'
-    - 'Marketing & sales materials (translated)'
-    - 'Training program (product, sales, maintenance)'
-    - 'Trade show support'
-    - 'Sample program'
-    - 'Drop-ship capability'
-    - 'Dedicated distributor account manager'
-    - '45-60 day payment terms'
+    - 'สิทธิ์เขตการขายแบบเอกสิทธิ์'
+    - 'แค็ตตาล็อกผลิตภัณฑ์ครบถ้วน (สระ อุปกรณ์เสริม อะไหล่)'
+    - 'ราคาขายส่งที่แข่งขันได้'
+    - 'สื่อการตลาด & การขาย (แปลแล้ว)'
+    - 'โปรแกรมฝึกอบรม (ผลิตภัณฑ์ การขาย การบำรุงรักษา)'
+    - 'การสนับสนุนงานแสดงสินค้า'
+    - 'โปรแกรมตัวอย่างสินค้า'
+    - 'ความสามารถ drop-ship'
+    - 'ผู้จัดการบัญชีผู้จัดจำหน่ายเฉพาะทาง'
+    - 'เงื่อนไขชำระเงิน 45-60 วัน'
 
 coverage:
-  title: Current Distribution
-  subtitle: 'OLagoon currently serves these markets directly.'
+  title: การจัดจำหน่ายปัจจุบัน
+  subtitle: 'OLagoon ให้บริการตลาดเหล่านี้โดยตรงในปัจจุบัน'
   regions:
-    - name: Europe
-      countries: 'France, Germany, UK, Spain, Italy, Netherlands, Sweden, Norway, Poland, Greece'
-    - name: Asia
-      countries: 'Japan, South Korea, China, Thailand, Singapore'
-    - name: Middle East
-      countries: 'UAE, Saudi Arabia'
-    - name: Americas
-      countries: 'USA, Canada, Brazil, Mexico'
-    - name: Oceania
-      countries: 'Australia, New Zealand'
-    - name: Africa
-      countries: 'South Africa, Morocco'
+    - name: ยุโรป
+      countries: 'ฝรั่งเศส เยอรมนี สหราชอาณาจักร สเปน อิตาลี เนเธอร์แลนด์ สวีเดน นอร์เวย์ โปแลนด์ กรีซ'
+    - name: เอเชีย
+      countries: 'ญี่ปุ่น เกาหลีใต้ จีน ไทย สิงคโปร์'
+    - name: ตะวันออกกลาง
+      countries: 'สหรัฐอาหรับเอมิเรตส์ ซาอุดีอาระเบีย'
+    - name: อเมริกา
+      countries: 'สหรัฐฯ แคนาดา บราซิล เม็กซิโก'
+    - name: โอเชียเนีย
+      countries: 'ออสเตรเลีย นิวซีแลนด์'
+    - name: แอฟริกา
+      countries: 'แอฟริกาใต้ โมร็อกโก'
 
 cta:
-  title: 'Ready to become a distributor?'
-  subtitle: 'Apply for our distributor program or download our distributor information kit.'
+  title: 'พร้อมเป็นผู้จัดจำหน่ายหรือยัง?'
+  subtitle: 'สมัครโปรแกรมผู้จัดจำหน่ายของเราหรือดาวน์โหลดชุดข้อมูลผู้จัดจำหน่าย'
   actions:
-    - text: 'Apply for Distributor Program'
+    - text: 'สมัครโปรแกรมผู้จัดจำหน่าย'
       href: '/contact/?partner=distributor'
       variant: 'primary'
-    - text: 'Download Distributor Kit'
+    - text: 'ดาวน์โหลดชุดข้อมูลผู้จัดจำหน่าย'
       href: '/resources/download-catalog/'
       variant: 'secondary'

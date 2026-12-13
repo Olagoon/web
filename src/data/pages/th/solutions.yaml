@@ -1,63 +1,63 @@
 meta:
-  title: 'Business Solutions — A Pool Program for Every Business | {SITE}'
-  description: 'OLagoon business solutions: drop-stitch pool programs for resorts, swim schools, rentals, retail, distribution, and private labels. Professional inflatable pool manufacturer for B2B.'
+  title: 'โซลูชันธุรกิจ — โครงการสระสำหรับทุกธุรกิจ | {SITE}'
+  description: 'โซลูชันธุรกิจ OLagoon: โครงการสระ drop-stitch สำหรับรีสอร์ท โรงเรียนสอนว่ายน้ำ บริษัทเช่า ค้าปลีก การจัดจำหน่าย และแบรนด์เฉพาะตัว ผู้ผลิตสระเป่าลมมืออาชีพสำหรับ B2B'
   keywords:
-    - 'pool business solutions'
-    - 'inflatable pool supplier'
-    - 'commercial inflatable pools'
-    - 'inflatable pool manufacturer'
+    - 'โซลูชันธุรกิจสระ'
+    - 'ผู้ส่งมอบสระเป่าลม'
+    - 'สระเป่าลมเชิงพาณิชย์'
+    - 'ผู้ผลิตสระเป่าลม'
 hero:
-  tagline: Business Solutions
-  title: 'Pool Solutions<br />For Every Business'
-  subtitle: 'From resorts to retail, rental operators to global distributors — OLagoon provides complete drop-stitch pool programs tailored to your business model.'
+  tagline: โซลูชันธุรกิจ
+  title: 'โซลูชันสระ<br />สำหรับทุกธุรกิจ'
+  subtitle: 'จากรีสอร์ทถึงค้าปลีก ผู้ประกอบการเช่าถึงผู้จัดจำหน่ายทั่วโลก — OLagoon มอบโครงการสระ drop-stitch ครบวงจรที่ปรับให้เหมาะกับโมเดลธุรกิจของคุณ'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools for business and professional applications
+    alt: สระ OLagoon สำหรับธุรกิจและการใช้งานมืออาชีพ
 stats:
-  title: OLagoon at a Glance
+  title: OLagoon โดยสังเขป
   stats:
-    - title: Years Experience
-      amount: Since 2012
-    - title: Custom Solutions
+    - title: ปีประสบการณ์
+      amount: ตั้งแต่ปี 2012
+    - title: โซลูชันสั่งทำ
       amount: 100+
-    - title: Markets Served
+    - title: ตลาดที่ให้บริการ
       amount: '50+'
-    - title: Pools Delivered
+    - title: สระที่ส่งมอบ
       amount: 15,000+
 features3_solutions:
-  tagline: Solutions By Business Type
-  title: 'Purpose-Built Pools<br />For Your Business'
+  tagline: โซลูชันตามประเภทธุรกิจ
+  title: 'สระเฉพาะทาง<br />สำหรับธุรกิจของคุณ'
   isBeforeContent: false
   columns: 2
   items:
-    - title: Resorts & Hotels
-      description: 'Complete resort pool programs for hospitality properties — durable drop-stitch pools, custom branding, and staff training support.'
+    - title: รีสอร์ท & โรงแรม
+      description: 'โครงการสระรีสอร์ทครบวงจรสำหรับธุรกิจโรงแรม — สระ drop-stitch ทนทาน การทำแบรนด์สั่งทำ และการสนับสนุนฝึกอบรมพนักงาน'
       icon: tabler:building
       link: /solutions/resorts-hotels/
-    - title: Swim Schools & Clubs
-      description: 'Shallow, controllable water for lessons and training — commercial-grade pools with supervised-program pricing.'
+    - title: โรงเรียนสอนว่ายน้ำ & สโมสร
+      description: 'น้ำตื้นที่ควบคุมได้สำหรับบทเรียนและการฝึกซ้อม — สระระดับเชิงพาณิชย์พร้อมราคาโปรแกรมภายใต้การดูแล'
       icon: tabler:users
       link: /solutions/swim-school-pool-program/
-    - title: Rental & Events Operators
-      description: 'High-rotation pools engineered for repeated rentals. UV-resistant, quick-dry, compact — designed for the rental grind.'
+    - title: ผู้ประกอบการเช่า & อีเวนต์
+      description: 'สระหมุนเวียนสูงออกแบบมาเพื่อการเช่าซ้ำ ทน UV แห้งเร็ว กะทัดรัด — สร้างมาเพื่องานเช่าหนักหน่วง'
       icon: tabler:currency-dollar
       link: /solutions/rental-operators/
-    - title: Retail Partners
-      description: 'Sell the fastest-growing inflatable pool brand in your market. Full product line, marketing materials, dropshipping, and competitive margins.'
+    - title: พันธมิตรค้าปลีก
+      description: 'จำหน่ายแบรนด์สระเป่าลมที่เติบโตเร็วที่สุดในตลาดของคุณ สายผลิตภัณฑ์ครบ สื่อการตลาด ระบบ dropshipping และมาร์จิ้นที่แข่งขันได้'
       icon: tabler:shopping-cart
       link: /solutions/retail-partners/
-    - title: Distributors
-      description: 'Exclusive territories, complete product portfolio, dedicated account management. Join our global distribution network in 50+ countries.'
+    - title: ผู้จัดจำหน่าย
+      description: 'เขตการขายแบบเอกสิทธิ์ พอร์ตโฟลิโอผลิตภัณฑ์ครบถ้วน การบริหารบัญชีเฉพาะทาง ร่วมเครือข่ายจัดจำหน่ายทั่วโลกของเราในกว่า 50 ประเทศ'
       icon: tabler:world
       link: /solutions/distributors/
-    - title: Build Your Own Brand
-      description: 'End-to-end OEM/ODM pool manufacturing — design, prototyping, mass production, and logistics. Launch your brand with OLagoon.'
+    - title: สร้างแบรนด์ของคุณเอง
+      description: 'การผลิตสระ OEM/ODM ครบวงจร — ออกแบบ ทำต้นแบบ ผลิตจำนวนมาก และโลจิสติกส์ เปิดตัวแบรนด์ของคุณกับ OLagoon'
       icon: tabler:package
       link: /solutions/build-your-own-brand/
 cta:
-  title: 'Not sure which solution fits your needs?'
-  subtitle: 'Describe your application to our team and we will recommend the right configuration.'
+  title: 'ไม่แน่ใจว่าโซลูชันใดเหมาะกับความต้องการของคุณ?'
+  subtitle: 'บอกการใช้งานของคุณแก่ทีมของเรา แล้วเราจะแนะนำการจัดโครงแบบที่เหมาะสม'
   actions:
     - variant: primary
-      text: Get a recommendation
+      text: ขอคำแนะนำ
       href: /contact/

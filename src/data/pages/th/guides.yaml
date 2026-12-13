@@ -1,26 +1,26 @@
 meta:
-  title: 'pool Guides — Buy, Choose, Practice | {SITE}'
-  description: 'OLagoon pool guides: how to buy, choose, and set up inflatable pools. Sizing, materials, and expert tips for beginners and pros.'
+  title: 'คู่มือสระ — ซื้อ เลือก ใช้งาน | {SITE}'
+  description: 'คู่มือสระ OLagoon: วิธีซื้อ เลือก และติดตั้งสระเป่าลม ขนาด วัสดุ และเคล็ดลับจากผู้เชี่ยวชาญสำหรับมือใหม่และมืออาชีพ'
   keywords:
-    - 'pool buying guide'
-    - 'how to choose pool'
-    - 'pool sizing guide'
-    - 'inflatable pool tips'
+    - 'คู่มือซื้อสระ'
+    - 'วิธีเลือกสระ'
+    - 'คู่มือขนาดสระ'
+    - 'เคล็ดลับสระเป่าลม'
 hero:
-  tagline: Guides
-  title: New to pool?
-  subtitle: Practical guides to help you choose, use, and enjoy inflatable pools.
+  tagline: คู่มือ
+  title: มือใหม่เรื่องสระ?
+  subtitle: คู่มือปฏิบัติที่ช่วยให้คุณเลือก ใช้ และสนุกกับสระเป่าลม
 
 size_guide:
-  tagline: Size & Specs
-  title: Find the Right Size for Your Needs
-  desc: Compare pool dimensions, water capacity, and recommended uses. Whether you need a compact plunge, a family pool, or a grand swim lounge — our size guide helps you choose the right fit.
-  link_label: 'Full size guide with product specs →'
+  tagline: ขนาด & ข้อกำหนด
+  title: หาขนาดที่เหมาะกับความต้องการของคุณ
+  desc: เปรียบเทียบมิติสระ ปริมาณน้ำ และการใช้งานที่แนะนำ ไม่ว่าคุณจะต้องการสระ plunge ขนาดกะทัดรัด สระครอบครัว หรือเลานจ์ว่ายน้ำขนาดใหญ่ — คู่มือขนาดของเราช่วยให้คุณเลือกได้เหมาะสม
+  link_label: 'คู่มือขนาดเต็มพร้อมข้อกำหนดผลิตภัณฑ์ →'
   link: /size-guide/
   cards:
-    - title: pools
-      desc: Choose size based on your household and intended use. Larger pools (3 m+) fit the whole family. Compact models (2 m) fit patios and small gardens.
-    - title: Large Family Pools
-      desc: Grand Lagoon (5 m × 2.5 m) for real lap swimming and full-family use. Always check your available space and water capacity.
-    - title: All-Around pools
-      desc: Choose size by household and use. Family Oasis (3 m × 2 m) balances play space and backyard footprint. Versatile for recreation and fitness.
+    - title: สระเป่าลม
+      desc: เลือกขนาดตามสมาชิกในบ้านและการใช้งานที่ตั้งใจ สระขนาดใหญ่ (3 ม.+) จุครอบครัวได้ทั้งหมด รุ่นกะทัดรัด (2 ม.) พอดีกับลานบ้านและสวนเล็ก
+    - title: สระครอบครัวขนาดใหญ่
+      desc: Grand Lagoon (5 ม. × 2.5 ม.) สำหรับว่ายน้ำจริงจังและใช้ทั้งครอบครัว ตรวจสอบพื้นที่ว่างและปริมาณน้ำเสมอ
+    - title: สระอเนกประสงค์
+      desc: เลือกขนาดตามสมาชิกในบ้านและการใช้งาน Family Oasis (3 ม. × 2 ม.) สมดุลระหว่างพื้นที่เล่นและพื้นที่ในสวนหลังบ้าน ใช้ได้หลากหลายทั้งพักผ่อนและออกกำลังกาย

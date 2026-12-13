@@ -1,32 +1,32 @@
 meta:
-  title: 'Safety — Standards & Certifications | {SITE}'
-  description: 'OLagoon product safety: CE certified inflatable pools, rigorous testing, and compliance with international safety standards.'
+  title: 'ความปลอดภัย — มาตรฐาน & การรับรอง | {SITE}'
+  description: 'ความปลอดภัยผลิตภัณฑ์ OLagoon: สระเป่าลมรับรอง CE การทดสอบอย่างเข้มงวด และการปฏิบัติตามมาตรฐานความปลอดภัยสากลสำหรับการใช้งานครอบครัวและมืออาชีพ'
   keywords:
-    - 'pool safety standards'
-    - 'ce certified inflatable pool'
-    - 'inflatable pools safety'
-    - 'backyard pool compliance'
+    - 'มาตรฐานความปลอดภัยสระ'
+    - 'สระเป่าลมรับรอง ce'
+    - 'ความปลอดภัยสระเป่าลม'
+    - 'การปฏิบัติตามข้อกำหนดสระสวนหลังบ้าน'
 hero:
-  tagline: Safety
-  title: Safety Standards & Certification
-  subtitle: Every OLagoon product undergoes rigorous testing and meets international safety standards for family and professional use.
+  tagline: ความปลอดภัย
+  title: มาตรฐานความปลอดภัย & การรับรอง
+  subtitle: ผลิตภัณฑ์ OLagoon ทุกรายการผ่านการทดสอบอย่างเข้มงวดและตอบสนองมาตรฐานความปลอดภัยสากลสำหรับการใช้งานในครอบครัวและงานมืออาชีพ
 
 certifications:
-  - title: CE Certification
-    description: All OLagoon pools comply with CE marking requirements under applicable European regulations for domestic inflatable swimming pools, including material safety and structural integrity testing.
-  - title: EN 71-8 Testing
-    description: Inflatable pools intended for domestic use are tested against EN 71-8 requirements for inflatable activity equipment — material strength, entrapment hazards, and structural integrity under load.
-  - title: REACH & RoHS Compliance
-    description: All pool materials — PVC fabrics, adhesives, and valve components — comply with EU REACH and RoHS regulations. No restricted substances, no compromises.
+  - title: การรับรอง CE
+    description: สระ OLagoon ทุกรุ่นปฏิบัติตามข้อกำหนดการติดเครื่องหมาย CE ภายใต้กฎระเบียบยุโรปที่บังคับใช้สำหรับสระว่ายน้ำเป่าลมในบ้าน รวมถึงการทดสอบความปลอดภัยวัสดุและความแข็งแรงโครงสร้าง
+  - title: การทดสอบ EN 71-8
+    description: สระเป่าลมที่ออกแบบใช้ในบ้านได้รับการทดสอบตามข้อกำหนด EN 71-8 สำหรับอุปกรณ์กิจกรรมแบบเป่าลม — ความแข็งแรงวัสดุ อันตรายจากการถูกกักขัง และความแข็งแรงโครงสร้างภายใต้น้ำหนักบรรทุก
+  - title: การปฏิบัติตาม REACH & RoHS
+    description: วัสดุสระทั้งหมด — ผ้า PVC กาว และชิ้นส่วนวาล์ว — ปฏิบัติตามกฎระเบียบ REACH และ RoHS ของ EU ไม่มีสารต้องห้าม ไม่มีการประนีประนอม
 
 related:
-  title: Related
+  title: ที่เกี่ยวข้อง
   links:
-    - text: Pool Safety Essentials Guide
+    - text: คู่มือสาระสำคัญความปลอดภัยสระ
       url: /guides/pool-safety-essentials
-    - text: Technology
+    - text: เทคโนโลยี
       url: /technology
-    - text: All Products
+    - text: ผลิตภัณฑ์ทั้งหมด
       url: /products
-    - text: Guides
+    - text: คู่มือ
       url: /guides

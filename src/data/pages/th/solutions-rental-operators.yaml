@@ -1,71 +1,71 @@
 meta:
-  title: 'Pool Rental Equipment Supplier & Fleet Solutions | {SITE}'
-  description: 'Pool rental equipment supplier for party and event rental operators. High-rotation commercial drop-stitch pools engineered for repeated rentals — UV-resistant PVC, reinforced seams, quick-dry surfaces. Scale your rental business with OLagoon.'
+  title: 'ผู้ส่งมอบอุปกรณ์สระให้เช่า & โซลูชันกองรถ | {SITE}'
+  description: 'ผู้ส่งมอบอุปกรณ์สระให้เช่าสำหรับผู้ประกอบการเช่าปาร์ตี้และอีเวนต์ สระ drop-stitch เชิงพาณิชย์หมุนเวียนสูงออกแบบมาเพื่อการเช่าซ้ำ — ผ้า PVC ทน UV รอยต่อเสริมแรง ผิวแห้งเร็ว ขยายธุรกิจเช่าของคุณกับ OLagoon'
 
 hero:
-  tagline: Rental Operators
-  title: 'Scale Your Rental Business<br />With Confidence'
-  subtitle: 'Pool rental equipment supplier for party and event rental operators. High-rotation pools engineered for weekend-after-weekend rentals, all season long. Your calendar never sits idle.'
+  tagline: ผู้ประกอบการให้เช่า
+  title: 'ขยายธุรกิจให้เช่าของคุณ<br />อย่างมั่นใจ'
+  subtitle: 'ผู้ส่งมอบอุปกรณ์สระให้เช่าสำหรับผู้ประกอบการเช่าปาร์ตี้และอีเวนต์ สระหมุนเวียนสูงออกแบบมาเพื่อการเช่าสุดสัปดาห์แล้วสุดสัปดาห์เล่าตลอดทั้งฤดูกาล ปฏิทินของคุณไม่มีวันว่างเว้น'
   image:
     src: https://assets.olagoon.com/images/olagoon/hero/kids-pool-fun.webp
-    alt: Rental fleet of OLagoon pools ready for weekend bookings
+    alt: กองสระ OLagoon สำหรับเช่าพร้อมรับการจองสุดสัปดาห์
 
 features:
-  title: Built for the Rental Grind
-  subtitle: 'Every pool is engineered for 500+ rental cycles with minimal maintenance.'
+  title: สร้างมาเพื่องานเช่าหนักหน่วง
+  subtitle: 'สระทุกใบออกแบบมาเพื่อรอบการเช่ากว่า 500 รอบโดยบำรุงรักษาน้อยที่สุด'
   items:
-    - title: '500+ Rental Cycles'
-      description: 'Valves and seams cycle-tested beyond 500 setups, takedowns, and re-rolls.'
+    - title: 'รอบการเช่า 500+ รอบ'
+      description: 'วาล์วและรอยต่อผ่านการทดสอบวงจรเกิน 500 ครั้งของการติดตั้ง รื้อถอน และม้วนใหม่'
       icon: 'tabler:shield-check'
-    - title: 'UV-Resistant Fabric'
-      description: 'No fading or degradation after a full season of outdoor use.'
+    - title: 'ผ้าทน UV'
+      description: 'ไม่ซีดจางหรือเสื่อมสภาพหลังใช้กลางแจ้งเต็มฤดูกาล'
       icon: 'tabler:sun'
-    - title: 'Drop-Stitch 2.0 Core'
-      description: '16,000 threads/m² — rigid walls at 5-6 PSI, far tougher than generic inflatables.'
+    - title: 'แกน Drop-Stitch 2.0'
+      description: '16,000 เส้น/ตร.ม. — ผนังแข็งแกร่งที่ 5-6 PSI ทนทานกว่าของเป่าลมทั่วไปมาก'
       icon: 'tabler:layers-intersect'
-    - title: 'Quick-Dry Surfaces'
-      description: 'Pools wiped down and re-rolled for the next booking in under 30 minutes.'
+    - title: 'ผิวแห้งเร็ว'
+      description: 'เช็ดสระแล้วม้วนใหม่พร้อมการจองครั้งถัดไปภายใน 30 นาที'
       icon: 'tabler:droplet'
-    - title: 'Compact Storage'
-      description: 'Pools fold into storage bags — a full rental fleet fits in one cargo van.'
+    - title: 'จัดเก็บกะทัดรัด'
+      description: 'สระพับเข้าถุงจัดเก็บ — กองรถให้เช่าทั้งหมดใส่รถตู้ขนส่งคันเดียวได้'
       icon: 'tabler:stack'
-    - title: 'Color-Coded Sizes'
-      description: 'Staff grabs the right pool instantly with color-coded sizing.'
+    - title: 'ขนาดระบุด้วยสี'
+      description: 'พนักงานหยิบสระที่ถูกต้องได้ทันทีด้วยการระบุขนาดด้วยสี'
       icon: 'tabler:color-swatch'
 
 stats:
-  title: Operations Metrics
+  title: ตัวชี้วัดการปฏิบัติงาน
   stats:
-    - title: Pool Setup
-      amount: '< 30 min'
-    - title: Daily Care
-      amount: '~15 min'
-    - title: Parts Dispatch
-      amount: '48h'
-    - title: Defect Rate
+    - title: ติดตั้งสระ
+      amount: '< 30 นาที'
+    - title: การดูแลรายวัน
+      amount: '~15 นาที'
+    - title: จัดส่งอะไหล่
+      amount: '48 ชม.'
+    - title: อัตราความเสียหาย
       amount: '< 0.5%'
 
 fleet_guide:
-  title: Fleet Sizing Guide
-  subtitle: 'Estimate the fleet size and revenue potential for your rental operation.'
+  title: คู่มือขนาดกองรถ
+  subtitle: 'ประมาณขนาดกองรถและศักยภาพรายได้ของธุรกิจให้เช่าของคุณ'
   tiers:
-    - label: Starter Fleet
+    - label: กองรถเริ่มต้น
       pools: '2-3'
-      revenue: '$25K-$45K/yr'
-    - label: Growing Operation
+      revenue: '$25K-$45K/ปี'
+    - label: ธุรกิจกำลังเติบโต
       pools: '4-6'
-      revenue: '$45K-$90K/yr'
-    - label: Multi-Crew Operation
+      revenue: '$45K-$90K/ปี'
+    - label: ธุรกิจหลายทีมงาน
       pools: '8-12'
-      revenue: '$90K-$150K/yr'
+      revenue: '$90K-$150K/ปี'
 
 cta:
-  title: 'Ready to scale your rental business?'
-  subtitle: 'Get rental pricing or compare pool models for your operation.'
+  title: 'พร้อมขยายธุรกิจให้เช่าของคุณหรือยัง?'
+  subtitle: 'รับราคาสำหรับเช่าหรือเปรียบเทียบรุ่นสระสำหรับธุรกิจของคุณ'
   actions:
-    - text: 'Get Rental Pricing'
+    - text: 'รับราคาสำหรับเช่า'
       href: '/contact/?package=rental'
       variant: 'primary'
-    - text: 'Compare Pool Models'
+    - text: 'เปรียบเทียบรุ่นสระ'
       href: '/compare/'
       variant: 'secondary'

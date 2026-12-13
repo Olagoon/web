@@ -1,39 +1,39 @@
 meta:
-  title: 'The OLagoon Brand — Pool Engineering & Partnership | {SITE}'
-  description: 'OLagoon: an inflatable pool brand partnering with leisure brands, distributors, swim clubs, and enterprises through co-branded collections, private label, and country distribution programs.'
+  title: 'แบรนด์ OLagoon — วิศวกรรมสระ & ความร่วมมือ | {SITE}'
+  description: 'OLagoon: แบรนด์สระน้ำเป่าลมที่ร่วมมือกับแบรนด์สันทนาการ ผู้จัดจำหน่าย สโมสรว่ายน้ำ และองค์กรผ่านคอลเลกชันโคแบรนด์ private label และโปรแกรมจัดจำหน่ายรายประเทศ'
   keywords:
-    - 'OLagoon brand'
-    - 'inflatable pools brand'
-    - 'china pool manufacturer'
+    - 'แบรนด์ OLagoon'
+    - 'แบรนด์สระน้ำเป่าลม'
+    - 'ผู้ผลิตสระในจีน'
 hero:
-  tagline: Brand
+  tagline: แบรนด์
   title: '{BRAND}'
-  subtitle: Ocean Performance for Every Surfer
-  cta: Explore Gear →
+  subtitle: ประสิทธิภาพจากมหาสมุทรสำหรับนักโต้คลื่นทุกคน
+  cta: สำรวจอุปกรณ์ →
   cta_link: /products/
-  secondary_cta: Explore Pools
+  secondary_cta: สำรวจสระน้ำ
   secondary_cta_link: /guides/
 
 position:
-  tagline: Position
-  subtitle: Ocean Performance for Every Surfer
+  tagline: จุดยืน
+  subtitle: ประสิทธิภาพจากมหาสมุทรสำหรับนักโต้คลื่นทุกคน
 
 products_section:
-  tagline: Products
-  cta: All Products →
+  tagline: ผลิตภัณฑ์
+  cta: ผลิตภัณฑ์ทั้งหมด →
   cta_link: /products/
 
 global_section:
-  tagline: Global
-  title: Available in {count} Regions
+  tagline: ทั่วโลก
+  title: พร้อมจำหน่ายใน {count} ภูมิภาค
 
 social_section:
-  tagline: Social
-  title: What surfers are reading
-  read_guide: Read guide →
+  tagline: โซเชียล
+  title: นักโต้คลื่นกำลังอ่านอะไร
+  read_guide: อ่านคู่มือ →
 
 cta_section:
-  title: Start your ocean journey
-  subtitle: Every product CE certified. Backed by warranty. Engineered for real backyards.
+  title: เริ่มต้นการเดินทางสู่มหาสมุทรของคุณ
+  subtitle: ผลิตภัณฑ์ทุกชิ้นได้รับการรับรอง CE สนับสนุนด้วยการรับประกัน และออกแบบทางวิศวกรรมเพื่อสวนหลังบ้านจริง
   cta_suffix: '→'
-  secondary_cta: About {BRAND}
+  secondary_cta: เกี่ยวกับ {BRAND}

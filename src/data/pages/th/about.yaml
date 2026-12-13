@@ -1,122 +1,122 @@
 meta:
-  title: 'About OLagoon — Inflatable Pool Brand & Manufacturer | {SITE}'
-  description: 'OLagoon is a global inflatable pool brand, operated by Olagoon LLC and built by our Qingdao Operation Team. Discover our story, engineering, certified quality, and country partner programs.'
+  title: 'เกี่ยวกับ OLagoon — แบรนด์และผู้ผลิตสระน้ำเป่าลม | {SITE}'
+  description: 'OLagoon เป็นแบรนด์สระน้ำเป่าลมระดับโลก ดำเนินการโดย Olagoon LLC และผลิตโดยทีมปฏิบัติการชิงเต่าของเรา สำรวจเรื่องราว วิศวกรรม คุณภาพที่ผ่านการรับรอง และโปรแกรมพันธมิตรประเทศของเรา'
   keywords:
-    - 'inflatable pools brand'
-    - 'inflatable pool brand'
-    - 'country pool distributor'
-    - 'co-branded pool collections'
+    - 'แบรนด์สระน้ำเป่าลม'
+    - 'แบรนด์สระน้ำเป่าลม'
+    - 'ผู้จัดจำหน่ายสระรายประเทศ'
+    - 'คอลเลกชันสระโคแบรนด์'
 hero:
-  tagline: About us
+  tagline: เกี่ยวกับเรา
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/round-drop-stitch-wall-rings.webp
-    alt: OLagoon round drop-stitch pool wall rings
+    alt: วงแหวนผนังสระ drop-stitch ทรงกลมของ OLagoon
   title: |
-    Pool engineering, <br />
-    built the <span class="text-accent dark:text-white">OLagoon</span> way
-  subtitle: 'We started in a Qingdao workshop with one pool and a stubborn belief: backyard products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every pool still passes through the same hands that started the company.'
+    วิศวกรรมสระน้ำ <br />
+    ที่สร้างด้วยแบบฉบับ <span class="text-accent dark:text-white">OLagoon</span>
+  subtitle: 'เราเริ่มต้นจากโรงฝึกงานเล็ก ๆ ในชิงเต่าด้วยสระเพียงใบเดียวและความเชื่อที่ไม่เปลี่ยนแปลง: ผลิตภัณฑ์สำหรับสวนหลังบ้านควรได้รับการออกแบบทางวิศวกรรมอย่างจริงจัง เพราะมันสำคัญจริง วันนี้เราส่งออกไปกว่า 50 ประเทศ แต่สระทุกใบยังคงผ่านมือทีมเดียวกับผู้ก่อตั้งบริษัท'
 
 stats:
-  title: By the numbers
+  title: ตัวเลขของเรา
   columns: 4
   stats:
-    - title: Pools delivered
+    - title: สระที่ส่งมอบแล้ว
       amount: '2,400+'
-    - title: Countries shipped
+    - title: ประเทศที่จัดส่ง
       amount: '40'
-    - title: Years of combined experience
+    - title: ปีของประสบการณ์รวม
       amount: '60'
-    - title: Average warranty response (hours)
+    - title: เวลาตอบกลับการรับประกันเฉลี่ย (ชั่วโมง)
       amount: '24'
 
 features3_what_we_build:
-  title: What we build
-  subtitle: 'We started in a Qingdao workshop with one pool and a stubborn belief: backyard products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every pool still passes through the same hands that started the company.'
+  title: สิ่งที่เราสร้าง
+  subtitle: 'เราเริ่มต้นจากโรงฝึกงานเล็ก ๆ ในชิงเต่าด้วยสระเพียงใบเดียวและความเชื่อที่ไม่เปลี่ยนแปลง: ผลิตภัณฑ์สำหรับสวนหลังบ้านควรได้รับการออกแบบทางวิศวกรรมอย่างจริงจัง เพราะมันสำคัญจริง วันนี้เราส่งออกไปกว่า 50 ประเทศ แต่สระทุกใบยังคงผ่านมือทีมเดียวกับผู้ก่อตั้งบริษัท'
   columns: 3
   isBeforeContent: true
   items:
-    - title: Inflatable Pools
-      description: Family inflatable pools from 9 ft to 12 ft with rigid drop-stitch walls for full-size backyard swimming.
+    - title: สระน้ำเป่าลม
+      description: สระน้ำเป่าลมสำหรับครอบครัว ขนาดตั้งแต่ 9 ฟุตถึง 12 ฟุต พร้อมผนัง drop-stitch แบบแข็งเกร็งเพื่อว่ายน้ำเต็มพื้นที่ในสวนหลังบ้าน
       icon: tabler:pool
-    - title: Portable Hot Tubs
-      description: Portable hot tubs that heat, filter, and inflate in minutes — spa comfort without plumbing or wiring.
+    - title: อ่างอบน้ำร้อนแบบพกพา
+      description: อ่างอบน้ำร้อนพกพาที่ให้ความร้อน กรอง และเป่าลมได้ในไม่กี่นาที — ความผ่อนคลายแบบสปาโดยไม่ต้องติดตั้งท่อหรือระบบไฟฟ้าเพิ่ม
       icon: tabler:ripple
-    - title: Premium Pool Packages
-      description: Complete pool packages with covers, filtration, and entry steps — everything a backyard needs, in one delivery.
+    - title: แพ็กเกจสระพรีเมียม
+      description: แพ็กเกจสระครบชุดพร้อมฝาคลุม ระบบกรอง และบันไดเข้าสระ — ทุกสิ่งที่สวนหลังบ้านต้องการในการจัดส่งครั้งเดียว
       icon: tabler:crown
 
 features3_more:
   columns: 3
   isAfterContent: true
   items:
-    - title: Accessories
-      description: Filters, pumps, covers, and accessories. All matched to our pools.
+    - title: อุปกรณ์เสริม
+      description: ไส้กรอง ปั๊ม ฝาคลุม และอุปกรณ์เสริม จับคู่ให้เข้ากับสระของเราทุกรุ่น
       icon: tabler:package
-    - title: Repair & service
-      description: In-house pool repair, liner replacement and accessory upgrades.
+    - title: ซ่อมบำรุง & บริการ
+      description: บริการซ่อมสระ เปลี่ยนผ้าผนัง และอัปเกรดอุปกรณ์เสริมโดยทีมงานของเราเอง
       icon: tabler:tool
-    - title: Custom builds
-      description: Project-by-project design for commercial, resort, and institutional customers.
+    - title: สระสั่งทำพิเศษ
+      description: ออกแบบเป็นโครงการรายกรณีสำหรับลูกค้าเชิงพาณิชย์ รีสอร์ต และหน่วยงานองค์กร
       icon: tabler:hammer
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-design-discussion-2.webp
-    alt: Pool design and engineering discussion
+    alt: การหารือเรื่องการออกแบบและวิศวกรรมสระ
 
 steps2_values:
-  title: Our values
-  subtitle: Three principles that have shaped every product since day one.
+  title: ค่านิยมของเรา
+  subtitle: หลักการสามข้อที่กำหนดทุกผลิตภัณฑ์ตั้งแต่วันแรก
   items:
-    - title: Build like it carries your family
-      description: Every pool, weld and fastener is treated as if our own families will use it.
+    - title: สร้างเหมือนให้ครอบครัวของเราใช้เอง
+      description: สระทุกใบ รอยเชื่อมทุกจุด และชิ้นส่วนยึดทุกตัวถูกปฏิบัติราวกับว่าครอบครัวของเราเองจะเป็นผู้ใช้
       icon: tabler:heart
-    - title: Engineer before we sell
-      description: Every design is prototyped, pressure-tested, and certified before a single unit goes on sale.
+    - title: ออกแบบทางวิศวกรรมก่อนขายเสมอ
+      description: ทุกการออกแบบต้องผ่านการทำต้นแบบ ทดสอบความดัน และรับการรับรองก่อนวางจำหน่ายแม้แต่หน่วยเดียว
       icon: tabler:settings
-    - title: Support that outlasts the warranty
-      description: Twenty-year-old pools still call us for spare parts, and we still pick up.
+    - title: การสนับสนุนที่ยาวนานกว่าการรับประกัน
+      description: เจ้าของสระที่ใช้มายี่สิบปียังโทรหาเราเพื่อขออะไหล่ และเราก็ยังรับสายเสมอ
       icon: tabler:headset
 
 steps2_milestones:
-  title: Milestones
-  subtitle: A short version of the OLagoon story.
+  title: หมุดหมายสำคัญ
+  subtitle: เรื่องราวของ OLagoon เวอร์ชันสั้น
   isReversed: true
   items:
-    - title: Founded in a coastal workshop
-      description: Started by two marine engineers with a CNC mill and a stubborn idea.
+    - title: ก่อตั้งในโรงฝึกงานริมทะเล
+      description: เริ่มต้นโดยวิศวกรทางทะเลสองคนพร้อมเครื่องกัด CNC หนึ่งเครื่องและไอเดียที่ไม่มีใครเชื่อ
       icon: tabler:building-factory
-    - title: First 1,000 pools delivered
-      description: Reached in our seventh year, mostly through word of mouth and repeat customers.
+    - title: ส่งมอบสระครบ 1,000 ใบ
+      description: บรรลุในปีที่เจ็ดของบริษัท ส่วนใหญ่จากการบอกต่อและลูกค้าที่กลับมาซื้อซ้ำ
       icon: tabler:circle-check
-    - title: International export programme
-      description: Now shipping to 40+ countries with localised support partners on five continents.
+    - title: โปรแกรมส่งออกระหว่างประเทศ
+      description: ปัจจุบันจัดส่งไปกว่า 40 ประเทศพร้อมพันธมิตรสนับสนุนในท้องถิ่นครอบคลุมห้าทวีป
       icon: tabler:world
 
 features2_locations:
-  title: Our locations
-  tagline: Find us
+  title: ที่ตั้งของเรา
+  tagline: ค้นหาเรา
   columns: 3
   items:
-    - title: Headquarters & workshop
-      description: Qingdao, China — our design studio, factory, and main workshop under one roof.
-    - title: EU service centre
-      description: European warehouse and service centre handling spares, warranty claims, and fast local delivery.
-    - title: APAC partner network
-      description: Authorised service partners in Australia, Japan, Singapore and Hong Kong.
+    - title: สำนักงานใหญ่ & โรงฝึกงาน
+      description: ชิงเต่า ประเทศจีน — สตูดิโอออกแบบ โรงงาน และโรงฝึกงานหลักของเราในที่เดียว
+    - title: ศูนย์บริการสหภาพยุโรป
+      description: คลังสินค้าและศูนย์บริการในยุโรป ดูแลอะไหล่ การเคลมการรับประกัน และการจัดส่งรวดเร็วในท้องถิ่น
+    - title: เครือข่ายพันธมิตรเอเชียแปซิฟิก
+      description: พันธมิตรบริการที่ได้รับอนุญาตในออสเตรเลีย ญี่ปุ่น สิงคโปร์ และฮ่องกง
 
-brand_hub_tagline: Brand
-brand_hub_title: Explore Our Brand
-brand_hub_subtitle: Dive deeper into our pool engineering expertise, global presence, and the principles that drive us.
+brand_hub_tagline: แบรนด์
+brand_hub_title: สำรวจแบรนด์ของเรา
+brand_hub_subtitle: ดำดิ่งลึกขึ้นไปอีกในความเชี่ยวชาญทางวิศวกรรมสระ การมีอยู่ทั่วโลก และหลักการที่ขับเคลื่อนเรา
 
 brand_hub_cards:
-  - title: Engineering Expertise
-    desc: Decades of material science, precision manufacturing, and real-world testing — from PVC fabrication to drop-stitch technology.
+  - title: ความเชี่ยวชาญทางวิศวกรรม
+    desc: ประสบการณ์หลายทศวรรษด้านวัสดุศาสตร์ การผลิตความแม่นยำ และการทดสอบในสภาพจริง — ตั้งแต่การขึ้นรูป PVC ไปจนถึงเทคโนโลยี drop-stitch
     link: /brand-marine-expertise/
-    link_label: 'Learn more →'
-  - title: Global Presence
-    desc: Shipping to 50+ countries from our Qingdao facility with authorized service partners across Europe, Asia-Pacific, and the Americas.
+    link_label: 'อ่านเพิ่มเติม →'
+  - title: การมีอยู่ทั่วโลก
+    desc: จัดส่งไปกว่า 50 ประเทศจากสถานประกอบการในชิงเต่า พร้อมพันธมิตรบริการที่ได้รับอนุญาตทั่วยุโรป เอเชียแปซิฟิก และอเมริกา
     link: /brand-global-presence/
-    link_label: 'Learn more →'
-  - title: Why OLagoon
-    desc: A brand built on verified quality — dual certification (ISO 9001 + BSCI), CE compliance, and exclusive country partnerships with limited co-branded collections for pool and leisure businesses.
+    link_label: 'อ่านเพิ่มเติม →'
+  - title: ทำไมต้อง OLagoon
+    desc: แบรนด์ที่สร้างบนคุณภาพที่ตรวจสอบได้ — การรับรองคู่ (ISO 9001 + BSCI) การปฏิบัติตามมาตรฐาน CE และความร่วมมือพิเศษรายประเทศพร้อมคอลเลกชันโคแบรนด์จำกัดสำหรับธุรกิจสระและธุรกิจสันทนาการ
     link: /brand-why-olagoon/
-    link_label: 'Learn more →'
+    link_label: 'อ่านเพิ่มเติม →'

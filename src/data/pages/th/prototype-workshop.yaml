@@ -1,95 +1,95 @@
 meta:
-  title: 'Prototype Workshop — Full-Scale Pool Prototyping & Water Testing | {SITE}'
-  description: 'From CAD to backyard-ready pool in 8-12 weeks. Our Prototype Workshop builds, fits, and water-tests custom inflatable pools. Start your prototype project today.'
-back_text: 'Back to R&D Center'
-home_label: 'Home'
+  title: 'โรงฝึกงานต้นแบบ — สร้างต้นแบบสระขนาดเต็ม & ทดสอบน้ำ | {SITE}'
+  description: 'จาก CAD สู่สระพร้อมใช้ในสวนหลังบ้านภายใน 8-12 สัปดาห์ โรงฝึกงานต้นแบบของเราสร้าง ประกอบ และทดสอบน้ำสระเป่าลมสั่งทำ เริ่มโครงการต้นแบบของคุณวันนี้'
+back_text: 'กลับสู่ศูนย์ R&D'
+home_label: 'หน้าแรก'
 
 hero:
-  tagline: 'Lab 05'
-  title: 'Prototype Workshop'
-  subtitle: 'From CAD model to water-ready pool — built, fitted, and proven'
+  tagline: 'ห้องแล็บ 05'
+  title: 'โรงฝึกงานต้นแบบ'
+  subtitle: 'จากโมเดล CAD สู่สระพร้อมลงน้ำ — สร้าง ประกอบ และพิสูจน์แล้ว'
   image: 'https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp'
-  image_alt: 'OLagoon prototype workshop pool fabrication'
+  image_alt: 'การสร้างสระในโรงฝึกงานต้นแบบ OLagoon'
 
-intro: 'A CAD model, no matter how detailed, cannot reveal how a pool will actually perform until it meets the water. That is why our Prototype Workshop is designed to translate engineering data into a physical, water-ready pool as quickly and accurately as possible. Every new OLagoon model — and every significant custom build — passes through this workshop before the production tooling is committed.'
+intro: 'โมเดล CAD ไม่ว่าจะละเอียดแค่ไหน ก็ไม่อาจเผยว่าสระจะทำงานจริงอย่างไรจนกว่าจะได้ลงน้ำ นั่นคือเหตุผลที่โรงฝึกงานต้นแบบของเราออกแบบมาเพื่อแปลงข้อมูลวิศวกรรมให้เป็นสระจับต้องได้และพร้อมลงน้ำอย่างรวดเร็วและแม่นยำที่สุด รุ่นใหม่ทุกรุ่นของ OLagoon — และงานสั่งทำสำคัญทุกชิ้น — ผ่านโรงฝึกงานนี้ก่อนเริ่มทำแม่พิมพ์ผลิต'
 
 content_html: |
-  <h2>Where design becomes reality</h2>
-  <p>The workshop is fully equipped for simultaneous fabrication of walls, floor, and fittings. This parallel-workflow approach cuts prototype lead time to 8-12 weeks from engineering release, compared to the industry norm of 16-20 weeks. When your application demands a specialised solution, we can move from concept to full-water validation in under three months.</p>
+  <h2>จุดที่การออกแบบกลายเป็นความจริง</h2>
+  <p>โรงฝึกงานมีอุปกรณ์ครบสำหรับการสร้างผนัง พื้น และชิ้นส่วนติดตั้งพร้อมกัน แนวทางการทำงานขนานนี้ลดเวลาทำต้นแบบเหลือ 8-12 สัปดาห์นับจากปล่อยแบบวิศวกรรม เทียบกับมาตรฐานอุตสาหกรรม 16-20 สัปดาห์ เมื่องานของคุณต้องการโซลูชันเฉพาะทาง เราไปจากแนวคิดถึงการตรวจรับรองระดับน้ำเต็มรูปแบบได้ภายในสามเดือน</p>
 
-  <h2>Workshop capabilities</h2>
+  <h2>ขีดความสามารถโรงฝึกงาน</h2>
   <table>
-    <thead><tr><th>Workstation</th><th>Equipment</th><th>Purpose</th></tr></thead>
+    <thead><tr><th>สถานีงาน</th><th>อุปกรณ์</th><th>วัตถุประสงค์</th></tr></thead>
     <tbody>
-      <tr><td>Wall &amp; floor fabrication</td><td>CNC fabric cutter, heat-lamination press, drop-stitch core preparation station</td><td>Full-scale wall and floor production in all three construction types</td></tr>
-      <tr><td>Seam band &amp; chamber assembly</td><td>RF welding press, hot-air tacking station, inflation test jig</td><td>Fabrication of full-size seam band and chamber assemblies with all baffles and valves</td></tr>
-      <tr><td>Fitting &amp; assembly</td><td>Handle and D-ring welding fixtures, valve installation jigs, accessory bonding station</td><td>Complete outfitting: handles, D-rings, valves, drain fittings, accessories</td></tr>
-      <tr><td>Instrumentation bay</td><td>GPS speed sensor, pressure transducers, accelerometers, thermocouple array, data-logger</td><td>Water-test instrumentation installation and calibration</td></tr>
+      <tr><td>การสร้างผนัง &amp; พื้น</td><td>เครื่องตัดผ้า CNC เครื่องอัดลามิเนตด้วยความร้อน สถานีเตรียมแกน drop-stitch</td><td>การผลิตผนังและพื้นขนาดเต็มครบทั้งสามวิธีก่อสร้าง</td></tr>
+      <tr><td>แถบรอยต่อ &amp; การประกอบห้องลม</td><td>เครื่องอัดเชื่อม RF สถานีเกาะด้วยลมร้อน ชุดทดสอบการเป่าลม</td><td>สร้างแถบรอยต่อและชุดห้องลมขนาดเต็มพร้อมกั้นลมและวาล์วครบ</td></tr>
+      <tr><td>การติดตั้ง &amp; ประกอบ</td><td>ฟิกซ์เจอร์เชื่อมจุดจับและ D-ring จิ๊กติดตั้งวาล์ว สถานียึดชิ้นส่วนเสริม</td><td>ติดตั้งครบ: จุดจับ D-ring วาล์ว ชุดระบายน้ำ อุปกรณ์เสริม</td></tr>
+      <tr><td>ช่องเครื่องมือวัด</td><td>เซนเซอร์ความเร็ว GPS ทรานสดิวเซอร์ความดัน มาตรวัดความเร่ง อาร์เรย์เทอร์โมคัปเปิล เครื่องบันทึกข้อมูล</td><td>ติดตั้งและสอบเทียบเครื่องมือวัดสำหรับทดสอบน้ำ</td></tr>
     </tbody>
   </table>
 
-  <h2>The prototype journey — step by step</h2>
+  <h2>เส้นทางต้นแบบ — ทีละขั้น</h2>
   <ol>
-    <li><strong>Engineering handover</strong> — The design package (3D model, FEA report, bill of materials, layup schedule) is formally reviewed by the workshop lead and the project engineer. Any manufacturing concerns are flagged and resolved before cutting begins.</li>
-    <li><strong>Wall &amp; floor production</strong> — The walls and floor are built according to the engineering specification. For single-layer construction: the drop-stitch core is laminated with the specified PVC skin. For double-layer construction: the additional skin is applied over the base laminate before the pattern is cut. For fused construction: the lamination parameters are loaded from the approved process sheet and verified on a first-off coupon.</li>
-    <li><strong>Seam band fabrication</strong> — Fabric is cut using CNC-pattern templates, then RF-welded into full-size seam bands and chambers. Each chamber is inflated to test pressure and left for 24 h for initial stabilisation.</li>
-    <li><strong>Assembly &amp; fitting</strong> — Walls and floor are mated. Handles and D-rings are fitted, drain fittings and carry handles are installed, the inflation valve is torqued in, and the seam bands are aligned.</li>
-    <li><strong>Static tests</strong> — Before the pool is filled, it undergoes: structural check (full water load + 30 % reserve), chamber pressure-hold test, valve leak-down test, handle and mount pull-test.</li>
-    <li><strong>Water trial programme</strong> — 20 hours of in-water testing, detailed below.</li>
-    <li><strong>Prototype review</strong> — A formal sign-off meeting is held with engineering, production, and quality teams. Any required design changes are documented and incorporated into the production release.</li>
+    <li><strong>ส่งมอบงานวิศวกรรม</strong> — ชุดข้อมูลการออกแบบ (โมเดล 3D รายงาน FEA รายการวัสดุ ตารางการวางชั้น) ได้รับการตรวจทานอย่างเป็นทางการโดยหัวหน้าโรงฝึกงานและวิศวกรโครงการ ข้อกังวลด้านการผลิตทุกประเด็นถูกแจ้งและแก้ไขก่อนเริ่มตัด</li>
+    <li><strong>การผลิตผนัง &amp; พื้น</strong> — ผนังและพื้นถูกสร้างตามข้อกำหนดวิศวกรรม สำหรับโครงสร้างชั้นเดียว: แกน drop-stitch ถูกลามิเนตด้วยผิว PVC ที่กำหนด สำหรับโครงสร้างสองชั้น: ผิวเพิ่มเติมถูกประยุกต์บนลามิเนตฐานก่อนตัดแบบ สำหรับโครงสร้างหลอมรวม: พารามิเตอร์ลามิเนตถูกโหลดจากใบกระบวนการที่อนุมัติและตรวจยืนยันบนชิ้นทดสอบชิ้นแรก</li>
+    <li><strong>การสร้างแถบรอยต่อ</strong> — ผ้าถูกตัดด้วยแม่แบบลาย CNC แล้วเชื่อม RF เป็นแถบรอยต่อและห้องลมขนาดเต็ม ห้องลมแต่ละห้องถูกเป่าลมถึงความดันทดสอบและทิ้งไว้ 24 ชม. เพื่อให้เสถียรเบื้องต้น</li>
+    <li><strong>การประกอบ &amp; ติดตั้ง</strong> — ผนังและพื้นถูกประกอบเข้าด้วยกัน จุดจับและ D-ring ถูกติดตั้ง ชุดระบายน้ำและจุดจับยกถูกใส่ วาล์วเป่าลมถูกรัดตามแรงบิด และแถบรอยต่อถูกจัดตำแหน่ง</li>
+    <li><strong>การทดสอบสถิต</strong> — ก่อนเติมน้ำ สระผ่าน: การตรวจโครงสร้าง (น้ำเต็มระบบ + สำรอง 30%) การทดสอบคงความดันห้องลม การทดสอบวาล์วรั่วลด การทดสอบดึงจุดจับและฐานยึด</li>
+    <li><strong>โปรแกรมทดสอบน้ำ</strong> — ทดสอบในน้ำ 20 ชั่วโมง รายละเอียดด้านล่าง</li>
+    <li><strong>ทบทวนต้นแบบ</strong> — จัดประชุมอนุมัติอย่างเป็นทางการกับทีมวิศวกรรม การผลิต และคุณภาพ การเปลี่ยนแปลงการออกแบบที่จำเป็นถูกบันทึกและใส่ไว้ในการปล่อยผลิต</li>
   </ol>
 
   <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
-    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">20-Hour Water Trial Programme — Test Schedule</p>
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">โปรแกรมทดสอบน้ำ 20 ชั่วโมง — ตารางทดสอบ</p>
     <div class="space-y-2 text-sm">
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">First fill — inflation check, wall alignment, and top-edge rigidity check</span>
+        <span class="w-12 text-xs font-bold text-blue-600">2 ชม.</span>
+        <span class="flex-1">เติมน้ำครั้งแรก — ตรวจการเป่าลม การจัดตำแหน่งผนัง และความแข็งแกร่งขอบบน</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">4 h</span>
-        <span class="flex-1">Pressure trial — full-pressure hold, top-edge firmness, and sustained rigidity at 3 checkpoints</span>
+        <span class="w-12 text-xs font-bold text-blue-600">4 ชม.</span>
+        <span class="flex-1">ทดสอบความดัน — คงความดันเต็ม ความแน่นขอบบน และความแข็งแกร่งต่อเนื่องที่ 3 จุดตรวจ</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Stability test — wall rigidity, floor firmness, and seating comfort under full load</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 ชม.</span>
+        <span class="flex-1">ทดสอบความเสถียร — ความแข็งแกร่งผนัง ความแน่นพื้น และความสบายเมื่อนั่งที่โหลดเต็ม</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Edge-load test — seated load at four points along the top edge; deflection measured at the wall</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 ชม.</span>
+        <span class="flex-1">ทดสอบโหลดขอบ — โหลดนั่งที่สี่จุดตามขอบบน วัดการแอ่นตัวที่ผนัง</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Uneven-load test — offset load with 4 occupants of varying weight at the wall edge</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 ชม.</span>
+        <span class="flex-1">ทดสอบโหลดไม่สม่ำเสมอ — โหลดออฟเซ็ตด้วยผู้ใช้ 4 คนน้ำหนักต่างกันที่ขอบผนัง</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">3 h</span>
-        <span class="flex-1">Endurance run — 3 h continuous filtration cycle; monitoring of chamber pressure, wall temperature, and seam condition</span>
+        <span class="w-12 text-xs font-bold text-blue-600">3 ชม.</span>
+        <span class="flex-1">ทดสอบความอดทน — วงจรกรองต่อเนื่อง 3 ชม. เฝ้าระวังความดันห้องลม อุณหภูมิผนัง และสภาพรอยต่อ</span>
       </div>
       <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
-        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
-        <span class="flex-1">Final inspection — post-trial inspection of all components, tighten/check all fasteners, document findings</span>
+        <span class="w-12 text-xs font-bold text-blue-600">2 ชม.</span>
+        <span class="flex-1">ตรวจสอบขั้นสุดท้าย — ตรวจชิ้นส่วนทุกอย่างหลังทดสอบ ขัน/ตรวจตัวยึดทั้งหมด บันทึกผล</span>
       </div>
     </div>
   </div>
 
-  <h2>Custom prototyping for unique applications</h2>
-  <p>The Prototype Workshop is where we solve the problems that standard production pools cannot address. Recent examples include:</p>
+  <h2>ต้นแบบสั่งทำสำหรับการใช้งานพิเศษ</h2>
+  <p>โรงฝึกงานต้นแบบคือที่ที่เราแก้ปัญหาที่สระผลิตมาตรฐานตอบไม่ได้ ตัวอย่างล่าสุดได้แก่:</p>
   <ul>
-    <li>A rapid-deploy training pool for a fire-and-rescue academy, requiring integrated grab handles, reinforced entry points, and a heavy-duty floor for daily training drills — all prototyped, fitted, and tested at our facility.</li>
-    <li>A mobile therapy pool for a sports rehabilitation clinic, with a chiller-compatible circulation system, sealed equipment ports, and an insulated double-layer wall designed to hold temperature.</li>
-    <li>A compact family pool for a resort chain, where the prototype was used to validate stability, seating comfort, and durability under daily guest use before the client committed to a fleet of twelve.</li>
+    <li>สระฝึกอบรมกางพร้อมใช้ไวของสถาบันฝึกดับเพลิงและกู้ภัย ต้องการจุดจับในตัว จุดเข้าเสริมแรง และพื้นหนักสำหรับการฝึกซ้อมรายวัน — ทั้งหมดทำต้นแบบ ประกอบ และทดสอบที่สถานประกอบการของเรา</li>
+    <li>สระบำบัดเคลื่อนที่ของคลินิกฟื้นฟูกีฬา พร้อมระบบหมุนเวียนที่ใช้กับเครื่องทำความเย็น ช่องอุปกรณ์ปิดผนึก และผนังสองชั้นหุ้มฉนวนออกแบบให้รักษาอุณหภูมิ</li>
+    <li>สระครอบครัวขนาดกะทัดรัดของเครือรีสอร์ต ใช้ต้นแบบตรวจสอบความเสถียร ความสบายเมื่อนั่ง และความทนทานภายใต้การใช้งานของแขกทุกวัน ก่อนลูกค้าตัดสินใจสั่งกองเรือสิบสองลำ</li>
   </ul>
 
-  <h2>Our prototyping team</h2>
-  <p>The workshop is staffed by eight multi-skilled fabrication technicians, each cross-trained in at least two of the three core disciplines (walls, chambers, fittings). The team lead is a master fabricator with 16 years of experience spanning custom one-off builds to production series. Every prototype is assigned a dedicated project engineer who serves as the single point of contact for the client throughout the build and trial process.</p>
+  <h2>ทีมต้นแบบของเรา</h2>
+  <p>โรงฝึกงานมีช่างเทคนิคการสร้างผู้มีทักษะหลากด้านแปดคน แต่ละคนได้รับการฝึกข้ามสายอย่างน้อยสองจากสามสาขาหลัก (ผนัง ห้องลม ชิ้นส่วนติดตั้ง) หัวหน้าทีมเป็นช่างสร้างระดับมาสเตอร์ที่มีประสบการณ์ 16 ปี ตั้งแต่งานสร้างเดี่ยวสั่งทำถึงซีรีส์การผลิต ต้นแบบทุกชิ้นได้รับวิศวกรโครงการประจำที่ทำหน้าที่เป็นผู้ติดต่อเดียวของลูกค้าตลอดกระบวนการสร้างและทดสอบ</p>
 
-  <h2>Client involvement</h2>
-  <p>We actively encourage our clients to attend key milestones during the prototype build — particularly the initial fit-out review and the water trial. Your operational feedback during these stages is invaluable in fine-tuning the pool before it enters production. We do not build in a vacuum; we build in partnership with you.</p>
-  <p>The 20-hour water trial is also an opportunity for your team to familiarise themselves with the pool's operation, layout, and maintenance requirements, ensuring a smooth transition to service when the production pools are delivered.</p>
+  <h2>การมีส่วนร่วมของลูกค้า</h2>
+  <p>เราส่งเสริมให้ลูกค้าเข้าร่วมหมุดหมายสำคัญระหว่างการสร้างต้นแบบ — โดยเฉพาะการทบทวนการติดตั้งครั้งแรกและการทดสอบน้ำ ผลตอบรับเชิงปฏิบัติของคุณในขั้นตอนเหล่านี้มีค่ายิ่งในการปรับแต่งสระก่อนเข้าสู่การผลิต เราไม่สร้างแบบปิดล้อม เราสร้างร่วมกับคุณ</p>
+  <p>การทดสอบน้ำ 20 ชั่วโมงยังเป็นโอกาสให้ทีมของคุณคุ้นเคยกับการใช้งาน ผัง และข้อกำหนดการบำรุงรักษาของสระ เพื่อการเปลี่ยนผ่านสู่การใช้งานที่ราบรื่นเมื่อสระผลิตถูกส่งมอบ</p>
 
 cta:
-  title: 'Start your prototype project'
-  subtitle: 'Tell us about the pool you need and we will propose a prototype development plan.'
-  button_text: 'Contact our prototyping team'
+  title: 'เริ่มโครงการต้นแบบของคุณ'
+  subtitle: 'เล่าให้เราฟังว่าคุณต้องการสระแบบใด แล้วเราจะเสนอแผนพัฒนาต้นแบบ'
+  button_text: 'ติดต่อทีมต้นแบบของเรา'
   button_link: /contact/

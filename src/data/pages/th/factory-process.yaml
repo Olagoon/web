@@ -1,52 +1,52 @@
 meta:
-  title: 'Manufacturing Process — From Raw Material to Pool | {SITE}'
-  description: 'From raw material to backyard-ready pool: every step of the OLagoon manufacturing process under our control, from cutting and welding to testing.'
+  title: 'กระบวนการผลิต — จากวัตถุดิบถึงสระ | {SITE}'
+  description: 'จากวัตถุดิบถึงสระพร้อมใช้ในสวนหลังบ้าน: ทุกขั้นตอนของกระบวนการผลิต OLagoon อยู่ในการควบคุมของเรา ตั้งแต่การตัดและเชื่อมจนถึงการทดสอบ'
   keywords:
-    - 'pool manufacturing process'
-    - 'inflatable pools factory'
-    - 'inflatable pool production steps'
-    - 'pvc welding pool'
+    - 'กระบวนการผลิตสระ'
+    - 'โรงงานสระเป่าลม'
+    - 'ขั้นตอนการผลิตสระเป่าลม'
+    - 'การเชื่อม pvc สระ'
 hero:
-  tagline: Process
-  title: Manufacturing Process
-  subtitle: From raw material to backyard-ready pool — every step under our control
-  back_label: Back to Factory
+  tagline: กระบวนการ
+  title: กระบวนการผลิต
+  subtitle: จากวัตถุดิบถึงสระพร้อมใช้ในสวนหลังบ้าน — ทุกขั้นตอนอยู่ในการควบคุมของเรา
+  back_label: กลับไปหน้าโรงงาน
   back_link: /factory/
 
-intro: Unlike brands that outsource production to third-party factories, OLagoon owns and operates its entire manufacturing chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom requirements, and deliver consistent product quality batch after batch. Here is how a pool is built in our facility.
+intro: ต่างจากแบรนด์ที่จ้างผลิตกับโรงงานภายนอก OLagoon เป็นเจ้าของและดำเนินห่วงโซ่การผลิตทั้งหมดของตัวเอง การบูรณาการแนวตั้งนี้ทำให้เรารักษาการควบคุมคุณภาพอย่างเข้มงวดในทุกขั้นตอน ตอบสนองความต้องการพิเศษได้รวดเร็ว และส่งมอบคุณภาพผลิตภัณฑ์สม่ำเสมอทุกล็อต นี่คือวิธีที่สระหนึ่งใบถูกสร้างในสถานประกอบการของเรา
 
 steps:
   - step: '01'
-    title: Material Receipt & Inspection
-    description: Every incoming batch of PVC fabric, drop-stitch material, EVA foam, and hardware is inspected against specification. Fabric samples are tested for tensile strength, thickness uniformity, and UV resistance before release to production. Non-conforming materials are quarantined and returned.
-    duration: 1–2 days
+    title: การรับวัสดุ & การตรวจสอบ
+    description: วัสดุขาเข้าทุกล็อตทั้งผ้า PVC วัสดุ drop-stitch โฟม EVA และฮาร์ดแวร์ถูกตรวจสอบตามข้อกำหนด ตัวอย่างผ้าถูกทดสอบความแข็งแรงแรงดึง ความสม่ำเสมอของความหนา และความต้านทาน UV ก่อนปล่อยเข้าการผลิต วัสดุที่ไม่เป็นไปตามข้อกำหนดถูกกักไว้และส่งคืน
+    duration: 1–2 วัน
   - step: '02'
-    title: Automatic PVC Cutting
-    description: Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by pool model and chamber, then bundled for transfer to the welding workshop.
-    duration: 2–4 hours per pool kit
+    title: การตัด PVC อัตโนมัติ
+    description: ผ้าที่ผ่านการอนุมัติถูกวางบนเครื่องตัด CNC อัตโนมัติและตัดด้วยความแม่นยำต่ำกว่ามิลลิเมตร การจัดวางแบบชิ้นส่วนที่ปรับให้เหมาะสมด้วยคอมพิวเตอร์เรียงแผ่นเพื่อลดของเสีย — โดยทั่วไปต่ำกว่า 5% แผ่นที่ตัดแล้วถูกติดป้ายตามรุ่นสระและห้องลม แล้วมัดรวมเพื่อส่งต่อโรงเชื่อม
+    duration: 2–4 ชั่วโมงต่อชุดสระ
   - step: '03'
-    title: Chamber Heat Sealing & Welding
-    description: Panels are tacked and bonded using heat sealing machines with hot-air welding at controlled temperatures of 200–300 °C. Main seams are reinforced with RF dielectric welding for airtight, high-strength joints. Completed chambers are inflated to 1.5× working pressure for 30-minute air-retention validation.
-    duration: 1–2 days per pool
+    title: การปิดผนึกความร้อนห้องลม & การเชื่อม
+    description: แผ่นถูกจุดตรึงและยึดด้วยเครื่องปิดผนึกความร้อนแบบเชื่อมลมร้อนที่อุณหภูมิควบคุม 200–300 °C รอยเชื่อมหลักเสริมแรงด้วยการเชื่อม RF ไดอิเล็กทริกเพื่อรอยต่อแน่นอากาศความแข็งแรงสูง ห้องลมที่เสร็จถูกเป่าลมถึง 1.5 เท่าของความดันใช้งานเพื่อตรวจสอบการกักเก็บอากาศ 30 นาที
+    duration: 1–2 วันต่อสระ
   - step: '04'
-    title: Pool Printing & Decoration
-    description: Pool wall graphics are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and sealed for UV and abrasion resistance.
-    duration: 1–2 days
+    title: การพิมพ์ & การตกแต่งสระ
+    description: กราฟิกผนังสระถูกพิมพ์ด้วยการพิมพ์ดิจิทัลสำหรับดีไซน์เต็มสีคุณภาพระดับภาพถ่าย และการพิมพ์สกรีนสำหรับโลโก้ทนทานและลวดลายซ้ำ งานพิมพ์ถูกอบตกผลึกและเคลือบปิดเพื่อความต้านทาน UV และการสึกหรอ
+    duration: 1–2 วัน
   - step: '05'
-    title: Final Assembly & Fitting
-    description: Pools are fitted on the assembly line with valves, fittings, and accessories. Each unit follows a 100-point assembly checklist with mandatory sign-off at each stage.
-    duration: 2–4 days
+    title: การประกอบขั้นสุดท้าย & ติดตั้งอุปกรณ์
+    description: สระถูกติดตั้งอุปกรณ์บนไลน์ประกอบด้วยวาล์ว ข้อต่อ และอุปกรณ์เสริม แต่ละหน่วยเป็นไปตามรายการตรวจสอบการประกอบ 100 ข้อพร้อมการลงนามรับรองบังคับทุกขั้นตอน
+    duration: 2–4 วัน
   - step: '06'
-    title: Quality Testing & Inspection
-    description: 'Every completed pool undergoes mandatory quality gate: chamber air-retention test, hardware function check, fastener torque verification, and cosmetic inspection. Custom and prototype builds also receive full-water trials covering stability and structural integrity.'
-    duration: 1–2 days
+    title: การทดสอบคุณภาพ & การตรวจสอบ
+    description: 'สระที่เสร็จสมบูรณ์ทุกใบผ่านด่านคุณภาพบังคับ: การทดสอบการกักเก็บอากาศห้องลม การตรวจสอบการทำงานของฮาร์ดแวร์ การยืนยันแรงบิดตัวยึด และการตรวจความงาม งานสร้างพิเศษและต้นแบบยังได้รับการทดลองเติมน้ำเต็มรูปแบบครอบคลุมความเสถียรและความแข็งแกร่งของโครงสร้าง'
+    duration: 1–2 วัน
   - step: '07'
-    title: Packing & Shipping
-    description: Pools are deflated, folded per procedure, packed in heavy-duty woven bags or plywood crates, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.
-    duration: 1 day
+    title: การบรรจุ & การจัดส่ง
+    description: สระถูกลดความดัน พับตามขั้นตอน บรรจุในถุงทอผ้าหนาพิเศษหรือลังไม้อัด แล้วบรรทุกเพื่อจัดส่ง ทุกห่อติดป้ายระบุรุ่น หมายเลขซีเรียล และปลายทาง เราประสานงานกับผู้ขนส่งสำหรับการจัดส่งตู้เต็ม (FCL) และตู้รวม (LCL) ทั่วโลก
+    duration: 1 วัน
 
 cta:
-  title: See our equipment and machinery
-  desc: Explore the industrial-grade equipment behind every OLagoon pool.
-  label: View equipment →
+  title: ดูอุปกรณ์และเครื่องจักรของเรา
+  desc: สำรวจอุปกรณ์ระดับอุตสาหกรรมเบื้องหลังสระ OLagoon ทุกใบ
+  label: ดูอุปกรณ์ →
   link: /factory/equipment/

@@ -1,75 +1,75 @@
 meta:
-  title: 'B2B Client Solutions Matrix | {SITE}'
-  description: 'Complete OLagoon B2B client solutions matrix covering 12 customer types — from outdoor startup founders to summer camp operators.'
+  title: 'เมทริกซ์โซลูชันลูกค้า B2B | {SITE}'
+  description: 'เมทริกซ์โซลูชันลูกค้า B2B ฉบับสมบูรณ์ของ OLagoon ครอบคลุมลูกค้า 12 ประเภท — ตั้งแต่ผู้ก่อตั้งสตาร์ตอัปกลางแจ้งไปจนถึงผู้ดำเนินค่ายฤดูร้อน'
 
 hero:
-  tagline: B2B Client Solutions
-  title: '12 B2B Solutions<br />Matched to Your Business'
-  subtitle: 'From startup founders to global distributors — find the exact OLagoon solution designed for your business model, industry, and goals.'
+  tagline: โซลูชันลูกค้า B2B
+  title: '12 โซลูชัน B2B<br />ที่ตรงกับธุรกิจของคุณ'
+  subtitle: 'จากผู้ก่อตั้งสตาร์ตอัปไปจนถึงผู้จัดจำหน่ายระดับโลก — ค้นหาโซลูชัน OLagoon ที่ออกแบบมาเฉพาะสำหรับโมเดลธุรกิจ อุตสาหกรรม และเป้าหมายของคุณ'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-exterior.webp
-    alt: OLagoon factory and manufacturing facility
+    alt: โรงงานและสถานประกอบการผลิตของ OLagoon
 
 solutions:
-  title: Client Solutions Matrix
-  subtitle: 'Every customer type, their core need, and the OLagoon solution page designed for them.'
+  title: เมทริกซ์โซลูชันลูกค้า
+  subtitle: 'ลูกค้าทุกประเภท ความต้องการหลัก และหน้าโซลูชัน OLagoon ที่ออกแบบมาเพื่อพวกเขา'
   items:
-    - clientType: Outdoor Startup Founder
-      need: Brand Creation
-      solutionPage: Build Your Pool Brand
+    - clientType: ผู้ก่อตั้งสตาร์ตอัปกลางแจ้ง
+      need: การสร้างแบรนด์
+      solutionPage: สร้างแบรนด์สระของคุณ
       link: /solutions/pool-brand-startup/
-    - clientType: Existing Outdoor Brand Manager
-      need: Outdoor Brand Expansion
-      solutionPage: Expand an Outdoor Brand Portfolio
+    - clientType: ผู้จัดการแบรนด์กลางแจ้งที่มีอยู่แล้ว
+      need: การขยายแบรนด์กลางแจ้ง
+      solutionPage: ขยายพอร์ตโฟลิโอแบรนด์กลางแจ้ง
       link: /solutions/expand-outdoor-brand-portfolio/
-    - clientType: Ecommerce Entrepreneur
-      need: Ecommerce Growth
-      solutionPage: Ecommerce Pool Brand Development
+    - clientType: ผู้ประกอบการอีคอมเมิร์ซ
+      need: การเติบโตทางอีคอมเมิร์ซ
+      solutionPage: พัฒนาแบรนด์สระอีคอมเมิร์ซ
       link: /solutions/ecommerce-pool-brand-development/
-    - clientType: Wellness & Spa Operator
-      need: Wellness Programming
-      solutionPage: Wellness & Spa Pool Program
+    - clientType: ผู้ดำเนินธุรกิจเวลนิส & สปา
+      need: โปรแกรมเวลนิส
+      solutionPage: โปรแกรมสระเวลนิส & สปา
       link: /solutions/wellness-spa-pool-program/
-    - clientType: Rental & Events Operator
-      need: Rental Operations
-      solutionPage: Durable Pool Rental Fleet
+    - clientType: ผู้ดำเนินธุรกิจให้เช่า & อีเวนต์
+      need: การดำเนินงานให้เช่า
+      solutionPage: กองสระให้เช่าที่ทนทาน
       link: /solutions/durable-pool-rental-fleet/
-    - clientType: Resort & Hotel Operator
-      need: Guest Amenities
-      solutionPage: Resort Pool Package
+    - clientType: ผู้ดำเนินรีสอร์ต & โรงแรม
+      need: สิ่งอำนวยความสะดวกแขก
+      solutionPage: แพ็กเกจสระรีสอร์ต
       link: /solutions/resort-pool-package/
-    - clientType: Swim School & Aquatic Program
-      need: Training & Education
-      solutionPage: Swim School Pool Program
+    - clientType: โรงเรียนสอนว่ายน้ำ & โปรแกรมกีฬาทางน้ำ
+      need: การฝึกอบรม & การศึกษา
+      solutionPage: โปรแกรมสระโรงเรียนสอนว่ายน้ำ
       link: /solutions/swim-school-pool-program/
-    - clientType: Luxury Villa & Vacation Rental Operator
-      need: Premium Guest Experience
-      solutionPage: Luxury Villa Pool Package
+    - clientType: ผู้ดำเนินวิลลาหรู & ที่พักให้เช่าวันหยุด
+      need: ประสบการณ์แขกระดับพรีเมียม
+      solutionPage: แพ็กเกจสระวิลลาหรู
       link: /solutions/luxury-villa-pool-package/
-    - clientType: Retail Chain Buyer
-      need: Retail Channel
-      solutionPage: Retail Private Label Program
+    - clientType: ผู้ซื้อของเครือค้าปลีก
+      need: ช่องทางค้าปลีก
+      solutionPage: โปรแกรม private label ค้าปลีก
       link: /solutions/retail-private-label-program/
-    - clientType: Regional Distributor & Supply Chain Partner
-      need: Regional Distribution
-      solutionPage: Regional OEM & Supply Chain Partner
+    - clientType: ผู้จัดจำหน่ายระดับภูมิภาค & พันธมิตรห่วงโซ่อุปทาน
+      need: การจัดจำหน่ายระดับภูมิภาค
+      solutionPage: พันธมิตร OEM & ห่วงโซ่อุปทานระดับภูมิภาค
       link: /solutions/regional-oem-supply-chain-partner/
-    - clientType: Corporate Event & Activation Agency
-      need: Corporate Events
-      solutionPage: Corporate Event Pool Package
+    - clientType: เอเจนซีอีเวนต์องค์กร & แอคทิเวชัน
+      need: อีเวนต์องค์กร
+      solutionPage: แพ็กเกจสระอีเวนต์องค์กร
       link: /solutions/corporate-event-pool-package/
-    - clientType: Summer Camp & Youth Program Operator
-      need: Youth Programs
-      solutionPage: Summer Camp Pool Package
+    - clientType: ผู้ดำเนินค่ายฤดูร้อน & โปรแกรมเยาวชน
+      need: โปรแกรมเยาวชน
+      solutionPage: แพ็กเกจสระค่ายฤดูร้อน
       link: /solutions/summer-camp-pool-package/
 
 cta:
-  title: 'Not sure which solution fits your business?'
-  subtitle: 'Describe your project to our B2B team and we will recommend the right configuration and pricing.'
+  title: 'ไม่แน่ใจว่าโซลูชันใดเหมาะกับธุรกิจของคุณ?'
+  subtitle: 'เล่าโครงการของคุณให้ทีม B2B ของเราฟัง เราจะแนะนำการจัดโครงแบบและราคาที่เหมาะสม'
   actions:
     - variant: primary
-      text: Talk to Our B2B Team
+      text: คุยกับทีม B2B ของเรา
       href: /contact/?subject=b2b-solutions
     - variant: secondary
-      text: Download Catalog
+      text: ดาวน์โหลดแคตตาล็อก
       href: /resources/download-catalog/

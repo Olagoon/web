@@ -1,64 +1,64 @@
 meta:
-  title: 'Media Center — Press & OLagoon Resources | {SITE}'
-  description: 'The OLagoon media center: press releases, brand assets, and resources from our inflatable pools manufacturing company.'
+  title: 'ศูนย์สื่อ — ข่าวสาร & ทรัพยากร OLagoon | {SITE}'
+  description: 'ศูนย์สื่อ OLagoon: ข่าวแถลง ทรัพย์สินแบรนด์ และทรัพยากรจากบริษัทผู้ผลิตสระเป่าลมของเรา'
   keywords:
-    - 'OLagoon press'
-    - 'pool manufacturer media'
-    - 'inflatable pool press kit'
-    - 'pool company news'
+    - 'ข่าวสาร OLagoon'
+    - 'สื่อผู้ผลิตสระ'
+    - 'ชุดข่าวสระเป่าลม'
+    - 'ข่าวบริษัทสระ'
 hero:
-  tagline: Resources
-  title: Media Center
-  subtitle: Download brand assets, product imagery, catalogs, and videos
+  tagline: ทรัพยากร
+  title: ศูนย์สื่อ
+  subtitle: ดาวน์โหลดทรัพย์สินแบรนด์ ภาพผลิตภัณฑ์ แคตตาล็อก และวิดีโอ
 
 sections:
   - id: product-images
-    title: Product Images
-    desc: High-resolution product photos for web, print, and retail use.
+    title: ภาพผลิตภัณฑ์
+    desc: ภาพถ่ายผลิตภัณฑ์ความละเอียดสูงสำหรับใช้บนเว็บ สิ่งพิมพ์ และค้าปลีก
     items:
-      - pools Gallery
-      - Drop-Stitch pools Gallery
-      - inflatable pools Gallery
-      - Accessories & Safety Gear
+      - แกลเลอรีสระเป่าลม
+      - แกลเลอรีสระ Drop-Stitch
+      - แกลเลอรีสระเป่าลม
+      - อุปกรณ์เสริม & อุปกรณ์ความปลอดภัย
   - id: logo-brand-kit
-    title: Logo & Brand Kit
-    desc: Official OLagoon logo files, colour palette, typography, and brand guidelines.
+    title: โลโก้ & ชุดแบรนด์
+    desc: ไฟล์โลโก้ OLagoon อย่างเป็นทางการ จานสี ตัวอักษร และแนวทางแบรนด์
     items:
-      - Primary Logo (PNG/SVG/EPS)
-      - Icon Mark
-      - Colour Palette
-      - Typography Specs
-      - Brand Guidelines PDF
+      - โลโก้หลัก (PNG/SVG/EPS)
+      - สัญลักษณ์ไอคอน
+      - จานสี
+      - ข้อกำหนดตัวอักษร
+      - แนวทางแบรนด์ PDF
   - id: catalogs
-    title: PDF Catalogs
-    desc: Product catalogs, spec sheets, and technical documentation for download.
+    title: แคตตาล็อก PDF
+    desc: แคตตาล็อกผลิตภัณฑ์ เอกสารข้อกำหนด และเอกสารทางเทคนิคสำหรับดาวน์โหลด
     items:
-      - 2026 Product Catalog
-      - OEM/ODM Capability Deck
-      - pool Series Brochure
-      - Technical Specifications
+      - แคตตาล็อกผลิตภัณฑ์ 2026
+      - เอกสารขีดความสามารถ OEM/ODM
+      - โบรชัวร์ซีรีส์สระ
+      - ข้อกำหนดทางเทคนิค
   - id: videos
-    title: Videos
-    desc: Product demos, factory tours, brand films, and customer testimonials.
+    title: วิดีโอ
+    desc: การสาธิตผลิตภัณฑ์ ทัวร์โรงงาน ภาพยนตร์แบรนด์ และเสียงจากลูกค้า
     items:
-      - Product Demos
-      - Factory Tour
-      - Brand Film
-      - Customer Stories
-      - How-To Guides
+      - การสาธิตผลิตภัณฑ์
+      - ทัวร์โรงงาน
+      - ภาพยนตร์แบรนด์
+      - เรื่องราวลูกค้า
+      - คู่มือวิธีใช้
 
-request_access: Request access →
+request_access: ขอสิทธิ์เข้าถึง →
 
 cta:
-  title: Need help finding assets?
-  desc: Contact our brand team for custom asset requests, media partnerships, or press inquiries.
+  title: ต้องการความช่วยเหลือในการหาทรัพย์สินหรือไม่?
+  desc: ติดต่อทีมแบรนด์ของเราสำหรับคำขอทรัพย์สินแบบกำหนดเอง ความร่วมมือด้านสื่อ หรือการสอบถามข่าว
   links:
-    - label: Visit our factory
+    - label: เยี่ยมชมโรงงานของเรา
       href: /factory/
-      desc: See our 12,000 sqm manufacturing facility
-    - label: Brand guidelines
+      desc: ชมสถานประกอบการผลิต 12,000 ตร.ม. ของเรา
+    - label: แนวทางแบรนด์
       href: /brand/
-      desc: Learn about the OLagoon brand
-    - label: Partner with us
+      desc: เรียนรู้เกี่ยวกับแบรนด์ OLagoon
+    - label: ร่วมเป็นพันธมิตรกับเรา
       href: /contact/
-      desc: OEM, ODM, and distribution inquiries
+      desc: การสอบถาม OEM, ODM และการจัดจำหน่าย

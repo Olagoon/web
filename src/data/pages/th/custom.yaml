@@ -1,89 +1,89 @@
 meta:
-  title: 'Custom Lab — Custom Inflatable Pool | {SITE}'
-  description: 'Custom inflatable pool: bespoke design, logo, custom mold, and production. Private-label pool partner, MOQ 50 units, CE certified.'
+  title: 'ห้องแล็บพิเศษ — สระเป่าลมพิเศษ | {SITE}'
+  description: 'สระเป่าลมพิเศษ: ออกแบบพิเศษเฉพาะ โลโก้ แม่พิมพ์พิเศษ และการผลิต พันธมิตรสระ private label, MOQ 50 หน่วย, รับรอง CE'
   keywords:
-    - 'custom inflatable pool manufacturer'
-    - 'custom inflatable pools'
-    - 'inflatable pool with logo'
-    - 'private label inflatable pools'
-    - 'inflatable pool manufacturing'
+    - 'ผู้ผลิตสระเป่าลมพิเศษ'
+    - 'สระเป่าลมพิเศษ'
+    - 'สระเป่าลมติดโลโก้'
+    - 'สระเป่าลม private label'
+    - 'การผลิตสระเป่าลม'
 hero:
-  tagline: OLagoon Custom Lab
-  title: Design Your Own<br />pools
-  subtitle: Custom pool partner offering co-brand, private label, and bespoke inflatable pool production for businesses worldwide. From a single prototype to full production runs.
-  cta: Start your project
+  tagline: ห้องแล็บพิเศษ OLagoon
+  title: ออกแบบสระ<br />ของคุณเอง
+  subtitle: พันธมิตรสระพิเศษ ให้บริการผลิตสระเป่าลมแบบโคแบรนด์ private label และออกแบบพิเศษเฉพาะสำหรับธุรกิจทั่วโลก จากต้นแบบชิ้นเดียวถึงการผลิตเต็มรูปแบบ
+  cta: เริ่มโครงการของคุณ
   footer_link: /contact/
 
 steps_section:
-  tagline: How it works
-  title: From concept to production
-  subtitle: Four steps from your idea to a finished, sea-ready product.
+  tagline: ขั้นตอนการทำงาน
+  title: จากแนวคิดสู่การผลิต
+  subtitle: สี่ขั้นตอนจากไอเดียของคุณสู่ผลิตภัณฑ์พร้อมใช้งานจริง
   steps:
     - num: '01'
-      title: Choose Your Pool
-      desc: Select from our core pool models — family, plunge, lounge, or kids. Pick size, material, and colour.
+      title: เลือกสระของคุณ
+      desc: เลือกจากรุ่นสระหลักของเรา — ครอบครัว plunge เลานจ์ หรือเด็ก เลือกขนาด วัสดุ และสี
     - num: '02'
-      title: Upload Your Design
-      desc: Send us your logo, artwork, or brand guidelines. Our design team prepares a digital proof.
+      title: อัปโหลดดีไซน์ของคุณ
+      desc: ส่งโลโก้ ผลงานศิลป์ หรือแนวทางแบรนด์ของคุณมาให้เรา ทีมออกแบบของเราจัดทำภาพตัวอย่างดิจิทัล
     - num: '03'
-      title: AI Mockup Review
-      desc: View a photorealistic AI-generated mockup of your custom pool before production begins.
+      title: ตรวจสอบภาพจำลอง AI
+      desc: ดูภาพจำลองสระพิเศษของคุณที่สร้างด้วย AI สมจริงเหมือนถ่ายจริงก่อนเริ่มการผลิต
     - num: '04'
-      title: Production & Delivery
-      desc: Once approved, your order enters our production line. Lead times from 30 days.
+      title: ผลิต & ส่งมอบ
+      desc: เมื่ออนุมัติแล้ว คำสั่งซื้อของคุณเข้าสู่ไลน์ผลิตของเรา ระยะเวลาผลิตตั้งแต่ 30 วัน
 
 services_section:
-  tagline: Services
-  title: Manufacturing services for global brands
-  subtitle: Flexible engagement models — from contract manufacturing to full-service brand building.
+  tagline: บริการ
+  title: บริการผลิตสำหรับแบรนด์ระดับโลก
+  subtitle: โมเดลความร่วมมือที่ยืดหยุ่น — จากการผลิตตามสัญญาถึงการสร้างแบรนด์แบบครบวงจร
   items:
-    - title: Co-Brand Production
-      desc: We produce your designs to spec — your IP, your drawings, your quality standards. Full NDA protection.
+    - title: การผลิตโคแบรนด์
+      desc: เราผลิตดีไซน์ของคุณตามข้อกำหนด — ทรัพย์สินทางปัญญาของคุณ แบบแปลนของคุณ มาตรฐานคุณภาพของคุณ พร้อมการคุ้มครอง NDA เต็มรูปแบบ
       icon: ⚙️
-    - title: Design Solutions
-      desc: Choose from 50+ proven platforms and customise size, colour, graphics, and packaging.
+    - title: โซลูชันการออกแบบ
+      desc: เลือกจากแพลตฟอร์มที่พิสูจน์แล้วกว่า 50 แบบ แล้วปรับแต่งขนาด สี กราฟิก และบรรจุภัณฑ์
       icon: '🎨'
-    - title: Private Label
-      desc: Your brand on our products — logo, packaging, hang tags, manuals. Retail-ready out of the box.
+    - title: แบรนด์ของคุณบนผลิตภัณฑ์ของเรา (Private Label)
+      desc: แบรนด์ของคุณบนผลิตภัณฑ์ของเรา — โลโก้ บรรจุภัณฑ์ แท็กหูคู่มือ พร้อมวางขายค้าปลีกทันที
       icon: '🎨'
-    - title: Custom Branding
-      desc: Liner printing, wall graphics, seam-band colours, and custom labels — full brand integration.
+    - title: การใส่แบรนด์พิเศษ
+      desc: การพิมพ์ผนังใน กราฟิกผนัง สีแถบรอยต่อ และป้ายพิเศษ — ผสานแบรนด์เต็มรูปแบบ
       icon: ⚙️
 
 capabilities_section:
-  tagline: Capabilities
-  title: Production & customisation capabilities
-  subtitle: Everything you need to know before placing your order.
+  tagline: ขีดความสามารถ
+  title: ขีดความสามารถด้านการผลิต & การปรับแต่ง
+  subtitle: ทุกสิ่งที่คุณต้องรู้ก่อนสั่งซื้อ
   capabilities:
-    - label: Order volume
-      value: MOQ 50 units (pool)
-    - label: Lead time
-      value: 12–16 weeks standard (50–100 units); 15–20 days for prototypes
-    - label: Customisation
-      value: Size, shape, colour, graphics, packaging, hardware
-    - label: Materials
-      value: PVC, drop-stitch, EVA, aluminium
-    - label: Printing
-      value: Digital (CMYK), screen printing, heat transfer, sublimation
-    - label: Certification
-      value: CE, UKCA, FCC (support for global compliance)
+    - label: ปริมาณสั่งซื้อ
+      value: MOQ 50 หน่วย (สระ)
+    - label: ระยะเวลาผลิต
+      value: 12–16 สัปดาห์มาตรฐาน (50–100 หน่วย); 15–20 วันสำหรับต้นแบบ
+    - label: การปรับแต่ง
+      value: ขนาด รูปทรง สี กราฟิก บรรจุภัณฑ์ ฮาร์ดแวร์
+    - label: วัสดุ
+      value: PVC, drop-stitch, EVA, อะลูมิเนียม
+    - label: การพิมพ์
+      value: ดิจิทัล (CMYK), สกรีน, ฮีททรานสเฟอร์, ซับลิเมชัน
+    - label: การรับรอง
+      value: CE, UKCA, FCC (สนับสนุนการปฏิบัติตามทั่วโลก)
 
 why_section:
-  tagline: Why OLagoon
-  title: One factory. One standard. Zero compromises.
+  tagline: ทำไมต้อง OLagoon
+  title: โรงงานเดียว มาตรฐานเดียว ไม่มีการประนีประนอม
   points:
-    - text: 12,000 m² integrated manufacturing facility
-      highlight: 12,000 m²
-    - text: 200+ skilled workers and engineers
+    - text: สถานประกอบการผลิตแบบครบวงจร 12,000 ตร.ม.
+      highlight: 12,000 ตร.ม.
+    - text: คนงานและวิศวกรที่มีฝีมือกว่า 200 คน
       highlight: 200+
-    - text: 15,000+ pools produced annually
+    - text: ผลิตสระกว่า 15,000 ใบต่อปี
       highlight: 15,000+
-    - text: ISO 9001-certified quality management
+    - text: การบริหารคุณภาพที่ได้รับการรับรอง ISO 9001
       highlight: ISO 9001
-    - text: CE certified products for EU market
+    - text: ผลิตภัณฑ์รับรอง CE สำหรับตลาดสหภาพยุโรป
       highlight: CE
-  cta: View factory details
+  cta: ดูรายละเอียดโรงงาน
   cta_link: /factory/
   contact:
-    title: Ready to discuss your project?
-    desc: Our team responds within 24 hours with a preliminary quote.
+    title: พร้อมหารือโครงการของคุณแล้วหรือยัง?
+    desc: ทีมของเราตอบกลับภายใน 24 ชั่วโมงพร้อมใบเสนอราคาเบื้องต้น

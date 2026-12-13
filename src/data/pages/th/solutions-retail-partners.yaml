@@ -1,103 +1,103 @@
 meta:
-  title: 'Pool Wholesale & Retail Partner Program | {SITE}'
-  description: 'Pool wholesale partner program for retailers and garden centres. Full product line, dropshipping options, competitive wholesale margins from 20–35%, and low MOQ to start.'
+  title: 'โปรแกรมพันธมิตรขายส่ง & ค้าปลีกสระ | {SITE}'
+  description: 'โปรแกรมพันธมิตรขายส่งสระสำหรับผู้ค้าปลีกและศูนย์สวน สายผลิตภัณฑ์ครบ ตัวเลือก dropshipping มาร์จิ้นขายส่งที่แข่งขันได้ 20–35% และ MOQ ต่ำเริ่มต้น'
 
 hero:
-  tagline: Retail Partners
-  title: 'Sell Premium Inflatable Pools<br />With Margins That Work'
-  subtitle: 'Become an OLagoon retail partner — carry the fastest-growing inflatable pool brand in your market with full wholesale pricing, dropshipping, professional marketing materials, and dedicated support.'
+  tagline: พันธมิตรค้าปลีก
+  title: 'จำหน่ายสระเป่าลมพรีเมียม<br />พร้อมมาร์จิ้นที่คุ้มค่า'
+  subtitle: 'เป็นพันธมิตรค้าปลีก OLagoon — จำหน่ายแบรนด์สระเป่าลมที่เติบโตเร็วที่สุดในตลาดของคุณ พร้อมราคาขายส่งเต็มรูปแบบ dropshipping สื่อการตลาดมืออาชีพ และการสนับสนุนเฉพาะทาง'
   image:
     src: https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
-    alt: OLagoon pools displayed in a retail store
+    alt: สระ OLagoon จัดแสดงในร้านค้าปลีก
 
 margin_section:
-  title: 'Retail Margins & MOQ'
-  subtitle: 'Wholesale pricing tiers designed for retail profitability.'
+  title: 'มาร์จิ้นค้าปลีก & MOQ'
+  subtitle: 'ระดับราคาขายส่งที่ออกแบบเพื่อกำไรค้าปลีก'
   items:
-    - tier: 'Basic Partner'
+    - tier: 'พันธมิตรพื้นฐาน'
       discount: '20%'
-      moq: '500 units/yr'
-      margin_note: '~$200–350 profit per pool'
+      moq: '500 หน่วย/ปี'
+      margin_note: 'กำไรประมาณ $200–350 ต่อสระ'
       features:
-        - 'Access to full product line'
-        - 'Marketing materials package'
-        - 'Email support'
-        - 'Product catalog access'
-    - tier: 'Premium Partner'
+        - 'เข้าถึงสายผลิตภัณฑ์เต็มรูปแบบ'
+        - 'แพ็กเกจสื่อการตลาด'
+        - 'การสนับสนุนทางอีเมล'
+        - 'เข้าถึงแค็ตตาล็อกผลิตภัณฑ์'
+    - tier: 'พันธมิตรพรีเมียม'
       discount: '30%'
-      moq: '2,000+ units/yr'
-      margin_note: '~$350–650 profit per pool'
+      moq: '2,000+ หน่วย/ปี'
+      margin_note: 'กำไรประมาณ $350–650 ต่อสระ'
       features:
-        - 'Dedicated account manager'
-        - 'Exclusive territory protection'
-        - 'Custom marketing support'
-        - 'First access to new products'
-        - 'Staff training sessions'
-    - tier: 'Flagship Partner'
+        - 'ผู้จัดการบัญชีเฉพาะทาง'
+        - 'การคุ้มครองเขตการขายแบบเอกสิทธิ์'
+        - 'การสนับสนุนการตลาดสั่งทำ'
+        - 'เข้าถึงผลิตภัณฑ์ใหม่ก่อนใคร'
+        - 'การฝึกอบรมพนักงาน'
+    - tier: 'พันธมิตรแฟล็กชิป'
       discount: '35%+'
-      moq: '5,000+ units/yr'
-      margin_note: '~$650–1,200+ profit per pool'
+      moq: '5,000+ หน่วย/ปี'
+      margin_note: 'กำไรประมาณ $650–1,200+ ต่อสระ'
       features:
-        - 'Co-branded marketing campaigns'
-        - 'In-store display support'
-        - 'On-site staff training'
-        - 'Joint social media promotions'
-        - 'Priority production allocation'
+        - 'แคมเปญการตลาดร่วมแบรนด์'
+        - 'การสนับสนุนการจัดแสดงในร้าน'
+        - 'ฝึกอบรมพนักงาน ณ สถานที่'
+        - 'โปรโมชันโซเชียลมีเดียร่วมกัน'
+        - 'การจัดสรรการผลิตลำดับความสำคัญ'
 
 product_line:
-  title: Complete Product Line
-  subtitle: 'A pool for every customer who walks through your door.'
+  title: สายผลิตภัณฑ์ครบถ้วน
+  subtitle: 'มีสระสำหรับลูกค้าทุกคนที่เดินเข้าร้านคุณ'
   items:
     - name: The Compact Plunge
-      description: 'Entry price point — small patios and couples'
+      description: 'ราคาเริ่มต้น — ระเบียงเล็กและคู่รัก'
     - name: The Family Oasis
-      description: 'Best seller — the volume driver for most stores'
+      description: 'ขายดีที่สุด — ตัวขับเคลื่อนยอดขายของร้านส่วนใหญ่'
     - name: The Grand Lagoon
-      description: 'Premium statement piece — higher margin'
-    - name: Sand-Filter Pumps
-      description: 'Essential attachment — bundles with every pool'
-    - name: Covers & Ground Mats
-      description: 'Care add-ons with high attach rates'
-    - name: Entry Steps
-      description: 'Family safety upsell with strong margins'
+      description: 'ชิ้นโชว์พรีเมียม — มาร์จิ้นสูงกว่า'
+    - name: ปั๊มกรองทราย
+      description: 'อุปกรณ์เสริมที่ขาดไม่ได้ — จับคู่ขายกับทุกสระ'
+    - name: ผ้าคลุม & แผ่นรองพื้น
+      description: 'อุปกรณ์เสริมการดูแลที่ติดยอดสูง'
+    - name: บันไดทางเข้า
+      description: 'การขายเพิ่มเพื่อความปลอดภัยครอบครัวพร้อมมาร์จิ้นดี'
 
 catalog:
-  title: Retail Partner Resources
-  subtitle: 'Download our comprehensive retail partner kit.'
+  title: ทรัพยากรพันธมิตรค้าปลีก
+  subtitle: 'ดาวน์โหลดชุดเครื่องมือพันธมิตรค้าปลีกฉบับสมบูรณ์ของเรา'
   items:
-    - name: '2026 Product Catalog'
-      desc: 'Full lineup with specs, pricing, and ordering information'
+    - name: 'แค็ตตาล็อกผลิตภัณฑ์ 2026'
+      desc: 'สายผลิตภัณฑ์เต็มพร้อมข้อกำหนด ราคา และข้อมูลการสั่งซื้อ'
       icon: 'tabler:file-text'
       link: '/resources/download-catalog/'
-    - name: 'Retail Partner Guide'
-      desc: 'Margin calculator, merchandising tips, and best practices'
+    - name: 'คู่มือพันธมิตรค้าปลีก'
+      desc: 'เครื่องคำนวณมาร์จิ้น เคล็ดลับการจัดแสดง และแนวปฏิบัติที่ดี'
       icon: 'tabler:book'
       link: '/resources/download-catalog/'
-    - name: 'Marketing Asset Pack'
-      desc: 'Hi-res product photos, lifestyle images, and POS materials'
+    - name: 'แพ็กเกจสินทรัพย์การตลาด'
+      desc: 'ภาพผลิตภัณฑ์ความละเอียดสูง ภาพไลฟ์สไตล์ และสื่อ POS'
       icon: 'tabler:photo'
       link: '/media/'
 
 support:
-  title: Retail Partner Support
-  subtitle: 'Everything you need to sell confidently.'
+  title: การสนับสนุนพันธมิตรค้าปลีก
+  subtitle: 'ทุกสิ่งที่คุณต้องการเพื่อขายอย่างมั่นใจ'
   items:
-    - 'High-res product images (professional photography)'
-    - 'Lifestyle photos for social media, website, and catalog'
-    - 'Marketing materials — posters, shelf talkers, banners'
-    - 'Product training videos for staff education'
-    - 'Social media content pack (weekly posts)'
-    - 'SEO-optimized product descriptions'
-    - 'Dropshipping option available — no inventory risk'
-    - 'Net 30 payment terms'
+    - 'ภาพผลิตภัณฑ์ความละเอียดสูง (ถ่ายภาพมืออาชีพ)'
+    - 'ภาพไลฟ์สไตล์สำหรับโซเชียลมีเดีย เว็บไซต์ และแค็ตตาล็อก'
+    - 'สื่อการตลาด — โปสเตอร์ ป้ายชั้นวาง แบนเนอร์'
+    - 'วิดีโอฝึกอบรมผลิตภัณฑ์สำหรับพนักงาน'
+    - 'แพ็กเกจคอนเทนต์โซเชียลมีเดีย (โพสต์รายสัปดาห์)'
+    - 'คำอธิบายผลิตภัณฑ์ที่ปรับแต่ง SEO แล้ว'
+    - 'มีตัวเลือก dropshipping — ไม่มีความเสี่ยงสต็อก'
+    - 'เงื่อนไขชำระเงิน Net 30'
 
 cta:
-  title: 'Ready to become an OLagoon retail partner?'
-  subtitle: 'Apply for partnership or download our retail catalog to get started.'
+  title: 'พร้อมเป็นพันธมิตรค้าปลีก OLagoon หรือยัง?'
+  subtitle: 'สมัครเป็นพันธมิตรหรือดาวน์โหลดแค็ตตาล็อกค้าปลีกของเราเพื่อเริ่มต้น'
   actions:
-    - text: 'Apply for Partnership'
+    - text: 'สมัครเป็นพันธมิตร'
       href: '/contact/?partner=retail'
       variant: 'primary'
-    - text: 'Download Retail Catalog'
+    - text: 'ดาวน์โหลดแค็ตตาล็อกค้าปลีก'
       href: '/resources/download-catalog/'
       variant: 'secondary'

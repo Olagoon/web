@@ -1,72 +1,72 @@
 meta:
-  title: 'Partners — Distribution & Wholesale | {SITE}'
-  description: 'Become an OLagoon partner: distribution networks, wholesale pricing, OEM/private label programs, and support for inflatable pool businesses worldwide.'
+  title: 'พันธมิตร — การจัดจำหน่าย & ขายส่ง | {SITE}'
+  description: 'เป็นพันธมิตร OLagoon: เครือข่ายจัดจำหน่าย ราคาขายส่ง โปรแกรม OEM/แบรนด์รับจ้าง และการสนับสนุนธุรกิจสระเป่าลมทั่วโลก'
   keywords:
-    - 'pool distribution partner'
-    - 'inflatable pool wholesale'
-    - 'inflatable pools distributor'
-    - 'pool partnership'
+    - 'พันธมิตรจัดจำหน่ายสระ'
+    - 'ขายส่งสระเป่าลม'
+    - 'ผู้จัดจำหน่ายสระเป่าลม'
+    - 'ความร่วมมือสระ'
 hero:
-  tagline: Partners & Distribution
-  title: 'Become an OLagoon Partner<br />— Global Distribution Network'
-  subtitle: "Join OLagoon's global partner network. We work with pool and outdoor distributors, specialty retailers, equipment dealers, and brand partners in 50+ countries."
+  tagline: พันธมิตร & การจัดจำหน่าย
+  title: 'เป็นพันธมิตร OLagoon<br />— เครือข่ายจัดจำหน่ายทั่วโลก'
+  subtitle: 'เข้าร่วมเครือข่ายพันธมิตรทั่วโลกของ OLagoon เราทำงานร่วมกับผู้จัดจำหน่ายสระและกลางแจ้ง ร้านค้าเฉพาะทาง ดีลเลอร์อุปกรณ์ และพันธมิตรแบรนด์ใน 50+ ประเทศ'
   image:
     src: https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
-    alt: OLagoon global partner and distributor network
+    alt: เครือข่ายพันธมิตรและผู้จัดจำหน่ายทั่วโลกของ OLagoon
 content_programs:
-  tagline: Partner Programs
-  title: 'Partner Programs<br />Built for Growth'
-  subtitle: 'Whether you are a distributor, dealer, or brand partner, OLagoon offers programs designed to support your business.'
+  tagline: โปรแกรมพันธมิตร
+  title: 'โปรแกรมพันธมิตร<br />สร้างเพื่อการเติบโต'
+  subtitle: 'ไม่ว่าคุณจะเป็นผู้จัดจำหน่าย ดีลเลอร์ หรือพันธมิตรแบรนด์ OLagoon มีโปรแกรมที่ออกแบบมาสนับสนุนธุรกิจของคุณ'
   columns: 3
   items:
-    - title: 'Distributor Program'
-      description: 'Exclusive territory distribution with volume pricing, marketing support, and direct factory access. Minimum commitment required based on territory size.'
+    - title: 'โปรแกรมผู้จัดจำหน่าย'
+      description: 'สิทธิ์เขตแดนเฉพาะพร้อมราคาตามปริมาณ การสนับสนุนการตลาด และการเข้าถึงโรงงานโดยตรง ต้องมีการผูกพันขั้นต่ำตามขนาดเขตแดน'
       icon: tabler:world
-    - title: 'Dealer Program'
-      description: 'Direct dealer pricing, product training, marketing materials, and warranty support for retail locations and online stores.'
+    - title: 'โปรแกรมดีลเลอร์'
+      description: 'ราคาดีลเลอร์ตรง การฝึกอบรมผลิตภัณฑ์ วัสดุการตลาด และการสนับสนุนการรับประกันสำหรับจุดค้าปลีกและร้านออนไลน์'
       icon: tabler:building-store
-    - title: 'OEM/ODM Partnership'
-      description: 'Full-service OEM and ODM manufacturing with custom branding, packaging, and product specifications. From concept to container.'
+    - title: 'ความร่วมมือ OEM/ODM'
+      description: 'การผลิต OEM และ ODM บริการเต็มรูปแบบพร้อมแบรนด์สั่งทำ บรรจุภัณฑ์ และข้อกำหนดผลิตภัณฑ์ ตั้งแต่แนวคิดถึงตู้คอนเทนเนอร์'
       icon: tabler:certificate
-    - title: 'Brand Partnership'
-      description: 'Co-branding, private label, and exclusive model programs for established brands in the pool and outdoor recreation space.'
+    - title: 'ความร่วมมือแบรนด์'
+      description: 'โคแบรนด์ แบรนด์รับจ้าง และโปรแกรมรุ่นเฉพาะสำหรับแบรนด์ที่มั่นคงในวงการสระและสันทนาการกลางแจ้ง'
       icon: tabler:stars
-    - title: 'Government & Institutional'
-      description: 'Preferred supplier programs for government agencies, municipalities, and humanitarian organizations. Tender-ready documentation.'
+    - title: 'ราชการ & สถาบัน'
+      description: 'โปรแกรมผู้ส่งมอบที่พึงปรารถนาสำหรับหน่วยงานรัฐ เทศบาล และองค์กรมนุษยธรรม พร้อมเอกสารที่พร้อมยื่นประมูล'
       icon: tabler:building-community
-    - title: 'Resort & Rental Partner'
-      description: 'Fleet pricing, consistent quality, and custom branding for resorts, hotels, and rental operations worldwide.'
+    - title: 'พันธมิตรรีสอร์ต & เช่า'
+      description: 'ราคากองเรือ คุณภาพสม่ำเสมอ และแบรนด์สั่งทำสำหรับรีสอร์ต โรงแรม และธุรกิจเช่าทั่วโลก'
       icon: tabler:sun
 content_benefits:
-  tagline: Why Partner With Us
-  title: 'Why Partners Choose OLagoon'
-  subtitle: 'Our partners benefit from real manufacturing capability, consistent quality, and responsive support.'
+  tagline: ทำไมต้องร่วมงานกับเรา
+  title: 'ทำไมพันธมิตรเลือก OLagoon'
+  subtitle: 'พันธมิตรของเราได้ประโยชน์จากขีดความสามารถการผลิตจริง คุณภาพที่สม่ำเสมอ และการสนับสนุนที่ตอบสนองรวดเร็ว'
   list:
-    - 'Direct Factory Access: Work directly with our manufacturing team — no middlemen. Get faster responses, better pricing, and full visibility into production.'
-    - 'Customization Ready: Brand your products with custom colors, logos, packaging, and specifications. Minimum order quantities tailored to your market.'
-    - 'Quality Guaranteed: ISO 9001 certified production with CE, UKCA, and BSCI compliance. Every product tested before shipping.'
-    - 'Global Logistics: Shipping from Qingdao, China with FOB, CIF, and DDP options. US warehouse in Montclair, CA for North American distribution.'
-    - 'Marketing Support: Product catalogs, photography, technical documentation, and digital assets to support your sales efforts.'
-    - 'Training & Support: Product training for your sales team, technical support for your customers, and warranty service coordination.'
+    - 'เข้าถึงโรงงานโดยตรง: ทำงานตรงกับทีมผลิตของเรา — ไม่มีคนกลาง ได้การตอบสนองเร็วขึ้น ราคาดีกว่า และเห็นการผลิตอย่างโปร่งใส'
+    - 'พร้อมปรับแต่ง: ใส่แบรนด์บนผลิตภัณฑ์ด้วยสี โลโก้ บรรจุภัณฑ์ และข้อกำหนดสั่งทำ ปริมาณสั่งซื้อขั้นต่ำปรับให้เหมาะกับตลาดของคุณ'
+    - 'คุณภาพรับประกัน: การผลิตรับรอง ISO 9001 พร้อมการปฏิบัติตาม CE, UKCA และ BSCI ผลิตภัณฑ์ทุกชิ้นทดสอบก่อนจัดส่ง'
+    - 'โลจิสติกส์ทั่วโลก: จัดส่งจากชิงเต่า ประเทศจีน ด้วยตัวเลือก FOB, CIF และ DDP คลังสินค้าสหรัฐฯ ที่มอนแคลร์ รัฐแคลิฟอร์เนีย สำหรับการจัดจำหน่ายอเมริกาเหนือ'
+    - 'การสนับสนุนการตลาด: แคตตาล็อกผลิตภัณฑ์ ภาพถ่าย เอกสารทางเทคนิค และทรัพย์สินดิจิทัลเพื่อหนุนการขายของคุณ'
+    - 'ฝึกอบรม & สนับสนุน: ฝึกอบรมผลิตภัณฑ์ให้ทีมขายของคุณ สนับสนุนเทคนิคให้ลูกค้า และประสานงานบริการรับประกัน'
 content_process:
-  tagline: How to Become a Partner
-  title: 'Simple Partnership Process'
-  subtitle: 'Our partnership process is straightforward — designed to get you selling OLagoon products quickly.'
+  tagline: วิธีเป็นพันธมิตร
+  title: 'กระบวนการเป็นพันธมิตรที่เรียบง่าย'
+  subtitle: 'กระบวนการเป็นพันธมิตรของเราตรงไปตรงมา — ออกแบบให้คุณเริ่มขายผลิตภัณฑ์ OLagoon ได้เร็ว'
   items:
-    - title: 'Step 1: Submit Application'
-      description: 'Complete our partner application form with your company profile, target market, and product interests.'
-    - title: 'Step 2: Qualification Review'
-      description: 'Our partnership team reviews your application and contacts you within 3 business days to discuss opportunities.'
-    - title: 'Step 3: Agreement & Setup'
-      description: 'Sign a partnership agreement, set up your account, and receive partner pricing, marketing materials, and product samples.'
-    - title: 'Step 4: Training & Launch'
-      description: 'Product training, sales support, and marketing collateral provided. You are ready to start selling.'
+    - title: 'ขั้นที่ 1: ส่งใบสมัคร'
+      description: 'กรอกแบบฟอร์มสมัครพันธมิตรพร้อมข้อมูลบริษัท ตลาดเป้าหมาย และผลิตภัณฑ์ที่สนใจ'
+    - title: 'ขั้นที่ 2: ตรวจสอบคุณสมบัติ'
+      description: 'ทีมพันธมิตรของเราตรวจสอบใบสมัครและติดต่อคุณภายใน 3 วันทำการเพื่อหารือเรื่องโอกาส'
+    - title: 'ขั้นที่ 3: ลงนาม & ตั้งค่า'
+      description: 'ลงนามข้อตกลงพันธมิตร เปิดบัญชี และรับราคาพันธมิตร วัสดุการตลาด และตัวอย่างผลิตภัณฑ์'
+    - title: 'ขั้นที่ 4: ฝึกอบรม & เปิดตัว'
+      description: 'รับการฝึกอบรมผลิตภัณฑ์ การสนับสนุนการขาย และวัสดุการตลาด คุณพร้อมเริ่มขายทันที'
 cta:
-  title: 'Ready to become an OLagoon partner?'
-  subtitle: 'Apply for partnership and our team will respond within 3 business days.'
+  title: 'พร้อมเป็นพันธมิตร OLagoon หรือยัง?'
+  subtitle: 'สมัครความร่วมมือแล้วทีมของเราจะตอบกลับภายใน 3 วันทำการ'
   actions:
     - variant: primary
-      text: Apply for partnership
+      text: สมัครความร่วมมือ
       href: /contact/
-    - text: View our products
+    - text: ดูผลิตภัณฑ์ของเรา
       href: /products/

@@ -1,146 +1,146 @@
 meta:
-  title: 'Contact — Partnership & Product Inquiries | {SITE}'
-  description: 'Contact OLagoon for partnership, co-brand, and private-label inquiries, or professional fleets. inflatable pools brand, we respond within 2 business days.'
+  title: 'ติดต่อเรา — สอบถามความร่วมมือ & ผลิตภัณฑ์ | {SITE}'
+  description: 'ติดต่อ OLagoon สำหรับการสอบถามความร่วมมือ โคแบรนด์ และ private label หรือกองสระมืออาชีพ แบรนด์สระเป่าลม เราตอบกลับภายใน 2 วันทำการ'
   keywords:
-    - 'pool distributor quote'
-    - 'professional pool supplier'
-    - 'contact pool manufacturer'
+    - 'ใบเสนอราคาผู้จัดจำหน่ายสระ'
+    - 'ผู้จัดหน่ายสระมืออาชีพ'
+    - 'ติดต่อผู้ผลิตสระ'
 hero_text:
-  tagline: Contact
-  title: GET IN TOUCH
+  tagline: ติดต่อเรา
+  title: เข้าถึงเราได้ที่นี่
 contact_form:
   id: form
-  title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
+  title: ส่งข้อความถึงเรา
+  subtitle: สำหรับใบเสนอราคา คำถามทางเทคนิค หรือการสอบถามความร่วมมือ ฝากข้อความไว้ได้เลย เราตอบกลับภายในหนึ่งวันทำการ
   email_to: info@olagoon.com
-  submit_button: Send Inquiry → Get a Quote
-  success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
-  error_message: Something went wrong sending your message. Please try again or email us directly.
+  submit_button: ส่งการสอบถาม → รับใบเสนอราคา
+  success_message: ขอบคุณ! ข้อความของคุณมาถึงกล่องจดหมายของเราแล้ว เราจะตอบกลับภายในหนึ่งวันทำการ
+  error_message: การส่งข้อความของคุณมีปัญหา กรุณาลองอีกครั้งหรือส่งอีเมลถึงเราโดยตรง
   default_country_code: '+1'
   captcha:
-    label: 'Anti-spam: please solve the following'
+    label: 'ป้องกันสแปม: กรุณาแก้โจทย์ต่อไปนี้'
   fields:
     - name: country
-      label: Country
+      label: ประเทศ
       row: 1
       type: select
       optionsKey: countries
       step: 1
     - name: orderVolume
-      label: Estimated Order Volume
+      label: ปริมาณสั่งซื้อโดยประมาณ
       row: 2
       type: select
       options:
         - value: ''
-          label: Select your estimated volume...
+          label: เลือกปริมาณโดยประมาณของคุณ...
         - value: sample
-          label: Samples / Prototypes only
+          label: เฉพาะตัวอย่าง / ต้นแบบ
         - value: '5-10'
-          label: 5–10 units (Samples / Trial)
+          label: 5–10 หน่วย (ตัวอย่าง / ทดลอง)
         - value: '50-100'
-          label: 50–100 units
+          label: 50–100 หน่วย
         - value: '100-500'
-          label: 100–500 units
+          label: 100–500 หน่วย
         - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: 500+ หน่วย (ราคาตามปริมาณ)
       step: 1
     - name: customization
-      label: Customization Needed?
+      label: ต้องการการปรับแต่งหรือไม่?
       row: 3
       type: select
       options:
         - value: ''
-          label: Select customization type...
+          label: เลือกประเภทการปรับแต่ง...
         - value: none
-          label: Standard product (no customization)
+          label: ผลิตภัณฑ์มาตรฐาน (ไม่ปรับแต่ง)
         - value: logo
-          label: Custom Logo / Branding only
+          label: เฉพาะโลโก้ / การใส่แบรนด์พิเศษ
         - value: full
-          label: Full Co-Brand (size, color, graphics, packaging)
+          label: โคแบรนด์เต็มรูปแบบ (ขนาด สี กราฟิก บรรจุภัณฑ์)
         - value: consultation
-          label: Not sure — need consultation
+          label: ไม่แน่ใจ — ต้องการคำปรึกษา
       step: 1
     - name: productInterest
-      label: Product Categories of Interest
+      label: หมวดผลิตภัณฑ์ที่สนใจ
       row: 4
       type: select
       options:
         - value: ''
-          label: Select product category...
+          label: เลือกหมวดผลิตภัณฑ์...
         - value: all
-          label: All products / Full catalog
+          label: ผลิตภัณฑ์ทั้งหมด / แคตตาล็อกเต็ม
         - value: pool
-          label: pools / inflatable pool
+          label: สระ / สระเป่าลม
         - value: safety
-          label: Pool Accessories & Spare Parts
+          label: อุปกรณ์เสริมสระ & อะไหล่
         - value: accessory
-          label: Accessories (pumps, oars, bags)
+          label: อุปกรณ์เสริม (ปั๊ม ครีด กระเป๋า)
       step: 1
     - name: firstName
-      label: First Name
+      label: ชื่อ
       row: 1
       step: 2
     - name: lastName
-      label: Last Name
+      label: นามสกุล
       row: 1
       step: 2
     - name: companyName
-      label: Company Name
+      label: ชื่อบริษัท
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: อีเมล
       row: 3
       type: email
       step: 2
     - name: tel
-      label: TEL
+      label: โทรศัพท์
       row: 3
       type: tel
       withCountryCode: true
       step: 2
     - name: address
-      label: Address
+      label: ที่อยู่
       row: 4
       step: 2
     - name: zip
-      label: Zip / Postal Code
+      label: รหัสไปรษณีย์
       row: 5
       step: 2
     - name: subject
-      label: Subject
+      label: เรื่อง
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: ข้อความ
       row: 2
       type: textarea
       rows: 6
       step: 3
 features2_other_ways:
-  title: Other ways to reach us
+  title: ช่องทางอื่นในการติดต่อเรา
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: การสอบถามด้านการขาย
+      description: ใบเสนอราคา การจัดโครงแบบ ใบสมัครดีลเลอร์ และคำสั่งซื้อปริมาณมาก
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: การสนับสนุนทางเทคนิค
+      description: การรับประกัน การซ่อม อะไหล่ และคำถามการใช้งาน
       icon: tabler:tool
-    - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+    - title: สื่อ & ความร่วมมือ
+      description: ชุดสื่อ การสนับสนุน และความร่วมมือในอุตสาหกรรม
       icon: tabler:news
-    - title: Phone
+    - title: โทรศัพท์
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: อีเมล
       description: info@olagoon.com
       icon: tabler:mail
-    - title: Headquarters
+    - title: สำนักงานใหญ่
       description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
       icon: tabler:map-pin
 map:
-  title: Our Location
-  subtitle: Visit us at our headquarters
+  title: ที่ตั้งของเรา
+  subtitle: เยี่ยมชมเราที่สำนักงานใหญ่
   address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
   zoom: 15

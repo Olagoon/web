@@ -1,25 +1,25 @@
 meta:
-  title: 'Gallery — inflatable pools | {SITE}'
-  description: 'Browse the OLagoon gallery: inflatable pools, factory, and production photos from our professional inflatable pool factory.'
+  title: 'แกลเลอรี — สระเป่าลม | {SITE}'
+  description: 'ชมแกลเลอรี OLagoon: รูปสระเป่าลม โรงงาน และภาพการผลิตจากโรงงานสระเป่าลมมืออาชีพของเรา'
   keywords:
-    - 'pool photos'
-    - 'inflatable pools gallery'
-    - 'inflatable pool pictures'
-    - 'inflatable pools photos'
+    - 'รูปภาพสระ'
+    - 'แกลเลอรีสระเป่าลม'
+    - 'ภาพสระเป่าลม'
+    - 'รูปถ่ายสระเป่าลม'
 hero:
-  tagline: Gallery
-  title: Gallery
-  subtitle: Product shots, factory floor, and adventures on the water
+  tagline: แกลเลอรี
+  title: แกลเลอรี
+  subtitle: ภาพผลิตภัณฑ์ พื้นโรงงาน และการผจญภัยบนน้ำ
 
 albums:
-  - title: pools
-    desc: Drop-stitch inflatable pools for families, swim training, and backyard fun.
+  - title: สระเป่าลม
+    desc: สระเป่าลม drop-stitch สำหรับครอบครัว การฝึกว่ายน้ำ และความสนุกในสวนหลังบ้าน
     images:
       - https://assets.olagoon.com/images/olagoon/products/grand-lagoon.webp
       - https://assets.olagoon.com/images/olagoon/hero/tech-meeting-small.webp
       - https://assets.olagoon.com/images/olagoon/hero/olagoon-hero-design-concept.webp
-  - title: Factory & Workshop
-    desc: Our 12,000 m² manufacturing facility in Qingdao, China.
+  - title: โรงงาน & โรงฝึกงาน
+    desc: สถานประกอบการผลิต 12,000 ตร.ม. ของเราในชิงเต่า ประเทศจีน
     images:
       - https://assets.olagoon.com/images/olagoon/factory/olagoon-factory-building.webp
       - https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
@@ -27,7 +27,7 @@ albums:
       - https://assets.olagoon.com/images/olagoon/factory/olagoon-pressure-testing.webp
 
 cta:
-  title: Want to see more?
-  desc: Follow us on social media for the latest product releases, factory updates, and customer adventures.
+  title: อยากดูเพิ่มเติม?
+  desc: ติดตามเราบนโซเชียลมีเดียเพื่อรับชมการเปิดตัวผลิตภัณฑ์ล่าสุด ข่าวสารโรงงาน และการผจญภัยของลูกค้า
   instagram: Instagram
   youtube: YouTube

@@ -1,98 +1,98 @@
 meta:
-  title: 'Request a Quotation — OEM pool Manufacturing | {SITE}'
-  description: 'Request a detailed quotation for your inflatable pools project. OEM/ODM manufacturing, private label, or custom fleets — we respond within 2 business days.'
+  title: 'ขอใบเสนอราคา — การผลิตสระ OEM | {SITE}'
+  description: 'ขอใบเสนอราคาละเอียดสำหรับโครงการสระเป่าลมของคุณ การผลิต OEM/ODM แบรนด์รับจ้าง หรือกองสระสั่งทำ — เราตอบกลับภายใน 2 วันทำการ'
   keywords:
-    - 'request pool quote'
-    - 'oem inflatable pool quote'
-    - 'pool factory quotation'
-    - 'inflatable pools price'
+    - 'ขอใบเสนอราคาสระ'
+    - 'ใบเสนอราคาสระเป่าลม oem'
+    - 'ใบเสนอราคาโรงงานสระ'
+    - 'ราคาสระเป่าลม'
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Project'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: รับใบเสนอราคา
+  title: 'ขอใบเสนอราคา<br />สำหรับโครงการของคุณ'
+  subtitle: 'บอกเราถึงความต้องการของคุณ แล้วทีมของเราจะตอบกลับด้วยใบเสนอราคาละเอียดภายใน 2 วันทำการ'
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: ขั้นตอนดำเนินการ
+  subtitle: 'สี่ขั้นตอนง่าย ๆ จากการสอบถามสู่ใบเสนอราคา'
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your product type, quantity, and specifications. The more detail you provide, the more accurate your quotation.'
+    - title: 'ขั้นที่ 1: ส่งความต้องการของคุณ'
+      description: 'กรอกแบบฟอร์มด้านล่างพร้อมประเภทผลิตภัณฑ์ จำนวน และข้อกำหนด ยิ่งให้รายละเอียดมาก ใบเสนอราคายิ่งแม่นยำ'
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our engineering team reviews your requirements and may contact you for clarification. We provide recommendations on product configuration and options.'
+    - title: 'ขั้นที่ 2: เราตรวจทาน & แนะนำ'
+      description: 'ทีมวิศวกรรมของเราตรวจทานความต้องการของคุณและอาจติดต่อเพื่อขอความชัดเจน เราให้คำแนะนำเรื่องการจัดโครงและตัวเลือกผลิตภัณฑ์'
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, MOQ, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'ขั้นที่ 3: รับใบเสนอราคา'
+      description: 'คุณได้รับใบเสนอราคาละเอียดรวมราคาต่อหน่วย MOQ ระยะเวลาผลิต เงื่อนไขชำระเงิน และตัวเลือกการจัดส่ง โดยทั่วไปภายใน 48 ชั่วโมง'
       icon: tabler:currency-dollar
-    - title: 'Step 4: Sample & Production'
-      description: 'After quote acceptance, we proceed to sample production (if applicable) or directly to mass production. Regular updates throughout the process.'
+    - title: 'ขั้นที่ 4: ตัวอย่าง & ผลิต'
+      description: 'หลังยอมรับใบเสนอราคา เราดำเนินการผลิตตัวอย่าง (หากเกี่ยวข้อง) หรือเข้าสู่การผลิตจำนวนมากโดยตรง พร้อมอัปเดตสม่ำเสมอตลอดกระบวนการ'
       icon: tabler:building-factory
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us About Your Project'
-  subtitle: 'All fields with * are required.'
+  tagline: แบบฟอร์มขอใบเสนอราคา
+  title: 'เล่าเรื่องโครงการของคุณ'
+  subtitle: 'ทุกช่องที่มี * เป็นข้อมูลที่ต้องกรอก'
   contact_fields:
-    firstName: First Name
-    lastName: Last Name
-    companyName: Company Name
-    email: E-mail
+    firstName: ชื่อ
+    lastName: นามสกุล
+    companyName: ชื่อบริษัท
+    email: อีเมล
   fields:
-    - name: Product Category
+    - name: หมวดหมู่ผลิตภัณฑ์
       type: select
       options:
-        - Inflatable Pools
-        - Portable Hot Tubs
-        - Thermal Cover
-        - Pool Accessory
-        - Custom OEM/ODM
-    - name: Application
+        - สระเป่าลม
+        - อ่างน้ำร้อนพกพา
+        - ผ้าคลุมกันความร้อน
+        - อุปกรณ์เสริมสระ
+        - OEM/ODM สั่งทำ
+    - name: การใช้งาน
       type: select
       options:
-        - Backyard / Family
-        - Resort & Hospitality
-        - Therapy & Rehabilitation
-        - Fire & Rescue Training
-        - Municipal / Institutional
-        - OEM / Private Label
-        - Personal / Recreational
-        - Other
-    - name: Quantity
+        - สวนหลังบ้าน / ครอบครัว
+        - รีสอร์ต & การต้อนรับ
+        - บำบัด & ฟื้นฟู
+        - ฝึกอบรมดับเพลิง & กู้ภัย
+        - เทศบาล / สถาบัน
+        - OEM / แบรนด์รับจ้าง
+        - ส่วนตัว / สันทนาการ
+        - อื่น ๆ
+    - name: จำนวน
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: เช่น 50 หน่วย
+    - name: ตลาดเป้าหมาย
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: เช่น ยุโรป อเมริกาเหนือ ตะวันออกกลาง
+    - name: ประเทศที่จัดส่ง
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Material Preference
+      placeholder: เช่น อิตาลี ยูเออี สหรัฐฯ ออสเตรเลีย
+    - name: ความชอบด้านวัสดุ
       type: select
       options:
-        - No Preference
-        - Marine-Grade PVC (1100 dtex)
-        - Drop-Stitch Core
-        - EVA Foam Padding
-    - name: Filtration & Pump Requirement
+        - ไม่ระบุ
+        - PVC ระดับทางทะเล (1100 dtex)
+        - แกน Drop-Stitch
+        - แผ่นรองโฟม EVA
+    - name: ความต้องการระบบกรอง & ปั๊ม
       type: text
-      placeholder: e.g. standard filtration package, electric pump, custom colors
-    - name: Customization Required
+      placeholder: เช่น ชุดกรองมาตรฐาน ปั๊มไฟฟ้า สีสั่งทำ
+    - name: การปรับแต่งที่ต้องการ
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: เช่น สีสั่งทำ แบรนด์/โลโก้ บรรจุภัณฑ์ ชิ้นส่วนพิเศษ
+    - name: กรอบเวลา
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: เช่น ส่งมอบภายใน 90 วัน
+    - name: ความต้องการเพิ่มเติม
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements — include reference drawings, specifications, or links if available
-    - name: Upload Specification
+      placeholder: อธิบายการใช้งาน ข้อกำหนดทางเทคนิค หรือความต้องการพิเศษของคุณ — แนบแบบภาพอ้างอิง ข้อกำหนด หรือลิงก์หากมี
+    - name: อัปโหลดข้อกำหนด
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, DWG, DXF)
-    - name: Upload Logo / Artwork
+      placeholder: อัปโหลดเอกสารข้อกำหนด แบบภาพ หรือเอกสารอ้างอิงของคุณ (PDF, DWG, DXF)
+    - name: อัปโหลดโลโก้ / งานศิลป์
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
+      placeholder: อัปโหลดโลโก้หรืองานศิลป์สำหรับแบรนด์สั่งทำของคุณ (AI, EPS, PNG)
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our sales team and we will respond within 24 hours.'
+  title: 'อยากคุยผ่านอีเมลมากกว่า?'
+  subtitle: 'ส่งการสอบถามตรงถึงทีมขายของเรา แล้วเราจะตอบกลับภายใน 24 ชั่วโมง'
   actions:
     - variant: primary
-      text: Email us directly
+      text: ส่งอีเมลถึงเราโดยตรง
       href: /contact/
