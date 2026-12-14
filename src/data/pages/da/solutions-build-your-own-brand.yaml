@@ -23,7 +23,7 @@ process:
         - 'Workshop om mærkepositionering'
         - 'Strategi for produktlinje'
     - phase: 'Fase 2'
-      title: 'Design'
+      title: 'Udformning'
       period: 'Uge 3-6'
       items:
         - 'Poolform og grafisk design'
@@ -31,7 +31,7 @@ process:
         - 'Specifikation af tilbehør'
         - 'Emballage- og labeldesign'
     - phase: 'Fase 3'
-      title: 'Prototype'
+      title: 'Prototypeudvikling'
       period: 'Uge 7-10'
       items:
         - 'Prøveproduktion'

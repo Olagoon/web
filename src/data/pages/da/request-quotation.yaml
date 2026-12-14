@@ -34,7 +34,7 @@ content_form:
     firstName: Fornavn
     lastName: Efternavn
     companyName: Virksomhedsnavn
-    email: E-mail
+    email: E-mailadresse
   fields:
     - name: Produktkategori
       type: select
@@ -43,7 +43,7 @@ content_form:
         - Flytbare spabad
         - Termocover
         - Pooltilbehør
-        - Custom OEM/ODM
+        - Skræddersyet OEM/ODM
     - name: Anvendelse
       type: select
       options:
