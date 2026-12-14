@@ -6,7 +6,7 @@ meta:
     - 'fournisseur piscines professionnel'
     - 'contact fabricant piscines'
 hero_text:
-  tagline: Contact
+  tagline: Contactez-nous
   title: CONTACTEZ-NOUS
 contact_form:
   id: form
@@ -89,7 +89,7 @@ contact_form:
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: Adresse e-mail
       row: 3
       type: email
       step: 2
@@ -112,7 +112,7 @@ contact_form:
       row: 1
       step: 3
     - name: message
-      label: Message
+      label: Votre message
       row: 2
       type: textarea
       rows: 6

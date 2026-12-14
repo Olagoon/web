@@ -89,7 +89,7 @@ contact_form:
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: Adres e-mail
       row: 3
       type: email
       step: 2

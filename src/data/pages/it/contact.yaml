@@ -89,7 +89,7 @@ contact_form:
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: Indirizzo e-mail
       row: 3
       type: email
       step: 2
@@ -133,7 +133,7 @@ features2_other_ways:
     - title: Telefono
       description: '+1 279 732 3333'
       icon: tabler:headset
-    - title: Email
+    - title: Posta elettronica
       description: info@olagoon.com
       icon: tabler:mail
     - title: Sede centrale

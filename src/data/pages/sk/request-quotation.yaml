@@ -34,7 +34,7 @@ content_form:
     firstName: Meno
     lastName: Priezvisko
     companyName: Názov spoločnosti
-    email: E-mail
+    email: E-mailová adresa
   fields:
     - name: Kategória produktu
       type: select

@@ -48,11 +48,11 @@ content_form:
       type: select
       options:
         - Garten / Familie
-        - Resort & Hospitality
+        - Resort & Hotellerie
         - Therapie & Rehabilitation
         - Feuerwehr- & Rettungstraining
         - Kommunal / Institutionell
-        - OEM / Private Label
+        - OEM / Eigenmarke (Private Label)
         - Persönlich / Freizeit
         - Sonstiges
     - name: Menge

@@ -34,7 +34,7 @@ content_form:
     firstName: 'Voornaam'
     lastName: 'Achternaam'
     companyName: 'Bedrijfsnaam'
-    email: 'E-mail'
+    email: 'E-mailadres'
   fields:
     - name: 'Productcategorie'
       type: select

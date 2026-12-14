@@ -14,7 +14,7 @@ process:
   title: Votre parcours de marque
   subtitle: "De l'idée au marché en 5 phases."
   steps:
-    - phase: 'Phase 1'
+    - phase: 'Étape 1'
       title: 'Idée'
       period: 'Semaines 1-2'
       items:
@@ -22,31 +22,31 @@ process:
         - 'Définition des clients cibles'
         - 'Atelier de positionnement de marque'
         - 'Stratégie de gamme'
-    - phase: 'Phase 2'
-      title: 'Design'
+    - phase: 'Étape 2'
+      title: 'Conception'
       period: 'Semaines 3-6'
       items:
         - 'Forme de la piscine & design graphique'
         - 'Coloris & sélection des matériaux'
         - 'Spécification des accessoires'
         - "Design de l'emballage & des étiquettes"
-    - phase: 'Phase 3'
-      title: 'Prototype'
+    - phase: 'Étape 3'
+      title: 'Prototypage'
       period: 'Semaines 7-10'
       items:
         - "Production d'échantillons"
         - 'Tests qualité (pression, coutures, UV)'
         - 'Ajustements du design'
         - 'Validation finale'
-    - phase: 'Phase 4'
-      title: 'Production'
+    - phase: 'Étape 4'
+      title: 'Fabrication'
       period: 'Semaines 11-14'
       items:
         - 'Fabrication en série'
         - 'Contrôle qualité (par unité)'
         - 'Fret maritime / aérien'
         - 'Documents de dédouanement'
-    - phase: 'Phase 5'
+    - phase: 'Étape 5'
       title: 'Lancement'
       period: 'Semaines 15-16'
       items:

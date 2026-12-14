@@ -34,7 +34,7 @@ content_form:
     firstName: Prenume
     lastName: Nume
     companyName: Numele companiei
-    email: E-mail
+    email: Adresă de e-mail
   fields:
     - name: Categoria de produs
       type: select

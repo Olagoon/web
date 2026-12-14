@@ -22,7 +22,7 @@ expertise_materials:
       description: '1100-Denier-PVC-Gewebe — unser vielseitigstes Material. UV-stabilisiert, abriebfest und REACH-konform. Ideal für Pools, bei denen Gewicht und Kosteneffizienz zählen.'
       icon: tabler:droplet
     - title: Drop-Stitch-Gewebe
-      description: 'Hochdichtes Drop-Stitch-Gewebe mit tausenden internen Polyesterfäden — bläst sich bei 5–6 PSI zu einem steifen Kern auf, für Wände und Böden, die die ganze Saison gerade bleiben.'
+      description: 'Hochdichtes Drop-Stitch-Gewebe mit tausenden internen Polyesterfäden — bläst sich bei 5–6 PSI zu einem steifen Kern auf, für Wände und Böden, welche die ganze Saison gerade bleiben.'
       icon: tabler:building-arch
 expertise_manufacturing:
   tagline: Fertigungskapazitäten
@@ -49,7 +49,7 @@ expertise_manufacturing:
       description: 'Jedes Modell durchläuft vor der Zertifizierung vollständige Wassertests. Reale Befüllzyklen validieren Leistung, Stabilität und Wasserdichtheit.'
       icon: tabler:droplet
 expertise_design:
-  tagline: Design & Engineering
+  tagline: Konstruktion & Entwicklung
   title: 'Konstruiert für reale Bedingungen'
   subtitle: 'Unsere Designphilosophie beginnt bei der Frage, wie der Pool genutzt wird — darauf baut das Engineering auf.'
   items:

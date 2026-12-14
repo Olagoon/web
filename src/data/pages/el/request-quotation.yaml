@@ -34,7 +34,7 @@ content_form:
     firstName: Όνομα
     lastName: Επώνυμο
     companyName: Επωνυμία Εταιρείας
-    email: E-mail
+    email: Διεύθυνση e-mail
   fields:
     - name: Κατηγορία Προϊόντος
       type: select

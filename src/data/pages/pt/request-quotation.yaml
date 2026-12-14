@@ -34,7 +34,7 @@ content_form:
     firstName: Nome Próprio
     lastName: Apelido
     companyName: Nome da Empresa
-    email: E-mail
+    email: Correio eletrónico
   fields:
     - name: Categoria de Produto
       type: select

@@ -47,7 +47,7 @@ intelligence_cards:
     metrics:
       - label: Laborausrüstung
         value: 'Zugprüfmaschine, Temperaturkammer, Leckagebecken'
-      - label: Standards
+      - label: Normen
         value: 'ISO 9001, CE, AS 1799'
     link: /factory/quality-lab/
     link_label: 'Labolverfahren & Ausrüstung →'
@@ -71,7 +71,7 @@ workshops_section:
       description: Automatische CNC-Zuschnittmaschinen verarbeiten PVC und Drop-Stitch-Gewebe mit submillimeter-Präzision. Computeroptimierte Schachtelung minimiert Materialabfall und stellt sicher, dass jedes Paneel vor dem Schweißen seine Maßspezifikation erfüllt.
       image: https://assets.olagoon.com/images/olagoon/hero/production-dept.webp
     - title: Kammer-Schweißen & Heißversiegelung
-      description: Dedizierte Schweißwerkstatt mit Heißversiegelungsmaschinen und HF-Dielektrik-Pressen. Heißluft-Versiegler verbinden und fusionieren PVC-Wandkammern, während HF-Schweißungen hochfeste luftdichte Nähte erzeugen, die die Anforderungen der EN 16582-1 übertreffen.
+      description: Dedizierte Schweißwerkstatt mit Heißversiegelungsmaschinen und HF-Dielektrik-Pressen. Heißluft-Versiegler verbinden und fusionieren PVC-Wandkammern, während HF-Schweißungen hochfeste luftdichte Nähte erzeugen, welche die Anforderungen der EN 16582-1 übertreffen.
       image: https://assets.olagoon.com/images/olagoon/factory/olagoon-production-department.webp
     - title: Drop-Stitch-Kern-Lamination
       description: Drop-Stitch-Paneele werden auf Heißlaminierpressen mit äußeren PVC-Schichten laminiert. Kontrollierter Walzendruck und kontrollierte Temperatur garantieren eine gleichmäßige Verbindung, und jedes Paneel wird vor dem Weitergang zum Schweißen inspiziert.

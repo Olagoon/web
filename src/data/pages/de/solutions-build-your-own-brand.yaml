@@ -14,7 +14,7 @@ process:
   title: Ihre Markentreise
   subtitle: 'Von der Idee zum Markt in 5 Phasen.'
   steps:
-    - phase: 'Phase 1'
+    - phase: 'Schritt 1'
       title: 'Idee'
       period: 'Woche 1-2'
       items:
@@ -22,15 +22,15 @@ process:
         - 'Definition der Zielkunden'
         - 'Workshop zur Markenpositionierung'
         - 'Produktlinienstrategie'
-    - phase: 'Phase 2'
-      title: 'Design'
+    - phase: 'Schritt 2'
+      title: 'Gestaltung'
       period: 'Woche 3-6'
       items:
         - 'Poolform & Grafikdesign'
         - 'Farbabstimmung & Materialauswahl'
         - 'Zubehörspezifikation'
         - 'Verpackungs- & Etikettendesign'
-    - phase: 'Phase 3'
+    - phase: 'Schritt 3'
       title: 'Prototyp'
       period: 'Woche 7-10'
       items:
@@ -38,7 +38,7 @@ process:
         - 'Qualitätstests (Druck, Nähte, UV)'
         - 'Designanpassungen'
         - 'Finale Freigabe'
-    - phase: 'Phase 4'
+    - phase: 'Schritt 4'
       title: 'Produktion'
       period: 'Woche 11-14'
       items:
@@ -46,8 +46,8 @@ process:
         - 'QC-Prüfung (pro Einheit)'
         - 'Seefracht / Luftfracht'
         - 'Zollabfertigungsdokumente'
-    - phase: 'Phase 5'
-      title: 'Launch'
+    - phase: 'Schritt 5'
+      title: 'Markteinführung'
       period: 'Woche 15-16'
       items:
         - 'Produktfotografie'

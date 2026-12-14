@@ -6,7 +6,7 @@ meta:
     - 'furnizor profesionist de piscine'
     - 'contact producător de piscine'
 hero_text:
-  tagline: Contact
+  tagline: Contactați-ne
   title: IA LEGĂTURA CU NOI
 contact_form:
   id: form
@@ -89,7 +89,7 @@ contact_form:
       row: 2
       step: 2
     - name: email
-      label: E-mail
+      label: Adresă de e-mail
       row: 3
       type: email
       step: 2

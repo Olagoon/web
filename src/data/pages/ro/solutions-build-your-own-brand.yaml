@@ -15,7 +15,7 @@ process:
   subtitle: 'De la idee la piață în 5 faze.'
   steps:
     - phase: 'Faza 1'
-      title: 'Idea'
+      title: 'Ideea'
       period: 'Săptămânile 1–2'
       items:
         - 'Cercetare de piață și analiză a concurenței'
@@ -23,7 +23,7 @@ process:
         - 'Atelier de poziționare a mărcii'
         - 'Strategia liniei de produse'
     - phase: 'Faza 2'
-      title: 'Design'
+      title: 'Proiectare'
       period: 'Săptămânile 3–6'
       items:
         - 'Designul formei și al graficii piscinei'

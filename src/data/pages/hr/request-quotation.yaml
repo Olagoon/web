@@ -34,7 +34,7 @@ content_form:
     firstName: Ime
     lastName: Prezime
     companyName: Naziv tvrtke
-    email: E-mail
+    email: Adresa e-pošte
   fields:
     - name: Kategorija proizvoda
       type: select
