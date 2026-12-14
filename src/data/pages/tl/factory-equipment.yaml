@@ -37,7 +37,7 @@ categories:
 
   - title: Pagmamanupaktura ng mga pool
     items:
-      - name: Drop-Stitch Core Lamination Press
+      - name: Press ng Laminasyon ng Drop-Stitch Core
         spec: Large-format na press para sa mga drop-stitch core hanggang 5 m ang haba
         desc: Precision na lamination ng mga drop-stitch core sa panlabas na PVC laminate. Bawat layer ay pressure-bonded para sa konsistent na kalidad at lakas.
       - name: CNC Router (5-axis)
@@ -58,7 +58,7 @@ categories:
       - name: Istasyon ng Pool Assembly
         spec: Modular na nababago, multi-station na layout
         desc: Assembly ng mga hawakan, D-ring, balbula, drain fitting, at accessory sa katawan ng pool.
-      - name: Valve Installation Press
+      - name: Press ng Pag-install ng Balbula
         spec: Pneumatic, nababagong presyon
         desc: Precision na instalasyon at pag-seal ng mga balbulang Halkey-Roberts at Leafield.
       - name: Accessory Bonding Press
@@ -67,7 +67,7 @@ categories:
 
   - title: Pagsubok at Kontrol ng Kalidad
     items:
-      - name: Universal Tensile Tester
+      - name: Universal na Pangsubok ng Tensile
         spec: 50 kN, ASTM D751
         desc: Pagsubok sa puwersa ng pagkagiba, haba sa pagkagiba, at tear propagation para sa mga batch ng tela.
       - name: Air Retention Test Rig
@@ -76,7 +76,7 @@ categories:
       - name: Seam Peel Tester
         spec: Motorized na 180° peel sa 100 mm/min
         desc: Pagsubok sa lakas ng peel ng weld at dinikit na tahi ayon sa ASTM D751.
-      - name: Xenon-Arc Weathering Chamber
+      - name: Xenon-Arc na Weathering Chamber
         spec: 2000 h na pagkakalantad
         desc: Pagsubok sa paglaban sa UV para sa pagbabago ng kulay at pagpapanatili ng lakas.
 

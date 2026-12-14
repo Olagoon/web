@@ -137,10 +137,10 @@ features2_other_ways:
       description: info@olagoon.com
       icon: tabler:mail
     - title: Galvenā mītne
-      description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
+      description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, ASV
       icon: tabler:map-pin
 map:
   title: Mūsu atrašanās vieta
   subtitle: Apmeklējiet mūsu galveno mītni
-  address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
+  address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, ASV
   zoom: 15

@@ -46,7 +46,7 @@ intelligence_cards:
     desc: 'Independiyenteng QC lab na may 4 na yugto ng pagsubok: pagsusuri ng hilaw na materyal (tensile, pagpunit, UV), 24–48h na paghawak ng presyon sa buong rated pressure sa bawat pool, beripikasyon ng daloy/balanse, at pagsubok sa lakas ng peel ng tahi sa pamamagitan ng batch sampling kada 50 unit (ASTM D751).'
     metrics:
       - label: Kagamitan ng Lab
-        value: 'Tensile tester, temp chamber, leak tank'
+        value: 'Pangsubok ng tensile, temp chamber, tangke ng pagtuklas ng tagas'
       - label: Mga Pamantayan
         value: 'ISO 9001, CE, AS 1799'
     link: /factory/quality-lab/
@@ -96,7 +96,7 @@ equipment_section:
       spec: CNC-controlled, katumpakan na 0.1 mm
     - name: Heat Sealing Machine
       spec: Hot-air, 200–300 °C, para sa pagdurugtong ng chamber
-    - name: RF Dielectric Welding Press
+    - name: Press ng RF Dielectric Welding
       spec: 15 kW, airtight na welding ng tahi
     - name: Mga Molde ng Drop-Stitch Lamination
       spec: Mga molde ng pool hanggang 14 ft

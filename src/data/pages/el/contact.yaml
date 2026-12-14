@@ -137,10 +137,10 @@ features2_other_ways:
       description: info@olagoon.com
       icon: tabler:mail
     - title: Έδρα
-      description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
+      description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, ΗΠΑ
       icon: tabler:map-pin
 map:
   title: Η Τοποθεσία μας
   subtitle: Επισκεφθείτε μας στην έδρα μας
-  address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
+  address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, ΗΠΑ
   zoom: 15

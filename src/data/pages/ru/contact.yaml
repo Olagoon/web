@@ -137,10 +137,10 @@ features2_other_ways:
       description: info@olagoon.com
       icon: tabler:mail
     - title: Штаб-квартира
-      description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
+      description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, США
       icon: tabler:map-pin
 map:
   title: Наше местоположение
   subtitle: Посетите нашу штаб-квартиру
-  address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
+  address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, США
   zoom: 15

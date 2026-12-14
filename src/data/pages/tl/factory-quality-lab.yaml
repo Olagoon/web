@@ -52,13 +52,13 @@ test_procedures:
       - ASTM F2666-26
 
 equipment:
-  - name: Universal Testing Machine (tensile)
+  - name: Universal na Makina ng Pagsusulit (tensile)
     spec: 5 kN, sumusunod sa ASTM D751
   - name: Pressure Decay Tester
     spec: Maraming channel, 0–50 psi, datalogging
   - name: UV Weathering Chamber
     spec: ISO 4892, 1,000 h na siklo
-  - name: Thickness Gauge (digital)
+  - name: Sukatan ng Kapal (digital)
     spec: Resolusyong 0.01 mm
   - name: Peel Tester (weld)
     spec: Motorized, kapasidad na 50 N

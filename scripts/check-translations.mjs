@@ -109,6 +109,15 @@ const KEEP_ENGLISH_TEXTS = new Set([
   'North Sea Marine Equipment BV',
   'Paradise Island Resorts Ltd',
   'Atlantic Coastal Security Agency',
+  // Case-study client names (fictional proper nouns kept in English in every locale).
+  'Riverside Parks & Recreation',
+  'SunnyFields Holiday Parks',
+  'GreatOutdoors Retail Co.',
+  // US postal address kept verbatim for deliverability (locales with an established
+  // country exonym localize the trailing "USA", e.g. "EE. UU.", "États-Unis").
+  '1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA',
+  // Asia-Pacific resort destinations with no exonyms in the Latin-script locales.
+  'Palawan · Gold Coast · Bali · Auckland · Okinawa',
 ]);
 
 // Certification / standard / industry acronyms that stay verbatim in all locales.

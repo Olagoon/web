@@ -137,10 +137,10 @@ features2_other_ways:
       description: info@olagoon.com
       icon: tabler:mail
     - title: สำนักงานใหญ่
-      description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
+      description: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, สหรัฐฯ
       icon: tabler:map-pin
 map:
   title: ที่ตั้งของเรา
   subtitle: เยี่ยมชมเราที่สำนักงานใหญ่
-  address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA
+  address: 1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, สหรัฐฯ
   zoom: 15
