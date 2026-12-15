@@ -2933,3 +2933,16 @@ Dashboards: `/internal/seo/{index,brand-os,brand,social,rules,tasks,queries,work
 - **Validation**: structure-check (11 keys, SPEC_KEY_CATALOG regex-extracted from products.ts — 55 keys, warranty mandatory) + nl-specific scans: FFFD/U+00AD/HTML entities/BOM/CJK/foreign-script leaks/thousands-comma/decimal-dot/hyphen-range/apostrophe/'drop stitch' space. 19/19 fail=0.
 - **Self-review catches**: `Blouw op` → `Blaas op`, `bubbellaan` → `bubbellaag`.
 - **Results**: prettier 19 unchanged; vitest product-texts 1207 (1073+134); `npm run check` 0 errors/0 warnings/i18n 0|0; `npm test` 1260; build 6,068 pages; `test:build` 11.
+
+## 261. product-texts: sv (Swedish) — 19 products
+
+- **Scope**: `src/data/product-texts/sv/` — all 19 product YAMLs, Swedish (North Germanic).
+- **Numerals**: thousands space (`2 000`, `4 500 L`, `12 000 L`, `50 000 $`) — pl-style; decimal comma (`3,0 m`, `17,5 kg`, `11,1 V 6000 mAh`); percent WITH space (`20 %`, `4 %`) — Swedish standard + site mainstream, differs from pl/nl tight style; en-dash ranges (`5–6 PSI`, `0–40 °C`, `1–3 timmar`, `110–120 V`).
+- **Currency**: suffix `X $` (`över 50 000 $`, `mindre än 1 500 $`, `249 $`) — site precedent `sandfilterpumpen (249 $)`, differs from nl `$X` prefix.
+- **Imperial dropped entirely** (ar/nl precedent): zero gallon/°F in site sv pages; capacity `2 000 L`, flow `2 400 L/tim`, temp `0–40 °C`, `40 °C` walls. Pure metric, `L` uppercase with space.
+- **Warranty dual-track**: pool-type `Strukturell garanti 2 år`, accessory-type `Garanti 1 år`.
+- **Terminology anchors** (probe-confirmed across 60 `src/data/pages/sv` pages): uppblåsbar pool, plunge-pool (loan, compact-plunge), kallbad/isbad (cold plunge/ice bath), spabad (hot tub), sandfilterpump/backspolning, termiskt lock (thermal cover), underlag (ground mat), entrétrappsteg (entry steps), poolstege (ladder), reparationskit/lappar, kylare (chiller), 6-vägsventil, vågrör (wave pipe), `Kvartssand nr. 20 (cirka 17,5 kg)`, `högvolymläge`/`högtrycksläge`, drop-stitch always hyphenated; product names stay EN (`name === en.name` test-enforced).
+- **Swedish orthography traps**: no apostrophes needed (native compounding, YAML-safe like nl); compounds kept correct (`metaldelar`, `såpvatten`, `trätillbehör`); `uppvärmda` past participle double-check.
+- **Validation**: structure-check (11 keys, SPEC_KEY_CATALOG regex-extracted from products.ts — 55 keys, warranty mandatory, per-product ai_specs key-set equality vs products.ts EN, specs row counts vs nl isomorphic baseline) + sv-specific scans on parsed values only: æ/ø/Ø/Æ leak (Danish/Norwegian; `ø25 mm` diameter symbol allowlisted), thousands dot/comma, decimal point, hyphen range, `$`-digit prefix, percent-without-space, lowercase `l`, foreign scripts, FFFD/U+00AD/HTML entities/BOM/NBSP/straight apostrophe/'drop stitch' space. 19/19 fail=0.
+- **Self-review catches**: `Uppvärmdda` → `Uppvärmnda` → `Uppvärmda` (two-pass typo, round-pool ai_use_cases, final correct); entry-steps ai_comparison duplicated verb `rost/reper` garble fixed pre-validation.
+- **Results**: prettier 19 unchanged; vitest product-texts 1341 (1207+134); `npm run check` 0 errors/0 warnings/i18n 0|0; `npm test` 1394; build 6,068 pages 61s; `test:build` 11. product-texts now 11/31 locales (de fr es it pt ru pl ar nl sv + sv counts: de fr es it pt ru pl ar nl sv).
