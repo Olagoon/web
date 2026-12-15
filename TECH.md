@@ -2920,3 +2920,16 @@ Dashboards: `/internal/seo/{index,brand-os,brand,social,rules,tasks,queries,work
 - **Validation**: structure-check script (11 keys, SPEC_KEY_CATALOG regex-extracted from products.ts — 55 keys, warranty mandatory) + ar-specific scans: FFFD/U+00AD/HTML entities/BOM/CJK/Hebrew/'drop stitch' space/Eastern digits/presentation forms/mixed-script words (`سوiphون` typo caught and fixed)/decimal comma. 19/19 fail=0.
 - **Self-review catches**: 3 typos fixed pre-validation — Latin-embedded `سوiphون` → `خراطيم سحب`, `وتتسخين` → `وتتسخن`, `للخاطر` → `للخارج`.
 - **Results**: prettier 19 unchanged; vitest product-texts 1073 (939+134); `npm run check` 0 errors/0 warnings/i18n 0|0; `npm test` 1126; build 6,068 pages 59.69s; `test:build` 11.
+
+## 260. product-texts: nl (Dutch) — 19 products
+
+- **Scope**: `src/data/product-texts/nl/` — all 19 product YAMLs, Dutch.
+- **Numerals**: thousands dot (`2.000`, `12.000 L`, `$50.000`), decimal comma (`1,5`, `17,5 kg`, `2,5 m`), percent tight, en-dash ranges (`5–6 PSI`, `0–40 °C`, `1–3 uur`), `°C`/`PSI`/`V`/`Hz`/`mAh` Latin. Currency `$X` prefix with Dutch thousands dot (site precedent `$2.500`).
+- **Imperial dropped entirely** (site ar/ru precedent followed): capacity `2.000 L`, temp `0–40 °C`, flow `2.400 L/u` (GPH/°F/gal. removed). `L` uppercase with space per site (`1.500 L`).
+- **Units**: `L/u` (liter per uur), `m`/`cm`/`mm`/`kg`/`bar`/`micron`; `Kwartszand nr. 20 (ca. 17,5 kg)`.
+- **Warranty dual-track**: pool-type `Structurele garantie van 2 jaar`, accessory-type `Garantie van 1 jaar` (site anchor 'structurele garantie van 2 jaar').
+- **Terminology anchors**: opblaasbaar zwembad, dompelbad (plunge), bubbelbad (hot tub, site 'Draagbare bubbelbaden'), zandfilterpomp, thermische afdekking, grondmat, instaptrap, zwembadladder, reparatieset, cartridgefilters, 6-weg kraan, terugspoelen; product names stay EN; `drop-stitch` hyphenated.
+- **Apostrophe convention**: all Dutch apostrophe forms avoided in VALUES (`'s nachts` → `gedurende de nacht`, `patio's` → `terrassen`, `risico's` rephrased) to sidestep YAML single-quote escaping; enforced by scanner on parsed string values only (raw scan false-positives on YAML delimiters).
+- **Validation**: structure-check (11 keys, SPEC_KEY_CATALOG regex-extracted from products.ts — 55 keys, warranty mandatory) + nl-specific scans: FFFD/U+00AD/HTML entities/BOM/CJK/foreign-script leaks/thousands-comma/decimal-dot/hyphen-range/apostrophe/'drop stitch' space. 19/19 fail=0.
+- **Self-review catches**: `Blouw op` → `Blaas op`, `bubbellaan` → `bubbellaag`.
+- **Results**: prettier 19 unchanged; vitest product-texts 1207 (1073+134); `npm run check` 0 errors/0 warnings/i18n 0|0; `npm test` 1260; build 6,068 pages; `test:build` 11.
