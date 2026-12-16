@@ -61,3 +61,4 @@ workers/*/.wrangler/
 functions/.wrangler/
 
 .i18n-tmp/
+src/data/admin-auth.json

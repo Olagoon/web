@@ -657,7 +657,7 @@ Per-locale schema helper `createLocaleSchema()` wraps every section in all 32 lo
 ### 4. Cloudflare Worker Secrets（`wrangler secret put`，非 GitHub）
 
 - **contact-worker（`olagoon-contact`）**：`CONTACT_EMAIL_TO`（收件邮箱，var 默认 `info@olagoon.com`）、`CONTACT_RESEND_API_KEY`（Resend API key）、`CONTACT_FROM_EMAIL`、`CONTACT_FROM_NAME`、`TURNSTILE_SECRET`（Cloudflare Turnstile 密钥）
-- **admin-worker（`olagoon-admin`）**：`ADMIN_USERNAME`（var 默认 `admin`）、`ADMIN_PASSWORD_HASH`、`SESSION_SECRET`、`GITHUB_TOKEN`（读 `olagoon/official` 仓库的 PAT）、`GSC_CLIENT_ID`、`GSC_CLIENT_SECRET`、`GSC_REFRESH_TOKEN`（Google Search Console API）
+- **admin-worker（`olagoon-admin`）**：`ADMIN_USERNAME`（var 默认 `admin`）、`ADMIN_PASSWORD_HASH`、`SESSION_SECRET`、`GITHUB_TOKEN`（读 `Olagoon/web` 仓库的 PAT）、`GSC_CLIENT_ID`、`GSC_CLIENT_SECRET`、`GSC_REFRESH_TOKEN`（Google Search Console API）
 - **ai-worker / automation-worker**：无 Secret（仅 AI / VECTORIZE / DATA_BUCKET 绑定）
 
 ### 5. 本机环境变量（部署机）

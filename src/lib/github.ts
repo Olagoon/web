@@ -40,8 +40,8 @@ function getEnv(key: string, fallback: string): string {
   }
 }
 
-const REPO_OWNER = getEnv('GITHUB_OWNER', 'olagoon');
-const REPO_NAME = getEnv('GITHUB_REPO', 'official');
+const REPO_OWNER = getEnv('GITHUB_OWNER', 'Olagoon');
+const REPO_NAME = getEnv('GITHUB_REPO', 'web');
 const DEFAULT_BRANCH = 'main';
 const COMMIT_AUTHOR_NAME = 'OLagoon Admin';
 const COMMIT_AUTHOR_EMAIL = 'admin@OLagoon.local';

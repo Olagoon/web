@@ -190,7 +190,7 @@ const map = {
 export default config({
   storage: {
     kind: 'github',
-    repo: 'olagoon/official',
+    repo: 'Olagoon/web',
   },
   singletons: {
     about: singleton({

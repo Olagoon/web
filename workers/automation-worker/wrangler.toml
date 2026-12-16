@@ -11,6 +11,11 @@ routes = [
 # ("Set automation cron schedule" step). Keeping it out of [triggers] avoids
 # wrangler failing the whole deploy when the schedules endpoint errors.
 
+# REQUIRED for HTTP access: set a shared secret via
+#   npx wrangler secret put AUTOMATION_SECRET -c workers/automation-worker/wrangler.toml
+# Without it every HTTP endpoint returns 404 (cron keeps working). Callers must
+# send `Authorization: Bearer <AUTOMATION_SECRET>`.
+
 [[r2_buckets]]
 binding = "DATA_BUCKET"
 bucket_name = "olagoon-data"

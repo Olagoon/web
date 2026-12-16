@@ -1,10 +1,7 @@
 ﻿/* eslint-disable @typescript-eslint/no-explicit-any */
-import { randomBytes, createHmac, timingSafeEqual, scryptSync } from 'node:crypto';
-import adminAuthData from '~/data/admin-auth.json';
+import { randomBytes, createHmac, timingSafeEqual } from 'node:crypto';
 
 const SESSION_DURATION = 24 * 60 * 60 * 1000;
-const KEY_LENGTH = 64;
-const SALT_LENGTH = 16;
 
 let _sessionSecret: string | null = null;
 
@@ -16,40 +13,6 @@ function getSecret(): string {
     randomBytes(32).toString('hex');
   _sessionSecret = s;
   return s;
-}
-
-function getCredentials() {
-  const envUser = (import.meta.env as any).ADMIN_USERNAME;
-  const envPass = (import.meta.env as any).ADMIN_PASSWORD;
-
-  if (envUser && envPass) {
-    return { username: envUser, password: envPass };
-  }
-
-  const data = adminAuthData as {
-    username?: string;
-    password?: string;
-    passwordHash?: string;
-  };
-
-  if (data.passwordHash && data.username) {
-    return { username: data.username, passwordHash: data.passwordHash };
-  }
-  if (data.username && data.password) {
-    return { username: data.username, password: data.password };
-  }
-
-  const randomPass = randomBytes(6).toString('base64');
-  return { username: 'Admin', password: randomPass };
-}
-
-export function verifyCredentials(inputUsername: string, inputPassword: string): boolean {
-  const creds = getCredentials();
-  if (inputUsername !== creds.username) return false;
-  if ('passwordHash' in creds) {
-    return verifyHash(inputPassword, (creds as any).passwordHash);
-  }
-  return inputPassword === (creds as { password: string }).password;
 }
 
 export function createSessionToken(username: string): string {
@@ -82,17 +45,4 @@ export function verifySessionToken(token: string): { username: string; expiresAt
   } catch {
     return null;
   }
-}
-
-export function hashPassword(password: string): string {
-  const salt = randomBytes(SALT_LENGTH).toString('hex');
-  const hash = scryptSync(password, salt, KEY_LENGTH).toString('hex');
-  return `${salt}:${hash}`;
-}
-
-export function verifyHash(password: string, stored: string): boolean {
-  const [salt, hash] = stored.split(':');
-  if (!salt || !hash) return false;
-  const derived = scryptSync(password, salt, KEY_LENGTH).toString('hex');
-  return derived === hash;
 }

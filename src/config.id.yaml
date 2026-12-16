@@ -132,7 +132,7 @@ branding:
   contact_email_provider: resend
   contact_from_email: web@olagoon.com
   contact_from_name: OLagoon
-  contact_resend_api_key: ***REMOVED-LEAKED-PASSWORD***
+  contact_resend_api_key: ''
   contact_submissions_pat: ''
   gmap_api_key: ''
   map_latitude: '36.8861'

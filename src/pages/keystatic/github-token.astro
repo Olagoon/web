@@ -124,11 +124,6 @@ const { owner, repo } = getRepoInfo();
           showMessage(data.error || 'Verification failed', 'error');
           return;
         }
-        try {
-          localStorage.setItem('ks-gh-token', token);
-        } catch {
-          /* ignore */
-        }
         showMessage('Token saved, redirecting...', 'success');
         setTimeout(() => {
           window.location.href = '/keystatic';

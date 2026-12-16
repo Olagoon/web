@@ -486,7 +486,10 @@ async function handleAdmin(request: Request, env: Env, path: string): Promise<Re
     const headers = new Headers({ 'Content-Type': 'application/json', ...CORS });
     headers.append(
       'Set-Cookie',
-      `ks-gh-token=${encodeURIComponent(newToken)}; Path=/; Secure; SameSite=Lax; Max-Age=${30 * 24 * 60 * 60}`
+      // HttpOnly: no client-side script (and therefore no XSS) can read the
+      // PAT cookie. Server-side build tooling decrypts it via
+      // src/lib/token-store.ts instead of reading document.cookie.
+      `ks-gh-token=${encodeURIComponent(newToken)}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${30 * 24 * 60 * 60}`
     );
     return new Response(JSON.stringify({ success: true, verified: true }), { status: 200, headers });
   }

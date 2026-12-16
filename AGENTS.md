@@ -187,7 +187,7 @@ Deployed Workers: **contact-worker, ai-worker, admin-worker, automation-worker**
 - **Login rate limit:** 5 failures / 15 min / IP (in-memory per isolate, best-effort; pair with a Cloudflare Rate Limiting rule for durable enforcement).
 - **JWT:** HS256 via `jose`, `iss`/`aud` = `olagoon-admin`, `role: admin`, 24h expiry; also accepts the legacy HMAC `ks-admin-session` cookie.
 - **Repo write surface:** all `/api/admin/*` file operations enforce `normalizeRepoPath` (no `..`/null bytes/backslashes), an **11-prefix path whitelist** (`src/config.yaml`, `src/content/{news,products}/`, `src/data/{case-use,contact,pages,post,product,product-texts,site,technology}/`), extension whitelist `{yaml,yml,md,mdx,json}`, branch whitelist `{main,master,draft}`, and a 1M-char content cap. `/api/admin/publish` merges `draft`→`main` with server-fixed base/head. Tests: `tests/security-workers.test.ts`.
-- **`GITHUB_TOKEN` is intentionally NOT set on the live worker** — the worker's `/api/admin/{list,read,create,update,delete,publish}` return 500 ("GitHub token not configured") and always have in production. The CMS's real content flow is client-side: Keystatic in the browser commits via the GitHub API using the `ks-gh-token` PAT cookie. The worker's job is the login gate (`/api/auth/*`) and cookie/session management. `GITHUB_OWNER`/`GITHUB_REPO` `[vars]` defaults are deliberately untouched.
+- **`GITHUB_TOKEN` is intentionally NOT set on the live worker** — the worker's `/api/admin/{list,read,create,update,delete,publish}` return 500 ("GitHub token not configured") and always have in production. The CMS's real content flow is client-side: Keystatic in the browser commits via the GitHub API using the `ks-gh-token` PAT cookie (set **HttpOnly** by `/api/admin/save-token` since 2026-12-16, so no script — and no XSS — can read it; the former raw `localStorage` copy on the github-token page was removed). The worker's job is the login gate (`/api/auth/*`) and cookie/session management. `GITHUB_OWNER`/`GITHUB_REPO` `[vars]` point at the real repo `Olagoon/web` (updated 2026-12-16; the old `olagoon/official` value never existed on GitHub).
 
 ### ai-worker — grounded answers
 
@@ -195,6 +195,11 @@ Deployed Workers: **contact-worker, ai-worker, admin-worker, automation-worker**
 - **Dual-mode prompt:** B2B intent regex (quote/OEM/wholesale/distributor/…) switches from the consumer product-advisor system prompt to the commercial/quote-qualification prompt; both modes forbid inventing specs/prices when context is missing.
 - **`/api/embed` is token-gated:** without `EMBED_TOKEN` secret it 404s; with the secret it requires `Authorization: Bearer <EMBED_TOKEN>`. Public widgets only call `/api/ask` (same-origin), so CORS is locked to `https://olagoon.com`.
 - Best-effort rate limit: 20 req/min/IP (per isolate); durable enforcement should be a Cloudflare Rate Limiting rule on `/api/chat*`, `/api/ask*`, `/api/search*`.
+
+### automation-worker — token-gated R2 pipeline
+
+- All HTTP endpoints (`/api/automation/{run,geo-generate,gsc-fetch,rules/run,tasks/export,geo/score}`, routed at `olagoon.com/api/automation/*`) write to / read from the `olagoon-data` R2 bucket and are therefore **Bearer-token gated** (since 2026-12-16): the `AUTOMATION_SECRET` Worker secret must be sent as `Authorization: Bearer <secret>` (timing-safe compare). Without the secret the whole HTTP fetch surface 404s; the daily cron trigger (`scheduled`) needs no auth and keeps working. Set it via `npx wrangler secret put AUTOMATION_SECRET -c workers/automation-worker/wrangler.toml`.
+- No secrets were ever committed to the repo: `src/data/admin-auth.json` (plaintext `Admin`/`***REMOVED-LEAKED-PASSWORD***`) was **removed from the repo and gitignored** (2026-12-16) after it was found committed to the public repo — never re-create it. `src/lib/auth.ts` now only signs/verifies session tokens; credential verification lives exclusively on the admin-worker (PBKDF2 `ADMIN_PASSWORD_HASH` secret).
 
 ### contact-worker
 
