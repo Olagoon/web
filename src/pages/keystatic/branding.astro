@@ -31,8 +31,6 @@ let data: Record<string, any> = {
   contact_email_provider: 'none',
   contact_from_email: '',
   contact_from_name: '',
-  contact_resend_api_key: '',
-  contact_submissions_pat: '',
   gmap_api_key: '',
   map_latitude: '36.8861',
   map_longitude: '120.5261',
@@ -335,43 +333,14 @@ const year = new Date().getFullYear();
         </p>
       </div>
 
-      <div>
-        <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Resend API Key</label>
-        <input
-          type="password"
-          name="contact_resend_api_key"
-          value={data.contact_resend_api_key ?? ''}
-          placeholder="re_xxx"
-          autocomplete="off"
-          class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md bg-white dark:bg-gray-900 text-sm font-mono"
-        />
-        <p class="mt-1 text-xs text-gray-500">
-          Used to send contact form emails. Create one at <a
-            class="underline"
-            href="https://resend.com/api-keys"
-            target="_blank"
-            rel="noopener">resend.com/api-keys</a
-          >, Full access permission is sufficient → <strong class="text-amber-600"
-            >Note: this key is stored in plain text in the git repository — use a dedicated key →</strong
-          >
-        </p>
-      </div>
-
-      <div>
-        <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">GitHub PAT</label>
-        <input
-          type="password"
-          name="contact_submissions_pat"
-          value={data.contact_submissions_pat ?? ''}
-          placeholder="github_pat_xxx or ghp_xxx"
-          autocomplete="off"
-          class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md bg-white dark:bg-gray-900 text-sm font-mono"
-        />
-        <p class="mt-1 text-xs text-amber-800 dark:text-amber-300">
-          Writes encrypted contact form submissions to the GitHub repository. <strong>Use a Fine-grained PAT</strong> (create
-          at: GitHub Settings → Developer settings → Personal access tokens → Fine-grained tokens), enable only the repository's
-          <strong>Contents: Read and write</strong> permission. Classic PATs grant full repository access and carry a higher
-          leak risk.
+      <div class="rounded-xl border border-amber-300 dark:border-amber-700 bg-amber-50 dark:bg-amber-950/40 p-4">
+        <p class="text-xs text-amber-800 dark:text-amber-300">
+          <strong>API keys are never stored in this repository.</strong> The contact worker reads
+          <code class="font-mono">CONTACT_RESEND_API_KEY</code> and
+          <code class="font-mono">CONTACT_SUBMISSIONS_PAT</code> from Cloudflare Worker secrets:
+          <code class="font-mono">npx wrangler secret put CONTACT_RESEND_API_KEY</code>
+          (run in <code class="font-mono">workers/contact-worker/</code>). This form only controls the from-address
+          shown to recipients.
         </p>
       </div>
     </div>
@@ -570,8 +539,6 @@ const year = new Date().getFullYear();
           contact_email_provider: String(fd.get('contact_email_provider') || 'none'),
           contact_from_email: String(fd.get('contact_from_email') || '').trim(),
           contact_from_name: String(fd.get('contact_from_name') || '').trim(),
-          contact_resend_api_key: String(fd.get('contact_resend_api_key') || '').trim(),
-          contact_submissions_pat: String(fd.get('contact_submissions_pat') || '').trim(),
           gmap_api_key: String(fd.get('gmap_api_key') || '').trim(),
           map_latitude: String(fd.get('map_latitude') || '36.8861').trim(),
           map_longitude: String(fd.get('map_longitude') || '120.5261').trim(),

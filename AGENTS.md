@@ -142,7 +142,7 @@ The worker does:
 
 **Not implemented (legacy docs claimed these):** no HMAC captcha cookie (no `src/lib/contact-captcha.ts`), no AES-256-GCM payload encryption (no `src/data/contact/submissions.enc.json` writer — that file is never appended to anymore), and no rate limiting (`src/lib/rate-limit.ts` exists but is unused). The hidden `email_confirm` honeypot field (`position:absolute; left:-9999px; tabindex=-1; aria-hidden=true`) still exists in the forms but is **ignored** by the worker. `/keystatic/contact-submissions` still reads/decrypts `submissions.enc.json` via GitHub API (`src/lib/contact-crypto.ts`) for legacy records, but nothing writes that file today.
 
-**Security note:** `contact_submissions_pat` and `contact_resend_api_key` in `branding.yaml` are legacy repo-stored values; the worker reads secrets from the Cloudflare env instead. Keep any repo-stored tokens scoped (Contents R/W only) and rotate them periodically.
+**Security note:** the legacy repo-stored `contact_submissions_pat` / `contact_resend_api_key` fields were **removed entirely** (2026-12-16: schema, branding form, secrets.yaml, all locale configs) — no admin UI writes secrets to the repo anymore; the worker reads them from the Cloudflare env only. Never re-add secret input fields to CMS pages.
 
 ## Generated Files — Never Edit, Always Regenerate
 

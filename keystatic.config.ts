@@ -404,15 +404,6 @@ export default config({
         }),
         contact_from_email: fields.text({ label: 'From Email Address' }),
         contact_from_name: fields.text({ label: 'From Name' }),
-        contact_resend_api_key: fields.text({
-          label: 'Resend API Key (re_...)',
-          description: 'Get from https://resend.com/api-keys. Or set as Cloudflare secret: CONTACT_RESEND_API_KEY',
-        }),
-        contact_submissions_pat: fields.text({
-          label: 'GitHub PAT for Submissions',
-          description:
-            'Optional. Scoped GitHub token for encrypted contact form storage. Or set as Cloudflare secret: CONTACT_SUBMISSIONS_PAT',
-        }),
         gmap_api_key: fields.text({
           label: 'Google Maps API Key',
           description: 'Optional. For interactive maps. Or set as Cloudflare secret: GMAP_API_KEY',

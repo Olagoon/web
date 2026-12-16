@@ -292,7 +292,7 @@ All mojibake resolved. 0 U+FFFD, 0 remaining CJK corruption characters in source
 ### 7.4 Security Notes
 
 - Rate limit (8 req/h/IP) and Origin check are in-worker defenses (no KV/DO, per-isolate); pair with Cloudflare Rate Limiting rules for durable enforcement
-- Worker reads secrets from Cloudflare runtime env, not repo files; `contact_submissions_pat` / `contact_resend_api_key` in `branding.yaml` are legacy and should be scoped/rotated if populated
+- Worker reads secrets from Cloudflare runtime env, not repo files; the legacy repo-stored `contact_submissions_pat` / `contact_resend_api_key` fields were removed entirely (2026-12-16) — secrets live only in Cloudflare Worker env
 - Admin `/keystatic/contact-submissions` reads + decrypts `submissions.enc.json` via GitHub API (`GitHubClient`), but nothing appends to it today — legacy path
 
 ---
@@ -1576,7 +1576,7 @@ All mojibake resolved. 0 U+FFFD, 0 remaining CJK corruption characters in source
 ### 7.4 Security Notes
 
 - Rate limit (8 req/h/IP) and Origin check are in-worker defenses (no KV/DO, per-isolate); pair with Cloudflare Rate Limiting rules for durable enforcement
-- Worker reads secrets from Cloudflare runtime env, not repo files; `contact_submissions_pat` / `contact_resend_api_key` in `branding.yaml` are legacy and should be scoped/rotated if populated
+- Worker reads secrets from Cloudflare runtime env, not repo files; the legacy repo-stored `contact_submissions_pat` / `contact_resend_api_key` fields were removed entirely (2026-12-16) — secrets live only in Cloudflare Worker env
 - Admin `/keystatic/contact-submissions` reads + decrypts `submissions.enc.json` via GitHub API (`GitHubClient`), but nothing appends to it today — legacy path
 
 ---
